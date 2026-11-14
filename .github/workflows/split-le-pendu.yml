@@ -1,0 +1,71 @@
+name: Split Le Pendu de Londres
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/split-le-pendu.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: split-le-pendu
+  cancel-in-progress: false
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Split and verify source
+        shell: python
+        run: |
+          import hashlib, pathlib, re, unicodedata
+          root = pathlib.Path('content/books/le-pendu-de-londres')
+          source = root / 'source/le-pendu-de-londres.fr.md'
+          data = source.read_bytes()
+          blob = b'blob ' + str(len(data)).encode() + b'\0' + data
+          assert hashlib.sha1(blob).hexdigest() == '413b2cb5750241814f736b7b458e4823d5f253c5', 'Source changed; review required'
+          text = data.decode('utf-8')
+          matches = list(re.finditer(r'^##[ \t]+(\d+)[ \t]+[–—-][ \t]+([^\r\n]+)', text, re.M))
+          assert [int(m[1]) for m in matches] == list(range(1, 31)), 'Expected exactly 30 ordered chapter headings'
+          parts = [text[m.start():matches[i+1].start() if i+1 < len(matches) else len(text)] for i, m in enumerate(matches)]
+          assert ''.join(parts) == text[matches[0].start():], 'Text integrity failure'
+          files = {}
+          for m, part in zip(matches, parts):
+              title = unicodedata.normalize('NFKD', m[2]).encode('ascii', 'ignore').decode().lower()
+              slug = re.sub(r'[^a-z0-9]+', '-', title).strip('-')
+              assert slug
+              name = f'{int(m[1]):02d}-{slug}.fr.md'
+              assert name not in files
+              files[name] = part.encode('utf-8')
+          target = root / 'chapters'
+          if target.exists():
+              assert {p.name for p in target.iterdir()} == set(files), 'Unexpected existing chapter files'
+              assert all((target / n).read_bytes() == body for n, body in files.items()), 'Existing chapters differ; refusing overwrite'
+          else:
+              target.mkdir()
+              for name, body in files.items():
+                  (target / name).write_bytes(body)
+          assert source.read_bytes() == data
+          assert b''.join((target / n).read_bytes() for n in sorted(files)) == text[matches[0].start():].encode('utf-8')
+          print(f'Verified {len(files)} chapters; source unchanged')
+      - name: Commit chapter files only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- content/books/le-pendu-de-londres/chapters/*.fr.md
+          if git diff --cached --quiet; then
+            echo 'Chapter files already match; no commit needed.'
+            exit 0
+          fi
+          git diff --cached --name-only | while IFS= read -r path; do
+            case "$path" in
+              content/books/le-pendu-de-londres/chapters/*.fr.md) ;;
+              *) echo "Unexpected staged file: $path"; exit 1 ;;
+            esac
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'content: split Le Pendu de Londres into 30 French chapters'
+          git push origin HEAD:main
