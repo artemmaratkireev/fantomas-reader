@@ -1,0 +1,31 @@
+name: Rename chapter 13 illustration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/rename-chapter-13-illustration.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rename illustration without changing its contents
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd content/books/le-pendu-de-londres/illustrations/chapters
+          if [[ ! -e share_5520333090893425338.png && -f 13-sombres-projets.png ]]; then
+            exit 0
+          fi
+          test -f share_5520333090893425338.png
+          test ! -e 13-sombres-projets.png
+          test "$(git hash-object share_5520333090893425338.png)" = 034a4299c0b29d9abb59e11eeb022913f0576ab6
+          git mv share_5520333090893425338.png 13-sombres-projets.png
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'content: rename chapter 13 illustration to 13-sombres-projets.png'
+          git push origin HEAD:main
