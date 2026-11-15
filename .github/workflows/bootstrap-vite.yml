@@ -1,0 +1,63 @@
+name: Bootstrap Vite reader
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bootstrap-vite.yml'
+      - 'tools/bootstrap_vite.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bootstrap-vite-reader
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check actual library and its unit tests
+        run: |
+          python3 tools/validate_library.py
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Generate real Vite React TypeScript project
+        run: python3 tools/bootstrap_vite.py
+      - name: Install and lock dependencies
+        working-directory: app
+        run: |
+          npm install
+          npm install --save-dev @playwright/test
+          npm ci
+      - name: Lint and production build
+        working-directory: app
+        run: |
+          npm run lint
+          npm run build
+      - name: Browser tests on a mobile viewport
+        working-directory: app
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Commit only the verified app
+        run: |
+          git add -- app
+          python3 - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(['git', 'diff', '--cached', '--name-only'], text=True).splitlines()
+          if not paths or any(not path.startswith('app/') for path in paths):
+              raise SystemExit('Unexpected staged files')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'feat(app): add Vite welcome screen and library catalog'
+          git push origin HEAD:main
