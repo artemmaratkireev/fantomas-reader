@@ -1,4 +1,4 @@
 {
   "schemaVersion": 1,
-  "books": []
+  "books": [{"id": "le-pendu-de-londres", "manifest": "books/le-pendu-de-londres/book.json"}]
 }
