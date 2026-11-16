@@ -1,0 +1,185 @@
+{
+  "partNumber": 21,
+  "connectionNotes": [
+    "Финал 15-й главы: в камере Том Боб заверяет Шепарда, что не убивал жену, а Шепард обещает спасти его, что бы ни случилось.",
+    "Звонок возвращает их в зал: присяжные выносят обвинительный вердикт, и судья приговаривает Гаррика к смертной казни через повешение."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "mais… et puis qu’est-ce que diable a pu l’empêcher de revenir ?…",
+      "pronunciation": "мэ́… э пюи кэс кё дья́бль а пю ла̃пэшэ дё рёвни́р ?…",
+      "translation": "но… и что же, чёрт возьми, могло помешать ему вернуться?…",
+      "explanation": "Empêcher qqn de faire qqch — помешать кому-либо сделать что-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Tom Bob regarda fixement dans les yeux son collègue :",
+      "pronunciation": "Том Боб рёгарда фиксёма̃ да̃ лэз ё́ со̃ коле́г :",
+      "translation": "Том Боб пристально посмотрел в глаза своему коллеге:",
+      "explanation": "Fixement — пристально, не отрываясь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Shepard, fit-il…",
+      "pronunciation": "Шэпа́рд, фи-ти́ль…",
+      "translation": "— Шепард, — произнёс он…",
+      "explanation": "Короткая пауза перед откровенным вопросом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Tom Bob ?",
+      "pronunciation": "Том Бо́б ?",
+      "translation": "— Том Боб?",
+      "explanation": "Отклик собеседника.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Shepard, répondez-moi franchement. Vous avez mieux que personne l’habitude de ces audiences…",
+      "pronunciation": "Шэпа́рд, рэпо̃дэ-муа фра̃шма́̃. Вуз авэ мьё кё пэрсо́н лябитюд дё сэз одья́̃с…",
+      "translation": "— Шепард, ответьте мне откровенно. Вы лучше кого бы то ни было знаете толк в таких заседаниях…",
+      "explanation": "Avoir l’habitude de — иметь опыт, привычку к чему-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "eh bien, qu’en pensez-vous, je vais être condamné, n’est-ce pas ?",
+      "pronunciation": "э бье́̃, ка̃ па̃сэ-ву́, жё вэз этр ко̃данэ́, нэс па́ ?",
+      "translation": "ну так что вы думаете, меня осудят, не правда ли?",
+      "explanation": "Condamner — осудить, вынести обвинительный приговор.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Sans répondre directement à l’interrogation de son collègue qui le faisait tressaillir, Shepard répliquait :",
+      "pronunciation": "са̃ рэпо̃др дирэктёма̃ а лэ̃тэрогасьо̃ дё со̃ коле́г ки лё фёзэ трэсайи́р, Шэпард рэпликэ́ :",
+      "translation": "Не отвечая прямо на вопрос коллеги, заставивший его вздрогнуть, Шепард возразил:",
+      "explanation": "Tressaillir — вздрогнуть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Tom Bob, à votre tour, dites-moi la vérité, avez-vous, oui ou non,",
+      "pronunciation": "Том Бо́б, а вотр ту́р, дит-муа ля вэритэ́, авэ-ву́, уи у но́̃,",
+      "translation": "— Том Боб, теперь ваша очередь, скажите мне правду: убили ли вы, да или нет,",
+      "explanation": "À votre tour — в вашу очередь. Продолжение вопроса (tué votre femme ?) в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "tué votre femme ?",
+      "pronunciation": "тюэ вотр фа́м ?",
+      "translation": "свою жену?",
+      "explanation": "Прямой вопрос Шепарда другу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Non, Shepard, je ne l’ai pas tuée.",
+      "pronunciation": "но́̃, Шэпа́рд, жё нё ле па тюэ́.",
+      "translation": "— Нет, Шепард, я её не убивал.",
+      "explanation": "Согласование причастия tuée (ж. р.) с предшествующим прямым дополнением l’ (= la femme).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Shepard poussa un soupir de soulagement.",
+      "pronunciation": "Шэпард пуса œ̃ супир дё суляжма́̃.",
+      "translation": "Шепард испустил вздох облегчения.",
+      "explanation": "Pousser un soupir — вздохнуть, испустить вздох.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Nous vous sauverons, Tom Bob, quoi qu’il arrive, nous vous sauverons. Quant à…",
+      "pronunciation": "ну ву совро́̃, Том Бо́б, куа киль ари́в, ну ву совро́̃. Ка̃т а…",
+      "translation": "— Мы вас спасём, Том Боб, что бы ни случилось, мы вас спасём. Что касается…",
+      "explanation": "Quoi qu’il arrive — что бы ни случилось (с subjonctif). Фраза обрывается из-за звонка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Shepard s’interrompit. Lui aussi avait entendu la sonnerie.",
+      "pronunciation": "Шэпард сэ̃тэро̃пи́. Люи оси авэ а̃та̃дю ля сонри́.",
+      "translation": "Шепард прервался. Он тоже услышал звонок.",
+      "explanation": "Звонок возвращает их в зал заседаний для оглашения вердикта.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "En face de Garrick, debout au milieu de la salle,",
+      "pronunciation": "а̃ фас дё Гари́к, дёбу о мильё дё ля са́ль,",
+      "translation": "Напротив Гаррика, стоявшего посреди зала,",
+      "explanation": "Debout — стоя (неизменяемое наречие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le président du jury après avoir prêté le serment solennel,",
+      "pronunciation": "лё прэзида̃ дю жюри́ апрэз авуар прэтэ лё сэрма̃ солянэ́ль,",
+      "translation": "старшина присяжных, принеся торжественную присягу,",
+      "explanation": "Président du jury — старшина жюри присяжных.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "déclarait qu’il rapportait un verdict affirmatif… un verdict de culpabilité !",
+      "pronunciation": "дэкларэ киль рапортэ œ̃ вэрдикт афирмати́ф… œ̃ вэрдикт дё кюльпабилитэ́ !",
+      "translation": "заявил, что выносит утвердительный вердикт… вердикт о виновности!",
+      "explanation": "Rapporter un verdict — принести/огласить вердикт.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Nul ne broncha dans la salle. Garrick restait impassible.",
+      "pronunciation": "нюль нё бро̃ша да̃ ля са́ль. Гари́к рэстэ э̃паси́бль.",
+      "translation": "Никто не шелохнулся в зале. Гаррик оставался невозмутимым.",
+      "explanation": "Impassible — невозмутимый, бесстрастный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Il demeura de même, tout le temps que le juge,",
+      "pronunciation": "иль дёмёра дё мэ́м, ту ль та̃ кё лё жю́ж,",
+      "translation": "Он оставался таким же всё время, пока судья,",
+      "explanation": "Demeurer — оставаться (книжный синоним rester).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "plus ému assurément que lui mettait à prononcer la fatale sentence,",
+      "pronunciation": "плюз эмю асюрема̃ кё люи́ мэтэ а проно̃сэ ля фаталь са̃та́̃с,",
+      "translation": "взволнованный, несомненно, больше, чем он сам, произносил роковой приговор,",
+      "explanation": "Mettre du temps à — тратить время на, произносить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "la condamnation à la peine suprême dont l’énoncé s’achevait par cette sinistre formule :",
+      "pronunciation": "ля ко̃данасьо̃ а ля пэн сюпрэ́м до̃ лено̃сэ сашвэ пар сэт синистр формю́ль :",
+      "translation": "осуждение к высшей мере наказания, чтение которого завершалось этой зловещей формулой:",
+      "explanation": "Peine suprême — высшая мера наказания (смертная казнь).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Garrick, vous êtes condamné à être pendu",
+      "pronunciation": "Гари́к, вуз эт ко̃данэ а этр па̃дю́",
+      "translation": "— Гаррик, вы приговариваетесь к тому, чтобы быть повешенным",
+      "explanation": "Первая половина традиционной английской формулы смертного приговора, давшей название главе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "par le cou jusqu’à ce que mort s’ensuive.",
+      "pronunciation": "пар лё ку́ жюска сё кё мор са̃сюи́в.",
+      "translation": "за шею, пока не последует смерть.",
+      "explanation": "Jusqu’à ce que + subjonctif (s’ensuive от s’ensuivre — последовать). Классическая формула: «to be hanged by the neck until you are dead».",
+      "sceneBreakBefore": false
+    }
+  ]
+}

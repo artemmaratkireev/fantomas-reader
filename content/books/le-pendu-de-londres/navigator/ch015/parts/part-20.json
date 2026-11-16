@@ -1,0 +1,185 @@
+{
+  "partNumber": 20,
+  "connectionNotes": [
+    "Звонок возвещает о возвращении присяжных всего через двадцать минут.",
+    "Новая сцена (после разделителя ***): во время ожидания детектив Шепард пробирается в камеру к Тому Бобу, чтобы переговорить с ним с глазу на глаз."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "que les hasards de l’audience mettent en présence,",
+      "pronunciation": "кё лэ азар дё лодья́̃с мэт а̃ прэза́̃с,",
+      "translation": "которых случайности заседания сводят лицом к лицу,",
+      "explanation": "Mettre en présence — сводить лицом к лицу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "ne luttent pas l’un contre l’autre, ils recherchent simplement ensemble,",
+      "pronunciation": "нё лют па́ лœ̃ ко̃тр ло́тр, иль рёшэрш сэ̃плёма̃ а̃са́̃бль,",
+      "translation": "не борются друг против друга, они просто ищут вместе,",
+      "explanation": "Lutter l’un contre l’autre — бороться друг с другом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "bien qu’avec des objectifs différents, à faire la lumière, à découvrir la vérité…",
+      "pronunciation": "бье̃ кавэк дэз обжэктив дифэра́̃, а фэр ля люмье́р, а дэкуврир ля вэритэ́…",
+      "translation": "хотя и с разными целями, как пролить свет, как открыть истину…",
+      "explanation": "Faire la lumière — пролить свет, выяснить обстоятельства.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Vous n’en saurez pas davantage sur cette grave question…",
+      "pronunciation": "ву на̃ сорэ па дава̃та́ж сюр сэт грав кэстьо́̃…",
+      "translation": "— Большего об этом серьёзном вопросе вы не узнаете…",
+      "explanation": "Ne pas en savoir davantage — не знать об этом больше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Une sonnerie venait de retentir, elle annonçait le retour du jury.",
+      "pronunciation": "юн сонри вёнэ дё рёта̃ти́р, эль ано̃сэ лё рётур дю жюри́.",
+      "translation": "Только что прозвенел звонок, он возвещал возвращение присяжных.",
+      "explanation": "Retentir — раздаться, прозвучать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Celui-ci avait délibéré pendant vingt minutes à peine,",
+      "pronunciation": "сёлюи-си авэ дэлибэрэ па̃да̃ вэ̃ миню́т а пэ́н,",
+      "translation": "Те совещались едва двадцать минут;",
+      "explanation": "Délibérer — совещаться (о жюри присяжных).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il revenait avec un verdict qui, aux termes de la loi, devait être unanime.",
+      "pronunciation": "иль рёвнэ авэк œ̃ вэрди́кт ки́, о тэрм дё ля луа́, дёвэ этр юнани́м.",
+      "translation": "они возвращались с вердиктом, который по условиям закона должен был быть единогласным.",
+      "explanation": "Aux termes de la loi — согласно букве/условиям закона. Unanime — единогласный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Pendant ces vingt minutes d’attente, le détective Shepard qui connaissait",
+      "pronunciation": "па̃да̃ сэ вэ̃ минют дата́̃т, лё дэтэктив Шэпа́рд ки конэсэ́",
+      "translation": "В течение этих двадцати минут ожидания детектив Шепард, который знал",
+      "explanation": "Начало новой сцены (после разделителя ***): ретроспекция в камеру при суде во время совещания присяжных.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 9,
+      "original": "comme sa poche les couloirs de Old Bailey,",
+      "pronunciation": "ком са по́ш лэ кулуар дё Ольд Бэли́,",
+      "translation": "как свои пять пальцев коридоры Олд-Бейли,",
+      "explanation": "Connaître comme sa poche — знать как свои пять пальцев (букв. «как свой карман»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "avait réussi – encore que cela ne fût pas très « correct » –",
+      "pronunciation": "авэ рэюси́ – а̃кор кё сёля нё фю па трэ корэ́кт –",
+      "translation": "сумел — хотя это было не слишком «корректно» —",
+      "explanation": "Encore que + subjonctif — хотя, несмотря на то что (книжный союз).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "à rejoindre Garrick dans la cellule qu’il occupait,",
+      "pronunciation": "а рёжуэ̃др Гари́к да̃ ля сэлюль киль окюпэ́,",
+      "translation": "пройти к Гаррику в камеру, которую тот занимал,",
+      "explanation": "Cellule — камера, одиночное помещение для арестанта.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "tout à côté de la salle d’audience.",
+      "pronunciation": "ту а котэ дё ля саль додья́̃с.",
+      "translation": "совсем рядом с залом заседаний.",
+      "explanation": "Tout à côté de — вплотную, совсем рядом с.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Shepard, connu par le policeman chargé de la garde du prisonnier,",
+      "pronunciation": "Шэпа́рд, коню пар лё полисмэ́н шаржэ дё ля гард дю призонье́,",
+      "translation": "Шепард, которого знал полицейский, приставленный к охране узника,",
+      "explanation": "Garde — охрана, стража.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "avait pu pénétrer dans la cellule, s’entretenir, un instant,",
+      "pronunciation": "авэ пю пэнэтрэ да̃ ля сэлю́ль, са̃трётни́р, œ̃н э̃ста́̃,",
+      "translation": "смог проникнуть в камеру и переговорить на мгновение",
+      "explanation": "S’entretenir avec — беседовать, переговорить с.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "seul à seul avec l’accusé. Les deux hommes s’étreignaient les mains :",
+      "pronunciation": "сёл а сё́ль авэк лакюзэ́. Лэ дёз ом сэтрэнье лэ мэ́̃ :",
+      "translation": "наедине с обвиняемым. Оба мужчины пожали друг другу руки:",
+      "explanation": "Seul à seul — с глазу на глаз, наедине. S’étreindre les mains — крепко сжать друг другу руки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Eh bien, Shepard ?",
+      "pronunciation": "э бье́̃, Шэпа́рд ?",
+      "translation": "— Ну что, Шепард?",
+      "explanation": "Eh bien — ну что, итак.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Eh bien Tom Bob ?",
+      "pronunciation": "э бье̃ Том Бо́б ?",
+      "translation": "— Ну что, Том Боб?",
+      "explanation": "В камере Шепард называет его настоящим именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Eh bien, Shepard, que pensez-vous de cette audience ?",
+      "pronunciation": "э бье́̃, Шэпа́рд, кё па̃сэ-ву́ дё сэт одья́̃с ?",
+      "translation": "— Ну как, Шепард, что вы думаете об этом заседании?",
+      "explanation": "Penser de — думать о чём-либо (оценивать).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Shepard fit la grimace :",
+      "pronunciation": "Шэпард фи ля грима́с :",
+      "translation": "Шепард скривился:",
+      "explanation": "Faire la grimace — поморщиться, состроить гримасу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Je suis, déclara-t-il, fort ennuyé de l’absence de French.",
+      "pronunciation": "жё сюи́, дэклара-ти́ль, фор а̃нюйе дё лапса̃с дё Фрэ́нч.",
+      "translation": "— Меня, — заявил он, — весьма тревожит отсутствие Френча.",
+      "explanation": "Être ennuyé de — быть обеспокоенным, раздосадованным чем-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Certes ces jurés seront des imbéciles s’ils ne croient pas",
+      "pronunciation": "сэ́рт сэ жюрэ сёро̃ дэз э̃бэси́ль силь нё круа па́",
+      "translation": "Конечно, эти присяжные будут глупцами, если не поверят",
+      "explanation": "Certes — конечно, несомненно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à l’authenticité de sa dépêche… elle provient assurément de French, cette dépêche…",
+      "pronunciation": "а лота̃тиситэ дё са дэпэ́ш… эль провье̃т асюрема̃ дё Фрэ́нч, сэт дэпэ́ш…",
+      "translation": "в подлинность его депеши… она несомненно исходит от Френча, эта депеша…",
+      "explanation": "Authenticité — подлинность. Provenir de — исходить от.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

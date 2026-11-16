@@ -1,0 +1,185 @@
+{
+  "partNumber": 13,
+  "connectionNotes": [
+    "Мэтр Кидни завершает сдержанную, без театральных жестов, обвинительную речь и переходит к допросу свидетелей.",
+    "Первым вызывают детектива Шепарда, который рассказывает о ходе следствия и упоминает о пропавшем во Франции коллеге Френче."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tout cela est bien étrange et d’ailleurs, je ferai remarquer au jury",
+      "pronunciation": "ту сёля э бье̃н этра́̃ж э дайё́р, жё фэрэ рёмаркэ о жюри́",
+      "translation": "Всё это весьма странно, и к тому же я обращу внимание присяжных,",
+      "explanation": "Faire remarquer à — обратить чьё-либо внимание на.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que Garrick a été dans l’impossibilité absolue d’indiquer",
+      "pronunciation": "кё Гари́к а этэ да̃ лэ̃посибилитэ апсолю дэ̃дикэ́",
+      "translation": "что Гаррик оказался в полной невозможности указать",
+      "explanation": "Être dans l’impossibilité de — не иметь никакой возможности.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à la justice l’endroit où Mme Garrick aurait pu se rendre.",
+      "pronunciation": "а ля жюсти́с ла̃друа у мадам Гари́к орэ пю сё ра́̃др.",
+      "translation": "правосудию место, куда могла бы отправиться г-жа Гаррик.",
+      "explanation": "Conditionnel passé: aurait pu se rendre — могла бы отправиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Ce réquisitoire était présenté sans exagération, sans emphase.",
+      "pronunciation": "сё рэкизитуар этэ прэза̃тэ́ са̃з эгзажэрасьо́̃, са̃з а̃фа́з.",
+      "translation": "Эта обвинительная речь была произнесена без преувеличения, без пафоса.",
+      "explanation": "Réquisitoire — обвинительная речь. Emphase — напыщенность, пафос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Il semblait que l’avocat de l’accusation discutait là de petites questions sans importance.",
+      "pronunciation": "иль са̃бле́ кё лавока дё лакюзасьо̃ дискютэ ля́ дё пётит кэстьо̃ са̃з э̃порта́̃с.",
+      "translation": "Казалось, будто адвокат обвинения обсуждает здесь мелкие вопросы без особого значения.",
+      "explanation": "Il semblait que — казалось, что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Sans gestes, il ne recherchait pas de formules élégantes.",
+      "pronunciation": "са̃ жэ́ст, иль нё рёшэршэ па дё формюль элега́̃т.",
+      "translation": "Без жестов, он не подыскивал изящных выражений.",
+      "explanation": "Rechercher — искать, старательно подбирать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Non seulement ce n’était pas un orateur,",
+      "pronunciation": "но̃ сёльма̃ сё нэтэ паз œ̃н оратё́р,",
+      "translation": "Он не только не был оратором,",
+      "explanation": "Non seulement ... mais — не только ... но и.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "mais on l’aurait vexé même en lui attribuant cette qualité,",
+      "pronunciation": "мэз о̃ лорэ вэксэ мэ́м а̃ люи атрибюа̃ сэт калитэ́,",
+      "translation": "но его даже обидели бы, приписав ему это качество,",
+      "explanation": "Vexer — задеть, обидеть. Attribuer à — приписывать кому-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que se défendent d’avoir la plupart des hommes de loi britanniques.",
+      "pronunciation": "кё сё дэфа̃д давуа́р ля плюпар дэз ом дё луа британи́к.",
+      "translation": "от обладания которым открещивается большинство британских законников.",
+      "explanation": "Se défendre de — отрицать, открещиваться от. Homme de loi — юрист, законник.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Pressé d’en terminer, il déclara enfin :",
+      "pronunciation": "прэсэ да̃ тэрминэ́, иль дэклара а̃фэ́̃ :",
+      "translation": "Торопясь покончить с этим, он наконец заявил:",
+      "explanation": "En terminer — завершить, покончить с делом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Nous allons d’ailleurs entendre les témoins.",
+      "pronunciation": "нуз ало̃ дайё́р а̃та̃др лэ тэмуэ́̃.",
+      "translation": "— Впрочем, мы сейчас заслушаем свидетелей.",
+      "explanation": "Entendre les témoins — допросить/заслушать свидетелей.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Et l’huissier appela :",
+      "pronunciation": "э люисье апла́ :",
+      "translation": "И судебный пристав вызвал:",
+      "explanation": "Huissier — судебный пристав, распорядитель в зале суда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Shepard.",
+      "pronunciation": "Шэпа́рд.",
+      "translation": "— Шепард.",
+      "explanation": "Вызов первого свидетеля — детектива Скотленд-Ярда Шепарда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Quelques instants après, le sympathique détective gravissait les gradins qui conduisaient à l’estrade.",
+      "pronunciation": "кэлькз э̃ста̃з апрэ́, лё сэ̃патик дэтэкти́в грависэ лэ градэ̃ ки ко̃дюизэ а лестра́д.",
+      "translation": "Несколько мгновений спустя симпатичный сыщик поднимался по ступеням, ведшим на возвышение.",
+      "explanation": "Gravir — взбираться, подниматься (imparfait от gravir: gravissait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Et dès lors, une conversation simple, presque cordiale s’engagea entre lui et les deux avocats :",
+      "pronunciation": "э дэ ло́р, юн ко̃вэрсасьо̃ сэ́̃пль, прэск кордья́ль са̃гажа а̃тр люи э лэ дёз авока́ :",
+      "translation": "И с этого момента между ним и обоими адвокатами завязалась простая, почти сердечная беседа:",
+      "explanation": "Dès lors — с этого мгновения. S’engager — завязаться (о разговоре).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "maître Kidney d’une part et maître Islingford, le défenseur, de l’autre.",
+      "pronunciation": "мэтр Кидни́ дюн па́р э мэтр Исли̃гфо́рд, лё дэфа̃сё́р, дё ло́тр.",
+      "translation": "с мэтром Кидни с одной стороны и мэтром Ислингфордом, защитником, с другой.",
+      "explanation": "Défenseur — защитник, адвокат защиты.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Le détective, de façon brutale et précise, raconta exactement ce qui s’était passé,",
+      "pronunciation": "лё дэтэкти́в, дё фасо̃ брюталь э прэси́з, рако̃та эгзактёма̃ сё ки сэтэ пасэ́,",
+      "translation": "Сыщик в резкой и точной манере рассказал в точности то, что произошло,",
+      "explanation": "De façon brutale — прямолинейно, без прикрас, резко.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "depuis le jour où il s’était occupé de l’affaire jusqu’au moment",
+      "pronunciation": "дёпюи лё жу́р у иль сэтэ окюпэ дё лафэ́р жюско мома́̃",
+      "translation": "начиная со дня, когда он занялся делом, и вплоть до минуты,",
+      "explanation": "S’occuper de — заниматься чем-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "où il avait ramené Garrick à Old Bailey.",
+      "pronunciation": "у иль авэ рамнэ Гари́к а Ольд Бэли́.",
+      "translation": "когда он доставил Гаррика в Олд-Бейли.",
+      "explanation": "Ramener — привести обратно, доставить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Toutefois, sur une question du défenseur, Shepard ajouta :",
+      "pronunciation": "тутфуа́, сюр юн кэстьо̃ дю дэфа̃сё́р, Шэпард ажута́ :",
+      "translation": "Однако на один из вопросов защитника Шепард добавил:",
+      "explanation": "Toutefois — однако, тем не менее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Un de nos collègues, le détective French est parti depuis plusieurs jours pour la France,",
+      "pronunciation": "œ̃ дё но коле́г, лё дэтэктив Фрэ́нч э парти дёпюи плюзьёр жу́р пур ля Фра́̃с,",
+      "translation": "— Один из наших коллег, детектив Френч, уже несколько дней как уехал во Францию,",
+      "explanation": "Partir pour — уехать куда-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "où se trouve, croit-on, Mme Garrick.",
+      "pronunciation": "у сё тру́в, круа-то́̃, мадам Гари́к.",
+      "translation": "где, как полагают, находится г-жа Гаррик.",
+      "explanation": "Croit-on — вводная инверсия «как полагают».",
+      "sceneBreakBefore": false
+    }
+  ]
+}

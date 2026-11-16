@@ -1,0 +1,185 @@
+{
+  "partNumber": 5,
+  "connectionNotes": [
+    "Завершается описание судейского стола: в вазе без воды стоит букетик искусственных цветов — традиционный атрибут английских судей.",
+    "Мира расспрашивает соседа о человеке в синей мантии (Генеральном атторнее), а затем переводит взгляд на скамью адвокатов."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "un petit bouquet de fleurs artificielles enveloppé de papier blanc.",
+      "pronunciation": "œ̃ пёти букэ дё флёрз артифисье́ль а̃вёлопэ дё папье бла́̃.",
+      "translation": "маленький букет искусственных цветов, завёрнутый в белую бумагу.",
+      "explanation": "Продолжение предыдущего кадра (Devant lord Pilgrim se trouvait...). В английских судах судьям по традиции ставили букетик — пережиток обычая защищаться от дурного запаха и инфекций.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Quel est donc ce monsieur tout en bleu ?",
+      "pronunciation": "кэль э до́̃к сё мёсьё ту а̃ блё́ ?",
+      "translation": "— Кто же этот господин весь в синем?",
+      "explanation": "Tout en bleu — весь в синем. Donc здесь усилительная частица «же».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "demanda Mirat, se penchant à l’oreille de son voisin et désignant du doigt un personnage",
+      "pronunciation": "дёма̃да Мира́, сё па̃ша̃ а лорэй дё со̃ вуазэ́̃ э дэзинья̃ дю дуа œ̃ пэрсона́ж",
+      "translation": "спросил Мира, наклоняясь к уху своего соседа и указывая пальцем на персону,",
+      "explanation": "Se pencher à l’oreille de qqn — наклониться к чьему-либо уху. Désigner du doigt — указывать пальцем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qui avait pris place à la gauche du juge :",
+      "pronunciation": "ки авэ при пла́с а ля гош дю жю́ж :",
+      "translation": "которая заняла место слева от судьи:",
+      "explanation": "Prendre place — занять место, сесть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le voisin du journaliste français lui répondit aussitôt,",
+      "pronunciation": "лё вуазэ̃ дю журналист фра̃сэ́ люи рэпо̃ди осито́,",
+      "translation": "Сосед французского журналиста тотчас ответил ему,",
+      "explanation": "Aussitôt — немедленно, тотчас же.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "serviable comme le sont chez eux tous les Anglais :",
+      "pronunciation": "сэрвья́бль ком лё со̃ шэз ё́ ту лэз а̃глэ́ :",
+      "translation": "услужливый, каковы у себя на родине все англичане:",
+      "explanation": "Serviable — услужливый, любезный. Le здесь заменяет прилагательное serviables.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— C’est l’Attorney général…",
+      "pronunciation": "сэ латорнэ́ жэнэра́ль…",
+      "translation": "— Это Генеральный атторней…",
+      "explanation": "Attorney général (Attorney General) — генеральный атторней (высший юридический советник короны и глава обвинения).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Quelques instants, Mirat considérait avec curiosité ce fonctionnaire vêtu d’une longue robe bleue,",
+      "pronunciation": "кэлькз э̃ста́̃, Мира ко̃сидэрэ авэк кюрьозитэ́ сё фо̃ксьонэ́р вэтю дюн ло̃г роб блё́,",
+      "translation": "Несколько мгновений Мира с любопытством разглядывал этого чиновника, одетого в длинную синюю мантию,",
+      "explanation": "Vêtu de — одетый во что-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "de fourrures sombres. Devant lui se trouvait également le petit bouquet de fleurs artificielles",
+      "pronunciation": "дё фурюр со́̃бр. Дёва̃ люи́ сё трувэ эгальма̃ лё пёти букэ дё флёрз артифисье́ль",
+      "translation": "с тёмными мехами. Перед ним также стоял маленький букет искусственных цветов,",
+      "explanation": "Fourrures sombres — тёмная меховая отделка мантии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui assurément constitue l’une des prérogatives de la haute magistrature anglaise.",
+      "pronunciation": "ки асюрема́̃ ко̃ститю люн дэ прэрогати́в дё ля от мажистратюр а̃глэ́з.",
+      "translation": "который, несомненно, составляет одну из прерогатив высшей английской магистратуры.",
+      "explanation": "Prérogative — исключительное право, привилегия. Ироническое замечание рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Le journaliste savait, pour avoir étudié son affaire quelques jours auparavant,",
+      "pronunciation": "лё журналист савэ́, пур авуар этюдье со̃н афэ́р кэльк журз опарава́̃,",
+      "translation": "Журналист знал, так как изучил своё дело несколькими днями ранее,",
+      "explanation": "Pour + infinitif passé — причинный оборот «поскольку, так как изучил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "que l’Attorney général n’est autre qu’une sorte de Directeur",
+      "pronunciation": "кё латорнэ жэнэра́ль нэ отр кюн сорт дё дирэктё́р",
+      "translation": "что Генеральный атторней — не кто иной, как своего рода руководитель",
+      "explanation": "Une sorte de — своего рода, нечто вроде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "des poursuites qui doit légalement assister au procès, mais n’y prend jamais part",
+      "pronunciation": "дэ пурсюи́т ки дуа легальма̃ асистэ о просэ́, мэ ни пра̃ жамэ па́р",
+      "translation": "преследования, который по закону должен присутствовать на процессе, но никогда не принимает в нём участия",
+      "explanation": "Prendre part à — принимать участие в. Y заменяет au procès.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et n’a aucunement la permission d’élever la voix : personnage de pure figuration,",
+      "pronunciation": "э на окюнма̃ ля пэрмисьо̃ дэльвэ ля вуа́ : пэрсонаж дё пюр фигюрасьо́̃,",
+      "translation": "и никоим образом не имеет права подавать голос: фигура чисто декоративная,",
+      "explanation": "De pure figuration — чисто номинальная, статистская (от figurant — статист).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "l’Attorney général du procès Garrick promettait de bien remplir son rôle.",
+      "pronunciation": "латорнэ жэнэра́ль дю просэ Гари́к промэтэ дё бье̃ ра̃плир со̃ ро́ль.",
+      "translation": "Генеральный атторней на процессе Гаррика обещал хорошо исполнить свою роль.",
+      "explanation": "Remplir son rôle — исполнить свою роль.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Grand, maigre et sec, mais tout courbé dans son fauteuil,",
+      "pronunciation": "гра́̃, мэ́гр э сэ́к, мэ ту курбэ да̃ со̃ фотё́й,",
+      "translation": "Высокий, худой и сухощавый, но весь сгорбившийся в своём кресле,",
+      "explanation": "Tout courbé — весь согнутый, сгорбленный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il paraissait déjà prêt à s’assoupir.",
+      "pronunciation": "иль парэсэ дэжа прэ а сасупи́р.",
+      "translation": "он, казалось, уже готов был задремать.",
+      "explanation": "S’assoupir — задремать, погрузиться в дремоту.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Cependant, l’attention de Mirat était attirée à gauche de la Cour",
+      "pronunciation": "сёпа̃да́̃, лата̃сьо̃ дё Мира́ этэ атирэ а гош дё ля ку́р",
+      "translation": "Между тем внимание Мира было привлечено в левую часть зала суда",
+      "explanation": "Attirer l’attention — привлекать внимание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "vers les gradins réservés aux membres du Barreau.",
+      "pronunciation": "вэр лэ градэ́̃ рэзэрвэ о ма̃бр дю баро́.",
+      "translation": "к скамьям, отведённым для членов адвокатуры.",
+      "explanation": "Gradins — ярусы, амфитеатром расположенные скамьи. Barreau — коллегия адвокатов, адвокатура.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Une douzaine d’avocats en robes noires et perruques blanches y avaient pris place.",
+      "pronunciation": "юн дузэн давока́ а̃ роб нуа́р э пэрюк бла́̃ш и авэ при пла́с.",
+      "translation": "Дюжина адвокатов в чёрных мантиях и белых париках заняла там места.",
+      "explanation": "Y заменяет sur les gradins.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Bien que n’ayant rien à faire à cette audience,",
+      "pronunciation": "бье̃ кё нэя̃ рье̃н а фэ́р а сэт одья́̃с,",
+      "translation": "Хотя им нечего было делать на этом заседании,",
+      "explanation": "Bien que + participe présent — уступительный оборот «хотя, несмотря на то что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ils désiraient évidemment assister à ce procès",
+      "pronunciation": "иль дэзирэ эвидама̃ асистэ а сё просэ́",
+      "translation": "они, очевидно, желали присутствовать на этом процессе,",
+      "explanation": "Продолжение фразы (придаточное с qui...) следует в начале следующей части.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

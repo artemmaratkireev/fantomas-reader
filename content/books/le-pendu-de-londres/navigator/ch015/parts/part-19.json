@@ -1,0 +1,185 @@
+{
+  "partNumber": 19,
+  "connectionNotes": [
+    "Во время перерыва Мира делится с коллегой из «Таймс» разочарованием от прозаичности английского суда.",
+    "Английский журналист спокойно возражает: французский суд — это театр с пристрастными противниками, тогда как английский ищет истину."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et d’arpenter la salle des Pas Perdus.",
+      "pronunciation": "э дарпа̃тэ ля саль дэ па пэрдю́.",
+      "translation": "и померить шагами зал потерянных шагов.",
+      "explanation": "Arpenter — расхаживать взад и вперёд, мерить шагами.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Mirat avait, au cours de l’après-midi, lié connaissance avec son voisin,",
+      "pronunciation": "Мира авэ́, о кур дё лапрэ-миди́, лье конэса̃с авэк со̃ вуазэ́̃,",
+      "translation": "Мира в течение второй половины дня познакомился со своим соседом,",
+      "explanation": "Lier connaissance avec — завязать знакомство с.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "un confrère du Times, grave personnage qui parlait lentement,",
+      "pronunciation": "œ̃ ко̃фрэр дю Та́ймс, грав пэрсона́ж ки парле ла̃тма́̃,",
+      "translation": "коллегой из «Таймс», степенным человеком, который говорил медленно,",
+      "explanation": "Grave — серьёзный, степенный, важный. Times — британская газета «The Times».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "mais s’exprimait en français avec une correction parfaite.",
+      "pronunciation": "мэ сэкспримэ а̃ фра̃сэ́ авэк юн корэксьо̃ парфэ́т.",
+      "translation": "но изъяснялся по-французски с безупречной правильностью.",
+      "explanation": "Correction — правильность, безупречность (речи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— C’est épatant, s’écria Mirat, comme cette audience m’inspire peu… dieu, que c’est simple ici…",
+      "pronunciation": "сэт эпата́̃, сэкриа Мира́, ком сэт одья̃с мэ̃спир пё́… дьё́, кё сэ сэ̃пль иси́…",
+      "translation": "— Поразительно, — воскликнул Мира, — как мало вдохновляет меня это заседание… боже, до чего же здесь просто…",
+      "explanation": "Épatant — удивительный, поразительный (разговорное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "plat, banal… rien dans cette Criminal Court ne parle à l’imagination, n’impressionne l’esprit…",
+      "pronunciation": "пля́, бана́ль… рье̃ да̃ сэт Криминаль Ку́рт нё парль а лимажинасьо́̃, нэ̃прэсьон леспри́…",
+      "translation": "плоско, банально… ничто в этом Уголовном суде не говорит воображению, не поражает ум…",
+      "explanation": "Parler à l’imagination — будить воображение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Que diable, chez nous…",
+      "pronunciation": "кё дья́бль, шэ ну́…",
+      "translation": "Чёрт возьми, у нас…",
+      "explanation": "Chez nous — у нас на родине (во Франции).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Le journaliste fit à son confrère l’enthousiaste description de la Cour d’Assises Française,",
+      "pronunciation": "лё журналист фи́ а со̃ ко̃фрэ́р ля̃тузьяст дэскрипсьо̃ дё ля кур дасиз фра̃сэ́з,",
+      "translation": "Журналист дал своему коллеге восторженное описание французского суда присяжных",
+      "explanation": "Enthousiaste — восторженный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et de la solennité avec laquelle les procès criminels s’y jugeaient.",
+      "pronunciation": "э дё ля солянитэ́ авэк лякэ́ль лэ просэ криминэль си жюжэ́.",
+      "translation": "и торжественности, с которой там вершились уголовные процессы.",
+      "explanation": "S’y jugeaient — там судились/разбирались.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Sourire silencieux du confrère. Lorsque Mirat eut fini :",
+      "pronunciation": "сурир силя̃сьё дю ко̃фрэ́р. Лорскё Мира ю фини́ :",
+      "translation": "Безмолвная улыбка коллеги. Когда Мира закончил:",
+      "explanation": "Eut fini — passé antérieur после lorsque.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Je connais, dit-il, votre Cour d’Assises, elle impressionne en effet, elle impressionne même trop…",
+      "pronunciation": "жё конэ́, ди-ти́ль, вотр кур даси́з, эль э̃прэсьон а̃н эфэ́, эль э̃прэсьон мэм тро́…",
+      "translation": "— Я знаю, — сказал он, — ваш суд присяжных, он действительно впечатляет, впечатляет даже чересчур…",
+      "explanation": "Même trop — даже слишком.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Excusez-moi d’exprimer ma pensée si brutalement, mais j’estime que la justice criminelle chez vous,",
+      "pronunciation": "экскюзэ-муа́ дэкспримэ ма па̃сэ си брютальма́̃, мэ жэстим кё ля жюстис криминэль шэ ву́,",
+      "translation": "Извините, что высказываю свою мысль столь прямолинейно, но я считаю, что уголовное правосудие у вас —",
+      "explanation": "J’estime que — я полагаю, я считаю, что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "ce n’est pas de la justice, c’est du théâtre…",
+      "pronunciation": "сё нэ па дё ля жюсти́с, сэ дю тэа́тр…",
+      "translation": "это не правосудие, это театр…",
+      "explanation": "Противопоставление двух правовых культур.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "En outre, dans la bataille qui s’engage devant le jury,",
+      "pronunciation": "а̃н у́тр, да̃ ля батай ки са̃гаж дёва̃ лё жюри́,",
+      "translation": "Кроме того, в битве, которая завязывается перед присяжными,",
+      "explanation": "En outre — кроме того, сверх того.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "vous avez des adversaires partiaux l’un et l’autre.",
+      "pronunciation": "вуз авэ дэз адвэрсэр парсьо́ лœ̃ э ло́тр.",
+      "translation": "у вас оба противника пристрастны.",
+      "explanation": "Partial (мн. ч. partiaux) — пристрастный, предвзятый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Le procureur, dont le métier est sans cesse de requérir",
+      "pronunciation": "лё прокюрё́р, до̃ ль мэтье э са̃ сэс дё рёкэри́р",
+      "translation": "Прокурор, ремесло которого — непрестанно требовать обвинения",
+      "explanation": "Requérir — требовать обвинительного приговора.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et pour qui la condamnation constitue un succès.",
+      "pronunciation": "э пур ки ля ко̃данасьо̃ ко̃ститю œ̃ сюксэ́.",
+      "translation": "и для которого осуждение составляет успех.",
+      "explanation": "Condamnation — осуждение, обвинительный приговор (n в -mn- не читается).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "L’avocat, d’autre part, dont le métier est toujours de défendre,",
+      "pronunciation": "лавока́, дотр па́р, до̃ ль мэтье э тужур дё дэфа́̃др,",
+      "translation": "Адвокат, с другой стороны, ремесло которого — всегда защищать",
+      "explanation": "D’autre part — с другой стороны.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et pour qui la condamnation constitue une défaite.",
+      "pronunciation": "э пур ки ля ко̃данасьо̃ ко̃ститю юн дэфэ́т.",
+      "translation": "и для которого осуждение составляет поражение.",
+      "explanation": "Défaite — поражение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Chez nous, il ne se mêle dans les débats, aucune question d’amour-propre,",
+      "pronunciation": "шэ ну́, иль нё сё мэль да̃ лэ дэба́, окюн кэстьо̃ дамур-про́пр,",
+      "translation": "У нас в прения не примешивается никакой вопрос самолюбия,",
+      "explanation": "Amour-propre — самолюбие, тщеславие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "aucune question professionnelle : l’accusateur d’aujourd’hui sera défenseur demain.",
+      "pronunciation": "окюн кэстьо̃ профасьонэ́ль : лакюзатёр дожурдюи́ сёра дэфа̃сёр дёмэ́̃.",
+      "translation": "никакой профессиональный интерес: сегодняшний обвинитель завтра будет защитником.",
+      "explanation": "Поясняется система английских барристеров, выступающих то от обвинения, то от защиты.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Les deux adversaires, si l’on peut employer ce mot,",
+      "pronunciation": "лэ дёз адвэрсэ́р, си ло̃ пё а̃плуайе сё мо́,",
+      "translation": "Два противника, если можно употребить это слово,",
+      "explanation": "Продолжение фразы следует в начале следующей части.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

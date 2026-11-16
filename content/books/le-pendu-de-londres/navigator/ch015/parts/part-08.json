@@ -1,0 +1,185 @@
+{
+  "partNumber": 8,
+  "connectionNotes": [
+    "Завершается опрос личности: судья и подсудимый тихо договариваются не упоминать в суде «другую профессию» Гаррика (его службу в полиции под именем Тома Боба).",
+    "Мира поражён этим молчаливым согласием суда и отсутствием Франсуазы Лемерсье среди свидетелей."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "bien que vous soyez sujet australien…",
+      "pronunciation": "бье̃ кё ву суайе сюжэ остралье́̃…",
+      "translation": "хотя вы являетесь австралийским подданным…",
+      "explanation": "Bien que + subjonctif (soyez). Sujet — подданный (британской короны).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Vous êtes établi à Londres depuis deux ans, n’est-ce pas ?",
+      "pronunciation": "вуз этз этабли а Ло́̃др дёпюи дёз а́̃, нэс па́ ?",
+      "translation": "Вы обосновались в Лондоне два года назад, не так ли?",
+      "explanation": "Être établi depuis — обосноваться, жить/работать в течение какого-то времени (с présent действие длится до сих пор).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Oui, monsieur.",
+      "pronunciation": "уи́, мёсьё́.",
+      "translation": "— Да, сударь.",
+      "explanation": "Короткий утвердительный ответ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Lord Pilgrim, au cours de cet interrogatoire,",
+      "pronunciation": "лорд Пильгри́м, о кур дё сэт э̃тэрогатуа́р,",
+      "translation": "Лорд Пилгрим в ходе этого допроса",
+      "explanation": "Au cours de — в течение, в ходе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "avait pris quelques notes, car conformément à la loi anglaise,",
+      "pronunciation": "авэ при кэльк но́т, кар ко̃формэма̃ а ля луа а̃глэ́з,",
+      "translation": "сделал несколько заметок, так как, согласно английскому закону,",
+      "explanation": "Prendre des notes — делать заметки, вести записи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "le juge unique doit être son propre greffier. Il avait repris :",
+      "pronunciation": "лё жюж юни́к дуа этр со̃ пропр грэфье́. Иль авэ рёпри́ :",
+      "translation": "единоличный судья должен быть сам себе секретарём. Он продолжил:",
+      "explanation": "Greffier — секретарь суда. Reprendre — продолжить речь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Vos papiers sont d’ailleurs parfaitement en règle.",
+      "pronunciation": "во папье со̃ дайё́р парфэтма̃ а̃ рэ́гль.",
+      "translation": "— Ваши бумаги, впрочем, в полном порядке.",
+      "explanation": "Être en règle — быть в порядке (о документах).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Il ajouta sur un ton volontairement peu intelligible :",
+      "pronunciation": "иль ажута сюр œ̃ то̃ воло̃тэрма̃ пё э̃тэлижи́бль :",
+      "translation": "Он добавил намеренно невнятным тоном:",
+      "explanation": "Volontairement — намеренно, нарочито. Peu intelligible — малопонятный, неразборчивый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Vous exercez aussi en Angleterre une autre profession, mais il est inutile,",
+      "pronunciation": "вуз эгзэрсэ оси а̃н А̃глетэ́р юн отр профасьо́̃, мэз иль эт инюти́ль,",
+      "translation": "— Вы также занимаетесь в Англии другой профессией, но бесполезно,",
+      "explanation": "Exercer une profession — заниматься профессией. Имеется в виду работа Гаррика в полиции (Том Боб).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "n’est-ce pas, d’en parler ici ?…",
+      "pronunciation": "нэс па́, да̃ парле иси́ ?…",
+      "translation": "не правда ли, говорить об этом здесь?…",
+      "explanation": "En = de cette autre profession.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— C’est inutile en effet…",
+      "pronunciation": "сэт инюти́ль а̃н эфэ́…",
+      "translation": "— Действительно бесполезно…",
+      "explanation": "Подсудимый соглашается не раскрывать свою вторую личность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mirat à ces mots avait prêté l’oreille :",
+      "pronunciation": "Мира а сэ мо́ авэ прэтэ лорэ́й :",
+      "translation": "Мира при этих словах навострил уши:",
+      "explanation": "Prêter l’oreille — прислушаться, насторожиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Que peuvent-ils bien vouloir dire ?",
+      "pronunciation": "кё пёвтиль бье̃ вулуар ди́р ?",
+      "translation": "— Что же они хотят этим сказать?",
+      "explanation": "Vouloir dire — означать, иметь в виду. Bien здесь усиливает вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Et il s’attendait à des protestations de la part de l’assistance,",
+      "pronunciation": "э иль сата̃дэ а дэ протэстасьо́̃ дё ля пар дё ласиста́̃с,",
+      "translation": "И он ожидал протестов со стороны публики,",
+      "explanation": "S’attendre à — ожидать чего-либо. De la part de — со стороны кого-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "il escomptait l’intervention de l’avocat de la défense, ou tout au moins de l’accusation :",
+      "pronunciation": "иль эско̃тэ лэ̃тэрва̃сьо́̃ дё лавока дё ля дэфа́̃с, у ту о муэ̃ дё лакюзасьо́̃ :",
+      "translation": "он рассчитывал на вмешательство адвоката защиты или по крайней мере обвинения:",
+      "explanation": "Escompter — рассчитывать на что-либо. Tout au moins — по меньшей мере.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "À sa grande surprise, nul ne broncha :",
+      "pronunciation": "а са гра̃д сюрпри́з, нюль нё бро̃ша́ :",
+      "translation": "К его великому удивлению, никто не пошевелился:",
+      "explanation": "Ne pas broncher — не дрогнуть, не шелохнуться, промолчать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "la profession exercée par Garrick en dehors de celle de dentiste,",
+      "pronunciation": "ля профасьо̃ эгзэрсэ пар Гари́к а̃ дёор дё сэль дё да̃ти́ст,",
+      "translation": "профессия, которой Гаррик занимался помимо профессии дантиста,",
+      "explanation": "En dehors de — помимо, кроме. Celle заменяет la profession.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "n’intéressait évidemment pas le procès ; il n’y avait donc pas lieu de s’en préoccuper…",
+      "pronunciation": "нэ̃тэрэсэ эвидама̃ па́ лё просэ́ ; иль нявэ до̃к па льё дё са̃ прэокюпэ́…",
+      "translation": "очевидно, не касалась процесса; стало быть, не было повода об этом беспокоиться…",
+      "explanation": "Il n’y a pas lieu de — нет оснований/повода для чего-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "C’est dans le même esprit que l’on n’avait pas cité Françoise Lemercier comme témoin.",
+      "pronunciation": "сэ да̃ ль мэм эспри́ кё ло̃ навэ па ситэ́ Фра̃суаз Лёмэрсье ком тэмуэ́̃.",
+      "translation": "В том же духе не вызвали в качестве свидетеля и Франсуазу Лемерсье.",
+      "explanation": "Citer comme témoin — вызвать в суд в качестве свидетеля.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Elle avait été jugée « innocente » de l’infanticide qu’on lui avait reproché,",
+      "pronunciation": "эль авэ этэ жюжэ́ иноса́̃т дё лэ̃фа̃тиси́д ко̃ люи авэ рёпрошэ́,",
+      "translation": "Её признали «невиновной» в детоубийстве, которое ей вменяли,",
+      "explanation": "Infanticide — детоубийство. Reprocher qqch à qqn — упрекать в чём-то, вменять в вину.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "on ne l’avait pas accusée de complicité dans l’assassinat de Mme Garrick reproché au dentiste,",
+      "pronunciation": "о̃ нё лавэ па акюзэ́ дё ко̃плиситэ да̃ лясасина дё мадам Гари́к рёпрошэ о да̃ти́ст,",
+      "translation": "её не обвинили в соучастии в убийстве г-жи Гаррик, вменяемом дантисту,",
+      "explanation": "Complicité — соучастие. Mme = madame.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "on ne la faisait donc pas venir…",
+      "pronunciation": "о̃ нё ля фёзэ до̃к па вёни́р…",
+      "translation": "следовательно, её и не вызывали…",
+      "explanation": "Faire venir — вызывать, велеть явиться.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

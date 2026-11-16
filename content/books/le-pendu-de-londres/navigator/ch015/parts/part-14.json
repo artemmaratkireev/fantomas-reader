@@ -1,0 +1,185 @@
+{
+  "partNumber": 14,
+  "connectionNotes": [
+    "Защитник Ислингфорд зачитывает телеграмму от детектива Френча, обещавшего приехать к заседанию с важным открытием.",
+    "Однако Френча не оказывается в соседнем зале, и в публике пробегает холодок недоверия; Гаррик бледнеет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Nous n’avons pas eu de nouvelles de French pendant près d’une semaine,",
+      "pronunciation": "ну наво̃ паз ю дё нувэль дё Фрэ́нч па̃да̃ прэ дюн сёмэ́н,",
+      "translation": "Мы не получали известий от Френча почти неделю,",
+      "explanation": "Avoir des nouvelles de — получать вести от кого-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "mais il a adressé une dépêche hier à M. le juge-président,",
+      "pronunciation": "мэз иль а адрэсэ юн дэпэш йэ́р а мёсьё лё жюж-прэзида́̃,",
+      "translation": "но вчера он направил депешу г-ну председательствующему судье,",
+      "explanation": "Dépêche — телеграмма, срочное донесение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "dépêche dont il nous a envoyé le double à Scotland Yard…",
+      "pronunciation": "дэпэ́ш до̃т иль нуз а а̃вуайе лё дубль а Скотля̃д Я́рд…",
+      "translation": "копию которой он прислал нам в Скотленд-Ярд…",
+      "explanation": "Le double — дубликат, копия.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je vous demande la permission",
+      "pronunciation": "жё ву дёма̃д ля пэрмисьо́̃",
+      "translation": "— Прошу у вас разрешения",
+      "explanation": "Начало вежливого обращения защитника к обвинителю.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de donner connaissance de cette dépêche au Jury, demanda maître Islingford,",
+      "pronunciation": "дё донэ конэса̃с дё сэт дэпэш о Жюри́, дёма̃да мэтр Исли̃гфо́рд,",
+      "translation": "довести эту депешу до сведения присяжных, — попросил мэтр Ислингфорд,",
+      "explanation": "Donner connaissance de qqch à qqn — ознакомить кого-либо с чем-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "en se penchant vers son confrère.",
+      "pronunciation": "а̃ сё па̃ша̃ вэр со̃ ко̃фрэ́р.",
+      "translation": "наклоняясь к своему коллеге.",
+      "explanation": "Confrère — собрат по профессии, коллега (адвокат).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Celui-ci n’y voyait aucun inconvénient. Maître Islingford lut : « Viens de faire découverte importante,",
+      "pronunciation": "сёлюи-си ни вуайе окœ̃н э̃ко̃вэнья́̃. Мэтр Исли̃гфорд лю́ : вье̃ дё фэр дэкувэрт э̃порта́̃т,",
+      "translation": "Тот не видел в этом никакого препятствия. Мэтр Ислингфорд прочёл: «Только что сделал важное открытие,",
+      "explanation": "Телеграфный стиль с опущенным местоимением Je (Viens de faire = Je viens de faire).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "rentrerai à temps Londres pour assister à audience de la cour… » Signé : French.",
+      "pronunciation": "ра̃трёрэ а та̃ Ло́̃др пур асистэ а одья̃с дё ля ку́р… Синье́ : Фрэ́нч.",
+      "translation": "вернусь вовремя в Лондон, чтобы присутствовать на заседании суда…» Подписано: Френч.",
+      "explanation": "Опущены предлог à (перед Londres) и артикль l’ (перед audience) в стиле телеграммы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Avec une parfaite impartialité, l’avocat de l’accusation suggéra en regardant maître Islingford :",
+      "pronunciation": "авэк юн парфэт э̃парсьялитэ́, лавока дё лакюзасьо̃ сюгжэра́ а̃ рёгарда̃ мэтр Исли̃гфо́рд :",
+      "translation": "С безупречным беспристрастием адвокат обвинения предложил, глядя на мэтра Ислингфорда:",
+      "explanation": "Impartialité — беспристрастность. Suggérer — предложить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Voulez-vous que nous entendions immédiatement la déposition du détective French ?",
+      "pronunciation": "вулэ-ву́ кё нуз а̃та̃дьо̃з имэдьятма̃ ля дэпозисьо̃ дю дэтэктив Фрэ́нч ?",
+      "translation": "— Хотите ли вы, чтобы мы немедленно заслушали показания детектива Френча?",
+      "explanation": "Entendions — subjonctif présent (1-е лицо мн. ч.) после voulez-vous que. Déposition — свидетельское показание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Les deux avocats étaient d’accord.",
+      "pronunciation": "лэ дёз авока этэ дако́р.",
+      "translation": "Оба адвоката были согласны.",
+      "explanation": "Être d’accord — быть согласным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le Clerk of the Court s’en fut, de sa voix nasillarde,",
+      "pronunciation": "лё Клёрк ов зё Ку́рт са̃ фю́, дё са вуа назия́рд,",
+      "translation": "Секретарь суда отправился своим гнусавым голосом",
+      "explanation": "S’en fut — passé simple от s’en aller (отправился). Voix nasillarde — гнусавый, носовой голос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "appeler dans la salle voisine, ce témoin dont la déclaration aurait certainement une grande importance.",
+      "pronunciation": "апёле да̃ ля саль вуази́н, сё тэмуэ́̃ до̃ ля дэкларасьо̃ орэ сэртэнма̃ юн гра̃д э̃порта́̃с.",
+      "translation": "вызвать в соседнем зале этого свидетеля, заявление которого несомненно имело бы большое значение.",
+      "explanation": "Déclaration — заявление, показание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Le greffier, toutefois, revenait seul et s’adressant aux avocats :",
+      "pronunciation": "лё грэфье́, тутфуа́, рёвнэ сё́ль э садрэса̃ оз авока́ :",
+      "translation": "Секретарь, однако, вернулся один и, обращаясь к адвокатам:",
+      "explanation": "Revenait — imparfait, описывающий неожиданное возвращение в одиночестве.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— M. French, fit-il, n’est pas encore là…",
+      "pronunciation": "мёсьё Фрэ́нч, фи-ти́ль, нэ паз а̃кор ля́…",
+      "translation": "— Г-на Френча, — произнёс он, — ещё нет…",
+      "explanation": "Fit-il — сказал он (глагол faire часто заменяет dire в вводных словах).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Dans l’assistance jusqu’alors silencieuse, courut un frisson d’incrédulité.",
+      "pronunciation": "да̃ ласиста́̃с жюскалор силя̃сьё́з, курю œ̃ фрисо̃ дэ̃крэдюлитэ́.",
+      "translation": "По залу, до тех пор безмолвному, пробежал холодок недоверия.",
+      "explanation": "Frisson d’incrédulité — дрожь/холодок недоверия. Инверсия подлежащего un frisson.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Il semblait, autant que l’on pouvait en juger – car nul ne manifestait ouvertement ses opinions –",
+      "pronunciation": "иль са̃бле́, ота̃ кё ло̃ пувэ а̃ жюжэ́ – кар нюль нё манифэстэ увэртма̃ сэз опиньо́̃ –",
+      "translation": "Казалось, насколько можно было судить — ибо никто открыто не выражал своих мнений, —",
+      "explanation": "Autant que l’on pouvait en juger — насколько можно было об этом судить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que pour une fois le public n’était pas favorable",
+      "pronunciation": "кё пур юн фуа́ лё пюблик нэтэ па фавора́бль",
+      "translation": "что на этот раз публика не была благосклонна",
+      "explanation": "Pour une fois — на этот раз, в порядке исключения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à la police et que, contrairement à ce qui se passe d’ordinaire,",
+      "pronunciation": "а ля поли́с э кё́, ко̃трэрма̃ а сё ки сё пас дординэ́р,",
+      "translation": "к полиции и что, вопреки тому, что обычно происходит,",
+      "explanation": "D’ordinaire — обыкновенно, как правило.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il était fort disposé à croire à la culpabilité de l’accusé.",
+      "pronunciation": "иль этэ фор диспозэ а круа́р а ля кюльпабилитэ дё лакюзэ́.",
+      "translation": "она была весьма склонна верить в виновность обвиняемого.",
+      "explanation": "Culpabilité — виновность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Le docteur Garrick pâlit en apprenant l’absence de French.",
+      "pronunciation": "лё доктёр Гари́к пали́ а̃н апрёна̃ лапса̃с дё Фрэ́нч.",
+      "translation": "Доктор Гаррик побледнел, узнав об отсутствии Френча.",
+      "explanation": "Pâlir — побледнеть (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Il comptait beaucoup, lui aussi, sur la venue du détective.",
+      "pronunciation": "иль ко̃тэ боку́, люи оси́, сюр ля вёню дю дэтэкти́в.",
+      "translation": "Он тоже очень рассчитывал на приезд детектива.",
+      "explanation": "Compter sur — рассчитывать на кого-либо/что-либо.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

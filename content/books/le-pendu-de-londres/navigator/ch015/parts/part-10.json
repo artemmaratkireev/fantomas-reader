@@ -1,0 +1,185 @@
+{
+  "partNumber": 10,
+  "connectionNotes": [
+    "Чтение обвинительного акта продолжается: описывается связь Гаррика с Франсуазой Лемерсье и их отплытие на пароходе «Виктория» в Канаду.",
+    "Упоминается использование беспроводного телеграфа (радио), позволившее перехватить пароход в открытом море."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "car Mme Garrick était fort sympathique à son entourage.",
+      "pronunciation": "кар мадам Гари́к этэ фор сэ̃патик а со̃н а̃тура́ж.",
+      "translation": "ибо г-жа Гаррик была весьма симпатична своему окружению.",
+      "explanation": "Entourage — окружение, соседи и знакомые.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il n’en était pas de même de",
+      "pronunciation": "иль на̃н этэ па дё мэ́м дё",
+      "translation": "Иначе обстояло дело с",
+      "explanation": "Il n’en était pas de même de — не так было с кем-либо (устойчивый оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "M. Garrick, homme aux apparences rudes, mystérieuses et brutales.",
+      "pronunciation": "мёсьё Гари́к, ом оз апара̃с рю́д, мистэрьюз э брюта́ль.",
+      "translation": "г-ном Гарриком, человеком с суровой, загадочной и грубой внешностью.",
+      "explanation": "Apparences — внешность, манеры, наружность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "L’enquête effectuée par les détectives établissait rapidement que",
+      "pronunciation": "ла̃кэт эфэктюэ пар лэ дэтэкти́в этаблисэ рапидма̃ кё",
+      "translation": "Расследование, проведённое сыщиками, быстро установило, что",
+      "explanation": "Établir — устанавливать (факт). Продолжение (M. Garrick...) в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "M. Garrick entretenait, dans le centre de Londres,",
+      "pronunciation": "мёсьё Гари́к а̃трётнё́, да̃ лё са̃тр дё Ло́̃др,",
+      "translation": "г-н Гаррик поддерживал в центре Лондона",
+      "explanation": "Entretenir des relations — поддерживать отношения/связь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "des relations adultérines avec une artiste du music-hall, une Française, épouse séparée d’un Canadien.",
+      "pronunciation": "дэ рёлясьо̃з адюльтэри́н авэк юн артист дю мюзик-о́ль, юн фра̃сэ́з, эпуз сэпарэ дœ̃ канадье́̃.",
+      "translation": "внебрачную связь с артисткой мюзик-холла, француженкой, живущей отдельно от мужа-канадца.",
+      "explanation": "Relations adultérines — супружеская неверность, внебрачная связь. Épouse séparée — супруга, живущая в раздельном жительстве (речь о Франсуазе Лемерсье).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Lorsque l’interrogatoire du docteur Garrick fut décidé",
+      "pronunciation": "лорскё лэ̃тэрогатуар дю доктёр Гари́к фю дэсидэ́",
+      "translation": "Когда был назначен допрос доктора Гаррика",
+      "explanation": "Fut décidé — passé simple пассива.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et que le détective chargé de l’effectuer se rendit à son domicile,",
+      "pronunciation": "э кё лё дэтэктив шаржэ дё лэфэктюэ́ сё ра̃ди а со̃ домиси́ль,",
+      "translation": "и когда сыщик, которому поручили его провести, явился к нему домой,",
+      "explanation": "Повтор союза lorsque в виде que (et que...) — норма французского синтаксиса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "il découvrit que le docteur Garrick était absent.",
+      "pronunciation": "иль дэкуври кё лё доктёр Гари́к этэ апса́̃.",
+      "translation": "он обнаружил, что доктор Гаррик отсутствовал.",
+      "explanation": "Découvrir — обнаружить, выяснить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Ce départ coïncidait avec celui de sa maîtresse.",
+      "pronunciation": "сё дэпар коэ̃сидэ авэк сёлюи дё са мэтрэ́с.",
+      "translation": "Этот отъезд совпадал с отъездом его любовницы.",
+      "explanation": "Coïncider avec — совпадать с.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il était d’autant plus suspect qu’il avait toutes les apparences d’une fuite précipitée,",
+      "pronunciation": "иль этэ дота̃ плю сюспэ́ киль авэ тут лэз апара̃с дюн фюит прэсипитэ́,",
+      "translation": "Он был тем более подозрителен, что имел все признаки поспешного бегства,",
+      "explanation": "D’autant plus ... que — тем более ... что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "ayant pour but de se soustraire aux recherches",
+      "pronunciation": "эя̃ пур бю́ дё сё сустрэр о рёшэ́рш",
+      "translation": "имевшего целью уклониться от розысков",
+      "explanation": "Se soustraire à — уклониться от, скрыться от.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de la police et aux questions des magistrats.",
+      "pronunciation": "дё ля поли́с э о кэстьо̃ дэ мажистра́.",
+      "translation": "полиции и от вопросов судей.",
+      "explanation": "Magistrats — здесь «судебные власти, следователи и судьи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Les détectives parvenaient néanmoins à savoir quel était le lieu",
+      "pronunciation": "лэ дэтэктив парвёнэ нэа̃муэ̃ а савуа́р кэльт этэ лё льё́",
+      "translation": "Сыщикам тем не менее удалось узнать, каково было место",
+      "explanation": "Parvenir à — суметь, добиться. Néanmoins — тем не менее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "de refuge qu’avait provisoirement choisi le docteur Garrick.",
+      "pronunciation": "дё рёфю́ж кавэ провизуарма̃ шуази лё доктёр Гари́к.",
+      "translation": "убежища, которое временно выбрал доктор Гаррик.",
+      "explanation": "Lieu de refuge — пристанище, убежище.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Celui-ci s’était embarqué le même jour que sa maîtresse,",
+      "pronunciation": "сёлюи-си сэтэ а̃баркэ лё мэм жу́р кё са мэтрэ́с,",
+      "translation": "Тот сел на корабль в тот же день, что и его любовница,",
+      "explanation": "S’embarquer — сесть на судно, отплыть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "à bord du steamer Victoria qui se rendait au Canada.",
+      "pronunciation": "а бор дю стимэр Викториа́ ки сё ра̃дэ о Канада́.",
+      "translation": "на борт парохода «Виктория», который направлялся в Канаду.",
+      "explanation": "Steamer — пароход (английское слово, распространённое во французской прессе начала XX века).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Si le docteur avait pu débarquer en Amérique en dépit des bonnes relations",
+      "pronunciation": "си лё доктёр авэ пю дэбаркэ а̃н Амэри́к а̃ дэпи дэ бон рёлясьо́̃",
+      "translation": "Если бы доктор смог высадиться в Америке, несмотря на добрые отношения,",
+      "explanation": "En dépit de — вопреки, несмотря на.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qui unissent le Royaume-Uni de Grande-Bretagne avec la République Canadienne,",
+      "pronunciation": "ки юни́с лё Руайо́м-Юни́ дё Гра̃д-Брёта́нь авэк ля Рэпюблик Канадье́н,",
+      "translation": "связывающие Соединённое Королевство Великобритании с Канадской Республикой,",
+      "explanation": "Историческая неточность романа: Канада была доминионом Британской империи, а не «Республикой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "l’arrestation du présumé coupable aurait donné lieu à de nombreuses complications.",
+      "pronunciation": "ларэстасьо̃ дю прэзюмэ купа́бль орэ донэ льё́ а дё но̃брёз ко̃пликасьо́̃.",
+      "translation": "арест предполагаемого виновного вызвал бы многочисленные осложнения.",
+      "explanation": "Donner lieu à — подать повод к, вызвать что-либо. Présumé coupable — предполагаемый преступник.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Mais, grâce à la télégraphie sans fil,",
+      "pronunciation": "мэ́, грас а ля тэлэграфи са̃ фи́ль,",
+      "translation": "Но благодаря беспроводному телеграфу",
+      "explanation": "Télégraphie sans fil (TSF) — беспроводной телеграф, радио.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "on put savoir que le docteur Garrick était à bord",
+      "pronunciation": "о̃ пю савуа́р кё лё доктёр Гари́к этэ а бо́р",
+      "translation": "удалось узнать, что доктор Гаррик находился на борту",
+      "explanation": "Продолжение (du Victoria...) в начале следующей части.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

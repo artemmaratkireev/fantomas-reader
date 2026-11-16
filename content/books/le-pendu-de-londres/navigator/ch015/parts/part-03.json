@@ -1,0 +1,185 @@
+{
+  "partNumber": 3,
+  "connectionNotes": [
+    "Мэтр Кидни объясняет Мира роль Большого жюри (Grand Jury) и формулировку «True Bill», после чего уходит.",
+    "Пробивает час дня, публика устремляется в зал заседаний. Мира занимает место в первом ряду для прессы и поражается скромности и тишине английского суда."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Je n’en pense rien… pour le moment du moins,",
+      "pronunciation": "жё на̃ па̃с рье́̃… пур лё мома̃ дю муэ́̃,",
+      "translation": "— Я ничего об этом не думаю… по крайней мере пока,",
+      "explanation": "Du moins — по крайней мере. Pour le moment — в данный момент, пока.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "n’oubliez pas que je suis avocat de l’accusation,",
+      "pronunciation": "нублийе па́ кё жё сюиз авока дё лакюзасьо́̃,",
+      "translation": "не забывайте, что я адвокат обвинения,",
+      "explanation": "В английском суде нет государственного прокурора; обвинение поддерживает назначенный барристер.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et qu’avant l’affaire engagée je ne puis avoir d’opinion…",
+      "pronunciation": "э кава̃ лафэр а̃гажэ́ жё нё пюи авуар допиньо́̃…",
+      "translation": "и до начала разбирательства я не могу иметь мнения…",
+      "explanation": "Puis — книжная форма 1-го лица ед. числа от pouvoir (вместо peux), часто в отрицании je ne puis.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "L’affaire Garrick est ensuite venue devant ce que nous appelons le Grand Jury,",
+      "pronunciation": "лафэр Гари́к эт а̃сюит вёню́ дёва̃ сё кё нуз апёло̃ лё Гра̃ Жюри́,",
+      "translation": "Затем дело Гаррика поступило на рассмотрение того, что мы называем Большим жюри,",
+      "explanation": "Grand Jury — коллегия присяжных (большое жюри), решавшая вопрос о достаточности оснований для предания суду.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "que l’on pourrait comparer à votre Chambre des Mises en accusation.",
+      "pronunciation": "кё ло̃ пурэ ко̃парэ́ а вотр ша̃бр дэ миз а̃н акюзасьо́̃.",
+      "translation": "которое можно было бы сравнить с вашей обвинительной палатой.",
+      "explanation": "Chambre des Mises en accusation — обвинительная камера/палата во французском уголовном процессе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Ce jury qui délibère à huis clos doit simplement déclarer s’il existe assez de présomptions",
+      "pronunciation": "сё жюри́ ки дэлибэр а юи кло́ дуа сэ̃плёма̃ дэкларэ́ силь эгзист асэ дё прэзо̃псьо́̃",
+      "translation": "Это жюри, которое совещается при закрытых дверях, должно лишь заявить, достаточно ли улик,",
+      "explanation": "À huis clos — при закрытых дверях, без посторонних. Présomption — предположение, косвенная улика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "pour justifier ou non la comparution d’un prévenu devant le jury des Assises.",
+      "pronunciation": "пур жюстифье у но́̃ ля ко̃парюсьо̃ дœ̃ прэвёню́ дёва̃ лё жюри дэз аси́з.",
+      "translation": "чтобы оправдать или не оправдать явку обвиняемого перед судом присяжных.",
+      "explanation": "Comparution — явка в суд. Prévenu — обвиняемый, подсудимый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Si l’accord se fait dans le sens de l’affirmative le président",
+      "pronunciation": "си лакор сё фэ́ да̃ ль са̃с дё ляфирмати́в лё прэзида́̃",
+      "translation": "Если согласие достигается в утвердительном смысле, председатель",
+      "explanation": "Dans le sens de l’affirmative — в утвердительном смысле. Подлежащее «председатель» продолжается в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "du Grand Jury écrit sur l’acte d’accusation ces mots : True Bill, ce qui signifie,",
+      "pronunciation": "дю Гра̃ Жюри́ экри сюр лакт дакюзасьо̃ сэ мо́ : Тру Би́ль, сё ки синифи́,",
+      "translation": "Большого жюри пишет на обвинительном акте слова: «True Bill», что означает",
+      "explanation": "True Bill — юридическая формула английского права: «обоснованное обвинение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "« acte vrai, acte valable » et ce qui détermine le renvoi immédiat",
+      "pronunciation": "акт врэ́, акт валя́бль э сё ки дэтэрми́н лё ра̃вуа имэдья́",
+      "translation": "«истинный акт, действительный акт» и что определяет немедленное направление",
+      "explanation": "Renvoi devant — направление дела/подсудимого в суд.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "du prévenu devant la Central Criminal Court… c’est ce qui s’est produit pour Garrick,",
+      "pronunciation": "дю прэвёню́ дёва̃ ля Са̃тра́ль Кримина́ль Ку́рт… сэ сё ки сэ продюи пур Гари́к,",
+      "translation": "обвиняемого в Центральный уголовный суд… именно это произошло с Гарриком,",
+      "explanation": "Central Criminal Court — официальное название суда Олд-Бейли.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "vous allez assister aujourd’hui à la dernière étape de son procès.",
+      "pronunciation": "вуз алэ асистэ ожурдюи́ а ля дэрньер этап дё со̃ просэ́.",
+      "translation": "вы будете присутствовать сегодня на последнем этапе его процесса.",
+      "explanation": "Vous allez assister — futur proche (ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mirat avait noté. L’avocat s’éloigna. Et le journaliste songeait :",
+      "pronunciation": "Мира авэ нотэ́. Лавока сэлуанья́. Э лё журналист со̃жэ́ :",
+      "translation": "Мира записал. Адвокат удалился. А журналист размышлял:",
+      "explanation": "Songer — думать, размышлять (более книжный синоним penser).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Va falloir que je télégraphie cela à Paris en quelques lignes.",
+      "pronunciation": "ва фалуар кё жё тэлэграфи́ сёля а Пари́ а̃ кэльк ли́нь.",
+      "translation": "— Придётся мне телеграфировать это в Париж в нескольких строках.",
+      "explanation": "Va falloir — разговорное сокращение от Il va falloir (придётся). Télégraphie — subjonctif présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Mais le journaliste, soudain, s’interrompit dans son travail de rédaction.",
+      "pronunciation": "мэ лё журнали́ст, судэ́̃, сэ̃тэро̃пи́ да̃ со̃ травай дё рэдаксьо́̃.",
+      "translation": "Но журналист внезапно прервал свою работу по составлению заметки.",
+      "explanation": "S’interrompre — прерваться, остановиться. Travail de rédaction — работа над текстом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Les rares personnes qui se trouvaient avec lui dans la salle des Pas Perdus,",
+      "pronunciation": "лэ рар пэрсо́н ки сё трувэ авэк люи́ да̃ ля саль дэ па пэрдю́,",
+      "translation": "Немногие люди, которые находились с ним в зале потерянных шагов,",
+      "explanation": "Les rares personnes — редкие, немногочисленные люди.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ayant entendu une horloge sonner une heure,",
+      "pronunciation": "эя̃ а̃та̃дю юн орло́ж сонэ юн œ́р,",
+      "translation": "услышав, как часы пробили час дня,",
+      "explanation": "Ayant entendu — participe passé composé (услышав).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "s’empressaient toutes vers l’entrée de la salle d’audience. Mirat suivit la foule.",
+      "pronunciation": "са̃прэсэ ту́т вэр ла̃трэ дё ля саль додья́̃с. Мира сюиви ля фу́ль.",
+      "translation": "все поспешили ко входу в зал заседаний. Мира последовал за толпой.",
+      "explanation": "S’empresser — торопиться, устремляться (согласуется в ж. р. мн. ч. toutes с les personnes).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Grâce à sa carte de faveur, il fut placé au premier rang,",
+      "pronunciation": "грас а са карт дё фавё́р, иль фю плясэ́ о прёмье ра́̃,",
+      "translation": "Благодаря своему льготному пропуску он был посажен в первом ряду,",
+      "explanation": "Carte de faveur — пригласительный/привилегированный билет.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "à côté de la presse anglaise.",
+      "pronunciation": "а котэ дё ля прэс а̃глэ́з.",
+      "translation": "рядом с английской прессой.",
+      "explanation": "À côté de — рядом с, подле.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Le journaliste français, tout d’abord, était frappé par l’exiguïté de la salle",
+      "pronunciation": "лё журналист фра̃сэ́, ту дабо́р, этэ фрапэ́ пар легзигюитэ дё ля са́ль",
+      "translation": "Французский журналист прежде всего был поражён теснотой зала",
+      "explanation": "Exiguïté — узость, теснота (диерезис ï читается отдельно от u: [эгзигюитэ]).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et par le calme qui y régnait.",
+      "pronunciation": "э пар лё ка́льм ки и рэньэ́.",
+      "translation": "и царившим там спокойствием.",
+      "explanation": "Y заменяет dans la salle. Régner — царить, господствовать.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

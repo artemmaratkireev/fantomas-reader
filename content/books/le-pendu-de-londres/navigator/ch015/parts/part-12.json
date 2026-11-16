@@ -1,0 +1,185 @@
+{
+  "partNumber": 12,
+  "connectionNotes": [
+    "Гаррик заявляет, что не виновен; присяжные приносят присягу.",
+    "Мэтр Кидни открывает обвинительную речь, разбирая несостоятельность объяснений Гаррика об отъезде на «Виктории»."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "on n’aurait même pas constitué un jury et le juge aurait sur-le-champ,",
+      "pronunciation": "о̃ норэ мэм па ко̃ститюэ œ̃ жюри́ э лё жюж орэ сюр-лё-ша́̃,",
+      "translation": "даже не стали бы собирать жюри присяжных, и судья немедленно,",
+      "explanation": "Sur-le-champ — тотчас же, на месте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "ne consultant que lui-même, prononcé la peine qu’il aurait estimé devoir être appliquée.",
+      "pronunciation": "нё ко̃сюльта̃ кё люи-мэ́м, проно̃сэ ля пэ́н киль орэ эстимэ дёвуар этр апликэ́.",
+      "translation": "советуясь лишь с самим собой, вынес бы наказание, которое счёл бы нужным применить.",
+      "explanation": "Prononcer la peine — вынести приговор/наказание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais Garrick répondait :",
+      "pronunciation": "мэ Гари́к рэпо̃дэ́ :",
+      "translation": "Но Гаррик ответил:",
+      "explanation": "Imparfait повествования.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je plaide non coupable.",
+      "pronunciation": "жё плэд но̃ купа́бль.",
+      "translation": "— Я не признаю себя виновным.",
+      "explanation": "Стандартная формула ответа подсудимого в английском суде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "On s’y attendait d’ailleurs. Nul n’éprouva de surprise. Brouhaha dans la salle :",
+      "pronunciation": "о̃ си ата̃дэ дайё́р. Нюль нэпрува дё сюрпри́з. Бруаа́ да̃ ля са́ль :",
+      "translation": "Этого, впрочем, и ожидали. Никто не испытал удивления. Шум в зале:",
+      "explanation": "Brouhaha — гул голосов, лёгкий шум в толпе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "on s’occupa aussitôt d’introduire les douze jurés qui devaient se prononcer",
+      "pronunciation": "о̃ сокюпа осито́ дэ̃тродюи́р лэ дуз жюрэ́ ки дёвэ сё проно̃сэ́",
+      "translation": "тотчас занялись тем, чтобы ввести двенадцать присяжных, которым предстояло высказаться",
+      "explanation": "Se prononcer sur — вынести суждение, высказаться о чём-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "à l’issue des débats sur le sort de l’accusé.",
+      "pronunciation": "а лисю дэ дэба́ сюр лё сор дё лакюзэ́.",
+      "translation": "по итогам прений о судьбе обвиняемого.",
+      "explanation": "À l’issue de — по окончании, по итогам.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Un à un, ceux-ci gagnèrent leur place, non sans avoir, au préalable,",
+      "pronunciation": "œ̃н а œ̃́, сё-си ганьер лёр пла́с, но̃ са̃з авуа́р, о прэаля́бль,",
+      "translation": "Один за другим они заняли свои места, не преминув предварительно",
+      "explanation": "Au préalable — предварительно, заранее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "prêté le serment que leur soufflait le Clerk of the Court.",
+      "pronunciation": "прэтэ лё сэрма́̃ кё лёр суфлэ лё Клёрк ов зё Ку́рт.",
+      "translation": "принести присягу, слова которой им подсказывал секретарь суда.",
+      "explanation": "Prêter serment — приносить присягу. Souffler — подсказывать слова.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "L’installation de ces magistrats uniquement chargés d’apprécier le fait était à peine achevée",
+      "pronunciation": "лэ̃сталясьо̃ дё сэ мажистра́ юникма̃ шаржэ дапрэсье лё фэ́ этэ а пэн ашвэ́",
+      "translation": "Размещение этих судей факта, единственной задачей которых было оценить обстоятельства, едва завершилось,",
+      "explanation": "Apprécier le fait — оценивать фактическую сторону дела (в отличие от вопросов права, которые решает судья).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "que Me Kidney se leva et prit la parole :",
+      "pronunciation": "кё мэтр Кидни́ сё лёва́ э при ля паро́ль :",
+      "translation": "как мэтр Кидни встал и взял слово:",
+      "explanation": "À peine ... que — едва ... как.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Développant l’acte d’accusation et l’étayant d’arguments probants,",
+      "pronunciation": "дэвлопа̃ лакт дакюзасьо́̃ э летэя̃ даргюма̃ проба́̃,",
+      "translation": "Развивая обвинительный акт и подкрепляя его убедительными доводами,",
+      "explanation": "Étayer — подпирать, подкреплять. Probant — убедительный, доказательный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "il présenta les faits sous un jour éminemment défavorable à l’accusé.",
+      "pronunciation": "иль прэза̃та лэ фэ́ суз œ̃ жур эминама̃ дэфавора́бль а лакюзэ́.",
+      "translation": "он представил факты в свете, крайне неблагоприятном для обвиняемого.",
+      "explanation": "Sous un jour — в определённом свете. Éminemment — в высшей степени.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Me Kidney n’était-il pas l’avocat chargé de soutenir l’accusation ? Dans une argumentation serrée,",
+      "pronunciation": "мэтр Кидни́ нэтэ-тиль па́ лавока шаржэ дё сутнир лакюзасьо́̃ ? Да̃з юн аргюма̃тасьо̃ сэрэ́,",
+      "translation": "Разве мэтр Кидни не был адвокатом, которому поручено поддерживать обвинение? В плотной аргументации",
+      "explanation": "Argumentation serrée — плотная, логически выверенная аргументация.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "il s’évertua à démontrer l’invraisemblance de la justification de son départ, invoquée par Garrick.",
+      "pronunciation": "иль сэвэртюа́ а дэмо̃трэ лэ̃врэса̃бля́̃с дё ля жюстификасьо̃ дё со̃ дэпа́р, э̃вокэ пар Гари́к.",
+      "translation": "он постарался доказать неправдоподобие объяснения своего отъезда, выдвинутого Гарриком.",
+      "explanation": "S’évertuer à — изо всех сил стараться. Invraisemblance — неправдоподобие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Le docteur, déclarait-il, a prétendu que s’il se trouvait à bord du Victoria,",
+      "pronunciation": "лё доктё́р, дэкларэ-ти́ль, а прэта̃дю кё силь сё трувэ а бор дю Викториа́,",
+      "translation": "— Доктор, — заявлял он, — утверждал, что если он и находился на борту «Виктории»,",
+      "explanation": "Prétendre — здесь «утверждать» (с оттенком недоверия со стороны говорящего).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ce n’était point pour échapper à la justice,",
+      "pronunciation": "сё нэтэ пуэ́̃ пур эшапэ а ля жюсти́с,",
+      "translation": "то вовсе не для того, чтобы скрыться от правосудия,",
+      "explanation": "Échapper à — избежать, ускользнуть от.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "mais uniquement pour courir après sa maîtresse qui, précisément,",
+      "pronunciation": "мэ юникма̃ пур курир апрэ са мэтрэ́с ки́, прэсизэма́̃,",
+      "translation": "а исключительно чтобы догнать свою любовницу, которая как раз",
+      "explanation": "Courir après — бежать вслед за, гнаться за.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "s’en allait au Canada afin d’y retrouver, croyait-elle, l’enfant qu’elle disait lui avoir été volé…",
+      "pronunciation": "са̃н алэ о Канада́ афэ̃ ди рётрувэ́, круайет-э́ль, ля̃фа̃ кэ́ль дизэ люи авуар этэ воле́…",
+      "translation": "отправлялась в Канаду, чтобы отыскать там, как она полагала, ребёнка, который, по её словам, был у неё похищен…",
+      "explanation": "Речь о маленьком Джеке, сыне Франсуазы Лемерсье и Нини Гинон в интриге романа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Garrick a prétendu ignorer complètement la disparition de sa femme légitime,",
+      "pronunciation": "Гари́к а прэта̃дю иньорэ ко̃плетма̃ ля диспарисьо̃ дё са фам лежити́м,",
+      "translation": "Гаррик утверждал, что совершенно не знал об исчезновении своей законной жены,",
+      "explanation": "Ignorer — не знать, быть в неведении.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’il dit avoir trouvée toute naturelle.",
+      "pronunciation": "киль ди авуар трувэ тут натюрэ́ль.",
+      "translation": "которое, по его словам, он счёл вполне естественным.",
+      "explanation": "Trouver naturel — находить естественным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Mme Garrick, estime-t-il, est libre d’aller se promener comme bon lui semble…",
+      "pronunciation": "мадам Гари́к, эстим-ти́ль, э либр дале сё промнэ́ ком бо̃ люи са́̃бль…",
+      "translation": "Госпожа Гаррик, полагает он, вольна отправляться гулять куда ей заблагорассудится…",
+      "explanation": "Comme bon lui semble — как ей вздумается.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "partNumber": 11,
+  "connectionNotes": [
+    "Завершается чтение обвинительного акта: задержание в открытом море с помощью быстроходного лайнера «Маджестик» и химические останки в подвале.",
+    "Лорд Пилгрим задаёт Гаррику классический вопрос английского суда: признаёт ли он себя виновным."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "du Victoria et grâce à la rapidité du Transatlantique Majestic,",
+      "pronunciation": "дю Викториа́ э грас а ля рапидитэ дю тра̃затла̃тик Мажэсти́к,",
+      "translation": "«Виктории», и благодаря быстроходности трансатлантического лайнера «Маджестик»",
+      "explanation": "Transatlantique — трансатлантический пароход, океанский лайнер.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "le prévenu put être rejoint en mer par un inspecteur de police chargé de l’appréhender.",
+      "pronunciation": "лё прэвёню пю этр рёжуэ̃ а̃ мэ́р пар œ̃н э̃спэктёр дё полис шаржэ дё ляпрэа̃дэ́.",
+      "translation": "подсудимого удалось настичь в море инспектору полиции, которому было поручено его задержать.",
+      "explanation": "Appréhender — задержать, арестовать (юридический термин).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Entre temps, au cours des investigations faites au domicile du docteur Garrick,",
+      "pronunciation": "а̃трё та́̃, о кур дэз э̃вэстигасьо̃ фэ́т о домисиль дю доктёр Гари́к,",
+      "translation": "Тем временем в ходе обысков, проведённых в доме доктора Гаррика,",
+      "explanation": "Entre temps — тем временем, между тем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "des vestiges humains étaient découverts dans sa cave.",
+      "pronunciation": "дэ вэстиж зюмэ́̃ этэ дэкувэр да̃ са ка́в.",
+      "translation": "в его подвале были обнаружены человеческие останки.",
+      "explanation": "Vestiges humains — человеческие останки, следы тела.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Ceci tendait à prouver de la façon la plus formelle",
+      "pronunciation": "сёси та̃дэ а прувэ́ дё ля фасо̃ ля плю формэ́ль",
+      "translation": "Это клонилось к тому, чтобы доказать самым недвусмысленным образом,",
+      "explanation": "Tendre à — стремиться к, вести к. Formel — здесь «категорический, несомненный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que le docteur inculpé du meurtre de sa femme, Mme Garrick,",
+      "pronunciation": "кё лё доктёр э̃кюльпэ дю мёртр дё са фа́м, мадам Гари́к,",
+      "translation": "что доктор, обвиняемый в убийстве своей жены, г-жи Гаррик,",
+      "explanation": "Inculpé de — обвинённый в чём-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "avait ensuite fait disparaître le corps de sa victime",
+      "pronunciation": "авэ а̃сюит фэ диспарэ́тр лё кор дё са викти́м",
+      "translation": "затем уничтожил тело своей жертвы",
+      "explanation": "Faire disparaître — заставить исчезнуть, уничтожить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "par des procédés chimique connus de lui, et dont les experts ont déterminé la nature.",
+      "pronunciation": "пар дэ просэдэ шими́к коню дё люи́, э до̃ лэз экспэр о̃ дэтэрминэ ля натю́р.",
+      "translation": "известными ему химическими способами, природу которых определили эксперты.",
+      "explanation": "В оригинале сохранено написание chimique без -s после procédés.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le docteur Garrick, arrêté à bord du Victoria,",
+      "pronunciation": "лё доктёр Гари́к, арэтэ а бор дю Викториа́,",
+      "translation": "Доктор Гаррик, арестованный на борту «Виктории»,",
+      "explanation": "Причастный оборот относится к Гаррику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "a déclaré au détective chargé de son arrestation,",
+      "pronunciation": "а дэкларэ о дэтэкти́в шаржэ дё со̃н арэстасьо́̃,",
+      "translation": "заявил сыщику, которому был поручен его арест,",
+      "explanation": "Passé composé в тексте официального акта.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "ne rien comprendre aux faits qui lui étaient reprochés.",
+      "pronunciation": "нё рье̃ ко̃пра́̃др о фэ́ ки люи этэ рёпрошэ́.",
+      "translation": "что ничего не понимает в фактах, которые ему вменяются.",
+      "explanation": "Ne rien comprendre à — ничего не понимать в чём-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Cet acte d’accusation, tel qu’il vient d’être lu,",
+      "pronunciation": "сэт акт дакюзасьо́̃, тэль киль вье̃ дэтр лю́,",
+      "translation": "Этот обвинительный акт, в том виде, как он только что был зачитан,",
+      "explanation": "Tel que — такой, как. Venir de + inf. — только что сделать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "a été déclaré valable par le grand jury, siégeant à huis clos.",
+      "pronunciation": "а этэ дэкларэ валя́бль пар лё гра̃ жюри́, сьежа̃ а юи кло́.",
+      "translation": "был признан действительным Большим жюри, заседавшим при закрытых дверях.",
+      "explanation": "Siéger — заседать (о суде, жюри).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "En foi de quoi Garrick a été renvoyé",
+      "pronunciation": "а̃ фуа дё куа́ Гари́к а этэ ра̃вуайе́",
+      "translation": "В удостоверение чего Гаррик был предан",
+      "explanation": "En foi de quoi — канцелярская формула «в удостоверение чего, на основании чего».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "devant la Central Criminal Court pour y être jugé.",
+      "pronunciation": "дёва̃ ля Са̃траль Криминаль Ку́рт пур и этр жюжэ́.",
+      "translation": "Центральному уголовному суду, чтобы там быть судимым.",
+      "explanation": "Y = devant la Central Criminal Court.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "On avait écouté la lecture de cet acte qui en réalité ne faisait",
+      "pronunciation": "о̃н авэ экутэ ля лектюр дё сэт а́кт ки а̃ рэалитэ нё фёзэ́",
+      "translation": "Все выслушали чтение этого акта, который на деле лишь",
+      "explanation": "Ne faire que + inf. — только и делать, что (продолжение в следующем кадре).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "que résumer des choses connues de tout le monde, et dont l’énumération sèche contrastait étrangement",
+      "pronunciation": "кё рэзюмэ дэ шоз коню дё ту ль мо́̃д, э до̃ ленюмэрасьо̃ сэш ко̃трастэ этра̃жма́̃",
+      "translation": "подытоживал вещи, известные всем, и сухое перечисление которых странно контрастировало",
+      "explanation": "Énumération sèche — сухое перечисление.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "avec les récits circonstanciés et dramatiques que les journaux, à l’époque,",
+      "pronunciation": "авэк лэ рэси сирко̃ста̃сье́ э драмати́к кё лэ журно́, а лепо́к,",
+      "translation": "с подробными и драматичными рассказами, которые газеты в то время",
+      "explanation": "Circonstancié — подробный, обстоятельный. Récits — рассказы, отчёты.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "avaient consacré à ces épisodes.",
+      "pronunciation": "авэ ко̃сакрэ а сэз эпизóд.",
+      "translation": "посвятили этим событиям.",
+      "explanation": "В оригинале глагол consacré не согласован с récits (сохранено авторское написание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Au milieu du silence, lord Pilgrim s’adressant à Garrick lui demanda, conformément à la loi :",
+      "pronunciation": "о мильё дю силя́̃с, лорд Пильгри́м садрэса̃ а Гари́к люи дёма̃да́, ко̃формэма̃ а ля луа́ :",
+      "translation": "Посреди тишины лорд Пилгрим, обращаясь к Гаррику, спросил его согласно закону:",
+      "explanation": "S’adressant à — обращаясь к.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Que plaidez-vous, Garrick, coupable ou non coupable ?",
+      "pronunciation": "кё плэдэ-ву́, Гари́к, купа́бль у но̃ купа́бль ?",
+      "translation": "— Как вы отвечаете на обвинение, Гаррик: виновен или невиновен?",
+      "explanation": "Plaider coupable / non coupable — признать себя виновным / не признать себя виновным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Si l’accusé avait répondu coupable, l’audience aurait été aussitôt levée,",
+      "pronunciation": "си лакюзэ авэ рэпо̃дю купа́бль, лодья̃с орэ этэ осито лёвэ́,",
+      "translation": "Если бы обвиняемый ответил «виновен», заседание было бы тотчас закрыто,",
+      "explanation": "Lever l’audience — закрыть заседание суда.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "partNumber": 6,
+  "connectionNotes": [
+    "Завершается описание адвокатской скамьи: рядом сидят обвинитель мэтр Кидни и защитник мэтр Ислингфорд.",
+    "Затем открывается потайная дверь в деревянной обшивке, и полицейский вводит в зал подсудимого — доктора Гаррика."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "qui, par l’arrestation sensationnelle du prévenu, avait suscité une vive curiosité.",
+      "pronunciation": "ки́, пар ларэстасьо̃ са̃сасьонэ́ль дю прэвёню́, авэ сюситэ юн вив кюрьозитэ́.",
+      "translation": "который из-за сенсационного ареста обвиняемого вызвал живое любопытство.",
+      "explanation": "Susciter une vive curiosité — вызвать живой интерес, любопытство.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Au premier rang de ces gradins, feuilletant leurs documents se trouvaient,",
+      "pronunciation": "о прёмье ра̃ дё сэ градэ́̃, фёйта̃ лёр докюма́̃ сё трувэ́,",
+      "translation": "В первом ряду этих скамей, перелистывая свои бумаги, находились,",
+      "explanation": "Feuilleter — перелистывать (participe présent).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "d’une part Me Kidney, chargé par l’Attorney général de soutenir l’accusation,",
+      "pronunciation": "дюн па́р мэтр Кидни́, шаржэ пар латорнэ жэнэра́ль дё сутнир лакюзасьо́̃,",
+      "translation": "с одной стороны, мэтр Кидни, уполномоченный Генеральным атторнеем поддерживать обвинение,",
+      "explanation": "Me — сокращение от Maître (мэтр, обращение к адвокату). D’une part ... de l’autre — с одной стороны ... с другой.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et de l’autre Me Islingford, l’avocat désigné pour prendre la parole au nom de l’accusé.",
+      "pronunciation": "э дё ло́тр мэтр Исли̃гфо́рд, лавока дэзинье́ пур пра̃др ля паро́ль о но̃ дё лакюзэ́.",
+      "translation": "а с другой — мэтр Ислингфорд, адвокат, назначенный выступать от имени обвиняемого.",
+      "explanation": "Au nom de — от имени кого-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Rien ne distinguait ces deux avocats qui allaient être adversaires l’un et l’autre.",
+      "pronunciation": "рье̃ нё дистэ̃гэ сэ дёз авока́ ки алэ этр адвэрсэ́р лœ̃ э ло́тр.",
+      "translation": "Ничто не отличало этих двух адвокатов, которым предстояло стать противниками друг другу.",
+      "explanation": "Adversaires — противники, оппоненты в суде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Vêtus de même, ils étaient assis au même banc. Tour à tour,",
+      "pronunciation": "вэтю дё мэ́м, ильз этэ аси о мэм ба́̃. Тур а ту́р,",
+      "translation": "Одетые одинаково, они сидели на одной скамье. По очереди",
+      "explanation": "De même — одинаково, так же. Tour à tour — поочерёдно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ils allaient se lever et discuter sans animation, sans animosité,",
+      "pronunciation": "ильз алэ сё лёвэ́ э дискютэ са̃з анимасьо́̃, са̃з анимозитэ́,",
+      "translation": "они должны были вставать и спорить без горячности, без враждебности,",
+      "explanation": "Animosité — неприязнь, враждебность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "afin de faire prévaloir leur thèse. Les avocats sont en effet en Angleterre,",
+      "pronunciation": "афэ̃ дё фэр прэвалуар лёр тэ́з. Лэз авока́ со̃т а̃н эфэ а̃н А̃глетэ́р,",
+      "translation": "чтобы добиться перевеса для своего довода. Ведь в Англии адвокаты,",
+      "explanation": "Faire prévaloir — заставить возобладать, отстоять (свою позицию).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "où il n’y a pas de ministère public,",
+      "pronunciation": "у иль ня па дё министэр пюбли́к,",
+      "translation": "где нет прокуратуры,",
+      "explanation": "Ministère public — государственное обвинение, прокуратура (во французской системе).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "aussi bien à la disposition de l’accusation que de la défense.",
+      "pronunciation": "оси бье̃́ а ля диспозисьо̃ дё лакюзасьо́̃ кё дё ля дэфа́̃с.",
+      "translation": "находятся в равной мере в распоряжении как обвинения, так и защиты.",
+      "explanation": "Aussi bien ... que — как ... так и, в равной мере.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Cela était pour surprendre un peu le journaliste français",
+      "pronunciation": "сёля этэ пур сюрпра̃др œ̃ пё́ лё журналист фра̃сэ́",
+      "translation": "Это не могло не удивить немного французского журналиста,",
+      "explanation": "Être pour + inf. — быть способным (удивить), вызывать (удивление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qui était accoutumé à l’apparat solennel de la justice criminelle française.",
+      "pronunciation": "ки этэ акутюмэ а лапара солянэ́ль дё ля жюстис криминэль фра̃сэ́з.",
+      "translation": "который привык к торжественной пышности французского уголовного суда.",
+      "explanation": "Apparat — пышность, торжественная обстановка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mais il n’avait guère le temps de se plonger",
+      "pronunciation": "мэз иль навэ гэр лё та́̃ дё сё пло̃жэ́",
+      "translation": "Но у него почти не было времени погружаться",
+      "explanation": "Ne ... guère — едва, почти не. Se plonger dans — погрузиться во что-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "dans ses réflexions s’il voulait tout observer, tout retenir avant le début de l’audience.",
+      "pronunciation": "да̃ сэ рэфлексьо́̃ силь вулэ ту обсэрвэ́, ту рётьни́р ава̃ лё дэбю дё лодья́̃с.",
+      "translation": "в свои размышления, если он хотел всё заметить, всё запомнить до начала заседания.",
+      "explanation": "Retenir — здесь «удержать в памяти, запомнить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Rapidement, il notait dans son esprit l’estrade élevée",
+      "pronunciation": "рапидма́̃, иль нотэ да̃ со̃н эспри́ лестрад эльвэ́",
+      "translation": "Быстро он отмечал про себя высокое возвышение",
+      "explanation": "Noter dans son esprit — мысленно отмечать, запоминать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "en face des gradins des avocats réservée aux témoins.",
+      "pronunciation": "а̃ фас дэ градэ̃ дэз авока́ рэзэрвэ о тэмуэ́̃.",
+      "translation": "напротив скамей адвокатов, отведённое для свидетелей.",
+      "explanation": "Témoins — свидетели.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Au milieu enfin de la salle, un enclos comportant deux chaises à l’intérieur.",
+      "pronunciation": "о мильё а̃фэ̃ дё ля са́ль, œ̃н а̃кло́ ко̃порта̃ дё шэз а лэ̃тэрьё́р.",
+      "translation": "Наконец, посреди зала — огороженное место с двумя стульями внутри.",
+      "explanation": "Enclos — огороженное пространство (скамья подсудимых, dock).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Elles étaient inoccupées au moment où Mirat avait pénétré dans la salle.",
+      "pronunciation": "эльз этэ инокюпэ́ о мома̃ у Мира авэ пэнэтрэ да̃ ля са́ль.",
+      "translation": "Они были не заняты в тот момент, когда Мира вошёл в зал.",
+      "explanation": "Inoccupées — свободные, не занятые (согласовано с deux chaises).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Mais précisément, alors qu’il les observait, une légère rumeur se fit entendre,",
+      "pronunciation": "мэ прэсизэма́̃, алор киль лэз обсэрвэ́, юн лежэр рюмё́р сё фит а̃та́̃др,",
+      "translation": "Но как раз в то время, как он за ними наблюдал, послышался лёгкий шум,",
+      "explanation": "Se faire entendre — послышаться, раздаться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "une porte dissimulée dans les boiseries s’ouvrait. Accompagné par un policeman,",
+      "pronunciation": "юн порт дисимюлэ да̃ лэ буазри́ суврэ́. Ако̃панье пар œ̃ полисмэ́н,",
+      "translation": "открылась потайная дверь в деревянной обшивке стен. В сопровождении полицейского",
+      "explanation": "Boiseries — деревянные панели/обшивка стен. Policeman — английское заимствование.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "un homme vint prendre place sur l’une de ces chaises,",
+      "pronunciation": "œ̃н о́м вэ̃ пра̃др пла́с сюр люн дё сэ шэ́з,",
+      "translation": "человек вышел и занял место на одном из этих стульев,",
+      "explanation": "Vint — passé simple от venir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et avant de s’asseoir s’inclina respectueusement devant le juge président. C’était Garrick.",
+      "pronunciation": "э ава̃ дё сасуа́р сэ̃клина рэспэктюёзма̃ дёва̃ лё жюж прэзида́̃. Сэтэ Гари́к.",
+      "translation": "и, прежде чем сесть, почтительно поклонился председательствующему судье. Это был Гаррик.",
+      "explanation": "S’incliner devant — поклониться кому-либо.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

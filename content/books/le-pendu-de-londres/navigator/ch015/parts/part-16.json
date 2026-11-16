@@ -1,0 +1,185 @@
+{
+  "partNumber": 16,
+  "connectionNotes": [
+    "В зал суда поступает депеша береговой полиции из Ньюхейвена: детектив Френч не садился на пароход в Дьеппе.",
+    "Обвинитель объявляет первую телеграмму подделкой и требует считать поиски Френча безрезультатными."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Quant à l’inhumation de ces vestiges, elle remontait à quinze jours environ.",
+      "pronunciation": "ка̃т а линюмасьо̃ дё сэ вэсти́ж, эль рёмо̃тэ а кэ̃з журз а̃виро́̃.",
+      "translation": "Что касается захоронения этих останков, оно относилось примерно к пятнадцати дням ранее.",
+      "explanation": "Inhumation — захоронение, погребение. Remonter à — восходить к (о времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Elle coïncidait avec le pseudo départ de Mme Garrick…",
+      "pronunciation": "эль коэ̃сидэ авэк лё псёдо дэпар дё мадам Гари́к…",
+      "translation": "Оно совпадало с мнимым отъездом г-жи Гаррик…",
+      "explanation": "Pseudo — мнимый, ложный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "L’audience fut un instant interrompue par l’arrivée d’une dépêche",
+      "pronunciation": "лодья̃с фю œ̃н э̃ста̃ э̃тэро̃пю́ пар ларивэ дюн дэпэ́ш",
+      "translation": "Заседание было на мгновение прервано прибытием депеши,",
+      "explanation": "Un instant — на миг, на минуту.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que le service de la police côtière adressait de New-Haven au juge-président.",
+      "pronunciation": "кё лё сэрвис дё ля полис котье́р адрэсэ дё Ньюэ́вэн о жюж-прэзида́̃.",
+      "translation": "которую служба береговой полиции направляла из Ньюхейвена председательствующему судье.",
+      "explanation": "New-Haven (Newhaven) — английский порт на Ла-Манше, принимавший паромы из Дьеппа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "On disait à ce dernier que, contrairement à la demande",
+      "pronunciation": "о̃ дизэ а сё дэрнье́ кё́, ко̃трэрма̃ а ля дёма́̃д",
+      "translation": "Последнему сообщалось, что, вопреки запросу,",
+      "explanation": "Ce dernier — последний (т. е. судья).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui venait d’être adressée par les avocats du procès,",
+      "pronunciation": "ки вёнэ дэтр адрэсэ́ пар лэз авока дю просэ́,",
+      "translation": "который только что был направлен адвокатами процесса,",
+      "explanation": "Venait d’être adressée — только что был отправлен (passé récent в прошлом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "aucun détective du nom de French ne s’était trouvé",
+      "pronunciation": "окœ̃ дэтэктив дю но̃ дё Фрэ́нч нё сэтэ трувэ́",
+      "translation": "никакого детектива по имени Френч не находилось",
+      "explanation": "Du nom de — по имени, под именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "à bord des paquebots arrivés la veille au soir,",
+      "pronunciation": "а бор дэ пакбо́ аривэ ля вэй о суа́р,",
+      "translation": "на борту пароходов, прибывших накануне вечером",
+      "explanation": "Paquebot — почтово-пассажирский пароход, паром.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ou le matin même, venant de la côte française.",
+      "pronunciation": "у лё матэ̃ мэ́м, вёна̃ дё ля кот фра̃сэ́з.",
+      "translation": "или тем же утром с французского берега.",
+      "explanation": "Côte française — французское побережье.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— J’en déduis, messieurs, déclara l’avocat de l’accusation,",
+      "pronunciation": "жа̃ дэдюи́, мёсьё́, дэклара лавока дё лакюзасьо́̃,",
+      "translation": "— Из этого я делаю вывод, господа, — заявил адвокат обвинения,",
+      "explanation": "En déduire — выводить из этого, заключать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "que le détective French ne s’est nullement embarque hier à Dieppe,",
+      "pronunciation": "кё лё дэтэктив Фрэ́нч нё сэ нюльма̃ а̃баркэ йэр а Дье́п,",
+      "translation": "что детектив Френч вовсе не садился на судно вчера в Дьеппе,",
+      "explanation": "В оригинале сохранено написание embarque без знака акут (вместо embarqué).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "ainsi qu’il est dit dans la première dépêche",
+      "pronunciation": "э̃си киль э ди́ да̃ ля прёмьер дэпэ́ш",
+      "translation": "как сказано в первой депеше,",
+      "explanation": "Ainsi qu’il est dit — как говорится, как сказано.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dont vous avez eu connaissance, car s’il s’était embarqué,",
+      "pronunciation": "до̃ вуз авэз ю конэса́̃с, кар силь сэтэ а̃баркэ́,",
+      "translation": "с которой вы ознакомились, ибо если бы он сел на судно,",
+      "explanation": "Avoir connaissance de — узнать, ознакомиться с.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "comme l’affirme ce document, il serait arrivé.",
+      "pronunciation": "ком ляфирм сё докюма́̃, иль сэрэ аривэ́.",
+      "translation": "как утверждает этот документ, он бы уже прибыл.",
+      "explanation": "Условное наклонение III типа (нереальное условие в прошлом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "« La première dépêche doit donc être l’œuvre d’un imposteur,",
+      "pronunciation": "ля прёмьер дэпэ́ш дуа до̃к этр лёвр дœ̃н э̃постё́р,",
+      "translation": "«Следовательно, первая депеша должна быть делом рук самозванца;",
+      "explanation": "Imposteur — самозванец, обманщик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "je demanderai au jury de ne point",
+      "pronunciation": "жё дёма̃дрэ о жюри́ дё нё пуэ́̃",
+      "translation": "я попрошу присяжных вовсе не",
+      "explanation": "Продолжение инфинитивного оборота (ne point en tenir compte) в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "en tenir compte et de considérer, s’il le veut bien,",
+      "pronunciation": "а̃ тёнир ко́̃т э дё ко̃сидэрэ́, силь лё вё бье́̃,",
+      "translation": "принимать её во внимание и счесть, если угодно,",
+      "explanation": "Tenir compte de — учитывать, принимать во внимание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que les recherches du détective French sont demeurées vaines.",
+      "pronunciation": "кё лэ рёшэрш дю дэтэктив Фрэ́нч со̃ дёмёрэ вэ́н.",
+      "translation": "что поиски детектива Френча остались напрасными.",
+      "explanation": "Demeurer vain(e) — остаться тщетным, безрезультатным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "« Au surplus, si Mme Garrick vivait encore,",
+      "pronunciation": "о сюрплю́, си мадам Гари́к вивэ а̃ко́р,",
+      "translation": "«Сверх того, если бы г-жа Гаррик была ещё жива,",
+      "explanation": "Au surplus — сверх того, в довершение всего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "elle aurait certainement appris l’inculpation qui pèse sur son mari.",
+      "pronunciation": "эль орэ сэртэнма̃ апри́ лэ̃кюльпасьо̃ ки пэз сюр со̃ мари́.",
+      "translation": "она несомненно узнала бы об обвинении, которое тяготеет над её мужем.",
+      "explanation": "Peser sur — тяготеть над кем-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il n’y a aucun doute à ce sujet, il me semble.",
+      "pronunciation": "иль ня окœ̃ ду́т а сё сюжэ́, иль мё са́̃бль.",
+      "translation": "В этом, как мне кажется, нет никакого сомнения.",
+      "explanation": "À ce sujet — на этот счёт, по этому поводу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "L’avocat de l’accusation se rassit.",
+      "pronunciation": "лавока дё лакюзасьо̃ сё раси́.",
+      "translation": "Адвокат обвинения вновь сел на место.",
+      "explanation": "Se rasseoir — снова сесть (passé simple: se rassit).",
+      "sceneBreakBefore": false
+    }
+  ]
+}

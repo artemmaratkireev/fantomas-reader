@@ -1,0 +1,185 @@
+{
+  "partNumber": 17,
+  "connectionNotes": [
+    "Гаррик просит слова и, пользуясь нормой английского права, выступает как свидетель в собственном деле.",
+    "Он клянётся в невиновности и объясняет свой отъезд на «Виктории» стремлением поддержать Франсуазу в поисках её сына."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les quelques paroles qu’il venait de prononcer valaient un réquisitoire.",
+      "pronunciation": "лэ кэльк паро́ль киль вёнэ дё проно̃сэ́ валэ œ̃ рэкизитуа́р.",
+      "translation": "Несколько слов, которые он только что произнёс, стоили целой обвинительной речи.",
+      "explanation": "Valoir — стоить, быть равноценным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Garrick manifesta le désir de parler :",
+      "pronunciation": "Гари́к манифэста лё дэзир дё парле́ :",
+      "translation": "Гаррик выразил желание выступить:",
+      "explanation": "Manifester le désir — изъявить желание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— J’ai, fit-il en s’adressant au juge, une déclaration à faire.",
+      "pronunciation": "жэ́, фи-тиль а̃ садрэса̃ о жю́ж, юн дэкларасьо̃ а фэ́р.",
+      "translation": "— У меня, — сказал он, обращаясь к судье, — есть заявление.",
+      "explanation": "Avoir une déclaration à faire — иметь заявление, которое нужно сделать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Le prisonnier était aussitôt rendu libre, il quitta l’endroit qui lui était réservé",
+      "pronunciation": "лё призонье́ этэ осито ра̃дю ли́бр, иль кита ла̃друа ки люи этэ рэзэрвэ́",
+      "translation": "Узника тотчас освободили, он покинул отведённое ему место,",
+      "explanation": "Rendre libre — освободить (выпустить из огороженной скамьи подсудимых).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "pour monter à l’estrade des témoins.",
+      "pronunciation": "пур мо̃тэ а лестрад дэ тэмуэ́̃.",
+      "translation": "чтобы подняться на свидетельское возвышение.",
+      "explanation": "Monter à — подняться на.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "C’est en effet là l’une des curieuses dispositions de la loi anglaise,",
+      "pronunciation": "сэт а̃н эфэ ля́ люн дэ кюрьёз диспозисьо̃ дё ля луа а̃глэ́з,",
+      "translation": "Таково действительно одно из любопытных положений английского закона,",
+      "explanation": "Disposition de la loi — положение, норма закона.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "qui permet toujours à un inculpé de venir déposer",
+      "pronunciation": "ки пэрмэ тужу́р а œ̃н э̃кюльпэ́ дё вёнир дэпозэ́",
+      "translation": "которое всегда позволяет обвиняемому явиться и дать показания",
+      "explanation": "Déposer — в суде: давать свидетельские показания.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "comme un véritable témoin au procès même que l’on instruit contre lui.",
+      "pronunciation": "ком œ̃ вэритабль тэмуэ́̃ о просэ мэ́м кё ло̃н э̃стрюи ко̃тр люи́.",
+      "translation": "как настоящему свидетелю на самом процессе, который ведётся против него.",
+      "explanation": "Instruire un procès — вести судебное разбирательство/дело.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Après s’être recueilli un instant,",
+      "pronunciation": "апрэ сэтр рёкёйи œ̃н э̃ста́̃,",
+      "translation": "Сосредоточившись на мгновение,",
+      "explanation": "Se recueillir — собраться с мыслями, сосредоточиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Garrick, calmement, posément, mais sur le ton de la plus grande sincérité, déclara :",
+      "pronunciation": "Гари́к, кальмёма́̃, позэма́̃, мэ сюр лё то̃ дё ля плю гра̃д сэ̃сэритэ́, дэклара́ :",
+      "translation": "Гаррик спокойно, рассудительно, но тоном величайшей искренности заявил:",
+      "explanation": "Posément — степенно, рассудительно, неторопливо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Je jure être innocent du crime qui m’est reproché. Ma femme,",
+      "pronunciation": "жё жюр этр иноса̃ дю кри́м ки мэ рёпрошэ́. Ма фа́м,",
+      "translation": "— Клянусь, что я невиновен в преступлении, которое мне вменяется. Моя жена,",
+      "explanation": "Jurer + inf. — клясться, что (при совпадении подлежащего).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mme Garrick, m’a brusquement quitté sans me prévenir et uniquement",
+      "pronunciation": "мадам Гари́к, ма брюскёма̃ китэ́ са̃ мё прэвни́р э юникма́̃",
+      "translation": "г-жа Гаррик, внезапно покинула меня, не предупредив, и единственно",
+      "explanation": "Brusquement — резко, внезапно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "parce qu’elle était jalouse de l’amour que j’éprouve pour une autre personne.",
+      "pronunciation": "пар скэль этэ жалу́з дё ляму́р кё жэпрув пур юн отр пэрсо́н.",
+      "translation": "потому что ревновала к любви, которую я питаю к другой особе.",
+      "explanation": "Éprouver de l’amour pour — испытывать любовь к.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Les apparences sont évidemment contre moi puisque j’ai été arrêté",
+      "pronunciation": "лэз апара̃с со̃т эвидама̃ ко̃тр муа́ пюискё жэ этэ арэтэ́",
+      "translation": "Видимость, очевидно, против меня, поскольку я был арестован",
+      "explanation": "Les apparences sont contre moi — все внешние признаки/видимость против меня.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "au moment où je semblais être en fuite.",
+      "pronunciation": "о мома̃ у жё са̃бле этр а̃ фюи́т.",
+      "translation": "в тот момент, когда казалось, что я нахожусь в бегах.",
+      "explanation": "Être en fuite — находиться в бегах.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Il ne s’agit là que d’une coïncidence fâcheuse ;",
+      "pronunciation": "иль нё сажи ля́ кё дюн коэ̃сида̃с фашё́з ;",
+      "translation": "Здесь речь идёт лишь о досадном совпадении;",
+      "explanation": "Fâcheux, fâcheuse — досадный, прискорбный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "je partais en Amérique par hasard, n’ayant eu, en montant à bord du Victoria,",
+      "pronunciation": "жё партэ а̃н Амэрик пар аза́р, нэя̃ ю́, а̃ мо̃та̃ а бор дю Викториа́,",
+      "translation": "я отправлялся в Америку случайно, имея, когда поднимался на борт «Виктории»,",
+      "explanation": "Par hasard — случайно, по стечению обстоятельств.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que l’intention de rejoindre ma maîtresse qui croyait",
+      "pronunciation": "кё лэ̃та̃сьо̃ дё рёжуэ̃др ма мэтрэ́с ки круайе́",
+      "translation": "лишь намерение догнать мою возлюбленную, которая полагала,",
+      "explanation": "Rejoindre — догнать, присоединиться к.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "que son enfant avait été enlevé par son mari habitant le Canada.",
+      "pronunciation": "кё со̃н а̃фа́̃ авэ этэ а̃львэ́ пар со̃ мари́ абита̃ лё Канада́.",
+      "translation": "что её ребёнок был похищен её мужем, живущим в Канаде.",
+      "explanation": "Enlever — похитить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Si ma femme connaissait l’inculpation qui pèse sur moi, elle reviendrait.",
+      "pronunciation": "си ма фам конэсэ лэ̃кюльпасьо̃ ки пэз сюр муа́, эль рёвье̃дрэ́.",
+      "translation": "Если бы моя жена знала об обвинении, которое тяготеет надо мной, она бы вернулась.",
+      "explanation": "Условие II типа: Si + imparfait, conditionnel présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Je ne suppose pas qu’elle m’en veuille",
+      "pronunciation": "жё нё сюпоз па́ кэ́ль ма̃ вё́й",
+      "translation": "Я не предполагаю, чтобы она держала на меня зло",
+      "explanation": "En vouloir à qqn — сердиться, злиться на кого-либо (subjonctif: veuille).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "au point de me laisser condamner en se taisant…",
+      "pronunciation": "о пуэ̃ дё мё лесэ ко̃данэ́ а̃ сё тэза́̃…",
+      "translation": "до такой степени, чтобы дать осудить меня своим молчанием…",
+      "explanation": "Au point de — до такой степени, что. En se taisant — храня молчание (от se taire).",
+      "sceneBreakBefore": false
+    }
+  ]
+}

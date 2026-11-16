@@ -1,0 +1,185 @@
+{
+  "partNumber": 18,
+  "connectionNotes": [
+    "Показания Гаррика выслушаны в ледяном молчании, но сдержанность английской публики не позволяет угадать исход.",
+    "После коротких речей обвинения и защиты лорд Пилгрим произносит беспристрастное резюме для присяжных, и те удаляются на совещание."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "La déclaration de Garrick était accueillie avec un calme glacial,",
+      "pronunciation": "ля дэкларасьо̃ дё Гари́к этэ акёйи авэк œ̃ кальм глясья́ль,",
+      "translation": "Заявление Гаррика было встречено с ледяным спокойствием,",
+      "explanation": "Calme glacial — ледяное спокойствие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et c’était dans un silence absolu",
+      "pronunciation": "э сэтэ да̃з œ̃ силя̃с апсолю́",
+      "translation": "и в абсолютной тишине",
+      "explanation": "Выделительный оборот c’est ... que (в imparfait: c’était ... que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que l’accusé regagnait sa place au milieu de la salle d’audience.",
+      "pronunciation": "кё лакюзэ рёганье са пла́с о мильё дё ля саль додья́̃с.",
+      "translation": "обвиняемый возвращался на своё место посреди зала заседаний.",
+      "explanation": "Regagner sa place — вернуться на своё место.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Toutefois on ne pouvait rien préjuger de cette attitude du public,",
+      "pronunciation": "тутфуа́ о̃ нё пувэ рье̃ прэжюжэ́ дё сэт атитюд дю пюбли́к,",
+      "translation": "Однако нельзя было ничего заранее заключить по такому поведению публики,",
+      "explanation": "Préjuger de — судить заранее, делать преждевременные выводы о.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "moins encore de celle des jurés.",
+      "pronunciation": "муэ̃з а̃ко́р дё сэль дэ жюрэ́.",
+      "translation": "и ещё меньше — по поведению присяжных.",
+      "explanation": "Celle заменяет l’attitude.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le peuple anglais, non seulement est très froid,",
+      "pronunciation": "лё пёпль а̃глэ́, но̃ сёльма̃ э трэ фруа́,",
+      "translation": "Английский народ не только очень сдержан,",
+      "explanation": "Froid — здесь «хладнокровный, сдержанный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "non seulement il manifeste rarement ses impressions par des démonstrations extérieures,",
+      "pronunciation": "но̃ сёльма̃ иль манифэ́ст рарма̃ сэз э̃прэсьо̃ пар дэ дэмо̃страсьо̃з экстэрьё́р,",
+      "translation": "не только редко выражает свои впечатления внешними проявлениями,",
+      "explanation": "Démonstrations extérieures — внешние проявления чувств.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "mais encore il est trop respectueux de la justice pour se permettre",
+      "pronunciation": "мэз а̃ко́р иль э тро рэспэктюё дё ля жюсти́с пур сё пэрмэ́тр",
+      "translation": "но он также слишком уважает правосудие, чтобы позволить себе",
+      "explanation": "Trop ... pour + inf. — слишком ... чтобы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "de manifester son sentiment intime dans un lieu comme un tribunal,",
+      "pronunciation": "дё манифэстэ со̃ са̃тима̃ э̃ти́м да̃з œ̃ льё ком œ̃ трибюна́ль,",
+      "translation": "выражать своё внутреннее чувство в таком месте, как суд,",
+      "explanation": "Sentiment intime — сокровенное, внутреннее мнение/чувство.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "où des jurés sont spécialement chargés d’avoir un avis motivé",
+      "pronunciation": "у дэ жюрэ́ со̃ спэсьяльма̃ шаржэ давуар œ̃н ави мотивэ́",
+      "translation": "где присяжным специально поручено иметь обоснованное мнение",
+      "explanation": "Avis motivé — мотивированное, обоснованное суждение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et de se prononcer en connaissance de cause.",
+      "pronunciation": "э дё сё проно̃сэ а̃ конэса̃с дё ко́з.",
+      "translation": "и вынести решение со знанием дела.",
+      "explanation": "En connaissance de cause — со знанием дела (устойчивое выражение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "En l’espace d’une demi-heure, les avocats intéressés présentèrent le réquisitoire et la défense,",
+      "pronunciation": "а̃ леспа́с дюн дёми-œ́р, лэз авоказ э̃тэрэсэ́ прэза̃тэ́р лё рэкизитуар э ля дэфа́̃с,",
+      "translation": "В течение получаса заинтересованные адвокаты представили обвинительную и защитительную речи,",
+      "explanation": "En l’espace de — за промежуток времени, в течение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "puis le juge-président, qui jusqu’alors n’avait fait qu’assister aux débats,",
+      "pronunciation": "пюи лё жюж-прэзида́̃, ки жюскало́р навэ фэ касистэ о дэба́,",
+      "translation": "затем председательствующий судья, который до тех пор лишь присутствовал на прениях,",
+      "explanation": "Jusqu’alors — до тех пор.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "se contentant de les présider, prenant exclusivement des notes, intervint enfin.",
+      "pronunciation": "сё ко̃та̃та̃ дё лэ прэзидэ́, прёна̃ эксклюзивма̃ дэ но́т, э̃тэрвэ̃ а̃фэ́̃.",
+      "translation": "ограничиваясь председательствованием и ведя исключительно записи, наконец вступил в дело.",
+      "explanation": "Se contenter de — довольствоваться, ограничиваться чем-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Lord Pilgrim, d’une voix lente et monotone, à l’usage des jurés,",
+      "pronunciation": "лорд Пильгри́м, дюн вуа ла̃т э моното́н, а люзаж дэ жюрэ́,",
+      "translation": "Лорд Пилгрим медленным и монотонным голосом, для сведения присяжных,",
+      "explanation": "À l’usage de — для пользования/сведения кого-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "résuma l’affaire, telle qu’il la comprenait.",
+      "pronunciation": "рэзюма лафэ́р, тэль киль ля ко̃прёнэ́.",
+      "translation": "подытожил дело так, как он его понимал.",
+      "explanation": "Напутственное слово судьи присяжным (summing-up).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Résumé impartial mais précis, au cours duquel le haut magistrat plaça",
+      "pronunciation": "рэзюмэ э̃парсьяль мэ прэси́, о кур дюкэ́ль лё о мажистра пляса́",
+      "translation": "Беспристрастное, но точное резюме, в ходе которого высокий судья поставил",
+      "explanation": "Haut magistrat — высокопоставленный судья.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "en parallèle les médiocres arguments invoqués d’une part par Garrick et la défense,",
+      "pronunciation": "а̃ паралэ́ль лэ мэдьокрз аргюма̃ э̃вокэ́ дюн па́р пар Гари́к э ля дэфа́̃с,",
+      "translation": "в сравнение слабые доводы, приведённые, с одной стороны, Гарриком и защитой,",
+      "explanation": "Placer en parallèle — сопоставить, поставить рядом. Médiocre — посредственный, неубедительный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "de l’autre les preuves et les présomptions qu’avait su réunir contre l’accusé,",
+      "pronunciation": "дё ло́тр лэ прёв э лэ прэзо̃псьо́̃ кавэ сю рэюнир ко̃тр лакюзэ́,",
+      "translation": "а с другой — доказательства и улики, которые сумел собрать против обвиняемого",
+      "explanation": "Savoir + inf. — здесь «суметь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "l’avocat de l’accusation. Puis le Jury se retira : l’audience était suspendue.",
+      "pronunciation": "лавока дё лакюзасьо́̃. Пюи лё Жюри сё рётира́ : лодья̃с этэ сюспа̃дю́.",
+      "translation": "адвокат обвинения. Затем присяжные удалились: заседание было прервано.",
+      "explanation": "Suspendre l’audience — объявить перерыв в заседании.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "La salle des Assises se vida instantanément. Tous ceux qui avaient assisté",
+      "pronunciation": "ля саль дэз аси́з сё вида э̃ста̃танэма́̃. Ту сё́ ки авэ асистэ́",
+      "translation": "Зал суда присяжных мгновенно опустел. Все те, кто присутствовал",
+      "explanation": "Se vider — опустеть. Instantanément — мгновенно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à ce débat éprouvaient le besoin d’aller se dégourdir les jambes",
+      "pronunciation": "а сё дэба́ эпрувэ лё бёзуэ̃ дале сё дэгурдир лэ жа́̃б",
+      "translation": "на этих прениях, испытывали потребность пойти размять ноги",
+      "explanation": "Se dégourdir les jambes — размять ноги, пройтись.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

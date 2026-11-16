@@ -1,0 +1,185 @@
+{
+  "partNumber": 7,
+  "connectionNotes": [
+    "Появление Уолтера Гаррика (подлинное лицо которого — член Совета пяти Том Боб) и начало формального опроса личности.",
+    "Лорд Пилгрим ведёт допрос просто и буднично, без малейшей театральности."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "L’inculpé ne paraissait pas autrement ému, bien qu’un peu pâle.",
+      "pronunciation": "лэ̃кюльпэ́ нё парэсэ па отрёма̃ эмю́, бье̃ кœ̃ пё па́ль.",
+      "translation": "Обвиняемый не казался особенно взволнованным, хотя и был немного бледен.",
+      "explanation": "Pas autrement — не особенно, не слишком. Inculpé — обвиняемый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Sans indifférence exagérée, de même que sans vanité aucune,",
+      "pronunciation": "са̃з э̃дифэра̃с эгзажэрэ́, дё мэм кё са̃ ванитэ окю́н,",
+      "translation": "Без преувеличенного безразличия, равно как и без всякого тщеславия,",
+      "explanation": "Sans vanité aucune — без малейшего тщеславия (постановка aucune после существительного усиливает отрицание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il jeta un rapide coup d’œil sur l’assistance",
+      "pronunciation": "иль жёта œ̃ рапид ку дё́й сюр ласиста́̃с",
+      "translation": "он бросил быстрый взгляд на публику,",
+      "explanation": "Assistance — здесь «присутствующие, публика в зале».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qui se trouvait groupée dans la petite salle.",
+      "pronunciation": "ки сё трувэ групэ да̃ ля пётит са́ль.",
+      "translation": "которая собралась в небольшом зале.",
+      "explanation": "Groupée — сгруппированная, собравшаяся.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Puis son attention se fixa sur le président.",
+      "pronunciation": "пюи со̃н ата̃сьо̃ сё фикса сюр лё прэзида́̃.",
+      "translation": "Затем его внимание остановилось на председателе.",
+      "explanation": "Se fixer sur — сосредоточиться на ком-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Lord Pilgrim, en effet, s’arrachant à son apparence de torpeur,",
+      "pronunciation": "лорд Пильгри́м, а̃н эфэ́, сараша̃ а со̃н апара̃с дё торпё́р,",
+      "translation": "Действительно, лорд Пилгрим, стряхнув с себя видимость оцепенения,",
+      "explanation": "S’arracher à — оторваться от, преодолеть. Torpeur — оцепенение, вялость.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "procéda aussitôt à l’interrogatoire d’identité du prévenu.",
+      "pronunciation": "просэда осито́ а лэ̃тэрогатуар дида̃титэ дю прэвёню́.",
+      "translation": "тотчас приступил к установлению личности подсудимого.",
+      "explanation": "Procéder à — приступить к. Interrogatoire d’identité — опрос для удостоверения личности.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Il faisait cela, ce lord Pilgrim, sur un ton si naturel,",
+      "pronunciation": "иль фёзэ сёля́, сё лорд Пильгри́м, сюр œ̃ то̃ си натюрэ́ль,",
+      "translation": "Он делал это, этот лорд Пилгрим, таким естественным тоном,",
+      "explanation": "Sur un ton — тоном, в такой манере.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "si simple que l’on aurait cru voir non point un magistrat",
+      "pronunciation": "си сэ́̃пль кё ло̃н орэ крю вуа́р но̃ пуэ̃ œ̃ мажистра́",
+      "translation": "столь просто, что можно было подумать, будто видишь перед собой вовсе не судью",
+      "explanation": "On aurait cru voir — можно было бы подумать, что видишь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et un accusé en présence, mais bien deux hommes d’égale importance,",
+      "pronunciation": "э œ̃н акюзэ а̃ прэза́̃с, мэ бье̃ дёз ом дэгаль э̃порта́̃с,",
+      "translation": "и обвиняемого, но двух людей равного положения,",
+      "explanation": "En présence — лицом к лицу, друг перед другом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "dont l’un questionnait l’autre dans leur intérêt commun.",
+      "pronunciation": "до̃ лœ̃ кэстьонэ ло́тр да̃ лёр э̃тэрэ комœ́̃.",
+      "translation": "из которых один расспрашивал другого в их общих интересах.",
+      "explanation": "Dont l’un ... l’autre — из которых один ... другого.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Voilà un gaillard, pensa Mirat en songeant à lord Pilgrim,",
+      "pronunciation": "вуаля œ̃ гая́р, па̃са Мира а̃ со̃жа̃ а лорд Пильгри́м,",
+      "translation": "— Вот малый, — подумал Мира о лорде Пилгриме,",
+      "explanation": "Gaillard — молодчина, малый (разговорно-фамильярная оценка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qui n’a pas l’air de tenir à l’opinion publique",
+      "pronunciation": "ки на па лэр дё тёнир а лопиньо̃ пюбли́к",
+      "translation": "который, похоже, не дорожит общественным мнением",
+      "explanation": "Tenir à — дорожить чем-либо, придавать значение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et qui ne paraît pas disposé à faire",
+      "pronunciation": "э ки нё парэ па диспозэ а фэ́р",
+      "translation": "и который не кажется расположенным пускать в ход",
+      "explanation": "Faire des mots — острить, блистать красноречием (продолжение в следующем кадре).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "des mots au cours de l’audience, pour se tailler une réclame personnelle.",
+      "pronunciation": "дэ мо́ о кур дё лодья́̃с, пур сё тайе юн рэклам пэрсонэ́ль.",
+      "translation": "остроты во время заседания, чтобы создать себе личную рекламу.",
+      "explanation": "Se tailler une réclame — снискать себе популярность, устроить саморекламу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Comment vous nommez-vous ?",
+      "pronunciation": "кома̃ ву номэ-ву́ ?",
+      "translation": "— Как вас зовут?",
+      "explanation": "Se nommer — называться, носить имя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Garrick, Walter.",
+      "pronunciation": "Гари́к, Уольтэ́р.",
+      "translation": "— Гаррик, Уолтер.",
+      "explanation": "Сухой официальный ответ: фамилия, затем имя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Votre âge ?",
+      "pronunciation": "вотр а́ж ?",
+      "translation": "— Ваш возраст?",
+      "explanation": "Краткий протокольный вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Trente-neuf ans.",
+      "pronunciation": "тра̃т-нёф а́̃.",
+      "translation": "— Тридцать девять лет.",
+      "explanation": "Связывание neuf + ans: [f] переходит в [v] или читается [нёф а̃] / [нёв а̃] (обычно в Trente-neuf ans допустимо [тра̃т-нёф а̃] или [тра̃т-нёв а̃]).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Votre profession ?",
+      "pronunciation": "вотр профасьо́̃ ?",
+      "translation": "— Ваша профессия?",
+      "explanation": "Протокольный вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Médecin-dentiste.",
+      "pronunciation": "мэдсэ̃-да̃ти́ст.",
+      "translation": "— Врач-дантист.",
+      "explanation": "Составное существительное с дефисом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Vous possédez, en effet, un diplôme délivré par une académie américaine,",
+      "pronunciation": "ву посэдэ́, а̃н эфэ́, œ̃ диплом дэливрэ пар юн акадэми амэрикэ́н,",
+      "translation": "— Вы действительно имеете диплом, выданный американской академией,",
+      "explanation": "Délivré par — выданный кем-либо (о документе).",
+      "sceneBreakBefore": false
+    }
+  ]
+}

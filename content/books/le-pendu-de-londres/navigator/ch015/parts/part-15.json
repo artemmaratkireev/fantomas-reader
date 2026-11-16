@@ -1,0 +1,185 @@
+{
+  "partNumber": 15,
+  "connectionNotes": [
+    "Том Боб (Гаррик) молча обменивается взглядом с Шепардом, не понимая, почему не явился Френч.",
+    "Тем временем обвинение вызывает остальных свидетелей (служанку Эдиту, бакалейщика Буша, кучера Сэмми) и судебно-медицинского эксперта."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mieux que personne, Tom Bob savait combien son collègue avait dû mettre d’acharnement",
+      "pronunciation": "мьё кё пэрсо́н, Том Боб савэ́ ко̃бье̃ со̃ коле́г авэ дю мэтр дашарнёма́̃",
+      "translation": "Лучше кого бы то ни было Том Боб знал, сколько упорства должен был вложить его коллега",
+      "explanation": "Mieux que personne — лучше всех. Acharnement — упорство, ожесточение. Здесь автор прямо называет Гаррика его настоящим именем Том Боб.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "à retrouver la femme de son camarade.",
+      "pronunciation": "а рётрувэ ля фам дё со̃ камара́д.",
+      "translation": "в поиски жены своего товарища.",
+      "explanation": "Mettre de l’acharnement à + inf. — упорно добиваться чего-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Si French avait télégraphié dans le sens que l’on savait,",
+      "pronunciation": "си Фрэнч авэ тэлэграфье́ да̃ ль са̃с кё ло̃ савэ́,",
+      "translation": "Если Френч телеграфировал в том смысле, о котором стало известно,",
+      "explanation": "Dans le sens que l’on savait — в известном нам смысле (отсылка к содержанию депеши).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "c’est qu’il avait une bonne nouvelle à apporter…",
+      "pronunciation": "сэ киль авэ юн бон нувэль а апортэ́…",
+      "translation": "то значит, у него была добрая весть…",
+      "explanation": "C’est que — значит, дело в том, что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Or, il manquait au rendez-vous… Cela était inadmissible.",
+      "pronunciation": "о́р, иль ма̃кэ о ра̃дэ-ву́… Сёля этэ инадмиси́бль.",
+      "translation": "И вот он не явился к назначенному часу… Это было немыслимо.",
+      "explanation": "Manquer au rendez-vous — не явиться на встречу/к сроку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Tom Bob jeta sur Shepard un coup d’œil interrogateur,",
+      "pronunciation": "Том Боб жёта сюр Шэпа́рд œ̃ ку дёй э̃тэрогатё́р,",
+      "translation": "Том Боб бросил на Шепарда вопросительный взгляд,",
+      "explanation": "Coup d’œil interrogateur — вопросительный взгляд.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "mais le détective éclairé en pleine lumière dans le box des témoins,",
+      "pronunciation": "мэ лё дэтэкти́в эклэрэ а̃ плэн люмье́р да̃ лё бокс дэ тэмуэ́̃,",
+      "translation": "но сыщик, освещённый ярким светом в свидетельской кабине,",
+      "explanation": "Box des témoins — свидетельская трибуна/кабина.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "ne sourcilla pas à l’interrogation muette de l’individu qui, peut-être jusqu’alors,",
+      "pronunciation": "нё сурсия па́ а лэ̃тэрогасьо̃ мюэ́т дё лэ̃дивидю́ ки́, пёт-этр жюскало́р,",
+      "translation": "и бровью не повёл на немой вопрос человека, который, возможно, до тех пор",
+      "explanation": "Ne pas sourciller — не моргнуть, не повести бровью.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "avait été pour lui un chef, mais qui désormais n’était plus qu’un accusé",
+      "pronunciation": "авэ этэ пур люи œ̃ шэ́ф, мэ ки дэзормэ нэтэ плю кœ̃н акюзэ́",
+      "translation": "был для него начальником, но отныне оставался лишь обвиняемым,",
+      "explanation": "Désormais — отныне, впредь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "sur le sort duquel la justice devait se prononcer.",
+      "pronunciation": "сюр лё сор дюкэ́ль ля жюстис дёвэ сё проно̃сэ́.",
+      "translation": "о судьбе которого правосудие должно было вынести решение.",
+      "explanation": "Duquel — муж. род от lequel с предлогом de (относится к un accusé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "En attendant l’arrivée si désirée de French, l’accusation avait décidé de faire défiler",
+      "pronunciation": "а̃н ата̃да̃ ларивэ си дэзирэ дё Фрэ́нч, лакюзасьо̃ авэ дэсидэ дё фэр дэфиле́",
+      "translation": "В ожидании столь желанного прибытия Френча обвинение решило пропустить чередой",
+      "explanation": "Faire défiler — вызывать одного за другим, пропустить вереницей.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "devant le jury un certain nombre de témoins à charge.",
+      "pronunciation": "дёва̃ лё жюри́ œ̃ сэртэ̃ но̃бр дё тэмуэ̃ а ша́рж.",
+      "translation": "перед присяжными некоторое число свидетелей обвинения.",
+      "explanation": "Témoins à charge — свидетели обвинения (в отличие от témoins à décharge — свидетелей защиты).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’était Miss Editha, la bonne du couple Garrick,",
+      "pronunciation": "сэтэ мис Эдита́, ля бон дю купль Гари́к,",
+      "translation": "Это была мисс Эдита, служанка четы Гарриков,",
+      "explanation": "La bonne — горничная, служанка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "dont les déclarations allaient produire une énorme impression. Ensuite l’épicier Bouch,",
+      "pronunciation": "до̃ лэ дэкларасьо̃ алэ продюир юн энорм э̃прэсьо́̃. А̃сюи́т лепиcье Бу́ш,",
+      "translation": "показания которой должны были произвести огромное впечатление. Затем бакалейщик Буш,",
+      "explanation": "Épicier — бакалейщик, владелец продовольственной лавки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dans la boutique duquel il était d’usage de venir jaser.",
+      "pronunciation": "да̃ ля бутик дюкэ́ль иль этэ дюзаж дё вёнир жазэ́.",
+      "translation": "в лавку которого было принято заходить поболтать.",
+      "explanation": "Jaser — болтать, судачить, сплетничать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Puis le cocher Sammy",
+      "pronunciation": "пюи лё кошэ Сэми́",
+      "translation": "Затем кучер Сэмми,",
+      "explanation": "Cocher — кучер, извозчик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qui, comme d’ailleurs l’épicier, croyait fermement à la culpabilité du docteur.",
+      "pronunciation": "ки́, ком дайё́р лепиcье́, круайе фэрмёма̃ а ля кюльпабилитэ дю доктё́р.",
+      "translation": "который, как, впрочем, и бакалейщик, твёрдо верил в виновность доктора.",
+      "explanation": "Fermement — твёрдо, непоколебимо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "L’expert commis pour examiner les vestiges humains trouvés dans la cave,",
+      "pronunciation": "лекспэр коми́ пур эгзаминэ лэ вэстиж зюмэ̃ трувэ да̃ ля ка́в,",
+      "translation": "Эксперт, назначенный осмотреть человеческие останки, найденные в подвале,",
+      "explanation": "Commis — причастие от commettre: назначенный, уполномоченный (судом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "fut formel également. Il s’agissait là des restes d’un corps",
+      "pronunciation": "фю формэль эгальма́̃. Иль сажисэ ля́ дэ рэст дœ̃ ко́р",
+      "translation": "также был категоричен. Речь шла об останках тела,",
+      "explanation": "Être formel — быть категоричным, недвусмысленным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "qui avait été plongé dans un bain chimique, après avoir été calciné.",
+      "pronunciation": "ки авэ этэ пло̃жэ да̃з œ̃ бэ̃ шими́к, апрэз авуар этэ кальсинэ́.",
+      "translation": "которое было погружено в химический раствор после того, как его обожгли.",
+      "explanation": "Calciné — обожжённый, превращённый в золу/пепел.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il n’était plus possible d’identifier le sexe de la victime,",
+      "pronunciation": "иль нэтэ плю поси́бль дида̃тифье лё сэкс дё ля викти́м,",
+      "translation": "Установить пол жертвы уже не представлялось возможным,",
+      "explanation": "Identifier — опознать, установить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "mais il y avait certainement eu une victime humaine.",
+      "pronunciation": "мэз иль явэ сэртэнма̃ ю́ юн виктим юмэ́н.",
+      "translation": "но человеческая жертва несомненно была.",
+      "explanation": "Il y avait eu — plus-que-parfait безличного оборота il y a.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

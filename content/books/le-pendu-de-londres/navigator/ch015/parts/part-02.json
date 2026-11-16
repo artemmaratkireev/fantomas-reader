@@ -1,0 +1,185 @@
+{
+  "partNumber": 2,
+  "connectionNotes": [
+    "Продолжение сцены в зале ожидания Олд-Бейли: Мира догоняет адвоката Кидни, который в общих чертах объясняет ему предварительные этапы дела Гаррика.",
+    "Упоминается расследование коронера и обыск в доме Гаррика в Патни, где в подвале были обнаружены человеческие останки."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les policiers, chargés de surveiller l’entrée, étaient particulièrement exigeants et difficiles ce jour-là,",
+      "pronunciation": "лэ полисье́, шаржэ дё сюрвэйе ла̃трэ́, этэ партикюльерма̃ эгзижа̃ э дифиси́ль сё жур-ля́,",
+      "translation": "Полицейские, которым было поручено охранять вход, были особенно требовательны и придирчивы в тот день,",
+      "explanation": "Chargés de — уполномоченные, которым поручено. Difficile в значении «придирчивый, строгий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "vu le grand nombre de ceux qui prétendaient assister au procès Garrick.",
+      "pronunciation": "вю лё гра̃ но́̃бр дё сё́ ки прэта̃дэ асистэ о просэ Гари́к.",
+      "translation": "ввиду большого числа тех, кто претендовал присутствовать на процессе Гаррика.",
+      "explanation": "Vu — предлог «ввиду, учитывая». Prétendre здесь — претендовать на что-либо, добиваться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mirat, après avoir gravi une série d’escaliers,",
+      "pronunciation": "Мира́, апрэз авуар грави́ юн сэри дэскалье́,",
+      "translation": "Мира, поднявшись по череде лестниц,",
+      "explanation": "Après avoir gravi — инфинитив прошедшего времени (поднявшись). Gravir — взбираться, подниматься.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "se trouvait donc dans la salle des Pas Perdus,",
+      "pronunciation": "сё трувэ до́̃к да̃ ля саль дэ па пэрдю́,",
+      "translation": "находился, таким образом, в зале потерянных шагов,",
+      "explanation": "Donc — итак, следовательно (возвращает к моменту, с которого началась глава).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "lorsqu’il avait aperçu son protecteur surgissant d’une salle d’audience voisine",
+      "pronunciation": "лорскиль авэ апэрсю́ со̃ протэктё́р сюржиса̃ дюн саль додья̃с вуази́н",
+      "translation": "когда заметил своего покровителя, появившегося из соседнего зала заседаний",
+      "explanation": "Surgissant — participe présent от surgir (внезапно появляться, выходить).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "avec, sous le bras, une énorme serviette bourrée de documents divers et portant,",
+      "pronunciation": "авэ́к, су ль бра́, юн энорм сэрвье́т бурэ дё докюма̃ дивэ́р э порта́̃,",
+      "translation": "с огромным портфелем под мышкой, набитым разными документами, и в",
+      "explanation": "Serviette — портфель для бумаг. Bourrée de — туго набитая чем-либо. Portant — имея на себе (одежду); продолжение в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "selon la règle qui impose cette tenue aux baristers,",
+      "pronunciation": "сёло̃ ля рэ́гль ки э̃поз сэт тёню́ о баристэ́р,",
+      "translation": "по правилу, которое предписывает это облачение барристерам,",
+      "explanation": "Baristers (точнее barristers) — английские адвокаты, имеющие право выступать в суде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "la robe noire plissée sur les épaules et la petite perruque blanche aux boucles frisées.",
+      "pronunciation": "ля роб нуа́р плисэ сюр лэз эпо́ль э ля пётит пэрюк бла́̃ш о букль фризэ́.",
+      "translation": "чёрную мантию со складками на плечах и маленький белый парик с завитыми локонами.",
+      "explanation": "Robe — судебная мантия. Plissée — плиссированная, в складках.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Maître Kidney, homme encore jeune, à l’œil pétillant, s’arrêta en reconnaissant son protégé.",
+      "pronunciation": "мэтр Кидни́, ом а̃кор жё́н, а лёй пэтия́̃, сарэта́ а̃ рёконэса̃ со̃ протэжэ́.",
+      "translation": "Мэтр Кидни, человек ещё молодой, с живым взглядом, остановился, узнав своего подопечного.",
+      "explanation": "À l’œil pétillant — с искрящимся, живым взглядом. En reconnaissant — gérondif: узнав.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Il lui tendit la main.",
+      "pronunciation": "иль люи та̃ди ля мэ́̃.",
+      "translation": "Он протянул ему руку.",
+      "explanation": "Tendre la main à qqn — протянуть руку кому-либо (приветствие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Cependant Mirat, très à son affaire, demandait à son interlocuteur quelques renseignements « techniques ».",
+      "pronunciation": "сёпа̃да̃ Мира́, трэз а со̃н афэ́р, дёма̃дэ а со̃н э̃тэрлокютёр кэльк ра̃сэньма̃ тэкни́к.",
+      "translation": "Между тем Мира, весь погружённый в своё дело, спрашивал у собеседника некоторые «технические» сведения.",
+      "explanation": "Être à son affaire — быть целиком занятым своим делом, знать, что делаешь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Sept semaines à peine s’étaient écoulées depuis l’arrestation du dentiste.",
+      "pronunciation": "сэт сёмэ́н а пэн сэтэ экулэ́ дёпюи ларэстасьо̃ дю да̃ти́ст.",
+      "translation": "Едва прошло семь недель со времени ареста дантиста.",
+      "explanation": "À peine — едва. S’écouler — протекать, проходить (о времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Votre justice est expéditive ?",
+      "pronunciation": "вотр жюсти́с эт экспидити́в ?",
+      "translation": "— Ваше правосудие столь стремительно?",
+      "explanation": "Expéditif, expéditive — скорый, быстрый (в делах, судопроизводстве).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— En effet… ce qui ne l’empêche pas d’être fort compliquée, et dans ses manifestations,",
+      "pronunciation": "а̃н эфэ́… сё ки нё ла̃пэш па́ дэтр фор ко̃пликэ́, э да̃ сэ манифэстасьо́̃,",
+      "translation": "— Действительно… что не мешает ему быть весьма сложным, а в своих проявлениях",
+      "explanation": "En effet — действительно, в самом деле. Fort — здесь наречие «весьма, очень».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "quelque peu bizarre, de nature à vous surprendre, vous autres Français.",
+      "pronunciation": "кэльк пё биза́р, дё натюр а ву сюрпра́̃др, вуз отр фра̃сэ́.",
+      "translation": "несколько странным, способным удивить вас, французов.",
+      "explanation": "De nature à — такого свойства, чтобы; способный (сделать что-либо). Vous autres Français — вы, французы (усилительное autres).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Vraiment ?",
+      "pronunciation": "врэма́̃ ?",
+      "translation": "— Неужели?",
+      "explanation": "Короткая реплика удивления: «Правда? Неужели?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Le jury présidé par le coroner a décidé qu’il y avait crime.",
+      "pronunciation": "лё жюри́ прэзидэ пар лё коронэ́р а дэсидэ киль явэ кри́м.",
+      "translation": "— Жюри под председательством коронера постановило, что имело место преступление.",
+      "explanation": "Coroner — английский следователь по делам о насильственной или внезапной смерти.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Garrick a été maintenu sous les verrous. L’instruction a été ouverte.",
+      "pronunciation": "Гари́к а этэ мэ̃тню су лэ вэру́. Лэ̃стрюксьо́̃ а этэ увэ́рт.",
+      "translation": "Гаррика оставили под стражей. Было открыто следствие.",
+      "explanation": "Sous les verrous — под замком, под стражей (verrou — засов).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Ce qui a permis de retrouver des restes humains",
+      "pronunciation": "сё ки а пэрми́ дё рётрувэ дэ рэст зюмэ́̃",
+      "translation": "Что позволило обнаружить человеческие останки",
+      "explanation": "Restes humains — человеческие останки (в произношении связка [z] после des или без неё в беглой речи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "dans la cave de Garrick à Putney !",
+      "pronunciation": "да̃ ля кав дё Гари́к а Патни́ !",
+      "translation": "в подвале Гаррика в Патни!",
+      "explanation": "Putney — район на юго-западе Лондона, где жил Гаррик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Oui, et ça prouve quoi ? Qu’en pensez-vous ?",
+      "pronunciation": "уи́, э са прув куа́ ? ка̃ па̃сэ-ву́ ?",
+      "translation": "— Да, и что это доказывает? Что вы об этом думаете?",
+      "explanation": "Ça — разговорная форма от cela. En в qu’en pensez-vous заменяет de cela.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Maître Kidney, très réservé, répondit :",
+      "pronunciation": "мэтр Кидни́, трэ рэзэрвэ́, рэпо̃ди́ :",
+      "translation": "Мэтр Кидни, весьма сдержанно, ответил:",
+      "explanation": "Réservé — сдержанный, осторожный в суждениях.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

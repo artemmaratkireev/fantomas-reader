@@ -1,0 +1,185 @@
+{
+  "partNumber": 9,
+  "connectionNotes": [
+    "Мира недоумевает по поводу странных недомолвок английского следствия и переключает внимание на секретаря суда (Clerk of the Court).",
+    "Начинается чтение обвинительного акта: излагается исчезновение миссис Гаррик из дома в Патни 17 апреля."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Parbleu, grommelait en lui-même le journaliste français, si la Justice est expéditive en Angleterre,",
+      "pronunciation": "парблё́, громле а̃ люи-мэ́м лё журналист фра̃сэ́, си ля жюстис эт экспидитив а̃н А̃глетэ́р,",
+      "translation": "— Чёрт возьми, — ворчал про себя французский журналист, — если правосудие в Англии и скорое,",
+      "explanation": "Parbleu — эвфемистическое восклицание («чёрт возьми, ей-богу»). Grommeler — бормотать, ворчать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "les instructions m’ont l’air d’y être faites d’une drôle de façon.",
+      "pronunciation": "лэз э̃стрюксьо́̃ мо̃ лэр ди этр фэт дюн дроль дё фасо́̃.",
+      "translation": "следствия, похоже, ведутся там странным образом.",
+      "explanation": "Avoir l’air de — казаться, иметь вид. D’une drôle de façon — странным образом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Il revenait machinalement par la pensée au sous-entendu qui l’avait intrigué :",
+      "pronunciation": "иль рёвнэ машинальма̃ пар ля па̃сэ́ о суз-а̃та̃дю́ ки лавэ э̃тригэ́ :",
+      "translation": "Он невольно возвращался мыслями к намёку, который его заинтриговал:",
+      "explanation": "Sous-entendu — недомолвка, скрытый намёк.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Que diable pouvait être cette seconde profession de Garrick",
+      "pronunciation": "кё дья́бль пувэ этр сэт сёго̃д профасьо̃ дё Гари́к",
+      "translation": "Что за чёрт могла быть эта вторая профессия Гаррика,",
+      "explanation": "Que diable — что за чёрт, что бы это могло быть (усилительный вопрос).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "sur laquelle on se mettait d’accord pour ne pas en parler ?..",
+      "pronunciation": "сюр лякэ́ль о̃ сё мэтэ дако́р пур нё паз а̃ парле́ ?..",
+      "translation": "о которой договорились не говорить?..",
+      "explanation": "Se mettre d’accord — договориться, прийти к согласию. В оригинале двуточие ?.. сохранено без изменений.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le journaliste eut beau interroger ses voisins,",
+      "pronunciation": "лё журналист ю бо́ э̃тэрожэ сэ вуазэ́̃,",
+      "translation": "Как журналист ни расспрашивал своих соседей,",
+      "explanation": "Avoir beau + inf. — напрасно делать что-либо, сколько ни делать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ceux-ci n’en savaient rien, et d’ailleurs n’y attachaient aucune importance.",
+      "pronunciation": "сё-си на̃ савэ рье́̃, э дайё́р ни аташэ окюн э̃порта́̃с.",
+      "translation": "те ничего об этом не знали и, впрочем, не придавали этому никакого значения.",
+      "explanation": "Attacher de l’importance à — придавать значение чему-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "L’attention de Mirat fut encore une fois captivée par l’intervention",
+      "pronunciation": "лата̃сьо̃ дё Мира́ фю а̃кор юн фуа каптивэ́ пар лэ̃тэрва̃сьо́̃",
+      "translation": "Внимание Мира вновь было захвачено выступлением",
+      "explanation": "Captivée — захваченное, прикованное. Intervention — вмешательство, выступление.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "dans l’affaire d’un vieil homme à lunettes d’or",
+      "pronunciation": "да̃ лафэ́р дœ̃ вьей о́м а люнэт до́р",
+      "translation": "в деле старика в золотых очках,",
+      "explanation": "À lunettes d’or — в золотой оправе (очках).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui, d’une voix chevrotante, s’était levé pour lire un document.",
+      "pronunciation": "ки́, дюн вуа шёврота́̃т, сэтэ лёвэ́ пур лир œ̃ докюма́̃.",
+      "translation": "который дрожащим голосом поднялся, чтобы прочесть документ.",
+      "explanation": "Voix chevrotante — дребезжащий, старческий дрожащий голос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "C’était l’équivalent du greffier de nos cours d’assises, le Clerk of the Court,",
+      "pronunciation": "сэтэ лекиваля̃ дю грэфье дё но кур даси́з, лё Клёрк ов зё Ку́рт,",
+      "translation": "Это был аналог секретаря наших судов присяжных — Clerk of the Court,",
+      "explanation": "Clerk of the Court — секретарь суда в английской судебной системе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "personnage chargé de la lecture de l’acte d’accusation.",
+      "pronunciation": "пэрсонаж шаржэ дё ля лектюр дё лакт дакюзасьо́̃.",
+      "translation": "лицо, обязанное зачитывать обвинительный акт.",
+      "explanation": "Acte d’accusation — обвинительный акт.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Le document était bref, contrairement à ceux que rédigent les bureaucrates français,",
+      "pronunciation": "лё докюма̃ этэ брэ́ф, ко̃трэрма̃ а сё́ кё рэдиж лэ бюрократ фра̃сэ́,",
+      "translation": "Документ был краток, в отличие от тех, что составляют французские бюрократы,",
+      "explanation": "Contrairement à — вопреки, в отличие от.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et contenait l’exposé aussi succinct que possible des faits reprochés à l’inculpé :",
+      "pronunciation": "э ко̃тнэ лексдозэ оси сюксэ̃ кё поси́бль дэ фэ рёпрошэ а лэ̃кюльпэ́ :",
+      "translation": "и содержал максимально сжатое изложение фактов, вменяемых обвиняемому:",
+      "explanation": "Succinct — сжатый, лаконичный (несмотря на ct, произносится [сюксэ̃]).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Le mercredi 17 avril les inspecteurs",
+      "pronunciation": "лё мэркрёди дис-сэт аври́ль лэз э̃спэктё́р",
+      "translation": "В среду 17 апреля инспекторы",
+      "explanation": "Начало текста обвинительного акта.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "de la police du District de Londres recueillaient, dans le quartier de Putney,",
+      "pronunciation": "дё ля полис дю дистрикт дё Ло́̃др рёкёйэ́, да̃ лё картье дё Патни́,",
+      "translation": "полиции Лондонского округа собрали в районе Патни",
+      "explanation": "Recueillir — собирать (сведения, слухи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "des bruits vagues et singuliers qu’ils faisaient préciser, interrogeant les fournisseurs,",
+      "pronunciation": "дэ брюи ваг э сэ̃гюлье́ киль фёзэ прэсизэ́, э̃тэрожа̃ лэ фурнисё́р,",
+      "translation": "смутные и странные слухи, которые они велели уточнить, опрашивая поставщиков,",
+      "explanation": "Bruits — здесь «слухи, толки». Fournisseurs — поставщики, торговцы (лавочники, доставлявшие товары в дом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "les domestiques et les voisins.",
+      "pronunciation": "лэ домэстик э лэ вуазэ́̃.",
+      "translation": "слуг и соседей.",
+      "explanation": "Domestiques — домашняя прислуга.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Il résultait de ces bruits qu’une certaine dame Garrick, épouse de",
+      "pronunciation": "иль рэзюльтэ дё сэ брюи́ кюн сэртэн дам Гари́к, эпуз дё",
+      "translation": "Из этих слухов следовало, что некая госпожа Гаррик, супруга",
+      "explanation": "Il résultait de — из этого следовало/вытекало. Продолжение (M. Garrick) в следующем кадре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "M. Garrick, médecin-dentiste, avait subitement disparu de chez elle,",
+      "pronunciation": "мёсьё Гари́к, мэдсэ̃-да̃ти́ст, авэ сюбитма̃ диспарю дё шэз э́ль,",
+      "translation": "г-на Гаррика, врача-дантиста, внезапно исчезла из своего дома,",
+      "explanation": "De chez elle — из своего дома.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "sans en avoir informé qui que ce fût.",
+      "pronunciation": "са̃з а̃н авуар э̃формэ ки кё сё фю́.",
+      "translation": "не уведомив об этом никого бы то ни было.",
+      "explanation": "Qui que ce fût — кого бы то ни было (subjonctif imparfait от être в устойчивом обороте).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Cette disparition causait de la surprise dans le quartier et aussi une certaine émotion,",
+      "pronunciation": "сэт диспарисьо̃ козэ дё ля сюрпри́з да̃ лё картье́ э оси юн сэртэн эмосьо́̃,",
+      "translation": "Это исчезновение вызывало удивление в квартале, а также некоторое волнение,",
+      "explanation": "Émotion — здесь «волнение, переполох».",
+      "sceneBreakBefore": false
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "partNumber": 4,
+  "connectionNotes": [
+    "Мира осматривает скромный зал суда и подробно рассматривает председательствующего судью — лорда Пилгрима.",
+    "Внешность лорда Пилгрима в красной мантии и огромном белом парике с вентиляционным клапаном на макушке кажется французу почти театральной."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "On se serait cru non point dans une Cour d’Assises",
+      "pronunciation": "о̃ сё сэрэ крю́ но̃ пуэ̃ да̃з юн кур даси́з",
+      "translation": "Можно было подумать, что находишься вовсе не в суде присяжных,",
+      "explanation": "On se serait cru — conditionnel passé от se croire: можно было вообразить себя. Non point — вовсе не.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "où on allait discuter de la vie d’un homme,",
+      "pronunciation": "у о̃н алэ дискютэ́ дё ля ви дœ̃н о́м,",
+      "translation": "где предстояло решать судьбу человеческой жизни,",
+      "explanation": "Discuter de la vie d’un homme — обсуждать жизнь человека (быть или не быть ей).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "mais à la justice de paix d’un petit tribunal de province.",
+      "pronunciation": "мэ а ля жюстис дё пэ́ дœ̃ пёти трибюналь дё провэ́̃с.",
+      "translation": "а в мировом суде маленького провинциального трибунала.",
+      "explanation": "Justice de paix — мировой суд (разбирающий мелкие дела).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Le mobilier très simple était en chêne clair, le local propre, peu meublé, nullement décoré…",
+      "pronunciation": "лё мобилье трэ сэ́̃пль этэ а̃ шэн клэ́р, лё локаль про́пр, пё мёблё́, нюльма̃ дэкорэ́…",
+      "translation": "Очень простая мебель была из светлого дуба, помещение — чистое, скудно обставленное, ничем не украшенное…",
+      "explanation": "En chêne clair — из светлого дуба. Nullement — ничуть, нисколько.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "En face de Mirat, sur une estrade assez élevée se trouvait le juge-président,",
+      "pronunciation": "а̃ фас дё Мира́, сюр юн эстрад асэ эльвэ́ сё трувэ лё жюж-прэзида́̃,",
+      "translation": "Напротив Мира, на довольно высоком возвышении находился председательствующий судья,",
+      "explanation": "Estrade — помост, возвышение. Juge-président — председательствующий судья.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "juge unique de l’affaire et, conformément à la loi, délégué par mandat spécial du souverain",
+      "pronunciation": "жюж юни́к дё лафэ́р э, ко̃формэма̃ а ля луа́, дэлэгэ пар ма̃да спэсьяль дю суврэ́̃",
+      "translation": "единоличный судья по делу и, согласно закону, назначенный особым поручением монарха,",
+      "explanation": "Conformément à la loi — в соответствии с законом. Souverain — государь, монарх.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "qui choisit les magistrats criminels parmi les membres de la Haute Cour de justice.",
+      "pronunciation": "ки шуази́ лэ мажистра криминэ́ль парми лэ ма̃бр дё ля от кур дё жюсти́с.",
+      "translation": "который выбирает судей по уголовным делам из числа членов Высокого суда.",
+      "explanation": "Magistrats criminels — судьи уголовного суда. Haute Cour de justice — Высокий суд правосудия.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "En considérant ce président, lord Pilgrim,",
+      "pronunciation": "а̃ ко̃сидэра̃ сё прэзида́̃, лорд Пильгри́м,",
+      "translation": "Разглядывая этого председателя, лорда Пилгрима,",
+      "explanation": "En considérant — gérondif: рассматривая, глядя на.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le journaliste français se croyait reporté aux années de son enfance",
+      "pronunciation": "лё журналист фра̃сэ́ сё круайе рёпортэ́ оз анэ дё со̃н а̃фа́̃с",
+      "translation": "французский журналист чувствовал себя перенесённым в годы своего детства,",
+      "explanation": "Se croire reporté à — чувствовать себя перенесённым в какое-либо время.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "où ses parents le menaient au théâtre voir des féeries.",
+      "pronunciation": "у сэ пара́̃ лё мэнэ о тэа́тр вуар дэ фэри́.",
+      "translation": "когда родители водили его в театр смотреть феерии.",
+      "explanation": "Féerie — театральное представление со сказочными эффектами, феерия.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Lord Pilgrim avait, en effet l’aspect d’un de ces rois débonnaires et joyeux,",
+      "pronunciation": "лорд Пильгри́м авэ́, а̃н эфэ́ ласпэ́ дœ̃ дё сэ руа дэбонэ́р э жуайё́,",
+      "translation": "Лорд Пилгрим действительно имел вид одного из тех добродушных и весёлых королей,",
+      "explanation": "Débonnaire — добродушный, кроткий, беззлобный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "comme on n’en voit qu’au théâtre.",
+      "pronunciation": "ком о̃ на̃ вуа́ ко тэа́тр.",
+      "translation": "каких можно увидеть только в театре.",
+      "explanation": "Ne ... que — только, лишь. En заменяет de tels rois.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Il avait une grosse figure ronde, complètement rasée,",
+      "pronunciation": "иль авэ юн грос фигюр ро́̃д, ко̃плетма̃ разэ́,",
+      "translation": "У него было крупное круглое лицо, гладко выбритое,",
+      "explanation": "Figure — лицо (обычное слово наряду с visage). Rasée — выбритое.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "au milieu de laquelle s’écrasait un nez épaté au-dessus de lèvres lippues.",
+      "pronunciation": "о мильё дё лякэ́ль сэкразэ œ̃ нэ эпатэ́ о-дёсю дё лэвр липю́.",
+      "translation": "посередине которого расплывался приплюснутый нос над толстыми губами.",
+      "explanation": "Nez épaté — приплюснутый, широкий нос. Lèvres lippues — отвислые, толстые губы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Peu solennel, sa longue robe rouge lui donnait l’aspect majestueux.",
+      "pronunciation": "пё солянэ́ль, са ло̃г роб ру́ж люи донэ ласпэ мажэстюё́.",
+      "translation": "Мало торжественный сам по себе, в длинной красной мантии он всё же казался величественным.",
+      "explanation": "Буквально: «мало торжественный, его длинная красная мантия придавала ему величественный вид» (лёгкий анаколуф оригинала).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Ce caractère, d’ailleurs, s’accroissait encore du fait que lord Pilgrim portait",
+      "pronunciation": "сё каракэтэ́р, дайё́р, сакруасэ а̃ко́р дю фэ кё лорд Пильгри́м портэ́",
+      "translation": "Эта особенность, впрочем, ещё усиливалась тем, что лорд Пилгрим носил",
+      "explanation": "S’accroître — возрастать, усиливаться (от accroître). Du fait que — от того факта, что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "sur la tête une énorme perruque blanche coiffée à la Louis XIV,",
+      "pronunciation": "сюр ля тэ́т юн энорм пэрюк бла́̃ш куафэ а ля Луи Като́рз,",
+      "translation": "на голове огромный белый парик, завитый на манер Людовика XIV,",
+      "explanation": "À la Louis XIV — в стиле эпохи Людовика XIV (XVII век).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "mais dont la noblesse de ligne, malheureusement, cessait d’impressionner dès que l’observateur s’apercevait",
+      "pronunciation": "мэ до̃ ля ноблес дё ли́нь, малёрёзма́̃, сэсэ дэ̃прэсьонэ́ дэ кё лобсэрватёр сапэрсёвэ́",
+      "translation": "но благородство линий которого, к сожалению, переставало впечатлять, как только наблюдатель замечал,",
+      "explanation": "Dès que — как только. S’apercevoir de — замечать, обнаруживать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qu’à son sommet se trouvait une petite soupape,",
+      "pronunciation": "ка со̃ сомэ́ сё трувэ юн пётит супа́п,",
+      "translation": "что на его макушке находился маленький клапан,",
+      "explanation": "Soupape — клапан, отдушина.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "que son propriétaire pouvait à son gré, au moyen d’une ficelle,",
+      "pronunciation": "кё со̃ проприетэ́р пувэ а со̃ грэ́, о муайе̃ дюн фисэ́ль,",
+      "translation": "который его владелец мог по своему желанию, с помощью верёвочки,",
+      "explanation": "À son gré — по своему усмотрению, когда пожелает. Au moyen de — посредством, при помощи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ouvrir et refermer afin de se donner de l’air sur le crâne.",
+      "pronunciation": "уврир э рёфэрмэ́ афэ̃ дё сё донэ дё лэ́р сюр лё кра́н.",
+      "translation": "открывать и снова закрывать, чтобы проветривать макушку.",
+      "explanation": "Se donner de l’air — впустить воздух, освежиться. Crâne — череп, темя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Devant lord Pilgrim se trouvait, dans un vase, dépourvu d’eau,",
+      "pronunciation": "дёва̃ лорд Пильгри́м сё трувэ́, да̃з œ̃ ва́з, дэпурвю до́,",
+      "translation": "Перед лордом Пилгримом стоял в вазе без воды",
+      "explanation": "Dépourvu de — лишённый чего-либо. Что именно стояло в вазе (маленький букет искусственных цветов), говорится в начале следующей части.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

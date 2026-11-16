@@ -1,0 +1,186 @@
+{
+  "partNumber": 1,
+  "connectionNotes": [
+    "Начало 15-й главы «Будет повешен за шею…»: действие переносится в лондонский суд Олд-Бейли, где начинается процесс над доктором Уолтером Гарриком (Томом Бобом).",
+    "Читатель смотрит на английское судопроизводство глазами французского корреспондента Мира из парижской газеты «La Capitale».",
+    "Магистрат, адвокат обвинения мэтр Кидни, обеспечивает журналисту пропуск в зал суда перед самым открытием заседания."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Hé, monsieur, cher maître… cher monsieur… ne vous sauvez pas comme cela !",
+      "pronunciation": "э, мёсьё́, шэр мэ́тр… шэр мёсьё́… нё ву совэ па́ ком сёля́ !",
+      "translation": "— Эй, сударь, дорогой мэтр… дорогой сударь… не убегайте же так!",
+      "explanation": "Обращение к адвокату: maître — традиционное французское обращение к юристам (мэтр). Se sauver в разговорной речи означает «убегать, удирать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Maître Kidney, voulez-vous m’accorder encore quelques secondes d’entretien ?",
+      "pronunciation": "мэтр Кидни́, вулэ-ву макордэ́ а̃ко́р кэльк сёго́̃д да̃трётье́̃ ?",
+      "translation": "Мэтр Кидни, не уделите ли вы мне ещё несколько секунд беседы?",
+      "explanation": "Вежливый вопрос с инверсией voulez-vous. Accorder un entretien — уделить беседу, дать аудиенцию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Dans la salle des Pas Perdus d’Old Bailey,",
+      "pronunciation": "да̃ ля саль дэ па пэрдю́ дОльд Бэли́,",
+      "translation": "В зале потерянных шагов Олд-Бейли",
+      "explanation": "Salle des Pas Perdus — фойе, зал ожидания в здании суда (букв. «зал напрасных шагов»). Old Bailey — Центральный уголовный суд Лондона.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "un jeune homme aux allures de Français se précipitait",
+      "pronunciation": "œ̃ жён о́м оз алю́р дё фра̃сэ́ сё прэсипитэ́",
+      "translation": "молодой человек с обликом француза устремлялся",
+      "explanation": "Aux allures de — с видом, с манерами кого-либо. Se précipiter — бросаться, спешно устремляться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "aux trousses de maître Kidney qui traversait hâtivement la vaste pièce.",
+      "pronunciation": "о тру́с дё мэтр Кидни́ ки травэрсэ ативма́̃ ля васт пье́с.",
+      "translation": "вслед за мэтром Кидни, который поспешно пересекал просторное помещение.",
+      "explanation": "Être / se précipiter aux trousses de qqn — броситься по пятам за кем-либо. Hâtivement — торопливо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Ce Français, M. Mirat, n’était autre qu’un envoyé spécial du journal parisien La Capitale.",
+      "pronunciation": "сё фра̃сэ́, мёсьё Мира́, нэтэ отр кœ̃н а̃вуайе спэсья́ль дю журналь паризье́̃ ля капита́ль.",
+      "translation": "Этот француз, г-н Мира, был не кем иным, как специальным корреспондентом парижской газеты «Ла Капиталь».",
+      "explanation": "N’était autre que — был не кем иным, как. Envoyé spécial — специальный корреспондент.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Ce reporter venait à Londres pour assister à l’audience sensationnelle",
+      "pronunciation": "сё рёпортэ́р вёнэ а Ло́̃др пур асистэ́ а лодья̃с са̃сасьонэ́ль",
+      "translation": "Этот репортёр приехал в Лондон, чтобы присутствовать на сенсационном заседании,",
+      "explanation": "Assister à — присутствовать при чём-либо (ложный друг переводчика: не «помогать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qui allait avoir lieu à la Cour d’Assises,",
+      "pronunciation": "ки алэ авуар льё́ а ля кур даси́з,",
+      "translation": "которое должно было состояться в суде присяжных,",
+      "explanation": "Allait avoir lieu — futur dans le passé: должно было состояться. Cour d’Assises — суд присяжных (французский термин, перенесённый на английский процесс).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et pendant laquelle on allait juger le fameux docteur Garrick.",
+      "pronunciation": "э па̃да̃ лякэ́ль о̃н алэ жюжэ́ лё фамё доктёр Гари́к.",
+      "translation": "и во время которого должны были судить знаменитого доктора Гаррика.",
+      "explanation": "Pendant laquelle — во время которого (относится к l’audience). Под именем доктора Гаррика скрывается Том Боб.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le journaliste français, sur la recommandation d’un ami commun,",
+      "pronunciation": "лё журналист фра̃сэ́, сюр ля рёкома̃дасьо́̃ дœ̃н ами комœ́̃,",
+      "translation": "Французский журналист по рекомендации общего друга",
+      "explanation": "Sur la recommandation de — по рекомендации кого-либо. Ami commun — общий друг.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "avait été mis la veille en relations",
+      "pronunciation": "авэ этэ ми́ ля вэ́й а̃ рёлясьо́̃",
+      "translation": "был сведён накануне",
+      "explanation": "Plus-que-parfait в пассиве: avait été mis en relations — был познакомилен, сведён. La veille — накануне.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "avec l’un des principaux avocats du procès, maître Kidney, qui allait d’ailleurs,",
+      "pronunciation": "авэк лœ̃ дэ прэ̃сипоз авока́ дю просэ́, мэтр Кидни́, ки алэ дайё́р,",
+      "translation": "с одним из главных адвокатов процесса, мэтром Кидни, который к тому же должен был",
+      "explanation": "D’ailleurs — впрочем, к тому же. Главная часть сказуемого (prendre la parole) следует в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "au cours de l’audience, prendre la parole pour soutenir l’accusation.",
+      "pronunciation": "о кур дё лодья́̃с, пра̃др ля паро́ль пур сутнир лакюзасьо́̃.",
+      "translation": "в ходе заседания взять слово, чтобы поддержать обвинение.",
+      "explanation": "Prendre la parole — взять слово, выступить. Soutenir l’accusation — поддерживать обвинение в суде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Grâce à cette présentation, le reporter avait obtenu la carte d’entrée",
+      "pronunciation": "грас а сэт прэза̃тасьо́̃, лё рёпортэр авэ обтёню́ ля карт да̃трэ́",
+      "translation": "Благодаря этому представлению репортёр получил входной билет,",
+      "explanation": "Grâce à — благодаря (положительная причина). Carte d’entrée — пропуск, входная карточка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qui allait lui permettre d’assister à l’affaire.",
+      "pronunciation": "ки алэ люи пэрмэ́тр дасистэ́ а лафэ́р.",
+      "translation": "который должен был позволить ему присутствовать на процессе.",
+      "explanation": "Permettre à qqn de faire qqch — позволить кому-либо сделать что-либо. Affaire здесь — судебное дело, процесс.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Une bonne heure avant l’ouverture de l’audience,",
+      "pronunciation": "юн бон œ́р ава̃ лувэртюр дё лодья́̃с,",
+      "translation": "Добрым часом раньше открытия заседания",
+      "explanation": "Une bonne heure — добрый час, целый час (с небольшим).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Mirat s’était rendu par les rues étroites du Strand au bâtiment d’Old Bailey,",
+      "pronunciation": "Мира сэтэ ра̃дю́ пар лэ рю этруа́т дю Стра́̃д о батима̃ дОльд Бэли́,",
+      "translation": "Мира отправился узкими улочками Стрэнда к зданию Олд-Бейли,",
+      "explanation": "Se rendre à — отправиться куда-либо. Strand — известная улица в центре Лондона.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "édifice d’architecture très sobre où se tiennent les assises de Londres.",
+      "pronunciation": "эдифис даршитэктюр трэ со́бр у сё тьен лэз асиз дё Ло́̃др.",
+      "translation": "зданию весьма строгой архитектуры, где проходят заседания лондонского суда присяжных.",
+      "explanation": "Sobre — сдержанный, строгий (об архитектуре). Se tenir — проводиться, проходить (о собрании, суде).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Dissimulé, ou tout comme, dans une rue étroite,",
+      "pronunciation": "дисимюлэ́, у ту ко́м, да̃з юн рю этруа́т,",
+      "translation": "Скрытый, или почти так, на узкой улице,",
+      "explanation": "Ou tout comme — или почти так, или вроде того (устойчивый разговорный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ce palais n’est pas accessible à tout le monde.",
+      "pronunciation": "сё палэ́ нэ паз аксэси́бль а ту ль мо́̃д.",
+      "translation": "этот дворец правосудия доступен не каждому.",
+      "explanation": "Palais (de justice) — здание суда. Tout le monde — все; pas ... à tout le monde — не всем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il faut, pour en franchir la porte,",
+      "pronunciation": "иль фо́, пур а̃ фра̃шир ля по́рт,",
+      "translation": "Нужно, чтобы переступить его порог,",
+      "explanation": "En здесь заменяет du palais (franchir la porte du palais — переступить порог здания).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "justifier d’une convocation écrite, ou alors présenter des justifications spéciales.",
+      "pronunciation": "жюстифье дюн ко̃вокасьо̃ экри́т, у ало́р прэза̃тэ дэ жюстификасьо̃ спэсья́ль.",
+      "translation": "предъявить письменную повестку или же представить особые основания.",
+      "explanation": "Justifier de qqch — документально подтвердить наличие чего-либо. Convocation écrite — письменный вызов, повестка.",
+      "sceneBreakBefore": false
+    }
+  ]
+}
