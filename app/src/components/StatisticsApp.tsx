@@ -6,7 +6,27 @@ import { settleStatistics } from '../lib/useReadingStatistics'
 
 const labels = { fr: 'Французский оригинал', pron: 'Произношение', ru: 'Русский перевод' }
 const duration = (ms: number) => `${Math.floor(ms / 3600000)} ч ${Math.floor(ms / 60000) % 60} мин ${Math.floor(ms / 1000) % 60} с`
-function Statistics() {
+function StatisticsPage({ words = false }: { words?: boolean }) {
+  const title = words ? 'Слова' : 'Статистика'
+  useEffect(() => {
+    document.title = `${title} — Фантомас`
+    document.getElementById('statistics-page-heading')?.focus()
+    window.scrollTo(0, 0)
+  }, [title])
+  return <main className="catalog">
+    <a className="back" href={words ? '#statistics' : '#books'}>{words ? 'К статистике' : 'К списку книг'}</a>
+    <h1 id="statistics-page-heading" tabIndex={-1}>{title}</h1>
+    {words ? <p>Статистика по словам пока не добавлена.</p> : (
+      <nav aria-label="Разделы статистики">
+        <ul>
+          <li><a href="#statistics/time">Время</a></li>
+          <li><a href="#statistics/words">Слова</a></li>
+        </ul>
+      </nav>
+    )}
+  </main>
+}
+function TimeStatistics() {
   const [history, setHistory] = useState<History>({ sessions: [], visits: [] })
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(true)
@@ -19,7 +39,7 @@ function Statistics() {
     finally { setLoading(false) }
   }
   useEffect(() => {
-    document.title = 'Статистика — Фантомас'
+    document.title = 'Время — Фантомас'
     document.getElementById('statistics-heading')?.focus()
     window.scrollTo(0, 0)
     void refresh()
@@ -46,8 +66,8 @@ function Statistics() {
     } catch (e) { setError(String(e)) } finally { setBusy(false) }
   }
   return <main className="catalog">
-    <a className="back" href="#books">К списку книг</a>
-    <h1 id="statistics-heading" tabIndex={-1}>Статистика</h1>
+    <a className="back" href="#statistics">К статистике</a>
+    <h1 id="statistics-heading" tabIndex={-1}>Время</h1>
     <p>История хранится локально в SQLite и сохраняется в IndexedDB этого браузера. Аккаунт не нужен; история не отправляется на сервер. Для другого браузера или устройства используйте резервную копию.</p>
     <p>Заход начинается с первого видимого кадра; выход из читалки или перезагрузка завершает его. Переходы между частями той же книги продолжают заход. Считаются показы, включая повторные, а не подтверждённое прочтение.</p>
     <p>Время учитывается в видимой вкладке с кадром, включая паузу автопереключения, но без открытой словарной подсказки. Если оставить страницу открытой, время продолжит идти. При аварийном закрытии возможна потеря данных после последнего успешного сохранения; контрольное сохранение выполняется каждые 5 секунд.</p>
@@ -88,6 +108,8 @@ export default function StatisticsApp() {
   return <>
     <nav aria-label="Разделы приложения" style={{ padding: '0.75rem 1rem', textAlign: 'right' }}><a href="#statistics">Статистика</a></nav>
     {error && <p role="alert">Не удалось сохранить статистику: {error}. Чтение доступно; история может быть неполной.</p>}
-    {hash === '#statistics' ? <Statistics /> : <App />}
+    {hash === '#statistics' ? <StatisticsPage />
+      : hash === '#statistics/time' ? <TimeStatistics />
+        : hash === '#statistics/words' ? <StatisticsPage words /> : <App />}
   </>
 }
