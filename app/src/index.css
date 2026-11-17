@@ -75,25 +75,41 @@ h2 { margin: 0 0 8px; font-size: 1.25rem; overflow-wrap: anywhere; }
 }
 .navigator-stage {
   margin: 28px 0 24px;
-  min-height: 180px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 12px;
 }
 .navigator-count {
   font-size: 0.95rem;
+  line-height: 1.3;
+  flex: 0 0 2.6em;
   color: #9fb0c7;
 }
 .scene-break {
   color: #9fb0c7;
   font-size: 1.1rem;
   letter-spacing: 0.25em;
+  margin-bottom: 12px;
 }
 .navigator-text {
+  height: 280px;
+  height: clamp(240px, 36svh, 360px);
+  flex: none;
+  min-width: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  padding: 12px 14px;
+  text-align: left;
   font-size: 20pt;
   line-height: 1.5;
   overflow-wrap: anywhere;
+}
+.navigator-text:focus-visible {
+  outline: 2px solid #8bd5ff;
+  outline-offset: 4px;
 }
 .nav-text-fr { color: #ffffff; }
 .nav-text-pron { color: #8bd5ff; }
@@ -117,10 +133,22 @@ h2 { margin: 0 0 8px; font-size: 1.25rem; overflow-wrap: anywhere; }
 }
 
 .navigator-controls {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 3rem;
   gap: 8px;
   margin-bottom: 20px;
+}
+.navigator-controls > .nav-btn,
+.navigator-controls > .nav-select {
+  min-width: 0;
+  width: 100%;
+  padding: 8px 6px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.navigator-controls > #mode {
+  grid-column: span 2;
 }
 .nav-btn,
 .nav-select {

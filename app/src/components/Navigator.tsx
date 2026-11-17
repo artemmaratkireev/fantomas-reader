@@ -61,6 +61,7 @@ export default function Navigator({
   const [hint, setHint] = useState<HintState | null>(null)
 
   const headingRef = useRef<HTMLHeadingElement>(null)
+  const textRef = useRef<HTMLDivElement>(null)
   const dialogRef = useRef<HTMLDialogElement>(null)
 
   const tocHref = `#books/${encodeURIComponent(bookId)}`
@@ -145,6 +146,10 @@ export default function Navigator({
   const fragments = partData?.fragments ?? []
   const currentFragment = fragments[fragmentIndex] ?? null
   const activeFrameType = frames[frameIndex] ?? 0
+
+  useEffect(() => {
+    if (textRef.current) textRef.current.scrollTop = 0
+  }, [requestKey, loading, fragmentIndex, activeFrameType])
 
   useReadingStatistics({
     bookId, chapterId, partNumber, fragmentIndex,
@@ -402,11 +407,18 @@ export default function Navigator({
           Фрагмент {fragmentIndex + 1} из {fragments.length} · кадр {frameIndex + 1} из {frames.length}
         </div>
 
-        {currentFragment?.sceneBreakBefore && (
-          <div className="scene-break" aria-label="Разделитель сцены">***</div>
-        )}
-
-        <div id="text" className={`navigator-text ${frameClass}`} lang={frameLang}>
+        <div
+          id="text"
+          ref={textRef}
+          className={`navigator-text ${frameClass}`}
+          lang={frameLang}
+          tabIndex={0}
+          role="region"
+          aria-label="Текст текущего кадра"
+        >
+          {currentFragment?.sceneBreakBefore && (
+            <div className="scene-break" aria-label="Разделитель сцены">***</div>
+          )}
           {activeFrameType === 0
             ? renderedFrench
             : activeFrameType === 1
