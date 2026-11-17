@@ -98,11 +98,12 @@ h2 { margin: 0 0 8px; font-size: 1.25rem; overflow-wrap: anywhere; }
   flex: none;
   min-width: 0;
   overflow-y: auto;
-  scrollbar-gutter: stable;
+  scrollbar-gutter: stable both-edges;
   border: 1px solid #ffffff;
   border-radius: 6px;
   padding: 12px 14px;
-  text-align: left;
+  text-align: center;
+  align-content: safe center;
   font-size: 20pt;
   line-height: 1.5;
   overflow-wrap: anywhere;
