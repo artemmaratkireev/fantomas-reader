@@ -24,7 +24,7 @@ function Statistics() {
     window.scrollTo(0, 0)
     void refresh()
   }, [])
-  const position = (p: Position) => <p>{p.chapter} · часть {p.part} · фрагмент {p.fragment} · {labels[p.kind]}<br />{p.excerpt}</p>
+  const position = (bookId: string, p: Position) => <p><a href={`#books/${encodeURIComponent(bookId)}/chapters/${encodeURIComponent(p.chapter)}/parts/${p.part}?fragment=${p.fragment}&frame=${encodeURIComponent(p.kind)}`}>{p.chapter} · часть {p.part} · фрагмент {p.fragment} · {labels[p.kind]}<br />{p.excerpt}</a></p>
   async function backup() {
     setBusy(true)
     try {
@@ -69,8 +69,8 @@ function Statistics() {
         <p>Начало: {new Date(s.started).toLocaleString('ru-RU')}<br />Последняя активность: {new Date(s.updated).toLocaleString('ru-RU')}<br />Завершение: {s.ended === null ? 'не зафиксировано' : new Date(s.ended).toLocaleString('ru-RU')}</p>
         <p>Время чтения: {duration(s.ms)}</p>
         <p>Кадров показано: {visits.length}. Французский оригинал: {counts('fr')}; произношение: {counts('pron')}; русский перевод: {counts('ru')}.</p>
-        <h3>Первый кадр захода</h3>{visits[0] ? position(visits[0].position) : <p>Нет данных</p>}
-        <h3>Последний кадр захода</h3>{visits.length ? position(visits[visits.length - 1].position) : <p>Нет данных</p>}
+        <h3>Первый кадр захода</h3>{visits[0] ? position(s.book, visits[0].position) : <p>Нет данных</p>}
+        <h3>Последний кадр захода</h3>{visits.length ? position(s.book, visits[visits.length - 1].position) : <p>Нет данных</p>}
       </li>
     })}</ol>
   </main>

@@ -22,6 +22,8 @@ interface NavigatorProps {
   bookId: string
   chapterId: string
   partNumber: number
+  initialFragment?: number
+  initialKind?: string
   onNavigatePart: (part: number) => void
 }
 
@@ -35,6 +37,8 @@ export default function Navigator({
   bookId,
   chapterId,
   partNumber,
+  initialFragment,
+  initialKind,
   onNavigatePart,
 }: NavigatorProps) {
   const [loadedKey, setLoadedKey] = useState('')
@@ -43,7 +47,7 @@ export default function Navigator({
   const [partData, setPartData] = useState<PartData | null>(null)
   const [reloadTick, setReloadTick] = useState(0)
 
-  const requestKey = `${bookId}:${chapterId}:${partNumber}:${reloadTick}`
+  const requestKey = `${bookId}:${chapterId}:${partNumber}:${initialFragment ?? ''}:${initialKind ?? ''}:${reloadTick}`
   const loading = loadedKey !== requestKey
 
   const [fragmentIndex, setFragmentIndex] = useState(0)
@@ -86,10 +90,18 @@ export default function Navigator({
 
         const data = await getPartData(chapterId, partNumber)
         if (cancelled) return
+        const targetFrame = ['fr', 'pron', 'ru'].indexOf(initialKind ?? '')
+        if (initialFragment !== undefined && (
+          !Number.isInteger(initialFragment) || initialFragment < 1 ||
+          initialFragment > (data?.fragments.length ?? 0) || targetFrame < 0
+        )) {
+          throw new Error('Кадр по этой ссылке не найден. Вернитесь в статистику или выберите часть в оглавлении.')
+        }
         setError(null)
         setPartData(data)
-        setFragmentIndex(0)
-        setFrameIndex(0)
+        setFragmentIndex(initialFragment === undefined ? 0 : initialFragment - 1)
+        setFrameIndex(initialFragment === undefined ? 0 : targetFrame)
+        if (initialFragment !== undefined) setMode('all')
         setHint(null)
         setLoadedKey(requestKey)
       } catch (err) {
@@ -103,7 +115,7 @@ export default function Navigator({
     return () => {
       cancelled = true
     }
-  }, [bookId, chapterId, partNumber, requestKey])
+  }, [bookId, chapterId, partNumber, initialFragment, initialKind, requestKey])
 
   useEffect(() => {
     if (!loading) {

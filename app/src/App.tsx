@@ -11,6 +11,7 @@ type Route =
   | { kind: 'navigator'; bookId: string; chapterId: string; partNumber: number }
 
 function parseHash(rawHash: string): Route {
+  rawHash = rawHash.split('?')[0]
   if (rawHash === '#books') return { kind: 'catalog' }
   if (!rawHash.startsWith('#books/')) return { kind: 'welcome' }
 
@@ -42,6 +43,8 @@ export default function App() {
   const heading = useRef<HTMLHeadingElement>(null)
 
   const route = parseHash(hash)
+  const query = new URLSearchParams(hash.includes('?') ? hash.slice(hash.indexOf('?') + 1) : '')
+  const hasFrameTarget = query.has('fragment') || query.has('frame')
   const book =
     route.kind === 'book' || route.kind === 'navigator'
       ? books.find((item) => item.id === route.bookId)
@@ -97,6 +100,8 @@ export default function App() {
         bookId={book.id}
         chapterId={route.chapterId}
         partNumber={route.partNumber}
+        initialFragment={hasFrameTarget ? Number(query.get('fragment')) : undefined}
+        initialKind={hasFrameTarget ? query.get('frame') ?? '' : undefined}
         onNavigatePart={(nextPart) => {
           window.location.hash = `#books/${encodeURIComponent(book.id)}/chapters/${encodeURIComponent(route.chapterId)}/parts/${nextPart}`
         }}
