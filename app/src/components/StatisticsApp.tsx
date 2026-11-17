@@ -19,7 +19,6 @@ function StatisticsPage() {
     <nav aria-label="Разделы статистики">
       <ul>
         <li><a href="#statistics/time">Время</a></li>
-        <li><a href="#statistics/words">Слова</a></li>
       </ul>
     </nav>
   </main>
@@ -103,11 +102,21 @@ export default function StatisticsApp() {
     window.addEventListener('reading-statistics-error', failure)
     return () => { window.removeEventListener('hashchange', sync); window.removeEventListener('reading-statistics-error', failure) }
   }, [])
+  const path = hash.split('?')[0]
+  useEffect(() => {
+    if (path === '#statistics/words') {
+      const suffix = hash.slice(path.length)
+      window.location.replace(`${window.location.pathname}${window.location.search}#words${suffix}`)
+    }
+  }, [hash, path])
   return <>
-    <nav aria-label="Разделы приложения" style={{ padding: '0.75rem 1rem', textAlign: 'right' }}><a href="#statistics">Статистика</a></nav>
+    <nav aria-label="Разделы приложения" style={{ padding: '0.75rem 1rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'flex-end', gap: '1.5rem' }}>
+      <a href="#words">Слова</a>
+      <a href="#statistics">Статистика</a>
+    </nav>
     {error && <p role="alert">Не удалось сохранить статистику: {error}. Чтение доступно; история может быть неполной.</p>}
     {hash === '#statistics' ? <StatisticsPage />
       : hash === '#statistics/time' ? <TimeStatistics />
-        : hash === '#statistics/words' ? <WordsStatistics /> : <App />}
+        : path === '#words' || path === '#statistics/words' ? <WordsStatistics hash={hash} /> : <App />}
   </>
 }

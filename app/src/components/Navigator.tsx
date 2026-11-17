@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useReadingStatistics } from '../lib/useReadingStatistics'
+import { partVocabulary } from '../lib/partVocabulary'
 import {
   getChapterMeta,
   getPartData,
@@ -65,6 +66,9 @@ export default function Navigator({
   const dialogRef = useRef<HTMLDialogElement>(null)
 
   const tocHref = `#books/${encodeURIComponent(bookId)}`
+  const hasVocabulary = partVocabulary.some((set) =>
+    set.bookId === bookId && set.chapterId === chapterId && set.partNumber === partNumber)
+  const wordsHref = `#words?book=${encodeURIComponent(bookId)}&chapter=${encodeURIComponent(chapterId)}&part=${partNumber}`
 
   useEffect(() => {
     let cancelled = false
@@ -488,6 +492,12 @@ export default function Navigator({
           <option value={8000}>8 с</option>
         </select>
       </section>
+
+      {isAtEnd && hasVocabulary && (
+        <p className="part-vocabulary-link" role="status">
+          Часть завершена. <a href={wordsHref}>Слова этой части</a>
+        </p>
+      )}
 
       <section className="navigator-notes">
         <div id="note" className="navigator-note">
