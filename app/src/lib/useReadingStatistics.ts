@@ -14,7 +14,11 @@ class Tracker {
   active = false
   allowed = false
   last = performance.now()
-  constructor(readonly book: string) {}
+  readonly book: string
+
+  constructor(book: string) {
+    this.book = book
+  }
   account() {
     const now = performance.now()
     const ms = Math.max(0, now - this.last)
