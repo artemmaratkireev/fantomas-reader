@@ -21,9 +21,9 @@ export default function WordsStatistics() {
         <p><a href={`#books/${encodeURIComponent(set.bookId)}/chapters/${encodeURIComponent(set.chapterId)}/parts/${set.partNumber}`}>Открыть часть в навигаторе</a></p>
         <ol>
           {set.words.map((word) => <li key={word.original} style={{ marginBottom: '1.25rem' }}>
-            <div lang="fr" style={{ fontSize: '20pt' }}><strong>{word.original}</strong></div>
-            <div lang="ru" style={{ color: '#8bd5ff', marginTop: '0.25rem', fontSize: '20pt' }}>{word.pronunciation}</div>
-            <div lang="ru" style={{ marginTop: '0.25rem', fontSize: '20pt' }}>{word.translation}</div>
+            <div lang="fr" style={{ fontSize: '16pt' }}><strong>{word.original}</strong></div>
+            <div lang="ru" style={{ color: '#8bd5ff', marginTop: '0.25rem', fontSize: '16pt' }}>{word.pronunciation}</div>
+            <div lang="ru" style={{ marginTop: '0.25rem', fontSize: '16pt' }}>{word.translation}</div>
           </li>)}
         </ol>
       </section>
