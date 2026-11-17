@@ -22,8 +22,8 @@ export default function WordsStatistics() {
         <ol>
           {set.words.map((word) => <li key={word.original} style={{ marginBottom: '1.25rem' }}>
             <div lang="fr"><strong>{word.original}</strong></div>
-            <div lang="ru" style={{ color: '#8bd5ff', marginTop: '0.25rem' }}>Произношение: {word.pronunciation}</div>
-            <div lang="ru" style={{ marginTop: '0.25rem' }}>Перевод: {word.translation}</div>
+            <div lang="ru" style={{ color: '#8bd5ff', marginTop: '0.25rem' }}>{word.pronunciation}</div>
+            <div lang="ru" style={{ marginTop: '0.25rem' }}>{word.translation}</div>
           </li>)}
         </ol>
       </section>
