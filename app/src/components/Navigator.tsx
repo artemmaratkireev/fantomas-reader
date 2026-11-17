@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useReadingStatistics } from '../lib/useReadingStatistics'
 import {
   getChapterMeta,
   getPartData,
@@ -132,6 +133,16 @@ export default function Navigator({
   const fragments = partData?.fragments ?? []
   const currentFragment = fragments[fragmentIndex] ?? null
   const activeFrameType = frames[frameIndex] ?? 0
+
+  useReadingStatistics({
+    bookId, chapterId, partNumber, fragmentIndex,
+    kind: activeFrameType,
+    text: !currentFragment ? '' : activeFrameType === 0
+      ? currentFragment.original : activeFrameType === 1
+        ? currentFragment.pronunciation : currentFragment.translation,
+    ready: !loading && !error && !!meta && !!currentFragment,
+    hintOpen: hint !== null,
+  })
 
   const stepNext = useCallback(() => {
     if (fragments.length === 0) return
