@@ -38,6 +38,10 @@ h1:focus { outline: none; }
 h2 { margin: 0 0 8px; font-size: 1.25rem; overflow-wrap: anywhere; }
 .book-list p { margin: 0; color: #bdc7d6; }
 
+nav[aria-label="Разделы статистики"] > ul > li + li {
+  margin-top: 12px;
+}
+
 /* Navigator */
 .navigator-shell {
   max-width: 860px;
