@@ -1,29 +1,27 @@
 import { useEffect, useState } from 'react'
 import books from 'virtual:library-toc'
 import App from '../App'
+import WordsStatistics from './WordsStatistics'
 import { exportHistory, importHistory, readHistory, type History, type Position } from '../lib/statisticsDb'
 import { settleStatistics } from '../lib/useReadingStatistics'
 
 const labels = { fr: 'Французский оригинал', pron: 'Произношение', ru: 'Русский перевод' }
 const duration = (ms: number) => `${Math.floor(ms / 3600000)} ч ${Math.floor(ms / 60000) % 60} мин ${Math.floor(ms / 1000) % 60} с`
-function StatisticsPage({ words = false }: { words?: boolean }) {
-  const title = words ? 'Слова' : 'Статистика'
+function StatisticsPage() {
   useEffect(() => {
-    document.title = `${title} — Фантомас`
+    document.title = 'Статистика — Фантомас'
     document.getElementById('statistics-page-heading')?.focus()
     window.scrollTo(0, 0)
-  }, [title])
+  }, [])
   return <main className="catalog">
-    <a className="back" href={words ? '#statistics' : '#books'}>{words ? 'К статистике' : 'К списку книг'}</a>
-    <h1 id="statistics-page-heading" tabIndex={-1}>{title}</h1>
-    {words ? <p>Статистика по словам пока не добавлена.</p> : (
-      <nav aria-label="Разделы статистики">
-        <ul>
-          <li><a href="#statistics/time">Время</a></li>
-          <li><a href="#statistics/words">Слова</a></li>
-        </ul>
-      </nav>
-    )}
+    <a className="back" href="#books">К списку книг</a>
+    <h1 id="statistics-page-heading" tabIndex={-1}>Статистика</h1>
+    <nav aria-label="Разделы статистики">
+      <ul>
+        <li><a href="#statistics/time">Время</a></li>
+        <li><a href="#statistics/words">Слова</a></li>
+      </ul>
+    </nav>
   </main>
 }
 function TimeStatistics() {
@@ -110,6 +108,6 @@ export default function StatisticsApp() {
     {error && <p role="alert">Не удалось сохранить статистику: {error}. Чтение доступно; история может быть неполной.</p>}
     {hash === '#statistics' ? <StatisticsPage />
       : hash === '#statistics/time' ? <TimeStatistics />
-        : hash === '#statistics/words' ? <StatisticsPage words /> : <App />}
+        : hash === '#statistics/words' ? <WordsStatistics /> : <App />}
   </>
 }
