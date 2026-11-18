@@ -1,0 +1,185 @@
+{
+  "partNumber": 15,
+  "connectionNotes": [
+    "The opening infinitive completes n’eut plus qu’à from part 14. Beaumôme jeers at French, believing that no one has heard him fall.",
+    "A cry for help reveals a witness. Beaumôme recognizes her, but the colon withholds the name he stammers until part 16."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et, d’une poussée, à l’envoyer rouler à la mer…",
+      "pronunciation": "э, дюн пусэ́, а ла̃вуайэ рулэ а ля мэ́р…",
+      "translation": "и одним толчком сбросить его в море…",
+      "explanation": "The repeated à links envoyer to prendre in part 14. L’ is French, the person sent tumbling overboard.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "L’homme s’enfonça aussitôt, happé par le remous des hélices,",
+      "pronunciation": "лом са̃фо̃са осито́, апэ пар лё рёму дэз эли́с,",
+      "translation": "Френч тут же ушёл под воду, затянутый водоворотом от винтов,",
+      "explanation": "Remous is the disturbed, swirling water, not the propellers themselves. Happé gives it an almost living grip.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "sans que, dans le vent hurlant, dans le fracas des lames,",
+      "pronunciation": "са̃ кё, да̃ лё ва̃ юрля́̃, да̃ лё фрака дэ ля́м,",
+      "translation": "причём за воем ветра и грохотом волн",
+      "explanation": "Lames are heavy waves in this setting. The two phrases about the noise interrupt the clause introduced by sans que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "on eût entendu seulement le bruit de sa chute.",
+      "pronunciation": "о̃ ню а̃та̃дю́ сёльма̃ лё брюи дё са шю́т.",
+      "translation": "никто не услышал даже шума его падения.",
+      "explanation": "Eût entendu is the literary pluperfect subjunctive after sans que. Under this negative meaning, seulement has the force of “even.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Cela s’était fait si facilement que Beaumôme en était stupéfait…",
+      "pronunciation": "сёла сэтэ фэ си фасильма́̃ кё бомом а̃н этэ стюпэфэ́…",
+      "translation": "Всё вышло так легко, что Бомом сам был этим ошеломлён…",
+      "explanation": "En points back to how easily it had all happened; it is the complement of stupéfait (“amazed by it”).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Penché sur le bastingage, cherchant des yeux l’endroit où French venait de s’engloutir :",
+      "pronunciation": "па̃шэ сюр лё бастэ̃га́ж, шэрша̃ дэз йё ла̃друа́ у фрэнш вёнэ дё са̃глути́р :",
+      "translation": "Перегнувшись через фальшборт и ища глазами место, где только что скрылся под водой Френч:",
+      "explanation": "Venait de plus an infinitive means “had just.” The opening participles describe the speaker of the taunt that follows.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Bois pas tout, hein ? vieux frère ? disait-il au noyé,",
+      "pronunciation": "— буа па ту́, э̃ ? вьё фрэ́р ? дизэ тиль о нуайе́,",
+      "translation": "— Ты там всего-то не выпей, а, старина? — говорил он утопленнику, —",
+      "explanation": "Bois pas drops the ne of ne bois pas, and vieux frère is mock familiarity, not a claim of kinship.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "tu mettrais le bateau à sec, ça ne ferait pas mon affaire…",
+      "pronunciation": "тю мэтрэ лё бато а сэ́к, са нё фёрэ па мо̃н афэ́р…",
+      "translation": "а то посадишь пароход на мель, а мне это совсем ни к чему…",
+      "explanation": "The joke imagines French drinking the sea dry and leaving the ship high and dry. Faire mon affaire means to suit my purposes.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Mais soudain Beaumôme se redressa. Il était livide.",
+      "pronunciation": "мэ судэ̃ бомом сё рёдрэса́. иль этэ ливи́д.",
+      "translation": "Но вдруг Бомом выпрямился. Лицо его было мертвенно-бледным.",
+      "explanation": "Se redressa reverses his earlier leaning posture. Livide describes the sudden loss of colour, not anger in the English sense of “livid.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Une sueur froide perlait à son front !",
+      "pronunciation": "юн сюёр фруад пэрлэ а со̃ фро́̃ !",
+      "translation": "На лбу у него выступили капли холодного пота!",
+      "explanation": "Perler turns beads of sweat into a verb: the moisture is forming droplets, not streaming down.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "C’est que dans le sifflement du vent, dans le brouhaha des lames",
+      "pronunciation": "сэ кё да̃ лё сифлёма̃ дю ва́̃, да̃ лё бруаа дэ ля́м",
+      "translation": "Дело в том, что сквозь свист ветра, сквозь гул волн",
+      "explanation": "C’est que introduces the explanation for his pallor. Brouhaha, often used of a crowd, evokes a confused roar here.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et de la tempête, Beaumôme, distinctement, avait entendu une voix articuler :",
+      "pronunciation": "э дё ля та̃пэ́т, бомо́м, дистэ̃ктёма́̃, авэ а̃та̃дю юн вуа артикюлэ́ :",
+      "translation": "и бури Бомом отчётливо расслышал, как чей-то голос произнёс:",
+      "explanation": "De la tempête completes the description of the roar. Entendre une voix articuler means to hear a voice actually forming words.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Assassin. Au secours… À l’assassin… Et Beaumôme, se retournant, avait compris.",
+      "pronunciation": "— асасэ́̃. о сёку́р… а ласасэ́̃… э бомо́м, сё рётурна́̃, авэ ко̃при́.",
+      "translation": "— Убийца. На помощь… Держите убийцу… И Бомом, обернувшись, всё понял.",
+      "explanation": "Au secours calls for help; à l’assassin raises the alarm about a murderer. Et Beaumôme marks the narrator’s return.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Oui ! tandis qu’il parlait à French, tandis qu’il s’approchait du détective,",
+      "pronunciation": "уи́ ! та̃ди киль парлэ а фрэ́нш, та̃ди киль сапрошэ дю дэтэкти́в,",
+      "translation": "Да! Пока он говорил с Френчем, пока приближался к сыщику,",
+      "explanation": "The repeated tandis que introduces two overlapping stretches of time. Both lead to the previously unnoticed arrival in the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "quelqu’un était monté sur le pont qui l’avait vu commettre son assassinat.",
+      "pronunciation": "кэлькэ̃ этэ мо̃тэ сюр лё по́̃ ки лавэ вю комэтр со̃н асасина́.",
+      "translation": "кто-то поднялся на палубу и видел, как он совершил убийство.",
+      "explanation": "Although qui follows pont, its antecedent is quelqu’un: it was a person, not the deck, who saw him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Beaumôme, après une seconde d’émotion terrible, se rua vers l’ombre,",
+      "pronunciation": "бомо́м, апрэз юн сёго̃д дэмосьо̃ тэри́бль, сё рюа вэр ло́̃бр,",
+      "translation": "Бомом, на секунду охваченный страшным волнением, бросился к тени,",
+      "explanation": "Une seconde measures the moment of shock before he rushes forward. L’ombre is the indistinct figure he now sees.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "indistincte, à demi sortie de l’escalier du rouf..",
+      "pronunciation": "э̃дистэ́̃кт, а дёми сорти дё лэскалье дю ру́ф..",
+      "translation": "смутно различимой и лишь наполовину показавшейся из лестничного прохода палубной надстройки.",
+      "explanation": "Rouf is a deckhouse. The feminine sortie agrees with ombre and, by itself, does not yet reveal the witness’s sex.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Ah ! toi… hurla-t-il… Beaumôme avait tiré de sa poche son couteau…",
+      "pronunciation": "— а ! туа́… юрлати́ль… бомом авэ тирэ дё са пош со̃ куто́…",
+      "translation": "— Ах ты!.. — взревел он… Бомом уже выхватил из кармана нож…",
+      "explanation": "The unfinished Ah ! toi… is a threat rather than a complete sentence. Avait tiré shows the knife was already out.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Il voyait rouge, la folie du crime lui montait au cerveau…",
+      "pronunciation": "иль вуайэ ру́ж, ля фоли дю крим люи мо̃тэ о сэрво́…",
+      "translation": "Ярость застилала ему глаза, преступное безумие ударило ему в голову…",
+      "explanation": "Voir rouge means to lose control in anger. Lui identifies whose head is affected in the second image.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais comme il rejoignait l’ombre dénonciatrice, il s’arrêta près d’elle à la frôler…",
+      "pronunciation": "мэ ком иль рёжуаньэ ло̃бр дэно̃сьятри́с, иль сарэта прэ дэ́ль а ля фролэ́…",
+      "translation": "Но, поравнявшись с выдавшей его тенью, он остановился так близко, что чуть не коснулся её…",
+      "explanation": "Comme means “as” or “just when,” not “because.” À la frôler measures how close he came to the figure.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Cette ombre, c’était une femme…",
+      "pronunciation": "сэт о́̃бр, сэтэ юн фа́м…",
+      "translation": "Эта тень была женщиной…",
+      "explanation": "The narrator pauses on cette ombre before identifying it with c’était, delaying the revelation by a beat.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Cette femme, Beaumôme l’avait reconnue. Il bégaya son nom d’une voix ahurie :",
+      "pronunciation": "сэт фа́м, бомом лавэ рёконю́. иль бэгэя со̃ но́̃ дюн вуа аюри́ :",
+      "translation": "Эту женщину Бомом узнал. Ошеломлённый, он запинаясь произнёс её имя:",
+      "explanation": "The feminine ending of reconnue matches the preceding object l’, referring to cette femme. The colon leaves the name for part 16.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

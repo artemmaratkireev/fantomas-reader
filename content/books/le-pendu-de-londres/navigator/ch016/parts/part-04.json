@@ -1,0 +1,185 @@
+{
+  "partNumber": 4,
+  "connectionNotes": [
+    "The previous part ended with the collection box opening. Beaumôme pockets its contents, counts his winnings and stops to have his knife sharpened.",
+    "His last remark breaks off after c’est tout bonnement. The next part supplies the real reason he wants new clothes: his checked suit is in the police descriptions."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Personne en vue ?… non ?… passez muscade…",
+      "pronunciation": "пэрсон а̃ вю́ ? но́̃ ? пасэ мюска́д…",
+      "translation": "Никого не видать?.. Нет?.. Ловкость рук…",
+      "explanation": "Passez muscade is a conjurer’s patter for making something disappear. Here the coins are about to vanish.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Beaumôme, après un coup d’œil circonspect qui le rassurait sur le danger d’être vu,",
+      "pronunciation": "бомо́м, апрэз э̃ ку дёй сирко̃спэ́ ки лё расюрэ сюр лё да̃жэ дэтр вю́,",
+      "translation": "Бомом осторожно огляделся и убедился, что его никто не заметит,",
+      "explanation": "The glance reassures Beaumôme about the danger of being seen. The main action is held back until rafla.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "rafla la monnaie qui se trouvait à l’intérieur du tronc, dont il rabattit la porte.",
+      "pronunciation": "рафля ля монэ́ ки сё трувэ а лэ̃тэрьёр дю тро́̃, до̃т иль рабати ля по́рт.",
+      "translation": "сгрёб мелочь из ящика для пожертвований и захлопнул его дверцу.",
+      "explanation": "Tronc is the church collection box, not a tree trunk. Dont links the little door to the box it belongs to.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Jugeant alors qu’il n’était pas nécessaire de s’attarder plus longtemps, il fila.",
+      "pronunciation": "жюжа̃ ало́р киль нэтэ па нэсэсэр дё сатардэ плю ло̃та́̃, иль филя́.",
+      "translation": "Решив, что задерживаться дольше незачем, он дал тягу.",
+      "explanation": "The participle jugeant gives his reason; il fila is much brisker and more colloquial than ‘he left’.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Pas mauvais, monologuait-il, en descendant les marches du perron.",
+      "pronunciation": "па мовэ́, монологэ ти́ль, а̃ дэса̃да̃ лэ марш дю пэро́̃.",
+      "translation": "Недурно, говорил он сам с собой, спускаясь по ступеням крыльца.",
+      "explanation": "Pas mauvais is his understated verdict on the haul. The perron is the outside entrance stairway.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "On n’aura pas froid, il y a de la braise.",
+      "pronunciation": "о̃ нора па фруа́, иль я дё ля брэ́з.",
+      "translation": "Теперь не замёрзнем: угольки-то, они же денежки, есть.",
+      "explanation": "Braise means both glowing embers and, in slang, cash. Not feeling the cold sets up both readings.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Beaumôme, en effet, avait réussi un coup assez important.",
+      "pronunciation": "бомо́м, а̃нэфэ́, авэ реюси э̃ ку асэз э̃порта́̃.",
+      "translation": "И в самом деле, Бомому удалась довольно крупная кража.",
+      "explanation": "Un coup is a job or score in this thief’s world; réussir un coup means to pull it off.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Certes, il n’avait pas volé une énorme somme, mais enfin,",
+      "pronunciation": "сэрт, иль навэ па волэ юн эно́рм сом, мэз а̃фэ́̃,",
+      "translation": "Конечно, украл он не бог весть какую сумму, но всё-таки",
+      "explanation": "Certes concedes a limit before mais enfin weighs the haul in a more favorable light.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "une soixantaine de francs en menue monnaie, en pence,",
+      "pronunciation": "юн суаса̃тэн дё фра́̃ а̃ мёню монэ́, а̃ пэ́нс,",
+      "translation": "франков шестьдесят мелкой монетой: пенсы,",
+      "explanation": "Une soixantaine is an approximate count. The francs express the value, not the nationality of all the coins.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "en sous français, parfois en shillings, sonnaient dans sa poche…",
+      "pronunciation": "а̃ су фра̃сэ́, парфуа а̃ шили́нг, сонэ да̃ са по́ш…",
+      "translation": "французские су, а то и шиллинги позвякивали у него в кармане…",
+      "explanation": "Sonnaient finally supplies the verb for the amount just named; the list lets us hear what the pocketful contains.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Mon vieux, se déclarait Beaumôme qui, dans ses moments d’expansion,",
+      "pronunciation": "мо̃ вьё́, сё дэклярэ бомо́м ки, да̃ сэ мома̃ дэкспа̃сьо́̃,",
+      "translation": "Старина, говорил себе Бомом, который в минуты душевного подъёма",
+      "explanation": "Mon vieux is an affectionate address to a pal. The narrator interrupts it to explain who that pal is.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "éprouvait une vive sympathie pour lui-même et se tutoyait,",
+      "pronunciation": "эпрувэ юн вив сэ̃пати пур люи мэ́м э сё тютуайэ́,",
+      "translation": "проникался горячей симпатией к самому себе и обращался к себе на «ты»,",
+      "explanation": "Se tutoyer is normally reciprocal, two people using tu with each other. Here Beaumôme plays both parts.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "tu n’as plus qu’à aller prendre le chemin de fer",
+      "pronunciation": "тю на плю ка алэ пра̃др лё шёмэ̃ дё фэ́р",
+      "translation": "тебе только и осталось, что сесть на поезд",
+      "explanation": "Tu resumes his speech after the narrator’s aside. N’avoir plus qu’à means that this is all that remains to be done.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et à t’appuyer le petit voyage de Dieppe…",
+      "pronunciation": "э а тапюийе лё пёти вуаяж дё дьэ́п…",
+      "translation": "да прокатиться в Дьеп…",
+      "explanation": "S’appuyer un voyage is a slangy way to speak of making or sitting through a trip. À continues the construction in the preceding fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "ah ! j’y songe, faut pourtant que je visite le repasseur…",
+      "pronunciation": "а́ ! жи со́̃ж, фо пурта̃ кё жё визит лё рёпасё́р…",
+      "translation": "Ах да, вспомнил: надо же ещё заглянуть к точильщику…",
+      "explanation": "Y refers to the errand that has just crossed his mind. Repasseur here means someone who sharpens blades.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Beaumôme, en effet, s’attarda quelques instants chez un brave coutelier",
+      "pronunciation": "бомо́м, а̃нэфэ́, сатарда кэлькэз э̃ста̃ шэз э̃ брав кутёлье́",
+      "translation": "Бомом и в самом деле задержался на несколько минут у одного доброго ножовщика,",
+      "explanation": "Brave before a noun usually means decent or good-natured, rather than courageous.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qui, connu parmi les membres de la pègre de Londres,",
+      "pronunciation": "ки, коню парми лэ ма̃бр дё ля пэгр дё ло́̃др,",
+      "translation": "которого знали в лондонском преступном мире",
+      "explanation": "La pègre names the criminal underworld collectively. Connu is a parenthesis describing the cutler, not Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "se gardait de toute question indiscrète, tandis qu’il affûtait, soigneusement,",
+      "pronunciation": "сё гардэ дё тут кэстьо̃ э̃дискрэ́т, та̃ди киль афютэ́, суаньёзма́̃,",
+      "translation": "и который остерегался задавать лишние вопросы, пока тщательно точил",
+      "explanation": "Se garder de means to take care not to do something. The cutler’s discretion is part of his service.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "le superbe « Eustache » que Beaumôme confiait à ses soins…",
+      "pronunciation": "лё сюпэрб эста́ш кё бомом ко̃фьэ а сэ суэ́̃…",
+      "translation": "великолепный складной нож «Эсташ», который Бомом поручил его заботам…",
+      "explanation": "Eustache is a name for a folding knife. À ses soins refers back to the cutler’s professional care.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Et maintenant, allons-y… Beaumôme enfonça son arme dans sa poche,",
+      "pronunciation": "э мэ̃тёна́̃, ало̃зи́… бомом а̃фо̃са со̃нарм да̃ са по́ш,",
+      "translation": "А теперь в путь… Бомом засунул оружие в карман;",
+      "explanation": "His first-person plural allons-y is addressed to himself. As he acts on it, the narrator calls his freshly sharpened knife a weapon.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "il était prêt à partir… Encore une précaution.",
+      "pronunciation": "иль этэ прэ а парти́р… а̃кор юн прэкосьо́̃.",
+      "translation": "он был готов отправиться… Ещё одна предосторожность.",
+      "explanation": "The verbless Encore une précaution interrupts what sounded like a completed departure. One more errand occurs to him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— C’est pas que je vais dans le monde, grommela-t-il, mais c’est tout bonnement",
+      "pronunciation": "сэ па кё жё вэ да̃ лё мо́̃д, громля ти́ль, мэ сэ ту бонма́̃",
+      "translation": "Не то чтобы я собирался в свет, проворчал он, просто-напросто",
+      "explanation": "Aller dans le monde means to go out in society. The reason for dressing differently comes after que in the next part.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

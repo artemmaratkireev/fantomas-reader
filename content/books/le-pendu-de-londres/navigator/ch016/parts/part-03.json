@@ -1,0 +1,186 @@
+{
+  "partNumber": 3,
+  "connectionNotes": [
+    "The survey begun at the end of Part 2 reveals two women. The narrator’s aside about the younger woman interrupts the long sentence before its main clause.",
+    "Beaumôme’s mock apology to Saint Anthony plays on the pig associated with the saint: the thief means to feed himself instead.",
+    "The part ends with the collecting box open, not yet emptied. Part 4 picks up with one more check for witnesses."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Il avait sans doute son idée, et sans doute aussi tenait à s’assurer",
+      "pronunciation": "иль авэ са̃ дут со̃нидэ́, э са̃ дут оси тёнэ а сасюрэ́",
+      "translation": "У него, надо полагать, был свой замысел, и ему, верно, хотелось удостовериться,",
+      "explanation": "Avoir son idée suggests a plan he is keeping to himself. Sans doute is an inference, not proof, and tenir à marks the importance he attaches to checking.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que nul ne pouvait être témoin de ses faits et gestes.",
+      "pronunciation": "кё нюль нё пувэт этр темуэ́̃ дё сэ фэз э жэ́ст.",
+      "translation": "что никто не может стать свидетелем его действий.",
+      "explanation": "Nul ne is a literary way to say “nobody.” Faits et gestes is a set phrase for everything someone does; témoins are precisely what a thief does not want.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "À part une vieille femme qui, dans la chapelle de la Vierge,",
+      "pronunciation": "а пар юн вьей фа́м ки, да̃ ля шапэ́ль дё ля вье́рж,",
+      "translation": "Кроме старухи, которая в приделе Богоматери",
+      "explanation": "The initial à part starts a list of exceptions. The relative qui describes the woman, while dans la chapelle identifies where she is.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "s’occupait sans utilité apparente à changer des cierges de place,",
+      "pronunciation": "сокюпэ са̃з ютилитэ апара́̃т а ша̃жэ́ дэ сьерж дё пля́с,",
+      "translation": "без всякой видимой надобности переставляла с места на место свечи,",
+      "explanation": "S’occuper à is to busy oneself doing something. Des cierges are the tall candles used in church, and de place means she changes their positions.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "à part une jeune femme qui, tout en haut du chœur,",
+      "pronunciation": "а пар юн жён фа́м ки, тут а̃ о дю кё́р,",
+      "translation": "да молодой женщины, которая в самой глубине алтарной части",
+      "explanation": "The repeated à part introduces the second exception. Le chœur is the choir or chancel as a part of the building, not a group of singers.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "demeurait agenouillée dans une prière trop fervente pour être sincère",
+      "pronunciation": "дёмёрэ ажёнуйе́ да̃з юн приэ́р тро фэрва́̃т пур этр сэ̃сэ́р",
+      "translation": "стояла на коленях, погружённая в молитву слишком пылкую, чтобы быть искренней",
+      "explanation": "Demeurait makes her posture continuous. Trop … pour être expresses the narrator’s ironic judgment: the very intensity of her devotion makes him doubt it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "(cette jolie catholique devait attendre quelque rendez-vous) Beaumôme ne vit personne…",
+      "pronunciation": "сэт жоли католи́к дёвэт ата́̃др кэльк ра̃дэву́, бомом нё ви пэрсо́н…",
+      "translation": "(эта хорошенькая католичка, должно быть, ждала кого-то на свидание), Бомом никого не увидел…",
+      "explanation": "Devait attendre is a conjecture, not a duty. After the parenthesis, Beaumôme ne vit personne finally supplies the main clause for the two preceding exceptions.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Ça va bien, se dit-il, pas la peine de m’épater.",
+      "pronunciation": "са ва бье́̃, сё ди ти́ль, па ля пэн дё мэпатэ́.",
+      "translation": "— Дело идёт хорошо, сказал он себе, нечего мне дивиться.",
+      "explanation": "Se dit-il places the words in his own thoughts. Pas la peine de abbreviates “there’s no need to”; m’épater here is to be impressed or astonished himself.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Tout marche comme sur des patins à roulettes…",
+      "pronunciation": "ту марш ком сюр дэ патэ́̃ а рулэ́т…",
+      "translation": "Всё катится как на роликовых коньках…",
+      "explanation": "The familiar idea that things are running smoothly gains a concrete, comic vehicle: patins à roulettes are roller skates.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Beaumôme était redescendu dans le bas de l’église,",
+      "pronunciation": "бомом этэ рёдэса̃дю́ да̃ лё ба дё легли́з,",
+      "translation": "Бомом вернулся в дальний от алтаря конец церкви,",
+      "explanation": "Le bas de l’église is the end back towards the entrance, opposite the chancel. Redescendre need not mean that he walked down a flight of stairs.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "délibérément il avisa un tronc – le tronc de Saint Antoine –",
+      "pronunciation": "делибэрэма́̃ иль авиза э̃ тро́̃, лё тро̃ дё сэ̃т а̃туа́н,",
+      "translation": "и уверенно наметил себе кружку для пожертвований, кружку святого Антония,",
+      "explanation": "Aviser here is to spot or single out, not to notify someone. A church tronc is a fixed alms box, not a tree trunk.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "placé dans un renfoncement plus sombre encore que le reste de l’église…",
+      "pronunciation": "плясэ да̃з э̃ ра̃фо̃сма́̃ плю со̃бр а̃кор кё лё рэст дё легли́з…",
+      "translation": "стоявшую в нише, где было ещё темнее, чем в остальной церкви…",
+      "explanation": "Placé modifies the masculine tronc. A renfoncement is a recessed space; plus sombre encore puts emphasis on just how dark it is.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Et allez donc ! fit Beaumôme, pour une fois le cochon jeûnera,",
+      "pronunciation": "э але до́̃к ! фи бомо́м, пур юн фуа́ лё кошо̃ жёнра́,",
+      "translation": "— А ну-ка! — молвил Бомом. — Разок свинья попостится,",
+      "explanation": "The pig is the animal traditionally pictured with Saint Anthony, which explains the joke at this particular box. Jeûnera is the future of jeûner, to fast.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "c’est moi qui me nourrirai à sa place…",
+      "pronunciation": "сэ муа́ ки мё нурирэ́ а са пля́с…",
+      "translation": "а вместо неё поем я…",
+      "explanation": "C’est moi qui emphatically contrasts his own appetite with the pig’s fast. The first-person future nourrirai agrees with moi.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "M. Saint Antoine, vous ferez mes excuses à votre animal…",
+      "pronunciation": "мёсьё сэ̃т а̃туа́н, ву фёрэ мэз экскю́з а вотр анима́ль…",
+      "translation": "Господин святой Антоний, передайте от меня извинения вашей животинке…",
+      "explanation": "M. is read monsieur. Faire mes excuses à means to convey my apologies to someone: Beaumôme addresses the saint as if asking a polite social favour.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Beaumôme, tout en monologuant, ne perdait pas son temps.",
+      "pronunciation": "бомо́м, тут а̃ монолога́̃, нё пэрдэ па со̃ та́̃.",
+      "translation": "Ведя этот монолог, Бомом времени не терял.",
+      "explanation": "Tout en plus the present participle makes the speech and the action simultaneous. The thief’s hands are busy while he talks.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "L’apache avait évidemment une grande habitude des opérations",
+      "pronunciation": "лапа́ш авэт эвидамма́̃ юн гра̃д абитю́д дез операсьо́̃",
+      "translation": "У этого налётчика, очевидно, был большой опыт в делах,",
+      "explanation": "L’apache is the period French underworld label for a violent street criminal. Avoir une grande habitude de means to be thoroughly practiced in something.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "de la nature de celle qu’il effectuait en ce moment.",
+      "pronunciation": "дё ля натю́р дё сэль киль эфэктюэ́ а̃ сё мома́̃.",
+      "translation": "подобных тому, которым он сейчас занимался.",
+      "explanation": "Celle replaces the feminine opération in the singular: the narrator compares his previous jobs to the particular one now in progress.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "En deux tours de mains, il avait réussi à introduire",
+      "pronunciation": "а̃ дё тур дё мэ̃, ил авэ рёюси а э̃тродюи́р",
+      "translation": "В два счёта ему удалось подсунуть",
+      "explanation": "En deux tours de mains stresses quick dexterity. The object of introduire is delayed until the next phrase.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "sous la petite porte du tronc une minuscule pince monseigneur",
+      "pronunciation": "су ля пёти́т порт дю тро́̃ юн минюскю́ль пэ̃с мо̃сэньё́р",
+      "translation": "под дверцу кружки крошечную фомку,",
+      "explanation": "Une pince monseigneur is a burglar’s crowbar, not a pair of pliers. The adjective minuscule is important because he carries it concealed.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui ne quittait jamais la doublure de son veston.",
+      "pronunciation": "ки нё китэ жамэ́ ля дублю́р дё со̃ вэсто́̃.",
+      "translation": "которую неизменно носил за подкладкой пиджака.",
+      "explanation": "The tool is the subject of quittait: literally, it “never left” his jacket lining. Veston is a short jacket, not a waistcoat.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Puis, il avait opéré une pesée, et la porte du tronc s’était ouverte…",
+      "pronunciation": "пюи, ил авэт опэрэ юн пёзэ́, э ля порт дю тро̃ сэтэт увэ́рт…",
+      "translation": "Затем он нажал на фомку, и дверца кружки открылась…",
+      "explanation": "Une pesée is pressure exerted on a lever here, not a weighing. S’était ouverte presents the opening as the result of that pressure.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

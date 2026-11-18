@@ -1,0 +1,185 @@
+{
+  "partNumber": 9,
+  "connectionNotes": [
+    "The rough return passage contrasts with Beaumôme’s relatively calm crossing from England. What matters to him is not the storm but whether French will come up on deck.",
+    "The last lines consider what Beaumôme might do if French stays below. Part 10 returns to the deck and to the fact that French is still nowhere in sight."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Alors que l’amoureux de Nini avait eu, pour venir d’Angleterre en France,",
+      "pronunciation": "алор кё лямурё дё Нини́ авэ ю́, пур вёни́р да̃глётэр а̃ Фра́̃с,",
+      "translation": "Если на пути из Англии во Францию возлюбленному Нини досталось",
+      "explanation": "Alors que marks a contrast, not just simultaneity: the outward and return crossings are opposites.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "une mer assez belle, à peine houleuse,",
+      "pronunciation": "юн мэр асэ бэ́ль, а пэн улё́з,",
+      "translation": "довольно спокойное море, с едва заметной зыбью,",
+      "explanation": "A belle mer is a relatively calm sea; houleuse describes the swell rather than the colour of the water.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il semblait bien que sa traversée de retour dut être détestable.",
+      "pronunciation": "иль са̃блэ бье́̃ кё са травэрсэ дё рёту́р дют этр детэста́бль.",
+      "translation": "то обратное плавание, судя по всему, обещало быть отвратительным.",
+      "explanation": "Devoir points to what the crossing looks likely to be, not to any obligation.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Le vent soufflait maintenant par violentes rafales,",
+      "pronunciation": "лё ва̃ суфлэ мэ̃тна́̃ пар виола̃т рафа́ль,",
+      "translation": "Ветер теперь дул сильными порывами,",
+      "explanation": "Par rafales means in successive gusts; violentes gives their force.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "les nuages gris qui passaient, très bas, rasant presque les flots",
+      "pronunciation": "ле нюаж гри ки пасэ́, трэ ба́, раза̃ прэск ле фло́",
+      "translation": "серые тучи, которые неслись совсем низко, почти задевая волны,",
+      "explanation": "Les flots is a literary word for the waves; rasant makes the clouds seem almost to skim the surface.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "étaient rien moins que rassurants. Mais cela importait peu à Beaumôme",
+      "pronunciation": "этэ рье̃ муэ̃ кё расюра́̃. Мэ сёля э̃портэ пё а Бомо́м",
+      "translation": "отнюдь не внушали спокойствия. Но Бомому это было безразлично:",
+      "explanation": "Rien moins que rassurants means anything but reassuring here. Cela then gathers up the wind and the low clouds.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "qui se moquait pas mal de la tempête et de l’ouragan…",
+      "pronunciation": "ки сё мокэ па ма́ль дё ля та̃пэт э дё лурага́̃…",
+      "translation": "ему дела не было ни до бури, ни до урагана…",
+      "explanation": "Se moquer pas mal de means not to care a bit about something, not to make fun of it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Si ça bouillonne dans la marmite, pensait-il en lui-même,",
+      "pronunciation": "— Си са буйон да̃ ля марми́т, па̃сэ-тиль а̃ люи-мэ́м,",
+      "translation": "«Пускай себе бурлит в котелке, — думал он про себя, —",
+      "explanation": "The boiling cooking pot is Beaumôme’s own image for the churning sea.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "moi je m’en fiche pas mal, au contraire.",
+      "pronunciation": "муа́ жё ма̃ фиш па ма́ль, о ко̃трэ́р.",
+      "translation": "мне-то что за дело? Даже наоборот.",
+      "explanation": "The slangy je m’en fiche echoes se moquait pas mal; au contraire hints that rough seas might suit his purpose.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le tout c’est que cet animal de French ait l’inspiration",
+      "pronunciation": "лё ту сэ́ кё сэт анималь дё Фрэнч э лэ̃спирасьо́̃",
+      "translation": "Главное, чтобы этому скоту Френчу пришло в голову",
+      "explanation": "Cet animal de French is an insult aimed at French himself. Ait is the subjunctive of avoir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de monter sur le pont tout à l’heure… ça c’est l’essentiel…",
+      "pronunciation": "дё мо̃тэ сюр лё по̃ тут а лё́р… са сэ лэса̃сье́ль…",
+      "translation": "выйти вскоре на палубу… Вот что важно…",
+      "explanation": "Tout à l’heure looks ahead to the near future here; it can refer to the recent past in other settings.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Il monte et je me charge de le faire descendre…",
+      "pronunciation": "иль мо́̃т э жё мё шарж дё лё фэр дэса́̃др…",
+      "translation": "Пускай поднимется, а уж я позабочусь, чтобы он спустился…»",
+      "explanation": "Monter and descendre make a grim pair: Beaumôme is not offering to escort French safely below.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mais French allait-il monter sur le pont ?…",
+      "pronunciation": "мэ Фрэнч алэ-тиль мо̃тэ сюр лё по́̃ ?…",
+      "translation": "Но выйдет ли Френч на палубу?..",
+      "explanation": "Allait-il monter uses the near-future construction seen from a point in the past: was he going to come up?",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "À peine le bateau était-il sorti du port de Dieppe",
+      "pronunciation": "а пэн лё бато этэ-тиль сорти дю пор дё Дье́п",
+      "translation": "Едва пароход вышел из Дьепского порта,",
+      "explanation": "À peine triggers inversion in était-il sorti even though this is a statement. The following que-clause gives the immediate consequence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qu’une grande inquiétude s’emparait de Beaumôme…",
+      "pronunciation": "кюн гра̃д э̃кьетюд са̃парэ дё Бомо́м…",
+      "translation": "как Бомомом овладела сильная тревога…",
+      "explanation": "The que completes à peine… que. Anxiety is the grammatical subject: it seizes Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Lâche et poltron, l’apache trouvait fort plaisant, fort avantageux",
+      "pronunciation": "ляш э полтро́̃, ляпаш трувэ фор плэза́̃, фор ава̃тажё́",
+      "translation": "Трусливому и малодушному бандиту казалось весьма приятным и весьма выгодным",
+      "explanation": "Apache here is period Parisian slang for a street criminal. The repeated fort pairs the pleasure he expects with the advantage he sees.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "en tous points de pouvoir assassiner French pendant la traversée.",
+      "pronunciation": "а̃ ту пуэ́̃ дё пувуар асасинэ Фрэ́нч па̃да̃ ля травэрсэ́.",
+      "translation": "во всех отношениях то, что он может убить Френча во время плавания.",
+      "explanation": "En tous points qualifies avantageux: advantageous in every respect. The infinitive then names the prospect he has in mind.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "C’était commode d’abord pour se débarrasser du cadavre. S’il pouvait jeter French à l’eau,",
+      "pronunciation": "сэтэ комод дабо́р пур сё дэбарасэ дю када́вр. Силь пувэ жётэ Фрэнч а ло́,",
+      "translation": "Прежде всего так было удобно избавиться от трупа. Если б ему удалось сбросить Френча в воду,",
+      "explanation": "D’abord introduces a practical advantage. The imperfect after si sets up an imagined outcome, not an actual event.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "la mer garderait le secret, comme elle en garde tant d’autres, jalousement…",
+      "pronunciation": "ля мэр гардёрэ лё сёкрэ́, ком эль а̃ гард та̃ до́тр, жалюзма́̃…",
+      "translation": "море сохранило бы тайну, как ревниво хранит столько других тайн…",
+      "explanation": "Garderait answers the preceding si. En stands for secrets, while jalousement personifies the sea as a fiercely protective keeper.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Et c’est pourquoi Beaumôme désirait fort pouvoir attaquer French",
+      "pronunciation": "э сэ пуркуа́ Бомом дезирэ фор пувуар атакэ Фрэ́нч",
+      "translation": "Вот почему Бомому так хотелось, чтобы ему удалось напасть на Френча",
+      "explanation": "Fort intensifies désirait; pouvoir makes clear that what he wants is the opportunity to strike.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "à bord de l’Écosse. À coup sûr, si cela était impossible,",
+      "pronunciation": "а бор дё леко́с. А ку сю́р, си сёля этэ э̃поси́бль,",
+      "translation": "на борту «Экосс». Разумеется, если бы это оказалось невозможно,",
+      "explanation": "Cela refers to attacking aboard the steamer. Si introduces the alternative if he cannot carry it out there.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’apache ferait contre mauvaise fortune bon cœur et assassinerait le détective à son débarquement…",
+      "pronunciation": "ляпаш фёрэ ко̃тр мовэз фортюн бо̃ кё́р эт асасинёрэ лё детэкти́в а со̃ дэбаркёма́̃…",
+      "translation": "бандит смирился бы с неудачей и убил бы сыщика при высадке на берег…",
+      "explanation": "Faire contre mauvaise fortune bon cœur means to make the best of a bad situation. Both conditional verbs describe a fallback plan.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

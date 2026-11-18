@@ -1,0 +1,185 @@
+{
+  "partNumber": 13,
+  "connectionNotes": [
+    "Part 12 ended on la présence. The opening identifies the two people whose presence keeps Beaumôme from approaching French.",
+    "When the two finally seek shelter, Beaumôme crosses the deck. His belief that he has nothing to fear carries straight into part 14."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "sur le pont de deux jeunes gens qui, s’amusant du mauvais temps,",
+      "pronunciation": "сюр лё по̃ дё дё жён жа́̃ ки, самюза̃ дю мовэ та́̃,",
+      "translation": "на палубе двух молодых людей, которые, забавляясь непогодой,",
+      "explanation": "De deux jeunes gens completes la présence from part 12; sur le pont tells us where the men are.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "s’obstinaient, en dépit du froid et de la nuit,",
+      "pronunciation": "собстинэ́, а̃ дэпи дю фруа э дё ля нюи́,",
+      "translation": "упорно продолжали, несмотря на холод и ночь,",
+      "explanation": "S’obstiner à needs an infinitive, delayed here by en dépit de (“in spite of”).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à se promener de long en large,",
+      "pronunciation": "а сё промнэ́ дё ло̃ а̃ ла́рж,",
+      "translation": "расхаживать взад и вперёд,",
+      "explanation": "De long en large describes pacing back and forth, not two separate directions of travel.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "pour se prouver qu’ils avaient le pied marin.",
+      "pronunciation": "пур сё прувэ́ киль завэ лё пье марэ́̃.",
+      "translation": "чтобы доказать самим себе, что они твёрдо стоят на ногах и при качке.",
+      "explanation": "Avoir le pied marin is to have one’s sea legs: to keep one’s footing and feel at ease aboard ship.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Beaumôme, on le comprend, se souciait peu d’agir devant ces témoins gênants…",
+      "pronunciation": "бомо́м, о̃ лё ко̃пра́̃, сё сусьэ пё дажи́р дёва̃ сэ темуэ̃ жэна́̃…",
+      "translation": "Бомом, понятное дело, отнюдь не хотел действовать на глазах у этих нежелательных свидетелей…",
+      "explanation": "Se soucier peu de means “have little desire to” here. The witnesses are gênants because their presence frustrates his plan.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Et déjà l’apache, qui trouvait chaque minute interminable,",
+      "pronunciation": "э дэжа лапа́ш, ки трувэ шак минют э̃тэрмина́бль,",
+      "translation": "И бандит, которому каждая минута уже казалась бесконечной,",
+      "explanation": "Apache is period Parisian slang for a violent street criminal; it refers to Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "se faisait un mauvais sang abominable, se demandant",
+      "pronunciation": "сё фёзэ э̃ мовэ са̃ абомина́бль, сё дёма̃да́̃",
+      "translation": "изводился от беспокойства, гадая,",
+      "explanation": "Se faire du mauvais sang means to fret. The unusually emphatic un mauvais sang abominable magnifies his impatience; se demandant introduces his question.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "si ces passagers se décideraient à redescendre dans les salons,",
+      "pronunciation": "си сэ пасажэ сё дэсидёрэ́ а рёдэса̃др да̃ лэ сало́̃,",
+      "translation": "решатся ли эти пассажиры спуститься обратно в салоны,",
+      "explanation": "In this indirect question, si means “whether”; the conditional se décideraient looks ahead from a moment in the past.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "lui laissant le champ libre, ou si, au contraire,",
+      "pronunciation": "люи лэса̃ лё ша̃ ли́бр, у си, о ко̃трэ́р,",
+      "translation": "оставив ему свободу действий, или же, наоборот,",
+      "explanation": "Laisser le champ libre à quelqu’un means to leave someone free to act. Ou si introduces the alternative he fears.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "il lui faudrait abandonner tout espoir d’accoster French en cours de traversée…",
+      "pronunciation": "иль люи фодрэ́ аба̃донэ тут эспуа́р дакостэ фрэнш а̃ кур дё травэрсэ́…",
+      "translation": "ему придётся оставить всякую надежду подойти к Френчу во время переправы…",
+      "explanation": "Despite the nautical setting, accoster takes a person as its object: Beaumôme wants to approach French, not to dock.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Coquin de sort, murmurait-il, je n’ai vraiment pas de veine.",
+      "pronunciation": "— кокэ̃ дё со́р, мюрмюрэти́ль, жё нэ врэма̃ па дё вэ́н.",
+      "translation": "— Проклятье, — бормотал он, — ну и не везёт же мне.",
+      "explanation": "Coquin de sort curses his luck; avoir de la veine is the colloquial equivalent of “to be lucky.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "S’il n’y avait pas ces deux types, ça serait bouclé en une seconde…",
+      "pronunciation": "силь ньявэ па сэ дё ти́п, са сэрэ буклэ а̃н юн сёго́̃д…",
+      "translation": "Кабы не эти двое, в одну секунду всё было бы улажено…",
+      "explanation": "The imperfect after si sets up an unreal present condition. Bouclé means “finished” or “wrapped up” in his casual speech.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Justement qu’avec le mauvais temps qu’il y a,",
+      "pronunciation": "жюстёма̃ кавэк лё мовэ та̃ киль я́,",
+      "translation": "Ведь как раз в такую-то непогоду",
+      "explanation": "Justement que is a loose spoken lead-in, not a formal conjunction; he is explaining why this ought to be his chance.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "tous les matelots sont occupés, à bord dans le faux-pont à trimbaler des cuvettes…",
+      "pronunciation": "ту лэ матло со̃т окюпэ́, а бор да̃ лё фо по́̃ а трэ̃балэ дэ кювэ́т…",
+      "translation": "все матросы там, внизу, на нижней палубе, заняты тем, что таскают тазы…",
+      "explanation": "Faux-pont is a lower deck. Trimbaler is a familiar, mildly dismissive word for lugging things about.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "J’aurais été joliment tranquille pour l’opérer, ce French…",
+      "pronunciation": "жорэ этэ жолима̃ тра̃ки́ль пур лопэрэ́, сё фрэ́нш…",
+      "translation": "До чего же спокойно я мог бы обделать своё дельце с этим Френчем…",
+      "explanation": "Joliment intensifies tranquille. L’opérer is the criminal’s euphemism for doing the job on his victim; ce French identifies the object l’.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Soudain, définitivement trempés, les deux passagers que maudissait Beaumôme décidèrent d’aller se mettre à l’abri…",
+      "pronunciation": "судэ́̃, дэфинитивма̃ тра̃пэ́, лэ дё пасажэ кё модисэ бомо́м дэсидэр далэ сё мэтр а лабри́…",
+      "translation": "Вдруг оба пассажира, которых проклинал Бомом, промокнув насквозь, решили наконец пойти укрыться…",
+      "explanation": "Que is the object of maudissait: it is Beaumôme who curses the passengers. Se mettre à l’abri means to seek shelter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Et dès lors, sur l’arrière du pont de l’Écosse",
+      "pronunciation": "э дэ ло́р, сюр ларьэр дю по̃ дё лэко́с",
+      "translation": "И с этой минуты на корме, на палубе «Экосс»,",
+      "explanation": "Dès lors marks the instant the circumstances change. L’Écosse is the steamer’s name, not the country in this sentence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "il ne resta plus en présence que Beaumôme et French…",
+      "pronunciation": "иль нё рэста плю а̃ прэза́̃с кё бомом э фрэ́нш…",
+      "translation": "остались лицом к лицу только Бомом и Френч…",
+      "explanation": "Ne ... plus ... que combines “no longer” and “only”: these are now the only two left there.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "L’apache, abandonnant sa cachette, se cramponnant aux agrès pour ne pas trébucher",
+      "pronunciation": "лапа́ш, аба̃дона̃ са кашэ́т, сё кра̃пона̃ оз агрэ́ пур нё па трэбюшэ́",
+      "translation": "Бандит, покинув своё укрытие и цепляясь за снасти, чтобы не споткнуться",
+      "explanation": "The two participles both describe l’apache. His main verb, traversa, does not arrive until fragment 21.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "aux coups de tangage qui par instant faisaient cabrer le steamer,",
+      "pronunciation": "о ку дё та̃га́ж ки пар э̃ста̃ фёзэ кабрэ лё стимэ́р,",
+      "translation": "от толчков килевой качки, при которых пароход временами вставал на дыбы,",
+      "explanation": "Tangage is the ship’s pitching fore and aft; cabrer borrows the image of a horse rearing as the bow rises.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "traversa le pont, un mauvais sourire aux lèvres…",
+      "pronunciation": "травэрса лё по́̃, э̃ мовэ сурир о лэ́вр…",
+      "translation": "пересёк палубу со злой усмешкой на губах…",
+      "explanation": "Un mauvais sourire aux lèvres is a verbless description of his expression as he crosses the deck.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Vraiment, Beaumôme ne risquait rien…",
+      "pronunciation": "врэма́̃, бомом нё рискэ рьэ́̃…",
+      "translation": "Право же, Бомом ничем не рисковал…",
+      "explanation": "The reassuring vraiment echoes Beaumôme’s own assessment; it is not a guarantee by the narrator.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

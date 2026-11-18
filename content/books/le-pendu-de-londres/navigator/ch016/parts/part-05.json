@@ -1,0 +1,185 @@
+{
+  "partNumber": 5,
+  "connectionNotes": [
+    "The opening que completes Beaumôme’s unfinished explanation about his clothes. He changes his appearance and buys a ticket to Paris even though he plans to stop at Dieppe.",
+    "The first-class direction marks a scene break. The narrative catches up with Beaumôme in Dieppe and leaves him, at eleven that night, contemplating the future; the next part completes that sentence."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "que mes signalements m’indiquent tous comme porteur d’un complet à carreaux…",
+      "pronunciation": "кё мэ синьяльма̃ мэ̃дик ту́с ком портёр дэ̃ ко̃плэ а каро́…",
+      "translation": "во всех моих приметах значится, что я ношу клетчатый костюм…",
+      "explanation": "Que completes c’est tout bonnement from the previous part. Signalements are the descriptions circulated to identify him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Tant qu’à faire, j’aimerais autant changer ma mise…",
+      "pronunciation": "та̃ ка фэ́р, жэмрэ ота̃ ша̃жэ ма ми́з…",
+      "translation": "Раз уж на то пошло, я бы предпочёл переодеться…",
+      "explanation": "Mise means someone’s dress or appearance; it is not the gambling stake also called a mise.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Beaumôme passa donc chez un marchand d’habits ou il se rhabilla",
+      "pronunciation": "бомом паса до̃к шэз э̃ марша̃ даби́ у иль сё рабийа́",
+      "translation": "Бомом зашёл к торговцу одеждой и там переоделся",
+      "explanation": "The printed ou functions as the locative où, ‘where’. Se rhabiller here is to change into a different outfit.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de neuf, à bon marché, avec de très vieux vêtements",
+      "pronunciation": "дё нё́ф, а бо̃ маршэ́, авэк дё трэ вьё вэтма́̃",
+      "translation": "в обновку: задёшево купил очень старое платье,",
+      "explanation": "De très vieux vêtements gives an ironic twist to de neuf: the clothes are new only to him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qu’un nettoyage savant avait rappropriés… Puis il se rendit enfin à Victoria Station",
+      "pronunciation": "кэ̃ нэтуаяж сава̃ авэ рапроприйе́… пюиз иль сё ра̃дит а̃фэ̃ а викторья стэ́йшён",
+      "translation": "которому умелая чистка вернула приличный вид… Наконец он отправился на вокзал Виктория,",
+      "explanation": "The rare verb rapproprier means to make presentable again. Puis closes the episode at the clothes dealer and moves Beaumôme to the station.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "où d’une voix de stentor, après avoir mûrement réfléchi,",
+      "pronunciation": "у дюн вуа дё ста̃то́р, апрэз авуар мюрма̃ рэфлеши́,",
+      "translation": "где громовым голосом, основательно всё обдумав,",
+      "explanation": "Une voix de stentor is a booming voice. Après avoir réfléchi places his deliberation before his conspicuously loud request.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il demanda un aller et retour, première classe, pour Paris..",
+      "pronunciation": "иль дёма̃да э̃налэ э рёту́р, прёмьэр кла́с, пур пари́.",
+      "translation": "он потребовал билет туда и обратно, первым классом, до Парижа.",
+      "explanation": "An aller et retour covers the outward and return journeys. Première classe specifies the fare he wants.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Je m’arrêterai à Dieppe, pensait l’apache, l’air de Pantruche",
+      "pronunciation": "жё марэтрэ а дьэ́п, па̃сэ лапа́ш, лэр дё па̃трю́ш",
+      "translation": "Я сойду в Дьепе, думал бандит, парижский воздух",
+      "explanation": "His private destination contradicts his public request. L’apache means a street criminal, and Pantruche is his slang name for Paris.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ne vaudrait rien pour ma toux mais, ma foi,",
+      "pronunciation": "нё водрэ рьэ̃ пур ма ту́ мэ, ма фуа́,",
+      "translation": "моему кашлю не на пользу, но, право же,",
+      "explanation": "Ne rien valoir pour means to be no good for something. Ma foi is a conversational aside before he explains the Paris ticket.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "si dans l’avenir quelque policeman voulait cavaler sur mes chausses,",
+      "pronunciation": "си да̃ лавёни́р кэлькё полисма́н вулэ кавалэ сюр мэ шо́с,",
+      "translation": "если вдруг какому-нибудь полисмену вздумается погнаться за мной по пятам,",
+      "explanation": "Cavaler sur mes chausses evokes someone running at his heels. Quelque before the singular policeman means ‘some … or other’.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "j’aime autant prendre un billet pour Paris.",
+      "pronunciation": "жэм ота̃ пра̃др э̃ бийэ пур пари́.",
+      "translation": "так я уж лучше возьму билет до Парижа.",
+      "explanation": "J’aime autant expresses a preference here, not equal liking. The hypothetical police pursuit explains his choice.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Cela me permettra toujours d’embrouiller la question… Beaumôme était grand et généreux…",
+      "pronunciation": "сёля мё пэрмэтра тужу́р да̃бруйе ля кэстьо́̃… бомом этэ гра̃ э женерё́…",
+      "translation": "Это во всяком случае позволит мне запутать дело… Бомом был великодушен и щедр…",
+      "explanation": "Toujours means ‘at any rate’. The narrator then calls him generous, an irony explained by the source of his spending money.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— C’est d’ailleurs pas la peine de me priver remarquait-il,",
+      "pronunciation": "сэ дайёр па ля пэн дё мё привэ́ рёмаркэ ти́ль,",
+      "translation": "Да и незачем мне себе отказывать, замечал он,",
+      "explanation": "Pas la peine de means ‘not worth the trouble of’. Se priver is to go without something one could otherwise enjoy.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "puisque ce sont les ratichons qui payent.",
+      "pronunciation": "пюискё сё со̃ лэ ратишо́̃ ки пэ́й.",
+      "translation": "раз за всё платят попы.",
+      "explanation": "Ratichons is a disrespectful slang word for priests. Ce sont … qui singles them out as the ones footing the bill.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Première classe, monsieur ? à l’arrière… Beaumôme avait parfaitement calculé son affaire…",
+      "pronunciation": "прёмьэр кла́с, мёсьё́ ? а ларье́р… бомом авэ парфэтма̃ калькюлэ со̃нафэ́р…",
+      "translation": "Первый класс, сударь? На корме… Бомом всё отлично рассчитал…",
+      "explanation": "À l’arrière directs a passenger towards the stern. After this exchange the narrator looks back at how Beaumôme has arranged his day.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 16,
+      "original": "Arrivé par le bateau du matin à Dieppe,",
+      "pronunciation": "аривэ пар лё бато дю матэ̃ а дьэ́п,",
+      "translation": "Прибыв в Дьеп утренним пароходом,",
+      "explanation": "Arrivé agrees with Beaumôme, named in the preceding sentence. Par le bateau identifies his means of travel.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il ne s’était pas attardé dans la ville, ce qui pouvait être dangereux.",
+      "pronunciation": "иль нё сэтэ паз атардэ да̃ ля ви́ль, сё ки пувэт этр да̃жёрё́.",
+      "translation": "он не стал задерживаться в городе: это могло быть опасно.",
+      "explanation": "Ce qui looks back to the prospect of lingering in town. It is staying, not leaving, that would be dangerous.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Beaumôme avait fait rapidement, dans une charcuterie, puis chez un marchand de vins,",
+      "pronunciation": "бомом авэ фэ рапидма́̃, да̃з юн шаркютри́, пюи шэз э̃ марша̃ дё вэ́̃,",
+      "translation": "Бомом успел наскоро купить в колбасной, а затем у виноторговца",
+      "explanation": "The two shops interrupt the phrase avait fait quelques emplettes, ‘had done a little shopping’.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "quelques emplettes nécessaires pour passer le temps, et il s’était enfui dans la campagne,",
+      "pronunciation": "кэлькэз а̃плэт нэсэсэр пур пасэ лё та́̃, э иль сэтэт а̃фюи да̃ ля ка̃па́нь,",
+      "translation": "кое-что, чтобы скоротать время, и скрылся за городом,",
+      "explanation": "Passer le temps is to while away the time. Dans la campagne takes him out into the countryside, not on a campaign.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "où, toute la journée, il avait vagabondé. Beaumôme avait bu…",
+      "pronunciation": "у, тут ля журнэ́, иль авэ вагабо̃дэ́. бомом авэ бю́…",
+      "translation": "где и пробродил весь день. Бомом выпил…",
+      "explanation": "Vagabonder suggests wandering without a fixed route. The blunt avait bu now explains the purchase from the wine merchant.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "À onze heures du soir il était dans l’état d’esprit qu’il fallait,",
+      "pronunciation": "а о̃з ёр дю суа́р иль этэ да̃ лета дэспри киль фалэ́,",
+      "translation": "К одиннадцати часам вечера он был в том самом настроении, какое ему требовалось:",
+      "explanation": "Il fallait is impersonal, ‘was needed’. The narrator is measuring his state of mind against the task he has set himself.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "sinon complètement ivre, du moins suffisamment gai pour envisager l’avenir",
+      "pronunciation": "сино̃ ко̃плэтма̃ и́вр, дю муэ̃ сюфизама̃ гэ́ пур а̃визажэ лавёни́р",
+      "translation": "если не совсем пьян, то, по крайней мере, достаточно навеселе, чтобы смотреть в будущее",
+      "explanation": "Sinon … du moins means ‘if not … at least’. Gai suggests tipsiness as well as cheer; the manner of looking ahead follows in the next part.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

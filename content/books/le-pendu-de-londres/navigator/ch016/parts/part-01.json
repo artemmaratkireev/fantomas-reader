@@ -1,0 +1,186 @@
+{
+  "partNumber": 1,
+  "connectionNotes": [
+    "The chapter opens inside Beaumôme’s grumbling imitation of Nini: listen for the orders he puts in her mouth and the answers he gives himself.",
+    "After the scene break the narrator names the real obstacle. It is not the prospect of stabbing French but the fare to Dieppe that troubles Beaumôme.",
+    "The last phrase, la centaine de francs, is the antecedent of the relative clause opening Part 2."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Avec tout ça, elle est épatante, la gerce !…",
+      "pronunciation": "авэк ту са́, эль эт эпата́̃т, ля жэ́рс !",
+      "translation": "— А всё-таки ну и даёт эта дрянь!..",
+      "explanation": "La gerce is an abusive slang name for a woman. The detached phrase at the end identifies the elle Beaumôme has already been complaining about.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "elle me passe la consigne comme le colonel au deuxième bibi.",
+      "pronunciation": "эль мё пас ля ко̃си́нь ком лё колонэ́ль о дёзье́м биби́.",
+      "translation": "Отдаёт мне приказания, как полковник рядовому второго класса.",
+      "explanation": "Passer la consigne is to pass on orders. In Beaumôme’s barracks comparison Nini plays the colonel and he is the lowly private on the receiving end.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Balayez la chambrée, qu’elle me dit… J’ai pas de balai… J’veux pas l’savoir….",
+      "pronunciation": "балейе́ ля ша̃брэ́, кэль мё ди́… жэ па дё балэ́… жвё па льсавуа́р…",
+      "translation": "«Подметай казарму», говорит она мне… «У меня метлы нет». «Знать ничего не хочу»…",
+      "explanation": "Qu’elle me dit is a popular reporting tag, not a subordinate clause here. The switches of speaker are unmarked: an order, an excuse, then the officer’s refusal to listen.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Ma foi, c’est à peu près le sens de notre conversation…",
+      "pronunciation": "ма фуа́, сэт а пё прэ лё са́̃с дё нотр ко̃вэрсасьо́̃…",
+      "translation": "Ей-богу, примерно в этом и был смысл нашего разговора…",
+      "explanation": "À peu près tells us the barracks exchange was his comic paraphrase rather than a transcript of Nini’s words.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Faut maintenant que je me paie un aller et retour en première à Dieppe…",
+      "pronunciation": "фо мэ̃тна́̃ кё жё мё пэ́ э̃н алэ э рёту́р а̃ прэмье́р а дье́п…",
+      "translation": "Теперь мне самому платить за билет в Дьеп и обратно первым классом…",
+      "explanation": "Faut drops the impersonal il. Un aller et retour is a return ticket, and en première omits classe: Beaumôme is counting the cost of both the journey and the class of carriage.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et nib de pèse. Est-ce qu’elle s’imagine qu’on me véhicule gratis ?…",
+      "pronunciation": "э ниб дё пэ́з. эскэль симажи́н ко̃ мё веи́кюль грати́с ?",
+      "translation": "а деньжонок ни гроша. Она что, воображает, будто меня бесплатно возят?..",
+      "explanation": "Nib means “none” and pèse is cash: the slang punch line deflates his talk of first-class travel. The impersonal on leaves the carrier unnamed.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Est-ce qu’elle me prend pour un actionnaire de la Compagnie ?…",
+      "pronunciation": "эскэль мё пра́̃ пур э̃н аксьонэ́р дё ля ко̃пани́ ?",
+      "translation": "Она меня что, за акционера железнодорожной компании принимает?..",
+      "explanation": "Prendre quelqu’un pour means to take someone for something. His imagined status as a shareholder is a sarcastic explanation for a free ticket.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Et puis c’est pas tout ça, faut qu’je m’dégrouille !…",
+      "pronunciation": "э пюи сэ па ту са́, фо кжё мдэгру́й !",
+      "translation": "Да ладно, хватит болтать, надо шевелиться!..",
+      "explanation": "C’est pas tout ça breaks off the complaint. The apostrophes in qu’je m’dégrouille let the reader hear him swallowing syllables as he urges himself to get moving.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Nini venait de s’en aller… Sur les berges brumeuses,",
+      "pronunciation": "нини́ вёнэ дё са̃налэ́… сюр ле бэрж брюмёз,",
+      "translation": "Нини только что ушла… На туманных набережных",
+      "explanation": "Venir de plus an infinitive places the departure just before the narrated moment. Sur les berges begins the description of what could be seen there, continued in the next fragment.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 10,
+      "original": "sa silhouette s’était estompée, avait disparu, s’était fondue dans la nuit,",
+      "pronunciation": "са силуэ́т сэтэт эсто̃пэ́, авэ диспарю́, сэтэ фо̃дю да̃ ля нюи́,",
+      "translation": "её силуэт померк, исчез, растворился в ночи,",
+      "explanation": "Three pluperfects trace the same disappearance in successive images. Se fondre dans la nuit is to merge with the darkness, not literally to melt.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et Beaumôme, resté seul, grommelait, furieux de l’aventure.",
+      "pronunciation": "э бомо́м, рэстэ сёль, гро̃мёлэ́, фюрьё дё лава̃тю́р.",
+      "translation": "а Бомом, оставшись один, ворчал, взбешённый всей этой историей.",
+      "explanation": "Resté seul describes Beaumôme; unlike the completed disappearance, grommelait is an imperfect showing what he was doing as the scene settles on him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Oh ! ce n’était pas, à la vérité,",
+      "pronunciation": "о ! сё нэтэ па́, а ля вэритэ́,",
+      "translation": "О, по правде говоря, дело было вовсе не в том,",
+      "explanation": "Ce n’était pas sets up a reason that the narrator will explicitly reject. À la vérité is a parenthetical aside, not the object of pas.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’il lui fut désagréable d’avoir à suriner le détective French.",
+      "pronunciation": "киль люи фю дэзагрэа́бль давуа́р а сюринэ́ лё детэкти́в фрэ́нч.",
+      "translation": "что ему было неприятно пускать нож в ход против сыщика Френча.",
+      "explanation": "Avoir à means “have to”; suriner is underworld slang for stabbing someone. The impersonal il is not French: lui denotes Beaumôme, the one who might find the task distasteful.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Ce qui taquinait Beaumôme, c’était tout bonnement qu’il n’avait pas d’argent,",
+      "pronunciation": "сё ки такинэ бомо́м, сэтэ ту боно́ма̃ киль навэ па даржа́̃,",
+      "translation": "Бомома донимало попросту то, что денег у него не было,",
+      "explanation": "The paired ce qui … c’était turns attention from the rejected explanation to the real one. Tout bonnement means “quite simply.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pas un rouge liard pour se rendre à Dieppe,",
+      "pronunciation": "па э̃ руж лья́р пур сё ра́̃др а дье́п,",
+      "translation": "ни гроша на то, чтобы добраться до Дьепа,",
+      "explanation": "Pas un rouge liard is an emphatic old expression for not having a single small coin, not a request for any particular currency.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "à Dieppe où il devait rencontrer French, sa victime…",
+      "pronunciation": "а дье́п у иль дёвэ ра̃ко̃трэ фрэ́нч, са викти́м…",
+      "translation": "до Дьепа, где он должен был встретить Френча, свою жертву…",
+      "explanation": "The repeated à Dieppe gives où an unmistakable place to refer to. Sa victime is an apposition naming French’s intended role.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Faut voir, pensait Beaumôme, à se procurer des rotins…",
+      "pronunciation": "фо вуа́р, па̃сэ бомо́м, а сё прокюрэ́ дэ ротэ́̃…",
+      "translation": "— Надо бы, думал Бомом, раздобыть деньжат…",
+      "explanation": "Voir à faire quelque chose means to see about doing it; the reporting phrase interrupts that construction. Des rotins is another slang term for money.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "bon… si j’en demandais au roi, il est probable qu’il m’en refuserait…",
+      "pronunciation": "бо́̃… си жа̃ дёма̃дэ о руа́, иль э проба́бль киль ма̃ рёфюзрэ́…",
+      "translation": "Так… попроси я денег у короля, он бы мне, верно, отказал…",
+      "explanation": "Si plus the imperfect demandais imagines a request; the conditional refuserait imagines the answer. Both instances of en point back to money.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "donc c’est pas lui que je dois aller trouver… qui, alors ?…",
+      "pronunciation": "до̃к сэ па люи́ кё жё дуа залэ трувэ́… ки, ало́р ?",
+      "translation": "Стало быть, идти с этим надо не к нему… А к кому тогда?..",
+      "explanation": "Aller trouver quelqu’un is to go and see someone. The stressed pronoun lui picks out the king as precisely the person not to approach.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Et Beaumôme, avec un désespoir comique, était obligé de s’avouer",
+      "pronunciation": "э бомо́м, авэк э̃ дэзэспуа́р коми́к, этэт оближэ дё савуэ́",
+      "translation": "И Бомом с комическим отчаянием вынужден был сознаться себе,",
+      "explanation": "S’avouer introduces an uncomfortable admission to oneself. The content of that admission comes in the following que-clause.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’à Londres il connaissait, vraiment peu, trop peu de monde",
+      "pronunciation": "ка ло́̃др иль конэсэ́, врэма̃ пё́, тро пё дё мо́̃д",
+      "translation": "что в Лондоне у него мало знакомых, право, слишком мало,",
+      "explanation": "Connaître du monde means to know people. Vraiment peu, trop peu catches him correcting his own estimate from “very few” to “too few.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "pour pouvoir facilement emprunter la centaine de francs",
+      "pronunciation": "пур пувуа́р фасильма́̃ а̃прё̃тэ́ ля са̃тэ́н дё фра́̃",
+      "translation": "чтобы с лёгкостью занять ту сотню франков,",
+      "explanation": "Trop peu … pour pouvoir means “too few … to be able to.” La centaine de francs is what he needs to borrow; Part 2 finishes the thought.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

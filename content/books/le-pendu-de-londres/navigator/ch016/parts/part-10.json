@@ -1,0 +1,185 @@
+{
+  "partNumber": 10,
+  "connectionNotes": [
+    "At the end of Part 9 Beaumôme considered waiting until French went ashore. The dimness below deck gives him a reason to search for the detective now instead.",
+    "The last sentence continues in Part 11: once inside the smoking lounge, Beaumôme turns away from French and pretends to read."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Oui, sans doute, puisque French n’apparaissait pas sur le pont.",
+      "pronunciation": "Уи́, са̃ ду́т, пюискё Фрэнч напарэсэ па сюр лё по́̃.",
+      "translation": "Да, пожалуй, раз Френч так и не показывался на палубе.",
+      "explanation": "Sans doute qualifies Beaumôme’s guess about having to wait until the landing; he does not know where French is.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Qu’est-ce qu’il fout, cet animal-là ? grommelait Beaumôme, maintenant de méchante humeur…",
+      "pronunciation": "Кэскиль фу́, сэт анима́ль-ля? громлэ Бомо́м, мэ̃тна̃ дё мэша̃т юме́р…",
+      "translation": "— Какого чёрта он там делает, эта скотина? — ворчал Бомом, уже не на шутку рассердившись…",
+      "explanation": "Fout is the coarse equivalent of fait; cet animal-là identifies the il that came before it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Et, prenant une décision soudaine, Beaumôme se disait :",
+      "pronunciation": "Э, прёна̃ тюн дэсизьо̃ судэ́н, Бомом сё дизэ́ :",
+      "translation": "И, внезапно приняв решение, Бомом сказал себе:",
+      "explanation": "Se disait introduces an internal speech, not words addressed to another passenger.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Après tout, à l’intérieur du bateau,",
+      "pronunciation": "Апрэ ту́, а лэ̃терьёр дю бато́,",
+      "translation": "— В конце концов, внутри парохода,",
+      "explanation": "Après tout introduces the argument with which Beaumôme reassures himself.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "dans le faux-pont, il fait à peine clair,",
+      "pronunciation": "да̃ лё фо-по́̃, иль фэ а пэн клэ́р,",
+      "translation": "на нижней палубе, еле светло,",
+      "explanation": "Faux-pont narrows down the location; il fait à peine clair describes how little light reaches it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "il y a bien des chances pour qu’il ne me reconnaisse pas,",
+      "pronunciation": "иль я бьэ̃ дэ ша́̃с пур киль нё мё рёконэс па́,",
+      "translation": "скорее всего, он меня не узнает,",
+      "explanation": "Bien des means “a good many,” and pour que takes the subjunctive reconnaisse.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "je ne risque pas grand-chose en allant voir ce qu’il devient..",
+      "pronunciation": "жё нё риск па гра̃-шо́з а̃ нала̃ вуар сё киль дёвьэ́̃..",
+      "translation": "я мало чем рискую, если пойду погляжу, куда он девался.",
+      "explanation": "Voir ce qu’il devient means to see what has become of him, not to find out what he is turning into.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Beaumôme quitta le pont, descendit par l’escalier du rouf, s’orienta,",
+      "pronunciation": "Бомом кита лё по́̃, дэса̃ди пар лэскалье дю ру́ф, сорья̃та́,",
+      "translation": "Бомом ушёл с палубы, спустился по трапу палубной надстройки, осмотрелся,",
+      "explanation": "A rouf is a deckhouse; s’orienta marks the moment he gets his bearings below.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "entrebâilla la porte du salon commun",
+      "pronunciation": "а̃трёбайя ля порт дю сало̃ комэ́̃",
+      "translation": "приотворил дверь общего салона,",
+      "explanation": "Entrebâiller means to open only a crack, just enough for him to look in.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "où les passagers désireux de dormir s’étaient déjà étendus sur des couchettes…",
+      "pronunciation": "у лэ пасажэ дэзирё дё дорми́р сэтэ дежа эта̃дю сюр дэ кушэ́т…",
+      "translation": "где пассажиры, желавшие поспать, уже растянулись на койках…",
+      "explanation": "Désireux de dormir describes the passengers; the pluperfect sets their settling down before his arrival.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "French n’y était pas… — Cré bon sang, murmurait l’apache,",
+      "pronunciation": "Фрэнч ни этэ па́… Крэ бо̃ са́̃, мюрмюрэ лапа́ш,",
+      "translation": "Френча там не было… — Чёрт побери, — бормотал бандит, —",
+      "explanation": "Y refers to the shared lounge. Cré bon sang is an oath prompted by finding no sign of French.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "pourtant il ne s’est pas foutu à l’eau tout seul ?…",
+      "pronunciation": "пурта̃ иль нё сэ па футю а ло ту сё́ль?..",
+      "translation": "не сам же он за борт сиганул?..",
+      "explanation": "Se foutre à l’eau is rough slang for throwing oneself into the water. Tout seul is pointed in the mouth of his would-be murderer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Poursuivant sa visite, Beaumôme continuait à parcourir le bâtiment.",
+      "pronunciation": "Пурсуива̃ са визи́т, Бомом ко̃тинюэ а паркурир лё батима́̃.",
+      "translation": "Продолжая осмотр, Бомом шёл всё дальше по судну.",
+      "explanation": "In a nautical setting bâtiment means the vessel, not a building.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Contre la chambre des machines un fumoir s’ouvrait…",
+      "pronunciation": "Ко̃тр ля ша̃бр дэ маши́н э̃ фюмуар суврэ́…",
+      "translation": "Возле машинного отделения был вход в курительный салон…",
+      "explanation": "Contre places the smoking room right up against the engine room.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Beaumôme, par un hublot donnant sur le faux-pont examina les voyageurs.",
+      "pronunciation": "Бомом, пар э̃ юбло дона̃ сюр лё фо-по́̃, эгзамина лэ вуаяжё́р.",
+      "translation": "Бомом через иллюминатор, выходивший на нижнюю палубу, оглядел пассажиров.",
+      "explanation": "Donnant sur describes what the porthole faces and explains how he can look in unnoticed.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Soudain il tressaillit d’aise. Juste devant lui, il venait d’apercevoir le détective qui,",
+      "pronunciation": "Судэ̃ иль трэсайи дэ́з. Жюст дёва̃ люи́, иль вёнэ дапэрсёвуар лё дэтэкти́в ки,",
+      "translation": "Вдруг он вздрогнул от удовольствия. Прямо перед собой он только что заметил сыщика, который,",
+      "explanation": "Venir de plus an infinitive places the sighting just a moment before his delighted reaction.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "allumant une cigarette (encore une victime du tabac),",
+      "pronunciation": "алюма̃ тюн сигарэ́т (а̃кор юн виктим дю таба́),",
+      "translation": "прикуривая сигарету (ещё одна жертва табака),",
+      "explanation": "The parenthesis is a wry aside; the participle still describes French, not Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "causait avec l’un des garçons du bord à qui, vraisemblablement, il donnait des instructions.",
+      "pronunciation": "козэ авэк лэ̃ дэ гарсо̃ дю бо́р а ки, врэса̃блаблёма́̃, иль донэ дэз э̃стрюксьо́̃.",
+      "translation": "беседовал с одним из судовых служителей и, по-видимому, давал ему какие-то указания.",
+      "explanation": "Garçon here is an attendant, not a child; vraisemblablement marks the observer’s inference rather than a known fact.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Qu’est-ce qu’il peut lui raconter ? songeait Beaumôme.",
+      "pronunciation": "Кэскиль пё люи рако̃тэ́? со̃жэ Бомо́м.",
+      "translation": "«Что же он ему такое рассказывает?» — думал Бомом.",
+      "explanation": "The two pronouns distinguish the men: il is French, while lui is the steward.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il a tort de se faire remarquer, cet animal-là,",
+      "pronunciation": "Иль а тор дё сё фэр рёмаркэ́, сэт анима́ль-ля,",
+      "translation": "Зря он привлекает к себе внимание, эта скотина,",
+      "explanation": "Se faire remarquer means to attract attention; cet animal-là is a scornful afterthought referring to French.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "il aurait bien pu rester tranquille… Beaumôme était homme de décision…",
+      "pronunciation": "иль орэ бьэ̃ пю рэстэ тра̃ки́ль… Бомом этэ ом дё дэсизьо́̃…",
+      "translation": "мог бы и сидеть смирно… Бомом был человеком решительным…",
+      "explanation": "Aurait bien pu reproaches French for not staying put. The narrator then characterizes Beaumôme as quick to act.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Avec une audace extraordinaire il entra dans le salon",
+      "pronunciation": "Авэк юн одас экстраординэ́р иль а̃тра да̃ лё сало́̃",
+      "translation": "С необычайной дерзостью он вошёл в салон",
+      "explanation": "The room is the smoking lounge. Entra is the first of two main verbs: the next part tells us what he pretends to do once inside.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

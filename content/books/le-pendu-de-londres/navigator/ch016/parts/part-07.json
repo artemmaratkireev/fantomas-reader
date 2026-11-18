@@ -1,0 +1,185 @@
+{
+  "partNumber": 7,
+  "connectionNotes": [
+    "The midnight boat train expected at the end of Part 6 has arrived. Beaumôme stays back so he can watch the passengers without being noticed by French.",
+    "His worry gives way to mockery once he spots his quarry. The last time phrase leads straight into Part 8, where he boards at the very last moment."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— C’est à minuit que French s’embarquera, pensait Beaumôme, et moi,",
+      "pronunciation": "— Сэ а минюи́ кё Фрэнч са̃баркёра́, па̃сэ Бомо́м, э муа́,",
+      "translation": "«Френч сядет на пароход в полночь, — думал Бомом, — а я,",
+      "explanation": "The cleft c’est à minuit que singles out the hour Beaumôme is counting on; et moi turns to his own part in the plan.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "je ferai en sorte de monter l’un des derniers à bord,",
+      "pronunciation": "жё фёрэ а̃ со́рт дё мо̃тэ лœ̃ дэ дэрнье а бо́р,",
+      "translation": "я уж постараюсь подняться на борт одним из последних,",
+      "explanation": "Faire en sorte de means to arrange things so as to achieve a particular result.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "afin d’éviter de me trouver nez à nez",
+      "pronunciation": "афэ̃ дэвитэ́ дё мё трувэ нэ а нэ́",
+      "translation": "чтобы не столкнуться нос к носу",
+      "explanation": "Se trouver nez à nez avec describes unexpectedly coming face to face with someone.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "avec cet excellent homme qui n’a pas les yeux dans la poche.",
+      "pronunciation": "авэк сэт эксэла̃ то́м ки на па лез йё да̃ ля по́ш.",
+      "translation": "с этим милейшим человеком, у которого глаз намётан».",
+      "explanation": "Not having one’s eyes in one’s pocket is a playful way of saying one misses nothing.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "… Mais alors que le train de marée s’arrêtait en gare maritime,",
+      "pronunciation": "… Мэ ало́р кё лё трэ̃ дё марэ́ сарэтэ а̃ гар марити́м,",
+      "translation": "… Но вот поезд к пароходу остановился на портовом вокзале,",
+      "explanation": "The train de marée is a train timed to connect with the cross-Channel sailing.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que les voyageurs se précipitaient vers les passerelles,",
+      "pronunciation": "кё ле вуаяжё́р сё прэсипитэ вэр ле пасрэ́ль,",
+      "translation": "пассажиры бросились к трапам,",
+      "explanation": "Que picks up alors que: the rush to board is a second simultaneous event, not the main action yet.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dans le hâtif désir de monter à bord de l’Écosse",
+      "pronunciation": "да̃ лё атиф дези́р дё мо̃тэ а бор дё леко́с",
+      "translation": "торопясь подняться на борт «Экосс»,",
+      "explanation": "L’Écosse is the name of the steamer here, not the passengers’ destination.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "pour s’assurer les meilleures places, les couchettes les plus abritées,",
+      "pronunciation": "пур сасюрэ ле мэйёр пля́с, ле кушэт ле плюз абритэ́,",
+      "translation": "чтобы занять лучшие места, самые защищённые койки,",
+      "explanation": "S’assurer les meilleures places means to secure those places for oneself, not to insure them.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Beaumôme, embusqué dans l’ombre, guettant les passagers,",
+      "pronunciation": "Бомо́м, а̃бюскэ да̃ ло́̃бр, гэта̃ ле пасажэ́,",
+      "translation": "а Бомом, притаившись в тени и высматривая пассажиров,",
+      "explanation": "Embusqué gives his hidden position; guettant tells us what he is doing from it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "ne pouvait s’empêcher de se faire un mauvais sang d’encre.",
+      "pronunciation": "нё пувэ са̃пэшэ́ дё сё фэр œ̃ мовэ са̃ да́̃кр.",
+      "translation": "никак не мог унять свою тревогу.",
+      "explanation": "Se faire du mauvais sang and se faire un sang d’encre both mean to worry; the narrator piles the expressions together.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il y avait peu de monde dans le train de marée,",
+      "pronunciation": "иль я вэ пё дё мо́̃д да̃ лё трэ̃ дё марэ́,",
+      "translation": "Пассажиров в поезде к пароходу было мало,",
+      "explanation": "Peu de monde describes a small number of people, not a small physical space.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Beaumôme avait fort bien vu tous les voyageurs, et aucun d’eux n’était French…",
+      "pronunciation": "Бомом авэ фор бье̃ вю ту ле вуаяжё́р, э окœ̃ дё нэтэ Фрэ́нч…",
+      "translation": "Бомом как следует разглядел всех, и ни один из них не был Френчем…",
+      "explanation": "Aucun d’eux takes a singular verb: he rules out each passenger in turn.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Est-ce qu’il ne viendrait pas ce soir ?…",
+      "pronunciation": "— Эс киль нё вье̃дрэ па сё суа́р ?…",
+      "translation": "«Неужели он сегодня вечером не приедет?..",
+      "explanation": "Viendrait is a conditional of conjecture: Beaumôme fears something may have upset his expectation.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "eh bien ce serait du propre ?… où le pincer ?…",
+      "pronunciation": "э бье́̃ сё сэрэ дю про́пр ?… у лё пэ̃сэ́ ?…",
+      "translation": "Вот было бы здорово!.. Где тогда его накрыть?..»",
+      "explanation": "Ce serait du propre sounds like praise but means the opposite; pincer is slang for catching someone.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Beaumôme se rassura soudain. Sur la passerelle il venait de voir",
+      "pronunciation": "Бомом сё расюра судэ́̃. Сюр ля пасрэ́ль иль вёнэ дё вуа́р",
+      "translation": "Вдруг Бомом успокоился. На трапе он только что увидел,",
+      "explanation": "Venait de voir means had just seen. The infinitive in the next fragment tells us what caught his eye.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "se silhouetter l’homme qu’il cherchait. French embarquait, suivi d’une dame",
+      "pronunciation": "сё силуэтэ́ лом киль шэршэ́. Фрэнч а̃баркэ́, сюиви дюн да́м",
+      "translation": "как вырисовался силуэт человека, которого он искал. Френч поднимался на борт, следом шла дама,",
+      "explanation": "The figure appears in outline before it is named. Suivi says the lady walks behind French, not necessarily that they are travelling together.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qui, d’ailleurs, ne devait pas être avec lui",
+      "pronunciation": "ки, дайё́р, нё дёвэ па этр авэк люи́",
+      "translation": "которая, впрочем, была, по-видимому, не с ним",
+      "explanation": "Ne devait pas être expresses a deduction here, not a rule forbidding the lady to accompany him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et qui faisait des adieux émus à une jeune femme restant sur le port :",
+      "pronunciation": "э ки фёзэ дез адьё зэмю́ а юн жён фам рэста̃ сюр лё по́р :",
+      "translation": "и с волнением прощалась с молодой женщиной, остававшейся на пристани:",
+      "explanation": "Restant modifies the younger woman who stays ashore, not the lady who boards behind French.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Vas-y mon bonhomme, gouaillait Beaumôme,",
+      "pronunciation": "— Вази мо̃ боно́м, гуайэ Бомо́м,",
+      "translation": "«Ступай, голубчик, — издевался Бомом, —",
+      "explanation": "Gouailler means to jeer; mon bonhomme is mock-familiar rather than affectionate.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "je ne te garantis pas que la traversée sera tranquille pour toi,",
+      "pronunciation": "жё нё тё гара̃ти па́ кё ля травэрсэ сэра тра̃киль пур туа́,",
+      "translation": "не ручаюсь, что плавание у тебя будет спокойное,",
+      "explanation": "Traversée means the sea crossing, and tranquille hints at dangers beyond the weather.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "mais enfin j’te garantis de la distraction…",
+      "pronunciation": "мэз а̃фэ́̃ жтё гара̃ти дё ля дистраксьо́̃…",
+      "translation": "но уж скучать тебе не придётся, это я обещаю…»",
+      "explanation": "The spelling j’te records a swallowed vowel; distraction means entertainment, grimly ironic in this threat.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Et, à la dernière minute, alors que déjà les débardeurs,",
+      "pronunciation": "э, а ля дэрньэр миню́т, алор кё дежа ле дэбардё́р,",
+      "translation": "И в последнюю минуту, когда грузчики",
+      "explanation": "Alors que introduces the workers’ preparations; the next part completes both this clause and the account of Beaumôme’s boarding.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

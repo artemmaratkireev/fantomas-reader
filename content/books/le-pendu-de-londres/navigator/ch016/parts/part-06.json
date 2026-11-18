@@ -1,0 +1,185 @@
+{
+  "partNumber": 6,
+  "connectionNotes": [
+    "The opening phrase completes the account of Beaumôme’s drink-induced serenity. Back in Dieppe, he examines the steamer Écosse and weighs a different way of killing French.",
+    "He expects French’s connecting train no earlier than midnight. The next part picks up at that very hour in his imagined timetable for boarding."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "avec la sérénité particulière qui vient de l’abus des boissons fortes.",
+      "pronunciation": "авэк ля сэрэнитэ партикюлье́р ки вьэ̃ дё лабю дэ буасо̃ фо́рт.",
+      "translation": "с тем особым спокойствием, которое даёт неумеренное употребление крепких напитков.",
+      "explanation": "Avec completes envisager l’avenir in the preceding part. The lofty word sérénité sits oddly beside its very ordinary cause.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Beaumôme rentra alors à Dieppe, musa le long du port,",
+      "pronunciation": "бомом ра̃тра алор а дьэ́п, мюза лё ло̃ дю по́р,",
+      "translation": "Тогда Бомом вернулся в Дьеп и побрёл без спешки вдоль порта,",
+      "explanation": "Musa is the simple past of muser, to dawdle or linger. His apparent idleness disguises a purpose.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "s’informant sans en avoir l’air des détails",
+      "pronunciation": "сэ̃форма̃ са̃з а̃навуар лэ́р дэ дэта́й",
+      "translation": "незаметно выведывая подробности,",
+      "explanation": "Sans en avoir l’air means ‘without seeming to do so’. The details are the object of s’informant de, despite the intervening phrase.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qui pouvaient lui faciliter l’accomplissement du lâche assassinat qu’il méditait.",
+      "pronunciation": "ки пувэ люи фасилитэ лако̃плисма̃ дю ляш асасина́ киль мэдитэ́.",
+      "translation": "которые могли бы облегчить ему совершение задуманного им подлого убийства.",
+      "explanation": "Qui refers to the potentially useful details. Méditer un assassinat means to contemplate or plan a murder.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "C’était le steamer Écosse qui devait passer le soir…",
+      "pronunciation": "сэтэ лё стимёр эко́с ки дёвэ пасэ лё суа́р…",
+      "translation": "Вечером должен был зайти пароход «Экосс»…",
+      "explanation": "C’était … qui singles out the vessel on that evening’s service. Écosse, literally ‘Scotland’, is the ship’s name.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Beaumôme avait longuement examiné les dispositions du bateau, et constaté avec plaisir",
+      "pronunciation": "бомом авэ ло̃гма̃ эгзаминэ лэ диспозисьо̃ дю бато́, э ко̃статэ авэк плэзи́р",
+      "translation": "Бомом долго изучал устройство судна и с удовольствием обнаружил,",
+      "explanation": "Les dispositions here means the physical arrangement of the ship. Avait serves both examiné and constaté.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que le pont arrière, réservé aux passagers de première classe",
+      "pronunciation": "кё лё по̃ арье́р, рэзэрвэ о пасажэ дё прёмьэр кла́с",
+      "translation": "что кормовая палуба, отведённая пассажирам первого класса,",
+      "explanation": "Réservé modifies the singular pont. The main information about the deck is postponed until after the aside about French.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "– et French, à coup sûr, voyageait en première classe –",
+      "pronunciation": "э фрэ́нч, а ку сю́р, вуаяжэ а̃ прёмьэр кла́с",
+      "translation": "а Френч наверняка ездил первым классом,",
+      "explanation": "The dashes set off Beaumôme’s assumption about French. À coup sûr expresses his confidence, not independent proof.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "était simplement bordé par un bastingage à claires voies…",
+      "pronunciation": "этэ сэ̃плёма̃ бордэ пар э̃ баста̃гаж а клэр вуа́…",
+      "translation": "была обнесена всего лишь сквозным ограждением…",
+      "explanation": "Était returns to the subject le pont arrière. À claires voies describes an open railing with spaces between its members.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Car, après mûres réflexions, Beaumôme s’était à peu près décidé.",
+      "pronunciation": "кар, апрэ мюр рэфлэксьо́̃, бомом сэтэт а пё прэ дэсидэ́.",
+      "translation": "Ибо после долгих раздумий Бомом почти уже принял решение.",
+      "explanation": "Mûres réflexions are careful deliberations. À peu près slightly undercuts the certainty of s’était décidé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Si cela était possible, il ne tuerait pas French d’un coup de couteau,",
+      "pronunciation": "си сёля этэ поси́бль, иль нё тюрэ па фрэнч дэ̃ ку дё куто́,",
+      "translation": "Если удастся, он не станет убивать Френча ударом ножа,",
+      "explanation": "The conditional tuerait presents the intended future as seen from this point in the past; the alternative follows.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "il le basculerait dans la Manche tout bonnement.",
+      "pronunciation": "иль лё баскюлёрэ да̃ ля ма́̃ш ту бонма́̃.",
+      "translation": "а попросту сбросит его в Ла-Манш.",
+      "explanation": "Basculer takes le as its object: Beaumôme imagines tipping French overboard, not losing his own balance.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’était, après tout, le meilleur procédé, et cela avait l’avantage",
+      "pronunciation": "сэтэ, апрэ ту́, лё мэйёр проседэ́, э сёля авэ лава̃та́ж",
+      "translation": "В конце концов, это был самый лучший способ, и преимущество его было в том,",
+      "explanation": "Procédé means a way of doing something. The impersonal language mirrors his cold assessment of the alternatives.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de ne laisser aucune trace, puisque de la sorte",
+      "pronunciation": "дё нё лэсэ окюн тра́с, пюискё дё ля со́рт",
+      "translation": "что никаких следов не останется, поскольку так",
+      "explanation": "Ne … aucune rules out even a single trace. De la sorte refers to the method he has chosen.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "on n’avait pas à craindre la moindre effusion de sang.",
+      "pronunciation": "о̃ навэ па а крэ̃др ля муэ̃др эфюзьо̃ дё са́̃.",
+      "translation": "можно было не опасаться, что прольётся хоть капля крови.",
+      "explanation": "La moindre under a negative means ‘the slightest’. Effusion de sang refers to blood being shed, not a figurative display of emotion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "De plus, saisie par surprise, la victime, en théorie au moins,",
+      "pronunciation": "дё плю́с, сэзи пар сюрпри́з, ля викти́м, а̃ тэори о муэ́̃,",
+      "translation": "К тому же жертва, застигнутая врасплох, по крайней мере в теории,",
+      "explanation": "Saisie agrees with the grammatically feminine victime. En théorie au moins distances the narrator from the imagined outcome.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ne devait pas avoir le temps de se débattre,",
+      "pronunciation": "нё дёвэ паз авуар лё та̃ дё сё дэба́тр,",
+      "translation": "не должна была успеть оказать сопротивление,",
+      "explanation": "Devoir gives an expectation here, not an order. Se débattre means to struggle physically to get free.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "ce qui, pour un individu comme Beaumôme",
+      "pronunciation": "сё ки́, пур э̃н э̃дивидю ком бомо́м",
+      "translation": "и это для такого человека, как Бомом,",
+      "explanation": "Ce qui refers to the victim’s supposed lack of time to struggle. Its verb only appears after the description of Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qui n’était pas d’une force herculéenne, présentait de sérieux avantages.",
+      "pronunciation": "ки нэтэ па дюн форс эркюлеэ́н, прэза̃тэ дё сэрьёз ава̃та́ж.",
+      "translation": "не отличавшегося геркулесовой силой, было немалым преимуществом.",
+      "explanation": "Herculean strength is precisely what he lacks. Présentait returns to ce qui and introduces the advantage for him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "L’apache ayant bien considéré le pont du bateau avait repris sa promenade",
+      "pronunciation": "лапаш эйа̃ бьэ̃ ко̃сидэрэ лё по̃ дю бато́ авэ рёпри са промна́д",
+      "translation": "Как следует осмотрев палубу парохода, бандит продолжил свою прогулку",
+      "explanation": "Ayant … considéré is a compound participle: his inspection of the deck was already complete when he resumed his walk.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "sur le quai. Le train qui devait amener French, supposait-il,",
+      "pronunciation": "сюр лё кэ́. лё трэ̃ ки дёвэ амёнэ фрэ́нч, сюпозэ ти́ль,",
+      "translation": "по набережной. Поезд, которым должен был приехать Френч, по его расчётам,",
+      "explanation": "Quai returns us to the waterfront. Supposait-il is a parenthetical reminder that the following identification of the train is only his guess.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "devait être le train de marée. Il ne serait pas là avant minuit…",
+      "pronunciation": "дёвэт этр лё трэ̃ дё марэ́. иль нё сэрэ па ля ава̃ минюи́…",
+      "translation": "был тем самым поездом, что приходил к приливу. Раньше полуночи его здесь не будет…",
+      "explanation": "A train de marée connected with a tide-dependent sailing. Serait looks ahead from Beaumôme’s viewpoint and sets up his next thought about midnight.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

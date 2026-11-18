@@ -1,0 +1,185 @@
+{
+  "partNumber": 11,
+  "connectionNotes": [
+    "The feigned interest in a magazine lets Beaumôme overhear the conversation he could only guess at through the porthole. The offer of a berth sends French out on deck instead.",
+    "The ship pitches and rolls once clear of the headlands. Where the other passengers see a reason to go below, Beaumôme sees fewer witnesses; Part 12 shows where he hides."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et, tournant le dos à French, feignit de feuilleter une revue",
+      "pronunciation": "э, турна̃ лё до а Фрэ́нч, фэнь-и дё фёйтэ юн рёвю́",
+      "translation": "и, повернувшись к Френчу спиной, сделал вид, что листает какой-то журнал,",
+      "explanation": "Feignit, the past historic of feindre, is the second main verb after entra in Part 10. Reading the magazine is only a cover.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "traînant sur la table. Beaumôme écoutait le policier discuter avec le garçon :",
+      "pronunciation": "трэна̃ сюр ля та́бль. Бомом экутэ лё польисье дискютэ авэк лё гарсо́̃ :",
+      "translation": "валявшийся на столе. Бомом слушал, как сыщик спорит со служителем:",
+      "explanation": "Traînant describes the magazine, casually left on the table. Écoutait followed by discuter reveals what Beaumôme is really doing.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Monsieur ne veut pas retenir une couchette ? — Non, mon ami, non…",
+      "pronunciation": "Мёсьё нё вё па рётёни́р юн кушэ́т? Но̃, мон ами́, но́̃…",
+      "translation": "— Не желает ли господин заказать койку? — Нет, друг мой, нет…",
+      "explanation": "Retenir here means to reserve a berth; Monsieur with a third-person verb is the attendant’s deferential form of address.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Monsieur sait que dans une heure elles seront toutes prises ?… Monsieur regrettera…",
+      "pronunciation": "Мёсьё сэ кё да̃з юн ё́р эль сёро̃ тут при́з?.. Мёсьё рёгрэтра́…",
+      "translation": "— Господин знает, что через час они все будут заняты?.. Пожалеете, сударь…",
+      "explanation": "Elles and prises are feminine plural because both refer to the couchettes. Dans une heure looks an hour ahead.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Si je le regrette je le verrai bien, dit-il,",
+      "pronunciation": "Си жё лё рёгрэ́т, жё лё вэрэ бьэ́̃, дити́ль,",
+      "translation": "— Если пожалею, сам это увижу, — сказал он, —",
+      "explanation": "Le stands for the decision not to book. Je le verrai bien is a curt way to dismiss the warning.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je préfère faire un tour sur le pont…",
+      "pronunciation": "жё прэфэр фэр э̃ тур сюр лё по́̃…",
+      "translation": "а пока я лучше пройдусь по палубе…",
+      "explanation": "Faire un tour means to take a stroll, not necessarily to make one circuit.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Monsieur ne se rend pas compte qu’on ne peut pas tenir sur le pont,",
+      "pronunciation": "Мёсьё нё сё ра̃ па ко́̃т ко̃ нё пё па тёни́р сюр лё по́̃,",
+      "translation": "— Господин не понимает, что на палубе не выдержать,",
+      "explanation": "Tenir here means to stand the conditions, not to hold an object.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il fait froid et l’on y est trempé…",
+      "pronunciation": "иль фэ фруа́ э ло̃ ни э тра̃пэ́…",
+      "translation": "там холодно и промокнешь насквозь…",
+      "explanation": "L’on is a variant of the generic pronoun on; y locates this drenching on deck.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— C’est ce que je vais voir.",
+      "pronunciation": "Сэ сё кё жё вэ вуа́р.",
+      "translation": "— Вот я и посмотрю.",
+      "explanation": "French’s clipped answer insists on finding out for himself and ends the discussion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "French, pour se débarrasser des sollicitations du steward, quitta le fumoir.",
+      "pronunciation": "Фрэнч, пур сё дэбарасэ дэ солиситасьо̃ дю стю́ард, кита лё фюмуа́р.",
+      "translation": "Чтобы отделаться от назойливых уговоров стюарда, Френч вышел из курительного салона.",
+      "explanation": "The solicitations are the repeated offers of a berth; se débarrasser de expresses French’s impatience.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Derrière lui Beaumôme, à distance respectueuse, marchait… — Et allez donc, Poupoule,",
+      "pronunciation": "Дэрьер люи́ Бомом, а диста̃с рэспэктюё́з, маршэ́… Э алэ до́̃к, Пупу́ль,",
+      "translation": "За ним на почтительном расстоянии шёл Бомом… «Ну давай, цыпочка, —",
+      "explanation": "Distance respectueuse sounds polite, but keeping his distance helps the pursuer stay hidden. Poupoule is a teasing pet name.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "gouaillait l’apache, c’est innocent comme l’enfant qui vient de naître.",
+      "pronunciation": "гуайэ лапа́ш, сэ иноса̃ ком ла̃фа̃ ки вьэ̃ дё нэ́тр.",
+      "translation": "насмешничал бандит. — До чего ж наивен, прямо младенец новорождённый.",
+      "explanation": "Gouaillait identifies the tone of the preceding words. The newborn comparison casts French as oblivious to danger rather than innocent of a crime.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "En voilà un qui perd une occasion de rester au chaud.",
+      "pronunciation": "А̃ вуаля э̃ ки пэр юн оказьо̃ дё рэстэ о шо́.",
+      "translation": "Вот ведь человек: упускает возможность остаться в тепле.",
+      "explanation": "En voilà un qui points someone out with amused emphasis, roughly “now there’s a man who…”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Il est vrai que s’il a le mal de mer,",
+      "pronunciation": "Иль э врэ кё силь а лё маль дё мэ́р,",
+      "translation": "Правда, если у него морская болезнь,",
+      "explanation": "Mal de mer means seasickness; the si clause sets up the macabre promise in the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "je m’en vas le guérir de façon définitive et radicale…",
+      "pronunciation": "жё ма̃ ва лё гэри́р дё фасо̃ дэфинити́в э радика́ль…",
+      "translation": "я-то его от неё вылечу раз и навсегда…»",
+      "explanation": "Je m’en vas is a popular, nonstandard form of je m’en vais. The “permanent cure” is a threat to kill him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Maintenant, sorti de l’abri des jetées",
+      "pronunciation": "Мэ̃тна́̃, сорти дё лабри дэ жётэ́",
+      "translation": "Теперь, выйдя из-под прикрытия молов",
+      "explanation": "Sorti describes the steamer, which will not be named for another two fragments. Jetées are the structures that shelter the harbor.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et surtout sorti de l’abri des caps de la falaise,",
+      "pronunciation": "э сюрту сорти дё лабри дэ кап дё ля фалэ́з,",
+      "translation": "и, главное, из-под прикрытия скалистых мысов,",
+      "explanation": "Surtout signals that the headlands were the more important protection from the open sea.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "l’Écosse, parvenu dans la mer ouverte, roulait, tanguait….",
+      "pronunciation": "лэко́с, парвёню да̃ ля мэр увэ́рт, рулэ́, та̃гэ́…",
+      "translation": "«Экосс», оказавшись в открытом море, раскачивался с борта на борт, клевал носом…",
+      "explanation": "Roulait describes rolling from side to side; tanguait adds the bow-and-stern pitching motion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "À chaque lame il piquait du nez, des embruns parcouraient le pont…",
+      "pronunciation": "А шак лям иль пикэ дю нэ́, дэз а̃брэ̃ паркурэ лё по́̃…",
+      "translation": "На каждой волне он зарывался носом, по палубе проносились тучи брызг…",
+      "explanation": "Lame means a wave here; piquer du nez gives the plunging ship an almost bodily motion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "les rares passagers qui jusqu’alors, tant en seconde qu’en première classe,",
+      "pronunciation": "лэ рар пасажэ ки жюскало́р, та̃т а̃ сёго̃д ка̃ прёмьер кла́с,",
+      "translation": "те немногие пассажиры как второго, так и первого класса, которые до тех пор",
+      "explanation": "Tant… que… includes both passenger classes. The relative clause beginning with qui continues in the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "avaient voulu éviter de gagner les salons, étaient obligés,",
+      "pronunciation": "авэ вулю эвитэ дё ганье лэ сало́̃, этэ тоближэ́,",
+      "translation": "старались не уходить в салоны, вынуждены были",
+      "explanation": "Gagner un lieu means to make one’s way there. Étaient obligés finally supplies the main verb for les rares passagers.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’un après l’autre, de se retirer. — De mieux en mieux, pensait Beaumôme…",
+      "pronunciation": "лэ̃ апрэ ло́тр, дё сё рётирэ́. Дё мьё а̃ мьё́, па̃сэ Бомо́м…",
+      "translation": "один за другим уходить с палубы. «Всё лучше и лучше», — думал Бомом…",
+      "explanation": "The worsening conditions are an improvement from the pursuer’s point of view: potential witnesses are leaving.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

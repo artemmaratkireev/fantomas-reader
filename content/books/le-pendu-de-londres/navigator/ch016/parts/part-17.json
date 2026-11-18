@@ -1,0 +1,185 @@
+{
+  "partNumber": 17,
+  "connectionNotes": [
+    "Beaumôme completes his bargain from Part 16: he will pretend not to have seen Lady Beltham if she keeps silent. Her repeated denial lets him leave without an accusation.",
+    "After the scene break, the story jumps forward twenty-four hours to the same London quays where French's death was planned. Nini rushes up; her first question opens Part 18."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Moi je ne vous ai pas vue ! Vous êtes libre…",
+      "pronunciation": "муа́ жё нё вуз э па вю́! вуз эт ли́бр…",
+      "translation": "Лично я вас не видел! Вы свободны…",
+      "explanation": "The detached moi stresses his side of the bargain. Vue agrees in writing with vous, the woman he claims not to have seen and now declares free.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Maintenant, faites ce que vous voudrez… me dénoncerez-vous ?",
+      "pronunciation": "мэ̃тёна́̃, фэт сё кё ву вудрэ́… мё дэно̃срэ ву́?",
+      "translation": "Теперь делайте что хотите… Вы на меня донесёте?",
+      "explanation": "Dénoncer here means reporting someone to the authorities. The future question asks what she will actually do with her apparent freedom.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Des lèvres blêmes de lady Beltham, enfin, quelques mots s’échappèrent :",
+      "pronunciation": "дэ лэвр блэм дё лэди Бэлтэ́м, а̃фэ́̃, кэльк мо сэшапэ́р:",
+      "translation": "С побелевших губ леди Бэлтэм наконец сорвалось несколько слов:",
+      "explanation": "Des lèvres is “from the lips”: des contracts de and les. The grammatical subject, quelques mots, comes later in the sentence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Laissez-moi… laissez-moi… je ne sais pas ce que vous dites.",
+      "pronunciation": "— лэсэ-муа́… лэсэ-муа́… жё нё сэ па сё кё ву ди́т.",
+      "translation": "— Оставьте меня… оставьте меня… Я не знаю, о чём вы говорите.",
+      "explanation": "Laissez-moi is a plea to be left alone. Its repetition, after he has declared her free, conveys how little reassurance that declaration gives her.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je n’ai rien vu… je ne veux pas être votre complice,",
+      "pronunciation": "жё нэ рьэ̃ вю́… жё нё вё паз этр вотр ко̃пли́с,",
+      "translation": "Я ничего не видела… Я не хочу быть вашей сообщницей,",
+      "explanation": "Rien is placed between ai and vu in the compound tense. Denying she saw anything is her way of refusing to be drawn in as his accomplice.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je n’ai rien vu… Alors Beaumôme retrouva tout son sang-froid :",
+      "pronunciation": "жё нэ рьэ̃ вю́… алор Бомом рётрува ту со̃ са̃-фруа́:",
+      "translation": "я ничего не видела… Тут Бомом вновь обрёл полное хладнокровие:",
+      "explanation": "Retrouva is “regained,” not simply “found”: her repeated denial lets him recover the composure he lost on discovering a witness.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Du moment que vous n’avez rien vu,",
+      "pronunciation": "— дю мома̃ кё ву навэ рьэ̃ вю́,",
+      "translation": "— Раз вы ничего не видели,",
+      "explanation": "Du moment que introduces a reason or accepted premise, “since,” rather than a point in time. He takes her denial at face value because it suits him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "c’est tout ce que je demande, moi… Au revoir, madame…",
+      "pronunciation": "сэ ту сё кё жё дёма́̃д, муа́… о рёвуа́р, мада́м…",
+      "translation": "мне больше ничего и не надо… До свидания, сударыня…",
+      "explanation": "The emphatic moi trails his statement: as far as he is concerned, her silence is all that matters. He follows it up with an almost polite farewell.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Bien du plaisir… Tout de même vous n’êtes pas reconnaissante,",
+      "pronunciation": "бьэ̃ дю плэзи́р… ту дё мэм ву нэт па рёконэса́̃т,",
+      "translation": "Желаю приятно провести время… А всё-таки вы неблагодарны:",
+      "explanation": "Bien du plaisir is a breezy wish that someone enjoy themselves. His sudden complaint about her ingratitude makes that wish ring hollow.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "car je vous ai rendu un fameux service… Mais du diable si je m’en doutais…",
+      "pronunciation": "кар жё вуз э ра̃дю э̃ фамё сэрви́с… мэ дю дьябль си жё ма̃ дутэ́…",
+      "translation": "я ведь оказал вам немалую услугу… Да будь я проклят, если хоть подозревал об этом…",
+      "explanation": "Fameux stresses how considerable the favour supposedly was. Du diable si is an emphatic denial: he claims he had no idea he was helping her.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Et Beaumôme, pirouettant sur ses talons, s’éloigna de lady Beltham,",
+      "pronunciation": "э Бомо́м, пируэта̃ сюр сэ тало́̃, сэлуанья дё лэди Бэлтэ́м,",
+      "translation": "И Бомом, крутанувшись на каблуках, отошёл от леди Бэлтэм,",
+      "explanation": "Pirouettant describes the theatrical turn he makes as he leaves. The finite verb s’éloigna starts a sequence continued in the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "descendit dans le rouf, alla tout tranquillement se mettre à l’abri…",
+      "pronunciation": "дэса̃ди да̃ лё ру́ф, ала ту тра̃кильма̃ сё мэтр а лабри́…",
+      "translation": "спустился в палубную надстройку и преспокойно устроился под укрытием…",
+      "explanation": "Rouf is a deckhouse, not the ship's hold. Tout intensifies tranquillement, emphasizing how untroubled he is as he finds shelter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Parbleu, pensa-t-il, je fais un drôle de métier,",
+      "pronunciation": "— парблё́, па̃са ти́ль, жё фэ э̃ дроль дё метье́,",
+      "translation": "— Чёрт побери, — подумал он, — странное у меня ремесло:",
+      "explanation": "Pensa-t-il identifies this as a private thought despite the dialogue dash. Un drôle de métier is a strange occupation, not necessarily a funny one.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "voilà que je veux travailler pour Nini,",
+      "pronunciation": "вуала кё жё вё травайе пур Нини́,",
+      "translation": "вот ведь хочу поработать на Нини,",
+      "explanation": "Voilà que draws attention to the odd situation. Pour Nini identifies the person he intends to serve, in contrast to the one he names next.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et c’est surtout Mme Garrick que j’oblige… Tout çà, c’est pas très clair,",
+      "pronunciation": "э сэ сюрту мадам Гари́к кё жобли́ж… ту са́, сэ па трэ клэ́р,",
+      "translation": "а услугу оказываю прежде всего мадам Гаррик… Не очень-то всё это понятно,",
+      "explanation": "Obliger quelqu’un here means to do someone a favour, not to force them. He can identify the beneficiary but not make sense of what has happened.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mais zut pour la fanfare. Qu’ils se débrouillent entre eux…",
+      "pronunciation": "мэ зют пур ля фа̃фа́р. киль сё дэбруй а̃тр ё́…",
+      "translation": "да и чёрт с ним. Пусть сами между собой разбираются…",
+      "explanation": "Zut pour la fanfare dismisses the whole business in mock-grand terms. The following qu’ils with a subjunctive means “let them”; he wants no further part in it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Dix minutes après Beaumôme dormait du sommeil des innocents.",
+      "pronunciation": "ди минут апрэ́ Бомом дормэ дю сомэй дез иноса́̃.",
+      "translation": "Десять минут спустя Бомом спал сном невинных.",
+      "explanation": "The innocent sleeper is a deliberate irony: Beaumôme has just killed a man and frightened the only witness into silence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Vingt-quatre heures plus tard, à Londres, sur ces mêmes quais de la Tamise",
+      "pronunciation": "вэ̃-катр ёр плю та́р, а Ло́̃др, сюр сэ мэм кэ дё ля Тами́з",
+      "translation": "Двадцать четыре часа спустя в Лондоне, на тех самых набережных Темзы,",
+      "explanation": "After the scene break, time and place come before any action. Ces mêmes quais directs the reader back to the original London meeting.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 19,
+      "original": "où l’assassinat de French avait été décidé, Beaumôme attendait Nini.",
+      "pronunciation": "у ласасина дё Фрэнч авэт этэ дэсидэ́, Бомом ата̃дэ Нини́.",
+      "translation": "где было решено убить Френча, Бомом ждал Нини.",
+      "explanation": "Où refers to the quays in the preceding fragment. The earlier decision is in the pluperfect passive; attendait shows him already waiting in the new scene.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Et Beaumôme avait préparé toute une série de mensonges.",
+      "pronunciation": "э Бомом авэ прэпарэ тут юн сери дё ма̃со́̃ж.",
+      "translation": "И Бомом приготовил целую вереницу небылиц.",
+      "explanation": "Toute une série stresses the number of lies he has prepared. The pluperfect places this preparation before Nini arrives.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "La fille, cette fois, n’était pas en retard.",
+      "pronunciation": "ля фи́й, сэт фуа́, нэтэ па а̃ рёта́р.",
+      "translation": "На этот раз девушка не опоздала.",
+      "explanation": "Cette fois marks a contrast with the earlier meeting. La fille refers to Nini, not to another woman on the quays.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "La femme de lord Ascott se précipita, haletante, vers Beaumôme :",
+      "pronunciation": "ля фам дё лорд Аско́т сё прэсипита́, алёта́̃т, вэр Бомо́м:",
+      "translation": "Жена лорда Аскотта, задыхаясь, бросилась к Бомому:",
+      "explanation": "La femme de means “the wife of” here and renames Nini. Haletante describes her as out of breath; the colon introduces her question in Part 18.",
+      "sceneBreakBefore": false
+    }
+  ]
+}
