@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import type { partVocabulary } from '../lib/partVocabulary'
 
 type Part = (typeof partVocabulary)[number]
-type Attempt = { id: string; bookId: string; chapterId: string; partNumber: number; completedAt: string; total: number; correct: number; grade: number }
+type Answer = { word: string; choice: string; correctTranslation: string }
+type Attempt = { id: string; bookId: string; chapterId: string; partNumber: number; completedAt: string; total: number; correct: number; grade: number; answers?: Answer[] }
 const norm = (s: string) => s.trim().normalize('NFC').toLowerCase().replace(/\s+/g, ' ')
 function shuffle<T>(items: readonly T[]) {
   const a = [...items]
@@ -45,15 +46,19 @@ function attemptsTransaction<T>(mode: IDBTransactionMode, run: (store: IDBObject
     }
   })
 }
+function AnswerReview({ answers }: { answers: Answer[] }) {
+  return <ol>{answers.map(({ word, choice, correctTranslation }) => <li key={word}>
+    <span lang="fr">{word}</span> — ваш ответ: {choice}. {choice === correctTranslation ? 'Верно.' : `Неверно. Правильный ответ: ${correctTranslation}.`}
+  </li>)}</ol>
+}
 export default function VocabularyExam({ target }: { target: Part | undefined }) {
   const [questions, setQuestions] = useState(() => makeQuestions(target))
   const [index, setIndex] = useState(0)
-  const [correct, setCorrect] = useState(0)
   const [result, setResult] = useState<Attempt | null>(null)
   const [status, setStatus] = useState<'saving' | 'saved' | 'failed'>('saving')
   const [history, setHistory] = useState<Attempt[] | 'error' | null>(null)
   const [revision, setRevision] = useState(0)
-  const next = useRef(0)
+  const answers = useRef<Answer[]>([])
   const heading = useRef<HTMLHeadingElement>(null)
   const question = questions[index]
   const back = target ? `#words?${new URLSearchParams({ book: target.bookId, chapter: target.chapterId, part: String(target.partNumber) })}` : '#words'
@@ -78,12 +83,12 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
     } catch { setStatus('failed') }
   }
   function answer(choice: string) {
-    if (!target || !question || next.current !== index) return
-    next.current++
-    const score = correct + Number(choice === question.answer)
-    setCorrect(score)
+    if (!target || !question || answers.current.length !== index) return
+    answers.current.push({ word: question.word, choice, correctTranslation: question.answer })
     if (index + 1 < questions.length) { setIndex(index + 1); return }
-    const attempt = { id: crypto.randomUUID(), bookId: target.bookId, chapterId: target.chapterId, partNumber: target.partNumber, completedAt: new Date().toISOString(), total: questions.length, correct: score, grade: Math.round(10 * score / questions.length) }
+    const snapshot = [...answers.current]
+    const score = snapshot.filter((row) => row.choice === row.correctTranslation).length
+    const attempt: Attempt = { id: crypto.randomUUID(), bookId: target.bookId, chapterId: target.chapterId, partNumber: target.partNumber, completedAt: new Date().toISOString(), total: questions.length, correct: score, grade: Math.round(10 * score / questions.length), answers: snapshot }
     setResult(attempt)
     void persist(attempt)
   }
@@ -92,10 +97,12 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
     <h1 ref={heading} tabIndex={-1}>{result || !question ? 'Экзамен' : `Экзамен · Вопрос ${index + 1} из ${questions.length}`}</h1>
     {target && <p>Глава {target.chapterNumber} · Часть {target.partNumber}</p>}
     {result ? <>
-      <p>Правильных ответов: {result.correct} из {result.total}. Оценка: {result.grade}/10.</p>
+      <p>Правильных ответов: {result.correct} из {result.total}. Неправильных: {result.total - result.correct}. Оценка: {result.grade}/10.</p>
       <p role="status">{status === 'saved' ? 'Попытка сохранена в этом браузере.' : status === 'saving' ? 'Сохраняем попытку…' : 'Не удалось сохранить попытку.'}</p>
       {status === 'failed' && <button type="button" className="nav-btn" onClick={() => void persist(result)}>Повторить сохранение</button>}
-      <button type="button" className="nav-btn" disabled={status === 'saving'} onClick={() => { next.current = 0; setQuestions(makeQuestions(target)); setIndex(0); setCorrect(0); setResult(null) }}>Пройти ещё раз</button>
+      <button type="button" className="nav-btn" disabled={status === 'saving'} onClick={() => { answers.current = []; setQuestions(makeQuestions(target)); setIndex(0); setResult(null) }}>Пройти ещё раз</button>
+      <h2>Разбор ответов</h2>
+      {result.answers && <AnswerReview answers={result.answers} />}
     </> : question ? <>
       <h2 lang="fr">{question.word}</h2>
       <div style={{ display: 'grid', gap: '0.75rem', overflowWrap: 'anywhere' }}>
@@ -105,7 +112,10 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
     {target && <section aria-labelledby="exam-history-heading">
       <h2 id="exam-history-heading">Предыдущие результаты</h2>
       {history === null ? <p>Загружаем результаты…</p> : history === 'error' ? <p role="alert">Не удалось прочитать историю попыток.</p> : history.length === 0 ? <p>Для этой части пока нет завершённых попыток.</p> : <ol>
-        {history.map((row) => <li key={row.id}><time dateTime={row.completedAt}>{new Date(row.completedAt).toLocaleString('ru-RU')}</time> — правильных ответов: {row.correct} из {row.total}; оценка: {row.grade}/10.</li>)}
+        {history.map((row) => <li key={row.id}><details>
+          <summary><time dateTime={row.completedAt}>{new Date(row.completedAt).toLocaleString('ru-RU')}</time> — правильных ответов: {row.correct} из {row.total}; оценка: {row.grade}/10. Посмотреть ответы</summary>
+          {row.answers ? <AnswerReview answers={row.answers} /> : <p>Подробные ответы для этой попытки не сохранялись.</p>}
+        </details></li>)}
       </ol>}
     </section>}
   </main>
