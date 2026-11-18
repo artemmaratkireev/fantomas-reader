@@ -11,7 +11,7 @@ import build_library_sqlite as builder  # noqa: E402
 
 class Chapter15NavigatorTests(unittest.TestCase):
     def test_source_reconstruction_and_counts(self):
-        data = builder.validate_and_load_ch15(ROOT)
+        data = builder.validate_and_load_chapter(ROOT, 15)
         self.assertEqual(data["meta"]["chapterId"], "le-pendu-de-londres-ch015")
         self.assertEqual(len(data["parts"]), 21)
         total_fragments = sum(len(p["fragments"]) for p in data["parts"])
@@ -25,7 +25,7 @@ class Chapter15NavigatorTests(unittest.TestCase):
         self.assertTrue(data["parts"][19]["fragments"][7]["sceneBreakBefore"])
 
     def test_glossary_hint_coverage_and_stress_marks(self):
-        data = builder.validate_and_load_ch15(ROOT)
+        data = builder.validate_and_load_chapter(ROOT, 15)
         glossary = data["glossary"]
         self.assertEqual(len(glossary), 1523)
         unstressed_allowed = {"ce", "de", "je", "le", "me", "ne", "que", "se", "te", "la", "les", "the"}
@@ -48,16 +48,17 @@ class Chapter15NavigatorTests(unittest.TestCase):
             books = conn.execute("SELECT id FROM books").fetchall()
             self.assertEqual(books, [("le-pendu-de-londres",)])
 
-            chapters = conn.execute("SELECT id, chapter_number, part_count FROM chapters").fetchall()
+            chapter = ("le-pendu-de-londres-ch015",)
+            chapters = conn.execute("SELECT id, chapter_number, part_count FROM chapters WHERE id=?", chapter).fetchall()
             self.assertEqual(chapters, [("le-pendu-de-londres-ch015", 15, 21)])
 
-            part_count = conn.execute("SELECT COUNT(*) FROM parts").fetchone()[0]
+            part_count = conn.execute("SELECT COUNT(*) FROM parts WHERE chapter_id=?", chapter).fetchone()[0]
             self.assertEqual(part_count, 21)
 
-            frag_count = conn.execute("SELECT COUNT(*) FROM fragments").fetchone()[0]
+            frag_count = conn.execute("SELECT COUNT(*) FROM fragments WHERE chapter_id=?", chapter).fetchone()[0]
             self.assertEqual(frag_count, 462)
 
-            glossary_count = conn.execute("SELECT COUNT(*) FROM glossary").fetchone()[0]
+            glossary_count = conn.execute("SELECT COUNT(*) FROM glossary WHERE chapter_id=?", chapter).fetchone()[0]
             self.assertEqual(glossary_count, 1523)
         finally:
             conn.close()
