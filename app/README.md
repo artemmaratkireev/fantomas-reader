@@ -2,7 +2,7 @@
 
 The app uses React, TypeScript, and Vite. The catalog and book metadata are loaded from `../content/` at build time rather than maintained separately in the UI. The current interface is in Russian; book titles appear in their original language.
 
-Chapter 15 of *Le Pendu de Londres* is available in the Navigator with French text, pronunciation, Russian translation, and glossary hints. The Words page offers part and chapter exams, answer reviews, and local attempt history. See the [root README](../README.md) for current features and instructions for preparing a new chapter.
+Chapters 15 and 16 of Le Pendu de Londres are available in the Navigator with French text, pronunciation, Russian translation, and glossary hints. The Words page offers part and chapter exams, answer reviews, and local attempt history. See the [root README](../README.md) for current features and instructions for preparing a new chapter.
 
 ## Local development
 
