@@ -1,11 +1,7 @@
-# Исходные материалы библиотеки
+# Library source materials
 
-Каталог catalog.json пока пуст: названия и порядок книг задаёт владелец проекта. Приложение не должно придумывать недостающие книги или переводы.
+`catalog.json` lists the books and their display order. The project owner determines titles and ordering. Do not invent missing books or translations.
 
-План размещения книги: books/book-01/book.json, rights.json, chapters/ch-01/ и media/.
+Keep book metadata and source materials under `books/`. See the [library metadata format](../docs/library-format.md) for path conventions and validation. For new Navigator chapters, follow the [chapter partition specification](../docs/chapter-partition-22-fragments.md).
 
-Для главы предусмотрены метаданные, учебные части, абзацы, выровненные смысловые фрагменты, контекстные подсказки и связи с медиа. Конкретный формат будет зафиксирован в schemas/ до загрузки книг.
-
-У каждого фрагмента должен быть постоянный идентификатор. Французский, русский и английский варианты связываются по смыслу, без требования одинакового числа предложений.
-
-Все необходимые тексты, произношение и медиа подготавливаются заранее. Оригинальная пунктуация и пробелы должны сохраняться. Права на каждый материал проверяются до публикации.
+Preserve stable identifiers. Align language variants by meaning, not by requiring the same number of sentences. Prepare translations, pronunciation, and media before publication. Preserve source punctuation and spacing and verify the rights to each asset before publishing it.

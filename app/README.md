@@ -1,10 +1,12 @@
-# Fantomas Reader — приложение
+# Fantomas Reader web app
 
-React + TypeScript + Vite. Первый маршрут: «Фантомас» → «Книги» → «Назад».
-Каталог и описания книг включаются в сборку из `../content/`; список в UI
-не дублируется вручную. Названия книг пока показаны в оригинале.
+The app uses React, TypeScript, and Vite. The catalog and book metadata are loaded from `../content/` at build time rather than maintained separately in the UI. The current interface is in Russian; book titles appear in their original language.
 
-Из папки `app/` (Node.js 24, npm):
+Chapter 15 of *Le Pendu de Londres* is available in the Navigator with French text, pronunciation, Russian translation, and glossary hints. The Words page offers part and chapter exams, answer reviews, and local attempt history. See the [root README](../README.md) for current features and instructions for preparing a new chapter.
+
+## Local development
+
+Run from `app/` with Node.js 24 and npm:
 
 ```sh
 npm ci
@@ -15,11 +17,4 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-Команды установки и сборки первоначально выполняет GitHub Actions.
-`package-lock.json` создаётся npm, не вручную. Сборка находится в `dist/`.
-`npm run preview` запускает её локальный просмотр, не публикует сайт.
-
-Интерфейс пока русский; выбор языка отложен. Книги в каталоге ещё не открываются.
-Android/Capacitor, SQLite, чтение, навигатор и гарантированный первый запуск
-без сети не реализованы. Материалы книг не меняются. План дальнейших модулей
-сохранён в `../docs/architecture.md` и документах проекта.
+npm generates `package-lock.json`; do not edit it by hand. The build output is in `dist/`. `npm run preview` serves that output locally; it does not deploy it. See [the architecture notes](../docs/architecture.md) for longer-term goals. Guaranteed first launch without a network connection is not a claim about the current web build.

@@ -1,35 +1,25 @@
-# Архитектура Fantomas Reader
+# Fantomas Reader architecture
 
-Статус: первоначальный проект архитектуры; реализации пока нет.
+This document records the initial architecture and distinguishes design goals from the current web implementation. See the [root README](../README.md) for current status and commands.
 
-## Границы системы
+## System boundaries
 
-Исходные материалы content/ проходят проверку правилами schemas/ и инструментами tools/. Результат сборки — локальная библиотека для app/.
+`content/` holds source materials, `schemas/` describes source metadata, and `tools/` contains validation and build tools. The application consumes prepared materials. The design goal is to read without AI or a required network connection once a complete package is installed, including on first launch.
 
-Приложение показывает заранее подготовленные материалы без ИИ и обязательного сетевого доступа. Установка полного комплекта должна обеспечивать автономность с первого запуска.
+## Data
 
-## Данные
+The conceptual hierarchy is book → chapter → paragraph → study fragment. A study part groups consecutive fragments within a chapter. The [chapter partition specification](chapter-partition-22-fragments.md) defines the editorial rules for new chapters.
 
-Базовая иерархия: книга → глава → абзац → смысловой фрагмент. Учебная часть объединяет последовательность фрагментов внутри главы.
+Keep stable identifiers and align language variants by meaning. The ordinary reader and Navigator should share a content source. Glossary hints should be tied to a particular word or expression in context. Pronunciation has its own language and notation; the interface language does not automatically determine the translation or pronunciation. Do not generate unavailable combinations at runtime.
 
-Фрагменты имеют постоянные идентификаторы и языковые варианты. Обычная читалка и навигатор используют общий источник. Подсказки привязаны к конкретному употреблению слова или выражения.
+## Local storage
 
-Произношение имеет собственное описание языка и системы записи; язык интерфейса не определяет автоматически язык перевода или произношения. Недоступные комбинации не генерируются.
+Keep the shipped library separate from user data. The web app uses SQLite for the library; see [local statistics](local-statistics.md) for reading history and the root README for IndexedDB exam history. Do not commit user data to Git. The initial proposal called for a separate `user.sqlite` for progress and settings; it was a design proposal, not a description of all current storage.
 
-## Локальное хранение
+## Technology and extension goals
 
-Планируются отдельные library.sqlite для содержимого и user.sqlite для прогресса и настроек. Медиа — локальные файлы, связанные с данными по идентификаторам. Файлы пользователя не включаются в Git.
+The web app uses React, TypeScript, and Vite. The initial proposal also included Capacitor for Android and a platform-specific SQLite integration. Keep media local and link it by identifier. Future illustrations and animations should use typed attachments; unknown optional attachments should not block reading. Local content-package import is a future capability.
 
-## Технологии
+## Verification goals
 
-Предлагаемый стек: React, TypeScript, Vite, Capacitor и SQLite. Совместимые версии зависимостей, конкретный SQLite-плагин и формат материалов фиксируются отдельным этапом.
-
-## Расширение
-
-Иллюстрации и будущие анимации оформляются типизированными вложениями. Неизвестное необязательное вложение не должно блокировать чтение текста. Возможность импорта локальных пакетов — последующий этап, не реализованная функция.
-
-## Сборка и проверка
-
-Зависимости и lock-файл добавляются после реальной установки инструментов. Android-проект создаётся средствами Capacitor. Автоматизация GitHub Actions добавляется вместе с работоспособными командами проверки и сборки.
-
-Первые критерии приёмки: одна книга, одна глава на трёх языках, обычное чтение, навигатор, локальная иллюстрация и сохранение позиции; проверка на телефоне без сети.
+The original prototype criteria called for one book and one chapter in three languages, ordinary reading and a Navigator, a local illustration, position restoration, and testing offline on a phone. These are design goals rather than a report of completed acceptance tests.

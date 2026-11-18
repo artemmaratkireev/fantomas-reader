@@ -1,9 +1,7 @@
-# Инструменты подготовки библиотеки
+# Library preparation tools
 
-Здесь будут инструменты проверки материалов и сборки библиотеки. Скрипты пока не реализованы.
+Run `python tools/validate_library.py` from the repository root to check library metadata and source references. See the [library metadata format](../docs/library-format.md) for the scope of validation and the test command.
 
-План: validate-content, check-original-integrity, check-hint-coverage, check-media-references, build-library и build-book-package.
+`build_library_sqlite.py` builds the SQLite library. Treat generated databases as build output, not as the editable content source. Preparation tools are for developers and editors; the reader should consume prepared materials without running these tools or calling an AI service.
 
-Проверки выполняются до сборки. При ошибках публикация должна останавливаться. Исходные JSON не перезаписываются результатами сборки.
-
-Эти инструменты нужны разработчику и редактору; установленное приложение читателя не должно запускать их или обращаться к ИИ.
+Checks for source integrity, glossary coverage, and media references, and book-package generation, were identified as goals in the original project plan. Do not assume that the metadata validator implements all of these checks.

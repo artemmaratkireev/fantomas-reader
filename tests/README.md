@@ -1,18 +1,12 @@
-# Проверки проекта
+# Project tests
 
-Тесты пока не реализованы. Небольшие модульные тесты будут располагаться рядом с кодом; здесь — общие тестовые данные, интеграционные и сквозные сценарии.
+From the repository root, run the Python library checks:
 
-Планируемые каталоги: fixtures/, integration/ и e2e/.
+```sh
+python tools/validate_library.py
+python -m unittest discover -s tests -p 'test_*.py' -v
+```
 
-Критические сценарии:
+For browser tests, see [the app README](../app/README.md). When reviewing reader changes, check navigation from the catalog to the table of contents and into the Navigator, frame order and controls, and autoplay behavior when a glossary hint is open or the tab is hidden. Check that library updates do not discard user data.
 
-- Первый запуск после установки полного комплекта в авиарежиме.
-- Выбор языка интерфейса независимо от языка чтения.
-- Переходы каталог → оглавление → обычное чтение или навигатор.
-- Правильный порядок кадров, циклические переходы и пауза.
-- Остановка автопоказа при подсказке и скрытой вкладке.
-- Отображение локальной иллюстрации без сети.
-- Восстановление позиции после перезапуска.
-- Сохранение пользовательских данных при обновлении библиотеки.
-
-Браузерные тесты не заменяют проверку установленного приложения на Android.
+The original test plan also called for testing a first launch in airplane mode after installing a full content package, independent interface and reading languages, offline illustrations, and reading position restoration after restarting. These are goals, not a claim that all are currently implemented or covered by automated tests. Browser tests do not replace testing an installed Android app.

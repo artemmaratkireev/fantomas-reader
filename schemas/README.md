@@ -1,9 +1,5 @@
-# Схемы материалов
+# Content schemas
 
-Здесь будут исполняемые правила проверки каталога, книг, глав, фрагментов, подсказок, вложений и манифестов пакетов. Реализация пока не добавлена.
+This directory contains JSON Schema definitions for the version 1 catalog and book manifests. See the [library metadata format](../docs/library-format.md) for path conventions and the distinction between the Python metadata checker and full JSON Schema validation.
 
-Начальный каталог содержит schemaVersion: 1 и пустой массив books. Формат записей книг ещё не утверждён.
-
-План проверок: допустимые языки, уникальные идентификаторы, корректность ссылок, доступность объявленных режимов, наличие локальных вложений и совместимость версии формата.
-
-Схемы исходных JSON отделены от схем SQLite: первые проверяют редактируемые материалы, вторые описывают хранилище приложения.
+Source JSON schemas describe editable library materials; SQLite schemas describe application storage. These are separate concerns. Coverage for chapters, study fragments, glossary hints, attachments, and package manifests should not be inferred from the presence of the catalog and book schemas.
