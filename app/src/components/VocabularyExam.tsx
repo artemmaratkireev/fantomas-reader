@@ -3,16 +3,16 @@ import type { partVocabulary } from '../lib/partVocabulary'
 
 type Part = (typeof partVocabulary)[number]
 type Attempt = { id: string; bookId: string; chapterId: string; partNumber: number; completedAt: string; total: number; correct: number; grade: number }
-const norm = (text: string) => text.trim().normalize('NFC').toLowerCase().replace(/\s+/g, ' ')
+const norm = (s: string) => s.trim().normalize('NFC').toLowerCase().replace(/\s+/g, ' ')
 function shuffle<T>(items: readonly T[]) {
-  const result = [...items]
-  for (let i = result.length - 1; i > 0; i--) {
+  const a = [...items]
+  for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
-    const item = result[i]!
-    result[i] = result[j]!
-    result[j] = item
+    const item = a[i]!
+    a[i] = a[j]!
+    a[j] = item
   }
-  return result
+  return a
 }
 function makeQuestions(part: Part | undefined) {
   const words = (part?.words ?? []).filter((w) => norm(w.original) && norm(w.translation))
@@ -29,7 +29,7 @@ function makeQuestions(part: Part | undefined) {
     return alternatives.length === 2 ? [{ word: word.original, answer, options: shuffle([answer, ...alternatives.map(([, text]) => text)]) }] : []
   }))
 }
-function saveAttempt(attempt: Attempt): Promise<void> {
+function attemptsTransaction<T>(mode: IDBTransactionMode, run: (store: IDBObjectStore) => IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
     const request = indexedDB.open('fantomas-vocabulary-exams', 1)
     request.onupgradeneeded = () => request.result.createObjectStore('attempts', { keyPath: 'id' })
@@ -37,10 +37,10 @@ function saveAttempt(attempt: Attempt): Promise<void> {
     request.onsuccess = () => {
       const db = request.result
       try {
-        const tx = db.transaction('attempts', 'readwrite')
-        tx.oncomplete = () => { db.close(); resolve() }
+        const tx = db.transaction('attempts', mode)
         tx.onabort = () => { db.close(); reject(tx.error) }
-        tx.objectStore('attempts').put(attempt)
+        const operation = run(tx.objectStore('attempts'))
+        tx.oncomplete = () => { db.close(); resolve(operation.result) }
       } catch (error) { db.close(); reject(error) }
     }
   })
@@ -51,6 +51,8 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
   const [correct, setCorrect] = useState(0)
   const [result, setResult] = useState<Attempt | null>(null)
   const [status, setStatus] = useState<'saving' | 'saved' | 'failed'>('saving')
+  const [history, setHistory] = useState<Attempt[] | 'error' | null>(null)
+  const [revision, setRevision] = useState(0)
   const next = useRef(0)
   const heading = useRef<HTMLHeadingElement>(null)
   const question = questions[index]
@@ -59,10 +61,21 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
     document.title = 'Экзамен — Фантомас'
     heading.current?.focus()
   }, [index, result])
+  useEffect(() => {
+    if (!target) return
+    let active = true
+    void attemptsTransaction('readonly', (store) => store.getAll()).then((rows: Attempt[]) => {
+      if (active) setHistory(rows.filter((row) => row.bookId === target.bookId && row.chapterId === target.chapterId && row.partNumber === target.partNumber).sort((a, b) => b.completedAt.localeCompare(a.completedAt)))
+    }).catch(() => { if (active) setHistory('error') })
+    return () => { active = false }
+  }, [target, revision])
   async function persist(attempt: Attempt) {
     setStatus('saving')
-    try { await saveAttempt(attempt); setStatus('saved') }
-    catch { setStatus('failed') }
+    try {
+      await attemptsTransaction('readwrite', (store) => store.put(attempt))
+      setStatus('saved')
+      setRevision((n) => n + 1)
+    } catch { setStatus('failed') }
   }
   function answer(choice: string) {
     if (!target || !question || next.current !== index) return
@@ -89,5 +102,11 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
         {question.options.map((option) => <button type="button" className="nav-btn" key={option} onClick={() => answer(option)}>{option}</button>)}
       </div>
     </> : <p>Для этой части нет слов с достаточным количеством разных вариантов перевода.</p>}
+    {target && <section aria-labelledby="exam-history-heading">
+      <h2 id="exam-history-heading">Предыдущие результаты</h2>
+      {history === null ? <p>Загружаем результаты…</p> : history === 'error' ? <p role="alert">Не удалось прочитать историю попыток.</p> : history.length === 0 ? <p>Для этой части пока нет завершённых попыток.</p> : <ol>
+        {history.map((row) => <li key={row.id}><time dateTime={row.completedAt}>{new Date(row.completedAt).toLocaleString('ru-RU')}</time> — правильных ответов: {row.correct} из {row.total}; оценка: {row.grade}/10.</li>)}
+      </ol>}
+    </section>}
   </main>
 }
