@@ -8,16 +8,26 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python3 tools/validate_library.py
+      - name: Rebuild library from validated navigator JSON
+        run: python3 tools/build_library_sqlite.py
+      - name: Require committed database on pull requests
+        if: github.event_name == 'pull_request'
+        run: git diff --exit-code -- app/public/library.sqlite
       - run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - uses: actions/setup-node@v4
         with:
@@ -32,6 +42,16 @@ jobs:
         working-directory: app
       - run: npm run test:e2e
         working-directory: app
+      - name: Commit synchronized database after all checks pass
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          if ! git diff --quiet -- app/public/library.sqlite; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- app/public/library.sqlite
+            git commit -m 'Rebuild library database from validated navigator JSON'
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
