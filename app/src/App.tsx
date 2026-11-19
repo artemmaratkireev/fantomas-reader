@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import books from 'virtual:library-toc'
 import Navigator from './components/Navigator'
 
-const PUBLISHED_CHAPTER_IDS = new Set(['le-pendu-de-londres-ch015', 'le-pendu-de-londres-ch016'])
+const PUBLISHED_CHAPTER_IDS = new Set(['le-pendu-de-londres-ch015', 'le-pendu-de-londres-ch016', 'le-pendu-de-londres-ch017'])
 
 type Route =
   | { kind: 'welcome' }

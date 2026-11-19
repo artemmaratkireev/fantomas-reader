@@ -89,7 +89,13 @@ def validate_and_load_chapter(root: Path, chapter_number: int) -> dict:
 
     source_norm = normalize_text_for_comparison(load_source_chapter_body(source_md, keep_scene_breaks=True))
     recon_norm = normalize_text_for_comparison(" ".join(reconstructed_fragments))
-    if source_norm != recon_norm:
+    in_progress = meta.get("inProgress", False)
+    if not isinstance(in_progress, bool):
+        raise ValueError("inProgress must be a boolean")
+    if in_progress:
+        if not (source_norm == recon_norm or source_norm.startswith(recon_norm + " ")):
+            raise ValueError("Reconstructed chapter text does not match the opening of source markdown")
+    elif source_norm != recon_norm:
         raise ValueError("Reconstructed chapter text does not match source markdown")
 
     glossary = json.loads((nav_dir / "glossary.json").read_text(encoding="utf-8"))

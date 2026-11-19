@@ -30,6 +30,8 @@ class Chapter16Tests(unittest.TestCase):
     def test_shipped_database_matches_reviewed_json(self):
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp) / "library.sqlite"
-            builder.build_sqlite([builder.validate_and_load_chapter(ROOT, n) for n in (15, 16)], target)
+            numbers = sorted(int(p.parent.name[2:]) for p in
+                             (ROOT / "content/books/le-pendu-de-londres/navigator").glob("ch[0-9][0-9][0-9]/meta.json"))
+            builder.build_sqlite([builder.validate_and_load_chapter(ROOT, n) for n in numbers], target)
             with sqlite3.connect(target) as fresh, sqlite3.connect(ROOT / "app/public/library.sqlite") as shipped:
                 self.assertEqual(list(fresh.iterdump()), list(shipped.iterdump()))

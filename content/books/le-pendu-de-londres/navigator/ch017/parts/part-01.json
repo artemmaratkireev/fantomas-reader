@@ -1,0 +1,186 @@
+{
+  "partNumber": 1,
+  "connectionNotes": [
+    "Дейзи приводит данные бухгалтерии, чтобы показать, насколько выгодна фотографическая фирма Сигиссимонса.",
+    "Сигиссимонс предлагает ей постоянное место; её вежливый отказ переводит разговор с бухгалтерии на полицейские расследования.",
+    "В заключительной реплике Сигиссимонс противопоставляет своё занятие по необходимости, своё призвание и роль, которую ему хотелось бы попробовать."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Vous devez être en bénéfices, monsieur Sigissimons ?",
+      "pronunciation": "ву дёвэ зэтр а̃ бэнэфи́с, мёсьё сигисимо́̃?",
+      "translation": "— Должно быть, вы в прибыли, месье Сигиссимонс?",
+      "explanation": "Devoir с инфинитивом здесь выражает предположение, а не обязанность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Véritablement, mademoiselle Daisy, vous me surprenez ?…",
+      "pronunciation": "вэритаблёма́̃, мадмуазэль дэ́йзи, ву мё сюрпрёнэ́?",
+      "translation": "— Право, мадемуазель Дейзи, вы меня удивляете?..",
+      "explanation": "Вопросительный знак передаёт недоумённую интонацию; порядок слов утвердительный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— En bénéfices, oui, la photographie d’art jointe au reportage photographique,",
+      "pronunciation": "а̃ бэнэфи́с, уи́, ля фотографи дар жуа̃т о рёпортаж фотографи́к,",
+      "translation": "— В прибыли, да: художественная фотография в сочетании с фоторепортажем",
+      "explanation": "Jointe согласуется с photographie; артикль au складывается из à и le.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "constitue, assurément, une profession lucrative… ce commerce vous est éminemment favorable,",
+      "pronunciation": "ко̃ститю́, асюрэма́̃, юн профэсьо̃ люкрати́в… сё комэрс вуз эт эминама̃ фавора́бль,",
+      "translation": "составляет, несомненно, доходную профессию… это дело для вас в высшей степени выгодно,",
+      "explanation": "Assurément вводит уверенную оценку; vous при favorable означает «для вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et si j’en crois la comptabilité de votre maison,",
+      "pronunciation": "э си жа̃ круа ля ко̃табилитэ дё вотр мэзо́̃,",
+      "translation": "и если верить бухгалтерии вашей фирмы,",
+      "explanation": "Si j’en crois вводит источник сведений; maison здесь фирма, не жилой дом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "les recettes ont surpassé les dépenses d’une jolie quantité de livres sterling…",
+      "pronunciation": "ле рёсэт о̃ сюрпасэ ле дэпа̃с дюн жоли ка̃титэ дё ливр стэрли́нг…",
+      "translation": "доходы превысили расходы на изрядное количество фунтов стерлингов…",
+      "explanation": "D’une quantité обозначает величину разницы; jolie значит «изрядная», а не «красивая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— En vérité, mademoiselle Daisy, je vous admire",
+      "pronunciation": "а̃ вэритэ́, мадмуазэль дэ́йзи, жё вуз адми́р",
+      "translation": "— Поистине, мадемуазель Дейзи, я восхищаюсь вами",
+      "explanation": "En vérité подчёркивает искренность; причину восхищения собеседник называет дальше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "d’avoir pu obtenir en l’espace de quelques heures ce précieux renseignement…",
+      "pronunciation": "давуар пю обтёни́р а̃ лэспас дё кэльк зёр сё прэсьё ра̃сэньма́̃…",
+      "translation": "за то, что вы смогли добыть за несколько часов эти ценные сведения…",
+      "explanation": "D’avoir pu относится к уже достигнутому результату; en l’espace de задаёт срок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et je me demande ce qui vous empêche de devenir",
+      "pronunciation": "э жё мё дёма́̃д сё ки вуз а̃пэш дё дёвёни́р",
+      "translation": "и я задаюсь вопросом, что мешает вам стать",
+      "explanation": "Se demander вводит косвенный вопрос; ce qui служит подлежащим при empêche.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "de la façon la plus régulière directrice de la comptabilité de ma maison.",
+      "pronunciation": "дё ля фасо̃ ля плю рэгюлье́р директрис дё ля ко̃табилитэ дё ма мэзо́̃.",
+      "translation": "вполне официально руководительницей бухгалтерии моей фирмы.",
+      "explanation": "De la façon la plus régulière означает оформление должности на обычных законных основаниях, а не регулярность работы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Souvent, j’ai entendu prétendre que l’on faisait dire aux chiffres",
+      "pronunciation": "сува́̃, жэ а̃та̃дю прэта́̃др кё ло̃ фёзэ дир о ши́фр",
+      "translation": "Часто я слышал утверждение, будто цифры заставляют говорить",
+      "explanation": "Faire dire означает «заставить говорить»; chiffres здесь бухгалтерские показатели.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "absolument ce que l’on voulait… je suis fort heureux de voir que,",
+      "pronunciation": "апсолюма̃ сё кё ло̃ вулэ́… жё сюи фор ёрё дё вуа́р кё,",
+      "translation": "решительно всё, что хотят… я очень рад видеть, что,",
+      "explanation": "Voulait продолжает прошедшее время исходного утверждения; fort усиливает heureux.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "par votre intermédiaire, ils accusent à mon égard des résultats favorables,",
+      "pronunciation": "пар вотр э̃тэрмэдье́р, иль закюз а мо̃ нэгар дэ рэзюльта фавора́бль,",
+      "translation": "при вашем посредничестве они показывают благоприятные для меня результаты,",
+      "explanation": "Ils отсылает к chiffres; accuser здесь значит «показывать», а не «обвинять».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "mademoiselle Daisy, voulez-vous faire définitivement partie de la maison Sigissimons ?",
+      "pronunciation": "мадмуазэль дэ́йзи, вулэ ву фэр дэфинитивма̃ парти дё ля мэзо̃ сигисимо́̃?",
+      "translation": "мадемуазель Дейзи, хотите ли вы насовсем войти в состав фирмы Сигиссимонса?",
+      "explanation": "Faire partie de означает «входить в состав»; définitivement отличает постоянное место от временной работы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Vous êtes bien aimable, monsieur, mais j’ai peur",
+      "pronunciation": "ву зэт бьен эма́бль, мёсьё́, мэ жэ пё́р",
+      "translation": "— Вы очень любезны, месье, но я боюсь,",
+      "explanation": "Bien усиливает aimable; j’ai peur смягчает отказ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "de ne pouvoir rester longtemps chez vous…",
+      "pronunciation": "дё нё пувуар рэстэ ло̃та̃ шэ ву́…",
+      "translation": "что не смогу долго оставаться у вас…",
+      "explanation": "Ne без pas допустимо при pouvoir; chez vous здесь относится к работе в фирме.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Cela vous irait cependant mieux de faire tranquillement des écritures,",
+      "pronunciation": "сёля вуз ирэ сёпа̃да̃ мьё́ дё фэр тра̃кильма̃ дэ зэкритю́р,",
+      "translation": "— Однако вам больше подошло бы спокойно вести бухгалтерские записи,",
+      "explanation": "Irait стоит в условном наклонении; faire des écritures значит вносить бухгалтерские записи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "confortablement installée à un superbe bureau,",
+      "pronunciation": "ко̃фортаблёма̃ э̃стале а э̃ сюпэрб бюро́,",
+      "translation": "удобно устроившись за великолепным письменным столом,",
+      "explanation": "Installée согласуется с Дейзи; bureau здесь стол, не контора.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "que de vous livrer à des investigations policières…",
+      "pronunciation": "кё дё ву ливрэ а дэ зэ̃вэстигасьо̃ полисье́р…",
+      "translation": "чем заниматься полицейскими расследованиями…",
+      "explanation": "Que de завершает сравнение, начатое mieux de; se livrer à означает «заниматься чем-либо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Moi, c’est tout le contraire,",
+      "pronunciation": "муа́, сэ ту лё ко̃трэ́р,",
+      "translation": "А у меня всё наоборот:",
+      "explanation": "Вынесенное moi переключает внимание с Дейзи на самого Сигиссимонса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je suis commerçant par nécessité, photographe par destination,",
+      "pronunciation": "жё сюи комэрса̃ пар нэсэситэ́, фотограф пар дэстинасьо́̃,",
+      "translation": "я торговец по необходимости, фотограф по призванию,",
+      "explanation": "Par destination здесь описывает то, к чему он предназначен, в противопоставление необходимости.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et il me semble que j’adorerais être détective…",
+      "pronunciation": "э иль мё са̃бль кё жадорёрэ́ этр дэтэкти́в…",
+      "translation": "и мне кажется, что я с восторгом стал бы детективом…",
+      "explanation": "J’adorerais в условном наклонении выражает желание попробовать себя в роли детектива.",
+      "sceneBreakBefore": false
+    }
+  ]
+}
