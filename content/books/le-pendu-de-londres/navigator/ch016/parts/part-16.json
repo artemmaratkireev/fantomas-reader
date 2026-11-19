@@ -1,0 +1,185 @@
+{
+  "partNumber": 16,
+  "connectionNotes": [
+    "Picking up the name Beaumôme stammered at the end of Part 15, the first line gives the same woman two identities: Lady Beltham and the missing Mrs Garrick.",
+    "Beaumôme turns the witness's knowledge against her: if she accuses him, he can make her look like the person who ordered the killing. His proposed bargain continues in Part 17."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Lady Beltham… Mme Garrick. Oh ! Beaumôme n’avait pas à hésiter.",
+      "pronunciation": "— лэди Бэлтэ́м… мадам Гари́к. о́! Бомом навэ паз а эзитэ́.",
+      "translation": "— Леди Бэлтэм… Мадам Гаррик. О! Бомому незачем было колебаться.",
+      "explanation": "The pause between names marks recognition, not a change of speaker. The narrator then confirms that he had no reason to doubt the identification.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il savait qui était lady Beltham.",
+      "pronunciation": "иль савэ ки этэ лэди Бэлтэ́м.",
+      "translation": "Он знал, кто такая леди Бэлтэм.",
+      "explanation": "Qui était lady Beltham is an indirect question after savait. It does not introduce another question spoken aloud.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Les journaux avaient publié le portrait de Mrs Garrick, la disparue de Putney.",
+      "pronunciation": "ле журно авэ пюблие лё портрэ дё мисиз Гари́к, ля диспарю дё Патни́.",
+      "translation": "Газеты напечатали портрет миссис Гаррик, женщины, пропавшей в Патни.",
+      "explanation": "La disparue makes a noun out of the past participle: she is “the missing woman,” not someone known to be dead.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "C’était limpide. La jeune crapule avait tout de suite",
+      "pronunciation": "сэтэ лэ̃пи́д. ля жён крапю́ль авэ ту дё сюи́т",
+      "translation": "Всё было ясно. Молодой негодяй сразу",
+      "explanation": "Limpide describes the clarity of the situation as Beaumôme sees it. Tout de suite comes between the auxiliary avait and the participle mis in the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "mis en place les personnages et leurs rôles :",
+      "pronunciation": "ми а̃ плас ле пэрсонаж э лёр ро́ль:",
+      "translation": "разобрался, кто есть кто и какова роль каждого:",
+      "explanation": "Mettre en place is figurative: Beaumôme mentally arranges the people like characters in a play. The colon introduces his reconstruction.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "French avait arrêté Mrs Garrick, il la ramenait au procès.",
+      "pronunciation": "Фрэнч авэт арэтэ мисиз Гари́к, иль ля рамёнэ о просэ́.",
+      "translation": "Френч арестовал миссис Гаррик и вёз её обратно на суд.",
+      "explanation": "Avait arrêté is already complete; ramenait is the journey still in progress when French was attacked. La refers to Mrs Garrick.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Et si Nini avait fait tuer le détective,",
+      "pronunciation": "э си Нини авэ фэ тюэ лё дэтэкти́в,",
+      "translation": "А если Нини велела убить сыщика,",
+      "explanation": "Faire tuer means to have someone killed. The si clause takes the killing as a fact and asks what would explain it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "c’était assurément qu’il ne lui plaisait pas que la comparution eut lieu…",
+      "pronunciation": "сэтэт асюрэма́̃ киль нё люи плэзэ па кё ля ко̃парюсьо̃ ю льё́…",
+      "translation": "то, несомненно, потому, что ей не хотелось, чтобы миссис Гаррик предстала перед судом…",
+      "explanation": "Comparution is a person's appearance in court; the person meant here is Mrs Garrick. Avoir lieu means “to take place.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Pourquoi, par exemple, Nini s’occupait-elle du drame de Putney ? Beaumôme ne le savait pas !",
+      "pronunciation": "пуркуа́, пар эгза́̃пль, Нини сокюпэ тэл дю драм дё Патни́? Бомом нё лё савэ па́!",
+      "translation": "Но с какой стати Нини вмешивалась в эту историю в Патни? Этого Бомом не знал!",
+      "explanation": "Par exemple introduces a point he cannot account for, rather than an illustrative example. Le in the next sentence stands for the answer to pourquoi.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Il ne perdait, d’ailleurs, pas de temps à y réfléchir…",
+      "pronunciation": "иль нё пэрдэ́, дайё́р, па дё та̃ а и рэфлеши́р…",
+      "translation": "Впрочем, он не тратил времени на раздумья об этом…",
+      "explanation": "The small pronoun y supplies the complement of réfléchir à: he does not stop to think about Nini's motive.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "La femme, en le voyant s’élancer sur elle, s’était tue.",
+      "pronunciation": "ля фа́м, а̃ лё вуая̃ сэла̃сэ сюр э́ль, сэтэ тю́.",
+      "translation": "Женщина, увидев, что он бросился на неё, умолкла.",
+      "explanation": "S’était tue comes from se taire, “to fall silent,” not from tuer. En le voyant gives the sight that caused her silence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Beaumôme l’empoigna par le bras, il l’entraîna sur le pont",
+      "pronunciation": "Бомом ла̃пуаня пар лё бра́, иль ла̃трэна сюр лё по́̃",
+      "translation": "Бомом схватил её за руку, потащил на палубу",
+      "explanation": "Sur le pont means out on the ship's deck. The l’ before each verb represents the woman he grabs and pulls along.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et, à mi-voix, il demanda : — Vous étiez avec French ? — Assassin…",
+      "pronunciation": "э, а ми-вуа́, иль дёма̃да́: — вуз этье авэк Фрэ́нч? — асасэ́̃…",
+      "translation": "и вполголоса спросил: — Вы были с Френчем? — Убийца…",
+      "explanation": "À mi-voix describes how quietly he speaks. Her single-word reply is an accusation addressed to him and leaves his question unanswered.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Si vous parlez, vous êtes perdue…",
+      "pronunciation": "— си ву парлэ́, вуз эт пэрдю́…",
+      "translation": "— Если вы заговорите, вы пропали…",
+      "explanation": "Both verbs are present: he presents the consequence as already certain. Perdue is feminine because he is addressing Lady Beltham.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Lady Beltham, avec des yeux d’épouvante, toujours prête à appeler au secours",
+      "pronunciation": "лэди Бэлтэ́м, авэк дез йё дэпува́̃т, тужур прэт а аплэ о сёку́р",
+      "translation": "Леди Бэлтэм, с ужасом в глазах, по-прежнему готовая позвать на помощь",
+      "explanation": "Prête à and the infinitive describe what she is poised to do. Her main verb will not arrive until the next fragment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "au moindre mouvement suspect de Beaumôme râlait encore :",
+      "pronunciation": "о муэ̃др мувма̃ сюспэ дё Бомо́м, ралэт а̃ко́р:",
+      "translation": "при малейшем подозрительном движении Бомома, снова хрипло выговорила:",
+      "explanation": "Au moindre means “at the slightest.” Here râlait suggests words forced out in a rasp, rather than the everyday sense “was grumbling.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Perdue… je ne vous comprends pas…",
+      "pronunciation": "— пэрдю́… жё нё ву ко̃пра̃ па́…",
+      "translation": "— Пропала… я вас не понимаю…",
+      "explanation": "She echoes his word perdue before asking, indirectly, what his threat means.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Allons donc… vous étiez avec French, n’est-ce pas ?… Oui ?…",
+      "pronunciation": "— ало̃ до́̃к… вуз этье авэк Фрэ́нч, нэс па́?… уи́?…",
+      "translation": "— Да бросьте… Вы ведь были с Френчем, не так ли?.. Да?..",
+      "explanation": "Allons donc dismisses her professed confusion. The tag n’est-ce pas and then oui press her to confirm his version.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il vous ramenait pour faire innocenter Garrick ?… Écoutez, si vous appelez,",
+      "pronunciation": "иль ву рамёнэ пур фэр иноса̃тэ Гари́к?… экутэ́, си вуз аплэ́,",
+      "translation": "Он вёз вас обратно, чтобы с Гаррика сняли обвинение?.. Послушайте, если вы закричите,",
+      "explanation": "Faire innocenter means to bring about someone else's exoneration. Écoutez signals his switch from reconstructing her journey to warning her not to call out.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "si vous dites ce que je viens de faire,",
+      "pronunciation": "си ву дит сё кё жё вьэ̃ дё фэ́р,",
+      "translation": "если расскажете, что я только что сделал,",
+      "explanation": "Venir de faire puts his deed in the immediate past. The second si clause makes explicit what she might tell the people she calls over.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "on croira que c’est vous qui m’aviez donné l’ordre de tuer…",
+      "pronunciation": "о̃ круара кё сэ ву́ ки мавье донэ лордр дё тюэ́…",
+      "translation": "все подумают, что это вы приказали мне убить его…",
+      "explanation": "C’est vous qui singles her out as the supposed instigator. The impersonal on is the public or authorities who would believe the accusation.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Vous me comprenez ?… Oui ?… Si vous ne dites rien, ma foi, tant pis.",
+      "pronunciation": "ву мё ко̃прёнэ́?… уи́?… си ву нё дит рьэ́̃, ма фуа́, та̃ пи́.",
+      "translation": "Вы меня понимаете?.. Да?.. А если промолчите, что ж, так и быть.",
+      "explanation": "Ma foi, tant pis is a shrug of affected resignation. The next part spells out what he will do if she keeps quiet.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

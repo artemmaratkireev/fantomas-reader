@@ -1,0 +1,185 @@
+{
+  "partNumber": 18,
+  "connectionNotes": [
+    "The question left hanging at the end of Part 17 finally comes: Nini wants to know whether French is dead and whether anyone suspects Beaumôme. He assures her there are no loose ends without mentioning the woman who saw him.",
+    "Beaumôme tries to collect on Nini's promise, but she names another woman who stands in her way. Learning that she means Davis rather than Lady Beltham, he closes the chapter by offering to deal with the policewoman too."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Eh bien ? demanda-t-elle… — Eh bien ? c’est de l’ouvrage fait.",
+      "pronunciation": "— э бьэ́̃? дёма̃да тэ́ль… — э бьэ́̃? сэ дё лувраж фэ́.",
+      "translation": "— Ну что? — спросила она… — Ну что? Дело сделано.",
+      "explanation": "The first eh bien asks for news; he echoes it before answering. Ouvrage is the “job” she assigned him, a deliberately businesslike word for murder.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "French est refroidi et, à moins qu’il n’ait nagé jusqu’ici…",
+      "pronunciation": "Фрэнч э рёфруади́ э, а муэ̃ киль нэ наже жюскиси́…",
+      "translation": "Френч остыл, и если только он не доплыл сюда сам…",
+      "explanation": "Refroidi jokes that French is dead. À moins que means “unless”; the ne in n’ait nagé does not make the swimming negative.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais Nini n’avait pas envie de plaisanter :",
+      "pronunciation": "мэ Нини навэ паз а̃ви дё плэза̃тэ́:",
+      "translation": "Но Нини было не до шуток:",
+      "explanation": "Avoir envie de means “to feel like.” Her lack of appetite for joking sets her blunt question against his unfinished quip.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Tu l’as foutu à l’eau ? — Oui… — Facilement ? Beaumôme hésita…",
+      "pronunciation": "— тю ля футю а ло́? — уи́… — фасильма́̃? Бомом эзита́…",
+      "translation": "— Ты его сбросил в воду? — Да… — Легко? Бомом заколебался…",
+      "explanation": "Foutre is distinctly rougher than mettre or jeter. It is her abrupt follow-up, asking whether he met any resistance, that makes him hesitate.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Fallait-il avouer combien, en lui-même, le meurtre avait été aisé à accomplir ?",
+      "pronunciation": "фалэ тиль авуэ ко̃бьэ́̃, а̃ люи-мэ́м, лё мёртр авэт этэ эзэ а ако̃пли́р?",
+      "translation": "Стоило ли признаваться, как легко было совершить само убийство?",
+      "explanation": "Fallait-il frames his private deliberation. En lui-même refers to the murder considered in itself, apart from its complications; it does not mean he made a confession to himself.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Facilement ? non ! mais enfin il est dans le jus tout de même !…",
+      "pronunciation": "— фасильма́̃? но́̃! мэз а̃фэ̃ ил э да̃ лё жю ту дё мэ́м!…",
+      "translation": "— Легко? Нет! Но всё-таки он в воде, как ни крути!..",
+      "explanation": "Dans le jus, literally “in the juice,” is his slangy way of saying the man is in the water. He denies it was easy but insists on the result.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dame, tu sais, Nini, je ne suis pas un bonhomme à me laisser épater, moi…",
+      "pronunciation": "дам, тю сэ́, Нини́, жё нё сюи паз э̃ боном а мё лэсэ эпатэ́, муа́…",
+      "translation": "Ну ещё бы, знаешь, Нини, я не из тех, кого легко ошарашить…",
+      "explanation": "Dame is an interjection, not an address to a lady. Un bonhomme à… means “the sort of fellow to…”; he boasts that he is hard to rattle.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Il a crié ? il s’est débattu ? est-ce qu’on te soupçonne ? — Plus souvent,",
+      "pronunciation": "— иль а крие́? иль сэ дэбатю́? эск о̃ тё супсо́н? — плю сува́̃,",
+      "translation": "— Он кричал? Отбивался? Тебя подозревают? — Ещё чего!",
+      "explanation": "Se débattre is to struggle physically. His ironic plus souvent dismisses her fears; it is not a claim about frequency.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "quand je remets un type à zéro, ça se fait en silence…",
+      "pronunciation": "ка̃ жё рёмэ э̃ тип а зэро́, са сё фэ а̃ сила́̃с…",
+      "translation": "Когда я отправляю кого-нибудь на тот свет, всё делается тихо…",
+      "explanation": "Remettre un type à zéro treats killing a man as reducing him to nothing. The impersonal ça se fait makes his boast sound like routine procedure.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "non, Nini, tu peux te caler sur les deux oreilles,",
+      "pronunciation": "но́̃, Нини́, тю пё тё калэ сюр ле дёз орэ́й,",
+      "translation": "нет, Нини, можешь спать спокойно,",
+      "explanation": "Caler sur les deux oreilles plays on sleeping soundly “on both ears.” He is telling her she has nothing to worry about, not offering advice on how to lie down.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "personne ne se doutera jamais de rien.",
+      "pronunciation": "пэрсон нё сё дутра жамэ дё рьэ́̃.",
+      "translation": "никто никогда ни о чём не догадается.",
+      "explanation": "Personne, jamais and rien reinforce a single sweeping denial. Se douter de means to suspect or have an inkling of something.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mais tu sais ce que tu m’as dit, hein ? nous deux, maintenant ?…",
+      "pronunciation": "мэ тю сэ сё кё тю ма ди́, э́̃? ну дё́, мэ̃тёна́̃?…",
+      "translation": "Но ты ведь помнишь, что мне сказала, а? Как насчёт нас двоих, теперь-то?..",
+      "explanation": "Nous deux, maintenant is left without a verb. Beaumôme expects Nini to understand the personal reward he is claiming without his having to name it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Bas les pattes ! cria Nini en se dégageant… bas les pattes.",
+      "pronunciation": "— ба ле па́т! крия Нини а̃ сё дэгажа́̃… ба ле па́т.",
+      "translation": "— Руки прочь! — крикнула Нини, вырываясь… — Руки прочь.",
+      "explanation": "Pattes means paws; the command means “hands off!” En se dégageant shows that she is already freeing herself from his grasp.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Je t’ai promis ce que je t’ai promis, c’est vrai…",
+      "pronunciation": "жё тэ проми сё кё жё тэ проми́, сэ врэ́…",
+      "translation": "Я обещала тебе то, что обещала, это правда…",
+      "explanation": "Repeating promis lets Nini acknowledge an agreement without spelling out its terms. C’est vrai concedes his point just before she adds a condition.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "mais quand je serai tranquille… et je ne le suis pas.",
+      "pronunciation": "мэ ка̃ жё сэрэ тра̃ки́ль… э жё нё лё сюи па́.",
+      "translation": "Но когда я буду спокойна… А сейчас я не спокойна.",
+      "explanation": "Le stands for the adjective tranquille and is invariable even though Nini is female. The future serai puts fulfilment of her promise off until the danger has passed.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Du coup Beaumôme fronça les sourcils : — Quoi ?",
+      "pronunciation": "дю ку Бомом фро̃са ле сурси́: — куа́?",
+      "translation": "Тут Бомом нахмурился: — Что?",
+      "explanation": "Froncer les sourcils literally means to draw one's eyebrows together. Du coup ties his frown and startled question directly to her unexpected qualification.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il y a encore quelque chose qui te gêne ? — Oui… — Et c’est ?",
+      "pronunciation": "иль я а̃кор кэльк шоз ки тё жэ́н? — уи́… — э сэ́?",
+      "translation": "Тебе ещё что-то мешает? — Да… — И что же?",
+      "explanation": "Encore signals that he thought the trouble ended with French. Her bare oui prompts him to ask what now stands in her way.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Une bonne femme… Beaumôme tressaillit, il eut peur :",
+      "pronunciation": "— юн бон фа́м… Бомом трэсайи́, иль ю пё́р:",
+      "translation": "— Одна баба… Бомом вздрогнул, ему стало страшно:",
+      "explanation": "Bonne femme is a familiar, dismissive way of saying “woman,” not a judgment that she is good. Tressaillit registers his fear before Nini gives the woman's name.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Une bonne femme ? — Une policière… la Davis… Beaumôme respira !",
+      "pronunciation": "— юн бон фа́м? — юн полисье́р… ля Дэви́с… Бомом рэспира́!",
+      "translation": "— Баба? — Женщина из полиции… Эта Дэвис… Бомом вздохнул свободно!",
+      "explanation": "La before Davis gives Nini's use of the surname a familiar, dismissive edge. Respira marks his relief on hearing which woman she means.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il aimait infiniment mieux entendre parler de mistress Davis",
+      "pronunciation": "иль эмэт э̃финима̃ мьё а̃та̃др парлэ дё мистрис Дэви́с",
+      "translation": "Уж куда лучше было ему услышать о миссис Дэвис,",
+      "explanation": "Aimer mieux means “to prefer,” not “to love better.” It is hearing the name that he prefers; the name he feared hearing comes after que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "que de lady Beltham. — Bon… si tu veux ?… celle-là aussi…",
+      "pronunciation": "кё дё лэди Бэлтэ́м. — бо́̃… си тю вё́?… сэль-ла оси́…",
+      "translation": "чем о леди Бэлтэм. — Ладно… хочешь?.. И эту тоже…",
+      "explanation": "Que de completes the comparison with hearing about Lady Beltham. Celle-là aussi then points back to Davis: he offers to act without naming the deed.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "hein ? qu’en dis-tu ? On l’épure, la police ?",
+      "pronunciation": "э́̃? ка̃ ди тю́? о̃ лепю́р, ля поли́с?",
+      "translation": "а? Что скажешь? Почистим ряды полиции?",
+      "explanation": "In the last question l’ anticipates la police. “Cleaning up” the force is his grim joke about removing another of its members.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

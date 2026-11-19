@@ -1,0 +1,185 @@
+{
+  "partNumber": 14,
+  "connectionNotes": [
+    "Part 13 closed with Beaumôme’s conviction that he risked nothing. The apparently empty deck explains his confidence as he approaches French.",
+    "A polite request for a light gives way to violence. The final infinitive construction runs across the part boundary: part 15 says what Beaumôme does next."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le steamer semblait désert, de l’arrière à l’avant on ne voyait personne,",
+      "pronunciation": "лё стимэр са̃блэ дэзэ́р, дё ларьэр а лава́̃ о̃ нё вуайэ пэрсо́н,",
+      "translation": "Пароход казался пустым, от кормы до носа не было видно ни души,",
+      "explanation": "L’arrière and l’avant are the stern and bow. Personne with ne means “no one,” not “a person.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pas même les officiers du bord, probablement enfermés",
+      "pronunciation": "па мэм лэз офисьэ дю бо́р, пробаблёма̃ а̃фэрмэ́",
+      "translation": "даже корабельных офицеров, вероятно укрывшихся",
+      "explanation": "Pas même adds an emphatic afterthought to personne. Enfermés describes the absent officers, not the people on deck.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "dans la petite cabine placée au centre de la passerelle de commandement…",
+      "pronunciation": "да̃ ля птит каби́н плясэ о са̃тр дё ля пасрэль дё кома̃дёма́̃…",
+      "translation": "в маленькой рубке посреди капитанского мостика…",
+      "explanation": "Passerelle de commandement is the ship’s bridge; the feminine placée agrees with cabine.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Zoum ! murmurait l’apache, en avant la musique…",
+      "pronunciation": "— зум! мюрмюрэ лапа́ш, а̃н ава̃ ля мюзи́к…",
+      "translation": "— Раз! — бормотал бандит. — Ну, заиграли…",
+      "explanation": "En avant la musique is a jaunty “let’s get going,” as if he were cueing a band; no music actually plays.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "c’est simple comme une pilule à avaler…",
+      "pronunciation": "сэ сэ̃пль ком юн пилюль а авалэ́…",
+      "translation": "это так же просто, как проглотить пилюлю…",
+      "explanation": "Une pilule à avaler literally means “a pill to swallow”; the comparison is Beaumôme’s own breezy assessment.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Profitant d’un moment où le steamer dansait un peu moins,",
+      "pronunciation": "профита̃ дэ̃ мома́̃ у лё стимэр да̃сэ э̃ пё муэ́̃,",
+      "translation": "Улучив минуту, когда пароход чуть меньше плясал на волнах,",
+      "explanation": "The subject of profitant comes in the next fragment. Dansait figuratively describes the ship’s motion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Beaumôme vint s’accouder près de French et poliment le salua…",
+      "pronunciation": "бомом вэ̃ сакудэ прэ дё фрэ́нш э полима̃ лё салюа́…",
+      "translation": "Бомом подошёл, опёрся локтями о борт рядом с Френчем и вежливо поздоровался с ним…",
+      "explanation": "Vint is the past historic of venir. S’accouder means to lean on one’s elbow or elbows.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Après tout, il faisait si noir qu’il n’y avait aucun danger d’être reconnu.",
+      "pronunciation": "апрэ ту́, иль фёзэ си нуа́р киль ньявэ окэ̃ да̃жэ дэтр рёконю́.",
+      "translation": "В конце концов, было так темно, что опасаться быть узнанным не приходилось.",
+      "explanation": "Si ... que links degree and result: it was so dark that recognition seemed impossible.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Et puis ça allait se faire si vite… Beaumôme, retirant sa casquette, demanda :",
+      "pronunciation": "э пюи са алэ сё фэр си ви́т… бомо́м, рётира̃ са каскэ́т, дёма̃да́ :",
+      "translation": "Да и произойдёт всё так быстро… Сняв кепку, Бомом спросил:",
+      "explanation": "Ça allait se faire is the immediate future viewed from a past moment. The ellipsis closes his thought before the narrator resumes.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Pardonnez-moi, monsieur, mais vous fumez ? je voudrais bien en faire autant,",
+      "pronunciation": "— пардонэ муа́, мёсьё́, мэ ву фюмэ́ ? жё вудрэ бьэ̃ а̃ фэр ота́̃,",
+      "translation": "— Простите, сударь, вы, я вижу, курите? Я бы тоже не прочь закурить,",
+      "explanation": "En faire autant means “do the same,” here smoke. Je voudrais bien makes his wish sound gentle rather than insistent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "seulement je n’arrive pas à enflammer une allumette,",
+      "pronunciation": "сёльма̃ жё нарив па́ а а̃фламэ юн алюмэ́т,",
+      "translation": "только никак не могу зажечь спичку,",
+      "explanation": "Seulement marks an objection (“only” or “but”). Ne pas arriver à means to be unable to manage something, not to fail to arrive.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "voudriez-vous me passer un peu de feu ?",
+      "pronunciation": "вудрие ву мё пасэ э̃ пё дё фё́ ?",
+      "translation": "не дадите ли прикурить?",
+      "explanation": "Passer du feu is to give someone a light, not to pass a flame as an object. The conditional makes the request courteous.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Sans défiance, French se releva et, s’appuyant du dos au bastingage,",
+      "pronunciation": "са̃ дэфья́̃с, фрэнш сё рёлёва́ э, сапюийа̃ дю до о бастэ̃га́ж,",
+      "translation": "Ничего не заподозрив, Френч выпрямился и, прислонившись спиной к фальшборту,",
+      "explanation": "Défiance means mistrust, not defiance. The reflexive se releva means French straightened up.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "tendit son cigare à Beaumôme : — À votre disposition, monsieur…",
+      "pronunciation": "та̃ди со̃ сигар а бомо́м : — а вотр диспозисьо́̃, мёсьё́…",
+      "translation": "протянул Бомому сигару: — К вашим услугам, сударь…",
+      "explanation": "Tendit is the past historic of tendre, “to hold out.” The courteous words after the colon are French’s offer of a light.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Mais Beaumôme, en une seconde, profita de la situation…",
+      "pronunciation": "мэ бомо́м, а̃н юн сёго́̃д, профита дё ля ситюасьо́̃…",
+      "translation": "Но Бомом в одно мгновение воспользовался случаем…",
+      "explanation": "En une seconde tells how little time the whole action took; profiter de means to take advantage of.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "L’apache jetait sa cigarette… — Merci, monsieur…",
+      "pronunciation": "лапаш жётэ са сигарэ́т… — мэрси́, мёсьё́…",
+      "translation": "Бандит отшвырнул папиросу… — Благодарю, сударь…",
+      "explanation": "Distinguish cigarette, Beaumôme’s, from cigare, the one French has offered him. The spoken thanks continues the pretence.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "En même temps qu’il disait ces mots, de toute sa force,",
+      "pronunciation": "а̃ мэм та̃ киль дизэ сэ мо́, дё тут са фо́рс,",
+      "translation": "Произнося эти слова, изо всей силы",
+      "explanation": "De toute sa force belongs with the blow in the next fragment, not with the volume of his voice.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Beaumôme assénait un violent coup de poing, en pleine figure, au malheureux French,",
+      "pronunciation": "бомом асэнэ э̃ вьоля̃ ку дё пуэ́̃, а̃ плэн фигю́р, о малёрё фрэ́нш,",
+      "translation": "Бомом нанёс несчастному Френчу сильный удар кулаком прямо в лицо,",
+      "explanation": "Figure means face here; au malheureux French names the recipient of the blow after two intervening phrases.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "cependant que de sa jambe droite, il lui faisait un habile croc-en-jambe…",
+      "pronunciation": "сёпа̃да̃ кё дё са жа̃б друа́т, иль люи фёзэ э̃н абиль крока̃жа́̃б…",
+      "translation": "а правой ногой в то же время ловко подставил ему подножку…",
+      "explanation": "Cependant que is a literary equivalent of “while,” not “nevertheless.” Croc-en-jambe is the noun for a trip.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Surpris, aveuglé, à demi assommé, French, sans un cri,",
+      "pronunciation": "сюрпри́, авёглэ́, а дёми асомэ́, фрэнш, са̃з э̃ кри́,",
+      "translation": "Застигнутый врасплох, ослеплённый, полуоглушённый, Френч без единого крика",
+      "explanation": "The three participles all describe French. Sans un cri tells us that he makes no sound as he falls.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "s’écroula sur le pont… L’Écosse, à ce moment-là, donnait de la bande.",
+      "pronunciation": "сэкрула сюр лё по́̃… лэко́с, а сё мома̃ ла́, донэ дё ля ба́̃д.",
+      "translation": "рухнул на палубу… «Экосс» в этот миг накренилась набок.",
+      "explanation": "Donner de la bande is the nautical expression for heeling to one side; it is not the fore-and-aft tangage of part 13.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Beaumôme n’eut plus qu’à prendre le malheureux détective aux épaules,",
+      "pronunciation": "бомом ню плю ка пра̃др лё малёрё дэтэкти́в оз эпо́ль,",
+      "translation": "Бомому оставалось лишь схватить несчастного сыщика за плечи",
+      "explanation": "N’eut plus qu’à means “had only to.” Its scope extends to a second infinitive in the first fragment of part 15.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

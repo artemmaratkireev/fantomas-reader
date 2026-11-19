@@ -4,7 +4,7 @@ Fantomas Reader is a web app for reading the French Fantômas novels with Russia
 
 ## Current status
 
-- Chapter 15 of *Le Pendu de Londres* is available in the Navigator. Each study fragment has separate views for the French original, pronunciation, and Russian translation. Clicking a French word opens a glossary hint when one is available.
+- Chapters 15 and 16 of Le Pendu de Londres are available in the Navigator. Chapter 16 has [18 parts of 22 fragments](docs/chapter-16-partition.md), with French text, pronunciation, Russian translation, English reading notes, and clickable glossary hints.
 - The Words page offers vocabulary exams for individual parts and a 20-question exam for the whole chapter. The chapter exam is available directly from the Words page; no part exam is required.
 - Completed exams show which answers were correct and provide the correct translation for mistakes. Attempt history and answer reviews are stored locally in the browser using IndexedDB. Part and chapter results are kept separate. To see the same history after reopening the app, use the same site address and browser profile.
 - The current reader interface is in Russian. The long-term multilingual and fully offline goals are not claims about the current web build.

@@ -1,0 +1,185 @@
+{
+  "partNumber": 8,
+  "connectionNotes": [
+    "The opening completes the sentence begun in Part 7: the workers are about to pull in the gangways when Beaumôme jumps aboard. His ticket sends him aft to first class.",
+    "As the Écosse leaves Dieppe, a sailor warns about waves rather than rain. The change in the weather sets up the comparison between crossings in Part 9."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "les hommes d’équipe s’apprêtaient à tirer les passerelles,",
+      "pronunciation": "лез ом дэки́п сапрэтэ а тирэ ле пасрэ́ль,",
+      "translation": "и портовые рабочие уже собирались убрать трапы,",
+      "explanation": "S’apprêtaient à means they were about to do it: the gangways are still in place for one last passenger.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Beaumôme sauta à bord, tendit son billet à l’employé",
+      "pronunciation": "Бомом сота а бо́р, та̃ди со̃ бийэ а ла̃плуайе́",
+      "translation": "Бомом вскочил на борт и протянул билет служащему,",
+      "explanation": "Sauta finally supplies the main verb after the long description of the workers preparing to leave.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qui lui désignait l’arrière du bâtiment, endroit réservé aux passagers de première classe.",
+      "pronunciation": "ки люи дезиньэ ларьер дю батима́̃, а̃друа рэзэрвэ о пасажэ дё прёмьер кля́с.",
+      "translation": "который указал ему на корму судна, отведённую пассажирам первого класса.",
+      "explanation": "Bâtiment means a vessel in this maritime setting; l’arrière is its stern.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Beaumôme, de belle humeur, mâchonnant un vieux bout de mégot,",
+      "pronunciation": "Бомо́м, дё бэль юмё́р, машона̃ œ̃ вьё бу дё мэго́,",
+      "translation": "Бомом, в прекрасном настроении, пожёвывая остаток старого окурка,",
+      "explanation": "Mâchonner suggests he is absently working the cigarette end between his teeth rather than smoking it.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "affectait l’air le plus tranquille du monde, le plus rassuré qu’il soit…",
+      "pronunciation": "афэктэ лэр лё плю тра̃киль дю мо́̃д, лё плю расюрэ киль суа́…",
+      "translation": "напускал на себя самый спокойный, самый безмятежный вид, какой только возможен…",
+      "explanation": "Affecter un air means deliberately to put on an expression; his outward calm is a performance.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Et puis, les préparatifs de départ du steamer se précipitèrent.",
+      "pronunciation": "э пюи́, ле прэпаратиф дё дэпа́р дю стимёр сё прэсипитэ́р.",
+      "translation": "И тут приготовления к отплытию парохода пошли быстрее.",
+      "explanation": "With preparations as its subject, se précipiter means to speed up rather than to rush bodily somewhere.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Les amarres furent larguées. Des sonneries grêles grelottèrent dans la chambre des machines,",
+      "pronunciation": "лез ама́р фюр ляргэ́. Дэ сонри грэ́ль грёлотэр да̃ ля ша̃бр дэ маши́н,",
+      "translation": "Отдали швартовы. В машинном отделении задребезжали тоненькие звонки,",
+      "explanation": "Grêles describes the thin sound; grelottèrent transfers the idea of shivering to the engine-room bells.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "lentement l’hélice battit ses premiers tours, l’Écosse s’écarta du quai,",
+      "pronunciation": "ла̃тма́̃ лелис бати сэ прёмье ту́р, лекос сэкарта дю кэ́,",
+      "translation": "винт медленно сделал первые обороты, «Экосс» отошёл от причала,",
+      "explanation": "Ses premiers tours are the propeller’s first revolutions, not the steamer’s first voyages.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "majestueux, lent, gagnant le chenal, se dirigeant vers la pleine mer.",
+      "pronunciation": "мажэстюё́, ла́̃, ганья̃ лё шёна́ль, сё дирижа̃ вэр ля плэн мэ́р.",
+      "translation": "и пароход, величавый, неспешный, вышел на фарватер и направился в открытое море.",
+      "explanation": "Gagnant means reaching the navigation channel. The masculine adjectives describe the steamer bearing the name Écosse.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Beaumôme avisa l’un des marins qui, sur le pont de l’Écosse,",
+      "pronunciation": "Бомом авиза лœ̃ дэ марэ́̃ ки, сюр лё по̃ дё леко́с,",
+      "translation": "Бомом приметил одного из матросов, который на палубе «Экосс»",
+      "explanation": "Avisa means caught sight of or singled out, not advised; Beaumôme is choosing someone to ask about the weather.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "s’occupait à ficeler un prélart sur le compas de secours.",
+      "pronunciation": "сокюпэ а фислэ œ̃ прэля́р сюр лё ко̃па дё сёку́р.",
+      "translation": "обвязывал запасной компас брезентом.",
+      "explanation": "A prélart is a tarpaulin, roped in place here to protect the spare compass.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Il va faire beau temps ? interrogea-t-il…",
+      "pronunciation": "— Иль ва фэр бо та́̃ ? э̃тэрожа-ти́ль…",
+      "translation": "— Будет хорошая погода? — спросил он.",
+      "explanation": "Il in il va faire beau temps is the impersonal weather subject; the question is signalled by intonation.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Beau temps ? non, monsieur, du plein nord-ouest et des lames courtes…",
+      "pronunciation": "— Бо та́̃ ? но́̃, мёсьё́, дю плэ̃ нор-уэ́ст э дэ лям ку́рт…",
+      "translation": "— Хорошая погода? Нет, сударь: ветер прямо с северо-запада, короткая волна…",
+      "explanation": "Lames are waves in sailors’ speech. The clipped reply leaves the word for wind understood before nord-ouest.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "m’est avis que si vous ne voulez pas être mouillé,",
+      "pronunciation": "мэ зави́ кё си ву нё вулэ па этр муйе́,",
+      "translation": "Сдаётся мне, если промокнуть не хотите,",
+      "explanation": "M’est avis que is a conversational equivalent of it is my opinion that, fitting the sailor’s voice.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "vous feriez bien de descendre à l’intérieur du bateau, faudrait gagner le rouf…",
+      "pronunciation": "ву фёрье бье̃ дё дэса̃др а лэ̃тэрьёр дю бато́, фодрэ ганье лё ру́ф…",
+      "translation": "лучше бы вам спуститься внутрь судна, укрыться бы в палубной надстройке…",
+      "explanation": "A rouf is a deckhouse, not the hold; faudrait drops the impersonal il as the sailor offers shelter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Il va donc pleuvoir ?",
+      "pronunciation": "— Иль ва до̃к плёвуа́р ?",
+      "translation": "— Стало быть, дождь пойдёт?",
+      "explanation": "Donc shows the inference Beaumôme draws from the warning about getting wet.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Oh, c’est pas l’eau d’en haut qui est à craindre,",
+      "pronunciation": "— О́, сэ па ло да̃ о́ ки э а крэ́̃др,",
+      "translation": "— Да не той воды, что сверху, бояться надо,",
+      "explanation": "L’eau d’en haut is rain, set against the seawater that the sailor expects on deck.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "y a bien trop de vent pour qu’il pleuve…",
+      "pronunciation": "я бье̃ тро дё ва́̃ пур киль плёв…",
+      "translation": "уж больно сильный ветер для дождя…",
+      "explanation": "The spoken y a stands for il y a. After trop… pour que, pleuve is subjunctive.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "seulement il y a des chances pour qu’on embarque un peu…",
+      "pronunciation": "сёльма́̃ иль я дэ ша́̃с пур ко̃н а̃барк œ̃ пё́…",
+      "translation": "только, пожалуй, нам немного воды на палубу захлестнёт…",
+      "explanation": "Embarquer here means to ship water over the side, not to take more passengers aboard.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et dame, l’eau salée, vous savez, monsieur, ça mouille tout comme l’autre…",
+      "pronunciation": "э да́м, ло салэ́, ву савэ́, мёсьё́, са муй ту ком ло́тр…",
+      "translation": "а ведь от солёной воды, знаете, сударь, мокнешь ничуть не меньше, чем от дождевой…",
+      "explanation": "Dame is an exclamation, not a lady being addressed; l’autre is the rainwater mentioned a moment ago.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Beaumôme n’insista pas. Depuis qu’il était arrivé à Dieppe,",
+      "pronunciation": "Бомом нэ̃систа па́. Дёпюи киль этэ аривэ а Дье́п,",
+      "translation": "Бомом не стал расспрашивать дальше. С тех пор как он приехал в Дьеп,",
+      "explanation": "N’insista pas closes the exchange. Depuis que sets up the comparison of weather conditions.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "c’est-à-dire depuis trois heures de l’après-midi, le temps, en effet, avait changé.",
+      "pronunciation": "сэтади́р дёпюи труаз ёр дё лапрэ-миди́, лё та́̃, а̃н эфэ́, авэ ша̃жэ́.",
+      "translation": "то есть с трёх часов дня, погода и впрямь переменилась.",
+      "explanation": "Depuis trois heures de l’après-midi means since three in the afternoon, not for three hours.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

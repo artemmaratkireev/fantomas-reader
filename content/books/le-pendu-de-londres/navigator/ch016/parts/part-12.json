@@ -1,0 +1,185 @@
+{
+  "partNumber": 12,
+  "connectionNotes": [
+    "While the other passengers retreat from the sea spray, French and Beaumôme independently take shelter by the lifeboats. French watches the sea; Beaumôme watches French.",
+    "The last word, présence, is completed in Part 13: two young men still on deck are keeping Beaumôme from acting."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Pour l’apache, lui, il n’avait cure des embruns…",
+      "pronunciation": "Пур лапа́ш, люи́, иль навэ кюр дэз а̃брэ́̃…",
+      "translation": "А бандиту-то до брызг и дела не было…",
+      "explanation": "N’avoir cure de is a set expression for not caring about something; the detached lui contrasts him with the retreating passengers.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il s’était rencogné, à peu près à l’abri de tous les regards,",
+      "pronunciation": "Иль сэтэ ра̃конье́, а пё прэ а лабри дё ту лэ рёга́р,",
+      "translation": "Он забился в уголок, почти скрытый от чужих глаз,",
+      "explanation": "Se rencogner suggests backing into a tight corner. His first concern is whether anyone can see him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "garanti des paquets de mer, entre le bastingage",
+      "pronunciation": "гара̃ти дэ пакэ дё мэ́р, а̃тр лё бастэ̃га́ж",
+      "translation": "защищённый от захлёстывавших палубу волн, между фальшбортом",
+      "explanation": "Paquets de mer are masses of seawater breaking aboard, heavier than the windblown mist called embruns. The rail forms one side of his shelter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et l’une des embarcations de secours installée sur un chevalet.",
+      "pronunciation": "э люн дэз а̃баркасьо̃ дё сёку́р э̃сталэ сюр э̃ шёвлэ́.",
+      "translation": "и одной из спасательных шлюпок, установленной на подставке.",
+      "explanation": "The chevalet is the support holding the boat above the deck. The singular installée refers to the particular boat beside him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "De cet abri, Beaumôme ne perdait de vue aucun des mouvements de French.",
+      "pronunciation": "Дё сэт абри́, Бомом нё пэрдэ дё вю окэ̃ дэ мувма̃ дё Фрэ́нч.",
+      "translation": "Из своего укрытия Бомом следил за каждым движением Френча.",
+      "explanation": "Ne… aucun negates perdre de vue: not a single movement escapes him.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le détective, à cent lieues de se douter qu’on le surveillait ainsi,",
+      "pronunciation": "Лё дэтэкти́в, а са̃ льё дё сё дутэ ко̃ лё сюрвэйэ э̃си́,",
+      "translation": "Сыщик, даже не подозревавший, что за ним так следят,",
+      "explanation": "À cent lieues de, literally “a hundred leagues from,” measures how far the thought is from French’s mind.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "s’était d’abord arrêté au milieu de l’escalier",
+      "pronunciation": "сэтэ дабор арэтэ о мильё дё лэскалье́",
+      "translation": "поначалу остановился на середине трапа,",
+      "explanation": "D’abord specifies his first position, before the worsening spray forces him to move.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qui faisait communiquer le faux-pont avec le pont.",
+      "pronunciation": "ки фёзэ комюникэ лё фо-по̃ авэк лё по́̃.",
+      "translation": "соединявшего нижнюю палубу с верхней.",
+      "explanation": "Faire communiquer deux lieux means to connect two places physically, here by a stairway.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Les mains dans les poches, le chapeau enfoncé jusqu’aux oreilles,",
+      "pronunciation": "Лэ мэ̃ да̃ лэ по́ш, лё шапо а̃фо̃сэ жюско зорэ́й,",
+      "translation": "Засунув руки в карманы и надвинув шляпу на самые уши,",
+      "explanation": "These two verbless phrases sketch his pose before the sentence gives its main action.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "il fumait un gros cigare, dans l’attitude d’un homme",
+      "pronunciation": "иль фюмэ э̃ гро сига́р, да̃ латитюд дэ̃ но́м",
+      "translation": "он курил толстую сигару с видом человека,",
+      "explanation": "Dans l’attitude de describes the impression his relaxed stance gives to an observer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qui aime le voyage, aime encore plus la mer,",
+      "pronunciation": "ки эм лё вуая́ж, эм а̃кор плю ля мэ́р,",
+      "translation": "который любит путешествия, ещё больше любит море",
+      "explanation": "The repeated aime quietly ranks two pleasures: travel is already welcome, but the sea is better still.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et s’apprête à jouir du spectacle, toujours féerique d’une traversée par mauvais temps.",
+      "pronunciation": "э сапрэт а жуир дю спэкта́кль, тужур феэри́к дюн травэрсэ пар мовэ та́̃.",
+      "translation": "и предвкушает неизменно волшебное зрелище морского перехода в непогоду.",
+      "explanation": "Toujours féerique describes spectacle; d’une traversée identifies the crossing that offers the sight.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "French, quelques minutes après, ayant essuyé une série d’embruns qui le trempait à moitié,",
+      "pronunciation": "Фрэнч, кэльк минют апрэ́, эя̃ эсюие юн сэри да̃брэ̃ ки лё тра̃пэ а муатье́,",
+      "translation": "Несколько минут спустя Френч, уже наполовину промокший под несколькими шквалами брызг,",
+      "explanation": "Essuyer means to be on the receiving end of something, despite its ordinary sense of wiping something dry.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "se rendait compte que sa position n’était pas tenable…",
+      "pronunciation": "сё ра̃дэ ко̃т кё са позисьо̃ нэтэ па тёна́бль…",
+      "translation": "понял, что оставаться на этом месте невозможно…",
+      "explanation": "Position is literal: the exposed spot on the stairway is untenable, not an argument or opinion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Où se mettre pour n’être pas atteint par les paquets de mer ?…",
+      "pronunciation": "У сё мэтр пур нэтр па атэ́̃ пар лэ пакэ дё мэ́р?..",
+      "translation": "Куда бы встать, чтобы волны не доставали?..",
+      "explanation": "Où se mettre ? is a question in the infinitive, as if French were thinking out loud without saying “I.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "French, imitant Beaumôme, allait s’embusquer derrière l’une des chaloupes de sauvetage",
+      "pronunciation": "Фрэнч, имита̃ Бомо́м, алэ са̃бюскэ дэрьер люн дэ шалуп дё совта́ж",
+      "translation": "Френч, как и Бомом, пошёл укрыться за одной из спасательных шлюпок",
+      "explanation": "S’embusquer can mean to lie in ambush; French is seeking shelter, unwittingly doing what the man watching him did.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et là, s’appuyant au bastingage, indifférent aux secousses du steamer,",
+      "pronunciation": "э ля́, сапюия̃ о бастэ̃га́ж, э̃дифера̃ о сёкус дю стимё́р,",
+      "translation": "и там, опершись на фальшборт, не обращая внимания на толчки парохода,",
+      "explanation": "S’appuyant describes French’s posture; indifférent describes his unconcern. Neither is the main verb of this clause.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "il continuait à fumer tranquillement… — Va toujours, mon bonhomme,",
+      "pronunciation": "иль ко̃тинюэ а фюмэ тра̃кильма́̃… Ва тужу́р, мо̃ боно́м,",
+      "translation": "он спокойно продолжал курить… «Давай, давай, дружок», —",
+      "explanation": "Mon bonhomme sounds patronizing here. The sudden switch from narration to a direct address introduces Beaumôme’s thoughts.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "songeait Beaumôme, qui, feignant l’indifférence, le surveillait anxieusement…",
+      "pronunciation": "со̃жэ Бомо́м, ки, фэня̃ лэ̃дифера́̃с, лё сюрвэйэ а̃ксьёзма́̃…",
+      "translation": "думал Бомом. Он делал вид, будто ему всё равно, а сам тревожно следил за Френчем…",
+      "explanation": "Feignant contrasts Beaumôme’s outward indifference with the anxiety expressed by anxieusement.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "va toujours, regarde bien, regarde de tous tes yeux,",
+      "pronunciation": "ва тужу́р, рёгард бьэ́̃, рёгард дё ту тэ зьё́,",
+      "translation": "«Давай, смотри хорошенько, смотри во все глаза,",
+      "explanation": "De tous tes yeux intensifies regarde. The repeated imperatives are silent taunts, not audible warnings.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "regarde, car dans un petit quart d’heure…",
+      "pronunciation": "рёга́рд, кар да̃з э̃ пёти кар дё́р…",
+      "translation": "смотри, ведь не пройдёт и четверти часа…»",
+      "explanation": "Un petit quart d’heure makes the wait sound short. The ellipsis leaves the intended outcome unspoken.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Ce qui retenait encore Beaumôme, en effet, c’était tout simplement la présence",
+      "pronunciation": "Сё ки рётёнэ а̃кор Бомо́м, а̃ нэфэ́, сэтэ ту сэ̃плёма̃ ля прэза́̃с",
+      "translation": "А удерживало Бомома пока что одно: присутствие",
+      "explanation": "Ce qui… c’était singles out his one remaining obstacle. Part 13 completes présence by identifying who else is on deck.",
+      "sceneBreakBefore": false
+    }
+  ]
+}

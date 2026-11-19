@@ -1,4 +1,4 @@
-"""Validate Chapter 15 navigator source files and build app/public/library.sqlite."""
+"""Validate the published navigators and build the shared library database."""
 import argparse
 import json
 import os
@@ -19,7 +19,7 @@ def normalize_text_for_comparison(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def load_source_chapter_body(chapter_md_path: Path) -> str:
+def load_source_chapter_body(chapter_md_path: Path, keep_scene_breaks: bool = False) -> str:
     lines = chapter_md_path.read_text(encoding="utf-8").splitlines()
     body_lines = []
     skipped_heading = False
@@ -28,26 +28,29 @@ def load_source_chapter_body(chapter_md_path: Path) -> str:
         if not skipped_heading and stripped.startswith("#"):
             skipped_heading = True
             continue
-        if stripped == "***":
+        if stripped == "***" and not keep_scene_breaks:
             continue
         if stripped:
             body_lines.append(stripped)
     return "\n".join(body_lines)
 
 
-def validate_and_load_ch15(root: Path) -> dict:
+def validate_and_load_chapter(root: Path, chapter_number: int) -> dict:
     book_dir = root / "content" / "books" / "le-pendu-de-londres"
-    nav_dir = book_dir / "navigator" / "ch015"
-    source_md = book_dir / "chapters" / "15-sera-pendu-par-le-cou.fr.md"
+    chapter_key = f"ch{chapter_number:03d}"
+    nav_dir = book_dir / "navigator" / chapter_key
+    source_md, = (book_dir / "chapters").glob(f"{chapter_number:02d}-*.fr.md")
 
     meta = json.loads((nav_dir / "meta.json").read_text(encoding="utf-8"))
     if meta.get("bookId") != "le-pendu-de-londres":
         raise ValueError("Unexpected bookId in meta.json")
-    if meta.get("chapterId") != "le-pendu-de-londres-ch015":
-        raise ValueError("Unexpected chapterId in meta.json")
+    if meta.get("chapterId") != f"le-pendu-de-londres-{chapter_key}" or meta.get("chapterNumber") != chapter_number:
+        raise ValueError("Unexpected chapter identity in meta.json")
     part_count = meta.get("partCount")
-    if part_count != 21:
-        raise ValueError(f"Expected 21 parts, got {part_count}")
+    if not isinstance(part_count, int) or part_count < 1:
+        raise ValueError(f"Invalid part count: {part_count}")
+    if len(list((nav_dir / "parts").glob("part-*.json"))) != part_count:
+        raise ValueError(f"Unexpected number of part files for {chapter_key}")
 
     parts = []
     reconstructed_fragments = []
@@ -76,13 +79,15 @@ def validate_and_load_ch15(root: Path) -> dict:
                     raise ValueError(f"Empty {field} in {part_path} fragment {idx}")
             if not isinstance(frag.get("sceneBreakBefore"), bool):
                 raise ValueError(f"Invalid sceneBreakBefore in {part_path} fragment {idx}")
+            if frag["sceneBreakBefore"]:
+                reconstructed_fragments.append("***")
             reconstructed_fragments.append(frag["original"].strip())
             for match in TOKEN_RE.finditer(frag["original"]):
                 all_tokens.add(normalize_token(match.group(0)))
 
         parts.append(part_data)
 
-    source_norm = normalize_text_for_comparison(load_source_chapter_body(source_md))
+    source_norm = normalize_text_for_comparison(load_source_chapter_body(source_md, keep_scene_breaks=True))
     recon_norm = normalize_text_for_comparison(" ".join(reconstructed_fragments))
     if source_norm != recon_norm:
         raise ValueError("Reconstructed chapter text does not match source markdown")
@@ -113,7 +118,7 @@ def validate_and_load_ch15(root: Path) -> dict:
     }
 
 
-def build_sqlite(data: dict, output_path: Path) -> None:
+def build_sqlite(chapters: list[dict], output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp_name = tempfile.mkstemp(prefix="library_", suffix=".sqlite", dir=str(output_path.parent))
     os.close(fd)
@@ -176,7 +181,8 @@ def build_sqlite(data: dict, output_path: Path) -> None:
                 """
             )
 
-            meta = data["meta"]
+            # Both published chapters belong to this book.
+            meta = chapters[0]["meta"]
             conn.execute(
                 "INSERT INTO books (id, title, authors_json, original_language) VALUES (?, ?, ?, ?)",
                 (
@@ -186,60 +192,63 @@ def build_sqlite(data: dict, output_path: Path) -> None:
                     meta["originalLanguage"],
                 ),
             )
-            conn.execute(
-                "INSERT INTO chapters (id, book_id, chapter_number, title_fr, title_ru, part_count) VALUES (?, ?, ?, ?, ?, ?)",
-                (
-                    meta["chapterId"],
-                    meta["bookId"],
-                    meta["chapterNumber"],
-                    meta["titleFr"],
-                    meta["titleRu"],
-                    meta["partCount"],
-                ),
-            )
-
-            for part in data["parts"]:
-                part_num = part["partNumber"]
-                fragments = part["fragments"]
+            for data in chapters:
+                meta = data["meta"]
                 conn.execute(
-                    "INSERT INTO parts (chapter_id, part_number, connection_notes_json, fragment_count) VALUES (?, ?, ?, ?)",
+                    "INSERT INTO chapters (id, book_id, chapter_number, title_fr, title_ru, part_count) VALUES (?, ?, ?, ?, ?, ?)",
                     (
                         meta["chapterId"],
-                        part_num,
-                        json.dumps(part["connectionNotes"], ensure_ascii=False),
-                        len(fragments),
+                        meta["bookId"],
+                        meta["chapterNumber"],
+                        meta["titleFr"],
+                        meta["titleRu"],
+                        meta["partCount"],
                     ),
                 )
-                conn.executemany(
-                    """
-                    INSERT INTO fragments (
-                        chapter_id, part_number, fragment_index,
-                        original, pronunciation, translation, explanation, scene_break_before
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-                    """,
-                    [
+
+                for part in data["parts"]:
+                    part_num = part["partNumber"]
+                    fragments = part["fragments"]
+                    conn.execute(
+                        "INSERT INTO parts (chapter_id, part_number, connection_notes_json, fragment_count) VALUES (?, ?, ?, ?)",
                         (
                             meta["chapterId"],
                             part_num,
-                            frag["index"],
-                            frag["original"],
-                            frag["pronunciation"],
-                            frag["translation"],
-                            frag["explanation"],
-                            1 if frag["sceneBreakBefore"] else 0,
-                        )
-                        for frag in fragments
+                            json.dumps(part["connectionNotes"], ensure_ascii=False),
+                            len(fragments),
+                        ),
+                    )
+                    conn.executemany(
+                        """
+                        INSERT INTO fragments (
+                            chapter_id, part_number, fragment_index,
+                            original, pronunciation, translation, explanation, scene_break_before
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        [
+                            (
+                                meta["chapterId"],
+                                part_num,
+                                frag["index"],
+                                frag["original"],
+                                frag["pronunciation"],
+                                frag["translation"],
+                                frag["explanation"],
+                                1 if frag["sceneBreakBefore"] else 0,
+                            )
+                            for frag in fragments
+                        ],
+                    )
+
+                conn.executemany(
+                    "INSERT INTO glossary (chapter_id, token, pronunciation, meaning) VALUES (?, ?, ?, ?)",
+                    [
+                        (meta["chapterId"], token, entry[0], entry[1])
+                        for token, entry in sorted(data["glossary"].items())
                     ],
                 )
-
-            conn.executemany(
-                "INSERT INTO glossary (chapter_id, token, pronunciation, meaning) VALUES (?, ?, ?, ?)",
-                [
-                    (meta["chapterId"], token, entry[0], entry[1])
-                    for token, entry in sorted(data["glossary"].items())
-                ],
-            )
             conn.commit()
+
         finally:
             conn.close()
         os.replace(tmp_path, output_path)
@@ -255,15 +264,17 @@ def main() -> None:
     args = parser.parse_args()
 
     output_path = args.output or (args.root / "app" / "public" / "library.sqlite")
-    data = validate_and_load_ch15(args.root)
-    build_sqlite(data, output_path)
+    nav_dir = args.root / "content" / "books" / "le-pendu-de-londres" / "navigator"
+    chapters = [validate_and_load_chapter(args.root, int(p.parent.name[2:]))
+                for p in sorted(nav_dir.glob("ch[0-9][0-9][0-9]/meta.json"))]
+    build_sqlite(chapters, output_path)
     print(
         json.dumps(
             {
                 "output": str(output_path),
-                "parts": len(data["parts"]),
-                "fragments": sum(len(p["fragments"]) for p in data["parts"]),
-                "glossaryTokens": len(data["glossary"]),
+                "parts": sum(len(ch["parts"]) for ch in chapters),
+                "fragments": sum(len(p["fragments"]) for ch in chapters for p in ch["parts"]),
+                "glossaryTokens": sum(len(ch["glossary"]) for ch in chapters),
             }
         )
     )

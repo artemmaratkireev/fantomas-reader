@@ -1,10 +1,12 @@
+import { chapter16Words } from './chapter16Vocabulary'
+
 export interface VocabularyWord {
   original: string
   pronunciation: string
   translation: string
 }
 
-type TenWords = readonly [
+export type TenWords = readonly [
   VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord,
   VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord,
 ]
@@ -135,4 +137,12 @@ export const partVocabulary: readonly PartVocabulary[] = [
       { original: 'pendu', pronunciation: 'па̃дю́', translation: 'повешенный' },
     ],
   },
+  ...chapter16Words.map((words, index) => ({
+    bookId: 'le-pendu-de-londres',
+    bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch016',
+    chapterNumber: 16,
+    partNumber: index + 1,
+    words,
+  })),
 ]

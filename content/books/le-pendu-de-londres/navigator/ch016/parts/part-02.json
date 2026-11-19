@@ -1,0 +1,186 @@
+{
+  "partNumber": 2,
+  "connectionNotes": [
+    "The opening qui refers back to la centaine de francs, the sum Beaumôme needs. His joke about a banker is no evidence that he has investments.",
+    "At London Bridge the thought of priests gives him an idea. In the church he performs the gestures of a worshipper, although there seems to be nobody there to watch him.",
+    "The circuit of the church continues in Part 3, where the narrator explains Beaumôme’s interest in possible witnesses."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "qui lui était nécessaire en ce moment…",
+      "pronunciation": "ки люи этэ несесэ́р а̃ сё мома́̃…",
+      "translation": "которая была ему сейчас нужна…",
+      "explanation": "Qui takes up la centaine, a singular noun, so the verb is était even though the intervening francs is plural.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Ah ! elles sont propres, mes relations… fameuses… tous des baigneurs dans la purée…",
+      "pronunciation": "а ! эль со̃ про́пр, мэ рёласьо́̃… фамёз… тус дэ бэньё́р да̃ ля пюрэ́…",
+      "translation": "— Ах, хороши мои знакомства… загляденье… все по уши в нищете…",
+      "explanation": "Propres and fameuses are mock compliments. Baigneurs dans la purée makes a comic picture out of être dans la purée, to be broke or in a bad way.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Rien à faire de ce côté… personne à taper…",
+      "pronunciation": "рье̃н а фэ́р дё сё котэ́… пэрсон а тапэ́…",
+      "translation": "Тут ничего не поделаешь… не у кого стрельнуть деньжат…",
+      "explanation": "Taper quelqu’un here is to touch someone for money, not to hit them. Personne à taper is a verbless inventory of his prospects.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et quant au banquier qui me sert mes rentes,",
+      "pronunciation": "э ка̃т о ба̃кье́ ки мё сэр мэ ра́̃т,",
+      "translation": "А что до банкира, который выплачивает мне ренту,",
+      "explanation": "Quant à shifts to a new supposed source of funds. Servir des rentes is to pay out regular income, a grand phrase for a man without a penny.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "il y a longtemps qu’il a foutu le camp en Belgique…",
+      "pronunciation": "иль я ло̃та́̃ киль а футю лё ка́̃ а̃ бэльжи́к…",
+      "translation": "так он давным-давно смылся в Бельгию…",
+      "explanation": "Foutre le camp is a coarse, familiar way of saying “clear off.” Il y a longtemps que places the alleged departure far in the past.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Si longtemps même que je ne l’ai jamais connu…",
+      "pronunciation": "си ло̃та́̃ мэм кё жё нё лэ жамэ коню́…",
+      "translation": "Так давно, что я с ним даже знаком не был…",
+      "explanation": "Si … que gives the supposed consequence. The punch line undercuts the whole claim to having a banker.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Beaumôme venait de remonter le petit escalier qui conduit aux berges,",
+      "pronunciation": "бомо́м вёнэ дё рёмо̃тэ́ лё пёти эскалье́ ки ко̃дюи о бэ́рж,",
+      "translation": "Бомом только что поднялся обратно по лесенке, ведущей к набережной,",
+      "explanation": "Venait de remonter locates his climb immediately before this moment. Conduit, by contrast, is present because the staircase habitually leads there.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il se trouvait maintenant à l’extrémité de London Bridge,",
+      "pronunciation": "иль сё трувэ мэ̃тна́̃ а лэкстрэмитэ́ дё ло̃до́н бри́дж,",
+      "translation": "и теперь стоял у конца Лондонского моста,",
+      "explanation": "Se trouver means “to be situated,” not “to find oneself” in the sense of making a discovery. À l’extrémité locates him at one end of the bridge.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "perplexe, hésitant sur ce qu’il devait faire.",
+      "pronunciation": "пэрплэ́кс, эзита́̃ сюр сё киль дёвэ фэ́р.",
+      "translation": "в растерянности, не зная, что делать.",
+      "explanation": "Hésitant sur introduces the matter he cannot decide. Ce qu’il devait faire is an indirect question, with no inversion.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Ah ! reprit-il soudain, comme illuminé, c’est les ratichons,",
+      "pronunciation": "а ! рёпри ти́ль судэ́̃, ком илюминэ́, сэ ле ратишо́̃,",
+      "translation": "— А! — вдруг заговорил он снова, словно его осенило. — Так это попы",
+      "explanation": "Comme illuminé describes Beaumôme as he resumes speaking (reprit-il), not the bridge being lit up. Les ratichons is his irreverent slang for priests.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "pour un coup, qui vont me tirer d’embarras…",
+      "pronunciation": "пур э̃ ку́, ки во̃ мё тирэ да̃бара́…",
+      "translation": "пожалуй, на этот раз выручат меня из беды…",
+      "explanation": "Qui completes c’est les ratichons qui: the priests are the ones who will help. Tirer quelqu’un d’embarras is to get someone out of a tight spot.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "mince de magne, que je m’en vais leur demander leur avis…",
+      "pronunciation": "мэ̃с дё ма́нь, кё жё ма̃ вэ лёр дёма̃дэ́ лёр ави́…",
+      "translation": "Ну, живо! Пойду-ка я спрошу у них совета…",
+      "explanation": "The slang exclamation mince de magne gives his decision a burst of energy. The first leur means “of them”; the second makes avis “their opinion.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "pour une fois le produit de la quête ne sera pas perdu…",
+      "pronunciation": "пур юн фуа́ лё продюи́ дё ля кэ́т нё сёра па пэрдю́…",
+      "translation": "Хоть раз сбор пожертвований не пропадёт зря…",
+      "explanation": "Le produit de la quête means the money raised by the collection. In his eyes, not being “wasted” means ending up in his own pocket.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "À grands pas, Beaumôme s’éloigna, suivit une infinité de petites rues tortueuses,",
+      "pronunciation": "а гра̃ па́, бомом сэлуанья́, сюиви тюн э̃финитэ́ дё пёти́т рю тортюёз,",
+      "translation": "Бомом широким шагом двинулся прочь, прошёл по бесчисленным извилистым улочкам",
+      "explanation": "Suivit still has Beaumôme as its subject. Suivre une rue means to walk along it, and une infinité is the walker’s exaggeration.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et finit par arriver à l’une des églises catholiques",
+      "pronunciation": "э фини пар аривэ́ а люн дэ зэгли́з католи́к",
+      "translation": "и наконец добрался до одной из католических церквей,",
+      "explanation": "Finir par arriver means eventually to get there; l’une des introduces one member of a group, not the only Catholic church in London.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qui se dresse en plein centre de Londres.",
+      "pronunciation": "ки сё дрэс а̃ плэ̃ са́̃тр дё ло́̃др.",
+      "translation": "стоящей в самом центре Лондона.",
+      "explanation": "The singular se dresse points to the particular church he reaches, rather than to all the churches. En plein centre means right in the centre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Beaumôme, poliment, en homme qui connaît les usages, retira sa casquette,",
+      "pronunciation": "бомо́м, полима́̃, а̃ ном ки конэ лез юза́ж, рётира са каскэ́т,",
+      "translation": "Бомом учтиво, как человек, знающий правила приличия, снял кепку,",
+      "explanation": "En homme qui connaît les usages explains his gesture as an observance of custom. Retirer here means to take off an article of clothing.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "entra dans le saint lieu et même, pour ne point se faire remarquer,",
+      "pronunciation": "а̃тра да̃ лё сэ̃ льё́ э мэ́м, пур нё пуэ̃ сё фэр рёмаркэ́,",
+      "translation": "вошёл в святое место и даже, чтобы не привлекать внимания,",
+      "explanation": "Ne point is a literary alternative to ne pas. Se faire remarquer is to attract notice, precisely what his show of propriety is intended to prevent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "prit de l’eau bénite, en esquissant un signe de croix…",
+      "pronunciation": "при дё ло бени́т, а̃нэскиса́̃ э̃ синь дё круа́…",
+      "translation": "обмакнул пальцы в святую воду и слегка перекрестился…",
+      "explanation": "Prendre de l’eau bénite is the gesture at the holy-water font, not drinking from it. Esquisser suggests he barely traces the sign.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais Beaumôme en était pour sa sacrilège comédie.",
+      "pronunciation": "мэ бомом а̃н этэ пур са сакрилэ́ж комеди́.",
+      "translation": "Но кощунственный спектакль Бомома пропал втуне.",
+      "explanation": "En être pour ses frais means to have gone to trouble for nothing. The narrator substitutes his sacrilegious performance for the usual “expenses.”",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "La vaste nef était déserte.",
+      "pronunciation": "ля васт нэ́ф этэ дезэ́рт.",
+      "translation": "Обширный неф был пуст.",
+      "explanation": "La nef is the nave, the main space for the congregation. Its emptiness explains why his performance seems wasted.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Beaumôme fit lentement le tour de l’édifice.",
+      "pronunciation": "бомом фи ла̃тма́̃ лё тур дё ледифи́с.",
+      "translation": "Бомом не спеша обошёл всё здание.",
+      "explanation": "Faire le tour denotes making a circuit. His observations in Part 3 show that he is surveying the church interior, not setting off for a different building.",
+      "sceneBreakBefore": false
+    }
+  ]
+}
