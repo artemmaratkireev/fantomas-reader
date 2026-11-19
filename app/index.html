@@ -5,6 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#101827" />
     <title>Фантомас</title>
+    <style>
+      /* Vocabulary exams: prompts and answer reviews, including saved attempts. */
+      main.catalog:where(:has(> a.back[href^="#words"])) > h2[lang="fr"] {
+        font-size: calc(1.5em + 4pt);
+      }
+      main.catalog:where(:has(> a.back[href^="#words"])) label[for="reverse-answer"],
+      main.catalog:where(:has(> a.back[href^="#words"])) > ol > li,
+      main.catalog:where(:has(> a.back[href^="#words"])) details > ol > li {
+        font-size: calc(1em + 4pt);
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
