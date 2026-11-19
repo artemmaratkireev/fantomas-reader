@@ -5,12 +5,10 @@ export interface VocabularyWord {
   pronunciation: string
   translation: string
 }
-
 export type TenWords = readonly [
   VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord,
   VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord,
 ]
-
 export interface PartVocabulary {
   bookId: string
   bookTitle: string
@@ -19,20 +17,16 @@ export interface PartVocabulary {
   partNumber: number
   words: TenWords
 }
-
 // Add one set per book/chapter/part; each set must contain exactly ten words.
 // Preserve forms found in the source part and translate them in context.
 export const partVocabulary: readonly PartVocabulary[] = [
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 16,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 16,
     words: [
       { original: 'inhumation', pronunciation: 'инюмасьо́̃', translation: 'погребение, захоронение' },
       { original: 'vestiges', pronunciation: 'вэсти́ж', translation: 'останки' },
-      { original: 'audience', pronunciation: 'одья́̃с', translation: 'судебное заседание' },
+      { original: 'audience', pronunciation: 'одья́̃с', translation: 'судебного заседания' },
       { original: 'dépêche', pronunciation: 'дэпэ́ш', translation: 'депеша, телеграмма' },
       { original: 'paquebots', pronunciation: 'пакбо́', translation: 'пассажирские пароходы' },
       { original: 'accusation', pronunciation: 'акюзасьо́̃', translation: 'обвинение; сторона обвинения' },
@@ -43,11 +37,8 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 17,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 17,
     words: [
       { original: 'réquisitoire', pronunciation: 'рэкизитуа́р', translation: 'обвинительная речь' },
       { original: 'déclaration', pronunciation: 'дэкларасьо́̃', translation: 'заявление' },
@@ -62,11 +53,8 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 18,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 18,
     words: [
       { original: 'glacial', pronunciation: 'глясья́ль', translation: 'ледяной, холодный; здесь — о спокойствии' },
       { original: 'silence', pronunciation: 'силя́̃с', translation: 'молчание, тишина' },
@@ -81,11 +69,8 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 19,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 19,
     words: [
       { original: 'arpenter', pronunciation: 'арпа̃тэ́', translation: 'мерить шагами, расхаживать взад и вперёд' },
       { original: 'confrère', pronunciation: 'ко̃фрэ́р', translation: 'коллега по профессии' },
@@ -100,11 +85,8 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 20,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 20,
     words: [
       { original: 'vérité', pronunciation: 'вэритэ́', translation: 'истина, правда' },
       { original: 'sonnerie', pronunciation: 'сонри́', translation: 'звонок, звуковой сигнал' },
@@ -119,11 +101,8 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch015',
-    chapterNumber: 15,
-    partNumber: 21,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 21,
     words: [
       { original: 'tressaillir', pronunciation: 'трэсайи́р', translation: 'вздрогнуть' },
       { original: 'soupir', pronunciation: 'супи́р', translation: 'вздох' },
@@ -138,19 +117,13 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
   ...chapter16Words.map((words, index) => ({
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch016',
-    chapterNumber: 16,
-    partNumber: index + 1,
-    words,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch016', chapterNumber: 16,
+    partNumber: index + 1, words,
   })),
   {
-    bookId: 'le-pendu-de-londres',
-    bookTitle: 'Le Pendu de Londres',
-    chapterId: 'le-pendu-de-londres-ch017',
-    chapterNumber: 17,
-    partNumber: 1,
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch017', chapterNumber: 17, partNumber: 1,
     words: [
       { original: 'être en bénéfices', pronunciation: 'этр а̃ бэнэфи́с', translation: 'быть в прибыли' },
       { original: 'une profession lucrative', pronunciation: 'юн профэсьо̃ люкрати́в', translation: 'доходная профессия' },
@@ -162,6 +135,22 @@ export const partVocabulary: readonly PartVocabulary[] = [
       { original: 'accusent à mon égard des résultats favorables', pronunciation: 'акюз а мо̃ нэгар дэ рэзюльта фавора́бль', translation: 'показывают благоприятные для меня результаты' },
       { original: 'faire des écritures', pronunciation: 'фэр дэ зэкритю́р', translation: 'вести бухгалтерские записи' },
       { original: 'vous livrer à des investigations policières', pronunciation: 'ву ливрэ а дэ зэ̃вэстигасьо̃ полисье́р', translation: 'заниматься полицейскими расследованиями' },
+    ],
+  },
+  {
+    bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch017', chapterNumber: 17, partNumber: 2,
+    words: [
+      { original: 'apparence', pronunciation: 'апара́̃с', translation: 'внешность, внешний вид' },
+      { original: 'gratis', pronunciation: 'грати́с', translation: 'бесплатно' },
+      { original: 'employés', pronunciation: 'а̃плуайе́', translation: 'служащие, сотрудники' },
+      { original: 'louche', pronunciation: 'лу́ш', translation: 'подозрительный' },
+      { original: 'boniments', pronunciation: 'бонима́̃', translation: 'басни, обманная болтовня' },
+      { original: 'enquête', pronunciation: 'а̃кэ́т', translation: 'расследование' },
+      { original: 'deviné', pronunciation: 'дёвинэ́', translation: 'догадались' },
+      { original: 'découvrir', pronunciation: 'дэкуври́р', translation: 'выяснить, обнаружить' },
+      { original: 'atelier', pronunciation: 'атёлье́', translation: 'ателье, мастерская' },
+      { original: 'maîtresse', pronunciation: 'мэтрэ́с', translation: 'любовница' },
     ],
   },
 ]

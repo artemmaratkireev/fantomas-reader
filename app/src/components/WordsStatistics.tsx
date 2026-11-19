@@ -3,8 +3,8 @@ import { partVocabulary } from '../lib/partVocabulary'
 import VocabularyExam from './VocabularyExam'
 
 type Part = (typeof partVocabulary)[number]
-const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && part.partNumber === 1
-const reverseWords = [
+const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && [1, 2].includes(part.partNumber)
+const reverseWordsPart1 = [
   { original: 'bénéfices', translation: 'прибыль' },
   { original: 'lucrative', translation: 'доходная, прибыльная' },
   { original: 'comptabilité', translation: 'бухгалтерия, бухгалтерский учёт' },
@@ -29,11 +29,11 @@ function oneTypo(a: string, b: string): boolean {
   return i < a.length && (a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2)))
 }
 
-function gradeAnswer(input: string, expected: string) {
+function gradeAnswer(input: string, expected: string, words: readonly { original: string }[]) {
   const a = normalize(input)
   const b = normalize(expected)
   if (a === b) return 1
-  if (!a || a.includes(' ') || reverseWords.some((word) => normalize(word.original) === a)) return 0
+  if (!a || a.includes(' ') || words.some((word) => normalize(word.original) === a)) return 0
   return unaccent(a) === unaccent(b) || oneTypo(a, b) ? 0.5 : 0
 }
 
@@ -48,6 +48,7 @@ function ReverseReview({ answers }: { answers: ReverseAnswer[] }) {
 }
 
 function ReverseExam({ target }: { target: Part }) {
+  const reverseWords = target.partNumber === 1 ? reverseWordsPart1 : target.words
   const key = `fantomas-reverse-exam:${target.bookId}:${target.chapterId}:${target.partNumber}`
   const [history, setHistory] = useState<ReverseAttempt[]>(() => {
     try {
@@ -67,7 +68,7 @@ function ReverseExam({ target }: { target: Part }) {
     <p>Глава {target.chapterNumber} · Часть {target.partNumber}</p>
     {question ? <form onSubmit={(event) => {
       event.preventDefault()
-      const next = [...answers, { prompt: question.translation, expected: question.original, input: input.trim(), points: gradeAnswer(input, question.original) }]
+      const next = [...answers, { prompt: question.translation, expected: question.original, input: input.trim(), points: gradeAnswer(input, question.original, reverseWords) }]
       setAnswers(next)
       setInput('')
       if (next.length === reverseWords.length) {
@@ -103,6 +104,8 @@ for (const part of partVocabulary) {
   chapterGroups.set(key, group)
 }
 const chapterExams = Array.from(chapterGroups.values()).flatMap((parts) => {
+  // Chapter 17 is still being published; do not offer a whole-chapter exam.
+  if (parts[0]?.chapterId === 'le-pendu-de-londres-ch017') return []
   if (parts.reduce((total, part) => total + part.words.length, 0) < 20) return []
   return [parts.reduce((last, part) => part.partNumber > last.partNumber ? part : last)]
 })
