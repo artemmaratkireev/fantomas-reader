@@ -145,4 +145,23 @@ export const partVocabulary: readonly PartVocabulary[] = [
     partNumber: index + 1,
     words,
   })),
+  {
+    bookId: 'le-pendu-de-londres',
+    bookTitle: 'Le Pendu de Londres',
+    chapterId: 'le-pendu-de-londres-ch017',
+    chapterNumber: 17,
+    partNumber: 1,
+    words: [
+      { original: 'être en bénéfices', pronunciation: 'этр а̃ бэнэфи́с', translation: 'быть в прибыли' },
+      { original: 'une profession lucrative', pronunciation: 'юн профэсьо̃ люкрати́в', translation: 'доходная профессия' },
+      { original: 'la comptabilité', pronunciation: 'ля ко̃табилитэ́', translation: 'бухгалтерия, бухгалтерский учёт' },
+      { original: 'les recettes', pronunciation: 'ле рёсэ́т', translation: 'доходы, поступления' },
+      { original: 'les dépenses', pronunciation: 'ле дэпа́̃с', translation: 'расходы' },
+      { original: 'ont surpassé', pronunciation: 'о̃ сюрпасэ́', translation: 'превысили' },
+      { original: 'ce précieux renseignement', pronunciation: 'сё прэсьё ра̃сэньма́̃', translation: 'эти ценные сведения' },
+      { original: 'accusent à mon égard des résultats favorables', pronunciation: 'акюз а мо̃ нэгар дэ рэзюльта фавора́бль', translation: 'показывают благоприятные для меня результаты' },
+      { original: 'faire des écritures', pronunciation: 'фэр дэ зэкритю́р', translation: 'вести бухгалтерские записи' },
+      { original: 'vous livrer à des investigations policières', pronunciation: 'ву ливрэ а дэ зэ̃вэстигасьо̃ полисье́р', translation: 'заниматься полицейскими расследованиями' },
+    ],
+  },
 ]
