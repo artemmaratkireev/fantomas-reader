@@ -4,11 +4,23 @@ import VocabularyExam from './VocabularyExam'
 
 type Part = (typeof partVocabulary)[number]
 const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && part.partNumber === 1
+const reverseWords = [
+  { original: 'bénéfices', translation: 'прибыль' },
+  { original: 'lucrative', translation: 'доходная, прибыльная' },
+  { original: 'comptabilité', translation: 'бухгалтерия, бухгалтерский учёт' },
+  { original: 'recettes', translation: 'доходы, поступления' },
+  { original: 'dépenses', translation: 'расходы' },
+  { original: 'surpassé', translation: 'превысили (причастие после ont)' },
+  { original: 'renseignement', translation: 'сведение, информация' },
+  { original: 'accusent', translation: 'показывают, свидетельствуют о' },
+  { original: 'écritures', translation: 'бухгалтерские записи' },
+  { original: 'investigations', translation: 'расследования' },
+] as const
 const normalize = (text: string) => text.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ')
 const unaccent = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '')
 
 // Count one insertion, deletion, substitution, or adjacent transposition as a typo.
-function oneTypo(a: string, b: string) {
+function oneTypo(a: string, b: string): boolean {
   if (Math.abs(a.length - b.length) > 1) return false
   if (a.length > b.length) return oneTypo(b, a)
   let i = 0
@@ -17,22 +29,12 @@ function oneTypo(a: string, b: string) {
   return i < a.length && (a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2)))
 }
 
-function gradeAnswer(input: string, expected: string, part: Part) {
+function gradeAnswer(input: string, expected: string) {
   const a = normalize(input)
   const b = normalize(expected)
   if (a === b) return 1
-  if (!a || part.words.some((word) => normalize(word.original) === a)) return 0
-  if (unaccent(a) === unaccent(b)) return 0.5
-  const entered = a.split(' ')
-  const correct = b.split(' ')
-  const differences = correct.flatMap((word, index) => word === entered[index] ? [] : [index])
-  if (entered.length === correct.length && differences.length === 1) {
-    const i = differences[0]!
-    if (correct[i]!.length >= 4 && oneTypo(entered[i]!, correct[i]!)) return 0.5
-    if (i === 0 && /^(un|une|le|la|les|des)$/.test(correct[i]!) && /^(un|une|le|la|les|des)$/.test(entered[i]!)) return 0.5
-  }
-  if (entered.length + 1 === correct.length && /^(un|une|le|la|les|des)$/.test(correct[0]!) && entered.join(' ') === correct.slice(1).join(' ')) return 0.5
-  return 0
+  if (!a || a.includes(' ') || reverseWords.some((word) => normalize(word.original) === a)) return 0
+  return unaccent(a) === unaccent(b) || oneTypo(a, b) ? 0.5 : 0
 }
 
 type ReverseAnswer = { prompt: string; expected: string; input: string; points: number }
@@ -56,7 +58,7 @@ function ReverseExam({ target }: { target: Part }) {
   const [answers, setAnswers] = useState<ReverseAnswer[]>([])
   const [input, setInput] = useState('')
   const [saveFailed, setSaveFailed] = useState(false)
-  const question = target.words[answers.length]
+  const question = reverseWords[answers.length]
   const back = new URLSearchParams({ book: target.bookId, chapter: target.chapterId, part: String(target.partNumber) })
   useEffect(() => { document.title = 'Экзамен (обратный) — Фантомас' }, [])
   return <main className="catalog">
@@ -65,16 +67,16 @@ function ReverseExam({ target }: { target: Part }) {
     <p>Глава {target.chapterNumber} · Часть {target.partNumber}</p>
     {question ? <form onSubmit={(event) => {
       event.preventDefault()
-      const next = [...answers, { prompt: question.translation, expected: question.original, input: input.trim(), points: gradeAnswer(input, question.original, target) }]
+      const next = [...answers, { prompt: question.translation, expected: question.original, input: input.trim(), points: gradeAnswer(input, question.original) }]
       setAnswers(next)
       setInput('')
-      if (next.length === target.words.length) {
+      if (next.length === reverseWords.length) {
         const updated = [{ date: new Date().toISOString(), answers: next }, ...history]
         setHistory(updated)
         try { localStorage.setItem(key, JSON.stringify(updated)); setSaveFailed(false) } catch { setSaveFailed(true) }
       }
     }}>
-      <p>Вопрос {answers.length + 1} из {target.words.length}. Введите французское слово или выражение в форме из текста.</p>
+      <p>Вопрос {answers.length + 1} из {reverseWords.length}. Введите одно французское слово в форме из текста, без артикля.</p>
       <label htmlFor="reverse-answer">{question.translation}</label>{' '}
       <input id="reverse-answer" lang="fr" value={input} onChange={(event) => setInput(event.target.value)} spellCheck={false} autoComplete="off" />{' '}
       <button className="nav-btn" type="submit">{input.trim() ? 'Ответить' : 'Пропустить'}</button>
