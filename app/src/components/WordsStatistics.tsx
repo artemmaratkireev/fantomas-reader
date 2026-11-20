@@ -87,7 +87,7 @@ function ReverseExam({ target }: { target: Part }) {
       <p>Вопрос {answers.length + 1} из {reverseWords.length}. Введите одно французское слово в форме из текста, без артикля.</p>
       <div style={{ display: 'grid', gap: '12px', fontSize: '16pt', minWidth: 0 }}>
         <label htmlFor="reverse-answer">{question.translation}</label>
-        <input id="reverse-answer" lang="fr" value={input} onChange={(event) => setInput(event.target.value)} spellCheck={false} autoComplete="off" style={{ font: 'inherit', width: '100%', minWidth: 0, padding: '8px 10px' }} />
+        <input id="reverse-answer" lang="fr" value={input} onChange={(event) => setInput(event.target.value)} spellCheck={false} autoComplete="off" style={{ font: 'inherit', fontSize: 'calc(1em + 8pt)', width: '100%', minWidth: 0, padding: '8px 10px' }} />
       </div>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '12px' }}>
         <button className="nav-btn" type="button" onClick={() => submitAnswer('')}>Пропустить</button>
