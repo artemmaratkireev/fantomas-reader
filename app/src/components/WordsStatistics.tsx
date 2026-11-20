@@ -42,9 +42,12 @@ type ReverseAttempt = { date: string; answers: ReverseAnswer[] }
 const totalPoints = (answers: ReverseAnswer[]) => answers.reduce((sum, answer) => sum + answer.points, 0)
 
 function ReverseReview({ answers }: { answers: ReverseAnswer[] }) {
-  return <ol>{answers.map((answer) => <li key={answer.expected}>
-    {answer.prompt} — ваш ответ: <span lang="fr">{answer.input || '—'}</span>. {answer.points === 1 ? 'Верно.' : answer.points === 0.5 ? 'Пол-ошибки.' : 'Ошибка.'} Эталон: <span lang="fr">{answer.expected}</span>. Баллы: {answer.points}.
-  </li>)}</ol>
+  return <ol>{answers.map((answer) => {
+    const color = answer.points === 1 ? undefined : answer.points === 0.5 ? '#fde047' : '#fca5a5'
+    return <li key={answer.expected} data-reverse-points={answer.points}>
+      <span lang="ru" style={{ color }}>{answer.prompt}</span> — ваш ответ: <span lang="fr" data-review-role="input" style={{ color }}>{answer.input || '—'}</span>. {answer.points === 1 ? 'Верно.' : answer.points === 0.5 ? 'Пол-ошибки.' : 'Ошибка.'} Эталон: <span lang="fr" data-review-role="expected" style={{ color: '#a8e8ba' }}>{answer.expected}</span>. Баллы: {answer.points}.
+    </li>
+  })}</ol>
 }
 
 function ReverseExam({ target }: { target: Part }) {
@@ -62,33 +65,42 @@ function ReverseExam({ target }: { target: Part }) {
   const question = reverseWords[answers.length]
   const back = new URLSearchParams({ book: target.bookId, chapter: target.chapterId, part: String(target.partNumber) })
   useEffect(() => { document.title = 'Экзамен (обратный) — Фантомас' }, [])
+  function submitAnswer(value: string) {
+    if (!question) return
+    const next = [...answers, { prompt: question.translation, expected: question.original, input: value.trim(), points: gradeAnswer(value, question.original, reverseWords) }]
+    setAnswers(next)
+    setInput('')
+    if (next.length === reverseWords.length) {
+      const updated = [{ date: new Date().toISOString(), answers: next }, ...history]
+      setHistory(updated)
+      try { localStorage.setItem(key, JSON.stringify(updated)); setSaveFailed(false) } catch { setSaveFailed(true) }
+    }
+  }
   return <main className="catalog">
     <a className="back" href={`#words?${back}`}>К словам этой части</a>
     <h1>Экзамен (обратный)</h1>
     <p>Глава {target.chapterNumber} · Часть {target.partNumber}</p>
     {question ? <form onSubmit={(event) => {
       event.preventDefault()
-      const next = [...answers, { prompt: question.translation, expected: question.original, input: input.trim(), points: gradeAnswer(input, question.original, reverseWords) }]
-      setAnswers(next)
-      setInput('')
-      if (next.length === reverseWords.length) {
-        const updated = [{ date: new Date().toISOString(), answers: next }, ...history]
-        setHistory(updated)
-        try { localStorage.setItem(key, JSON.stringify(updated)); setSaveFailed(false) } catch { setSaveFailed(true) }
-      }
+      if (input.trim()) submitAnswer(input)
     }}>
       <p>Вопрос {answers.length + 1} из {reverseWords.length}. Введите одно французское слово в форме из текста, без артикля.</p>
-      <label htmlFor="reverse-answer">{question.translation}</label>{' '}
-      <input id="reverse-answer" lang="fr" value={input} onChange={(event) => setInput(event.target.value)} spellCheck={false} autoComplete="off" />{' '}
-      <button className="nav-btn" type="submit">{input.trim() ? 'Ответить' : 'Пропустить'}</button>
+      <div style={{ display: 'grid', gap: '12px', fontSize: '16pt', minWidth: 0 }}>
+        <label htmlFor="reverse-answer">{question.translation}</label>
+        <input id="reverse-answer" lang="fr" value={input} onChange={(event) => setInput(event.target.value)} spellCheck={false} autoComplete="off" style={{ font: 'inherit', width: '100%', minWidth: 0, padding: '8px 10px' }} />
+      </div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '12px' }}>
+        <button className="nav-btn" type="button" onClick={() => submitAnswer('')}>Пропустить</button>
+        <button className="nav-btn" type="submit" disabled={!input.trim()}>Ответить</button>
+      </div>
     </form> : <>
       <p>Оценка: {totalPoints(answers)}/10.</p>
       {saveFailed && <p role="alert">Не удалось сохранить попытку в этом браузере.</p>}
-      <h2>Разбор ответов</h2>
+      <button type="button" className="nav-btn" onClick={() => { setAnswers([]); setInput('') }}>Пройти ещё раз</button>
+      <h2 style={{ marginTop: '32px' }}>Разбор ответов</h2>
       <ReverseReview answers={answers} />
-      <button type="button" className="nav-btn" onClick={() => setAnswers([])}>Пройти ещё раз</button>
     </>}
-    <h2>Предыдущие результаты</h2>
+    <h2 style={{ marginTop: '32px' }}>Предыдущие результаты</h2>
     {history.length === 0 ? <p>Пока нет завершённых попыток.</p> : <ol>{history.map((attempt) => <li key={attempt.date}><details>
       <summary>{new Date(attempt.date).toLocaleString('ru-RU')} — {totalPoints(attempt.answers)}/10. Посмотреть ответы</summary>
       <ReverseReview answers={attempt.answers} />
