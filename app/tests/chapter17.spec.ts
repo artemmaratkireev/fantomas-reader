@@ -17,11 +17,25 @@ const vocabulary = [
   ['maîtresse', 'любовница'],
 ] as const
 
-test('Chapter 17 publishes three parts and preserves Part 1 reading layers', async ({ page }) => {
+type Release = { chapters: { bookId: string; chapterId: string; partCount: number }[] }
+let partCount: number
+
+test.beforeEach(async ({ request }) => {
+  const response = await request.get('/content-release.json')
+  expect(response.ok()).toBe(true)
+  const release = await response.json() as Release
+  const metadata = release.chapters.find((entry) => entry.bookId === book && entry.chapterId === chapter)
+  expect(metadata).toBeDefined()
+  partCount = metadata!.partCount
+  expect(Number.isInteger(partCount)).toBe(true)
+  expect(partCount).toBeGreaterThanOrEqual(3)
+})
+
+test('Chapter 17 exposes its released parts and preserves Part 1 reading layers', async ({ page }) => {
   await page.goto(`/#books/${book}`)
   await page.getByRole('link', { name: /^17 – UN NÈGRE/ }).click()
-  await expect(page.getByRole('heading', { name: 'Часть 1 из 3' })).toBeVisible()
-  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(3)
+  await expect(page.getByRole('heading', { name: `Часть 1 из ${partCount}`, exact: true })).toBeVisible()
+  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(partCount)
   await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
   await page.locator('#pause').click()
   await page.locator('.word').filter({ hasText: /^bénéfices$/ }).click()
@@ -32,13 +46,31 @@ test('Chapter 17 publishes three parts and preserves Part 1 reading layers', asy
   await page.locator('#next').click()
   await expect(page.locator('#text')).toContainText('вы в прибыли')
   await expect(page.locator('#note')).toContainText('предположение')
-  await page.goto(`/#books/${book}/chapters/${chapter}/parts/4`)
+  await page.goto(`/#books/${book}/chapters/${chapter}/parts/${partCount + 1}`)
   await expect(page.getByRole('heading', { name: 'Часть не найдена' })).toBeVisible()
+})
+
+test('Every released Chapter 17 part opens and respects navigation boundaries', async ({ page }) => {
+  for (let number = 1; number <= partCount; number++) {
+    await page.goto(`/#books/${book}/chapters/${chapter}/parts/${number}`)
+    await expect(page.getByRole('heading', { name: `Часть ${number} из ${partCount}`, exact: true })).toBeVisible()
+    await expect(page.getByLabel('Выбор части')).toHaveValue(String(number))
+    await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(partCount)
+    await page.getByRole('button', { name: 'Пауза', exact: true }).click()
+    await expect(page.locator('#count')).toContainText('Фрагмент 1 из 22')
+    await expect(page.locator('#text .word').first()).toBeVisible()
+    const previous = page.getByRole('button', { name: 'Предыдущая часть' })
+    const next = page.getByRole('button', { name: 'Следующая часть' })
+    if (number === 1) await expect(previous).toBeDisabled()
+    else await expect(previous).toBeEnabled()
+    if (number === partCount) await expect(next).toBeDisabled()
+    else await expect(next).toBeEnabled()
+  }
 })
 
 test('Part 2 opens with reading layers and a clickable hint', async ({ page }) => {
   await page.goto(part2)
-  await expect(page.getByRole('heading', { name: 'Часть 2 из 3' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: `Часть 2 из ${partCount}`, exact: true })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
   await page.locator('#pause').click()
   await expect(page.locator('#text')).toContainText('qui vous a dit')
@@ -56,9 +88,10 @@ test('Part 3 is reachable from Part 2 and has reading layers and a contextual hi
   await page.goto(part2)
   await page.getByRole('button', { name: 'Следующая часть' }).click()
   await expect(page).toHaveURL(new RegExp(`/parts/3$`))
-  await expect(page.getByRole('heading', { name: 'Часть 3 из 3' })).toBeVisible()
-  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(3)
-  await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeDisabled()
+  await expect(page.getByRole('heading', { name: `Часть 3 из ${partCount}`, exact: true })).toBeVisible()
+  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(partCount)
+  if (partCount === 3) await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeDisabled()
+  else await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
   await page.locator('#pause').click()
   await expect(page.locator('#text')).toContainText('De ce pauvre Garrick')
   await page.locator('.word').filter({ hasText: /^vient$/ }).click()
