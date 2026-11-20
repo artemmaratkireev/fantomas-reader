@@ -3,6 +3,7 @@ import { defineConfig, type Plugin } from 'vite'
 import { readFileSync, realpathSync } from 'node:fs'
 import { dirname, isAbsolute, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { contentRelease } from './scripts/content-release-plugin.ts'
 
 type Manifest = {
   id: string; title: string; authors: string[]; originalLanguage: string
@@ -72,4 +73,4 @@ function tableOfContents(): Plugin {
     },
   }
 }
-export default defineConfig({ plugins: [react(), tableOfContents()] })
+export default defineConfig({ plugins: [react(), contentRelease(resolve(root, '..')), tableOfContents()] })
