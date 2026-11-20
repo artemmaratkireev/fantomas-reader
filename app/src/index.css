@@ -118,7 +118,8 @@ nav[aria-label="Разделы статистики"] > ul > li + li {
 }
 .nav-text-fr { color: #ffffff; }
 .nav-text-pron { color: #8bd5ff; }
-.nav-text-ru { color: #a8e8ba; }
+.nav-text-ru,
+#words-heading ~ section li > div[lang="ru"]:last-child { color: #a8e8ba; }
 
 .word {
   background: none;
