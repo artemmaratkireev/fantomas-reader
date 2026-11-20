@@ -1,1 +1,9 @@
-{"schemaVersion":1,"packages":[]}
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-03.json",
+      "sha256": "6b17b0a783f0643abb4bb38144f5e2d27fbb2782035f5ca997b1d4b495b47b23"
+    }
+  ]
+}
