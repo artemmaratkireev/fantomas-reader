@@ -1,0 +1,61 @@
+name: Sync chapter 17 library
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'content/books/le-pendu-de-londres/navigator/ch017/**'
+      - '.github/workflows/sync-chapter17-library.yml'
+permissions:
+  contents: read
+concurrency:
+  group: chapter17-library-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  sync:
+    if: github.event.pull_request.number == 3 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'feature/chapter-17-parts-3-4'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source, rebuild database, and test library
+        run: |
+          python3 tools/validate_library.py
+          python3 tools/build_library_sqlite.py
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Commit rebuilt database to the continuation branch only
+        run: |
+          if ! git diff --quiet -- app/public/library.sqlite; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- app/public/library.sqlite
+            git commit -m 'Rebuild library database for chapter 17 parts 3 and 4'
+            git push origin HEAD:refs/heads/feature/chapter-17-parts-3-4
+          fi
+      - name: Dispatch full verification on the updated branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          url = 'https://api.github.com/repos/artemmaratkireev/fantomas-reader/actions/workflows/verify.yml/dispatches'
+          payload = json.dumps({'ref': 'feature/chapter-17-parts-3-4'}).encode()
+          request = urllib.request.Request(url, data=payload, method='POST', headers={
+              'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+              'Accept': 'application/vnd.github+json',
+              'Content-Type': 'application/json',
+              'User-Agent': 'fantomas-reader-ci',
+          })
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print('Verification dispatch HTTP status:', response.status)
+          PY
