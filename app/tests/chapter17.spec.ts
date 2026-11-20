@@ -17,11 +17,11 @@ const vocabulary = [
   ['maîtresse', 'любовница'],
 ] as const
 
-test('Chapter 17 publishes two parts and preserves Part 1 reading layers', async ({ page }) => {
+test('Chapter 17 publishes four parts and preserves Part 1 reading layers', async ({ page }) => {
   await page.goto(`/#books/${book}`)
   await page.getByRole('link', { name: /^17 – UN NÈGRE/ }).click()
-  await expect(page.getByRole('heading', { name: 'Часть 1 из 2' })).toBeVisible()
-  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(2)
+  await expect(page.getByRole('heading', { name: 'Часть 1 из 4' })).toBeVisible()
+  await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(4)
   await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
   await page.locator('#pause').click()
   await page.locator('.word').filter({ hasText: /^bénéfices$/ }).click()
@@ -32,14 +32,14 @@ test('Chapter 17 publishes two parts and preserves Part 1 reading layers', async
   await page.locator('#next').click()
   await expect(page.locator('#text')).toContainText('вы в прибыли')
   await expect(page.locator('#note')).toContainText('предположение')
-  await page.goto(`/#books/${book}/chapters/${chapter}/parts/3`)
+  await page.goto(`/#books/${book}/chapters/${chapter}/parts/5`)
   await expect(page.getByRole('heading', { name: 'Часть не найдена' })).toBeVisible()
 })
 
 test('Part 2 opens with reading layers and a clickable hint', async ({ page }) => {
   await page.goto(part2)
-  await expect(page.getByRole('heading', { name: 'Часть 2 из 2' })).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeDisabled()
+  await expect(page.getByRole('heading', { name: 'Часть 2 из 4' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
   await page.locator('#pause').click()
   await expect(page.locator('#text')).toContainText('qui vous a dit')
   await page.locator('.word').filter({ hasText: /^police$/ }).click()
