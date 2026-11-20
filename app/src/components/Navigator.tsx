@@ -260,7 +260,7 @@ export default function Navigator({
   const handleWordClick = useCallback(
     async (word: string) => {
       try {
-        const entry = await lookupGlossaryToken(chapterId, word)
+        const entry = await lookupGlossaryToken(chapterId, word, partNumber)
         setHint({
           word,
           pronunciation: entry?.pronunciation ?? '—',
@@ -274,7 +274,7 @@ export default function Navigator({
         })
       }
     },
-    [chapterId],
+    [chapterId, partNumber],
   )
 
   const renderedFrench = useMemo(() => {
