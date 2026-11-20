@@ -49,9 +49,13 @@ function attemptsTransaction<T>(mode: IDBTransactionMode, run: (store: IDBObject
   })
 }
 function AnswerReview({ answers }: { answers: Answer[] }) {
-  return <ol>{answers.map(({ word, choice, correctTranslation }) => <li key={word}>
-    <span lang="fr">{word}</span> — ваш ответ: {choice}. {choice === correctTranslation ? 'Верно.' : `Неверно. Правильный ответ: ${correctTranslation}.`}
-  </li>)}</ol>
+  return <ol>{answers.map(({ word, choice, correctTranslation }) => {
+    const correct = choice === correctTranslation
+    const color = correct ? undefined : '#fca5a5'
+    return <li key={word} data-answer-correct={String(correct)}>
+      <span lang="fr" style={{ color }}>{word}</span> — ваш ответ: <span lang="ru" style={{ color }}>{choice}</span>. {correct ? 'Верно.' : <>Неверно. Правильный ответ: <span lang="ru" style={{ color: '#a8e8ba' }}>{correctTranslation}</span>.</>}
+    </li>
+  })}</ol>
 }
 export default function VocabularyExam({ target }: { target: Part | undefined }) {
   const query = new URLSearchParams(window.location.hash.split('?')[1] ?? '')
@@ -110,7 +114,7 @@ export default function VocabularyExam({ target }: { target: Part | undefined })
       <p role="status">{status === 'saved' ? 'Попытка сохранена в этом браузере.' : status === 'saving' ? 'Сохраняем попытку…' : 'Не удалось сохранить попытку.'}</p>
       {status === 'failed' && <button type="button" className="nav-btn" onClick={() => void persist(result)}>Повторить сохранение</button>}
       <button type="button" className="nav-btn" disabled={status === 'saving'} onClick={() => { answers.current = []; setQuestions(buildQuestions()); setIndex(0); setResult(null) }}>Пройти ещё раз</button>
-      <h2>Разбор ответов</h2>
+      <h2 style={{ marginTop: '32px' }}>Разбор ответов</h2>
       {result.answers && <AnswerReview answers={result.answers} />}
     </> : question ? <>
       <h2 lang="fr">{question.word}</h2>
