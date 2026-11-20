@@ -12,20 +12,28 @@ import build_library_sqlite as builder
 
 
 class Chapter17Tests(unittest.TestCase):
-    def test_two_published_parts_with_complete_hints(self):
+    def test_four_published_parts_with_complete_hints(self):
         data = builder.validate_and_load_chapter(ROOT, 17)
-        self.assertEqual(data["meta"]["partCount"], 2)
+        self.assertEqual(data["meta"]["partCount"], 4)
         self.assertTrue(data["meta"]["inProgress"])
-        self.assertEqual([p["partNumber"] for p in data["parts"]], [1, 2])
-        first, second = data["parts"]
+        self.assertEqual([p["partNumber"] for p in data["parts"]], [1, 2, 3, 4])
+        first, second, third, fourth = data["parts"]
         self.assertEqual(first["fragments"][-1]["original"],
                          "et il me semble que j’adorerais être détective…")
         self.assertEqual(second["fragments"][0]["original"],
                          "— Monsieur Sigissimons, qui vous a dit que j’étais de la police ?")
         self.assertEqual(second["fragments"][-1]["original"],
                          "la maîtresse de ce pauvre Garrick.")
+        self.assertEqual(third["fragments"][0]["original"],
+                         "— …De ce pauvre Garrick que la Cour d’Assises vient de condamner à être pendu ?…")
+        self.assertEqual(third["fragments"][-1]["original"],
+                         "Veux-tu que je lui dise de monter devant grosse machine qui imite les fiacres ?…")
+        self.assertEqual(fourth["fragments"][0]["original"],
+                         "M. Sigissimons, tout en considérant Mme Davis,")
+        self.assertEqual(fourth["fragments"][-1]["original"],
+                         "et vous voyez toujours des faits mystérieux là où il n’y a rien…")
         fragments = [f for part in data["parts"] for f in part["fragments"]]
-        self.assertEqual(len(fragments), 44)
+        self.assertEqual(len(fragments), 88)
         for part in data["parts"]:
             self.assertEqual(len(part["fragments"]), 22)
             self.assertEqual([f["index"] for f in part["fragments"]], list(range(1, 23)))
@@ -58,7 +66,7 @@ class Chapter17Tests(unittest.TestCase):
                 builder.validate_and_load_chapter(root, 17)
             meta["inProgress"] = True
             meta_path.write_text(json.dumps(meta), encoding="utf-8")
-            for number in (1, 2):
+            for number in (1, 2, 3, 4):
                 part_path = root / nav / "parts" / f"part-{number:02d}.json"
                 original = part_path.read_text(encoding="utf-8")
                 part = json.loads(original)
