@@ -3,7 +3,7 @@ import { partVocabulary } from '../lib/partVocabulary'
 import VocabularyExam from './VocabularyExam'
 
 type Part = (typeof partVocabulary)[number]
-const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && [1, 2].includes(part.partNumber)
+const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && [1, 2, 3, 4].includes(part.partNumber)
 const reverseWordsPart1 = [
   { original: 'bénéfices', translation: 'прибыль' },
   { original: 'lucrative', translation: 'доходная, прибыльная' },

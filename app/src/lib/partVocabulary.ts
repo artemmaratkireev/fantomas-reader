@@ -1,4 +1,5 @@
 import { chapter16Words } from './chapter16Vocabulary'
+import { chapter17ContinuationVocabulary } from './chapter17ContinuationVocabulary'
 
 export interface VocabularyWord {
   original: string
@@ -153,4 +154,5 @@ export const partVocabulary: readonly PartVocabulary[] = [
       { original: 'maîtresse', pronunciation: 'мэтрэ́с', translation: 'любовница' },
     ],
   },
+  ...chapter17ContinuationVocabulary,
 ]
