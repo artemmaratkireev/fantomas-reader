@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import books from 'virtual:library-toc'
+import { publishedChapterIds } from './lib/releasedContent'
 import Navigator from './components/Navigator'
-
-const PUBLISHED_CHAPTER_IDS = new Set(['le-pendu-de-londres-ch015', 'le-pendu-de-londres-ch016', 'le-pendu-de-londres-ch017'])
 
 type Route =
   | { kind: 'welcome' }
@@ -137,7 +136,7 @@ export default function App() {
           <ol className="book-list" aria-label="Главы" style={{ listStyle: 'none', paddingLeft: 0 }}>
             {book.chapters.map((chapter) => (
               <li key={chapter.id} style={{ overflowWrap: 'anywhere' }}>
-                {PUBLISHED_CHAPTER_IDS.has(chapter.id) ? (
+                {publishedChapterIds.has(chapter.id) ? (
                   <a
                     href={`#books/${encodeURIComponent(book.id)}/chapters/${encodeURIComponent(chapter.id)}/parts/1`}
                   >
