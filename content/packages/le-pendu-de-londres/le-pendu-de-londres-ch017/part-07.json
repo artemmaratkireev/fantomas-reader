@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 8113,
+    "end": 9463
+  },
+  "connectionNotes": [
+    "— Je vous en prie, dit-elle, lisez-moi ce qu’il y a d’écrit là ?",
+    "Le photographe obéit : Après un attentif examen, il épela les initiales :",
+    "— La pièce en question sera dans quelques secondes à votre disposition, madame…",
+    "Mme Davis, comme la généralité des détectives, avait été initiée,",
+    "В конце части 6 Дэвис просила прочесть гравировку на найденном аппарате. Теперь Сигиссимонс разбирает буквы и цифру; Дэвис просит дать ей аппарат и предоставить фотолабораторию, чтобы проявить плёнку. Часть заканчивается обещанием подготовить комнату. Далее повествователь объясняет фотографическую подготовку Дэвис и причину её волнения."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le photographe obéit : Après un attentif examen, il épela les initiales :",
+      "pronunciation": "лё фотограф обэи́: апрэ зэ̃ ната̃тиф эгзамэ̃, иль эпёля лез инисья́ль:",
+      "translation": "Фотограф повиновался: после внимательного осмотра он прочёл инициалы по буквам:",
+      "explanation": "Obéit — здесь passé simple от obéir, «повиновался», по форме совпадающее с présent. Examen здесь — осмотр, а не учебный экзамен. Épela — passé simple от épeler: прочёл, называя буквы по одной. Initiales — начальные буквы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— S… Y… puis… attendez… madame Davis, je vois encore une lettre…",
+      "pronunciation": "эс… игрэк… пюи… ата̃дэ… мадам дэ́вис, жё вуа за̃кор юн лэ́тр…",
+      "translation": "— С… Игрек… затем… подождите… миссис Дэвис, я вижу ещё одну букву…",
+      "explanation": "Названия французских букв: S — «эс», Y — «игрек». Attendez — вежливое повелительное наклонение attendre, «подождите». Lettre здесь — буква, не письмо. Смысл буквенной маркировки в этом отрывке ещё не объясняется.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ou du moins, un chiffre, le chiffre 4… oui, c’est bien cela…",
+      "pronunciation": "у дю муэ̃, э̃ шифр, лё шифр катр… уи, сэ бье̃ сёля́…",
+      "translation": "или, вернее, цифру, цифру 4… да, именно так…",
+      "explanation": "Ou du moins — «или, по крайней мере», здесь поправка «или, вернее». Chiffre — цифра, в отличие от lettre. 4 читается quatre. C’est bien cela — подтверждение: «именно так».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Mme Davis semblait au comble de l’émotion.",
+      "pronunciation": "мадам дэ́вис са̃блэ о ко̃бль дё лэмосьо́̃.",
+      "translation": "Миссис Дэвис, казалось, была охвачена сильнейшим волнением.",
+      "explanation": "Semblait — imparfait от sembler, описание состояния. Être au comble de l’émotion — быть на вершине волнения, испытывать сильнейшее волнение; это не буквальная «верхушка эмоции».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— C’est bien cela… vous avez dit : S… Y… 4… ?",
+      "pronunciation": "сэ бье̃ сёля́… ву завэ ди́: эс… игрэк… катр…?",
+      "translation": "— Именно так… вы сказали: С… Игрек… 4…?",
+      "explanation": "Vous avez dit — passé composé от dire, «вы сказали». Дэвис повторяет услышанные буквы и цифру, уточняя маркировку. Французское Y называется «игрек».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Oui, madame Davis ? — Monsieur Sigissimons, combien me vendez-vous cet appareil ?",
+      "pronunciation": "уи, мадам дэ́вис? мёсьё сигисимо̃́, ко̃бье̃ мё ва̃дэ ву сэт апарэ́й?",
+      "translation": "— Да, миссис Дэвис? — Месье Сигиссимонс, за сколько вы продадите мне этот аппарат?",
+      "explanation": "Две короткие реплики разных собеседников сохранены с обоими тире. Combien me vendez-vous cet appareil ? — вопрос о цене; буквально «за сколько вы продаёте мне этот аппарат?». Vendez-vous — инверсия от vendre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Je ne vous le vends pas, madame,",
+      "pronunciation": "жё нё ву лё ва̃ па́, мада́м,",
+      "translation": "— Я не продаю его вам, мадам,",
+      "explanation": "Ne… pas — отрицание. Vous — «вам», le — «его», то есть аппарат; оба местоимения стоят перед глаголом. Vends — présent от vendre. Противопоставление завершается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "mais je vous le prête, tant qu’il vous plaira.",
+      "pronunciation": "мэ жё ву лё прэт, та̃ киль ву плэра́.",
+      "translation": "а одалживаю на столько времени, на сколько пожелаете.",
+      "explanation": "Mais противопоставляет одалживание продаже: prêter — дать попользоваться с возвратом. Tant qu’il vous plaira — «столько времени, сколько пожелаете»; plaira — futur simple от plaire. Это не обещание подарить аппарат.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Merci, monsieur… Mme Davis se précipita sur le kodak,",
+      "pronunciation": "мэрси́, мёсьё́… мадам дэ́вис сё прэсипита сюр лё кода́к,",
+      "translation": "— Спасибо, месье… Миссис Дэвис бросилась к «Кодаку»,",
+      "explanation": "Короткая благодарность и следующее авторское предложение объединены в непрерывный отрывок. Se précipiter sur — броситься к чему-либо; здесь Дэвис поспешно тянется к аппарату. Précipita — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "elle allait l’ouvrir… soudain, elle se ravisa…",
+      "pronunciation": "эль алэ луври́р… судэ̃, эль сё равиза́…",
+      "translation": "она уже собиралась открыть его… вдруг она передумала…",
+      "explanation": "Allait l’ouvrir — «собиралась его открыть»: aller в imparfait + инфинитив. L’ заменяет аппарат. Se raviser — передумать, изменить первоначальное решение; ravisa — passé simple. Она пока не открыла аппарат.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Monsieur Sigissimons ? — Madame Davis… — Monsieur Sigissimons, pouvez-vous me dire",
+      "pronunciation": "мёсьё сигисимо̃́? мадам дэ́вис… мёсьё сигисимо̃́, пувэ ву мё ди́р",
+      "translation": "— Месье Сигиссимонс? — Миссис Дэвис… — Месье Сигиссимонс, можете ли вы сказать мне,",
+      "explanation": "Вежливый обмен обращениями: она зовёт фотографа, он откликается. Pouvez-vous me dire — «можете ли вы сказать мне», инверсия pouvoir; продолжение вопроса — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "si cet appareil contient des pellicules, si on a pris des photos ?",
+      "pronunciation": "си сэт апарэй ко̃тье̃ дэ пэликюль, си о̃н а при дэ фото́?",
+      "translation": "есть ли в этом аппарате плёнка, делали ли им снимки?",
+      "explanation": "Si вводит два косвенных вопроса: «есть ли…», «делали ли…». Contient — présent от contenir. Pellicules — фотоплёнки; в русском контекстно естественно собирательное «плёнка». On a pris des photos — «были сделаны снимки»: prendre une photo, а не буквальное «взять фотографию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Un rapide coup d’œil suffit à l’homme de l’art :",
+      "pronunciation": "э̃ рапид ку дёй сюфи а лом дё ла́р:",
+      "translation": "Специалисту хватило одного быстрого взгляда:",
+      "explanation": "Un coup d’œil — беглый взгляд. Suffit — здесь passé simple от suffire, «хватило», по форме совпадает с présent. L’homme de l’art — специалист, мастер своего дела; речь о профессиональном фотографе, а не о художнике в узком смысле.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Oui, madame, fit Sigissimons…",
+      "pronunciation": "уи́, мада́м, фи сигисимо̃́…",
+      "translation": "— Да, мадам, — ответил Сигиссимонс…",
+      "explanation": "Fit — passé simple от faire; в авторской ремарке при прямой речи означает «сказал», «ответил». Короткий утвердительный ответ сохранён отдельно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "La femme détective dès lors, toute tremblante, sollicita encore du photographe :",
+      "pronunciation": "ля фам дэтэктив дэ лор, тут тра̃бла̃т, солисита а̃кор дю фотогра́ф:",
+      "translation": "Тогда женщина-детектив, вся дрожа, обратилась к фотографу с новой просьбой:",
+      "explanation": "Dès lors — «с этого момента», здесь «тогда». Toute tremblante — «вся дрожа»: toute согласовано с женским родом перед прилагательным с согласного. Sollicita encore du photographe вводит ещё одну просьбу к фотографу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Je vous en prie, mettez immédiatement votre cabinet noir à ma disposition,",
+      "pronunciation": "жё ву за̃ при́, мэтэ имэдьятма̃ вотр кабинэ нуар а ма диспозисьо́̃,",
+      "translation": "— Прошу вас, немедленно предоставьте мне вашу фотолабораторию,",
+      "explanation": "Je vous en prie — «прошу вас». Mettre à la disposition de quelqu’un — предоставить в чьё-либо распоряжение. Cabinet noir — тёмная комната для фотографических работ, фотолаборатория, не просто кабинет чёрного цвета. Mettez — impératif от mettre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il faut que je développe ces pellicules,",
+      "pronunciation": "иль фо кё жё дэвёлоп сэ пэликю́ль,",
+      "translation": "мне нужно проявить эту плёнку,",
+      "explanation": "Il faut que требует subjonctif: développe — présent du subjonctif от développer. Développer des pellicules — проявлять фотоплёнку, не «развивать плёнки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "ne vous occupez de rien, je sais comment on fait…",
+      "pronunciation": "нё ву зокюпэ дё рье̃, жё сэ кома̃ о̃ фэ́…",
+      "translation": "ни о чём не беспокойтесь, я знаю, как это делается…",
+      "explanation": "Ne vous occupez de rien — отрицательное повелительное наклонение: «ни о чём не заботьтесь». Je sais comment on fait — «я знаю, как это делается»; on обозначает неопределённого исполнителя, а не отдельного персонажа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Sigissimons, sans chercher à comprendre, s’inclina. Il appuya sur un timbre. Charley apparut.",
+      "pronunciation": "сигисимо̃́, са̃ шэршэ а ко̃пра̃др, сэ̃клина́. иль апюиа сюр э̃ тэ̃бр. ча́рли апарю́.",
+      "translation": "Сигиссимонс, не пытаясь понять причину, поклонился. Он нажал на звонок. Появился Чарли.",
+      "explanation": "Sans chercher à comprendre — «не пытаясь понять». S’inclina, appuya, apparut — passé simple: поклонился, нажал, появился. Timbre здесь — звонок, не почтовая марка и не тембр голоса. Три коротких последовательных действия сохранены вместе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Voulez-vous préparer la lanterne rouge dans le cabinet noir…",
+      "pronunciation": "вулэ ву прэпарэ ля ла̃тэрн руж да̃ лё кабинэ нуа́р…",
+      "translation": "— Подготовьте, пожалуйста, красный фонарь в фотолаборатории…",
+      "explanation": "Voulez-vous + infinitif — вежливая просьба или распоряжение. Lanterne rouge — красный фонарь для работы в тёмной фотокомнате. Cabinet noir снова обозначает фотолабораторию. Слово «пожалуйста» передаёт вежливую форму просьбы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Charley s’inclina, puis disparut. Sigissimons se retourna vers MM Davis :",
+      "pronunciation": "ча́рли сэ̃клина́, пюи диспарю́. сигисимо̃ сё рётурна вэр мадам дэ́вис:",
+      "translation": "Чарли поклонился и исчез. Сигиссимонс повернулся к миссис Дэвис:",
+      "explanation": "S’inclina и disparut — passé simple от s’incliner и disparaître. Se retourna vers — повернулся к. В исходнике стоит «MM Davis»; это написание сохранено, но по контексту обращение относится к Mme Davis. Приблизительное чтение и перевод следуют этому контексту; особенность отмечена в исключениях.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— La pièce en question sera dans quelques secondes à votre disposition, madame…",
+      "pronunciation": "ля пьес а̃ кэстьо̃ сёра да̃ кэлькё сёго̃д а вотр диспозисьо̃, мада́м…",
+      "translation": "— Эта комната через несколько секунд будет в вашем распоряжении, мадам…",
+      "explanation": "La pièce en question — «упомянутая комната», то есть фотолаборатория. Sera — futur simple от être. Dans quelques secondes — «через несколько секунд», не «в течение». À votre disposition — «в вашем распоряжении».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "4": [
+      "ка́тр",
+      "цифра четыре"
+    ],
+    "a": [
+      "а́",
+      "вспомогательный глагол в on a pris — сделали"
+    ],
+    "allait": [
+      "алэ́",
+      "собиралась; aller в imparfait перед инфинитивом"
+    ],
+    "appareil": [
+      "апарэ́й",
+      "фотоаппарат"
+    ],
+    "apparut": [
+      "апарю́",
+      "появился; passé simple от apparaître"
+    ],
+    "appuya": [
+      "апюиа́",
+      "нажал; appuyer sur — нажать на"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "attendez": [
+      "ата̃дэ́",
+      "подождите"
+    ],
+    "attentif": [
+      "ата̃ти́ф",
+      "внимательный"
+    ],
+    "au": [
+      "о́",
+      "à + le; au comble de — на вершине, в высшей степени"
+    ],
+    "avez": [
+      "авэ́",
+      "вспомогательный глагол в vous avez dit — вы сказали"
+    ],
+    "bien": [
+      "бье́̃",
+      "в c’est bien cela — именно так"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est bien cela — именно так"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "в cabinet noir — фотолаборатория, тёмная фотокомната"
+    ],
+    "cela": [
+      "сёля́",
+      "это; c’est bien cela — именно так"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот; перед существительным мужского рода с гласного"
+    ],
+    "charley": [
+      "ча́рли",
+      "Чарли"
+    ],
+    "chercher": [
+      "шэршэ́",
+      "пытаться; chercher à comprendre — пытаться понять"
+    ],
+    "chiffre": [
+      "ши́фр",
+      "цифра"
+    ],
+    "combien": [
+      "ко̃бье́̃",
+      "сколько; здесь за сколько"
+    ],
+    "comble": [
+      "ко́̃бль",
+      "вершина, высшая степень; au comble de l’émotion — в сильнейшем волнении"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "contient": [
+      "ко̃тье́̃",
+      "содержит; о наличии плёнки в аппарате"
+    ],
+    "coup": [
+      "ку́",
+      "в coup d’œil — взгляд"
+    ],
+    "d'œil": [
+      "дё́й",
+      "в coup d’œil — взгляд"
+    ],
+    "dans": [
+      "да́̃",
+      "в; перед сроком — через"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от; связывает слова и вводит дополнения"
+    ],
+    "des": [
+      "дэ́",
+      "неопределённый артикль множественного числа"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disparut": [
+      "диспарю́",
+      "исчез; passé simple от disparaître"
+    ],
+    "disposition": [
+      "диспозисьо́̃",
+      "распоряжение; à votre disposition — в вашем распоряжении"
+    ],
+    "dit": [
+      "ди́",
+      "сказали; причастие dire в vous avez dit"
+    ],
+    "du": [
+      "дю́",
+      "de + le; здесь у фотографа, к фотографу"
+    ],
+    "dès": [
+      "дэ́",
+      "с; dès lors — с этого момента, тогда"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "développe": [
+      "дэвёло́п",
+      "проявила; здесь после il faut que — мне нужно проявить"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "часть вежливой формулы je vous en prie — прошу вас"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "examen": [
+      "эгзамэ́̃",
+      "осмотр"
+    ],
+    "fait": [
+      "фэ́",
+      "делают; comment on fait — как это делается"
+    ],
+    "faut": [
+      "фо́",
+      "нужно; il faut que — необходимо, чтобы"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit": [
+      "фи́",
+      "сказал, ответил; passé simple от faire"
+    ],
+    "il": [
+      "и́ль",
+      "он; формальное подлежащее в il faut"
+    ],
+    "immédiatement": [
+      "имэдьятма́̃",
+      "немедленно"
+    ],
+    "initiales": [
+      "инисья́ль",
+      "инициалы, начальные буквы"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "kodak": [
+      "кода́к",
+      "фотоаппарат «Кодак»"
+    ],
+    "l'art": [
+      "ла́р",
+      "искусство, ремесло; l’homme de l’art — специалист"
+    ],
+    "l'homme": [
+      "ло́м",
+      "человек; l’homme de l’art — специалист"
+    ],
+    "l'ouvrir": [
+      "луври́р",
+      "открыть его; местоимение относится к аппарату"
+    ],
+    "l'émotion": [
+      "лэмосьо́̃",
+      "волнение с определённым артиклем"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lanterne": [
+      "ла̃тэ́рн",
+      "фонарь"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; также его — об аппарате"
+    ],
+    "les": [
+      "ле́",
+      "определённый артикль множественного числа"
+    ],
+    "lettre": [
+      "лэ́тр",
+      "буква"
+    ],
+    "lors": [
+      "ло́р",
+      "в dès lors — тогда, с этого момента"
+    ],
+    "ma": [
+      "ма́",
+      "моя; à ma disposition — в моё распоряжение"
+    ],
+    "madame": [
+      "мада́м",
+      "мадам; здесь миссис"
+    ],
+    "mais": [
+      "мэ́",
+      "но, а"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "merci": [
+      "мэрси́",
+      "спасибо"
+    ],
+    "mettez": [
+      "мэтэ́",
+      "поставьте; mettez à ma disposition — предоставьте мне"
+    ],
+    "mm": [
+      "мада́м",
+      "написание MM в исходнике; по контексту речь о Mme Davis"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение madame, миссис"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; ou du moins — или, вернее"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "месье, господин"
+    ],
+    "ne": [
+      "нё́",
+      "частица отрицания"
+    ],
+    "noir": [
+      "нуа́р",
+      "тёмный, чёрный; cabinet noir — фотолаборатория"
+    ],
+    "obéit": [
+      "обэи́",
+      "повиновался; здесь passé simple от obéir"
+    ],
+    "occupez": [
+      "окюпэ́",
+      "занимайтесь, заботьтесь; ne vous occupez de rien — ни о чём не беспокойтесь"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённое подлежащее: кто-то, люди; в переводе часто безличный оборот"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pas": [
+      "па́",
+      "частица отрицания"
+    ],
+    "pellicules": [
+      "пэликю́ль",
+      "фотоплёнки; в контексте также собирательное «плёнка»"
+    ],
+    "photographe": [
+      "фотогра́ф",
+      "фотограф"
+    ],
+    "photos": [
+      "фото́",
+      "снимки, фотографии"
+    ],
+    "pièce": [
+      "пье́с",
+      "здесь комната"
+    ],
+    "plaira": [
+      "плэра́",
+      "пожелаете; tant qu’il vous plaira — сколько пожелаете"
+    ],
+    "pouvez-vous": [
+      "пувэ ву́",
+      "можете ли вы"
+    ],
+    "prie": [
+      "при́",
+      "прошу; je vous en prie — прошу вас"
+    ],
+    "pris": [
+      "при́",
+      "сделали; prendre des photos — делать снимки"
+    ],
+    "précipita": [
+      "прэсипита́",
+      "бросилась; se précipiter sur — броситься к"
+    ],
+    "préparer": [
+      "прэпарэ́",
+      "подготовить"
+    ],
+    "prête": [
+      "прэ́т",
+      "одалживаю, даю попользоваться"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "что он; tant qu’il vous plaira — столько, сколько пожелаете"
+    ],
+    "que": [
+      "кё́",
+      "чтобы; вводит придаточное после il faut"
+    ],
+    "quelques": [
+      "кэ́лькё",
+      "несколько"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "в en question — упомянутый, о котором идёт речь"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "ravisa": [
+      "равиза́",
+      "передумала; se raviser"
+    ],
+    "retourna": [
+      "рётурна́",
+      "повернулся; se retourner vers — повернуться к"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего; de rien в отрицательном повелении — ни о чём"
+    ],
+    "rouge": [
+      "ру́ж",
+      "красный"
+    ],
+    "s": [
+      "э́с",
+      "название буквы S в маркировке"
+    ],
+    "s'inclina": [
+      "сэ̃клина́",
+      "поклонился"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans chercher — не пытаясь"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалась"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "si": [
+      "си́",
+      "ли; вводит косвенный вопрос"
+    ],
+    "sigissimons": [
+      "сигисимо́̃",
+      "Сигиссимонс"
+    ],
+    "sollicita": [
+      "солисита́",
+      "попросила, обратилась с просьбой"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "suffit": [
+      "сюфи́",
+      "хватило; здесь passé simple от suffire"
+    ],
+    "sur": [
+      "сю́р",
+      "на; se précipiter sur — броситься к"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; tant qu’il vous plaira — сколько пожелаете"
+    ],
+    "timbre": [
+      "тэ́̃бр",
+      "звонок"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; toute tremblante — вся дрожа"
+    ],
+    "tremblante": [
+      "тра̃бла́̃т",
+      "дрожащая"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vendez-vous": [
+      "ва̃дэ ву́",
+      "продаёте ли вы; вопрос о цене"
+    ],
+    "vends": [
+      "ва́̃",
+      "продаю"
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в сторону"
+    ],
+    "vois": [
+      "вуа́",
+      "вижу"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш, ваша"
+    ],
+    "voulez-vous": [
+      "вулэ ву́",
+      "не согласитесь ли вы; вежливая просьба"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас, вам; также возвратное местоимение"
+    ],
+    "y": [
+      "игрэ́к",
+      "название буквы Y в маркировке"
+    ],
+    "à": [
+      "а́",
+      "к, в, на; вводит дополнения и инфинитив"
+    ],
+    "épela": [
+      "эпёля́",
+      "прочёл по буквам"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "examen",
+      "pronunciation": "эгзамэ́̃",
+      "translation": "осмотр",
+      "reversePrompt": "осмотр, внимательное изучение предмета",
+      "reverseAnswer": "examen"
+    },
+    {
+      "original": "épela",
+      "pronunciation": "эпёля́",
+      "translation": "прочёл по буквам",
+      "reversePrompt": "прочёл по буквам — глагол в форме прошедшего повествовательного времени, как в тексте",
+      "reverseAnswer": "épela"
+    },
+    {
+      "original": "lettre",
+      "pronunciation": "лэ́тр",
+      "translation": "буква",
+      "reversePrompt": "буква алфавита",
+      "reverseAnswer": "lettre"
+    },
+    {
+      "original": "chiffre",
+      "pronunciation": "ши́фр",
+      "translation": "цифра",
+      "reversePrompt": "цифра, в отличие от буквы",
+      "reverseAnswer": "chiffre"
+    },
+    {
+      "original": "prête",
+      "pronunciation": "прэ́т",
+      "translation": "одалживаю",
+      "reversePrompt": "одалживаю, даю попользоваться — от первого лица единственного числа",
+      "reverseAnswer": "prête"
+    },
+    {
+      "original": "ravisa",
+      "pronunciation": "равиза́",
+      "translation": "передумала",
+      "reversePrompt": "передумала — глагольная форма после возвратного местоимения, как в тексте",
+      "reverseAnswer": "ravisa"
+    },
+    {
+      "original": "pellicules",
+      "pronunciation": "пэликю́ль",
+      "translation": "фотоплёнки",
+      "reversePrompt": "фотоплёнки — множественное число",
+      "reverseAnswer": "pellicules"
+    },
+    {
+      "original": "tremblante",
+      "pronunciation": "тра̃бла́̃т",
+      "translation": "дрожащая",
+      "reversePrompt": "дрожащая — женский род единственного числа",
+      "reverseAnswer": "tremblante"
+    },
+    {
+      "original": "timbre",
+      "pronunciation": "тэ́̃бр",
+      "translation": "звонок",
+      "reversePrompt": "звонок, на который нажали, чтобы вызвать служащего",
+      "reverseAnswer": "timbre"
+    },
+    {
+      "original": "lanterne",
+      "pronunciation": "ла̃тэ́рн",
+      "translation": "фонарь",
+      "reversePrompt": "фонарь, который готовят для фотолаборатории",
+      "reverseAnswer": "lanterne"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 19,
+      "kind": "length",
+      "reason": "13 слов: три коротких последовательных действия образуют цельный переход от просьбы Дэвис к появлению Чарли. Фрагмент сохранён целиком; искусственное выделение «Charley apparut» создало бы ещё один двухсловный фрагмент. Превышение обычного диапазона небольшое, слов больше 15 нет."
+    },
+    {
+      "fragmentIndex": 21,
+      "kind": "source-ambiguity",
+      "reason": "В каноническом исходнике написано «MM Davis», хотя по контексту речь идёт о Mme Davis. Оригинал сохранён дословно. В произношении использовано «мадам Дэвис», в переводе — «миссис Дэвис»; та же особенность явно указана в словарной подсказке MM. Исходный французский текст не исправлялся."
+    }
+  ]
+}
