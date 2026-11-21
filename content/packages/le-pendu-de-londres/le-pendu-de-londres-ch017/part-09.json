@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 10896,
+    "end": 12267
+  },
+  "connectionNotes": [
+    "après avoir été vendu en vente publique ou clandestine ?",
+    "Et cela, précisément, peu de jours après la disparition encore inexpliquée",
+    "Au premier plan d’ailleurs se trouvait une bouée de sauvetage qui portait ce mot : Écosse.",
+    "Or, Écosse c’était le nom d’un des steamers faisant la traversée de Dieppe à Newhaven.",
+    "Вопрос о находке аппарата из части 8 продолжается сопоставлением с исчезновением Френча. Дэвис проявляет плёнки. Перед фрагментом 8 сохранена смена сцены. На первом снимке она узнаёт Дьепп и замечает надпись Écosse; следующая часть объясняет название парохода."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Et cela, précisément, peu de jours après la disparition encore inexpliquée",
+      "pronunciation": "э сёля, прэсизэма̃, пё дё жур апрэ ля диспарисьо̃ а̃кор инэкспликэ́",
+      "translation": "И это — всего через несколько дней после всё ещё необъяснённого исчезновения",
+      "explanation": "Et cela отсылает к находке аппарата. Peu de jours après — через несколько дней после. Inexpliquée согласовано с disparition; продолжение вопроса следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "du détective, parti à la recherche de Mme Garrick ?",
+      "pronunciation": "дю дэтэктив, парти а ля рёшэрш дё мадам гари́к?",
+      "translation": "детектива, отправившегося на поиски миссис Гаррик?",
+      "explanation": "Parti — причастие partir, относится к détective. À la recherche de — на поиски. Речь о Френче; вопрос завершён.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mme Davis avait aussitôt flairé un mystère,",
+      "pronunciation": "мадам дэ́вис авэ осито флэрэ э̃ мистэ́р,",
+      "translation": "Миссис Дэвис сразу почуяла тайну;",
+      "explanation": "Avait flairé — plus-que-parfait, действие до текущей сцены. Flairer здесь переносно: интуитивно заподозрить, почуять.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "sa curiosité s’était aiguisée du fait qu’aux dires de Sigissimons",
+      "pronunciation": "са кюрьозитэ сэтэ тэгизэ дю фэ ко дир дё сигисимо́̃",
+      "translation": "её любопытство обострилось оттого, что, по словам Сигиссимонса,",
+      "explanation": "S’était aiguisée — plus-que-parfait возвратного s’aiguiser. Du fait que — оттого, что; aux dires de — по словам.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "il y avait dans le Kodak des photographies dignes, assurément, d’attirer son attention.",
+      "pronunciation": "иль я авэ да̃ лё кодак дэ фотографии динь, асюрэма̃, датирэ со̃ ната̃сьо́̃.",
+      "translation": "в «Кодаке» были фотографии, безусловно заслуживавшие её внимания.",
+      "explanation": "Il y avait — имелись. Dignes d’attirer son attention — достойные привлечь её внимание. Assurément — несомненно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Mme Davis avait alors demandé à développer ces clichés,",
+      "pronunciation": "мадам дэ́вис авэ алор дёма̃дэ а дэвёлопэ сэ клишэ́,",
+      "translation": "Тогда миссис Дэвис попросила разрешения проявить эти снимки,",
+      "explanation": "Demander à faire — попросить разрешения что-либо сделать. Développer в фотографии — проявлять. Ces clichés — снимки на плёнке.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "afin de savoir ce dont il s’agissait.",
+      "pronunciation": "афэ̃ дё савуар сё до̃ тиль сажисэ́.",
+      "translation": "чтобы узнать, что на них изображено.",
+      "explanation": "Afin de вводит цель. Ce dont il s’agissait буквально — то, о чём шла речь; здесь содержание снимков. Dont связано с s’agir de.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Elle était à présent installée dans le cabinet noir",
+      "pronunciation": "эль этэ а прэза̃ э̃сталэ да̃ лё кабинэ нуа́р",
+      "translation": "Теперь она находилась в фотолаборатории",
+      "explanation": "После разделителя действие переносится в тёмную комнату для обработки фотографий. À présent — теперь. Installée — расположившаяся.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 9,
+      "original": "et médiocrement éclairée par la lanterne rouge dont les reflets",
+      "pronunciation": "э мэдьокрэма̃ эклэрэ пар ля ла̃тэрн руж до̃ ле рёфлэ́",
+      "translation": "и была слабо освещена красным фонарём, отсветы которого",
+      "explanation": "Médiocrement — слабо, недостаточно. Éclairée относится к elle. Dont les reflets — отсветы которого, о фонаре.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "donnaient à la pièce un aspect sinistre. Mme Davis développait,",
+      "pronunciation": "донэ а ля пьэс э̃ наспэ синистр. мадам дэ́вис дэвёлопэ́,",
+      "translation": "придавали комнате зловещий вид. Миссис Дэвис проявляла,",
+      "explanation": "Donner un aspect à — придавать вид чему-либо. Donnaient и développait стоят в imparfait, описывающем обстановку и продолжающееся действие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "pour employer le mot technique, les « pellicules » extraites du Kodak.",
+      "pronunciation": "пур а̃плуайэ лё мо тэкник, ле пэликюль экстрэт дю кода́к.",
+      "translation": "выражаясь техническим языком, «плёнки», извлечённые из «Кодака».",
+      "explanation": "Pour employer le mot technique — если употребить технический термин. Extraites — причастие extraire, согласовано с pellicules. Кавычки оригинала сохранены.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Du Kodak ayant appartenu au détective French ?…",
+      "pronunciation": "дю кодак эя̃ тапартёню о дэтэктив фрэ́нч?…",
+      "translation": "Из «Кодака», принадлежавшего детективу Френчу?…",
+      "explanation": "Ayant appartenu выражает предшествование: принадлежавшего прежде. Appartenir à — принадлежать кому-либо. Отдельный риторический вопрос повторяет догадку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "De cela il n’y avait pas lieu de douter.",
+      "pronunciation": "дё сёля иль ни авэ па льё дё дутэ́.",
+      "translation": "В этом не было оснований сомневаться.",
+      "explanation": "Il n’y avait pas lieu de — не было оснований. Douter de cela — сомневаться в этом. Подтверждается принадлежность аппарата Френчу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "C’était certainement de l’appareil de French que Mme Davis",
+      "pronunciation": "сэтэ сэртэнма̃ дё лапарэй дё фрэ́нч кё мадам дэ́вис",
+      "translation": "Именно из аппарата Френча миссис Дэвис, несомненно,",
+      "explanation": "C’était… que — выделительная конструкция: подчёркивается происхождение плёнок. Сказуемое retirait следует в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "retirait les diverses pellicules dont elle demandait aux bains révélateurs de montrer l’image.",
+      "pronunciation": "рётирэ ле дивэрс пэликюль до̃ тэль дёма̃дэ о бэ̃ рэвэлятёр дё мо̃трэ лима́ж.",
+      "translation": "извлекала разные плёнки, изображение на которых просила проявляющие растворы обнаружить.",
+      "explanation": "Bains révélateurs — проявляющие растворы. Автор олицетворяет их: Дэвис как бы просит показать изображение. Dont связывает плёнки с l’image.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "La femme détective était absorbée dans ce travail et il y avait de quoi.",
+      "pronunciation": "ля фам дэтэктив этэ абсорбэ да̃ сё травай э иль я авэ дё куа́.",
+      "translation": "Женщина-детектив была поглощена этой работой, и было отчего.",
+      "explanation": "Être absorbé dans — быть поглощённым чем-либо. Il y avait de quoi — было отчего, на то были причины. Далее причина раскрывается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Un premier cliché, évidemment pris au magnésium, c’est-à-dire de nuit,",
+      "pronunciation": "э̃ прёмье клишэ, эвидама̃ при о маньэзьом, сэт а дир дё нюи́,",
+      "translation": "Первый снимок, очевидно сделанный при магниевой вспышке, то есть ночью,",
+      "explanation": "Pris — причастие prendre, относится к cliché. Au magnésium — с магниевой вспышкой. Связь с ночью передана как вывод повествователя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "lui avait en effet montré le pont d’un navire…",
+      "pronunciation": "люи авэ а̃ нэфэ мо̃трэ лё по̃ дэ̃ нави́р…",
+      "translation": "действительно показал ей палубу корабля…",
+      "explanation": "Lui — ей, Дэвис. Avait montré — plus-que-parfait. Pont здесь — палуба, не мост; en effet — действительно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "d’un navire qui sortait d’un port. Mme Davis,",
+      "pronunciation": "дэ̃ навир ки сортэ дэ̃ пор. мадам дэ́вис,",
+      "translation": "корабля, выходившего из порта. Миссис Дэвис,",
+      "explanation": "Повтор d’un navire сохранён. Sortait — imparfait от sortir. Имя Дэвис начинает следующее предложение, продолжающееся далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "à l’examen des détails de ce port, n’hésitait pas longtemps",
+      "pronunciation": "а лэкзамэ̃ дэ дэтай дё сё пор, нэзитэ па ло̃та́̃",
+      "translation": "рассматривая детали этого порта, недолго сомневалась,",
+      "explanation": "À l’examen de — при рассмотрении. N’hésitait pas longtemps — недолго колебалась. Продолжение с à уточняет, в чём именно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "à le reconnaître, à l’identifier, il s’agissait du port de Dieppe.",
+      "pronunciation": "а лё рёконэтр, а лидэ̃тифье, иль сажисэ дю пор дё дьэ́п.",
+      "translation": "узнавая и определяя его: это был порт Дьеппа.",
+      "explanation": "Le и l’ заменяют port. Reconnaître — узнать; identifier — определить. Il s’agissait de — речь шла о, здесь это был. Dieppe — Дьепп.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Au premier plan d’ailleurs se trouvait une bouée de sauvetage qui portait ce mot : Écosse.",
+      "pronunciation": "о прёмье пла̃ дайёр сё трувэ юн буэ дё совтаж ки портэ сё мо: эко́с.",
+      "translation": "К тому же на переднем плане находился спасательный круг с надписью «Écosse».",
+      "explanation": "Au premier plan — на переднем плане. Bouée de sauvetage — спасательный круг. Écosse буквально Шотландия; далее выясняется, что это название парохода.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absorbée": [
+      "абсорбэ́",
+      "поглощённая, увлечённая"
+    ],
+    "afin": [
+      "афэ́̃",
+      "afin de — чтобы"
+    ],
+    "aiguisée": [
+      "эгизэ́",
+      "обострившаяся; s’était aiguisée — обострилось"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "appartenu": [
+      "апартёню́",
+      "принадлежавший; причастие appartenir"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "aspect": [
+      "аспэ́",
+      "вид, облик"
+    ],
+    "assurément": [
+      "асюрэма́̃",
+      "несомненно"
+    ],
+    "attention": [
+      "ата̃сьо́̃",
+      "внимание"
+    ],
+    "au": [
+      "о́",
+      "à + le; au détective — детективу; au magnésium — с магниевой вспышкой; au premier plan — на переднем плане"
+    ],
+    "aussitôt": [
+      "осито́",
+      "сразу"
+    ],
+    "aux": [
+      "о́",
+      "à + les; aux bains — растворам"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательный avoir; в il y avait — было"
+    ],
+    "ayant": [
+      "эя́̃",
+      "в ayant appartenu образует причастное сочетание прошедшего времени"
+    ],
+    "bains": [
+      "бэ́̃",
+      "ванны, здесь фотографические растворы"
+    ],
+    "bouée": [
+      "буэ́",
+      "буй; bouée de sauvetage — спасательный круг"
+    ],
+    "c'est-à-dire": [
+      "сэт а ди́р",
+      "то есть"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; выделительная конструкция c’était… que"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "комната; cabinet noir — фотолаборатория"
+    ],
+    "ce": [
+      "сё́",
+      "то, это; перед существительным — этот"
+    ],
+    "cela": [
+      "сёля́",
+      "это; находка аппарата и её обстоятельства"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "несомненно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cliché": [
+      "клишэ́",
+      "снимок, негатив"
+    ],
+    "clichés": [
+      "клишэ́",
+      "снимки, негативы; множественное число"
+    ],
+    "curiosité": [
+      "кюрьозитэ́",
+      "любопытство"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "к тому же"
+    ],
+    "d'attirer": [
+      "датирэ́",
+      "привлечь; de + attirer"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одного, какого-то"
+    ],
+    "dans": [
+      "да́̃",
+      "в, внутри"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис, женщина-детектив"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи, принадлежности; также перед инфинитивом"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "просила; олицетворение растворов"
+    ],
+    "demandé": [
+      "дёма̃дэ́",
+      "попросила; причастие demander"
+    ],
+    "des": [
+      "дэ́",
+      "неопределённый артикль множественного числа; des détails — de + les"
+    ],
+    "dieppe": [
+      "дьэ́п",
+      "Дьепп, название порта"
+    ],
+    "dignes": [
+      "ди́нь",
+      "достойные, заслуживающие"
+    ],
+    "dires": [
+      "ди́р",
+      "слова; aux dires de — по словам"
+    ],
+    "disparition": [
+      "диспарисьо́̃",
+      "исчезновение"
+    ],
+    "diverses": [
+      "дивэ́рс",
+      "разные; женский род множественного числа"
+    ],
+    "donnaient": [
+      "донэ́",
+      "придавали; imparfait"
+    ],
+    "dont": [
+      "до́̃",
+      "которого, которых; заменяет дополнение с de"
+    ],
+    "douter": [
+      "дутэ́",
+      "сомневаться"
+    ],
+    "du": [
+      "дю́",
+      "de + le; исчезновение детектива, из аппарата, порт Дьеппа"
+    ],
+    "détails": [
+      "дэта́й",
+      "детали, подробности"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "développait": [
+      "дэвёлопэ́",
+      "проявляла; imparfait"
+    ],
+    "développer": [
+      "дэвёлопэ́",
+      "проявлять фотоплёнку"
+    ],
+    "effet": [
+      "эфэ́",
+      "en effet — действительно"
+    ],
+    "elle": [
+      "э́ль",
+      "она, Дэвис"
+    ],
+    "employer": [
+      "а̃плуайэ́",
+      "употребить, использовать"
+    ],
+    "en": [
+      "а́̃",
+      "в en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "всё ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraites": [
+      "экстрэ́т",
+      "извлечённые; женский род множественного числа"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; du fait que — оттого, что"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "flairé": [
+      "флэрэ́",
+      "почуяла, заподозрила"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч, детектив"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик, фамилия разыскиваемой женщины"
+    ],
+    "il": [
+      "и́ль",
+      "формальное подлежащее в il y avait, il s’agissait"
+    ],
+    "inexpliquée": [
+      "инэкспликэ́",
+      "необъяснённая; женский род"
+    ],
+    "installée": [
+      "э̃сталэ́",
+      "расположившаяся"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "kodak": [
+      "кода́к",
+      "фотоаппарат «Кодак»"
+    ],
+    "l'appareil": [
+      "лапарэ́й",
+      "фотоаппарат с определённым артиклем"
+    ],
+    "l'examen": [
+      "лэкзамэ́̃",
+      "рассмотрение; à l’examen — при рассмотрении"
+    ],
+    "l'identifier": [
+      "лидэ̃тифье́",
+      "определить его; о порте"
+    ],
+    "l'image": [
+      "лима́ж",
+      "изображение с артиклем"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lanterne": [
+      "ла̃тэ́рн",
+      "фонарь"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; перед reconnaître — местоимение «его», о порте"
+    ],
+    "les": [
+      "ле́",
+      "определённый артикль множественного числа"
+    ],
+    "lieu": [
+      "льё́",
+      "основание; il n’y avait pas lieu de — не было оснований"
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго"
+    ],
+    "lui": [
+      "люи́",
+      "ей, Дэвис"
+    ],
+    "magnésium": [
+      "маньэзьо́м",
+      "магний; au magnésium — при магниевой вспышке"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение madame; здесь миссис"
+    ],
+    "montrer": [
+      "мо̃трэ́",
+      "показать"
+    ],
+    "montré": [
+      "мо̃трэ́",
+      "показал; причастие montrer"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "mystère": [
+      "мистэ́р",
+      "тайна, загадка"
+    ],
+    "médiocrement": [
+      "мэдьокрэма́̃",
+      "слабо; об освещении"
+    ],
+    "n'hésitait": [
+      "нэзитэ́",
+      "не колебалась"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; в il n’y avait pas lieu de"
+    ],
+    "navire": [
+      "нави́р",
+      "корабль, судно"
+    ],
+    "noir": [
+      "нуа́р",
+      "тёмный; cabinet noir — фотолаборатория"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь; de nuit — ночью"
+    ],
+    "par": [
+      "па́р",
+      "кем, чем; вводит источник освещения"
+    ],
+    "parti": [
+      "парти́",
+      "отправившийся; причастие partir"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "pellicules": [
+      "пэликю́ль",
+      "фотоплёнки"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu de jours — несколько дней"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "plan": [
+      "пла́̃",
+      "план; au premier plan — на переднем плане"
+    ],
+    "pont": [
+      "по́̃",
+      "здесь палуба корабля"
+    ],
+    "port": [
+      "по́р",
+      "порт"
+    ],
+    "portait": [
+      "портэ́",
+      "нёс; здесь имел надпись"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; pour employer — если употребить"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый; au premier plan — на переднем плане"
+    ],
+    "pris": [
+      "при́",
+      "сделанный, снятый; о снимке"
+    ],
+    "précisément": [
+      "прэсизэма́̃",
+      "именно, как раз"
+    ],
+    "présent": [
+      "прэза́̃",
+      "à présent — теперь"
+    ],
+    "qu'aux": [
+      "ко́",
+      "que + aux; qu’aux dires de — что, по словам"
+    ],
+    "que": [
+      "кё́",
+      "связывает выделительную конструкцию c’était… que"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quoi": [
+      "куа́",
+      "что; il y avait de quoi — было отчего"
+    ],
+    "recherche": [
+      "рёшэ́рш",
+      "поиски; à la recherche de — на поиски"
+    ],
+    "reconnaître": [
+      "рёконэ́тр",
+      "узнать знакомый объект"
+    ],
+    "reflets": [
+      "рёфлэ́",
+      "отсветы, отблески"
+    ],
+    "retirait": [
+      "рётирэ́",
+      "извлекала, вынимала"
+    ],
+    "rouge": [
+      "ру́ж",
+      "красный"
+    ],
+    "révélateurs": [
+      "рэвэлятё́р",
+      "проявляющие"
+    ],
+    "s'agissait": [
+      "сажисэ́",
+      "il s’agissait de — речь шла о"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; вспомогательная часть s’était aiguisée"
+    ],
+    "sa": [
+      "са́",
+      "её; о любопытстве Дэвис"
+    ],
+    "sauvetage": [
+      "совта́ж",
+      "спасение; часть bouée de sauvetage"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать, знать"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение в se trouvait"
+    ],
+    "sigissimons": [
+      "сигисимо́̃",
+      "Сигиссимонс, фотограф"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "son": [
+      "со́̃",
+      "её; son attention — её внимание"
+    ],
+    "sortait": [
+      "сортэ́",
+      "выходил; imparfait"
+    ],
+    "technique": [
+      "тэкни́к",
+      "технический"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "trouvait": [
+      "трувэ́",
+      "se trouvait — находился"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "y": [
+      "и́",
+      "элемент il y avait — имелось"
+    ],
+    "à": [
+      "а́",
+      "в, на, к; также перед инфинитивом"
+    ],
+    "éclairée": [
+      "эклэрэ́",
+      "освещённая"
+    ],
+    "écosse": [
+      "эко́с",
+      "Шотландия; здесь название парохода"
+    ],
+    "était": [
+      "этэ́",
+      "была; imparfait от être"
+    ],
+    "évidemment": [
+      "эвидама́̃",
+      "очевидно"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "disparition",
+      "pronunciation": "диспарисьо́̃",
+      "translation": "исчезновение",
+      "reversePrompt": "Исчезновение; существительное женского рода, единственное число.",
+      "reverseAnswer": "disparition"
+    },
+    {
+      "original": "mystère",
+      "pronunciation": "мистэ́р",
+      "translation": "тайна",
+      "reversePrompt": "Тайна, загадка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "mystère"
+    },
+    {
+      "original": "curiosité",
+      "pronunciation": "кюрьозитэ́",
+      "translation": "любопытство",
+      "reversePrompt": "Любопытство; существительное женского рода, единственное число.",
+      "reverseAnswer": "curiosité"
+    },
+    {
+      "original": "développer",
+      "pronunciation": "дэвёлопэ́",
+      "translation": "проявлять",
+      "reversePrompt": "Проявлять фотоплёнку; глагол в инфинитиве.",
+      "reverseAnswer": "développer"
+    },
+    {
+      "original": "lanterne",
+      "pronunciation": "ла̃тэ́рн",
+      "translation": "фонарь",
+      "reversePrompt": "Фонарь; существительное женского рода, единственное число.",
+      "reverseAnswer": "lanterne"
+    },
+    {
+      "original": "sinistre",
+      "pronunciation": "сини́стр",
+      "translation": "зловещий",
+      "reversePrompt": "Зловещий; прилагательное мужского рода единственного числа.",
+      "reverseAnswer": "sinistre"
+    },
+    {
+      "original": "pellicules",
+      "pronunciation": "пэликю́ль",
+      "translation": "фотоплёнки",
+      "reversePrompt": "Фотоплёнки; существительное женского рода, множественное число.",
+      "reverseAnswer": "pellicules"
+    },
+    {
+      "original": "navire",
+      "pronunciation": "нави́р",
+      "translation": "корабль",
+      "reversePrompt": "Корабль, судно; существительное мужского рода, единственное число.",
+      "reverseAnswer": "navire"
+    },
+    {
+      "original": "reconnaître",
+      "pronunciation": "рёконэ́тр",
+      "translation": "узнать",
+      "reversePrompt": "Узнать знакомый объект; глагол в инфинитиве.",
+      "reverseAnswer": "reconnaître"
+    },
+    {
+      "original": "sauvetage",
+      "pronunciation": "совта́ж",
+      "translation": "спасение",
+      "reversePrompt": "Спасение; существительное мужского рода, единственное число.",
+      "reverseAnswer": "sauvetage"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 3,
+      "kind": "length",
+      "reason": "7 words. Preserve the clause about sensing a mystery before the following explanation."
+    },
+    {
+      "fragmentIndex": 7,
+      "kind": "length",
+      "reason": "7 words. Preserve the complete purpose phrase before the scene break."
+    },
+    {
+      "fragmentIndex": 12,
+      "kind": "length",
+      "reason": "7 words. Preserve the separate rhetorical question."
+    },
+    {
+      "fragmentIndex": 5,
+      "kind": "length",
+      "reason": "13 words. Keep the description of the photographs and dignes d’attirer together."
+    },
+    {
+      "fragmentIndex": 15,
+      "kind": "length",
+      "reason": "13 words. Keep the relative construction about the image and developing solutions together."
+    },
+    {
+      "fragmentIndex": 16,
+      "kind": "length",
+      "reason": "14 words. Preserve the complete sentence and its concluding idiom."
+    },
+    {
+      "fragmentIndex": 22,
+      "kind": "length",
+      "reason": "15 words. Preserve the complete observation of the lifebuoy and its inscription."
+    }
+  ]
+}
