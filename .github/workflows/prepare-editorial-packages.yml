@@ -7,6 +7,7 @@ on:
       - 'content/books/**/*.md'
       - 'tools/import_editorial_markdown.py'
       - 'tools/content_packages.py'
+      - 'tools/save_editorial_packages.py'
       - 'tests/test_editorial*.py'
       - '.github/workflows/prepare-editorial-packages.yml'
   workflow_dispatch:
@@ -83,3 +84,78 @@ jobs:
           path: ${{ runner.temp }}/editorial-packages/
           if-no-files-found: error
           retention-days: 14
+  commit-packages:
+    needs: prepare
+    if: github.ref == 'refs/heads/feature/content-publication-pipeline'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_SHA: ${{ github.sha }}
+      TARGET_BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: editorial-packages-${{ github.sha }}
+          path: ${{ runner.temp }}/prepared-editorial-input/
+      - name: Stage only regenerated and verified package files
+        id: stage
+        run: |
+          python3 tools/save_editorial_packages.py stage "$RUNNER_TEMP/prepared-editorial-input" --expected "$SOURCE_SHA" > "$RUNNER_TEMP/editorial-stage.json"
+          python3 -c 'import json,os; from pathlib import Path; data=json.loads((Path(os.environ["RUNNER_TEMP"])/"editorial-stage.json").read_text()); print("changed=" + str(bool(data["paths"])).lower())' >> "$GITHUB_OUTPUT"
+      - name: Validate generated repository state
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          python3 tools/validate_library.py
+          python3 tools/build_library_sqlite.py
+          git diff --exit-code -- app/public/library.sqlite
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - uses: actions/setup-node@v4
+        if: steps.stage.outputs.changed == 'true'
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npm run lint
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npx playwright install --with-deps chromium
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npm run test:e2e
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - name: Commit and push packages only after all checks pass
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          python3 tools/save_editorial_packages.py commit "$RUNNER_TEMP/prepared-editorial-input" --expected "$SOURCE_SHA" --branch "$TARGET_BRANCH" > "$RUNNER_TEMP/editorial-save.json"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          sha = json.loads((Path(os.environ["RUNNER_TEMP"]) / "editorial-save.json").read_text())["commit"]
+          url = os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/commit/" + sha
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
+              stream.write("## Generated content commit\n\n[" + sha + "](" + url + ")\n\nGenerated state passed checks before this commit. release.json was not changed.\n")
+          print(url)
+          PY
+      - name: No content commit required
+        if: steps.stage.outputs.changed != 'true'
+        run: echo 'All generated packages are already committed; nothing to overwrite.'
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: generated-state-test-results-${{ github.sha }}
+          path: app/test-results/
+          if-no-files-found: ignore
