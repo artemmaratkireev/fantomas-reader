@@ -1,5 +1,7 @@
 # Code Changes and Test Reliability Checklist
 
+Scope: application code changes and their automated tests.
+
 Use these rules when changing application code and its tests. Do not treat a plausible implementation or a successful commit as proof that the change works.
 
 ## 1. Understand the Full Path Before Editing
