@@ -233,7 +233,6 @@ jobs:
       DEPLOY_BRANCH: feature/content-publication-pipeline
       VERCEL_ORG_ID: team_JErzOD6N8HvickbC9sA9ltCR
       VERCEL_PROJECT_ID: prj_rXxcJJoUXmTP2MeIPcOjb2dwcbDE
-      DEPLOYMENT_URL_FILE: ${{ runner.temp }}/vercel-preview-url.txt
     steps:
       - uses: actions/checkout@v4
         with:
@@ -264,5 +263,6 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
           python3 tools/vercel_preview.py preflight
+          export DEPLOYMENT_URL_FILE="$RUNNER_TEMP/vercel-preview-url.txt"
           vercel deploy --prebuilt --yes --token="$VERCEL_TOKEN" --meta githubCommitSha="$DEPLOY_SHA" --meta githubCommitRef="$DEPLOY_BRANCH" --meta githubCommitRepo=fantomas-reader --meta githubCommitOrg=artemmaratkireev > "$DEPLOYMENT_URL_FILE"
           python3 tools/vercel_preview.py url

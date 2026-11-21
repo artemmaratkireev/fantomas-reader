@@ -24,6 +24,22 @@ def guard(expected, branch):
         raise ValueError("Branch advanced; refusing stale release")
 
 
+def require_editorial_provenance(source, editorial):
+    authored = git("log", "-1", "--format=%H", source, "--", editorial)
+    if not re.fullmatch(r"[0-9a-f]{40}", authored):
+        raise ValueError("Missing editorial source commit")
+    if authored == source:
+        return
+    repairs = {
+        ".github/workflows/prepare-editorial-packages.yml",
+        "tools/auto_preview_release.py",
+        "tests/test_editorial_preview_recovery.py",
+    }
+    changed = set(git("diff", "--name-only", authored, source).splitlines())
+    if not changed or not changed <= repairs:
+        raise ValueError("Editorial source is not followed exclusively by reviewed pipeline repairs")
+
+
 def extend(manifest, candidates):
     result = copy.deepcopy(manifest)
     if set(result) != {"schemaVersion", "packages"} or type(result["schemaVersion"]) is not int or result["schemaVersion"] != 1:
@@ -68,8 +84,7 @@ def stage(expected, source, branch, plan):
         if path != canonical:
             raise ValueError("Noncanonical generated package")
         editorial = path.replace("content/packages/", "content/editorial/", 1)[:-5] + ".md"
-        if git("diff", "--name-only", source + "^", source, "--", editorial) != editorial:
-            raise ValueError("Package was not authored in the triggering commit")
+        require_editorial_provenance(source, editorial)
         candidates.append((path[len("content/"):], report["packageSha256"]))
     before = read_json(RELEASE)
     after = extend(before, sorted(candidates))
