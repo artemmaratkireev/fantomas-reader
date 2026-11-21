@@ -8,6 +8,17 @@ const hasReverse = (part: Part) => reverseVocabulary(part).length === 10
 const normalize = (text: string) => text.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ')
 const unaccent = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '')
 
+function shuffle<T>(items: readonly T[]): T[] {
+  const result = [...items]
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    const item = result[i]!
+    result[i] = result[j]!
+    result[j] = item
+  }
+  return result
+}
+
 // Count one insertion, deletion, substitution, or adjacent transposition as a typo.
 function oneTypo(a: string, b: string): boolean {
   if (Math.abs(a.length - b.length) > 1) return false
@@ -40,7 +51,7 @@ function ReverseReview({ answers }: { answers: ReverseAnswer[] }) {
 }
 
 function ReverseExam({ target }: { target: Part }) {
-  const reverseWords = reverseVocabulary(target)
+  const [reverseWords, setReverseWords] = useState(() => shuffle(reverseVocabulary(target)))
   const key = `fantomas-reverse-exam:${target.bookId}:${target.chapterId}:${target.partNumber}`
   const [history, setHistory] = useState<ReverseAttempt[]>(() => {
     try {
@@ -85,7 +96,7 @@ function ReverseExam({ target }: { target: Part }) {
     </form> : <>
       <p>Оценка: {totalPoints(answers)}/10.</p>
       {saveFailed && <p role="alert">Не удалось сохранить попытку в этом браузере.</p>}
-      <button type="button" className="nav-btn" onClick={() => { setAnswers([]); setInput('') }}>Пройти ещё раз</button>
+      <button type="button" className="nav-btn" onClick={() => { setReverseWords(shuffle(reverseVocabulary(target))); setAnswers([]); setInput(''); setSaveFailed(false) }}>Пройти ещё раз</button>
       <h2 style={{ marginTop: '32px' }}>Разбор ответов</h2>
       <ReverseReview answers={answers} />
     </>}

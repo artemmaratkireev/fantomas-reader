@@ -127,8 +127,14 @@ test('Part 2 reverse exam uses its own words and persists its history', async ({
   const section = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Глава 17 · Часть 2 · 10 слов', exact: true }) })
   await expect(section.getByRole('link', { name: 'Экзамен (прямой)', exact: true })).toBeVisible()
   await section.getByRole('link', { name: 'Экзамен (обратный)', exact: true }).click()
-  for (const [original, translation] of vocabulary) {
-    await page.getByLabel(translation, { exact: true }).fill(original)
+  const seen = new Set<string>()
+  for (let i = 0; i < vocabulary.length; i++) {
+    const prompt = (await page.locator('label[for="reverse-answer"]').innerText()).trim()
+    const entry = vocabulary.find(([, translation]) => translation === prompt)
+    expect(entry).toBeDefined()
+    expect(seen.has(prompt)).toBe(false)
+    seen.add(prompt)
+    await page.getByLabel(prompt, { exact: true }).fill(entry![0])
     await page.getByRole('button', { name: 'Ответить', exact: true }).click()
   }
   await expect(page.getByText('Оценка: 10/10.', { exact: true })).toBeVisible()
