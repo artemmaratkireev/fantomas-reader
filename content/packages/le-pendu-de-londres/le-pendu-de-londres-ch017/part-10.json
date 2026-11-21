@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 12268,
+    "end": 13607
+  },
+  "connectionNotes": [
+    "Au premier plan d’ailleurs se trouvait une bouée de sauvetage qui portait ce mot : Écosse.",
+    "Or, Écosse c’était le nom d’un des steamers",
+    "en développant des photographies assurément prises par lui, avait disparu,",
+    "peut-être était-il mort au moment précis où il les avait prises !",
+    "Надпись из части 9 оказывается названием парохода на линии Дьепп — Ньюхейвен. Дэвис узнаёт знакомые силуэты на снимке, но прерывается: ей чудится чужое дыхание. Ничего не обнаружив в темноте, она объясняет тревогу мыслями об исчезнувшем Френче. Конец части находится внутри длинного предложения; часть 11 продолжит предположением о его возможной гибели. Разделителей сцены внутри этой части нет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Or, Écosse c’était le nom d’un des steamers",
+      "pronunciation": "ор, эко́с сэтэ лё но̃ дэ̃ дэ стимё́р",
+      "translation": "Так вот, «Écosse» — так назывался один из пароходов,",
+      "explanation": "Or вводит пояснение к надписи из части 9. C’était le nom de — так назывался. D’un des — одного из; причастный оборот продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "faisant la traversée de Dieppe à Newhaven.",
+      "pronunciation": "фёза̃ ля травэрсэ дё дьэп а ньюхэ́йвэн.",
+      "translation": "совершавших переход из Дьеппа в Ньюхейвен.",
+      "explanation": "Faisant — participe présent от faire, относится к steamers. Faire la traversée — совершать морской переход. De… à… обозначает маршрут.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Par exemple ! monologua Mme Davis, voilà qui est surprenant…",
+      "pronunciation": "— пар эгза̃пль! монолога мадам дэ́вис, вуаля ки э сюрпрёна́̃…",
+      "translation": "— Вот так штука! — проговорила про себя миссис Дэвис. — Вот это удивительно…",
+      "explanation": "Par exemple ! здесь выражает удивление, а не вводит пример. Monologua — passé simple от monologuer: сказала самой себе. Voilà qui est… — вот что действительно…",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Il semble bien, par ces photographies, que French",
+      "pronunciation": "иль са̃бль бье̃, пар сэ фотографии, кё фрэ́нч",
+      "translation": "Судя по этим фотографиям, похоже, что Френч",
+      "explanation": "Il semble bien que — по всей видимости, похоже, что. Par ces photographies — судя по этим снимкам. Придаточное продолжается в следующем блоке.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "se soit trouvé à bord de ce navire.",
+      "pronunciation": "сё суа трувэ а бор дё сё нави́р.",
+      "translation": "находился на борту этого корабля.",
+      "explanation": "Se soit trouvé — subjonctif passé от se trouver после il semble… que; речь о прошлом. À bord de — на борту. Это вывод Дэвис по фотографии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "La femme-détective examinait plus attentivement encore le document que désormais,",
+      "pronunciation": "ля фам дэтэктив экзаминэ плю зата̃тивма̃ а̃кор лё докюма̃ кё дэзормэ́,",
+      "translation": "Женщина-детектив ещё внимательнее рассматривала снимок, который теперь,",
+      "explanation": "Examinait — imparfait, продолжающееся изучение. Plus attentivement encore — ещё внимательнее. Que заменяет document и относится к plongeait далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "après avoir lavé dans l’eau, elle plongeait dans le bain de fixage.",
+      "pronunciation": "апрэ завуар лавэ да̃ ло, эль пло̃жэ да̃ лё бэ̃ дё фикса́ж.",
+      "translation": "промыв в воде, погружала в закрепляющий раствор.",
+      "explanation": "Après avoir lavé — после промывки; объект не повторён, по контексту это снимок. Bain de fixage — закрепляющий раствор, фиксаж. Plongeait — погружала.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Même, se disait-elle, voici des personnages dont les tournures",
+      "pronunciation": "— мэм, сё дизэ тэль, вуаси дэ пэрсонаж до̃ ле турню́р",
+      "translation": "— Более того, — говорила она себе, — вот люди, чьи силуэты",
+      "explanation": "Même усиливает наблюдение: более того, даже. Se disait-elle — говорила она себе, инверсия в авторской вставке. Dont les tournures — чьи фигуры, очертания.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ne me sont pas inconnues. Cette espèce de voyou, cette grande dame…",
+      "pronunciation": "нё мё со̃ па зэ̃коню. сэт эспэс дё вуайу, сэт гра̃д да́м…",
+      "translation": "мне знакомы. Этот какой-то хулиган, эта знатная дама…",
+      "explanation": "Ne me sont pas inconnues — буквально не являются мне незнакомыми. Inconnues согласовано с tournures. Grande dame — знатная, светская дама; здесь не обязательно высокого роста.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mme Davis s’interrompait de réfléchir tout haut.",
+      "pronunciation": "мадам дэ́вис сэ̃тэромпэ дё рэфлэшир ту о́.",
+      "translation": "Миссис Дэвис прервала свои размышления вслух.",
+      "explanation": "S’interrompre de — прервать какое-либо действие. Réfléchir tout haut — размышлять вслух; haut здесь наречие, не характеристика роста.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Instinctivement, elle avait tressailli comme si quelque chose d’anormal",
+      "pronunciation": "э̃стэ̃ктивма̃, эль авэ трэсайи ком си кэлькё шоз данорма́ль",
+      "translation": "Инстинктивно она вздрогнула, словно что-то необычное",
+      "explanation": "Avait tressailli — plus-que-parfait от tressaillir. Comme si — словно, как будто. Quelque chose d’anormal — нечто необычное; прилагательное вводится через de.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "venait de se produire. Mme Davis, en effet, avait senti",
+      "pronunciation": "вёнэ дё сё продюир. мадам дэ́вис, а̃ нэфэ, авэ са̃ти́",
+      "translation": "только что произошло. Миссис Дэвис и в самом деле почувствовала,",
+      "explanation": "Venait de se produire — только что произошло: venir de в imparfait. Avait senti — plus-que-parfait от sentir; что она ощутила, уточняется далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "comme un souffle chaud lui passer sur la nuque. Elle avait cru entendre respirer.",
+      "pronunciation": "ком э̃ суфль шо люи пасэ сюр ля нюк. эль авэ крю а̃та̃др рэспирэ́.",
+      "translation": "как будто тёплое дыхание коснулось её затылка. Ей показалось, что она услышала чьё-то дыхание.",
+      "explanation": "Comme un souffle chaud — словно тёплое дуновение. Sentir… passer — чувствовать, как что-то проходит. Avait cru entendre — ей показалось, что слышит; присутствие другого человека ещё не установлено.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Étrange sensation ! Elle jetait un rapide coup d’œil autour d’elle,",
+      "pronunciation": "этра̃ж са̃сасьо̃! эль жётэ э̃ рапид ку дёй отур дэ́ль,",
+      "translation": "Странное ощущение! Она быстро оглядывалась вокруг,",
+      "explanation": "Jeter un coup d’œil — бросить взгляд. Autour d’elle — вокруг неё. Короткое восклицание и следующее действие сохранены в исходном порядке.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "la pièce était noire, bien noire, l’ombre ne révélait rien de suspect.",
+      "pronunciation": "ля пьэс этэ нуар, бье̃ нуар, ло̃бр нё рэвэлэ рье̃ дё сюспэ́.",
+      "translation": "комната была тёмной, совсем тёмной; во мраке не обнаруживалось ничего подозрительного.",
+      "explanation": "Bien усиливает noire: совсем, очень. Ne… rien — ничего не. Rien de suspect — ничего подозрительного; после rien прилагательное вводится через de.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Mme Davis réprima son léger tressaillement :",
+      "pronunciation": "мадам дэ́вис рэприма со̃ лежэ трэсайма́̃:",
+      "translation": "Миссис Дэвис подавила лёгкую дрожь:",
+      "explanation": "Réprima — passé simple от réprimer, подавила. Tressaillement — вздрагивание, лёгкая дрожь. Двоеточие вводит следующую реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Suis-je bête, fit-elle, on croirait que j’ai eu peur…",
+      "pronunciation": "— сюи жё бэт, фит эль, о̃ круарэ кё жэ ю пё́р…",
+      "translation": "— Ну и глупая же я, — сказала она, — можно подумать, я испугалась…",
+      "explanation": "Suis-je bête — восклицательная инверсия. On croirait — можно было бы подумать, conditionnel présent. J’ai eu peur — я испугалась, passé composé от avoir peur.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "L’excellente femme songeait machinalement à ce moment à French,",
+      "pronunciation": "лэксэла̃т фам со̃жэ машинальма̃ а сё мома̃ а фрэ́нч,",
+      "translation": "Добрая женщина в эту минуту машинально думала о Френче,",
+      "explanation": "L’excellente femme — добрейшая женщина, добродушная оценка повествователя. Songer à — думать о; songeait стоит в imparfait. Machinalement — машинально.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à son cher collègue, si mystérieusement disparu",
+      "pronunciation": "а со̃ шэр колэг, си мистэрьёзма̃ диспарю́",
+      "translation": "о своём дорогом коллеге, так загадочно исчезнувшем,",
+      "explanation": "Cher здесь дорогой, близкий, не дорогостоящий. Si усиливает mystérieusement. Disparu — причастие disparaître, относится к collègue.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et sans vouloir se l’avouer à elle-même, elle éprouvait",
+      "pronunciation": "э са̃ вулуар сё лавуэ а эль мэм, эль эпрувэ́",
+      "translation": "и, не желая признаваться в этом самой себе, испытывала",
+      "explanation": "Sans vouloir — не желая. Se l’avouer à elle-même — признаться в этом самой себе; l’ обозначает переживаемое волнение. Éprouvait — испытывала.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "une certaine émotion à l’idée que cet homme auquel elle pensait nécessairement",
+      "pronunciation": "юн сэртэн эмосьо̃ а лидэ кё сэт ом окэль эль па̃сэ нэсэсэрма́̃",
+      "translation": "некоторое волнение при мысли, что этот человек, о котором она неизбежно думала,",
+      "explanation": "À l’idée que — при мысли о том, что. Auquel = à + lequel: penser à cet homme. Nécessairement — неизбежно, по необходимости; причина следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "en développant des photographies assurément prises par lui, avait disparu,",
+      "pronunciation": "а̃ дэвёлопа̃ дэ фотографии асюрэма̃ приз пар люи, авэ диспарю́,",
+      "translation": "проявляя фотографии, несомненно сделанные им, исчез,",
+      "explanation": "En développant — gérondif: проявляя. Prises согласовано с photographies. Avait disparu — plus-que-parfait; предложение продолжается в части 11 предположением о возможной гибели Френча.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assurément": [
+      "асюрэма́̃",
+      "несомненно"
+    ],
+    "attentivement": [
+      "ата̃тивма́̃",
+      "внимательно"
+    ],
+    "auquel": [
+      "окэ́ль",
+      "о котором; à + lequel после penser à"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательный avoir в plus-que-parfait"
+    ],
+    "avoir": [
+      "авуа́р",
+      "вспомогательный глагол прошедшего инфинитива"
+    ],
+    "bain": [
+      "бэ́̃",
+      "ванна; здесь раствор"
+    ],
+    "bien": [
+      "бье́̃",
+      "усиление: действительно; bien noire — совсем тёмная"
+    ],
+    "bord": [
+      "бо́р",
+      "à bord de — на борту"
+    ],
+    "bête": [
+      "бэ́т",
+      "глупая"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; c’était le nom — так назывался"
+    ],
+    "ce": [
+      "сё́",
+      "этот; ce moment — эта минута"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "некоторая"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот; перед homme"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chaud": [
+      "шо́",
+      "тёплый"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой, близкий"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь; quelque chose — нечто"
+    ],
+    "collègue": [
+      "колэ́г",
+      "коллега"
+    ],
+    "comme": [
+      "ко́м",
+      "как, словно"
+    ],
+    "coup": [
+      "ку́",
+      "в coup d’œil — взгляд"
+    ],
+    "croirait": [
+      "круарэ́",
+      "можно было бы подумать; conditionnel"
+    ],
+    "cru": [
+      "крю́",
+      "подумала, сочла; avait cru entendre — ей показалось, что услышала"
+    ],
+    "d'anormal": [
+      "данорма́ль",
+      "необычное; после quelque chose"
+    ],
+    "d'elle": [
+      "дэ́ль",
+      "её; autour d’elle — вокруг неё"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одного из"
+    ],
+    "d'œil": [
+      "дё́й",
+      "часть coup d’œil — взгляд"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис, женщина-детектив"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; из, о; также перед инфинитивом"
+    ],
+    "des": [
+      "дэ́",
+      "de + les в d’un des; также неопределённый артикль множественного числа"
+    ],
+    "dieppe": [
+      "дьэ́п",
+      "Дьепп, порт"
+    ],
+    "disait-elle": [
+      "дизэ тэ́ль",
+      "говорила она; se disait-elle — говорила себе"
+    ],
+    "disparu": [
+      "диспарю́",
+      "исчезнувший; avait disparu — исчез"
+    ],
+    "document": [
+      "докюма́̃",
+      "документ; здесь снимок как свидетельство"
+    ],
+    "dont": [
+      "до́̃",
+      "чьи; dont les tournures — чьи силуэты"
+    ],
+    "désormais": [
+      "дэзормэ́",
+      "теперь, отныне"
+    ],
+    "développant": [
+      "дэвёлопа́̃",
+      "en développant — проявляя"
+    ],
+    "effet": [
+      "эфэ́",
+      "en effet — в самом деле"
+    ],
+    "elle": [
+      "э́ль",
+      "она, Дэвис"
+    ],
+    "elle-même": [
+      "эль мэ́м",
+      "сама; à elle-même — самой себе"
+    ],
+    "en": [
+      "а́̃",
+      "en effet — действительно; en développant — проявляя"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "espèce": [
+      "эспэ́с",
+      "вид; cette espèce de — этот какой-то"
+    ],
+    "est": [
+      "э́",
+      "есть, является"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "причастие avoir; eu peur — испугалась"
+    ],
+    "examinait": [
+      "экзаминэ́",
+      "рассматривала"
+    ],
+    "exemple": [
+      "эгза́̃пль",
+      "par exemple ! — вот так штука!, удивление"
+    ],
+    "faisant": [
+      "фёза́̃",
+      "совершающие; participe présent от faire"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "femme-détective": [
+      "фам дэтэкти́в",
+      "женщина-детектив"
+    ],
+    "fit-elle": [
+      "фит э́ль",
+      "сказала она; авторская вставка"
+    ],
+    "fixage": [
+      "фикса́ж",
+      "закрепление; bain de fixage — закрепляющий раствор"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч, детектив"
+    ],
+    "grande": [
+      "гра́̃д",
+      "в grande dame — знатная, светская"
+    ],
+    "haut": [
+      "о́",
+      "в tout haut — вслух"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "il": [
+      "и́ль",
+      "безличное подлежащее в il semble"
+    ],
+    "inconnues": [
+      "э̃коню́",
+      "незнакомые; женский род множественного числа"
+    ],
+    "instinctivement": [
+      "э̃стэ̃ктивма́̃",
+      "инстинктивно"
+    ],
+    "j'ai": [
+      "жэ́",
+      "я; вспомогательный avoir в j’ai eu peur"
+    ],
+    "jetait": [
+      "жётэ́",
+      "бросала; jetait un coup d’œil — бросала взгляд"
+    ],
+    "l'avouer": [
+      "лавуэ́",
+      "признаться в этом; se l’avouer — признаться себе"
+    ],
+    "l'eau": [
+      "ло́",
+      "вода с артиклем"
+    ],
+    "l'excellente": [
+      "лэксэла́̃т",
+      "добрейшая, славная; прилагательное с артиклем"
+    ],
+    "l'idée": [
+      "лидэ́",
+      "мысль с артиклем; à l’idée — при мысли"
+    ],
+    "l'ombre": [
+      "ло́̃бр",
+      "мрак, тень с артиклем"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lavé": [
+      "лавэ́",
+      "промытый; avoir lavé — промыв"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "ле́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "léger": [
+      "лежэ́",
+      "лёгкий"
+    ],
+    "machinalement": [
+      "машинальма́̃",
+      "машинально"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение madame; здесь миссис"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент; à ce moment — в эту минуту"
+    ],
+    "monologua": [
+      "монолога́",
+      "проговорила про себя; passé simple"
+    ],
+    "mystérieusement": [
+      "мистэрьёзма́̃",
+      "загадочно"
+    ],
+    "même": [
+      "мэ́м",
+      "даже, более того"
+    ],
+    "navire": [
+      "нави́р",
+      "корабль"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания ne… pas, ne… rien"
+    ],
+    "newhaven": [
+      "ньюхэ́йвэн",
+      "Ньюхейвен, порт"
+    ],
+    "noire": [
+      "нуа́р",
+      "тёмная, чёрная"
+    ],
+    "nom": [
+      "но́̃",
+      "название"
+    ],
+    "nuque": [
+      "ню́к",
+      "затылок, задняя сторона шеи"
+    ],
+    "nécessairement": [
+      "нэсэсэрма́̃",
+      "неизбежно, по необходимости"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённое подлежащее; on croirait — можно подумать"
+    ],
+    "or": [
+      "о́р",
+      "так вот; вводит пояснение"
+    ],
+    "par": [
+      "па́р",
+      "по, кем; судя по снимкам, сделанные им"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "passer": [
+      "пасэ́",
+      "пройти; о дуновении по затылку"
+    ],
+    "pensait": [
+      "па̃сэ́",
+      "думала"
+    ],
+    "personnages": [
+      "пэрсона́ж",
+      "люди, фигуры на снимке"
+    ],
+    "peur": [
+      "пё́р",
+      "страх; avoir peur — бояться"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "plongeait": [
+      "пло̃жэ́",
+      "погружала"
+    ],
+    "plus": [
+      "плю́",
+      "более; plus attentivement — внимательнее"
+    ],
+    "prises": [
+      "при́з",
+      "сделанные, снятые; женский род множественного числа"
+    ],
+    "produire": [
+      "продюи́р",
+      "se produire — произойти"
+    ],
+    "que": [
+      "кё́",
+      "что; также относительное местоимение «который», о снимке"
+    ],
+    "quelque": [
+      "кэ́лькё",
+      "quelque chose — что-то"
+    ],
+    "qui": [
+      "ки́",
+      "который; в voilà qui est — что"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "respirer": [
+      "рэспирэ́",
+      "дышать"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего в отрицании"
+    ],
+    "réfléchir": [
+      "рэфлэши́р",
+      "размышлять"
+    ],
+    "réprima": [
+      "рэприма́",
+      "подавила; passé simple"
+    ],
+    "révélait": [
+      "рэвэлэ́",
+      "обнаруживал, показывал"
+    ],
+    "s'interrompait": [
+      "сэ̃тэромпэ́",
+      "прерывала своё действие"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans vouloir — не желая"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение: se trouver, se produire, se l’avouer"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется, похоже"
+    ],
+    "sensation": [
+      "са̃сасьо́̃",
+      "ощущение"
+    ],
+    "senti": [
+      "са̃ти́",
+      "почувствовала; причастие sentir"
+    ],
+    "si": [
+      "си́",
+      "в comme si — как будто; перед mystérieusement — так"
+    ],
+    "soit": [
+      "суа́",
+      "вспомогательный être в subjonctif passé"
+    ],
+    "son": [
+      "со́̃",
+      "свой; о дрожи Дэвис, также son cher collègue — её дорогой коллега"
+    ],
+    "songeait": [
+      "со̃жэ́",
+      "думала, размышляла"
+    ],
+    "sont": [
+      "со́̃",
+      "являются; être, множественное число"
+    ],
+    "souffle": [
+      "су́фль",
+      "дуновение, дыхание"
+    ],
+    "steamers": [
+      "стимё́р",
+      "пароходы"
+    ],
+    "suis-je": [
+      "сюи жё́",
+      "я есть; восклицательная инверсия"
+    ],
+    "sur": [
+      "сю́р",
+      "по, на"
+    ],
+    "surprenant": [
+      "сюрпрёна́̃",
+      "удивительный"
+    ],
+    "suspect": [
+      "сюспэ́",
+      "подозрительное"
+    ],
+    "tournures": [
+      "турню́р",
+      "фигуры, очертания, силуэты"
+    ],
+    "tout": [
+      "ту́",
+      "в tout haut — вслух"
+    ],
+    "traversée": [
+      "травэрсэ́",
+      "морской переход"
+    ],
+    "tressaillement": [
+      "трэсайма́̃",
+      "вздрагивание, дрожь"
+    ],
+    "tressailli": [
+      "трэсайи́",
+      "вздрогнула; причастие tressaillir"
+    ],
+    "trouvé": [
+      "трувэ́",
+      "se soit trouvé — находился, оказался"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "venait de — только что произошло"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот; voilà qui est — вот это действительно"
+    ],
+    "vouloir": [
+      "вулуа́р",
+      "хотеть, желать"
+    ],
+    "voyou": [
+      "вуайу́",
+      "хулиган, проходимец"
+    ],
+    "à": [
+      "а́",
+      "в, к; в penser à и songer à — о"
+    ],
+    "écosse": [
+      "эко́с",
+      "«Шотландия», название парохода"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "éprouvait": [
+      "эпрувэ́",
+      "испытывала"
+    ],
+    "était": [
+      "этэ́",
+      "была; imparfait от être"
+    ],
+    "étrange": [
+      "этра́̃ж",
+      "странное"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "traversée",
+      "pronunciation": "травэрсэ́",
+      "translation": "морской переход",
+      "reversePrompt": "Морской переход; существительное женского рода, единственное число.",
+      "reverseAnswer": "traversée"
+    },
+    {
+      "original": "surprenant",
+      "pronunciation": "сюрпрёна́̃",
+      "translation": "удивительный",
+      "reversePrompt": "Удивительный; прилагательное мужского рода единственного числа.",
+      "reverseAnswer": "surprenant"
+    },
+    {
+      "original": "fixage",
+      "pronunciation": "фикса́ж",
+      "translation": "закрепление",
+      "reversePrompt": "Закрепление изображения в фотографии; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fixage"
+    },
+    {
+      "original": "voyou",
+      "pronunciation": "вуайу́",
+      "translation": "хулиган",
+      "reversePrompt": "Хулиган, проходимец; существительное мужского рода, единственное число.",
+      "reverseAnswer": "voyou"
+    },
+    {
+      "original": "réfléchir",
+      "pronunciation": "рэфлэши́р",
+      "translation": "размышлять",
+      "reversePrompt": "Размышлять; глагол в инфинитиве.",
+      "reverseAnswer": "réfléchir"
+    },
+    {
+      "original": "souffle",
+      "pronunciation": "су́фль",
+      "translation": "дуновение",
+      "reversePrompt": "Дуновение, дыхание как струя воздуха; существительное мужского рода, единственное число.",
+      "reverseAnswer": "souffle"
+    },
+    {
+      "original": "nuque",
+      "pronunciation": "ню́к",
+      "translation": "затылок",
+      "reversePrompt": "Затылок, задняя сторона шеи; существительное женского рода, единственное число.",
+      "reverseAnswer": "nuque"
+    },
+    {
+      "original": "respirer",
+      "pronunciation": "рэспирэ́",
+      "translation": "дышать",
+      "reversePrompt": "Дышать; глагол в инфинитиве.",
+      "reverseAnswer": "respirer"
+    },
+    {
+      "original": "tressaillement",
+      "pronunciation": "трэсайма́̃",
+      "translation": "вздрагивание",
+      "reversePrompt": "Вздрагивание, непроизвольная дрожь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tressaillement"
+    },
+    {
+      "original": "machinalement",
+      "pronunciation": "машинальма́̃",
+      "translation": "машинально",
+      "reversePrompt": "Машинально, автоматически; наречие.",
+      "reverseAnswer": "machinalement"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 2,
+      "kind": "length",
+      "reason": "7 words. Preserve the route description completing the preceding participial construction."
+    },
+    {
+      "fragmentIndex": 10,
+      "kind": "length",
+      "reason": "7 words. Preserve the complete sentence about interrupting her thoughts."
+    },
+    {
+      "fragmentIndex": 13,
+      "kind": "length",
+      "reason": "14 words. Keep the sensed breath and the uncertain impression of hearing breathing together."
+    },
+    {
+      "fragmentIndex": 16,
+      "kind": "length",
+      "reason": "6 words. Preserve the narrative introduction ending in a colon before the next direct speech."
+    },
+    {
+      "fragmentIndex": 19,
+      "kind": "length",
+      "reason": "7 words. Keep the description of her missing colleague together before the next clause."
+    }
+  ]
+}

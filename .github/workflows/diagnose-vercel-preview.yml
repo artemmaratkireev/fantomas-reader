@@ -1,0 +1,80 @@
+name: Diagnose Vercel Preview access
+on:
+  push:
+    branches: [feature/content-publication-pipeline]
+    paths: ['.github/workflows/diagnose-vercel-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    if: github.ref == 'refs/heads/feature/content-publication-pipeline'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --global vercel@54.14.2
+      - name: Report sanitized API and CLI diagnostics only
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_JErzOD6N8HvickbC9sA9ltCR
+          VERCEL_PROJECT_ID: prj_rXxcJJoUXmTP2MeIPcOjb2dwcbDE
+          VERCEL_TELEMETRY_DISABLED: '1'
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import tempfile
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+
+          token = os.environ.get('VERCEL_TOKEN', '').strip()
+          org = os.environ['VERCEL_ORG_ID']
+          project = os.environ['VERCEL_PROJECT_ID']
+          lines = ['## Vercel diagnostics', '', 'Read-only project access and pull; no deployment.', '']
+          if not token:
+              lines.append('Token: missing')
+          else:
+              lines.append('Token: present (value not logged)')
+              probes = [
+                  ('user', '/v2/user'),
+                  ('team', '/teams/' + org),
+                  ('project', '/v9/projects/' + project + '?teamId=' + org),
+              ]
+              for label, path in probes:
+                  try:
+                      request = Request('https://api.vercel.com' + path, headers={'Authorization': 'Bearer ' + token})
+                      with urlopen(request, timeout=20) as response:
+                          status = response.status
+                          if label == 'project':
+                              data = json.load(response)
+                              lines.append('Project identity matches: ' + str(data.get('id') == project))
+                              lines.append('Root directory matches app: ' + str(data.get('rootDirectory') == 'app'))
+                      lines.append(label + ': HTTP ' + str(status))
+                  except HTTPError as error:
+                      lines.append(label + ': HTTP ' + str(error.code))
+                  except Exception:
+                      lines.append(label + ': request failed (details suppressed)')
+              for label, extra in [('default scope', []), ('explicit team scope', ['--scope', org])]:
+                  with tempfile.TemporaryDirectory(prefix='vercel-diagnostic-') as directory:
+                      command = ['vercel', 'pull', '--yes', '--environment=preview', '--git-branch=feature/content-publication-pipeline', '--token', token, '--debug'] + extra
+                      try:
+                          result = subprocess.run(command, cwd=directory, capture_output=True, text=True, timeout=60)
+                          statuses = re.findall(r'#(\d+)\s*←\s*(\d{3})\b', result.stderr)
+                          lines.append(label + ': exit ' + str(result.returncode) + '; HTTP statuses ' + repr(statuses))
+                          if 'Could not retrieve Project Settings' in result.stderr:
+                              lines.append(label + ': project-settings lookup failed')
+                      except Exception:
+                          lines.append(label + ': CLI probe failed (details suppressed)')
+          report = '\n'.join(lines) + '\n'
+          print(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as stream:
+              stream.write(report)
+          PY

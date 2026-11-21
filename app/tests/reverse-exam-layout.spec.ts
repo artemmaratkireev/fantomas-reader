@@ -1,7 +1,18 @@
 import { expect, test } from '@playwright/test'
 
 const url = '/#words?book=le-pendu-de-londres&chapter=le-pendu-de-londres-ch017&part=2&exam=1&mode=reverse'
-const originals = ['apparence', 'gratis', 'employés', 'louche', 'boniments', 'enquête', 'deviné', 'découvrir', 'atelier', 'maîtresse']
+const vocabulary = new Map([
+  ['внешность, внешний вид', 'apparence'],
+  ['бесплатно', 'gratis'],
+  ['служащие, сотрудники', 'employés'],
+  ['подозрительный', 'louche'],
+  ['басни, обманная болтовня', 'boniments'],
+  ['расследование', 'enquête'],
+  ['догадались', 'deviné'],
+  ['выяснить, обнаружить', 'découvrir'],
+  ['ателье, мастерская', 'atelier'],
+  ['любовница', 'maîtresse'],
+])
 
 for (const width of [320, 390, 1280]) {
   test(`Reverse exam input and separate buttons fit a ${width}px viewport`, async ({ page }) => {
@@ -24,25 +35,33 @@ for (const width of [320, 390, 1280]) {
       expect(box!.y).toBeGreaterThanOrEqual(inputBox!.y + inputBox!.height + 11)
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
-    await input.fill('apparence')
+    const prompt = (await label.innerText()).trim()
+    const original = vocabulary.get(prompt)
+    expect(original).toBeDefined()
+    await input.fill(original!)
     await expect(submit).toBeEnabled()
     await input.press('Enter')
-    await expect(label).toHaveText('бесплатно')
+    await expect(page.locator('form > p')).toContainText('Вопрос 2 из 10')
+    await expect(label).not.toHaveText(prompt)
   })
 }
 
 test('Reverse review colors errors red, half-errors yellow, and preserves history', async ({ page }) => {
   await page.goto(url)
   const input = page.locator('#reverse-answer')
-  await input.fill('zzzzzz')
-  await page.getByRole('button', { name: 'Ответить', exact: true }).click()
-  await input.fill('grati')
-  await page.getByRole('button', { name: 'Ответить', exact: true }).click()
-  await input.fill('employés')
-  await page.getByRole('button', { name: 'Пропустить', exact: true }).click()
-  for (const original of originals.slice(3)) {
-    await input.fill(original)
-    await page.getByRole('button', { name: 'Ответить', exact: true }).click()
+  const seen = new Set<string>()
+  for (let i = 0; i < vocabulary.size; i++) {
+    const prompt = (await page.locator('label[for="reverse-answer"]').innerText()).trim()
+    const original = vocabulary.get(prompt)
+    expect(original).toBeDefined()
+    expect(seen.has(prompt)).toBe(false)
+    seen.add(prompt)
+    if (original === 'employés') {
+      await page.getByRole('button', { name: 'Пропустить', exact: true }).click()
+    } else {
+      await input.fill(original === 'apparence' ? 'zzzzzz' : original === 'gratis' ? 'grati' : original!)
+      await page.getByRole('button', { name: 'Ответить', exact: true }).click()
+    }
   }
   await expect(page.getByText('Оценка: 7.5/10.', { exact: true })).toBeVisible()
   const wrong = page.locator('main > ol > li[data-reverse-points="0"]')
@@ -51,8 +70,9 @@ test('Reverse review colors errors red, half-errors yellow, and preserves histor
   await expect(wrong).toHaveCount(2)
   await expect(half).toHaveCount(1)
   await expect(correct).toHaveCount(7)
+  const skipped = wrong.filter({ has: page.locator('[data-review-role="expected"]').filter({ hasText: /^employés$/ }) })
   await expect(wrong.first().locator('[data-review-role="input"]')).toHaveCSS('color', 'rgb(252, 165, 165)')
-  await expect(wrong.last().locator('[data-review-role="input"]')).toHaveText('—')
+  await expect(skipped.locator('[data-review-role="input"]')).toHaveText('—')
   await expect(half.locator('[data-review-role="input"]')).toHaveCSS('color', 'rgb(253, 224, 71)')
   await expect(correct.first().locator('[data-review-role="input"]')).toHaveCSS('color', 'rgb(255, 255, 255)')
   await expect(half.locator('[data-review-role="expected"]')).toHaveCSS('color', 'rgb(168, 232, 186)')

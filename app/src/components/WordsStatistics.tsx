@@ -1,23 +1,23 @@
 import { useEffect, useState } from 'react'
 import { partVocabulary } from '../lib/partVocabulary'
+import { reverseVocabulary, isChapterComplete } from '../lib/releasedContent'
 import VocabularyExam from './VocabularyExam'
 
 type Part = (typeof partVocabulary)[number]
-const hasReverse = (part: Part) => part.bookId === 'le-pendu-de-londres' && part.chapterId === 'le-pendu-de-londres-ch017' && [1, 2].includes(part.partNumber)
-const reverseWordsPart1 = [
-  { original: 'bénéfices', translation: 'прибыль' },
-  { original: 'lucrative', translation: 'доходная, прибыльная' },
-  { original: 'comptabilité', translation: 'бухгалтерия, бухгалтерский учёт' },
-  { original: 'recettes', translation: 'доходы, поступления' },
-  { original: 'dépenses', translation: 'расходы' },
-  { original: 'surpassé', translation: 'превысили (причастие после ont)' },
-  { original: 'renseignement', translation: 'сведение, информация' },
-  { original: 'accusent', translation: 'показывают, свидетельствуют о' },
-  { original: 'écritures', translation: 'бухгалтерские записи' },
-  { original: 'investigations', translation: 'расследования' },
-] as const
+const hasReverse = (part: Part) => reverseVocabulary(part).length === 10
 const normalize = (text: string) => text.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ')
 const unaccent = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '')
+
+function shuffle<T>(items: readonly T[]): T[] {
+  const result = [...items]
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    const item = result[i]!
+    result[i] = result[j]!
+    result[j] = item
+  }
+  return result
+}
 
 // Count one insertion, deletion, substitution, or adjacent transposition as a typo.
 function oneTypo(a: string, b: string): boolean {
@@ -51,7 +51,7 @@ function ReverseReview({ answers }: { answers: ReverseAnswer[] }) {
 }
 
 function ReverseExam({ target }: { target: Part }) {
-  const reverseWords = target.partNumber === 1 ? reverseWordsPart1 : target.words
+  const [reverseWords, setReverseWords] = useState(() => shuffle(reverseVocabulary(target)))
   const key = `fantomas-reverse-exam:${target.bookId}:${target.chapterId}:${target.partNumber}`
   const [history, setHistory] = useState<ReverseAttempt[]>(() => {
     try {
@@ -96,7 +96,7 @@ function ReverseExam({ target }: { target: Part }) {
     </form> : <>
       <p>Оценка: {totalPoints(answers)}/10.</p>
       {saveFailed && <p role="alert">Не удалось сохранить попытку в этом браузере.</p>}
-      <button type="button" className="nav-btn" onClick={() => { setAnswers([]); setInput('') }}>Пройти ещё раз</button>
+      <button type="button" className="nav-btn" onClick={() => { setReverseWords(shuffle(reverseVocabulary(target))); setAnswers([]); setInput(''); setSaveFailed(false) }}>Пройти ещё раз</button>
       <h2 style={{ marginTop: '32px' }}>Разбор ответов</h2>
       <ReverseReview answers={answers} />
     </>}
@@ -116,8 +116,8 @@ for (const part of partVocabulary) {
   chapterGroups.set(key, group)
 }
 const chapterExams = Array.from(chapterGroups.values()).flatMap((parts) => {
-  // Chapter 17 is still being published; do not offer a whole-chapter exam.
-  if (parts[0]?.chapterId === 'le-pendu-de-londres-ch017') return []
+  const first = parts[0]
+  if (!first || !isChapterComplete(first.bookId, first.chapterId)) return []
   if (parts.reduce((total, part) => total + part.words.length, 0) < 20) return []
   return [parts.reduce((last, part) => part.partNumber > last.partNumber ? part : last)]
 })

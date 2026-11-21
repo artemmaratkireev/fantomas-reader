@@ -1,9 +1,12 @@
 import { chapter16Words } from './chapter16Vocabulary'
+import { mergeReleasedVocabulary } from './releasedContent'
 
 export interface VocabularyWord {
   original: string
   pronunciation: string
   translation: string
+  reverseAnswer?: string
+  reversePrompt?: string
 }
 export type TenWords = readonly [
   VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord, VocabularyWord,
@@ -17,9 +20,9 @@ export interface PartVocabulary {
   partNumber: number
   words: TenWords
 }
-// Add one set per book/chapter/part; each set must contain exactly ten words.
-// Preserve forms found in the source part and translate them in context.
-export const partVocabulary: readonly PartVocabulary[] = [
+// Compatibility data for existing material.
+// Add new parts as content packages, not as manual entries here.
+const legacyVocabulary: readonly PartVocabulary[] = [
   {
     bookId: 'le-pendu-de-londres', bookTitle: 'Le Pendu de Londres',
     chapterId: 'le-pendu-de-londres-ch015', chapterNumber: 15, partNumber: 16,
@@ -154,3 +157,5 @@ export const partVocabulary: readonly PartVocabulary[] = [
     ],
   },
 ]
+
+export const partVocabulary: readonly PartVocabulary[] = mergeReleasedVocabulary(legacyVocabulary)

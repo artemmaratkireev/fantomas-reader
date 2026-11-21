@@ -158,13 +158,19 @@ export async function getPartData(chapterId: string, partNumber: number): Promis
   return { partNumber, connectionNotes, fragments }
 }
 
-export async function lookupGlossaryToken(chapterId: string, rawToken: string): Promise<GlossaryEntry | null> {
+export async function lookupGlossaryToken(chapterId: string, rawToken: string, partNumber?: number): Promise<GlossaryEntry | null> {
   const db = await getDb()
   const key = normalizeToken(rawToken)
   const stmt = db.prepare(
-    'SELECT pronunciation, meaning FROM glossary WHERE chapter_id = ? AND token = ?',
+    `SELECT pronunciation, meaning FROM (
+       SELECT pronunciation, meaning, 0 AS priority FROM part_glossary
+       WHERE chapter_id = ? AND part_number = ? AND token = ?
+       UNION ALL
+       SELECT pronunciation, meaning, 1 AS priority FROM glossary
+       WHERE chapter_id = ? AND token = ?
+     ) ORDER BY priority LIMIT 1`,
   )
-  stmt.bind([chapterId, key])
+  stmt.bind([chapterId, partNumber ?? -1, key, chapterId, key])
   try {
     if (!stmt.step()) return null
     const row = stmt.getAsObject() as { pronunciation: string; meaning: string }

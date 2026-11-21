@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-03.json",
+      "sha256": "6b17b0a783f0643abb4bb38144f5e2d27fbb2782035f5ca997b1d4b495b47b23"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-04.json",
+      "sha256": "19b85f9a0b730f0505023af7e4d3a10d5deef1f299644a0832351711528e0dd9"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-05.json",
+      "sha256": "46dd2bf37fd20464c8302fa7fa41477545a8a560055eab9dd51a26071e81c8ca"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-06.json",
+      "sha256": "5c2832b34ec9f145a2c97f91d19ac44eec170e0c8676d442d4a6021747b8d007"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-07.json",
+      "sha256": "6fc694621bf2289b4fcaf587179836ad07aee5190a9b6f8a672b87f913dd9bd1"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-08.json",
+      "sha256": "351b38dd28e8f360fe867785a32f343c0080ebf190c3f2578ba2a4fc74d6d136"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-09.json",
+      "sha256": "0fa329014b838afb8d73d7c3650b238905bb124d09c1391d0606b16decf37e0e"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-10.json",
+      "sha256": "1e6ff1cfacbf0146d9805724880779407eb19bdfbf6a8f64f17225f29aff12cc"
+    }
+  ]
+}
