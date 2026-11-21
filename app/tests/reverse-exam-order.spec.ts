@@ -35,7 +35,10 @@ test('Every available reverse exam shuffles on entry and restart without losing 
       expect(await page.evaluate(() => Math.random())).toBe(0.999999)
       const first = await completeAttempt(page, 10)
       const saved = await page.locator('details').first().locator('li').allTextContents()
-      const expectedWords = await page.locator('main > ol [data-review-role="expected"]').allTextContents()
+      // Direct review rows only: exclude nested answer lists in attempt history.
+      const currentExpected = page.locator('main > ol > li[data-reverse-points] > [data-review-role="expected"]')
+      await expect(currentExpected).toHaveCount(10)
+      const expectedWords = await currentExpected.allTextContents()
       expect(new Set(expectedWords).size).toBe(10)
       // Zero draws in Fisher-Yates rotate the baseline one position to the left.
       const rotated = [...first.slice(1), first[0]!]
@@ -46,7 +49,8 @@ test('Every available reverse exam shuffles on entry and restart without losing 
       expect(second).toEqual(rotated)
       expect(second).not.toEqual(first)
       expect([...second].sort()).toEqual([...first].sort())
-      const secondWords = await page.locator('main > ol [data-review-role="expected"]').allTextContents()
+      await expect(currentExpected).toHaveCount(10)
+      const secondWords = await currentExpected.allTextContents()
       expect(secondWords).toEqual([...expectedWords.slice(1), expectedWords[0]!])
       await expect(page.locator('details')).toHaveCount(2)
       expect(await page.locator('details').nth(1).locator('li').allTextContents()).toEqual(saved)
@@ -56,6 +60,8 @@ test('Every available reverse exam shuffles on entry and restart without losing 
       expect(await page.evaluate(() => Math.random())).toBe(0)
       const third = await completeAttempt(page, 10)
       expect(third).toEqual(rotated)
+      await expect(currentExpected).toHaveCount(10)
+      expect(await currentExpected.allTextContents()).toEqual(secondWords)
       await expect(page.locator('details')).toHaveCount(3)
       expect(await page.locator('details').nth(2).locator('li').allTextContents()).toEqual(saved)
     })
