@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/retry-verified-preview.yml'
       - 'tools/normalize_vercel_token.py'
+      - 'app/package.json'
   workflow_dispatch:
 permissions:
   contents: read
