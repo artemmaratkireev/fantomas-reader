@@ -49,6 +49,8 @@ jobs:
         run: echo 'Only guidelines changed after a successful verification of the same PR and base. Heavy checks are not required.'
       - uses: actions/checkout@v4
         if: steps.guidelines.outputs.result != 'true'
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-python@v5
         if: steps.guidelines.outputs.result != 'true'
         with:
@@ -97,3 +99,59 @@ jobs:
           name: playwright-results
           path: app/test-results/
           if-no-files-found: ignore
+  vercel-preview:
+    name: Vercel Preview
+    needs: verify
+    if: >-
+      (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'feature/content-publication-pipeline') ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feature/content-publication-pipeline')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      DEPLOY_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      DEPLOY_BRANCH: feature/content-publication-pipeline
+      VERCEL_ORG_ID: team_JErzOD6N8HvickbC9sA9ltCR
+      VERCEL_PROJECT_ID: prj_rXxcJJoUXmTP2MeIPcOjb2dwcbDE
+      DEPLOYMENT_URL_FILE: ${{ runner.temp }}/vercel-preview-url.txt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Decide whether Preview publication is required
+        id: publication
+        run: python3 tools/vercel_preview.py gate
+      - name: Verify token, target project and checked commit
+        if: steps.publication.outputs.required == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: python3 tools/vercel_preview.py preflight
+      - uses: actions/setup-node@v4
+        if: steps.publication.outputs.required == 'true'
+        with:
+          node-version: '24'
+      - name: Install pinned Vercel CLI
+        if: steps.publication.outputs.required == 'true'
+        run: npm install --global vercel@54.14.2
+      - name: Pull Preview configuration and build the checked commit
+        if: steps.publication.outputs.required == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_GIT_COMMIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          vercel pull --yes --environment=preview --git-branch="$DEPLOY_BRANCH" --token="$VERCEL_TOKEN"
+          vercel build --token="$VERCEL_TOKEN"
+      - name: Deploy Preview and report its URL
+        id: deploy
+        if: steps.publication.outputs.required == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          vercel deploy --prebuilt --yes --token="$VERCEL_TOKEN" --meta githubCommitSha="$DEPLOY_SHA" --meta githubCommitRef="$DEPLOY_BRANCH" --meta githubCommitRepo=fantomas-reader --meta githubCommitOrg=artemmaratkireev > "$DEPLOYMENT_URL_FILE"
+          python3 tools/vercel_preview.py url
+      - name: No publication change
+        if: steps.publication.outputs.required != 'true'
+        run: echo 'No release selection or deployment configuration changed; Preview deployment is not required.'
