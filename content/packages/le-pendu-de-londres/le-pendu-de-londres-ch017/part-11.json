@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 13608,
+    "end": 14804
+  },
+  "connectionNotes": [
+    "en développant des photographies assurément prises par lui, avait disparu,",
+    "peut-être était-il mort au moment précis où il les avait prises !",
+    "le cliché aux trois quarts développé, le regarda par transparence.",
+    "Soudain, la pellicule placée d’une certaine façon montrait à Mme Davis le document en positif…",
+    "Начало завершает предложение части 10: Дэвис допускает, что Френч мог погибнуть во время съёмки; это предположение, не установленный факт. Услышав вздох, она окликает неизвестного, но никто не отвечает. Дэвис возвращается к проявлению, различает женскую фигуру и предполагает, что это миссис Гаррик. В конце она рассматривает ещё не полностью проявленный снимок на просвет; часть 12 продолжит изменением положения плёнки. Разделителей сцены внутри части нет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "peut-être était-il mort au moment précis où il les avait prises !",
+      "pronunciation": "пёт этр этэ тиль мор о мома̃ прэси у иль ле завэ при́з!",
+      "translation": "быть может, он погиб как раз в тот миг, когда их снимал!",
+      "explanation": "Peut-être выражает предположение, а не установленный факт гибели Френча. Les обозначает фотографии; prises согласовано с ними.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Cette fois, Mme Davis crut entendre un profond soupir :",
+      "pronunciation": "сэт фуа, мадам дэ́вис крю а̃та̃др э̃ профо̃ супи́р:",
+      "translation": "На этот раз миссис Дэвис показалось, что она услышала глубокий вздох:",
+      "explanation": "Crut — passé simple от croire. Crut entendre сохраняет неуверенность восприятия: ей показалось, что она услышала.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Qui est là ? qui va là ? proféra-t-elle, presque à haute voix…",
+      "pronunciation": "— ки э ля? ки ва ля? профэра тэль, прэск а от вуа́…",
+      "translation": "— Кто здесь? Кто идёт? — произнесла она почти громко…",
+      "explanation": "Qui va là ? — оклик «кто идёт?». Proféra-t-elle — авторская вставка с инверсией; t служит для благозвучия. À haute voix — вслух, громко.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Nul ne lui répondit. Mme Davis, haussant les épaules,",
+      "pronunciation": "нюль нё люи рэпо̃ди. мадам дэ́вис, оса̃ ле зэпо́ль,",
+      "translation": "Никто ей не ответил. Миссис Дэвис, пожав плечами,",
+      "explanation": "Nul ne — никто не; дополнительное pas не требуется. Haussant — participe présent от hausser; hausser les épaules — пожать плечами.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "furieuse contre elle-même, reprit ses travaux :",
+      "pronunciation": "фюрьёз ко̃тр эль мэм, рэпри сэ траво́:",
+      "translation": "сердясь на саму себя, вернулась к работе:",
+      "explanation": "Furieuse contre — сердитая на. Reprit — passé simple от reprendre; travaux здесь работа по проявлению фотографий.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Je suis sotte, disait-elle… et, nerveuse,",
+      "pronunciation": "— жё сюи сот, дизэ тэль… э, нэрвё́з,",
+      "translation": "— Я глупая, — говорила она, — и нервная;",
+      "explanation": "Sotte и nerveuse — формы женского рода. Пунктуация французского исходника сохранена; перевод связывается со следующим фрагментом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "une femme de mon âge ne doit pas se permettre de pareilles fantaisies…",
+      "pronunciation": "юн фам дё мо̃ наж нё дуа па сё пэрмэтр дё парэй фа̃тэзи́…",
+      "translation": "женщина моего возраста не должна позволять себе подобные фантазии…",
+      "explanation": "De mon âge — моего возраста. Se permettre — позволять себе; de заменяет des перед прилагательным во множественном числе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "surtout une femme détective… Mme Davis s’absorba",
+      "pronunciation": "сюрту юн фам дэтэктив… мадам дэ́вис сабсорба́",
+      "translation": "особенно женщина-детектив… Миссис Дэвис погрузилась",
+      "explanation": "Surtout уточняет предыдущее высказывание. S’absorber dans — целиком погрузиться в занятие; дополнение следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "dans le développement d’un nouveau cliché, et l’attrait de ce document",
+      "pronunciation": "да̃ лё дэвёлопма̃ дэ̃ нуво клишэ, э латрэ дё сё докюма́̃",
+      "translation": "в проявление нового снимка, и интерес к этому изображению",
+      "explanation": "Développement и cliché употреблены в фотографическом значении. L’attrait — притягательность; по контексту интерес, который вызвал снимок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "lui fit rapidement oublier ses vagues inquiétudes.",
+      "pronunciation": "люи фи рапидма̃ ублиэ сэ ваг зэ̃кьетю́д.",
+      "translation": "быстро заставил её забыть смутные тревоги.",
+      "explanation": "Faire + infinitif: fit oublier — заставил забыть. Vagues — смутные; это прилагательное к inquiétudes, не существительное «волны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "L’image qui apparaissait dans le bain révélateur",
+      "pronunciation": "лимаж ки апарэсэ да̃ лё бэ̃ рэвэлятё́р",
+      "translation": "Изображение, возникавшее в проявляющем растворе,",
+      "explanation": "Apparaissait — imparfait: постепенное появление изображения. Bain révélateur — проявляющий раствор, не закрепляющий.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "était au plus haut point intéressante.",
+      "pronunciation": "этэ о плю о пуэ̃ э̃тэрэса́̃т.",
+      "translation": "было чрезвычайно интересным.",
+      "explanation": "Au plus haut point — в высшей степени. Intéressante согласовано с image, существительным женского рода.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mme Davis voyait se silhouetter, en traits noirs et précis",
+      "pronunciation": "мадам дэ́вис вуайэ сё силуэтэ, а̃ трэ нуар э прэси́",
+      "translation": "Миссис Дэвис видела, как чёрными и чёткими линиями проступали",
+      "explanation": "Voir + infinitif передаёт наблюдаемое действие. Подлежащее инфинитива — les angles в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "sur la gélatine rose, les angles nets d’une maison,",
+      "pronunciation": "сюр ля желатин роз, ле за̃гль нэ дюн мэзо́̃,",
+      "translation": "на розовой желатине ясные углы дома,",
+      "explanation": "Gélatine — желатиновый слой фотоматериала. Nets здесь чёткие; d’une maison относится к angles.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "puis, surgissant peu à peu – ombre à peine estompée d’abord,",
+      "pronunciation": "пюи, сюржиса̃ пё а пё — о̃бр а пэн эстомпэ дабо́р,",
+      "translation": "затем, возникая понемногу — сначала едва намеченной тенью,",
+      "explanation": "Peu à peu — постепенно. À peine — едва; описывается возникающее на плёнке изображение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mieux précisée ensuite, – se dessinaient à une fenêtre,",
+      "pronunciation": "мьё прэсизэ а̃сюит, — сё дэсинэ а юн фёнэ́тр,",
+      "translation": "потом всё более отчётливо, — вырисовывались у окна,",
+      "explanation": "Mieux précisée согласовано с ombre. Se dessinaient относится к contours далее; множественное число сохранено.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "bien éclairée, en pleine lumière, les contours",
+      "pronunciation": "бье̃ нэклэрэ, а̃ плэн люмьэр, ле ко̃ту́р",
+      "translation": "хорошо освещённого, в ярком свете, очертания",
+      "explanation": "Éclairée согласовано с fenêtre. En pleine lumière — при ярком свете; les contours — подлежащее se dessinaient.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "d’une femme grande et majestueuse",
+      "pronunciation": "дюн фам гра̃д э мажэстюё́з",
+      "translation": "высокой и величественной женщины,",
+      "explanation": "Grande после femme здесь описывает рост. Majestueuse — величественная, статная; оборот дополняет contours.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "dont les traits fins et distingués apparaissaient en négatifs.",
+      "pronunciation": "до̃ ле трэ фэ̃ э дистэ̃гэ апарэсэ а̃ нэгати́ф.",
+      "translation": "чьи тонкие и благородные черты проступали на негативе.",
+      "explanation": "Dont les traits — чьи черты лица. В первом употреблении traits обозначает линии, здесь — черты лица. Написание en négatifs сохранено по исходнику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Par exemple, c’est Mme Garrick ?",
+      "pronunciation": "— пар эгза̃пль, сэ мадам гэ́рик?",
+      "translation": "— Вот так штука, это миссис Гаррик?",
+      "explanation": "Par exemple передаёт удивление, а не вводит пример. Вопросительная интонация сохраняет момент узнавания.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Impatiente de savoir, la femme détective tira du révélateur",
+      "pronunciation": "э̃пасья̃т дё савуар, ля фам дэтэктив тира дю рэвэлятё́р",
+      "translation": "Сгорая от нетерпения узнать, женщина-детектив вынула из проявителя",
+      "explanation": "Impatiente de savoir — нетерпеливо желая узнать. Tira — passé simple от tirer; du = de + le.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "le cliché aux trois quarts développé, le regarda par transparence.",
+      "pronunciation": "лё клишэ о труа кар дэвёлопэ, лё рэгарда пар тра̃спара́̃с.",
+      "translation": "снимок, проявленный на три четверти, и посмотрела его на просвет.",
+      "explanation": "Aux trois quarts — на три четверти. Второе le заменяет cliché; par transparence — на просвет.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "angles": [
+      "а́̃гль",
+      "углы"
+    ],
+    "apparaissaient": [
+      "апарэсэ́",
+      "появлялись, проступали"
+    ],
+    "apparaissait": [
+      "апарэсэ́",
+      "появлялось, проступало"
+    ],
+    "au": [
+      "о́",
+      "à + le; в выражениях au moment и au plus haut point"
+    ],
+    "aux": [
+      "о́",
+      "à + les; aux trois quarts — на три четверти"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательный avoir в plus-que-parfait"
+    ],
+    "bain": [
+      "бэ́̃",
+      "ванна; здесь раствор"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта; cette fois — на этот раз"
+    ],
+    "cliché": [
+      "клишэ́",
+      "фотографический снимок, негатив"
+    ],
+    "contours": [
+      "ко̃ту́р",
+      "очертания"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "на, против; furieuse contre — сердитая на"
+    ],
+    "crut": [
+      "крю́",
+      "подумала; crut entendre — ей показалось, что услышала"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одного, некоего"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; какого-либо предмета, одной"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис, женщина-детектив"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; также замена des перед pareilles"
+    ],
+    "dessinaient": [
+      "дэсинэ́",
+      "se dessinaient — вырисовывались"
+    ],
+    "disait-elle": [
+      "дизэ тэ́ль",
+      "говорила она"
+    ],
+    "distingués": [
+      "дистэ̃гэ́",
+      "благородные, изящные"
+    ],
+    "document": [
+      "докюма́̃",
+      "документ; здесь фотографическое свидетельство"
+    ],
+    "doit": [
+      "дуа́",
+      "должна; форма devoir"
+    ],
+    "dont": [
+      "до́̃",
+      "чьи; dont les traits — чьи черты лица"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из проявителя"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "développement": [
+      "дэвёлопма́̃",
+      "проявление фотоматериала"
+    ],
+    "développé": [
+      "дэвёлопэ́",
+      "проявленный"
+    ],
+    "elle-même": [
+      "эль мэ́м",
+      "сама; contre elle-même — на саму себя"
+    ],
+    "en": [
+      "а́̃",
+      "в, в виде; часть выражений en traits, en pleine lumière, en négatifs"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "затем"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "est": [
+      "э́",
+      "есть; qui est là — кто здесь"
+    ],
+    "estompée": [
+      "эстомпэ́",
+      "размытая, нечётко намеченная"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exemple": [
+      "эгза́̃пль",
+      "par exemple — вот так штука!, удивление"
+    ],
+    "fantaisies": [
+      "фа̃тэзи́",
+      "фантазии, причуды; здесь необоснованные страхи"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fins": [
+      "фэ́̃",
+      "тонкие; о чертах лица"
+    ],
+    "fit": [
+      "фи́",
+      "форма faire; fit oublier — заставил забыть"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "furieuse": [
+      "фюрьё́з",
+      "рассерженная"
+    ],
+    "garrick": [
+      "гэ́рик",
+      "Гаррик, фамилия"
+    ],
+    "grande": [
+      "гра́̃д",
+      "высокая; о росте женщины"
+    ],
+    "gélatine": [
+      "желати́н",
+      "желатина, желатиновый слой фотоматериала"
+    ],
+    "haussant": [
+      "оса́̃",
+      "поднимая; haussant les épaules — пожав плечами"
+    ],
+    "haut": [
+      "о́",
+      "высокий; в выражении au plus haut point"
+    ],
+    "haute": [
+      "о́т",
+      "высокая; à haute voix — вслух, громко"
+    ],
+    "il": [
+      "и́ль",
+      "он; здесь Френч"
+    ],
+    "impatiente": [
+      "э̃пасья́̃т",
+      "нетерпеливая; impatiente de savoir — сгорая от желания узнать"
+    ],
+    "inquiétudes": [
+      "э̃кьетю́д",
+      "тревоги, опасения"
+    ],
+    "intéressante": [
+      "э̃тэрэса́̃т",
+      "интересная"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'attrait": [
+      "латрэ́",
+      "притягательность; интерес к изображению"
+    ],
+    "l'image": [
+      "лима́ж",
+      "изображение с определённым артиклем"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; в le regarda — его, снимок"
+    ],
+    "les": [
+      "ле́",
+      "их, фотографии; также определённый артикль множественного числа"
+    ],
+    "lui": [
+      "люи́",
+      "ей, миссис Дэвис"
+    ],
+    "lumière": [
+      "люмьэ́р",
+      "свет"
+    ],
+    "là": [
+      "ля́",
+      "здесь, там; в оклике — здесь"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "majestueuse": [
+      "мажэстюё́з",
+      "величественная, статная"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше, более отчётливо"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение madame; здесь миссис"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент, миг"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; mon âge — мой возраст"
+    ],
+    "mort": [
+      "мо́р",
+      "мёртвый; était mort — был мёртв, погиб"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nerveuse": [
+      "нэрвё́з",
+      "нервная"
+    ],
+    "nets": [
+      "нэ́",
+      "чёткие, ясно различимые"
+    ],
+    "noirs": [
+      "нуа́р",
+      "чёрные"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый"
+    ],
+    "nul": [
+      "ню́ль",
+      "никто; nul ne — никто не"
+    ],
+    "négatifs": [
+      "нэгати́ф",
+      "негативы; en négatifs — в негативном изображении"
+    ],
+    "ombre": [
+      "о́̃бр",
+      "тень"
+    ],
+    "oublier": [
+      "ублиэ́",
+      "забыть"
+    ],
+    "où": [
+      "у́",
+      "когда; относительное наречие после moment"
+    ],
+    "par": [
+      "па́р",
+      "предлог; par exemple здесь выражает удивление, par transparence — на просвет"
+    ],
+    "pareilles": [
+      "парэ́й",
+      "подобные, такие"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "peine": [
+      "пэ́н",
+      "à peine — едва"
+    ],
+    "permettre": [
+      "пэрмэ́тр",
+      "позволять"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "peut-être": [
+      "пёт э́тр",
+      "быть может, возможно"
+    ],
+    "pleine": [
+      "плэ́н",
+      "полная; en pleine lumière — при ярком свете"
+    ],
+    "plus": [
+      "плю́",
+      "более; au plus haut point — в высшей степени"
+    ],
+    "point": [
+      "пуэ́̃",
+      "степень в выражении au plus haut point"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "prises": [
+      "при́з",
+      "сделанные, снятые; avait prises — снял фотографии"
+    ],
+    "profond": [
+      "профо́̃",
+      "глубокий"
+    ],
+    "proféra-t-elle": [
+      "профэра тэ́ль",
+      "произнесла она; passé simple с инверсией"
+    ],
+    "précis": [
+      "прэси́",
+      "точный, определённый; о линиях — чёткие"
+    ],
+    "précisée": [
+      "прэсизэ́",
+      "уточнённая; здесь более отчётливо обозначенная"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "quarts": [
+      "ка́р",
+      "четверти"
+    ],
+    "qui": [
+      "ки́",
+      "кто в вопросе; который в относительном придаточном"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "regarda": [
+      "рэгарда́",
+      "посмотрела, рассмотрела"
+    ],
+    "reprit": [
+      "рэпри́",
+      "возобновила, вернулась к занятию"
+    ],
+    "rose": [
+      "ро́з",
+      "розовая"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил; nul ne lui répondit — никто ей не ответил"
+    ],
+    "révélateur": [
+      "рэвэлятё́р",
+      "проявляющий; как существительное — проявитель"
+    ],
+    "s'absorba": [
+      "сабсорба́",
+      "целиком погрузилась в занятие"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать, узнать"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение; se permettre — позволять себе, se dessiner — вырисовываться"
+    ],
+    "ses": [
+      "сэ́",
+      "свои; её"
+    ],
+    "silhouetter": [
+      "силуэтэ́",
+      "se silhouetter — вырисовываться силуэтом"
+    ],
+    "sotte": [
+      "со́т",
+      "глупая"
+    ],
+    "soupir": [
+      "супи́р",
+      "вздох"
+    ],
+    "suis": [
+      "сюи́",
+      "есть; je suis — я являюсь"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surgissant": [
+      "сюржиса́̃",
+      "возникая, выступая"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "tira": [
+      "тира́",
+      "вынула, извлекла; passé simple от tirer"
+    ],
+    "traits": [
+      "трэ́",
+      "линии изображения; в les traits fins — тонкие черты лица"
+    ],
+    "transparence": [
+      "тра̃спара́̃с",
+      "прозрачность; par transparence — на просвет"
+    ],
+    "travaux": [
+      "траво́",
+      "работы; здесь работа по проявлению снимков"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "va": [
+      "ва́",
+      "идёт; форма aller"
+    ],
+    "vagues": [
+      "ва́г",
+      "смутные, неопределённые"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "voyait": [
+      "вуайэ́",
+      "видела"
+    ],
+    "à": [
+      "а́",
+      "предлог; в, у, при; часть устойчивых выражений"
+    ],
+    "âge": [
+      "а́ж",
+      "возраст"
+    ],
+    "éclairée": [
+      "эклэрэ́",
+      "освещённая"
+    ],
+    "épaules": [
+      "эпо́ль",
+      "плечи"
+    ],
+    "était": [
+      "этэ́",
+      "было; imparfait от être"
+    ],
+    "était-il": [
+      "этэ ти́ль",
+      "был ли он; инверсия после peut-être, здесь «быть может, он был»"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "soupir",
+      "pronunciation": "супи́р",
+      "translation": "вздох",
+      "reversePrompt": "Вздох; существительное мужского рода, единственное число.",
+      "reverseAnswer": "soupir"
+    },
+    {
+      "original": "épaules",
+      "pronunciation": "эпо́ль",
+      "translation": "плечи",
+      "reversePrompt": "Плечи; существительное женского рода, множественное число.",
+      "reverseAnswer": "épaules"
+    },
+    {
+      "original": "furieuse",
+      "pronunciation": "фюрьё́з",
+      "translation": "рассерженная",
+      "reversePrompt": "Рассерженная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "furieuse"
+    },
+    {
+      "original": "permettre",
+      "pronunciation": "пэрмэ́тр",
+      "translation": "позволять",
+      "reversePrompt": "Позволять; глагол в инфинитиве.",
+      "reverseAnswer": "permettre"
+    },
+    {
+      "original": "développement",
+      "pronunciation": "дэвёлопма́̃",
+      "translation": "проявление",
+      "reversePrompt": "Проявление фотоматериала; существительное мужского рода, единственное число.",
+      "reverseAnswer": "développement"
+    },
+    {
+      "original": "oublier",
+      "pronunciation": "ублиэ́",
+      "translation": "забыть",
+      "reversePrompt": "Забыть; глагол в инфинитиве.",
+      "reverseAnswer": "oublier"
+    },
+    {
+      "original": "inquiétudes",
+      "pronunciation": "э̃кьетю́д",
+      "translation": "тревоги",
+      "reversePrompt": "Тревоги, опасения; существительное женского рода, множественное число.",
+      "reverseAnswer": "inquiétudes"
+    },
+    {
+      "original": "fenêtre",
+      "pronunciation": "фёнэ́тр",
+      "translation": "окно",
+      "reversePrompt": "Окно; существительное женского рода, единственное число.",
+      "reverseAnswer": "fenêtre"
+    },
+    {
+      "original": "contours",
+      "pronunciation": "ко̃ту́р",
+      "translation": "очертания",
+      "reversePrompt": "Очертания, контуры; существительное мужского рода, множественное число.",
+      "reverseAnswer": "contours"
+    },
+    {
+      "original": "majestueuse",
+      "pronunciation": "мажэстюё́з",
+      "translation": "величественная",
+      "reversePrompt": "Величественная, статная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "majestueuse"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 5,
+      "kind": "length",
+      "reason": "6 words. Preserve the concluding description of her anger and the return to work before the colon introducing direct speech."
+    },
+    {
+      "fragmentIndex": 6,
+      "kind": "length",
+      "reason": "6 words. Keep the self-reproach and parenthetical reporting clause together before the general statement about a woman of her age."
+    },
+    {
+      "fragmentIndex": 7,
+      "kind": "length",
+      "reason": "13 words. Keep the complete modal construction ne doit pas se permettre and its object together."
+    },
+    {
+      "fragmentIndex": 8,
+      "kind": "length",
+      "reason": "7 words. Preserve the short emphatic end of direct speech and the narrative transition; the following fragment supplies the complement of s’absorba."
+    },
+    {
+      "fragmentIndex": 10,
+      "kind": "length",
+      "reason": "7 words. Complete the causative construction lui fit oublier and its object without separating the noun phrase vagues inquiétudes."
+    },
+    {
+      "fragmentIndex": 11,
+      "kind": "length",
+      "reason": "7 words. Preserve the subject and relative clause describing the developing image; the predicate continues in the next fragment."
+    },
+    {
+      "fragmentIndex": 12,
+      "kind": "length",
+      "reason": "6 words. Keep the idiom au plus haut point with its adjective to complete the preceding subject."
+    },
+    {
+      "fragmentIndex": 17,
+      "kind": "length",
+      "reason": "7 words. Keep the lighting description and introduce the delayed subject les contours, whose complement follows."
+    },
+    {
+      "fragmentIndex": 18,
+      "kind": "length",
+      "reason": "5 words. Preserve the complete noun phrase d’une femme grande et majestueuse before its relative clause."
+    },
+    {
+      "fragmentIndex": 20,
+      "kind": "length",
+      "reason": "5 words. Preserve the complete direct-speech question identifying Mme Garrick."
+    }
+  ]
+}
