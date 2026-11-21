@@ -1,0 +1,85 @@
+name: Prepare editorial packages
+on:
+  push:
+    paths:
+      - 'content/editorial/**'
+      - 'content/packages/**'
+      - 'content/books/**/*.md'
+      - 'tools/import_editorial_markdown.py'
+      - 'tools/content_packages.py'
+      - 'tests/test_editorial*.py'
+      - '.github/workflows/prepare-editorial-packages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: prepare-editorial-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test editorial processing and artifact preparation
+        run: python3 -m unittest discover -s tests -p 'test_editorial*.py' -v
+      - name: Prepare validated packages without changing the repository
+        env:
+          PYTHONPATH: tools
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path, PurePosixPath
+          import tempfile
+          from import_editorial_markdown import convert
+
+          root = Path.cwd().resolve()
+          runner = Path(os.environ["RUNNER_TEMP"]).resolve(strict=True)
+          if runner.is_relative_to(root):
+              raise ValueError("Artifact directory must be outside the repository")
+          output = runner / "editorial-packages"
+          if output.exists():
+              raise ValueError("Artifact directory already exists")
+          inputs = sorted((root / "content/editorial").glob("*/*/part-*.md"))
+          if not inputs:
+              raise ValueError("No editorial Markdown files found")
+          with tempfile.TemporaryDirectory(prefix="prepare-editorial-", dir=runner) as temporary:
+              bundle = Path(temporary) / "bundle"
+              bundle.mkdir()
+              reports = []
+              for markdown in inputs:
+                  data, report = convert(markdown, root)
+                  relative = PurePosixPath(report["outputPath"])
+                  if relative.is_absolute() or ".." in relative.parts or not str(relative).startswith("content/packages/"):
+                      raise ValueError("Unsafe package output path")
+                  committed = root / str(relative)
+                  if committed.exists() and json.loads(committed.read_text(encoding="utf-8")) != data:
+                      raise ValueError("Committed package differs from Markdown: " + str(relative))
+                  package = bundle / str(relative)
+                  package.parent.mkdir(parents=True, exist_ok=True)
+                  with package.open("x", encoding="utf-8", newline="\n") as stream:
+                      stream.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+                  package.with_suffix(".validation.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                  reports.append(report)
+              manifest = dict(commit=os.environ["GITHUB_SHA"], packages=reports)
+              (bundle / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              bundle.rename(output)
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as stream:
+                  stream.write("## Editorial packages prepared\n\nValidated packages: " + str(len(reports)) + ".\n\nDownload the workflow artifact to review JSON and validation reports. No repository files were changed or committed; release.json was not modified.\n")
+          print(json.dumps(dict(prepared=len(reports), commit=os.environ["GITHUB_SHA"], artifactDirectory=str(output))))
+          PY
+      - name: Upload validated JSON and provenance reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-packages-${{ github.sha }}
+          path: ${{ runner.temp }}/editorial-packages/
+          if-no-files-found: error
+          retention-days: 14
