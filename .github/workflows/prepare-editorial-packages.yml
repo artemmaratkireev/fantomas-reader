@@ -8,6 +8,7 @@ on:
       - 'tools/import_editorial_markdown.py'
       - 'tools/content_packages.py'
       - 'tools/save_editorial_packages.py'
+      - 'tools/auto_preview_release.py'
       - 'tests/test_editorial*.py'
       - '.github/workflows/prepare-editorial-packages.yml'
   workflow_dispatch:
@@ -89,6 +90,9 @@ jobs:
     if: github.ref == 'refs/heads/feature/content-publication-pipeline'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      sha: ${{ steps.save.outputs.sha }}
+      changed: ${{ steps.stage.outputs.changed }}
     permissions:
       contents: write
     env:
@@ -138,6 +142,7 @@ jobs:
         if: steps.stage.outputs.changed == 'true'
         working-directory: app
       - name: Commit and push packages only after all checks pass
+        id: save
         if: steps.stage.outputs.changed == 'true'
         run: |
           python3 tools/save_editorial_packages.py commit "$RUNNER_TEMP/prepared-editorial-input" --expected "$SOURCE_SHA" --branch "$TARGET_BRANCH" > "$RUNNER_TEMP/editorial-save.json"
@@ -145,6 +150,8 @@ jobs:
           import json, os
           from pathlib import Path
           sha = json.loads((Path(os.environ["RUNNER_TEMP"]) / "editorial-save.json").read_text())["commit"]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as stream:
+              stream.write("sha=" + sha + "\n")
           url = os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/commit/" + sha
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
               stream.write("## Generated content commit\n\n[" + sha + "](" + url + ")\n\nGenerated state passed checks before this commit. release.json was not changed.\n")
@@ -159,3 +166,103 @@ jobs:
           name: generated-state-test-results-${{ github.sha }}
           path: app/test-results/
           if-no-files-found: ignore
+  select-preview-release:
+    needs: commit-packages
+    if: github.event_name == 'push' && github.ref == 'refs/heads/feature/content-publication-pipeline' && needs.commit-packages.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.release.outputs.sha }}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PACKAGE_SHA: ${{ needs.commit-packages.outputs.sha }}
+      SOURCE_SHA: ${{ github.sha }}
+      TARGET_BRANCH: feature/content-publication-pipeline
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.commit-packages.outputs.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage hash-bound release from newly generated packages only
+        run: python3 tools/auto_preview_release.py stage --expected "$PACKAGE_SHA" --source "$SOURCE_SHA" --branch "$TARGET_BRANCH" --plan "$RUNNER_TEMP/preview-release-plan.json"
+      - name: Verify selected release and regenerate database
+        run: |
+          python3 tools/content_selection.py
+          python3 tools/validate_library.py
+          python3 tools/build_library_sqlite.py
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - run: npm run lint
+        working-directory: app
+      - run: npx playwright install --with-deps chromium
+        working-directory: app
+      - run: npm run test:e2e
+        working-directory: app
+      - name: Commit release only after all selected-state checks pass
+        id: release
+        run: |
+          git restore -- app/public/library.sqlite
+          python3 tools/auto_preview_release.py commit --expected "$PACKAGE_SHA" --source "$SOURCE_SHA" --branch "$TARGET_BRANCH" --plan "$RUNNER_TEMP/preview-release-plan.json"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: preview-release-test-results-${{ github.sha }}
+          path: app/test-results/
+          if-no-files-found: ignore
+  editorial-vercel-preview:
+    name: Editorial Vercel Preview
+    needs: select-preview-release
+    if: github.ref == 'refs/heads/feature/content-publication-pipeline' && needs.select-preview-release.outputs.sha != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      DEPLOY_SHA: ${{ needs.select-preview-release.outputs.sha }}
+      DEPLOY_BRANCH: feature/content-publication-pipeline
+      VERCEL_ORG_ID: team_JErzOD6N8HvickbC9sA9ltCR
+      VERCEL_PROJECT_ID: prj_rXxcJJoUXmTP2MeIPcOjb2dwcbDE
+      DEPLOYMENT_URL_FILE: ${{ runner.temp }}/vercel-preview-url.txt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.select-preview-release.outputs.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify token, project and checked release commit
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: python3 tools/vercel_preview.py preflight
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned Vercel CLI
+        run: npm install --global vercel@54.14.2
+      - name: Build Preview from the checked release
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_GIT_COMMIT_SHA: ${{ needs.select-preview-release.outputs.sha }}
+        run: |
+          vercel pull --yes --environment=preview --git-branch="$DEPLOY_BRANCH" --token="$VERCEL_TOKEN"
+          vercel build --token="$VERCEL_TOKEN"
+      - name: Recheck branch and deploy Preview
+        id: deploy
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          python3 tools/vercel_preview.py preflight
+          vercel deploy --prebuilt --yes --token="$VERCEL_TOKEN" --meta githubCommitSha="$DEPLOY_SHA" --meta githubCommitRef="$DEPLOY_BRANCH" --meta githubCommitRepo=fantomas-reader --meta githubCommitOrg=artemmaratkireev > "$DEPLOYMENT_URL_FILE"
+          python3 tools/vercel_preview.py url
