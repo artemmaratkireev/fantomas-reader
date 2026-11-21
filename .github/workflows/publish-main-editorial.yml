@@ -1,0 +1,86 @@
+name: Publish main editorial Markdown
+on:
+  push:
+    branches: [main]
+    paths: ['content/editorial/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: main-editorial-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      SOURCE_SHA: ${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare only newly authored Markdown and pinned release
+        id: stage
+        run: |
+          python3 tools/publish_main_editorial.py stage --expected "$SOURCE_SHA" --plan "$RUNNER_TEMP/main-editorial-plan.json" > "$RUNNER_TEMP/main-editorial-stage.json"
+          python3 -c 'import json,os; from pathlib import Path; data=json.loads((Path(os.environ["RUNNER_TEMP"])/"main-editorial-stage.json").read_text()); print("changed=" + str(data["changed"]).lower())' >> "$GITHUB_OUTPUT"
+      - name: Verify legacy integrity and selected content
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          python3 tools/validate_library.py
+          python3 tools/build_library_sqlite.py
+          git diff --exit-code -- app/public/library.sqlite
+          python3 tools/content_selection.py
+          python3 tools/compile_content.py --output-dir "$RUNNER_TEMP/main-editorial-build"
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - uses: actions/setup-node@v4
+        if: steps.stage.outputs.changed == 'true'
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npm run lint
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npx playwright install --with-deps chromium
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npm run test:e2e
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - run: npm run build
+        if: steps.stage.outputs.changed == 'true'
+        working-directory: app
+      - name: Save exact checked packages and release atomically
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          python3 tools/publish_main_editorial.py commit --expected "$SOURCE_SHA" --plan "$RUNNER_TEMP/main-editorial-plan.json" > "$RUNNER_TEMP/main-editorial-result.json"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads((Path(os.environ["RUNNER_TEMP"])/"main-editorial-result.json").read_text())
+          url = os.environ["GITHUB_SERVER_URL"] + "/" + os.environ["GITHUB_REPOSITORY"] + "/commit/" + result["sha"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
+              stream.write("## Checked main release commit\n\n" + url + "\n\nProduction deployment readiness must be verified separately in Vercel.\n")
+          PY
+      - name: Report no eligible editorial additions
+        if: steps.stage.outputs.changed != 'true'
+        run: echo 'No publication. Source commit must add only new editorial Markdown files.'
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: main-editorial-failure-${{ github.sha }}
+          path: app/test-results/
+          if-no-files-found: ignore
