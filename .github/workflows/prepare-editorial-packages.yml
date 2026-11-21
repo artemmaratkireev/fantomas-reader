@@ -9,6 +9,7 @@ on:
       - 'tools/content_packages.py'
       - 'tools/save_editorial_packages.py'
       - 'tools/auto_preview_release.py'
+      - 'tools/normalize_vercel_token.py'
       - 'tests/test_editorial*.py'
       - '.github/workflows/prepare-editorial-packages.yml'
   workflow_dispatch:
@@ -241,9 +242,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify token, project and checked release commit
+      - name: Normalize and mask token once
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: python3 tools/normalize_vercel_token.py
+      - name: Verify token, project and checked release commit
         run: python3 tools/vercel_preview.py preflight
       - uses: actions/setup-node@v4
         with:
@@ -252,15 +255,12 @@ jobs:
         run: npm install --global vercel@54.14.2
       - name: Build Preview from the checked release
         env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_GIT_COMMIT_SHA: ${{ needs.select-preview-release.outputs.sha }}
         run: |
           vercel pull --yes --environment=preview --git-branch="$DEPLOY_BRANCH" --token="$VERCEL_TOKEN"
           vercel build --token="$VERCEL_TOKEN"
       - name: Recheck branch and deploy Preview
         id: deploy
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
           python3 tools/vercel_preview.py preflight
           export DEPLOYMENT_URL_FILE="$RUNNER_TEMP/vercel-preview-url.txt"
