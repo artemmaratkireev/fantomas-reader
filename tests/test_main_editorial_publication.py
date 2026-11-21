@@ -3,7 +3,9 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -17,11 +19,53 @@ PACKAGE = "content/packages/book/chapter/part-11.json"
 
 
 class MainEditorialTests(unittest.TestCase):
-    def test_only_added_editorial_files_are_eligible(self):
-        self.assertEqual(publisher.editorial_inputs("A\t" + MD), [MD])
-        for changes in ["", "M\t" + MD, "D\t" + MD, "A\t" + MD + "\nM\tapp/src/App.tsx", "A\tcontent/editorial/../chapter/part-11.md", "A\tcontent/release.json", "A\t" + PACKAGE]:
+    def test_only_added_or_modified_editorial_files_are_eligible(self):
+        for status in ["A", "M"]:
+            with self.subTest(status=status):
+                self.assertEqual(publisher.editorial_inputs(status + "\t" + MD), [MD])
+        other = MD.replace("part-11", "part-12")
+        self.assertEqual(publisher.editorial_inputs("M\t" + other + "\nA\t" + MD), [MD, other])
+        for changes in ["", "D\t" + MD, "T\t" + MD, "R100\t" + MD + "\t" + other, "A\t" + MD + "\nM\tapp/src/App.tsx", "A\tcontent/editorial/../chapter/part-11.md", "A\tcontent/release.json", "A\t" + PACKAGE]:
             with self.subTest(changes=changes):
                 self.assertEqual(publisher.editorial_inputs(changes), [])
+
+    def check_existing_publication(self, existing_package=False, existing_pin=False):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            content = root / "content"
+            content.mkdir()
+            relative = PACKAGE[len("content/"):]
+            manifest = {"packages": [{"path": relative, "sha256": "old"}] if existing_pin else []}
+            release = content / "release.json"
+            release.write_text(json.dumps(manifest), encoding="utf-8")
+            original = release.read_bytes()
+            package = root / PACKAGE
+            if existing_package:
+                package.parent.mkdir(parents=True)
+                package.write_text("existing package", encoding="utf-8")
+            plan = root / "plan.json"
+            data = {"bookId": "book", "chapterId": "chapter", "partNumber": 11}
+            modules = {
+                "import_editorial_markdown": SimpleNamespace(convert=lambda *args: (data, {"outputPath": PACKAGE, "packageSha256": "new"})),
+                "content_packages": SimpleNamespace(read_json=lambda path: json.loads(path.read_text())),
+                "content_selection": SimpleNamespace(load_selection=lambda *args: None),
+            }
+            with patch.dict(sys.modules, modules), patch.object(publisher, "guard"), patch.object(publisher, "git", side_effect=["", "M\t" + MD]), patch.object(Path, "cwd", return_value=root):
+                expected_error = "Only new canonical packages" if existing_package else "existing release pin"
+                with self.assertRaisesRegex(ValueError, expected_error):
+                    publisher.stage(SHA, plan)
+            self.assertEqual(release.read_bytes(), original)
+            self.assertFalse(plan.exists())
+            if existing_package:
+                self.assertEqual(package.read_text(), "existing package")
+            else:
+                self.assertFalse(package.exists())
+
+    def test_modified_markdown_cannot_overwrite_existing_package(self):
+        self.check_existing_publication(existing_package=True)
+
+    def test_modified_markdown_cannot_replace_release_pin(self):
+        self.check_existing_publication(existing_pin=True)
 
     def test_guard_requires_immutable_current_main(self):
         with patch.object(publisher, "git", side_effect=[SHA, SHA + " refs/heads/main"]):

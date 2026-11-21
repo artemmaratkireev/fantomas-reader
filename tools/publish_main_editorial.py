@@ -25,7 +25,7 @@ def editorial_inputs(changes):
     rows = changes.splitlines()
     if not rows:
         return []
-    pattern = r"A\t(content/editorial/[a-z0-9-]+/[a-z0-9-]+/part-[0-9]{2,}\.md)"
+    pattern = r"[AM]\t(content/editorial/[a-z0-9-]+/[a-z0-9-]+/part-[0-9]{2,}\.md)"
     matches = [re.fullmatch(pattern, row) for row in rows]
     if not all(matches):
         return []
