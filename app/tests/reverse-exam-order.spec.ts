@@ -17,6 +17,10 @@ async function completeAttempt(page: Page, size: number) {
 
 test('Every available reverse exam shuffles on entry and restart without losing words or history', async ({ page }) => {
   test.setTimeout(180_000)
+  // Reinstall before application startup on every document; sessionStorage survives navigation.
+  await page.addInitScript(() => {
+    Math.random = () => Number(sessionStorage.getItem('reverse-exam-test-rng') ?? '0.999999')
+  })
   await page.goto('/#words')
   await expect(page.getByRole('heading', { name: 'Слова', exact: true })).toBeVisible()
   const links = await page.getByRole('link', { name: 'Экзамен (обратный)', exact: true }).evaluateAll(nodes => nodes.map(node => node.getAttribute('href')!))
@@ -26,15 +30,17 @@ test('Every available reverse exam shuffles on entry and restart without losing 
       await page.goto('/#words')
       await expect(page.getByRole('heading', { name: 'Слова', exact: true })).toBeVisible()
       // Identity shuffle establishes the reverse exam's own baseline, not the forward vocabulary.
-      await page.evaluate(() => { Math.random = () => 0.999999 })
+      await page.evaluate(() => sessionStorage.setItem('reverse-exam-test-rng', '0.999999'))
       await page.goto(`/${link}`)
+      expect(await page.evaluate(() => Math.random())).toBe(0.999999)
       const first = await completeAttempt(page, 10)
       const saved = await page.locator('details').first().locator('li').allTextContents()
       const expectedWords = await page.locator('main > ol [data-review-role="expected"]').allTextContents()
       expect(new Set(expectedWords).size).toBe(10)
       // Zero draws in Fisher-Yates rotate the baseline one position to the left.
       const rotated = [...first.slice(1), first[0]!]
-      await page.evaluate(() => { Math.random = () => 0 })
+      await page.evaluate(() => sessionStorage.setItem('reverse-exam-test-rng', '0'))
+      expect(await page.evaluate(() => Math.random())).toBe(0)
       await page.getByRole('button', { name: 'Пройти ещё раз', exact: true }).click()
       const second = await completeAttempt(page, 10)
       expect(second).toEqual(rotated)
@@ -46,8 +52,8 @@ test('Every available reverse exam shuffles on entry and restart without losing 
       expect(await page.locator('details').nth(1).locator('li').allTextContents()).toEqual(saved)
       await page.getByRole('link', { name: 'К словам этой части', exact: true }).click()
       await expect(page.getByRole('heading', { name: 'Слова', exact: true })).toBeVisible()
-      await page.evaluate(() => { Math.random = () => 0 })
       await page.goto(`/${link}`)
+      expect(await page.evaluate(() => Math.random())).toBe(0)
       const third = await completeAttempt(page, 10)
       expect(third).toEqual(rotated)
       await expect(page.locator('details')).toHaveCount(3)
