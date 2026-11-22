@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 19324,
+    "end": 20354
+  },
+  "connectionNotes": [
+    "pour tirer une épreuve ?",
+    "L’employé, vêtu d’une longue blouse blanche",
+    "Garrick, madame Davis, a été condamné en dernier ressort…",
+    "Mme Davis ne se laissa pas émouvoir par l’indifférence du magistrat.",
+    "Чарли отвечает на вопрос части 15 о сроке печати. Дэвис уходит и добивается встречи с коронером, который напоминает о приговоре Гаррику. Два разделителя *** оригинала сохранены перед фрагментами 10 и 15. Далее Дэвис потребует пересмотра дела. Расовое обозначение в оригинале историческое; в переводе использовано имя Джоба."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "L’employé, vêtu d’une longue blouse blanche",
+      "pronunciation": "ля̃плуайэ́, вэ́тю дюн ло̃г блуз бля́̃ш",
+      "translation": "Служащий в длинном белом халате,",
+      "explanation": "Vêtu de — одетый в; причастие от vêtir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et dont les mains étaient déjà encombrées de châssis,",
+      "pronunciation": "э до̃ ле мэ̃ зэтэ́ дэжа́ а̃ко̃брэ́ дё шаси́,",
+      "translation": "руки которого уже были заняты кассетами,",
+      "explanation": "Dont les mains — чьи руки; châssis — кассеты для фотоматериалов.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de verres, de photos à demi sèches,",
+      "pronunciation": "дё вэр, дё фото́ а дёми́ сэ́ш,",
+      "translation": "стёклами и наполовину высохшими фотографиями,",
+      "explanation": "À demi — наполовину; sèches согласовано с photos.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "après un rapide regard déclara :",
+      "pronunciation": "апрэ́ зэ̃ рапи́д рэга́р дэкляра́:",
+      "translation": "бросив быстрый взгляд, заявил:",
+      "explanation": "Déclara — passé simple; после перечисления возвращаемся к подлежащему L’employé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Il faut au moins deux heures pour sécher ces pellicules,",
+      "pronunciation": "иль фо о муэ̃ дёз ёр пур сэшэ́ сэ пэликю́ль,",
+      "translation": "— Чтобы высушить эти плёнки, нужно не меньше двух часов,",
+      "explanation": "Il faut — нужно; au moins — не менее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et autant pour tirer les positifs…",
+      "pronunciation": "э ота̃ пур тирэ́ ле позити́ф…",
+      "translation": "и столько же, чтобы напечатать позитивы…",
+      "explanation": "Autant — столько же; tirer — печатать фотографии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— C’est bien, coupa Mme Davis d’un ton sec,",
+      "pronunciation": "сэ бье̃, купа́ мада́м дэ́вис дэ̃ то̃ сэк,",
+      "translation": "— Хорошо, — сухо перебила миссис Дэвис, —",
+      "explanation": "Couper — здесь перебить; d’un ton sec — сухим тоном.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "veuillez me faire ce travail d’urgence,",
+      "pronunciation": "вёйэ́ мё фэр сё трава́й дюржа́̃с,",
+      "translation": "пожалуйста, выполните эту работу срочно,",
+      "explanation": "Veuillez + infinitif — вежливая просьба; d’urgence — срочно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "j’en ai le plus grand besoin.",
+      "pronunciation": "жа̃ нэ лё плю гра̃ бёзуэ́̃.",
+      "translation": "мне это крайне необходимо.",
+      "explanation": "Avoir besoin de — нуждаться в; en заменяет дополнение с de.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Quelques instants après, Mme Davis quittait l’atelier de Sigissimons.",
+      "pronunciation": "кэльк э̃ста̃ запрэ́, мада́м дэ́вис китэ́ лятёлье́ дё сигисимо́̃.",
+      "translation": "Через несколько мгновений миссис Дэвис покидала ателье Сигиссимонса.",
+      "explanation": "Après — спустя; quittait — повествовательный imparfait.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 11,
+      "original": "La femme détective passa devant l’entrée du magasin",
+      "pronunciation": "ля фам дэтэкти́в паса́ дёва̃ ля̃трэ́ дю магазэ́̃",
+      "translation": "Женщина-детектив прошла мимо входа в магазин,",
+      "explanation": "Passer devant — пройти мимо; passa — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "où le nègre était venu reprendre sa faction.",
+      "pronunciation": "у лё нэ́гр этэ́ вёню́ рэпра̃др са факсьо́̃.",
+      "translation": "где Джоб снова занял свой пост.",
+      "explanation": "Était venu — plus-que-parfait; reprendre sa faction — вновь заступить на пост.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mme Davis se trouva alors dans Holborn Viaduct,",
+      "pronunciation": "мада́м дэ́вис сё трува́ алор да̃ хо́лборн ва́йэдакт,",
+      "translation": "Миссис Дэвис оказалась на Холборн-Вайадукт,",
+      "explanation": "Se trouva — оказалась; Holborn Viaduct — название места в Лондоне.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "fit avancer un cab, y monta.",
+      "pronunciation": "фи тава̃сэ́ э̃ каб, и мо̃та́.",
+      "translation": "велела подать кэб и села в него.",
+      "explanation": "Fit avancer — велела подъехать; y заменяет dans le cab.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Vous avez demandé à me voir, madame ?",
+      "pronunciation": "ву завэ́ дёма̃дэ́ а мё вуар, мада́м?",
+      "translation": "— Вы просили принять вас, сударыня?",
+      "explanation": "Demander à voir — просить о встрече; говорит коронер.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 16,
+      "original": "Celle-ci sans s’asseoir, répondit :",
+      "pronunciation": "сэль си са̃ сасуа́р, рэпо̃ди́:",
+      "translation": "Та, не садясь, ответила:",
+      "explanation": "Celle-ci — Дэвис; sans + infinitif — не делая чего-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Monsieur le coroner, je viens de faire une découverte importante.",
+      "pronunciation": "мёсьё́ лё коронэ́р, жё вье̃ дё фэр юн дэкувэ́рт э̃порта́̃т.",
+      "translation": "— Господин коронер, я только что сделала важное открытие.",
+      "explanation": "Venir de + infinitif — только что сделать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Tom Bob…, je veux dire Garrick,",
+      "pronunciation": "том боб, жё вё дир гэ́рик,",
+      "translation": "Том Боб… то есть Гаррик",
+      "explanation": "Je veux dire — я хочу сказать, то есть; самопоправка Дэвис.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "est absolument innocent du meurtre de sa femme…",
+      "pronunciation": "э тапсолюма́̃ иноса̃ дю мёртр дё са фа́м…",
+      "translation": "совершенно невиновен в убийстве своей жены…",
+      "explanation": "Innocent de — невиновный в; du = de + le.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Le coroner ne bronchait pas, un pli soucieux s’imprima sur son front.",
+      "pronunciation": "лё коронэ́р нё бро̃шэ́ па, э̃ пли сусьё́ сэ̃прима́ сюр со̃ фро́̃.",
+      "translation": "Коронер не шелохнулся; тревожная складка легла у него на лбу.",
+      "explanation": "Ne pas broncher — не шелохнуться; s’imprima — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Encore cette affaire, dit-il avec un air ennuyé ;",
+      "pronunciation": "а̃кор сэт афэ́р, дити́ль авэк э̃ нэр а̃нюийэ́;",
+      "translation": "— Опять это дело, — произнёс он с недовольным видом, —",
+      "explanation": "Un air ennuyé — недовольный вид; dit-il — инверсия в словах автора.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Garrick, madame Davis, a été condamné en dernier ressort…",
+      "pronunciation": "гэ́рик, мада́м дэ́вис, а этэ́ ко̃данэ́ а̃ дэрнье́ рэсо́р…",
+      "translation": "приговор Гаррику, миссис Дэвис, вынесен в последней инстанции…",
+      "explanation": "A été condamné — пассивный passé composé; en dernier ressort — в последней инстанции.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir"
+    ],
+    "absolument": [
+      "апсолюма́̃",
+      "совершенно"
+    ],
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "ai": [
+      "э́",
+      "имею; avoir"
+    ],
+    "air": [
+      "э́р",
+      "вид, выражение"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда, затем"
+    ],
+    "après": [
+      "апрэ́",
+      "после, спустя"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autant": [
+      "ота́̃",
+      "столько же"
+    ],
+    "avancer": [
+      "ава̃сэ́",
+      "подъехать, продвинуться"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "авэ́",
+      "вспомогательное avoir"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "потребность"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; также усиление"
+    ],
+    "blanche": [
+      "бля́̃ш",
+      "белая"
+    ],
+    "blouse": [
+      "блу́з",
+      "халат"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bronchait": [
+      "бро̃шэ́",
+      "ne bronchait pas — не шелохнулся"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cab": [
+      "ка́б",
+      "кэб"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "celle-ci": [
+      "сэль си́",
+      "та; Дэвис"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "châssis": [
+      "шаси́",
+      "кассеты для фотоматериалов"
+    ],
+    "condamné": [
+      "ко̃данэ́",
+      "осуждён"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "coupa": [
+      "купа́",
+      "перебила"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'urgence": [
+      "дюржа́̃с",
+      "срочно"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи"
+    ],
+    "demandé": [
+      "дёма̃дэ́",
+      "просили"
+    ],
+    "demi": [
+      "дёми́",
+      "à demi — наполовину"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед; passer devant — пройти мимо"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, которого"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara": [
+      "дэкляра́",
+      "заявил; passé simple"
+    ],
+    "découverte": [
+      "дэкувэ́рт",
+      "открытие"
+    ],
+    "déjà": [
+      "дэжа́",
+      "уже"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "en": [
+      "а́̃",
+      "в; также местоимение"
+    ],
+    "encombrées": [
+      "а̃ко̃брэ́",
+      "занятые, загруженные"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "опять"
+    ],
+    "ennuyé": [
+      "а̃нюийэ́",
+      "недовольный, раздосадованный"
+    ],
+    "est": [
+      "э́",
+      "есть, является"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faction": [
+      "факсьо́̃",
+      "дежурство на посту"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faut": [
+      "фо́",
+      "нужно; falloir"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина; также жена"
+    ],
+    "fit": [
+      "фи́",
+      "сделала; fit avancer — велела подъехать"
+    ],
+    "front": [
+      "фро́̃",
+      "лоб"
+    ],
+    "garrick": [
+      "гэ́рик",
+      "Гаррик"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "holborn": [
+      "хо́лборн",
+      "Холборн; часть названия места"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное подлежащее"
+    ],
+    "importante": [
+      "э̃порта́̃т",
+      "важная"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я в этом"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'atelier": [
+      "лятёлье́",
+      "ателье"
+    ],
+    "l'employé": [
+      "ля̃плуайэ́",
+      "служащий"
+    ],
+    "l'entrée": [
+      "ля̃трэ́",
+      "вход"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа"
+    ],
+    "longue": [
+      "ло́̃г",
+      "длинная"
+    ],
+    "madame": [
+      "мада́м",
+      "сударыня, миссис"
+    ],
+    "magasin": [
+      "магазэ́̃",
+      "магазин"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки, кисти"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "meurtre": [
+      "мё́ртр",
+      "убийство"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moins": [
+      "муэ́̃",
+      "au moins — не менее"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "monta": [
+      "мо̃та́",
+      "села, поднялась"
+    ],
+    "ne": [
+      "нё́",
+      "отрицательная частица"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "историческое расовое обозначение; сегодня оскорбительно"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "passa": [
+      "паса́",
+      "прошла; passé simple"
+    ],
+    "pellicules": [
+      "пэликю́ль",
+      "фотоплёнки"
+    ],
+    "photos": [
+      "фото́",
+      "фотографии"
+    ],
+    "pli": [
+      "пли́",
+      "складка"
+    ],
+    "plus": [
+      "плю́",
+      "более; показатель превосходной степени"
+    ],
+    "positifs": [
+      "позити́ф",
+      "позитивы, отпечатки"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "quelques": [
+      "кэ́льк",
+      "несколько"
+    ],
+    "quittait": [
+      "китэ́",
+      "покидала"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "regard": [
+      "рэга́р",
+      "взгляд"
+    ],
+    "reprendre": [
+      "рэпра́̃др",
+      "возобновить, вновь занять"
+    ],
+    "ressort": [
+      "рэсо́р",
+      "en dernier ressort — в последней инстанции"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответила; passé simple"
+    ],
+    "s'asseoir": [
+      "сасуа́р",
+      "садиться"
+    ],
+    "s'imprima": [
+      "сэ̃прима́",
+      "обозначилась, отпечаталась"
+    ],
+    "sa": [
+      "са́",
+      "свой, его, её"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans + infinitif — не делая"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "sec": [
+      "сэ́к",
+      "сухой"
+    ],
+    "sigissimons": [
+      "сигисимо́̃",
+      "Сигиссимонс"
+    ],
+    "son": [
+      "со́̃",
+      "его, её"
+    ],
+    "soucieux": [
+      "сусьё́",
+      "озабоченный"
+    ],
+    "sur": [
+      "сю́р",
+      "на; revenir sur — вернуться к"
+    ],
+    "sèches": [
+      "сэ́ш",
+      "сухие"
+    ],
+    "sécher": [
+      "сэшэ́",
+      "высушить"
+    ],
+    "tirer": [
+      "тирэ́",
+      "печатать фотографии"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "trouva": [
+      "трува́",
+      "se trouva — оказалась"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venu": [
+      "вёню́",
+      "пришёл; причастие venir"
+    ],
+    "verres": [
+      "вэ́р",
+      "стёкла"
+    ],
+    "veuillez": [
+      "вёйэ́",
+      "будьте добры; просьба"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "viaduct": [
+      "ва́йэдакт",
+      "Вайадукт; часть названия места"
+    ],
+    "viens": [
+      "вье́̃",
+      "viens de — только что сделал"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vêtu": [
+      "вэ́тю",
+      "одетый"
+    ],
+    "y": [
+      "и́",
+      "там, в него"
+    ],
+    "à": [
+      "а́",
+      "к, для; часть оборотов"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "blouse",
+      "pronunciation": "блу́з",
+      "translation": "халат",
+      "reversePrompt": "Халат; существительное женского рода, ед. число.",
+      "reverseAnswer": "blouse"
+    },
+    {
+      "original": "châssis",
+      "pronunciation": "шаси́",
+      "translation": "кассеты",
+      "reversePrompt": "Кассеты для фотоматериалов; существительное мужского рода, мн. число.",
+      "reverseAnswer": "châssis"
+    },
+    {
+      "original": "sécher",
+      "pronunciation": "сэшэ́",
+      "translation": "высушить",
+      "reversePrompt": "Высушить; инфинитив.",
+      "reverseAnswer": "sécher"
+    },
+    {
+      "original": "positifs",
+      "pronunciation": "позити́ф",
+      "translation": "позитивы",
+      "reversePrompt": "Позитивы, фотографические отпечатки; существительное мужского рода, мн. число.",
+      "reverseAnswer": "positifs"
+    },
+    {
+      "original": "travail",
+      "pronunciation": "трава́й",
+      "translation": "работа",
+      "reversePrompt": "Работа; существительное мужского рода, ед. число.",
+      "reverseAnswer": "travail"
+    },
+    {
+      "original": "besoin",
+      "pronunciation": "бёзуэ́̃",
+      "translation": "потребность",
+      "reversePrompt": "Потребность; существительное мужского рода, ед. число.",
+      "reverseAnswer": "besoin"
+    },
+    {
+      "original": "faction",
+      "pronunciation": "факсьо́̃",
+      "translation": "дежурство",
+      "reversePrompt": "Дежурство на посту; существительное женского рода, ед. число.",
+      "reverseAnswer": "faction"
+    },
+    {
+      "original": "découverte",
+      "pronunciation": "дэкувэ́рт",
+      "translation": "открытие",
+      "reversePrompt": "Открытие; существительное женского рода, ед. число.",
+      "reverseAnswer": "découverte"
+    },
+    {
+      "original": "meurtre",
+      "pronunciation": "мё́ртр",
+      "translation": "убийство",
+      "reversePrompt": "Убийство; существительное мужского рода, ед. число.",
+      "reverseAnswer": "meurtre"
+    },
+    {
+      "original": "soucieux",
+      "pronunciation": "сусьё́",
+      "translation": "озабоченный",
+      "reversePrompt": "Озабоченный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "soucieux"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 4,
+      "kind": "length",
+      "reason": "5 words. Keep this short clause or emphatic repetition intact."
+    },
+    {
+      "fragmentIndex": 16,
+      "kind": "length",
+      "reason": "4 words. Keep this short clause or emphatic repetition intact."
+    }
+  ]
+}

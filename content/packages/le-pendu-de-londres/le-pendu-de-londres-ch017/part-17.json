@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 17,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 20355,
+    "end": 21517
+  },
+  "connectionNotes": [
+    "Garrick, madame Davis, a été condamné en dernier ressort…",
+    "Mme Davis ne se laissa pas émouvoir par l’indifférence du magistrat.",
+    "à nouveau devant le jury le procès de Garrick…",
+    "Mme Davis ne s’était pas fait répéter cette invitation.",
+    "Дэвис настаивает на пересмотре и излагает открытия. Коронер соглашается представить фотографии лорду-канцлеру; далее Дэвис возвращается к фотографу. Термины coroner и magistrat instructeur передают обозначения рассказчика, а не утверждение об их юридической тождественности. Пересмотр здесь ещё не назначен: речь о возможном решении."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mme Davis ne se laissa pas émouvoir par l’indifférence du magistrat.",
+      "pronunciation": "мада́м дэ́вис нё сё лэса́ па зэмувуа́р пар лэ̃дифэра́̃с дю мажистра́.",
+      "translation": "Миссис Дэвис не позволила равнодушию судьи поколебать себя.",
+      "explanation": "Ne pas se laisser émouvoir — не поддаться волнению, не дрогнуть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— La révision s’impose, monsieur, affirma-t-elle…",
+      "pronunciation": "ля рэвизьо́̃ сэ̃по́з, мёсьё́, афирма тэ́ль…",
+      "translation": "— Пересмотр необходим, господин коронер, — заявила она…",
+      "explanation": "S’imposer — быть необходимым; affirma-t-elle — инверсия с соединительным t.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "elle s’impose absolument…",
+      "pronunciation": "эль сэ̃поз апсолюма́̃…",
+      "translation": "он совершенно необходим…",
+      "explanation": "Elle заменяет révision; повтор усиливает требование.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "La femme détective alors, racontait par le menu au coroner",
+      "pronunciation": "ля фам дэтэкти́в алор, рако̃тэ́ пар лё мёню́ о коронэ́р",
+      "translation": "Затем женщина-детектив подробно рассказывала коронеру",
+      "explanation": "Par le menu — подробно; запятая после alors сохранена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "les découvertes sensationnelles qu’elle venait de faire ;",
+      "pronunciation": "ле дэкувэ́рт са̃сасьонэ́ль кэль вёнэ́ дё фэ́р;",
+      "translation": "о сенсационных открытиях, которые только что сделала:",
+      "explanation": "Venait de faire — только что сделала относительно прошлого момента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "d’abord l’appareil ayant appartenu à French et ensuite les photographies…",
+      "pronunciation": "дабо́р лапарэ́й эйа̃ апартёню́ а фрэнч э а̃сюи́т ле фотографи́…",
+      "translation": "сначала об аппарате, принадлежавшем Френчу, затем о фотографиях…",
+      "explanation": "Ayant appartenu — participe composé; прежде принадлежал Френчу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "la photographie tout au moins qui lui restait,",
+      "pronunciation": "ля фотографи́ ту то муэ̃ ки люи рэстэ́,",
+      "translation": "по крайней мере о той фотографии, которая у неё оставалась,",
+      "explanation": "Tout au moins — по крайней мере; restait — оставалась.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qu’elle avait trouvée dans cet appareil.",
+      "pronunciation": "кэль авэ́ трувэ́ да̃ сэт апарэ́й.",
+      "translation": "которую она обнаружила в этом аппарате.",
+      "explanation": "Trouvée согласовано с предшествующим прямым дополнением qu’, то есть photographie.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le coroner semblait sortir peu à peu de son apathie naturelle.",
+      "pronunciation": "лё коронэ́р са̃блэ́ сорти́р пё а пё дё со̃ напати́ натюрэ́ль.",
+      "translation": "Коронер словно понемногу выходил из обычной апатии.",
+      "explanation": "Sembler + infinitif — казаться; peu à peu — постепенно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Assurément, il était bien évident qu’en principe",
+      "pronunciation": "асюрэма́̃, иль этэ́ бье̃ нэвида̃ ка̃ прэ̃си́п",
+      "translation": "Конечно, было совершенно очевидно, что в принципе",
+      "explanation": "Bien усиливает évident; qu’en = que + en.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "il lui déplairait de revenir sur cette affaire terminée,",
+      "pronunciation": "иль люи дэплэрэ́ дё рёвёни́р сюр сэт афэ́р тэрминэ́,",
+      "translation": "ему не понравится возвращаться к этому завершённому делу —",
+      "explanation": "Déplairait — conditionnel présent, будущее в прошлом; lui — коронеру.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "juridiquement parlant, mais le magistrat instructeur était aussi un honnête homme,",
+      "pronunciation": "жюридикма́̃ парла̃, мэ лё мажистра́т э̃стрюктё́р этэ́ оси э̃ нонэ́т о́м,",
+      "translation": "завершённому юридически; но следственный судья был также порядочным человеком,",
+      "explanation": "Juridiquement parlant — юридически говоря; терминология сохранена по оригиналу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et quoi qu’il pût lui en coûter d’ennuis personnels",
+      "pronunciation": "э куа киль пю люи а̃ кутэ́ да̃нюи пэрсонэ́ль",
+      "translation": "и каких бы личных неприятностей это ему ни стоило",
+      "explanation": "Quoi que + subjonctif — что бы ни; pût — imparfait du subjonctif.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et de complications dans son existence,",
+      "pronunciation": "э дё ко̃пликасьо́̃ да̃ со̃ нэкзиста́̃с,",
+      "translation": "какими бы осложнениями в его жизни ни обернулось,",
+      "explanation": "Продолжается уступительный оборот quoi qu’il pût… coûter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "il ferait le nécessaire pour permettre aux partisans",
+      "pronunciation": "иль фэрэ́ лё нэсэсэ́р пур пэрмэтр о партиза́̃",
+      "translation": "он сделает всё необходимое, чтобы позволить сторонникам",
+      "explanation": "Ferait — будущее в прошлом; faire le nécessaire — сделать необходимое.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "de l’innocence de Garrick de fournir à la justice",
+      "pronunciation": "дё линоса́̃с дё гэ́рик дё фурни́р а ля жюсти́с",
+      "translation": "невиновности Гаррика представить правосудию",
+      "explanation": "Partisans de l’innocence — убеждённые в невиновности; permettre de fournir — позволить представить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et aux pouvoirs publics toutes les preuves de cette innocence.",
+      "pronunciation": "э о пувуа́р пюбли́к тут ле прёв дё сэт иноса́̃с.",
+      "translation": "и государственным властям все доказательства этой невиновности.",
+      "explanation": "Pouvoirs publics — государственные власти; toutes согласовано с preuves.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Apportez-moi donc ces photographies, demanda-t-il,",
+      "pronunciation": "апортэ муа до̃к сэ фотографи́, дёма̃да ти́ль,",
+      "translation": "— Принесите же мне эти фотографии, — попросил он,",
+      "explanation": "Apportez-moi — повелительное наклонение с местоимением после глагола.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "lorsque Mme Davis eut achevé son récit,",
+      "pronunciation": "лорскё мада́м дэ́вис ю ташёвэ́ со̃ рэси́,",
+      "translation": "когда миссис Дэвис закончила рассказ, —",
+      "explanation": "Eut achevé — passé antérieur: завершение перед действием в passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "je les soumettrai au lord chancelier,",
+      "pronunciation": "жё ле сумэтрэ́ о лор ша̃сёлье́,",
+      "translation": "я представлю их лорду-канцлеру,",
+      "explanation": "Soumettrai — futur simple от soumettre; les — фотографии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et peut-être jugera-t-il de son devoir de renvoyer",
+      "pronunciation": "э пётэ́тр жюжёра ти́ль дё со̃ дёвуа́р дё ра̃вуайэ́",
+      "translation": "и, возможно, он сочтёт своим долгом вновь передать",
+      "explanation": "Jugera-t-il — инверсия после peut-être; juger de son devoir — счесть своим долгом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à nouveau devant le jury le procès de Garrick…",
+      "pronunciation": "а нуво́ дёва̃ лё жюри́ лё просэ́ дё гэ́рик…",
+      "translation": "дело Гаррика на рассмотрение присяжных…",
+      "explanation": "Renvoyer un procès devant le jury — передать дело присяжным; à nouveau — вновь.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absolument": [
+      "апсолюма́̃",
+      "совершенно"
+    ],
+    "achevé": [
+      "ашёвэ́",
+      "закончил"
+    ],
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "affirma-t-elle": [
+      "афирма тэ́ль",
+      "заявила она"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда, затем"
+    ],
+    "apathie": [
+      "апати́",
+      "апатия"
+    ],
+    "appareil": [
+      "апарэ́й",
+      "аппарат"
+    ],
+    "appartenu": [
+      "апартёню́",
+      "принадлежавший"
+    ],
+    "apportez-moi": [
+      "апортэ муа́",
+      "принесите мне"
+    ],
+    "assurément": [
+      "асюрэма́̃",
+      "конечно"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir"
+    ],
+    "ayant": [
+      "эйа́̃",
+      "вспомогательное причастие avoir"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; также усиление"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот; перед гласным"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chancelier": [
+      "ша̃сёлье́",
+      "канцлер"
+    ],
+    "complications": [
+      "ко̃пликасьо́̃",
+      "осложнения"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "coûter": [
+      "кутэ́",
+      "стоить"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'ennuis": [
+      "да̃нюи́",
+      "личных неприятностей; de + ennuis"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи"
+    ],
+    "demanda-t-il": [
+      "дёма̃да ти́ль",
+      "попросил он"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед; passer devant — пройти мимо"
+    ],
+    "devoir": [
+      "дёвуа́р",
+      "долг, обязанность"
+    ],
+    "donc": [
+      "до́̃к",
+      "же; усиление просьбы"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "découvertes": [
+      "дэкувэ́рт",
+      "открытия"
+    ],
+    "déplairait": [
+      "дэплэрэ́",
+      "не понравилось бы"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; также местоимение"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "затем"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "вспомогательное avoir; passé antérieur"
+    ],
+    "existence": [
+      "экзиста́̃с",
+      "жизнь"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина; также жена"
+    ],
+    "ferait": [
+      "фэрэ́",
+      "сделал бы; будущее в прошлом"
+    ],
+    "fournir": [
+      "фурни́р",
+      "представить"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч"
+    ],
+    "garrick": [
+      "гэ́рик",
+      "Гаррик"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "honnête": [
+      "онэ́т",
+      "порядочный"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное подлежащее"
+    ],
+    "innocence": [
+      "иноса́̃с",
+      "невиновность"
+    ],
+    "instructeur": [
+      "э̃стрюктё́р",
+      "magistrat instructeur — следственный судья"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jugera-t-il": [
+      "жюжёра ти́ль",
+      "сочтёт он; инверсия"
+    ],
+    "juridiquement": [
+      "жюридикма́̃",
+      "юридически"
+    ],
+    "jury": [
+      "жюри́",
+      "присяжные"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие"
+    ],
+    "l'appareil": [
+      "лапарэ́й",
+      "аппарат"
+    ],
+    "l'indifférence": [
+      "лэ̃дифэра́̃с",
+      "равнодушие"
+    ],
+    "l'innocence": [
+      "линоса́̃с",
+      "невиновность"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laissa": [
+      "лэса́",
+      "se laissa — позволила себе"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "lorsque": [
+      "ло́рскё",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "ему, ей"
+    ],
+    "magistrat": [
+      "мажистра́",
+      "судья"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "menu": [
+      "мёню́",
+      "par le menu — подробно"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moins": [
+      "муэ́̃",
+      "au moins — не менее"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "naturelle": [
+      "натюрэ́ль",
+      "естественная, обычная"
+    ],
+    "ne": [
+      "нё́",
+      "отрицательная частица"
+    ],
+    "nouveau": [
+      "нуво́",
+      "à nouveau — вновь"
+    ],
+    "nécessaire": [
+      "нэсэсэ́р",
+      "необходимое"
+    ],
+    "par": [
+      "па́р",
+      "кем-либо, чем-либо"
+    ],
+    "parlant": [
+      "парла́̃",
+      "говоря"
+    ],
+    "partisans": [
+      "партиза́̃",
+      "сторонники"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "permettre": [
+      "пэрмэ́тр",
+      "позволить"
+    ],
+    "personnels": [
+      "пэрсонэ́ль",
+      "личные"
+    ],
+    "peu": [
+      "пё́",
+      "peu à peu — постепенно"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "photographie": [
+      "фотографи́",
+      "фотография"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvoirs": [
+      "пувуа́р",
+      "pouvoirs publics — государственные власти"
+    ],
+    "preuves": [
+      "прё́в",
+      "доказательства"
+    ],
+    "principe": [
+      "прэ̃си́п",
+      "en principe — в принципе"
+    ],
+    "procès": [
+      "просэ́",
+      "судебное дело"
+    ],
+    "publics": [
+      "пюбли́к",
+      "государственные; pouvoirs publics"
+    ],
+    "pût": [
+      "пю́",
+      "мог; imparfait du subjonctif"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "которые она; которую она"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "что он"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quoi": [
+      "куа́",
+      "quoi que — что бы ни"
+    ],
+    "racontait": [
+      "рако̃тэ́",
+      "рассказывала"
+    ],
+    "renvoyer": [
+      "ра̃вуайэ́",
+      "вновь передать на рассмотрение"
+    ],
+    "restait": [
+      "рэстэ́",
+      "оставалась"
+    ],
+    "revenir": [
+      "рёвёни́р",
+      "вернуться"
+    ],
+    "récit": [
+      "рэси́",
+      "рассказ"
+    ],
+    "révision": [
+      "рэвизьо́̃",
+      "пересмотр дела"
+    ],
+    "s'impose": [
+      "сэ̃по́з",
+      "необходима"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казался"
+    ],
+    "sensationnelles": [
+      "са̃сасьонэ́ль",
+      "сенсационные"
+    ],
+    "son": [
+      "со́̃",
+      "его, её"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "soumettrai": [
+      "сумэтрэ́",
+      "представлю; futur simple"
+    ],
+    "sur": [
+      "сю́р",
+      "на; revenir sur — вернуться к"
+    ],
+    "terminée": [
+      "тэрминэ́",
+      "завершённая"
+    ],
+    "tout": [
+      "ту́",
+      "tout au moins — по крайней мере"
+    ],
+    "toutes": [
+      "ту́т",
+      "все; женский род"
+    ],
+    "trouvée": [
+      "трувэ́",
+      "найденная; обнаружила"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль"
+    ],
+    "venait": [
+      "вёнэ́",
+      "venait de — только что сделала"
+    ],
+    "à": [
+      "а́",
+      "к, для; часть оборотов"
+    ],
+    "émouvoir": [
+      "эмувуа́р",
+      "взволновать, поколебать"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ],
+    "évident": [
+      "эвида́̃",
+      "очевидный"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "révision",
+      "pronunciation": "рэвизьо́̃",
+      "translation": "пересмотр",
+      "reversePrompt": "Пересмотр судебного дела; существительное женского рода, ед. число.",
+      "reverseAnswer": "révision"
+    },
+    {
+      "original": "sensationnelles",
+      "pronunciation": "са̃сасьонэ́ль",
+      "translation": "сенсационные",
+      "reversePrompt": "Сенсационные; прилагательное женского рода, мн. число.",
+      "reverseAnswer": "sensationnelles"
+    },
+    {
+      "original": "appareil",
+      "pronunciation": "апарэ́й",
+      "translation": "аппарат",
+      "reversePrompt": "Аппарат; существительное мужского рода, ед. число.",
+      "reverseAnswer": "appareil"
+    },
+    {
+      "original": "apathie",
+      "pronunciation": "апати́",
+      "translation": "апатия",
+      "reversePrompt": "Апатия; существительное женского рода, ед. число.",
+      "reverseAnswer": "apathie"
+    },
+    {
+      "original": "juridiquement",
+      "pronunciation": "жюридикма́̃",
+      "translation": "юридически",
+      "reversePrompt": "Юридически; наречие.",
+      "reverseAnswer": "juridiquement"
+    },
+    {
+      "original": "instructeur",
+      "pronunciation": "э̃стрюктё́р",
+      "translation": "следственный",
+      "reversePrompt": "Следственный; мужской род, ед. число, в сочетании magistrat instructeur.",
+      "reverseAnswer": "instructeur"
+    },
+    {
+      "original": "complications",
+      "pronunciation": "ко̃пликасьо́̃",
+      "translation": "осложнения",
+      "reversePrompt": "Осложнения; существительное женского рода, мн. число.",
+      "reverseAnswer": "complications"
+    },
+    {
+      "original": "nécessaire",
+      "pronunciation": "нэсэсэ́р",
+      "translation": "необходимое",
+      "reversePrompt": "Необходимое; субстантивированное прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "nécessaire"
+    },
+    {
+      "original": "preuves",
+      "pronunciation": "прё́в",
+      "translation": "доказательства",
+      "reversePrompt": "Доказательства; существительное женского рода, мн. число.",
+      "reverseAnswer": "preuves"
+    },
+    {
+      "original": "récit",
+      "pronunciation": "рэси́",
+      "translation": "рассказ",
+      "reversePrompt": "Рассказ; существительное мужского рода, ед. число.",
+      "reverseAnswer": "récit"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 2,
+      "kind": "length",
+      "reason": "5 words. Keep this short clause or emphatic repetition intact."
+    },
+    {
+      "fragmentIndex": 3,
+      "kind": "length",
+      "reason": "3 words. Keep this short clause or emphatic repetition intact."
+    },
+    {
+      "fragmentIndex": 18,
+      "kind": "length",
+      "reason": "5 words. Keep this short clause or emphatic repetition intact."
+    }
+  ]
+}
