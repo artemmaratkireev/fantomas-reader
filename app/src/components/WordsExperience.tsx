@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
+import WordsScrollToggle from './WordsScrollToggle'
 
 const WordCloud = lazy(() => import('./WordCloud'))
 
@@ -23,5 +24,6 @@ export default function WordsExperience({ children }: { children: ReactNode }) {
     {showLinks && cloudLink('вверху страницы')}
     {children}
     {showLinks && cloudLink('внизу страницы')}
+    {showLinks && <WordsScrollToggle key={hash} />}
   </>
 }
