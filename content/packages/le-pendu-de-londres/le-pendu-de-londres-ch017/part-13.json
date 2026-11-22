@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 16105,
+    "end": 17165
+  },
+  "connectionNotes": [
+    "Instinctivement Mme Davis leva les yeux et ne put réprimer un cri de surprise.",
+    "À la lueur de la lanterne rouge elle vit,",
+    "Pour rien au monde elle n’aurait cédé au nègre.",
+    "Mais cette idée d’être aimée de Job,",
+    "Дэвис поднимает глаза после увиденного отражения и узнаёт Джоба. Она понимает происхождение звуков в тёмной комнате; затем он обхватывает её и притягивает к себе. Часть заканчивается категорическим отказом героини уступить ему; далее рассказчик описывает её смех и попытки освободиться. Переход непрерывный, разделителей сцены нет. Расовая лексика, преуменьшение нежелательного приставания и оценки внешности принадлежат историческому оригиналу, а не редакционной позиции. Предположения рассказчика о чувствах Дэвис не означают её согласия."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "À la lueur de la lanterne rouge elle vit,",
+      "pronunciation": "а ля люё́р дё ля ля̃тэ́рн руж эль ви́,",
+      "translation": "В свете красного фонаря она увидела,",
+      "explanation": "À la lueur de — при свете, в отблеске. Vit — passé simple от voir; не путать с présent от vivre. Красный фонарь освещает фотолабораторию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "ou devina pour mieux dire, devant elle, tout près,",
+      "pronunciation": "у дёвина́ пур мьё ди́р, дёва̃ тэль, ту прэ́,",
+      "translation": "или, вернее сказать, разглядела перед собой, совсем близко,",
+      "explanation": "Ou devina pour mieux dire уточняет предыдущее vit: скорее различила, чем ясно увидела. Devant elle — перед ней; tout près — совсем близко.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "la silhouette majestueuse et colossale du nègre Job",
+      "pronunciation": "ля силуэ́т мажэстюё́з э колосса́ль дю нэ́гр джо́б",
+      "translation": "величественный и громадный силуэт чернокожего Джоба,",
+      "explanation": "Majestueuse и colossale согласованы с silhouette. Nègre — историческое расовое обозначение, сегодня оскорбительное; французский текст сохранён, в переводе используется нейтральное обозначение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "dont le regard la dévorait de convoitise.",
+      "pronunciation": "до̃ лё рэга́р ля дэворэ́ дё ко̃вуати́з.",
+      "translation": "чей взгляд пожирал её с вожделением.",
+      "explanation": "Dont связывает Job с le regard: его взгляд, чей взгляд. Dévorer du regard — пожирать взглядом; de convoitise указывает чувство. Это образное описание рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mme Davis comprit dans un seul instant les bruits suspects",
+      "pronunciation": "мада́м дэ́вис ко̃при́ да̃ зэ̃ сёль э̃ста́̃ ле брюи сюспэ́",
+      "translation": "Миссис Дэвис в одно мгновение поняла, что за подозрительные звуки",
+      "explanation": "Comprit — passé simple от comprendre. Dans un seul instant — в одно мгновение. Дополнение les bruits suspects получает уточнение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui l’avaient émue. Soupirs, respiration, c’était le nègre.",
+      "pronunciation": "ки лавэ́т эмю́. супи́р, рэспирасьо́̃, сэтэ́ лё нэ́гр.",
+      "translation": "взволновали её. Вздохи, дыхание — это был он.",
+      "explanation": "L’avaient émue — plus-que-parfait: звуки взволновали её раньше. Émue согласовано с предшествующим прямым дополнением l’, то есть Дэвис. Soupirs, respiration перечисляют звуки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le nègre qui se trouvait dans la pièce obscure,",
+      "pronunciation": "лё нэ́гр ки сё трувэ́ да̃ ля пьэс обскю́р,",
+      "translation": "Он находился в тёмной комнате,",
+      "explanation": "Se trouvait — находился, imparfait от se trouver. Повтор Le nègre qui продолжает пояснение предыдущего c’était; относительная конструкция отдельно выделена автором.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qui s’y était enfermé avec elle.",
+      "pronunciation": "ки си этэ́ та̃фэрмэ́ авэк э́ль.",
+      "translation": "где заперся вместе с ней.",
+      "explanation": "S’y était enfermé — plus-que-parfait от s’enfermer. Y отсылает к тёмной комнате. Здесь заперся, а не был заперт кем-то; avec elle — вместе с ней.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Que pouvait-il bien vouloir ?",
+      "pronunciation": "кё пувэти́ль бье̃ вулуа́р?",
+      "translation": "Чего же он мог хотеть?",
+      "explanation": "Pouvait-il — вопросительная инверсия, imparfait от pouvoir. Bien усиливает недоумение; vouloir — хотеть. Вопрос передаёт восприятие Дэвис.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mme Davis ne tarda pas à le savoir.",
+      "pronunciation": "мада́м дэ́вис нё тарда́ па а лё савуа́р.",
+      "translation": "Миссис Дэвис вскоре это узнала.",
+      "explanation": "Ne tarda pas à + infinitif — не замедлила, вскоре. Savoir — узнать, знать; le заменяет содержание вопроса: чего он хотел.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Soudain, elle sentit autour de sa taille se poser",
+      "pronunciation": "судэ́̃, эль са̃ти́ отур дё са тай сё позэ́",
+      "translation": "Вдруг она почувствовала, как её талию обхватила",
+      "explanation": "Sentit — passé simple от sentir. Sentir + infinitif обозначает восприятие действия: почувствовала, как рука легла вокруг талии; подлежащее инфинитива следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "un gros bras robuste et vigoureux,",
+      "pronunciation": "э̃ гро бра робю́ст э вигурё́,",
+      "translation": "большая, крепкая и сильная рука,",
+      "explanation": "Un gros bras — большая рука; bras включает руку от плеча, не только кисть. Robuste и vigoureux усиливают характеристику силы. Это подлежащее se poser из предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "cependant que le nègre l’attirait sur sa poitrine.",
+      "pronunciation": "сэпа̃да̃ кё лё нэ́гр лятирэ́ сюр са пуатри́н.",
+      "translation": "а Джоб тем временем притягивал её к своей груди.",
+      "explanation": "Cependant que — в то время как. L’ в l’attirait обозначает Дэвис, sa poitrine — грудь Джоба. Attirait — imparfait: действие сопровождает описанное объятие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Mme Davis n’était pas femme à s’émouvoir pour si peu,",
+      "pronunciation": "мада́м дэ́вис нэтэ́ па фам а сэмувуа́р пур си пё́,",
+      "translation": "Миссис Дэвис была не из тех женщин, кого так легко взволновать;",
+      "explanation": "Ne pas être femme à + infinitif — быть не из тех женщин, которые. S’émouvoir pour si peu — волноваться из-за столь малого. Преуменьшающая оценка принадлежит рассказчику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "elle n’allait pas prendre au tragique l’événement peu surprenant,",
+      "pronunciation": "эль налэ́ па пра̃др о тражи́к лэвэнёма̃ пё сюрпрёна́̃,",
+      "translation": "она не собиралась принимать трагически это не столь уж неожиданное,",
+      "explanation": "N’allait pas prendre — не собиралась воспринимать. Prendre au tragique — принимать трагически. L’événement — дополнение к prendre; его характеристика продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mais ridicule surtout. Certes, le nègre manquait de délicatesse",
+      "pronunciation": "мэ ридикю́ль сюрту́. сэрт, лё нэ́гр ма̃кэ́ дё дэликатэ́с",
+      "translation": "но прежде всего нелепое происшествие. Конечно, Джоб проявлял мало деликатности",
+      "explanation": "Ridicule surtout продолжает характеристику происшествия: прежде всего нелепого. Manquer de délicatesse — проявлять недостаток деликатности. Это смягчающее описание нежелательного физического приставания в оригинале, не редакционная оценка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "dans sa façon de faire, mais peut-être, au fond,",
+      "pronunciation": "да̃ са фасо́̃ дё фэр, мэ пётэ́тр, о фо́̃,",
+      "translation": "в своей манере действовать, но, возможно, в глубине души",
+      "explanation": "Façon de faire — манера действовать; au fond — в глубине души. Peut-être вводит предположение рассказчика, а не прямое признание героини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Mme Davis n’était-elle pas autrement offensée à l’idée",
+      "pronunciation": "мада́м дэ́вис нэтэ́т эль па зотрыма́̃ офа̃сэ́ а лидэ́",
+      "translation": "миссис Дэвис была не так уж оскорблена мыслью о том,",
+      "explanation": "После peut-être употреблена инверсия n’était-elle. Pas autrement offensée — здесь не особенно, не так уж оскорблена; не переводится буквально как иначе. À l’idée que продолжается следующим фрагментом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "que, malgré son âge et ses formes déjà empâtées,",
+      "pronunciation": "кё, мальгрэ́ со̃ на́ж э сэ форм дэжа́ а̃патэ́,",
+      "translation": "что, несмотря на возраст и уже располневшую фигуру,",
+      "explanation": "Malgré — несмотря на. Formes empâtées — располневшие очертания фигуры; в переводе естественно фигура. Характеристика внешности относится к авторскому описанию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "elle avait encore pu inspirer cet amour…",
+      "pronunciation": "эль авэ́ та̃кор пю э̃спирэ́ сэт аму́р…",
+      "translation": "она ещё сумела внушить такую любовь…",
+      "explanation": "Avait pu inspirer — plus-que-parfait с pouvoir: сумела внушить. Cet amour называет чувство в изложении рассказчика; такая формулировка не означает согласия Дэвис на происходящее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Toutefois, Mme Davis était une honnête femme.",
+      "pronunciation": "тутфуа́, мада́м дэ́вис этэ́ юн онэ́т фам.",
+      "translation": "И всё же миссис Дэвис была порядочной женщиной.",
+      "explanation": "Toutefois — однако, и всё же. Honnête femme в данном историческом контексте — порядочная, добродетельная женщина. Это нравственная категория рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Pour rien au monde elle n’aurait cédé au nègre.",
+      "pronunciation": "пур рье̃ о мо̃д эль норэ́ сэдэ́ о нэ́гр.",
+      "translation": "Ни за что на свете она не уступила бы Джобу.",
+      "explanation": "Pour rien au monde — ни за что на свете. N’aurait cédé — conditionnel passé в отрицании: ни при каких обстоятельствах не уступила бы. Céder à quelqu’un — уступить кому-либо; отказ завершает часть.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "amour": [
+      "аму́р",
+      "любовь"
+    ],
+    "au": [
+      "о́",
+      "à + le; часть выражений au fond и au monde"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг; autour de — вокруг чего-либо"
+    ],
+    "autrement": [
+      "отрыма́̃",
+      "иначе; pas autrement offensée — не особенно оскорблена"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в avait pu"
+    ],
+    "avec": [
+      "авэ́к",
+      "с, вместе с"
+    ],
+    "bien": [
+      "бье́̃",
+      "же; усиление недоумения в вопросе"
+    ],
+    "bras": [
+      "бра́",
+      "рука от плеча до кисти"
+    ],
+    "bruits": [
+      "брюи́",
+      "звуки, шумы"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это был; ce + était"
+    ],
+    "cependant": [
+      "сэпа̃да́̃",
+      "в обороте cependant que — в то время как"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно, бесспорно"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот; форма перед гласным в cet amour"
+    ],
+    "colossale": [
+      "колосса́ль",
+      "громадная; женский род"
+    ],
+    "comprit": [
+      "ко̃при́",
+      "поняла; passé simple от comprendre"
+    ],
+    "convoitise": [
+      "ко̃вуати́з",
+      "вожделение, жадное желание"
+    ],
+    "cédé": [
+      "сэдэ́",
+      "уступила; причастие от céder"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис, фамилия героини"
+    ],
+    "de": [
+      "дё́",
+      "предлог: чего-либо, от; часть устойчивых выражений"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "devina": [
+      "дёвина́",
+      "угадала, различила; passé simple от deviner"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, которого; dont le regard — чей взгляд"
+    ],
+    "du": [
+      "дю́",
+      "de + le; принадлежность: силуэт Джоба"
+    ],
+    "déjà": [
+      "дэжа́",
+      "уже"
+    ],
+    "délicatesse": [
+      "дэликатэ́с",
+      "деликатность, тактичность"
+    ],
+    "dévorait": [
+      "дэворэ́",
+      "пожирал; о пристальном взгляде"
+    ],
+    "elle": [
+      "э́ль",
+      "она, ей; здесь миссис Дэвис"
+    ],
+    "empâtées": [
+      "а̃патэ́",
+      "располневшие, отяжелевшие; о фигуре"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enfermé": [
+      "а̃фэрмэ́",
+      "запершийся в s’était enfermé; причастие от enfermer"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать, действовать"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ, манера"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fond": [
+      "фо́̃",
+      "глубина; au fond — в глубине души"
+    ],
+    "formes": [
+      "фо́рм",
+      "формы, очертания фигуры"
+    ],
+    "gros": [
+      "гро́",
+      "большой, крупный"
+    ],
+    "honnête": [
+      "онэ́т",
+      "порядочная, добродетельная; историческая характеристика героини"
+    ],
+    "inspirer": [
+      "э̃спирэ́",
+      "внушить, вызвать чувство"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "job": [
+      "джо́б",
+      "Джоб, имя персонажа"
+    ],
+    "l'attirait": [
+      "лятирэ́",
+      "притягивал её; l’ заменяет Дэвис"
+    ],
+    "l'avaient": [
+      "лавэ́",
+      "её + вспомогательное avoir; l’avaient émue — взволновали её"
+    ],
+    "l'idée": [
+      "лидэ́",
+      "мысль с определённым артиклем"
+    ],
+    "l'événement": [
+      "лэвэнёма́̃",
+      "происшествие, событие с определённым артиклем"
+    ],
+    "la": [
+      "ля́",
+      "артикль женского рода; также её в la dévorait"
+    ],
+    "lanterne": [
+      "ля̃тэ́рн",
+      "фонарь"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; также местоимение это в le savoir"
+    ],
+    "les": [
+      "ле́",
+      "определённый артикль множественного числа"
+    ],
+    "lueur": [
+      "люё́р",
+      "слабый свет, отблеск"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "majestueuse": [
+      "мажэстюё́з",
+      "величественная; женский род"
+    ],
+    "malgré": [
+      "мальгрэ́",
+      "несмотря на"
+    ],
+    "manquait": [
+      "ма̃кэ́",
+      "испытывал недостаток; manquait de délicatesse — проявлял мало деликатности"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше; pour mieux dire — вернее сказать"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение madame; здесь миссис"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир, свет; au monde — на свете"
+    ],
+    "n'allait": [
+      "налэ́",
+      "ne + allait; n’allait pas prendre — не собиралась воспринимать"
+    ],
+    "n'aurait": [
+      "норэ́",
+      "ne + aurait; вспомогательное avoir в conditionnel passé"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "ne + était; не была"
+    ],
+    "n'était-elle": [
+      "нэтэ́т эль",
+      "ne + était-elle; не была ли она, инверсия после peut-être"
+    ],
+    "ne": [
+      "нё́",
+      "первая часть отрицания"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "историческое расовое обозначение чернокожего человека; сегодня оскорбительно"
+    ],
+    "obscure": [
+      "обскю́р",
+      "тёмная; о комнате"
+    ],
+    "offensée": [
+      "офа̃сэ́",
+      "оскорблённая, задетая; женский род"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "pas": [
+      "па́",
+      "отрицательная частица: не"
+    ],
+    "peu": [
+      "пё́",
+      "мало; si peu — столь малое"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно, может быть"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "poitrine": [
+      "пуатри́н",
+      "грудь"
+    ],
+    "poser": [
+      "позэ́",
+      "положить; se poser — лечь, опуститься"
+    ],
+    "pour": [
+      "пу́р",
+      "для; часть оборотов pour mieux dire и pour rien au monde"
+    ],
+    "pouvait-il": [
+      "пувэти́ль",
+      "мог ли он, что он мог; вопросительная инверсия"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "брать; prendre au tragique — принимать трагически"
+    ],
+    "près": [
+      "прэ́",
+      "близко"
+    ],
+    "pu": [
+      "пю́",
+      "смогла; причастие от pouvoir"
+    ],
+    "que": [
+      "кё́",
+      "что; также союз что в придаточном"
+    ],
+    "qui": [
+      "ки́",
+      "который, которые"
+    ],
+    "regard": [
+      "рэга́р",
+      "взгляд"
+    ],
+    "respiration": [
+      "рэспирасьо́̃",
+      "дыхание"
+    ],
+    "ridicule": [
+      "ридикю́ль",
+      "нелепый, смешной"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничто; pour rien au monde — ни за что на свете"
+    ],
+    "robuste": [
+      "робю́ст",
+      "крепкий, сильный"
+    ],
+    "rouge": [
+      "ру́ж",
+      "красный; согласовано с lanterne"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; возвратное местоимение и указание на место"
+    ],
+    "s'émouvoir": [
+      "сэмувуа́р",
+      "волноваться, приходить в волнение"
+    ],
+    "sa": [
+      "са́",
+      "её или его; согласуется с существительным женского рода"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать; здесь узнать"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение в se trouver и se poser"
+    ],
+    "sentit": [
+      "са̃ти́",
+      "почувствовала; passé simple от sentir"
+    ],
+    "ses": [
+      "сэ́",
+      "её; притяжательное определение множественного числа"
+    ],
+    "seul": [
+      "сё́ль",
+      "единственный, один-единственный"
+    ],
+    "si": [
+      "си́",
+      "так, столь"
+    ],
+    "silhouette": [
+      "силуэ́т",
+      "силуэт"
+    ],
+    "son": [
+      "со́̃",
+      "её в son âge; форма определяется мужским родом âge"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "soupirs": [
+      "супи́р",
+      "вздохи"
+    ],
+    "sur": [
+      "сю́р",
+      "на, к; здесь притягивал к груди"
+    ],
+    "surprenant": [
+      "сюрпрёна́̃",
+      "неожиданный, удивительный"
+    ],
+    "surtout": [
+      "сюрту́",
+      "прежде всего, особенно"
+    ],
+    "suspects": [
+      "сюспэ́",
+      "подозрительные; мужской род, множественное число"
+    ],
+    "taille": [
+      "та́й",
+      "талия"
+    ],
+    "tarda": [
+      "тарда́",
+      "замедлила; ne tarda pas à — вскоре сделала"
+    ],
+    "tout": [
+      "ту́",
+      "совсем в tout près"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако, и всё же"
+    ],
+    "tragique": [
+      "тражи́к",
+      "трагическое; prendre au tragique — принимать трагически"
+    ],
+    "trouvait": [
+      "трувэ́",
+      "se trouvait — находился"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода; один"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vigoureux": [
+      "вигурё́",
+      "мощный, полный силы"
+    ],
+    "vit": [
+      "ви́",
+      "увидела; passé simple от voir"
+    ],
+    "vouloir": [
+      "вулуа́р",
+      "хотеть"
+    ],
+    "à": [
+      "а́",
+      "предлог; à la lueur de — в свете, при свете"
+    ],
+    "âge": [
+      "а́ж",
+      "возраст"
+    ],
+    "émue": [
+      "эмю́",
+      "взволнованная; причастие женского рода от émouvoir"
+    ],
+    "était": [
+      "этэ́",
+      "был, была; также вспомогательное être в était enfermé"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "lueur",
+      "pronunciation": "люё́р",
+      "translation": "отблеск",
+      "reversePrompt": "Слабый свет, отблеск; существительное женского рода, единственное число.",
+      "reverseAnswer": "lueur"
+    },
+    {
+      "original": "silhouette",
+      "pronunciation": "силуэ́т",
+      "translation": "силуэт",
+      "reversePrompt": "Силуэт; существительное женского рода, единственное число.",
+      "reverseAnswer": "silhouette"
+    },
+    {
+      "original": "convoitise",
+      "pronunciation": "ко̃вуати́з",
+      "translation": "вожделение",
+      "reversePrompt": "Вожделение, жадное желание; существительное женского рода, единственное число.",
+      "reverseAnswer": "convoitise"
+    },
+    {
+      "original": "suspects",
+      "pronunciation": "сюспэ́",
+      "translation": "подозрительные",
+      "reversePrompt": "Подозрительные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "suspects"
+    },
+    {
+      "original": "obscure",
+      "pronunciation": "обскю́р",
+      "translation": "тёмная",
+      "reversePrompt": "Тёмная; прилагательное женского рода, единственное число, о комнате.",
+      "reverseAnswer": "obscure"
+    },
+    {
+      "original": "taille",
+      "pronunciation": "та́й",
+      "translation": "талия",
+      "reversePrompt": "Талия; существительное женского рода, единственное число.",
+      "reverseAnswer": "taille"
+    },
+    {
+      "original": "robuste",
+      "pronunciation": "робю́ст",
+      "translation": "крепкий",
+      "reversePrompt": "Крепкий, сильный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "robuste"
+    },
+    {
+      "original": "poitrine",
+      "pronunciation": "пуатри́н",
+      "translation": "грудь",
+      "reversePrompt": "Грудь; существительное женского рода, единственное число.",
+      "reverseAnswer": "poitrine"
+    },
+    {
+      "original": "délicatesse",
+      "pronunciation": "дэликатэ́с",
+      "translation": "деликатность",
+      "reversePrompt": "Деликатность, тактичность; существительное женского рода, единственное число.",
+      "reverseAnswer": "délicatesse"
+    },
+    {
+      "original": "honnête",
+      "pronunciation": "онэ́т",
+      "translation": "порядочная",
+      "reversePrompt": "Порядочная, добродетельная; прилагательное женского рода, единственное число, о женщине.",
+      "reverseAnswer": "honnête"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 4,
+      "kind": "length",
+      "reason": "7 words. Keep the relative clause describing Job’s gaze intact."
+    },
+    {
+      "fragmentIndex": 8,
+      "kind": "length",
+      "reason": "6 words. Keep the complete relative clause with the plus-que-parfait and its place pronoun together."
+    },
+    {
+      "fragmentIndex": 9,
+      "kind": "length",
+      "reason": "4 words. Preserve the complete short question before the narrative answer."
+    },
+    {
+      "fragmentIndex": 12,
+      "kind": "length",
+      "reason": "6 words. Keep the noun phrase naming the arm together before the simultaneous action."
+    },
+    {
+      "fragmentIndex": 20,
+      "kind": "length",
+      "reason": "7 words. Complete the clause about inspiring love without separating its verbal group."
+    },
+    {
+      "fragmentIndex": 21,
+      "kind": "length",
+      "reason": "7 words. Keep the short contrastive sentence and its historical moral characterization intact."
+    }
+  ]
+}
