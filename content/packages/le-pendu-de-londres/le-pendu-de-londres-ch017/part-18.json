@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 21518,
+    "end": 22792
+  },
+  "connectionNotes": [
+    "à nouveau devant le jury le procès de Garrick…",
+    "Mme Davis ne s’était pas fait répéter cette invitation.",
+    "Le nègre, que Charley désormais considérait avec ahurissement,",
+    "se dépouilla en hâte de la grande houppelande verte",
+    "После разговора с коронером Дэвис едет за фотографиями. Джоб тем временем тревожится и объявляет об уходе. Последняя фраза продолжается в части 19."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mme Davis ne s’était pas fait répéter cette invitation.",
+      "pronunciation": "мада́м дэ́вис нё сэтэ́ па фэ рэпэтэ́ сэт э̃витасьо́̃.",
+      "translation": "Дэвис не пришлось дважды повторять приглашение.",
+      "explanation": "Ne pas se faire répéter — не заставлять повторять; она сразу действует.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Regagnant rapidement son cab, elle se fit reconduire au magasin du photographe Sigissimons.",
+      "pronunciation": "рёганя́̃ рапидма́̃ со̃ кэб, эль сё фи рёко̃дюи́р о магазэ̃ дю фотогра́ф сижисимо́̃.",
+      "translation": "Быстро вернувшись к кэбу, она велела отвезти себя к магазину фотографа Сижисимона.",
+      "explanation": "Se fit reconduire — каузативная конструкция: её отвёз возница.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Depuis une heure, depuis que Mme Davis était partie,",
+      "pronunciation": "дёпюи́ юн ёр, дёпюи́ кё мада́м дэ́вис этэ́ парти́,",
+      "translation": "Вот уже час, с тех пор как Дэвис ушла,",
+      "explanation": "Depuis вводит длительность; предложение продолжается.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 4,
+      "original": "le nègre Job paraissait en proie à une extrême émotion.",
+      "pronunciation": "лё нэ́гр жоб парэсэ́ а̃ пруа́ а юн экстрэ́м эмосьо́̃.",
+      "translation": "чернокожий Джоб, казалось, был сильно взволнован.",
+      "explanation": "Être en proie à — находиться во власти чувства.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Il allait et venait de long en large devant le magasin.",
+      "pronunciation": "иль алэ́ э вёнэ́ дё ло̃ а̃ ларж дёва̃ лё магазэ́̃.",
+      "translation": "Он ходил взад-вперёд перед магазином.",
+      "explanation": "Aller et venir de long en large — расхаживать взад-вперёд.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "À deux ou trois reprises, il avait abandonné son poste,",
+      "pronunciation": "а дё у труа рёпри́з, иль авэ́ абандонэ́ со̃ по́ст,",
+      "translation": "Два-три раза он оставлял свой пост,",
+      "explanation": "Avait abandonné — plus-que-parfait, действие до описываемого момента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "était rentré furtivement dans les ateliers, s’était introduit dans le cabinet noir.",
+      "pronunciation": "этэ́ ра̃трэ́ фюртивма́̃ да̃ ле зателье́, сэтэ́ э̃тродюи́ да̃ лё кабинэ́ нуа́р.",
+      "translation": "украдкой возвращался в мастерские, пробирался в фотолабораторию.",
+      "explanation": "Cabinet noir — тёмная комната для обработки фотографий.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Au moment où il sortait de cette pièce, Charley le rencontrait,",
+      "pronunciation": "о мома́̃ у иль сортэ́ дё сэт пье́с, ша́рли лё ра̃ко̃трэ́,",
+      "translation": "Когда он выходил из этой комнаты, ему встречался Чарли,",
+      "explanation": "Au moment où — в тот момент, когда; le заменяет Джоба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le nègre devenait tout gris, ce qui est pour les gens",
+      "pronunciation": "лё нэ́гр дёвёнэ́ ту гри́, сё ки э пур ле жа́̃",
+      "translation": "Джоб становился совсем серым, что для людей",
+      "explanation": "Начало авторского расового стереотипа; продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "de sa race la façon de rougir :",
+      "pronunciation": "дё са рас ля фасо́̃ дё ружи́р :",
+      "translation": "его расы было способом краснеть:",
+      "explanation": "Исторический стереотип рассказчика передан без утверждения его достоверности.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Que fais-tu là, Job ? interrogeait Charley.",
+      "pronunciation": "кё фэ тю́ ля, жоб? э̃тэрожэ́ ша́рли.",
+      "translation": "— Что ты здесь делаешь, Джоб? — спрашивал Чарли.",
+      "explanation": "Fais-tu — инверсия подлежащего в вопросе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Rien du tout, moussié Charley… moi pas faire mal…",
+      "pronunciation": "рье̃ дю ту́, мусье́ ша́рли… муа па фэр ма́ль…",
+      "translation": "— Совсем ничего, господин Чарли… я не делать плохого…",
+      "explanation": "Намеренно ломаная речь Джоба: moi вместо je, нет спряжения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "L’employé ne remarquant pas le trouble du nègre",
+      "pronunciation": "ля̃плуайе́ нё рёмарка́̃ па лё трубль дю нэ́гр",
+      "translation": "Служащий, не замечая смятения Джоба,",
+      "explanation": "Ne remarquant pas — отрицание при participe présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "ne se préoccupait pas autrement de cette réponse embarrassée.",
+      "pronunciation": "нё сё прэокюпэ́ па отрыма́̃ дё сэт рэпо́̃с а̃барасэ́.",
+      "translation": "особенно не беспокоился из-за этого смущённого ответа.",
+      "explanation": "Ne pas se préoccuper autrement — не придавать особого значения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Cependant, le nègre, après avoir hésité quelques secondes, articulait :",
+      "pronunciation": "сёпа̃да́̃, лё нэ́гр, апрэ́ завуа́р эзитэ́ кэльк сёго́̃д, артикюлэ́ :",
+      "translation": "Однако Джоб, поколебавшись несколько секунд, выговорил:",
+      "explanation": "Après avoir hésité — прошедший инфинитив: сначала колебался, затем заговорил.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Moussié Charley…",
+      "pronunciation": "мусье́ ша́рли…",
+      "translation": "— Господин Чарли…",
+      "explanation": "Moussié — сохранённое авторское искажение monsieur.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Qu’y a-t-il, Job ?",
+      "pronunciation": "ки а ти́ль, жоб?",
+      "translation": "— Что такое, Джоб?",
+      "explanation": "Qu’y a-t-il ? — устойчивый вопрос «что случилось?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Moussié Charley, vous dire au patron… que moi peux pas rester ici…",
+      "pronunciation": "мусье́ ша́рли, ву дир о патро́̃… кё муа пё па рэстэ́ иси́…",
+      "translation": "— Господин Чарли, вы сказать хозяину… что я не могу здесь остаться…",
+      "explanation": "Ломаный синтаксис оригинала сохранён в переводе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "bien content pourtant gagner les shillings, mais pas bon travail pour nègre…",
+      "pronunciation": "бье̃ ко̃та́̃ пурта́̃ гане́ ле шили́нг, мэ па бо̃ трава́й пур нэ́гр…",
+      "translation": "очень рад всё же зарабатывать шиллинги, но не хорошая работа для чернокожего…",
+      "explanation": "В речи пропущены подлежащие и связки; это не образец нормативного французского.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et puis Job est ennuyé avoir fait des bêtises avec Mlle Daisy…",
+      "pronunciation": "э пюи жоб э та̃нюйе́ авуа́р фэ де бэти́з авэк мадмуазэ́ль дэ́зи…",
+      "translation": "и потом Джоб огорчён: делал глупости с мисс Дейзи…",
+      "explanation": "Avoir fait — прошедший инфинитив; Mlle Daisy — имя, под которым знают Дэвис.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "voulu l’embrasser… bien méchant, n’est-ce pas ?… vilain noir… vilain singe…",
+      "pronunciation": "вулю́ ля̃брасэ́… бье̃ мэша́̃, нэс па?… вилэ̃ нуа́р… вилэ̃ сэ́̃ж…",
+      "translation": "хотел её поцеловать… очень плохой, правда?… скверный чёрный… скверная обезьяна…",
+      "explanation": "Самоуничижительные расистские выражения принадлежат реплике персонажа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Le nègre, que Charley désormais considérait avec ahurissement,",
+      "pronunciation": "лё нэ́гр, кё ша́рли дэзормэ́ ко̃сидэрэ́ авэк аюрисма́̃,",
+      "translation": "Джоб, на которого Чарли теперь смотрел с изумлением,",
+      "explanation": "Que — прямое дополнение при considérait; сказуемое начинается в части 19.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a-t-il": [
+      "а ти́ль",
+      "есть; инверсия avoir"
+    ],
+    "abandonné": [
+      "абандонэ́",
+      "оставил"
+    ],
+    "ahurissement": [
+      "аюрисма́̃",
+      "изумление"
+    ],
+    "allait": [
+      "алэ́",
+      "шёл"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "articulait": [
+      "артикюлэ́",
+      "выговаривал"
+    ],
+    "ateliers": [
+      "ателье́",
+      "мастерские"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autrement": [
+      "отрыма́̃",
+      "иначе; pas autrement — особенно не"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; вспомогательный инфинитив"
+    ],
+    "bien": [
+      "бье́̃",
+      "очень; хорошо"
+    ],
+    "bon": [
+      "бо́̃",
+      "хороший"
+    ],
+    "bêtises": [
+      "бэти́з",
+      "глупости"
+    ],
+    "cab": [
+      "кэ́б",
+      "кэб, наёмный экипаж"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "помещение; cabinet noir — фотолаборатория"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce qui — что"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта, эту"
+    ],
+    "charley": [
+      "ша́рли",
+      "Чарли"
+    ],
+    "considérait": [
+      "ко̃сидэрэ́",
+      "рассматривал, смотрел на"
+    ],
+    "content": [
+      "ко̃та́̃",
+      "довольный"
+    ],
+    "daisy": [
+      "дэ́зи",
+      "Дейзи"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; из, от"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с; уже в течение"
+    ],
+    "des": [
+      "де́",
+      "артикль множественного числа; de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "devenait": [
+      "дёвёнэ́",
+      "становился"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désormais": [
+      "дэзормэ́",
+      "теперь, отныне"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "embarrassée": [
+      "а̃барасэ́",
+      "смущённый, неловкий; женский род"
+    ],
+    "en": [
+      "а́̃",
+      "в; местоимение в оборотах"
+    ],
+    "ennuyé": [
+      "а̃нюйе́",
+      "огорчённый"
+    ],
+    "est": [
+      "э́",
+      "есть; является"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extrême": [
+      "экстрэ́м",
+      "крайний, сильнейший"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fais-tu": [
+      "фэ тю́",
+      "ты делаешь; инверсия"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; fait des bêtises — натворил глупостей; se faire répéter — заставлять повторять"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ"
+    ],
+    "fit": [
+      "фи́",
+      "сделал; se fit reconduire — велела отвезти себя"
+    ],
+    "furtivement": [
+      "фюртивма́̃",
+      "украдкой"
+    ],
+    "gagner": [
+      "гане́",
+      "зарабатывать"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "gris": [
+      "гри́",
+      "серый"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hésité": [
+      "эзитэ́",
+      "колебался"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interrogeait": [
+      "э̃тэрожэ́",
+      "спрашивал"
+    ],
+    "introduit": [
+      "э̃тродюи́",
+      "s’était introduit — пробрался"
+    ],
+    "invitation": [
+      "э̃витасьо́̃",
+      "приглашение"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "l'embrasser": [
+      "ля̃брасэ́",
+      "поцеловать её"
+    ],
+    "l'employé": [
+      "ля̃плуайе́",
+      "служащий"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "large": [
+      "ла́рж",
+      "в de long en large — взад-вперёд"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; его"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа; их"
+    ],
+    "long": [
+      "ло́̃",
+      "в de long en large — взад-вперёд"
+    ],
+    "là": [
+      "ля́",
+      "там; здесь"
+    ],
+    "magasin": [
+      "магазэ́̃",
+      "магазин"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "зло; faire mal — причинять вред"
+    ],
+    "mlle": [
+      "мадмуазэ́ль",
+      "мисс; сокращение mademoiselle"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне; в ломаной речи вместо je"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "moussié": [
+      "мусье́",
+      "искажённое monsieur в речи Джоба"
+    ],
+    "méchant": [
+      "мэша́̃",
+      "плохой, злой"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "часть оборота n’est-ce pas — не правда ли"
+    ],
+    "ne": [
+      "нё́",
+      "отрицательная частица"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный; cabinet noir — фотолаборатория"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где; когда"
+    ],
+    "paraissait": [
+      "парэсэ́",
+      "казался"
+    ],
+    "partie": [
+      "парти́",
+      "ушла; женский род"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "patron": [
+      "патро́̃",
+      "хозяин"
+    ],
+    "peux": [
+      "пё́",
+      "могу; здесь с moi в неправильной речи"
+    ],
+    "photographe": [
+      "фотогра́ф",
+      "фотограф"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "poste": [
+      "по́ст",
+      "пост"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "всё же"
+    ],
+    "proie": [
+      "пруа́",
+      "добыча; en proie à — во власти"
+    ],
+    "préoccupait": [
+      "прэокюпэ́",
+      "se préoccupait — беспокоился"
+    ],
+    "puis": [
+      "пюи́",
+      "затем, потом"
+    ],
+    "qu'y": [
+      "ки́",
+      "que + y; что там"
+    ],
+    "que": [
+      "кё́",
+      "что; который; чем"
+    ],
+    "quelques": [
+      "кэ́льк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "race": [
+      "ра́с",
+      "раса; устаревшая характеристика рассказчика"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "reconduire": [
+      "рёко̃дюи́р",
+      "отвезти обратно"
+    ],
+    "regagnant": [
+      "рёганя́̃",
+      "возвращаясь"
+    ],
+    "remarquant": [
+      "рёмарка́̃",
+      "замечая"
+    ],
+    "rencontrait": [
+      "ра̃ко̃трэ́",
+      "встречал"
+    ],
+    "rentré": [
+      "ра̃трэ́",
+      "вернулся, вошёл обратно"
+    ],
+    "reprises": [
+      "рёпри́з",
+      "раза; à deux ou trois reprises — два-три раза"
+    ],
+    "rester": [
+      "рэстэ́",
+      "оставаться"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "rougir": [
+      "ружи́р",
+      "краснеть"
+    ],
+    "réponse": [
+      "рэпо́̃с",
+      "ответ"
+    ],
+    "répéter": [
+      "рэпэтэ́",
+      "повторять"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "вспомогательное être с возвратным местоимением"
+    ],
+    "sa": [
+      "са́",
+      "его, её; своя"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "shillings": [
+      "шили́нг",
+      "шиллинги"
+    ],
+    "sigissimons": [
+      "сижисимо́̃",
+      "Сижисимон"
+    ],
+    "singe": [
+      "сэ́̃ж",
+      "обезьяна; уничижительная реплика персонажа"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "sortait": [
+      "сортэ́",
+      "выходил"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; всё; tout en — одновременно с действием"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trouble": [
+      "тру́бль",
+      "смятение"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль; одна"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; в allait et venait — ходил взад-вперёд"
+    ],
+    "vilain": [
+      "вилэ́̃",
+      "скверный"
+    ],
+    "voulu": [
+      "вулю́",
+      "хотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "à": [
+      "а́",
+      "к, в; часть оборотов"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "était": [
+      "этэ́",
+      "был, была; вспомогательный глагол"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "invitation",
+      "pronunciation": "э̃витасьо́̃",
+      "translation": "приглашение",
+      "reversePrompt": "Приглашение; существительное женского рода, ед. число.",
+      "reverseAnswer": "invitation"
+    },
+    {
+      "original": "furtivement",
+      "pronunciation": "фюртивма́̃",
+      "translation": "украдкой",
+      "reversePrompt": "Украдкой; наречие.",
+      "reverseAnswer": "furtivement"
+    },
+    {
+      "original": "ateliers",
+      "pronunciation": "ателье́",
+      "translation": "мастерские",
+      "reversePrompt": "Мастерские; существительное мужского рода, мн. число.",
+      "reverseAnswer": "ateliers"
+    },
+    {
+      "original": "rougir",
+      "pronunciation": "ружи́р",
+      "translation": "краснеть",
+      "reversePrompt": "Краснеть; инфинитив.",
+      "reverseAnswer": "rougir"
+    },
+    {
+      "original": "réponse",
+      "pronunciation": "рэпо́̃с",
+      "translation": "ответ",
+      "reversePrompt": "Ответ; существительное женского рода, ед. число.",
+      "reverseAnswer": "réponse"
+    },
+    {
+      "original": "secondes",
+      "pronunciation": "сёго́̃д",
+      "translation": "секунды",
+      "reversePrompt": "Секунды; существительное женского рода, мн. число.",
+      "reverseAnswer": "secondes"
+    },
+    {
+      "original": "shillings",
+      "pronunciation": "шили́нг",
+      "translation": "шиллинги",
+      "reversePrompt": "Шиллинги; название монет, мн. число.",
+      "reverseAnswer": "shillings"
+    },
+    {
+      "original": "bêtises",
+      "pronunciation": "бэти́з",
+      "translation": "глупости",
+      "reversePrompt": "Глупости; существительное женского рода, мн. число.",
+      "reverseAnswer": "bêtises"
+    },
+    {
+      "original": "poste",
+      "pronunciation": "по́ст",
+      "translation": "пост",
+      "reversePrompt": "Пост, место несения службы; существительное мужского рода, ед. число.",
+      "reverseAnswer": "poste"
+    },
+    {
+      "original": "ahurissement",
+      "pronunciation": "аюрисма́̃",
+      "translation": "изумление",
+      "reversePrompt": "Изумление; существительное мужского рода, ед. число.",
+      "reverseAnswer": "ahurissement"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 2,
+      "kind": "length",
+      "reason": "13 слов: сохранено цельное предложение о возвращении Дэвис; деление оставило бы короткий оторванный оборот."
+    },
+    {
+      "fragmentIndex": 12,
+      "kind": "source-ambiguity",
+      "reason": "Moussié и ненормативная речь Джоба сохранены по оригиналу; далее это намеренная стилизация, а не нормативная грамматика."
+    }
+  ]
+}

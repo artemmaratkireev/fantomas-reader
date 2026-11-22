@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 19,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 22793,
+    "end": 23854
+  },
+  "connectionNotes": [
+    "Le nègre, que Charley désormais considérait avec ahurissement,",
+    "se dépouilla en hâte de la grande houppelande verte",
+    "— Mademoiselle Daisy ?",
+    "— Qu’y a-t-il, Charley ?",
+    "Продолжается предложение о Джобе: он снимает форму и убегает. Дэвис возвращается за фотографиями; Чарли входит в лабораторию и зовёт её. Ответ Дэвис открывает следующую часть."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "se dépouilla en hâte de la grande houppelande verte",
+      "pronunciation": "сё дэпуйа́ а̃ а́т дё ля гра̃д упля́̃д вэ́рт",
+      "translation": "поспешно снял с себя большой зелёный плащ,",
+      "explanation": "Продолжение предложения из части 18; se dépouiller de — снять с себя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qui constituait son uniforme.",
+      "pronunciation": "ки ко̃ститюэ́ со̃ нюнифо́рм.",
+      "translation": "составлявший его форменную одежду.",
+      "explanation": "Qui относится к houppelande.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Moi, rendre le manteau doré, déclara-t-il, non sans regret.",
+      "pronunciation": "муа, ра̃др лё ма̃то́ дорэ́, дэклара ти́ль, но̃ са̃ рёгрэ́.",
+      "translation": "— Я возвращать золотой плащ, — заявил он не без сожаления.",
+      "explanation": "Rendre вместо личной формы передаёт ломаную речь; non sans — не без.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Puis bondissant vers la sortie, après avoir encore jeté sa casquette",
+      "pronunciation": "пюи бо̃диса́̃ вэр ля сорти́, апрэ́ завуа́р а̃ко́р жётэ́ са каскэ́т",
+      "translation": "Затем, устремившись к выходу, бросив ещё и фуражку",
+      "explanation": "Après avoir jeté — предшествующее действие; куда бросил — далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "aux pieds de Charley, il gagna la rue à toute allure",
+      "pronunciation": "о пье́ дё ша́рли, иль ганя́ ля рю а тут алю́р",
+      "translation": "к ногам Чарли, он во весь дух выбежал на улицу",
+      "explanation": "Gagner la rue — выйти на улицу; à toute allure — во весь дух.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et se mêlait à la foule des passants.",
+      "pronunciation": "э сё мэлэ́ а ля фуль де паса́̃.",
+      "translation": "и смешался с толпой прохожих.",
+      "explanation": "Se mêler à — смешиваться с; imparfait рисует продолжение действия.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le jeune employé de Sigissimons, Charley, n’était pas encore revenu de sa stupéfaction,",
+      "pronunciation": "лё жё́н а̃плуайе́ дё сижисимо́̃, ша́рли, нэтэ́ па за̃ко́р рёвёню́ дё са стюпэфаксьо́̃,",
+      "translation": "Молодой служащий Сижисимона, Чарли, ещё не оправился от ошеломления,",
+      "explanation": "Revenir de sa stupéfaction — прийти в себя от изумления.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il n’avait pas encore compris la soudaine décision du nègre",
+      "pronunciation": "иль навэ́ па за̃ко́р ко̃при́ ля судэ́н дэсизьо́̃ дю нэ́гр",
+      "translation": "ещё не понял внезапного решения Джоба,",
+      "explanation": "N’avait pas encore compris — ещё не успел понять; plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "qui, somme toute, se sauvait sans même avoir songé à réclamer sa semaine,",
+      "pronunciation": "ки, сом ту́т, сё совэ́ са̃ мэ́м авуа́р со̃жэ́ а рэкламэ́ са сёмэ́н,",
+      "translation": "который, в сущности, убегал, даже не подумав потребовать недельное жалованье,",
+      "explanation": "Somme toute — в сущности; sa semaine здесь означает плату за неделю.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que Mme Davis, connue dans la maison du photographe",
+      "pronunciation": "кё мада́м дэ́вис, ко̃ню́ да̃ ля мэзо́̃ дю фотогра́ф",
+      "translation": "как уже Дэвис, известная в фирме фотографа",
+      "explanation": "Que завершает конструкцию «ещё не успел…, как…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "sous le nom de Mlle Daisy, revenait de chez le premier ministre.",
+      "pronunciation": "су лё но̃ дё мадмуазэ́ль дэ́зи, рёвёнэ́ дё шэ лё прёмье́ мини́стр.",
+      "translation": "под именем мисс Дейзи, возвращалась от премьер-министра.",
+      "explanation": "Так в оригинале; ранее она посещала коронера. Несогласованность не исправлена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Elle monta, aperçut Charley :",
+      "pronunciation": "эль мо̃та́, апэрсю́ ша́рли :",
+      "translation": "Она поднялась, увидела Чарли:",
+      "explanation": "Monta и aperçut — формы passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Où en sont mes photographies ? demanda-t-elle aussitôt.",
+      "pronunciation": "у а̃ со̃ ме фотографи́? дёма̃да тэ́ль осито́.",
+      "translation": "— Как обстоит дело с моими фотографиями? — тотчас спросила она.",
+      "explanation": "Où en sont… ? — на какой стадии находится работа?",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "L’employé leva les bras au ciel :",
+      "pronunciation": "ля̃плуайе́ лёва́ ле бра о сьэ́ль :",
+      "translation": "Служащий воздел руки к небу:",
+      "explanation": "Lever les bras au ciel — жест растерянности или досады.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Je les ai oubliées, dit-il, mais n’ayez pas peur, miss,",
+      "pronunciation": "жё ле зэ ублийэ́, ди ти́ль, мэ нэйе́ па пёр, ми́с,",
+      "translation": "— Я о них забыл, — сказал он, — но не бойтесь, мисс,",
+      "explanation": "Oubliées согласовано с les, заменяющим photographies; n’ayez pas peur — не бойтесь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "on va rattraper le temps perdu…",
+      "pronunciation": "о̃ ва ратрапэ́ лё та̃ пэрдю́…",
+      "translation": "мы наверстаем упущенное время…",
+      "explanation": "Aller + infinitif — ближайшее будущее; rattraper le temps perdu — наверстать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Je vous en prie, supplia Mme Davis,",
+      "pronunciation": "жё ву за̃ при́, сюплийа́ мада́м дэ́вис,",
+      "translation": "— Очень вас прошу, — взмолилась Дэвис,",
+      "explanation": "Je vous en prie — формула просьбы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "faites vite, c’est très pressé…",
+      "pronunciation": "фэт ви́т, сэ трэ прэсэ́…",
+      "translation": "поторопитесь, это очень срочно…",
+      "explanation": "Faire vite — действовать быстро; c’est pressé — дело не терпит.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Tout en répondant :",
+      "pronunciation": "ту та̃ рэпо̃да́̃ :",
+      "translation": "Отвечая при этом:",
+      "explanation": "Tout en + participe présent подчёркивает одновременность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— On y va… on y va…",
+      "pronunciation": "о̃ ни ва́… о̃ ни ва́…",
+      "translation": "— Приступаем… приступаем…",
+      "explanation": "On y va — здесь «начинаем работать», а не буквальное движение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Charley s’introduisait dans le cabinet noir… Il y prolongeait son séjour…",
+      "pronunciation": "ша́рли сэ̃тродюизэ́ да̃ лё кабинэ́ нуа́р… иль и проло̃жэ́ со̃ сэжу́р…",
+      "translation": "Чарли входил в фотолабораторию… Он задерживался там…",
+      "explanation": "Y заменяет dans le cabinet noir; imparfait передаёт течение сцены.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Mademoiselle Daisy ?",
+      "pronunciation": "мадмуазэ́ль дэ́зи?",
+      "translation": "— Мисс Дейзи?",
+      "explanation": "Чарли зовёт Дэвис; её ответ открывает следующую часть.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ai": [
+      "э́",
+      "вспомогательное avoir"
+    ],
+    "allure": [
+      "алю́р",
+      "ход, скорость; à toute allure — во весь дух"
+    ],
+    "aperçut": [
+      "апэрсю́",
+      "увидела"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; вспомогательный инфинитив"
+    ],
+    "bondissant": [
+      "бо̃диса́̃",
+      "прыгая, устремляясь"
+    ],
+    "bras": [
+      "бра́",
+      "руки"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est pressé — дело срочное"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "помещение; cabinet noir — фотолаборатория"
+    ],
+    "casquette": [
+      "каскэ́т",
+      "фуражка"
+    ],
+    "charley": [
+      "ша́рли",
+      "Чарли"
+    ],
+    "chez": [
+      "шэ́",
+      "у, к; de chez — от"
+    ],
+    "ciel": [
+      "сье́ль",
+      "небо"
+    ],
+    "compris": [
+      "ко̃при́",
+      "понял"
+    ],
+    "connue": [
+      "ко̃ню́",
+      "известная; женский род"
+    ],
+    "constituait": [
+      "ко̃ститюэ́",
+      "составляла"
+    ],
+    "daisy": [
+      "дэ́зи",
+      "Дейзи"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; из, от"
+    ],
+    "demanda-t-elle": [
+      "дёма̃да тэ́ль",
+      "спросила она"
+    ],
+    "des": [
+      "де́",
+      "артикль множественного числа; de + les"
+    ],
+    "dit-il": [
+      "ди ти́ль",
+      "сказал он"
+    ],
+    "doré": [
+      "дорэ́",
+      "золотой, отделанный золотом"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décision": [
+      "дэсизьо́̃",
+      "решение"
+    ],
+    "déclara-t-il": [
+      "дэклара ти́ль",
+      "заявил он"
+    ],
+    "dépouilla": [
+      "дэпуйа́",
+      "se dépouilla — снял с себя"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "employé": [
+      "а̃плуайе́",
+      "служащий"
+    ],
+    "en": [
+      "а́̃",
+      "в; местоимение в оборотах"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faites": [
+      "фэ́т",
+      "делайте"
+    ],
+    "foule": [
+      "фу́ль",
+      "толпа"
+    ],
+    "gagna": [
+      "ганя́",
+      "добрался, вышел"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; женский род"
+    ],
+    "houppelande": [
+      "упля́̃д",
+      "широкий длинный плащ"
+    ],
+    "hâte": [
+      "а́т",
+      "спешка; en hâte — поспешно"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeté": [
+      "жётэ́",
+      "бросил"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодой"
+    ],
+    "l'employé": [
+      "ля̃плуайе́",
+      "служащий"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; его"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа; их"
+    ],
+    "leva": [
+      "лёва́",
+      "поднял"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мисс, мадемуазель"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом; здесь фирма"
+    ],
+    "manteau": [
+      "ма̃то́",
+      "пальто, плащ"
+    ],
+    "mes": [
+      "ме́",
+      "мои"
+    ],
+    "ministre": [
+      "мини́стр",
+      "министр"
+    ],
+    "miss": [
+      "ми́с",
+      "мисс"
+    ],
+    "mlle": [
+      "мадмуазэ́ль",
+      "мисс; сокращение mademoiselle"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне; в ломаной речи вместо je"
+    ],
+    "monta": [
+      "мо̃та́",
+      "поднялась"
+    ],
+    "mêlait": [
+      "мэлэ́",
+      "se mêlait — смешивался"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avait": [
+      "навэ́",
+      "вспомогательное avoir с отрицанием"
+    ],
+    "n'ayez": [
+      "нэйе́",
+      "не имейте; n’ayez pas peur — не бойтесь"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "не был; вспомогательное être с отрицанием"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный; cabinet noir — фотолаборатория"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "non": [
+      "но́̃",
+      "не; non sans — не без"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "on": [
+      "о́̃",
+      "мы; неопределённо-личное подлежащее"
+    ],
+    "oubliées": [
+      "ублийэ́",
+      "забыл; согласование с les"
+    ],
+    "où": [
+      "у́",
+      "где; когда"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "passants": [
+      "паса́̃",
+      "прохожие"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерянный"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "photographe": [
+      "фотогра́ф",
+      "фотограф"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "pieds": [
+      "пье́",
+      "ноги, ступни"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый; premier ministre — премьер-министр"
+    ],
+    "pressé": [
+      "прэсэ́",
+      "срочный"
+    ],
+    "prie": [
+      "при́",
+      "прошу"
+    ],
+    "prolongeait": [
+      "проло̃жэ́",
+      "продлевал"
+    ],
+    "puis": [
+      "пюи́",
+      "затем, потом"
+    ],
+    "que": [
+      "кё́",
+      "что; который; чем"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rattraper": [
+      "ратрапэ́",
+      "наверстать"
+    ],
+    "regret": [
+      "рёгрэ́",
+      "сожаление"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "возвращать"
+    ],
+    "revenait": [
+      "рёвёнэ́",
+      "возвращалась"
+    ],
+    "revenu": [
+      "рёвёню́",
+      "вернувшийся; revenu de sa stupéfaction — оправился от изумления"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "réclamer": [
+      "рэкламэ́",
+      "потребовать"
+    ],
+    "répondant": [
+      "рэпо̃да́̃",
+      "отвечая"
+    ],
+    "s'introduisait": [
+      "сэ̃тродюизэ́",
+      "входил, проникал"
+    ],
+    "sa": [
+      "са́",
+      "его, её; своя"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauvait": [
+      "совэ́",
+      "se sauvait — убегал"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "semaine": [
+      "сёмэ́н",
+      "неделя; здесь недельное жалованье"
+    ],
+    "sigissimons": [
+      "сижисимо́̃",
+      "Сижисимон"
+    ],
+    "somme": [
+      "со́м",
+      "в somme toute — в общем, в сущности"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "songé": [
+      "со̃жэ́",
+      "подумал"
+    ],
+    "sont": [
+      "со́̃",
+      "есть; en sont — как обстоит дело"
+    ],
+    "sortie": [
+      "сорти́",
+      "выход"
+    ],
+    "soudaine": [
+      "судэ́н",
+      "внезапная"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "stupéfaction": [
+      "стюпэфаксьо́̃",
+      "ошеломление"
+    ],
+    "supplia": [
+      "сюплийа́",
+      "взмолилась"
+    ],
+    "séjour": [
+      "сэжу́р",
+      "пребывание"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; всё; tout en — одновременно с действием"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; à toute allure — во весь дух"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "uniforme": [
+      "юнифо́рм",
+      "форменная одежда"
+    ],
+    "va": [
+      "ва́",
+      "идёт; с инфинитивом — собирается сделать"
+    ],
+    "vers": [
+      "вэ́р",
+      "к, по направлению к"
+    ],
+    "verte": [
+      "вэ́рт",
+      "зелёная"
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "y": [
+      "и́",
+      "туда, там; on y va — приступаем"
+    ],
+    "à": [
+      "а́",
+      "к, в; часть оборотов"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "hâte",
+      "pronunciation": "а́т",
+      "translation": "спешка",
+      "reversePrompt": "Спешка; существительное женского рода, ед. число.",
+      "reverseAnswer": "hâte"
+    },
+    {
+      "original": "verte",
+      "pronunciation": "вэ́рт",
+      "translation": "зелёная",
+      "reversePrompt": "Зелёная; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "verte"
+    },
+    {
+      "original": "uniforme",
+      "pronunciation": "юнифо́рм",
+      "translation": "форменная одежда",
+      "reversePrompt": "Форменная одежда; существительное мужского рода, ед. число.",
+      "reverseAnswer": "uniforme"
+    },
+    {
+      "original": "casquette",
+      "pronunciation": "каскэ́т",
+      "translation": "фуражка",
+      "reversePrompt": "Фуражка; существительное женского рода, ед. число.",
+      "reverseAnswer": "casquette"
+    },
+    {
+      "original": "foule",
+      "pronunciation": "фу́ль",
+      "translation": "толпа",
+      "reversePrompt": "Толпа; существительное женского рода, ед. число.",
+      "reverseAnswer": "foule"
+    },
+    {
+      "original": "décision",
+      "pronunciation": "дэсизьо́̃",
+      "translation": "решение",
+      "reversePrompt": "Решение; существительное женского рода, ед. число.",
+      "reverseAnswer": "décision"
+    },
+    {
+      "original": "passants",
+      "pronunciation": "паса́̃",
+      "translation": "прохожие",
+      "reversePrompt": "Прохожие; существительное мужского рода, мн. число.",
+      "reverseAnswer": "passants"
+    },
+    {
+      "original": "rattraper",
+      "pronunciation": "ратрапэ́",
+      "translation": "наверстать",
+      "reversePrompt": "Наверстать; инфинитив.",
+      "reverseAnswer": "rattraper"
+    },
+    {
+      "original": "ciel",
+      "pronunciation": "сье́ль",
+      "translation": "небо",
+      "reversePrompt": "Небо; существительное мужского рода, ед. число.",
+      "reverseAnswer": "ciel"
+    },
+    {
+      "original": "séjour",
+      "pronunciation": "сэжу́р",
+      "translation": "пребывание",
+      "reversePrompt": "Пребывание; существительное мужского рода, ед. число.",
+      "reverseAnswer": "séjour"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 7,
+      "kind": "length",
+      "reason": "13 слов: сохранён оборот о Чарли и его изумлении; имя и характеристика относятся к одному подлежащему."
+    },
+    {
+      "fragmentIndex": 9,
+      "kind": "length",
+      "reason": "13 слов: сохранена связь sans même avoir songé à réclamer с дополнением sa semaine."
+    },
+    {
+      "fragmentIndex": 11,
+      "kind": "source-ambiguity",
+      "reason": "В оригинале premier ministre, хотя ранее Дэвис посещала коронера. Авторское обозначение сохранено без исправления и без юридического отождествления должностей."
+    }
+  ]
+}
