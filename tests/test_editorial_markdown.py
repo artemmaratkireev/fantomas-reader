@@ -3,6 +3,7 @@ import importlib.util
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -45,6 +46,32 @@ def fixture():
             value += field(key, text)
     value += "## Editorial Exceptions\n\nNone\n\n## Questions for Approval\n\nNone\n"
     return value, sentence
+
+
+def content_snapshot(root):
+    content = root / "content"
+    return {p.relative_to(content).as_posix(): p.read_bytes()
+            for p in content.rglob("*") if p.is_file()}
+
+
+def compile_editorial_batch(root):
+    results = []
+    with tempfile.TemporaryDirectory() as directory:
+        staged = Path(directory)
+        shutil.copytree(root / "content", staged / "content")
+        paths = sorted((staged / "content/editorial").glob("*/*/part-*.md"),
+                       key=lambda p: (p.parent.as_posix(), int(p.stem[5:])))
+        for path in paths:
+            before = content_snapshot(staged)
+            data, report = importer.convert(path, staged)
+            if content_snapshot(staged) != before:
+                raise AssertionError("Importer modified content during dry run")
+            results.append((path.relative_to(staged), data, report))
+            # Only the disposable copy receives packages needed by later parts.
+            output = staged / report["outputPath"]
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    return results
 
 
 class EditorialMarkdownTests(unittest.TestCase):
@@ -140,6 +167,33 @@ class EditorialMarkdownTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Previous canonical package"):
             self.convert(second)
 
+    def test_batch_compiles_two_unpublished_parts_without_repository_writes(self):
+        self.source.write_text("# Test\n\n" + " ".join([self.sentence] * 44), encoding="utf-8")
+        first = self.value.replace("### Start of the Next Part\n\nEnd of chapter",
+                                   "### Start of the Next Part\n\n" + self.sentence)
+        second = self.value.replace("- Part: 1", "- Part: 2").replace(
+            "### End of the Previous Part\n\nStart of chapter",
+            "### End of the Previous Part\n\n" + self.sentence)
+        second_path = self.path.with_name("part-02.md")
+        second_path.write_text(second, encoding="utf-8")
+        self.path.write_text(first, encoding="utf-8")
+        before = content_snapshot(self.root)
+        self.assertFalse((self.root / "content/packages").exists())
+        with self.assertRaisesRegex(ValueError, "Previous canonical package"):
+            importer.convert(second_path, self.root)
+        results = compile_editorial_batch(self.root)
+        self.assertEqual([data["partNumber"] for _, data, _ in results], [1, 2])
+        self.assertEqual(results[1][1]["source"]["start"], results[0][1]["source"]["end"] + 1)
+        self.assertEqual(content_snapshot(self.root), before)
+        self.assertFalse((self.root / "content/packages").exists())
+        second_path.write_text(second.replace(
+            "### End of the Previous Part\n\n" + self.sentence,
+            "### End of the Previous Part\n\nwrong boundary"), encoding="utf-8")
+        before = content_snapshot(self.root)
+        with self.assertRaisesRegex(ValueError, "Previous boundary quote mismatch"):
+            compile_editorial_batch(self.root)
+        self.assertEqual(content_snapshot(self.root), before)
+
     def test_cli_dry_run_write_and_no_overwrite(self):
         self.path.write_text(self.value, encoding="utf-8")
         command = [sys.executable, str(ROOT / "tools/import_editorial_markdown.py"), str(self.path), "--repo-root", str(self.root)]
@@ -163,15 +217,17 @@ class EditorialMarkdownTests(unittest.TestCase):
 
 class RepositoryEditorialTests(unittest.TestCase):
     def test_committed_editorial_files_compile_without_writes(self):
-        paths = sorted((ROOT / "content/editorial").glob("*/*/part-*.md"))
-        self.assertTrue(paths, "Expected at least one real editorial sample")
-        for path in paths:
-            with self.subTest(path=path):
-                before = path.read_bytes()
-                data, report = importer.convert(path, ROOT)
-                self.assertEqual(len(data["fragments"]), 22)
-                self.assertEqual(len(data["vocabulary"]), 10)
-                self.assertEqual(path.read_bytes(), before)
-                self.assertEqual(report["editorialSha256"], hashlib.sha256(before).hexdigest())
-                originals = [f["original"] for f in data["fragments"]]
-                self.assertTrue(all(original in before.decode("utf-8") for original in originals))
+        before = content_snapshot(ROOT)
+        try:
+            results = compile_editorial_batch(ROOT)
+            self.assertTrue(results, "Expected at least one real editorial sample")
+            for relative, data, report in results:
+                with self.subTest(path=relative):
+                    raw = (ROOT / relative).read_bytes()
+                    self.assertEqual(len(data["fragments"]), 22)
+                    self.assertEqual(len(data["vocabulary"]), 10)
+                    self.assertEqual(report["editorialSha256"], hashlib.sha256(raw).hexdigest())
+                    originals = [f["original"] for f in data["fragments"]]
+                    self.assertTrue(all(original in raw.decode("utf-8") for original in originals))
+        finally:
+            self.assertEqual(content_snapshot(ROOT), before)
