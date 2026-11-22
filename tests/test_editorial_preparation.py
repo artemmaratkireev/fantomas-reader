@@ -70,14 +70,34 @@ class EditorialPreparationTests(unittest.TestCase):
     def test_second_input_failure_does_not_publish_partial_bundle(self):
         second = self.markdown.with_name("part-02.md")
         second.write_text("Invalid Markdown")
+        before = self.snapshot()
+        seen = []
         def convert(path, root):
-            if path == second:
+            relative = path.relative_to(root)
+            seen.append(relative)
+            self.assertNotEqual(root, self.root)
+            if relative == second.relative_to(self.root):
+                cached = root / self.report["outputPath"]
+                self.assertEqual(json.loads(cached.read_text()), self.data)
                 raise ValueError("Invalid source")
             return self.data, self.report
         self.module.convert = convert
         with self.assertRaisesRegex(ValueError, "Invalid source"):
             self.run_script()
+        self.assertEqual(seen, [self.markdown.relative_to(self.root), second.relative_to(self.root)])
+        self.assertEqual(self.snapshot(), before)
         self.assertFalse((self.runner / "editorial-packages").exists())
+        self.assertFalse(self.summary.exists())
+        self.assertFalse(list(self.runner.glob("prepare-editorial-*")))
+
+    def test_duplicate_output_paths_do_not_publish_partial_bundle(self):
+        self.markdown.with_name("part-02.md").write_text("Another Markdown", encoding="utf-8")
+        before = self.snapshot()
+        with self.assertRaises(FileExistsError):
+            self.run_script()
+        self.assertEqual(self.snapshot(), before)
+        self.assertFalse((self.runner / "editorial-packages").exists())
+        self.assertFalse(self.summary.exists())
         self.assertFalse(list(self.runner.glob("prepare-editorial-*")))
 
     def test_existing_package_must_match_and_is_not_changed(self):
