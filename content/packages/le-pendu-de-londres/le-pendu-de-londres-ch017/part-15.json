@@ -1,0 +1,808 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 18297,
+    "end": 19323
+  },
+  "connectionNotes": [
+    "puis fiévreusement elle consultait la pellicule, non encore fixée qui représentait Mme Garrick.",
+    "Hélas ! ce qu’avait craint Mme Davis s’était produit.",
+    "pour tirer une épreuve ?",
+    "L’employé, vêtu d’une longue blouse blanche",
+    "Непрерывное продолжение: снимок засвечен, однако Дэвис вспоминает о другой фотографии с миссис Гаррик и просит Чарли сделать отпечаток. Часть заканчивается её вопросом о сроке; далее следует ответ служащего. Оценка попытки насилия в оригинале передана как авторская, без её одобрения."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Hélas ! ce qu’avait craint Mme Davis s’était produit.",
+      "pronunciation": "эля́с! сё кавэ́ крэ̃ мада́м дэ́вис сэтэ́ продюи́.",
+      "translation": "Увы! То, чего опасалась миссис Дэвис, случилось.",
+      "explanation": "Qu’avait craint — plus-que-parfait с инверсией подлежащего; s’était produit — произошло.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Le rayon de lumière blanche avait été fatal au document photographique,",
+      "pronunciation": "лё рэйо́̃ дё люмьэ́р бля̃ш авэ́ тэтэ́ фата́ль о докюма́̃ фотографи́к,",
+      "translation": "Луч белого света оказался губительным для фотографического документа,",
+      "explanation": "Être fatal à — оказаться губительным для; avait été — plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "la pellicule était voilée,",
+      "pronunciation": "ля пэликю́ль этэ́ вуалэ́,",
+      "translation": "плёнка была засвечена,",
+      "explanation": "Voilée — фотографический термин: засвеченная, с вуалью.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "on ne reconnaissait plus rien de la maison,",
+      "pronunciation": "о̃ нё рэконэсэ́ плю рье̃ дё ля мэзо́̃,",
+      "translation": "невозможно было больше различить ни дома,",
+      "explanation": "Ne… plus rien — больше ничего; on — неопределённое подлежащее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "ni du balcon, ni de la jolie femme",
+      "pronunciation": "ни дю балько́̃, ни дё ля жоли́ фа́м",
+      "translation": "ни балкона, ни красивой женщины,",
+      "explanation": "Ni… ni продолжает перечисление того, что исчезло на изображении.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui y était appuyée…",
+      "pronunciation": "ки и этэ́ тапюийэ́…",
+      "translation": "которая опиралась там на ограждение…",
+      "explanation": "Y отсылает к балкону; appuyée согласовано с femme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mme Davis ne put réprimer son dépit.",
+      "pronunciation": "мада́м дэ́вис нё пю рэпримэ́ со̃ дэпи́.",
+      "translation": "Миссис Дэвис не смогла скрыть досады.",
+      "explanation": "Ne put — литературное отрицание без pas; put — passé simple от pouvoir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Elle en voulait, cette fois, au nègre,",
+      "pronunciation": "эль а̃ вулэ́, сэт фуа́, о нэ́гр,",
+      "translation": "На этот раз она сердилась на Джоба",
+      "explanation": "En vouloir à quelqu’un — сердиться на кого-либо; не буквальное хотеть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "non pas tant d’avoir essayé de la violenter,",
+      "pronunciation": "но̃ па та̃ давуа́р эсэйэ́ дё ля вьола̃тэ́,",
+      "translation": "не столько за попытку насилия над ней,",
+      "explanation": "Non pas tant… mais — не столько… сколько; d’avoir essayé — infinitif passé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "mais de lui avoir fait perdre la meilleure preuve",
+      "pronunciation": "мэ дё люи авуа́р фэ пэрдр ля мэйё́р прё́в",
+      "translation": "сколько за то, что он лишил её лучшего доказательства,",
+      "explanation": "Faire perdre — заставить потерять, лишить; lui — Дэвис.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’elle pouvait produire de l’innocence de son collègue Tom Bob…",
+      "pronunciation": "кэль пувэ́ продюи́р дё линоса́̃с дё со̃ колэ́г том бо́б…",
+      "translation": "которое она могла представить в подтверждение невиновности коллеги Тома Боба…",
+      "explanation": "Produire une preuve — представить доказательство; de l’innocence зависит от preuve.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mme Davis, toutefois, ne s’attarda pas à déplorer un événement irrémédiable.",
+      "pronunciation": "мада́м дэ́вис, тутфуа́, нё сатарда́ па а дэплорэ́ э̃ нэвэнёма́̃ иррэмэдья́бль.",
+      "translation": "Однако миссис Дэвис не стала долго сокрушаться о непоправимом.",
+      "explanation": "S’attarda — passé simple; ne pas s’attarder à — не тратить время на.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Au surplus, elle éprouvait une consolation :",
+      "pronunciation": "о сюрплю́, эль эпрувэ́ юн ко̃солясьо́̃:",
+      "translation": "К тому же у неё оставалось утешение:",
+      "explanation": "Au surplus — к тому же; éprouver — испытывать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "sur la première des photographies, celle représentant le pont du navire,",
+      "pronunciation": "сюр ля прэмьэ́р дэ фотографи́, сэль рэпрэза̃та̃ лё по̃ дю нави́р,",
+      "translation": "на первой фотографии, той, где была палуба судна,",
+      "explanation": "Celle заменяет photographie; représentant — изображающая; pont здесь палуба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "on reconnaissait parmi les passagers,",
+      "pronunciation": "о̃ рэконэсэ́ парми́ ле пасажэ́,",
+      "translation": "среди пассажиров можно было узнать,",
+      "explanation": "On reconnaissait — можно было узнать; imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "d’une façon assez nette d’ailleurs, Mme Garrick.",
+      "pronunciation": "дюн фасо́̃ асэ́ нэт дайё́р, мада́м гэ́рик.",
+      "translation": "притом довольно отчётливо, миссис Гаррик.",
+      "explanation": "D’une façon assez nette — достаточно отчётливо; d’ailleurs — притом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "La femme détective appelait quelques instants après",
+      "pronunciation": "ля фам дэтэкти́в аплэ́ кэльк э̃ста́̃ запрэ́",
+      "translation": "Спустя несколько мгновений женщина-детектив позвала",
+      "explanation": "Appelait — повествовательный imparfait; quelques instants après — немного погодя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "l’un des employés de Sigissimons.",
+      "pronunciation": "лэ̃ дэ за̃плуайэ́ дё сигисимо́̃.",
+      "translation": "одного из служащих Сигиссимонса.",
+      "explanation": "L’un des — один из; de Sigissimons указывает работодателя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Monsieur Charley, disait-elle au jeune homme qui venait répondre,",
+      "pronunciation": "мёсьё́ шарлэ́, дизэ тэ́ль о жён ом ки вёнэ́ рэпо́̃др,",
+      "translation": "— Господин Чарли, — сказала она подошедшему на зов молодому человеку, —",
+      "explanation": "Disait-elle — инверсия в словах автора; venait répondre — шёл ответить на зов.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "voici un document de la plus haute importance…",
+      "pronunciation": "вуаси́ э̃ докюма́̃ дё ля плю от э̃порта́̃с…",
+      "translation": "вот документ первостепенной важности…",
+      "explanation": "De la plus haute importance — высочайшей важности; превосходная степень.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "combien de temps vous faut-il",
+      "pronunciation": "ко̃бье̃ дё та̃ ву фоти́ль",
+      "translation": "сколько времени вам понадобится,",
+      "explanation": "Combien de temps — сколько времени; faut-il — инверсия безличного falloir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "pour tirer une épreuve ?",
+      "pronunciation": "пур тирэ́ юн эпро́в?",
+      "translation": "чтобы сделать отпечаток?",
+      "explanation": "Tirer une épreuve — сделать фотографический отпечаток; pour + infinitif — цель.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "appelait": [
+      "аплэ́",
+      "позвала; повествовательный imparfait"
+    ],
+    "appuyée": [
+      "апюийэ́",
+      "опирающаяся"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assez": [
+      "асэ́",
+      "довольно"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir"
+    ],
+    "avoir": [
+      "авуа́р",
+      "вспомогательное avoir"
+    ],
+    "balcon": [
+      "балько́̃",
+      "балкон"
+    ],
+    "blanche": [
+      "бля́̃ш",
+      "белая"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "ce": [
+      "сё́",
+      "то; этот"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; заменяет photographie"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "charley": [
+      "шарлэ́",
+      "Чарли"
+    ],
+    "collègue": [
+      "колэ́г",
+      "коллега"
+    ],
+    "combien": [
+      "ко̃бье́̃",
+      "сколько"
+    ],
+    "consolation": [
+      "ко̃солясьо́̃",
+      "утешение"
+    ],
+    "craint": [
+      "крэ́̃",
+      "опасалась; причастие craindre"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "притом"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; часть infinitif passé"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; de + les"
+    ],
+    "disait-elle": [
+      "дизэ тэ́ль",
+      "сказала она; инверсия"
+    ],
+    "document": [
+      "докюма́̃",
+      "документ"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dépit": [
+      "дэпи́",
+      "досада"
+    ],
+    "déplorer": [
+      "дэплорэ́",
+      "сокрушаться о"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "employés": [
+      "а̃плуайэ́",
+      "служащие"
+    ],
+    "en": [
+      "а́̃",
+      "в; также местоимение в en vouloir à"
+    ],
+    "essayé": [
+      "эсэйэ́",
+      "попытался"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; avoir fait perdre — лишить"
+    ],
+    "fatal": [
+      "фата́ль",
+      "губительный"
+    ],
+    "faut-il": [
+      "фоти́ль",
+      "нужно ли; инверсия falloir"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ; d’une façon — образом"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "garrick": [
+      "гэ́рик",
+      "Гаррик"
+    ],
+    "haute": [
+      "о́т",
+      "высокая"
+    ],
+    "homme": [
+      "о́м",
+      "мужчина"
+    ],
+    "hélas": [
+      "эля́с",
+      "увы"
+    ],
+    "importance": [
+      "э̃порта́̃с",
+      "важность"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "irrémédiable": [
+      "иррэмэдья́бль",
+      "непоправимый"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодой"
+    ],
+    "jolie": [
+      "жоли́",
+      "красивая"
+    ],
+    "l'innocence": [
+      "линоса́̃с",
+      "невиновность"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "один; l’un des — один из"
+    ],
+    "la": [
+      "ля́",
+      "артикль; также её"
+    ],
+    "le": [
+      "лё́",
+      "артикль; также его"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа"
+    ],
+    "lui": [
+      "люи́",
+      "ей; Дэвис"
+    ],
+    "lumière": [
+      "люмьэ́р",
+      "свет"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "meilleure": [
+      "мэйё́р",
+      "лучшая"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "navire": [
+      "нави́р",
+      "судно"
+    ],
+    "ne": [
+      "нё́",
+      "отрицательная частица"
+    ],
+    "nette": [
+      "нэ́т",
+      "чёткая; assez nette — довольно отчётливо"
+    ],
+    "ni": [
+      "ни́",
+      "ни"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "историческое расовое обозначение, сегодня оскорбительное"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённое подлежащее"
+    ],
+    "parmi": [
+      "парми́",
+      "среди"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "passagers": [
+      "пасажэ́",
+      "пассажиры"
+    ],
+    "pellicule": [
+      "пэликю́ль",
+      "фотоплёнка"
+    ],
+    "perdre": [
+      "пэ́рдр",
+      "потерять"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "photographique": [
+      "фотографи́к",
+      "фотографический"
+    ],
+    "plus": [
+      "плю́",
+      "ne… plus — больше не"
+    ],
+    "pont": [
+      "по́̃",
+      "палуба"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "могла"
+    ],
+    "première": [
+      "прэмьэ́р",
+      "первая"
+    ],
+    "preuve": [
+      "прё́в",
+      "доказательство"
+    ],
+    "produire": [
+      "продюи́р",
+      "представить; доказательство"
+    ],
+    "produit": [
+      "продюи́",
+      "произошедшее; s’était produit — случилось"
+    ],
+    "put": [
+      "пю́",
+      "смогла; passé simple"
+    ],
+    "qu'avait": [
+      "кавэ́",
+      "que + avait; вспомогательное avoir"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "что она; которую она"
+    ],
+    "quelques": [
+      "кэ́льк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая"
+    ],
+    "rayon": [
+      "рэйо́̃",
+      "луч"
+    ],
+    "reconnaissait": [
+      "рэконэсэ́",
+      "узнавали, различали"
+    ],
+    "représentant": [
+      "рэпрэза̃та́̃",
+      "изображающая"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего; rien que — только"
+    ],
+    "répondre": [
+      "рэпо́̃др",
+      "ответить"
+    ],
+    "réprimer": [
+      "рэпримэ́",
+      "сдержать"
+    ],
+    "s'attarda": [
+      "сатарда́",
+      "задержалась; ne s’attarda pas à — не стала долго"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; вспомогательное être"
+    ],
+    "sigissimons": [
+      "сигисимо́̃",
+      "Сигиссимонс"
+    ],
+    "son": [
+      "со́̃",
+      "её, его"
+    ],
+    "sur": [
+      "сю́р",
+      "на; sur elle — за собой"
+    ],
+    "surplus": [
+      "сюрплю́",
+      "au surplus — к тому же"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; non pas tant… mais — не столько… сколько"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tirer": [
+      "тирэ́",
+      "сделать, напечатать; об отпечатке"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил, шёл"
+    ],
+    "violenter": [
+      "вьола̃тэ́",
+      "применить насилие к"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voilée": [
+      "вуалэ́",
+      "засвеченная; о плёнке"
+    ],
+    "voulait": [
+      "вулэ́",
+      "en voulait à — сердилась на"
+    ],
+    "vous": [
+      "ву́",
+      "вам"
+    ],
+    "y": [
+      "и́",
+      "там"
+    ],
+    "à": [
+      "а́",
+      "к, для; часть оборотов"
+    ],
+    "épreuve": [
+      "эпро́в",
+      "фотографический отпечаток"
+    ],
+    "éprouvait": [
+      "эпрувэ́",
+      "испытывала"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être"
+    ],
+    "événement": [
+      "эвэнёма́̃",
+      "событие"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "rayon",
+      "pronunciation": "рэйо́̃",
+      "translation": "луч",
+      "reversePrompt": "Луч; существительное мужского рода, ед. число.",
+      "reverseAnswer": "rayon"
+    },
+    {
+      "original": "voilée",
+      "pronunciation": "вуалэ́",
+      "translation": "засвеченная",
+      "reversePrompt": "Засвеченная; причастие женского рода, ед. число, о фотоплёнке.",
+      "reverseAnswer": "voilée"
+    },
+    {
+      "original": "dépit",
+      "pronunciation": "дэпи́",
+      "translation": "досада",
+      "reversePrompt": "Досада; существительное мужского рода, ед. число.",
+      "reverseAnswer": "dépit"
+    },
+    {
+      "original": "preuve",
+      "pronunciation": "прё́в",
+      "translation": "доказательство",
+      "reversePrompt": "Доказательство; существительное женского рода, ед. число.",
+      "reverseAnswer": "preuve"
+    },
+    {
+      "original": "collègue",
+      "pronunciation": "колэ́г",
+      "translation": "коллега",
+      "reversePrompt": "Коллега; существительное, ед. число.",
+      "reverseAnswer": "collègue"
+    },
+    {
+      "original": "déplorer",
+      "pronunciation": "дэплорэ́",
+      "translation": "сокрушаться",
+      "reversePrompt": "Сокрушаться о чём-либо; инфинитив.",
+      "reverseAnswer": "déplorer"
+    },
+    {
+      "original": "irrémédiable",
+      "pronunciation": "иррэмэдья́бль",
+      "translation": "непоправимый",
+      "reversePrompt": "Непоправимый; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "irrémédiable"
+    },
+    {
+      "original": "consolation",
+      "pronunciation": "ко̃солясьо́̃",
+      "translation": "утешение",
+      "reversePrompt": "Утешение; существительное женского рода, ед. число.",
+      "reverseAnswer": "consolation"
+    },
+    {
+      "original": "passagers",
+      "pronunciation": "пасажэ́",
+      "translation": "пассажиры",
+      "reversePrompt": "Пассажиры; существительное мужского рода, мн. число.",
+      "reverseAnswer": "passagers"
+    },
+    {
+      "original": "épreuve",
+      "pronunciation": "эпро́в",
+      "translation": "фотоотпечаток",
+      "reversePrompt": "Фотографический отпечаток; существительное женского рода, ед. число.",
+      "reverseAnswer": "épreuve"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 3,
+      "kind": "length",
+      "reason": "4 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 6,
+      "kind": "length",
+      "reason": "4 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 7,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 8,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 13,
+      "kind": "length",
+      "reason": "6 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 15,
+      "kind": "length",
+      "reason": "5 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 16,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 17,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 18,
+      "kind": "length",
+      "reason": "5 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 21,
+      "kind": "length",
+      "reason": "5 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 22,
+      "kind": "length",
+      "reason": "4 words. Preserve the syntactic group and the source narrative boundary."
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 17166,
+    "end": 18296
+  },
+  "connectionNotes": [
+    "Pour rien au monde elle n’aurait cédé au nègre.",
+    "Mais cette idée d’être aimée de Job, de Job,",
+    "puis fiévreusement elle consultait la pellicule, non encore fixée qui représentait Mme Garrick.",
+    "Hélas ! ce qu’avait craint Mme Davis s’était produit.",
+    "Продолжение части 13 без смены сцены: Дэвис смеётся и вырывается из хватки Джоба, открывает дверь, затем возвращается проверить незакреплённый снимок. Далее выяснятся последствия попадания света. Историческая расовая лексика и преуменьшение насилия принадлежат рассказчику, не редакционной оценке."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais cette idée d’être aimée de Job, de Job,",
+      "pronunciation": "мэ сэт идэ́ дэ́тр эмэ́ дё джо́б, дё джо́б,",
+      "translation": "Но мысль о том, что её любит Джоб — Джоб,",
+      "explanation": "D’être aimée — пассивный инфинитив; de Job называет любящего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "le grotesque personnage chargé de faire remarquer la boutique",
+      "pronunciation": "лё гротэ́ск пэрсона́ж шаржэ́ дё фэр рэмаркэ́ ля бути́к",
+      "translation": "этот нелепый персонаж, призванный привлекать внимание к магазину",
+      "explanation": "Chargé de + infinitif — обязанный; faire remarquer — привлекать внимание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de Sigissimons rien que par sa silhouette invraisemblable,",
+      "pronunciation": "дё сигисимо́̃ рье̃ кё пар са силуэ́т э̃врэса̃бля́бль,",
+      "translation": "Сигиссимонса одним своим невероятным обликом, —",
+      "explanation": "Rien que par — только посредством, одним лишь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "lui parut si comique qu’elle éclata de rire.",
+      "pronunciation": "люи парю́ си коми́к кэль эклята́ дё ри́р.",
+      "translation": "показалась ей такой смешной, что она расхохоталась.",
+      "explanation": "Parut — passé simple от paraître; si… que — настолько… что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "…Et Mme Davis au fur et à mesure",
+      "pronunciation": "э мада́м дэ́вис о фюр э а мёзю́р",
+      "translation": "…И миссис Дэвис, по мере того как",
+      "explanation": "Au fur et à mesure que — по мере того как; продолжение далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qu’elle se débattait, cherchait à s’arracher de l’étreinte de Job,",
+      "pronunciation": "кэль сё дэбатэ́, шэршэ́ а сарашэ́ дё лэтрэ̃т дё джо́б,",
+      "translation": "она отбивалась и старалась вырваться из объятий Джоба,",
+      "explanation": "Se débattre — отбиваться; chercher à — пытаться; s’arracher de — вырваться из.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "défaillait presque à force d’avoir ri.",
+      "pronunciation": "дэфайэ́ прэск а форс давуа́р ри́.",
+      "translation": "почти лишалась сил от смеха.",
+      "explanation": "À force d’avoir ri — оттого, что столько смеялась; infinitif passé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Le nègre, toutefois, ne se décontenançait pas",
+      "pronunciation": "лё нэ́гр, тутфуа́, нё сё дэко̃тёна̃сэ́ па́",
+      "translation": "Джоб, однако, не терялся,",
+      "explanation": "Se décontenancer — растеряться; отрицание ne… pas.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et peut-être serait-il arrivé à ses fins",
+      "pronunciation": "э пётэ́тр сэрэти́ль аривэ́ а сэ фэ́̃",
+      "translation": "и, возможно, добился бы своего,",
+      "explanation": "Serait arrivé — conditionnel passé; arriver à ses fins — добиться своего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "si Mme Davis, qui ne perdait aucunement son sang-froid,",
+      "pronunciation": "си мада́м дэ́вис, ки нё пэрдэ́ окюнёма̃ со̃ са̃фруа́,",
+      "translation": "если бы миссис Дэвис, совершенно не терявшая самообладания,",
+      "explanation": "Si вводит нереальное условие; ne… aucunement — совершенно не.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "n’avait réussi à gagner la porte du cabinet noir",
+      "pronunciation": "навэ́ рэюси́ а ганьэ́ ля порт дю кабинэ́ нуа́р",
+      "translation": "не сумела добраться до двери фотолаборатории",
+      "explanation": "N’avait réussi — plus-que-parfait; réussir à — суметь; cabinet noir — фотолаборатория.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et à l’ouvrir brusquement d’un vigoureux coup de pied.",
+      "pronunciation": "э а луври́р брюскёма́̃ дэ̃ вигурё́ ку дё пьэ́.",
+      "translation": "и резко распахнуть её сильным ударом ноги.",
+      "explanation": "L’ouvrir отсылает к двери; coup de pied — удар ногой.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Le jour pénétra alors à flots, inondant la pièce de lumière.",
+      "pronunciation": "лё жур пэнэтра́ алор а фло́, э̃но̃да̃ ля пьэс дё люмьэ́р.",
+      "translation": "Дневной свет хлынул внутрь, залив комнату.",
+      "explanation": "À flots — потоками; inondant — participe présent от inonder.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Le nègre, désespéré de cette solution inattendue,",
+      "pronunciation": "лё нэ́гр, дэзэспэрэ́ дё сэт солюсьо́̃ ината̃дю́,",
+      "translation": "Джоб, огорчённый таким неожиданным исходом,",
+      "explanation": "Désespéré de — огорчённый чем-либо; solution здесь исход, развязка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "lâcha alors prise, se sauvait confus, honteux,",
+      "pronunciation": "ляша́ алор приз, сё совэ́ ко̃фю́, о̃тё́,",
+      "translation": "тогда выпустил её и бежал, смущённый, пристыженный,",
+      "explanation": "Lâcher prise — разжать хватку; sauvait — imparfait после passé simple lâcha.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "roulant ses gros yeux en boule de loto",
+      "pronunciation": "рула̃ сэ гро зьё а̃ буль дё лото́",
+      "translation": "вращая своими большими, круглыми, словно шары лото, глазами",
+      "explanation": "Roulant — вращая; en boule de loto — образное описание круглых глаз.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et murmurant des paroles inintelligibles.",
+      "pronunciation": "э мюрмюра̃ дэ паро́ль э̃нэ̃тэлижи́бль.",
+      "translation": "и бормоча неразборчивые слова.",
+      "explanation": "Murmurant — participe présent; des paroles — слова, речь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Mme Davis ne s’attardait pas à le poursuivre.",
+      "pronunciation": "мада́м дэ́вис нё сатардэ́ па а лё пурсюи́вр.",
+      "translation": "Миссис Дэвис не стала его преследовать.",
+      "explanation": "Ne pas s’attarder à — не задерживаться ради действия; le обозначает Джоба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Tandis que le nègre s’enfuyait, elle poussait un cri",
+      "pronunciation": "та̃ди кё лё нэ́гр са̃фюийэ́, эль пусэ́ э̃ кри́",
+      "translation": "Пока Джоб убегал, она вскрикнула",
+      "explanation": "Tandis que — в то время как; pousser un cri — вскрикнуть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et rapidement se précipitait à nouveau dans le cabinet noir",
+      "pronunciation": "э рапидма́̃ сё прэсипитэ́ а нуво́ да̃ лё кабинэ́ нуа́р",
+      "translation": "и быстро бросилась обратно в фотолабораторию,",
+      "explanation": "À nouveau — снова; se précipiter — броситься, устремиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "dont elle refermait la porte sur elle ;",
+      "pronunciation": "до̃т эль рэфэрмэ́ ля порт сюр э́ль;",
+      "translation": "дверь которой закрыла за собой;",
+      "explanation": "Dont связывает дверь с лабораторией; sur elle — за собой.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "puis fiévreusement elle consultait la pellicule, non encore fixée qui représentait Mme Garrick.",
+      "pronunciation": "пюи фьеврёзма́̃ эль ко̃сюльтэ́ ля пэликю́ль, но̃ та̃кор фиксэ́ ки рэпрэза̃тэ́ мада́м гэ́рик.",
+      "translation": "затем лихорадочно осмотрела ещё не закреплённую плёнку с изображением миссис Гаррик.",
+      "explanation": "Non encore fixée относится к pellicule; отсутствие запятой перед qui сохранено.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aimée": [
+      "эмэ́",
+      "любимая; страдательное причастие"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "arrivé": [
+      "аривэ́",
+      "достигший; arrivé à ses fins — добившийся своего"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aucunement": [
+      "окюнёма́̃",
+      "ne… aucunement — совершенно не"
+    ],
+    "boule": [
+      "бу́ль",
+      "шар"
+    ],
+    "boutique": [
+      "бути́к",
+      "магазин"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "резко"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "помещение; cabinet noir — фотолаборатория"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chargé": [
+      "шаржэ́",
+      "обязанный; chargé de"
+    ],
+    "cherchait": [
+      "шэршэ́",
+      "пыталась; cherchait à"
+    ],
+    "comique": [
+      "коми́к",
+      "смешной"
+    ],
+    "confus": [
+      "ко̃фю́",
+      "смущённый"
+    ],
+    "consultait": [
+      "ко̃сюльтэ́",
+      "осматривала"
+    ],
+    "coup": [
+      "ку́",
+      "удар"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; часть infinitif passé"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "быть; de + être"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; de + les"
+    ],
+    "dont": [
+      "до́̃",
+      "которого, которой"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "débattait": [
+      "дэбатэ́",
+      "отбивалась; se débattre"
+    ],
+    "décontenançait": [
+      "дэко̃тёна̃сэ́",
+      "se décontenançait — терялся"
+    ],
+    "défaillait": [
+      "дэфайэ́",
+      "теряла силы"
+    ],
+    "désespéré": [
+      "дэзэспэрэ́",
+      "огорчённый, отчаявшийся"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; также местоимение в en vouloir à"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; вспомогательный каузатив"
+    ],
+    "fins": [
+      "фэ́̃",
+      "цели; à ses fins — своего"
+    ],
+    "fixée": [
+      "фиксэ́",
+      "закреплённая; о фотоплёнке"
+    ],
+    "fiévreusement": [
+      "фьеврёзма́̃",
+      "лихорадочно"
+    ],
+    "flots": [
+      "фло́",
+      "потоки; à flots — потоками"
+    ],
+    "force": [
+      "фо́рс",
+      "сила; à force de — оттого, что слишком много"
+    ],
+    "fur": [
+      "фю́р",
+      "часть au fur et à mesure"
+    ],
+    "gagner": [
+      "ганьэ́",
+      "добраться до"
+    ],
+    "garrick": [
+      "гэ́рик",
+      "Гаррик"
+    ],
+    "gros": [
+      "гро́",
+      "большие"
+    ],
+    "grotesque": [
+      "гротэ́ск",
+      "нелепый"
+    ],
+    "honteux": [
+      "о̃тё́",
+      "пристыженный"
+    ],
+    "idée": [
+      "идэ́",
+      "мысль"
+    ],
+    "inattendue": [
+      "ината̃дю́",
+      "неожиданная"
+    ],
+    "inintelligibles": [
+      "э̃нэ̃тэлижи́бль",
+      "неразборчивые"
+    ],
+    "inondant": [
+      "э̃но̃да́̃",
+      "заливая"
+    ],
+    "invraisemblable": [
+      "э̃врэса̃бля́бль",
+      "невероятный"
+    ],
+    "job": [
+      "джо́б",
+      "Джоб"
+    ],
+    "jour": [
+      "жу́р",
+      "дневной свет"
+    ],
+    "l'ouvrir": [
+      "луври́р",
+      "открыть её; дверь"
+    ],
+    "l'étreinte": [
+      "лэтрэ́̃т",
+      "объятие, хватка"
+    ],
+    "la": [
+      "ля́",
+      "артикль; также её"
+    ],
+    "le": [
+      "лё́",
+      "артикль; также его"
+    ],
+    "loto": [
+      "лото́",
+      "лото"
+    ],
+    "lui": [
+      "люи́",
+      "ей; Дэвис"
+    ],
+    "lumière": [
+      "люмьэ́р",
+      "свет"
+    ],
+    "lâcha": [
+      "ляша́",
+      "отпустил; passé simple"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mesure": [
+      "мёзю́р",
+      "мера; au fur et à mesure que — по мере того как"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "murmurant": [
+      "мюрмюра́̃",
+      "бормоча"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; отрицание вспомогательного avoir"
+    ],
+    "ne": [
+      "нё́",
+      "отрицательная частица"
+    ],
+    "noir": [
+      "нуа́р",
+      "тёмный; cabinet noir — фотолаборатория"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "nouveau": [
+      "нуво́",
+      "à nouveau — снова"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "историческое расовое обозначение, сегодня оскорбительное"
+    ],
+    "par": [
+      "па́р",
+      "посредством"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "parut": [
+      "парю́",
+      "показалась; passé simple"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "pellicule": [
+      "пэликю́ль",
+      "фотоплёнка"
+    ],
+    "perdait": [
+      "пэрдэ́",
+      "теряла"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж, человек"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "pied": [
+      "пьэ́",
+      "нога, ступня"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "poursuivre": [
+      "пурсюи́вр",
+      "преследовать"
+    ],
+    "poussait": [
+      "пусэ́",
+      "издавала; poussait un cri — вскрикнула"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "prise": [
+      "при́з",
+      "хватка; lâcher prise — отпустить"
+    ],
+    "précipitait": [
+      "прэсипитэ́",
+      "se précipitait — бросалась"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pénétra": [
+      "пэнэтра́",
+      "проник; passé simple"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "что она; которую она"
+    ],
+    "que": [
+      "кё́",
+      "что, чем; часть союзов"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "refermait": [
+      "рэфэрмэ́",
+      "снова закрывала"
+    ],
+    "remarquer": [
+      "рэмаркэ́",
+      "заметить"
+    ],
+    "représentait": [
+      "рэпрэза̃тэ́",
+      "изображала"
+    ],
+    "ri": [
+      "ри́",
+      "смеялась; причастие rire"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего; rien que — только"
+    ],
+    "rire": [
+      "ри́р",
+      "смеяться; смех"
+    ],
+    "roulant": [
+      "рула́̃",
+      "вращая"
+    ],
+    "réussi": [
+      "рэюси́",
+      "сумела; réussir à"
+    ],
+    "s'arracher": [
+      "сарашэ́",
+      "вырваться"
+    ],
+    "s'attardait": [
+      "сатардэ́",
+      "задерживалась; ne s’attardait pas à — не стала"
+    ],
+    "s'enfuyait": [
+      "са̃фюийэ́",
+      "убегал"
+    ],
+    "sa": [
+      "са́",
+      "её, его"
+    ],
+    "sang-froid": [
+      "са̃фруа́",
+      "самообладание"
+    ],
+    "sauvait": [
+      "совэ́",
+      "se sauvait — убегал"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "serait-il": [
+      "сэрэти́ль",
+      "был бы он; инверсия"
+    ],
+    "ses": [
+      "сэ́",
+      "его; множественное число"
+    ],
+    "si": [
+      "си́",
+      "так; также если"
+    ],
+    "sigissimons": [
+      "сигисимо́̃",
+      "Сигиссимонс"
+    ],
+    "silhouette": [
+      "силуэ́т",
+      "силуэт"
+    ],
+    "solution": [
+      "солюсьо́̃",
+      "исход, развязка"
+    ],
+    "son": [
+      "со́̃",
+      "её, его"
+    ],
+    "sur": [
+      "сю́р",
+      "на; sur elle — за собой"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "tandis que — в то время как"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль"
+    ],
+    "vigoureux": [
+      "вигурё́",
+      "сильный"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, для; часть оборотов"
+    ],
+    "éclata": [
+      "эклята́",
+      "разразилась; éclata de rire"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "grotesque",
+      "pronunciation": "гротэ́ск",
+      "translation": "нелепый",
+      "reversePrompt": "Нелепый; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "grotesque"
+    },
+    {
+      "original": "boutique",
+      "pronunciation": "бути́к",
+      "translation": "магазин",
+      "reversePrompt": "Магазин; существительное женского рода, ед. число.",
+      "reverseAnswer": "boutique"
+    },
+    {
+      "original": "remarquer",
+      "pronunciation": "рэмаркэ́",
+      "translation": "заметить",
+      "reversePrompt": "Заметить; инфинитив.",
+      "reverseAnswer": "remarquer"
+    },
+    {
+      "original": "sang-froid",
+      "pronunciation": "са̃фруа́",
+      "translation": "самообладание",
+      "reversePrompt": "Самообладание; существительное мужского рода, ед. число.",
+      "reverseAnswer": "sang-froid"
+    },
+    {
+      "original": "gagner",
+      "pronunciation": "ганьэ́",
+      "translation": "добраться",
+      "reversePrompt": "Добраться до места; инфинитив, в контексте двери.",
+      "reverseAnswer": "gagner"
+    },
+    {
+      "original": "honteux",
+      "pronunciation": "о̃тё́",
+      "translation": "пристыженный",
+      "reversePrompt": "Пристыженный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "honteux"
+    },
+    {
+      "original": "inintelligibles",
+      "pronunciation": "э̃нэ̃тэлижи́бль",
+      "translation": "неразборчивые",
+      "reversePrompt": "Неразборчивые; прилагательное мн. числа, о словах.",
+      "reverseAnswer": "inintelligibles"
+    },
+    {
+      "original": "fiévreusement",
+      "pronunciation": "фьеврёзма́̃",
+      "translation": "лихорадочно",
+      "reversePrompt": "Лихорадочно; наречие.",
+      "reverseAnswer": "fiévreusement"
+    },
+    {
+      "original": "fixée",
+      "pronunciation": "фиксэ́",
+      "translation": "закреплённая",
+      "reversePrompt": "Закреплённая; причастие женского рода, ед. число, о фотоплёнке.",
+      "reverseAnswer": "fixée"
+    },
+    {
+      "original": "lumière",
+      "pronunciation": "люмьэ́р",
+      "translation": "свет",
+      "reversePrompt": "Свет; существительное женского рода, ед. число.",
+      "reverseAnswer": "lumière"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 7,
+      "kind": "length",
+      "reason": "6 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 8,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 9,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 14,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 15,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 17,
+      "kind": "length",
+      "reason": "5 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 21,
+      "kind": "length",
+      "reason": "7 words. Preserve the syntactic group and the source narrative boundary."
+    },
+    {
+      "fragmentIndex": 22,
+      "kind": "length",
+      "reason": "13 words. Preserve the syntactic group and the source narrative boundary."
+    }
+  ]
+}
