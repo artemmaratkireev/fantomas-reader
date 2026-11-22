@@ -38,6 +38,7 @@ jobs:
           python3 - <<'PY'
           import json
           import os
+          import shutil
           from pathlib import Path, PurePosixPath
           import tempfile
           from import_editorial_markdown import convert
@@ -49,15 +50,18 @@ jobs:
           output = runner / "editorial-packages"
           if output.exists():
               raise ValueError("Artifact directory already exists")
-          inputs = sorted((root / "content/editorial").glob("*/*/part-*.md"))
+          inputs = sorted((root / "content/editorial").glob("*/*/part-*.md"),
+                          key=lambda path: (path.parent.as_posix(), int(path.stem[5:])))
           if not inputs:
               raise ValueError("No editorial Markdown files found")
           with tempfile.TemporaryDirectory(prefix="prepare-editorial-", dir=runner) as temporary:
+              staged = Path(temporary) / "repository"
+              shutil.copytree(root / "content", staged / "content", symlinks=True)
               bundle = Path(temporary) / "bundle"
               bundle.mkdir()
               reports = []
               for markdown in inputs:
-                  data, report = convert(markdown, root)
+                  data, report = convert(staged / markdown.relative_to(root), staged)
                   relative = PurePosixPath(report["outputPath"])
                   if relative.is_absolute() or ".." in relative.parts or not str(relative).startswith("content/packages/"):
                       raise ValueError("Unsafe package output path")
@@ -69,6 +73,12 @@ jobs:
                   with package.open("x", encoding="utf-8", newline="\n") as stream:
                       stream.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
                   package.with_suffix(".validation.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                  # Later parts need earlier packages, but only in the disposable copy.
+                  cached = (staged / str(relative)).resolve()
+                  if not cached.is_relative_to(staged):
+                      raise ValueError("Staged package path escapes temporary repository")
+                  cached.parent.mkdir(parents=True, exist_ok=True)
+                  cached.write_text(package.read_text(encoding="utf-8"), encoding="utf-8")
                   reports.append(report)
               manifest = dict(commit=os.environ["GITHUB_SHA"], packages=reports)
               (bundle / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
