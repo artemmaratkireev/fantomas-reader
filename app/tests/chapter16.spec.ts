@@ -12,6 +12,7 @@ const chapter16Exam = 'Экзамен по главе 16 — Le Pendu de Londres
 test('opens Chapter 16 from contents and traverses all parts', async ({ page }) => {
   await page.goto(toc)
   await page.getByRole('link', { name: /^16 – LA NUIT/ }).click()
+  await page.getByRole('link', { name: 'Навигатор', exact: true }).click()
   const previous = page.getByRole('button', { name: 'Предыдущая часть' })
   const next = page.getByRole('button', { name: 'Следующая часть' })
   await expect(previous).toBeDisabled()

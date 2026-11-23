@@ -34,6 +34,7 @@ test.beforeEach(async ({ request }) => {
 test('Chapter 17 exposes its released parts and preserves Part 1 reading layers', async ({ page }) => {
   await page.goto(`/#books/${book}`)
   await page.getByRole('link', { name: /^17 – UN NÈGRE/ }).click()
+  await page.getByRole('link', { name: 'Навигатор', exact: true }).click()
   await expect(page.getByRole('heading', { name: `Часть 1 из ${partCount}`, exact: true })).toBeVisible()
   await expect(page.getByLabel('Выбор части').locator('option')).toHaveCount(partCount)
   await expect(page.getByRole('button', { name: 'Следующая часть' })).toBeEnabled()
@@ -126,7 +127,7 @@ test('Part 2 reverse exam uses its own words and persists its history', async ({
   await page.goto(words2)
   const section = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Глава 17 · Часть 2 · 10 слов', exact: true }) })
   await expect(section.getByRole('link', { name: 'Экзамен (прямой)', exact: true })).toBeVisible()
-  await section.getByRole('link', { name: 'Экзамен (обратный)', exact: true }).click()
+  await section.getByRole('link', { name: 'Экзамен (обратный)', exact: true })).click()
   const seen = new Set<string>()
   for (let i = 0; i < vocabulary.length; i++) {
     const prompt = (await page.locator('label[for="reverse-answer"]').innerText()).trim()

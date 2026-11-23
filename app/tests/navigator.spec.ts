@@ -5,6 +5,7 @@ const CH15_PART1 = '/#books/le-pendu-de-londres/chapters/le-pendu-de-londres-ch0
 test('ToC links to Chapter 15 and renders navigator with spec colors, 20pt, and no #label', async ({ page }) => {
   await page.goto('/#books/le-pendu-de-londres')
   await page.getByRole('link', { name: '15 – SERA PENDU PAR LE COU…', exact: true }).click()
+  await page.getByRole('link', { name: 'Навигатор', exact: true }).click()
 
   await expect(page.getByRole('heading', { name: 'Часть 1 из 21' })).toBeVisible()
   await expect(page.locator('#label')).toHaveCount(0)
