@@ -390,7 +390,7 @@ Michel
 #### Source Form
 causaient
 #### Pronunciation
-озэ́
+козэ́
 #### Contextual Meaning
 беседовали
 ### Hint 19
