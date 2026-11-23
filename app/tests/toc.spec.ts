@@ -25,7 +25,7 @@ test('catalog to table of contents, exact headings, mobile layout and back', asy
   const chapters = page.getByRole('list', { name: 'Главы' })
   await expect(chapters.getByRole('listitem')).toHaveCount(30)
   await expect(chapters.getByRole('listitem')).toHaveText(expectedTitles)
-  await expect(chapters.getByRole('link')).toHaveCount(3)
+  await expect(chapters.getByRole('link')).toHaveCount(4)
   await expect(chapters.getByRole('link', { name: expectedTitles[14], exact: true })).toHaveAttribute(
     'href',
     `#books/${book.id}/chapters/${book.id}-ch015/parts/1`,
