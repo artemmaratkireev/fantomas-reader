@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 0,
+    "end": 1154
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Sur le quai de Victoria Station à Londres,",
+    "devait regagner son poste.",
+    "C’était précisément ce jour-là qu’expirait le délai,",
+    "Глава начинается на лондонском вокзале Виктория: Жюв провожает инспектора Мишеля, которому пора возвращаться во Францию. Рассказчик напоминает, как Жюв вернулся в Англию вслед за Бедо и с каким замыслом, на который Авар дал ему «карт-бланш»."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Sur le quai de Victoria Station à Londres,",
+      "pronunciation": "сю́р лё́ кэ́ дё́ викто́рия ста́йшн а́ ло́̃др,",
+      "translation": "На перроне вокзала Виктория в Лондоне,",
+      "explanation": "Sur le quai — на перроне; Victoria Station — лондонский вокзал, название по-английски.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "le célèbre policier Juve, et son collègue et ami,",
+      "pronunciation": "лё́ сэлэ́бр полисье́ жю́в, э́ со́̃ колэ́г э́ ами́,",
+      "translation": "знаменитый полицейский Жюв и его коллега и друг,",
+      "explanation": "Le célèbre policier — «знаменитый полицейский»; son collègue et ami — «его коллега и друг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "l’inspecteur Michel, causaient en faisant les cent pas.",
+      "pronunciation": "лэ̃спэктё́р мишэ́ль, козэ́ а́̃ фёза́̃ лэ́ са́̃ па́.",
+      "translation": "инспектор Мишель, беседовали, расхаживая взад и вперёд.",
+      "explanation": "Faire les cent pas — расхаживать взад и вперёд; en faisant — деепричастие, «делая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Onze heures moins dix, le train à destination de Douvres",
+      "pronunciation": "о́̃з ё́р муэ́̃ ди́с, лё́ тра́̃ а́ дэстинасьо́̃ дё́ ду́вр",
+      "translation": "Без десяти одиннадцать, поезд до Дувра",
+      "explanation": "Moins dix — «без десяти»; à destination de — «следующий в».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "n’allait pas tarder à prendre le départ.",
+      "pronunciation": "налэ́ па́ тардэ́ а́ пра́̃др лё́ дэпа́р.",
+      "translation": "вот-вот должен был отправиться.",
+      "explanation": "Ne pas tarder à + inf. — «вот-вот»; n’allait pas tarder — imparfait; prendre le départ — отправиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Depuis que Juve avait perdu de vue lady Beltham,",
+      "pronunciation": "дёпюи́ кё́ жю́в авэ́ пэрдю́ дё́ вю́ лэ́ди бэ́льтам,",
+      "translation": "С тех пор как Жюв потерял из виду леди Бельтам,",
+      "explanation": "Depuis que + plus-que-parfait — «с тех пор как»; perdre de vue — потерять из виду.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 7,
+      "original": "alors qu’elle s’embarquait sous la bonne escorte de French à Dieppe,",
+      "pronunciation": "ало́р кэ́ль са̃баркэ́ су́ ля́ бо́н эско́рт дё́ фрэ́нч а́ дьэ́п,",
+      "translation": "когда она садилась на пароход под надёжной охраной Френча в Дьеппе,",
+      "explanation": "Alors que — «когда, в то время как»; s’embarquait — imparfait, «садилась на судно»; sous la bonne escorte de — «под надёжным сопровождением».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "sur le steamer Écosse, il était revenu à Paris,",
+      "pronunciation": "сю́р лё́ сти́мэр эко́с, и́ль этэ́ рёвёню́ а́ пари́,",
+      "translation": "на пароход «Экосс», он вернулся в Париж,",
+      "explanation": "Steamer — английское слово «пароход»; Écosse — название судна; il était revenu — plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "puis apprenant par son collègue et ami l’inspecteur Michel",
+      "pronunciation": "пюи́ апрёна́̃ па́р со́̃ колэ́г э́ ами́ лэ̃спэктё́р мишэ́ль",
+      "translation": "затем, узнав от своего коллеги и друга инспектора Мишеля,",
+      "explanation": "Apprenant — причастие настоящего времени, «узнавая»; par — здесь «от (кого-то)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que le Bedeau était reparti pour Londres,",
+      "pronunciation": "кё́ лё́ бёдо́ этэ́ рёпарти́ пу́р ло́̃др,",
+      "translation": "что Бедо снова уехал в Лондон,",
+      "explanation": "Le Bedeau — кличка апаша; était reparti — plus-que-parfait от repartir; pour Londres — в Лондон.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Juve n’avait pas hésité à revenir en Angleterre,",
+      "pronunciation": "жю́в навэ́ па́ эзитэ́ а́ рёвёни́р а́̃ а̃глётэ́р,",
+      "translation": "Жюв без колебаний решил вернуться в Англию,",
+      "explanation": "N’avait pas hésité à + inf. — «не колебался»; en Angleterre — в Англии, в Англию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "se félicitant de la coïncidence qui justifiait son retour à Londres,",
+      "pronunciation": "сё́ фэлисита́̃ дё́ ля́ коэ̃сида́̃с ки́ жюстифиэ́ со́̃ рёту́р а́ ло́̃др,",
+      "translation": "радуясь совпадению, которое оправдывало его возвращение в Лондон,",
+      "explanation": "Se féliciter de — радоваться, поздравлять себя с чем-то; qui justifiait — «которое оправдывало».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "où il prendrait, non seulement l’apache en filature,",
+      "pronunciation": "у́ и́ль пра̃дрэ́, но́̃ сёльма́̃ лапа́ш а́̃ филатю́р,",
+      "translation": "где он не только возьмёт апаша под наблюдение,",
+      "explanation": "Prendrait — условное наклонение, «будущее в прошедшем»; prendre en filature — взять под слежку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "mais encore où il allait réaliser le fameux projet",
+      "pronunciation": "мэ́ а̃ко́р у́ и́ль алэ́ рэализэ́ лё́ фамё́ прожэ́",
+      "translation": "но и где он собирался осуществить знаменитый замысел,",
+      "explanation": "Non seulement… mais encore — «не только… но и»; il allait + inf. — «он собирался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pour lequel M. Havard, quelques jours auparavant,",
+      "pronunciation": "пу́р лёкэ́ль мёсьё́ ава́р, кэ́лк жу́р опарава́̃,",
+      "translation": "на который господин Авар несколько дней назад",
+      "explanation": "Pour lequel — «для которого»; M. — сокращение monsieur; quelques jours auparavant — несколько дней назад.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "lui avait donné « carte blanche »,",
+      "pronunciation": "лю́и авэ́ донэ́ ка́рт бла́̃ш,",
+      "translation": "дал ему «карт-бланш»,",
+      "explanation": "Carte blanche — полная свобода действий; lui avait donné — plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mais en spécifiant bien que Juve voyageait à ses « risques et périls ».",
+      "pronunciation": "мэ́ а̃ спэсифьа́̃ бьэ́̃ кё́ жю́в вуаяжэ́ а́ сэ́ ри́ск э́ пэри́ль.",
+      "translation": "но ясно оговорив, что Жюв действует на свой «страх и риск».",
+      "explanation": "En spécifiant — деепричастие, «оговаривая»; à ses risques et périls — на свой страх и риск.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Juve avait entraîné son collègue Michel jusqu’à Londres,",
+      "pronunciation": "жю́в авэ́ а̃трэнэ́ со́̃ колэ́г мишэ́ль жюска́ ло́̃др,",
+      "translation": "Жюв увлёк своего коллегу Мишеля в Лондон,",
+      "explanation": "Entraîner — увлечь за собой; jusqu’à Londres — «вплоть до Лондона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et tous deux s’y trouvaient encore trois ou quatre jours",
+      "pronunciation": "э́ ту́с дё́ си́ трувэ́ а̃ко́р труа́ у́ ка́тр жу́р",
+      "translation": "и оба всё ещё находились там три или четыре дня",
+      "explanation": "Tous deux — «оба»; s’y trouvaient — «находились там» (y заменяет «в Лондоне»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "après ce qu’ils appelaient l’« affaire de Bonnières ».",
+      "pronunciation": "апрэ́ сё́ ки́ль апёлэ́ лё́ афэ́р дё́ бонье́р.",
+      "translation": "после того, что они называли «делом Боньер».",
+      "explanation": "Ce qu’ils appelaient — «то, что они называли»; affaire de Bonnières — «дело в Боньере».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Toutefois, Michel ne bénéficiant que d’une courte permission,",
+      "pronunciation": "тутфуа́ мишэ́ль нё́ бэнэфисья́̃ кё́ дю́н ку́рт пэрмисьо́̃,",
+      "translation": "Однако Мишель, имевший лишь краткий отпуск,",
+      "explanation": "Ne… que — «только»; bénéficiant de — «пользуясь, имея»; permission — отпуск.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "devait regagner son poste.",
+      "pronunciation": "дёвэ́ рёганье́ со́̃ по́ст.",
+      "translation": "должен был вернуться на службу.",
+      "explanation": "Devait + inf. — «должен был»; regagner son poste — вернуться на своё место службы.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался; imparfait глагола aller"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда; alors que — когда, в то время как"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "appelaient": [
+      "апёлэ́",
+      "называли"
+    ],
+    "apprenant": [
+      "апрёна́̃",
+      "узнавая; причастие настоящего времени apprendre"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее, прежде"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательное avoir"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо; кличка апаша"
+    ],
+    "beltham": [
+      "бэ́льтам",
+      "Бельтам"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "хорошо, ясно"
+    ],
+    "blanche": [
+      "бла́̃ш",
+      "белая"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая, надёжная"
+    ],
+    "bonnières": [
+      "бонье́р",
+      "Боньер"
+    ],
+    "bénéficiant": [
+      "бэнэфисья́̃",
+      "пользуясь, имея"
+    ],
+    "carte": [
+      "ка́рт",
+      "карта; carte blanche — полная свобода действий"
+    ],
+    "causaient": [
+      "козэ́",
+      "беседовали"
+    ],
+    "ce": [
+      "сё́",
+      "то, это; ce qu’ils appelaient — то, что они называли"
+    ],
+    "cent": [
+      "са́̃",
+      "сто; faire les cent pas — расхаживать взад и вперёд"
+    ],
+    "collègue": [
+      "колэ́г",
+      "коллега"
+    ],
+    "courte": [
+      "ку́рт",
+      "короткий, краткий"
+    ],
+    "coïncidence": [
+      "коэ̃сида́̃с",
+      "совпадение"
+    ],
+    "célèbre": [
+      "сэлэ́бр",
+      "знаменитый"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; одного, одной"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи: из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, с тех пор"
+    ],
+    "destination": [
+      "дэстинасьо́̃",
+      "пункт назначения; à destination de — следующий в"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dieppe": [
+      "дьэ́п",
+      "Дьеп"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "donné": [
+      "донэ́",
+      "дал; participe passé глагола donner"
+    ],
+    "douvres": [
+      "ду́вр",
+      "Дувр"
+    ],
+    "départ": [
+      "дэпа́р",
+      "отправление"
+    ],
+    "en": [
+      "а́̃",
+      "в; en + деепричастие — «делая»"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; mais encore — но и"
+    ],
+    "entraîné": [
+      "а̃трэнэ́",
+      "увлёк за собой"
+    ],
+    "escorte": [
+      "эско́рт",
+      "сопровождение, охрана"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisant": [
+      "фёза́̃",
+      "делая; причастие настоящего времени faire"
+    ],
+    "fameux": [
+      "фамё́",
+      "знаменитый"
+    ],
+    "filature": [
+      "филатю́р",
+      "слежка"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч"
+    ],
+    "félicitant": [
+      "фэлисита́̃",
+      "поздравляя; se féliciter de — радоваться чему-то"
+    ],
+    "havard": [
+      "ава́р",
+      "Авар"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hésité": [
+      "эзитэ́",
+      "колебался"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до, вплоть до"
+    ],
+    "justifiait": [
+      "жюстифиэ́",
+      "оправдывало"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l": [
+      "лё́",
+      "l’ — определённый артикль перед гласной, читается как «л»"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, парижский бандит"
+    ],
+    "l'inspecteur": [
+      "лэ̃спэктё́р",
+      "l’ + inspecteur; инспектор"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "который; pour lequel — для которого"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "m": [
+      "мёсьё́",
+      "сокращение monsieur: господин"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше, без (о времени)"
+    ],
+    "n'allait": [
+      "налэ́",
+      "ne + allait; не собирался; n’allait pas tarder — вот-вот"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания; ne… que — только"
+    ],
+    "non": [
+      "но́̃",
+      "нет; не"
+    ],
+    "onze": [
+      "о́̃з",
+      "одиннадцать"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где, куда"
+    ],
+    "par": [
+      "па́р",
+      "от, через"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "pas": [
+      "па́",
+      "шаг"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерял; participe passé глагола perdre"
+    ],
+    "permission": [
+      "пэрмисьо́̃",
+      "отпуск, разрешение"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "poste": [
+      "по́ст",
+      "пост, место службы"
+    ],
+    "pour": [
+      "пу́р",
+      "ради, для; в (направление)"
+    ],
+    "prendrait": [
+      "пра̃дрэ́",
+      "взял бы; условное наклонение prendre"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "брать; prendre le départ — отправиться"
+    ],
+    "projet": [
+      "прожэ́",
+      "замысел, проект"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "périls": [
+      "пэри́ль",
+      "опасности; à ses risques et périls — на свой страх и риск"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle"
+    ],
+    "qu'ils": [
+      "ки́ль",
+      "que + ils"
+    ],
+    "quai": [
+      "кэ́",
+      "перрон, набережная"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "que": [
+      "кё́",
+      "что; depuis que — с тех пор как"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "regagner": [
+      "рёганье́",
+      "вернуться, возвратиться"
+    ],
+    "reparti": [
+      "рёпарти́",
+      "снова уехал; participe passé глагола repartir"
+    ],
+    "retour": [
+      "рёту́р",
+      "возвращение"
+    ],
+    "revenir": [
+      "рёвёни́р",
+      "вернуться"
+    ],
+    "revenu": [
+      "рёвёню́",
+      "вернулся; participe passé глагола revenir"
+    ],
+    "risques": [
+      "ри́ск",
+      "риски"
+    ],
+    "réaliser": [
+      "рэализэ́",
+      "осуществить"
+    ],
+    "s'embarquait": [
+      "са̃баркэ́",
+      "садилась на судно"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; там"
+    ],
+    "se": [
+      "сё́",
+      "себя; se féliciter — радоваться"
+    ],
+    "ses": [
+      "сэ́",
+      "его, её (мн. число); свои"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "spécifiant": [
+      "спэсифьа́̃",
+      "оговаривая, уточняя"
+    ],
+    "station": [
+      "ста́йшн",
+      "станция, вокзал (английское слово)"
+    ],
+    "steamer": [
+      "сти́мэр",
+      "пароход (английское слово)"
+    ],
+    "sur": [
+      "сю́р",
+      "на, над"
+    ],
+    "tarder": [
+      "тардэ́",
+      "медлить, запаздывать"
+    ],
+    "tous": [
+      "ту́с",
+      "все; tous deux — оба"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако, тем не менее"
+    ],
+    "train": [
+      "тра́̃",
+      "поезд"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trouvaient": [
+      "трувэ́",
+      "находились"
+    ],
+    "victoria": [
+      "викто́рия",
+      "Виктория (название вокзала)"
+    ],
+    "voyageait": [
+      "вуаяжэ́",
+      "путешествовал, действовал"
+    ],
+    "vue": [
+      "вю́",
+      "вид; perdre de vue — потерять из виду"
+    ],
+    "à": [
+      "а́",
+      "в, на, к"
+    ],
+    "écosse": [
+      "эко́с",
+      "Экосс; название парохода"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "quai",
+      "pronunciation": "кэ́",
+      "translation": "перрон",
+      "reversePrompt": "Перрон; существительное мужского рода, ед. число.",
+      "reverseAnswer": "quai"
+    },
+    {
+      "original": "policier",
+      "pronunciation": "полисье́",
+      "translation": "полицейский",
+      "reversePrompt": "Полицейский; существительное мужского рода, ед. число.",
+      "reverseAnswer": "policier"
+    },
+    {
+      "original": "train",
+      "pronunciation": "тра́̃",
+      "translation": "поезд",
+      "reversePrompt": "Поезд; существительное мужского рода, ед. число.",
+      "reverseAnswer": "train"
+    },
+    {
+      "original": "départ",
+      "pronunciation": "дэпа́р",
+      "translation": "отправление",
+      "reversePrompt": "Отправление; существительное мужского рода, ед. число.",
+      "reverseAnswer": "départ"
+    },
+    {
+      "original": "destination",
+      "pronunciation": "дэстинасьо́̃",
+      "translation": "пункт назначения",
+      "reversePrompt": "Пункт назначения; существительное женского рода, ед. число.",
+      "reverseAnswer": "destination"
+    },
+    {
+      "original": "escorte",
+      "pronunciation": "эско́рт",
+      "translation": "сопровождение",
+      "reversePrompt": "Сопровождение; существительное женского рода, ед. число.",
+      "reverseAnswer": "escorte"
+    },
+    {
+      "original": "coïncidence",
+      "pronunciation": "коэ̃сида́̃с",
+      "translation": "совпадение",
+      "reversePrompt": "Совпадение; существительное женского рода, ед. число.",
+      "reverseAnswer": "coïncidence"
+    },
+    {
+      "original": "projet",
+      "pronunciation": "прожэ́",
+      "translation": "замысел",
+      "reversePrompt": "Замысел; существительное мужского рода, ед. число.",
+      "reverseAnswer": "projet"
+    },
+    {
+      "original": "permission",
+      "pronunciation": "пэрмисьо́̃",
+      "translation": "отпуск",
+      "reversePrompt": "Отпуск; существительное женского рода, ед. число.",
+      "reverseAnswer": "permission"
+    },
+    {
+      "original": "retour",
+      "pronunciation": "рёту́р",
+      "translation": "возвращение",
+      "reversePrompt": "Возвращение; существительное мужского рода, ед. число.",
+      "reverseAnswer": "retour"
+    }
+  ],
+  "editorialExceptions": []
+}
