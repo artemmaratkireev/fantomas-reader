@@ -1263,7 +1263,13 @@ passion
 passion
 
 ## Editorial Exceptions
-- Fragment 22: 14 слов вместо допустимых 12. Фрагмент оставлен целым, потому что граница части проходит по запятой после «Mme Davis», а дробление разорвало бы оборот «non pas tant pour obtenir les faveurs de Mme Davis».
+### Exception 1
+#### Fragment
+22
+#### Type
+Length
+#### Justification
+Фрагмент содержит 14 слов вместо допустимых 12. Граница части проходит по запятой после «Mme Davis», а дробление разорвало бы оборот «non pas tant pour obtenir les faveurs de Mme Davis».
 
 ## Questions for Approval
 None
