@@ -1,0 +1,95 @@
+import { expect, test } from '@playwright/test'
+
+const url = '/#books/le-pendu-de-londres/chapters/le-pendu-de-londres-ch018/speed'
+
+test.beforeEach(async ({ page }) => {
+  await page.goto(url)
+  await expect(page.getByTestId('speed-page')).toContainText('Sur le quai de Victoria Station')
+  await page.evaluate(async () => {
+    await document.fonts.ready
+    await new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))))
+  })
+  await page.clock.install({ time: 0 })
+  await page.clock.pauseAt(0)
+})
+
+test('mode selector is below Start and line highlight advances every second', async ({ page }) => {
+  const selector = page.getByLabel('Режим скорочтения')
+  const start = page.getByRole('button', { name: 'Пуск', exact: true })
+  await expect(selector).toHaveValue('word')
+  await expect(selector.locator('option')).toHaveText(['по слову', 'построчный'])
+  const buttonBox = await start.boundingBox()
+  const selectorBox = await selector.boundingBox()
+  expect(selectorBox!.y).toBeGreaterThanOrEqual(buttonBox!.y + buttonBox!.height)
+  await selector.selectOption('line')
+  await start.click()
+  const highlight = page.getByTestId('speed-line-highlight')
+  await expect(highlight).toHaveCount(1)
+  await expect(highlight).toHaveAttribute('data-active-line', '0')
+  await expect(page.getByTestId('speed-page').locator('.speed-word-active')).toHaveCount(0)
+  const firstTop = Number(await highlight.getAttribute('data-line-top'))
+  await page.clock.runFor(999)
+  await expect(highlight).toHaveAttribute('data-active-line', '0')
+  await page.clock.runFor(1)
+  await expect(highlight).toHaveAttribute('data-active-line', '1')
+  expect(Number(await highlight.getAttribute('data-line-top'))).toBeGreaterThan(firstTop)
+  await page.getByRole('button', { name: 'Пауза', exact: true }).click()
+  await page.clock.runFor(2000)
+  await expect(highlight).toHaveAttribute('data-active-line', '1')
+  await start.click()
+  await page.clock.runFor(1000)
+  await expect(highlight).toHaveAttribute('data-active-line', '2')
+  await selector.selectOption('word')
+  await expect(highlight).toHaveCount(0)
+  await expect(start).toBeVisible()
+  await start.click()
+  const active = page.getByTestId('speed-page').locator('.speed-word-active')
+  await expect(active).toHaveText('Sur')
+  await page.clock.runFor(500)
+  await expect(active).toHaveText('le')
+})
+
+test('line mode stops on the last visual line without turning the page', async ({ page }) => {
+  const text = page.getByTestId('speed-page')
+  const initialStart = await text.getAttribute('data-start')
+  const count = Number(await text.getAttribute('data-line-count'))
+  expect(count).toBeGreaterThan(2)
+  await page.getByLabel('Режим скорочтения').selectOption('line')
+  await page.getByRole('button', { name: 'Пуск', exact: true }).click()
+  const highlight = page.getByTestId('speed-line-highlight')
+  for (let index = 0; index < count; index++) {
+    if (index) await page.clock.runFor(1000)
+    await expect(highlight).toHaveCount(1)
+    await expect(highlight).toHaveAttribute('data-active-line', String(index))
+  }
+  await page.clock.runFor(1000)
+  await expect(page.getByRole('button', { name: 'Пуск', exact: true })).toBeVisible()
+  await expect(highlight).toHaveAttribute('data-active-line', String(count - 1))
+  await expect(text).toHaveAttribute('data-start', initialStart!)
+  await page.getByRole('button', { name: 'Следующая страница' }).click()
+  await expect(highlight).toHaveCount(0)
+  await expect(page.getByLabel('Режим скорочтения')).toHaveValue('line')
+})
+
+test('font and viewport changes reset and recompute visual lines', async ({ page }) => {
+  const text = page.getByTestId('speed-page')
+  await page.getByLabel('Режим скорочтения').selectOption('line')
+  await page.getByRole('button', { name: 'Пуск', exact: true }).click()
+  await expect(page.getByTestId('speed-line-highlight')).toHaveCount(1)
+  await page.getByLabel('Размер шрифта').selectOption('24')
+  await expect(page.getByTestId('speed-line-highlight')).toHaveCount(0)
+  await expect(page.getByRole('button', { name: 'Пуск', exact: true })).toBeVisible()
+  await page.setViewportSize({ width: 768, height: 1024 })
+  await page.clock.runFor(100)
+  await expect(page.getByRole('button', { name: 'Пуск', exact: true })).toBeEnabled()
+  await page.getByRole('button', { name: 'Пуск', exact: true }).click()
+  const highlight = page.getByTestId('speed-line-highlight')
+  await expect(highlight).toHaveAttribute('data-active-line', '0')
+  const firstRectTop = await text.evaluate((element) => {
+    const paragraph = element.querySelector('p:not(.speed-scene)')!
+    const range = document.createRange()
+    range.selectNodeContents(paragraph)
+    return Math.min(...Array.from(range.getClientRects()).filter((rect) => rect.width > 0 && rect.height > 0).map((rect) => rect.top)) - element.getBoundingClientRect().top
+  })
+  expect(Math.abs(Number(await highlight.getAttribute('data-line-top')) - Math.max(0, firstRectTop - 0.5))).toBeLessThan(1)
+})

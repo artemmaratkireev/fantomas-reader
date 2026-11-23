@@ -2,6 +2,8 @@ import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from 
 
 type Paragraph = { words: string[]; start: number; end: number; scene: boolean }
 type PageRange = { start: number; end: number }
+type ReadingMode = 'word' | 'line'
+type TextLine = { top: number; bottom: number }
 
 function slices(paragraphs: Paragraph[], range: PageRange) {
   return paragraphs.filter((p) => p.end > range.start && p.start < range.end).map((p) => {
@@ -19,11 +21,21 @@ export default function SpeedReader({ title }: { title: string }) {
   const [pages, setPages] = useState<PageRange[]>([])
   const [page, setPage] = useState(0)
   const [running, setRunning] = useState(false)
+  const [mode, setMode] = useState<ReadingMode>('word')
   const [activeWord, setActiveWord] = useState<number | null>(null)
+  const [activeLine, setActiveLine] = useState<number | null>(null)
+  const [lines, setLines] = useState<TextLine[]>([])
   const frame = useRef<HTMLDivElement>(null)
+  const visiblePage = useRef<HTMLDivElement>(null)
   const measure = useRef<HTMLDivElement>(null)
   const anchor = useRef(0)
   const [layoutError, setLayoutError] = useState('')
+
+  const resetPlayback = () => {
+    setRunning(false)
+    setActiveWord(null)
+    setActiveLine(null)
+  }
 
   useEffect(() => {
     const controller = new AbortController()
@@ -76,6 +88,7 @@ export default function SpeedReader({ title }: { title: string }) {
       if (disposed || element.clientWidth === 0 || element.clientHeight === 0) return
       setRunning(false)
       setActiveWord(null)
+      setActiveLine(null)
       const next: PageRange[] = []
       let start = 0
       while (start < total) {
@@ -126,29 +139,68 @@ export default function SpeedReader({ title }: { title: string }) {
   const content = useMemo(() => current ? slices(paragraphs, current) : [], [paragraphs, current])
   const readableWords = useMemo(() => content.flatMap((piece) => piece.scene ? [] : piece.words.flatMap((word, index) => /[\p{L}\p{N}]/u.test(word) ? [piece.start + index] : [])), [content])
 
+  useLayoutEffect(() => {
+    const element = visiblePage.current
+    if (!element) return
+    const origin = element.getBoundingClientRect().top
+    const rects: DOMRect[] = []
+    element.querySelectorAll('p:not(.speed-scene)').forEach((p) => {
+      const range = document.createRange()
+      range.selectNodeContents(p)
+      rects.push(...Array.from(range.getClientRects()).filter((rect) => rect.width > 0 && rect.height > 0))
+    })
+    rects.sort((a, b) => a.top - b.top || a.left - b.left)
+    const rows: TextLine[] = []
+    for (const rect of rects) {
+      const top = rect.top - origin
+      const bottom = rect.bottom - origin
+      const previous = rows[rows.length - 1]
+      if (previous && Math.abs(previous.top - top) < 1) previous.bottom = Math.max(previous.bottom, bottom)
+      else rows.push({ top, bottom })
+    }
+    setLines(rows.map((row) => ({ top: Math.max(0, row.top - 0.5), bottom: Math.min(element.clientHeight, row.bottom + 0.5) })))
+    setRunning(false)
+    setActiveWord(null)
+    setActiveLine(null)
+  }, [content, fontSize])
+
   useEffect(() => {
-    if (!running || activeWord === null) return
+    if (!running) return
+    if (mode === 'word' && activeWord === null) return
+    if (mode === 'line' && activeLine === null) return
     const timer = window.setTimeout(() => {
-      const next = readableWords[readableWords.indexOf(activeWord) + 1]
-      if (next === undefined) setRunning(false)
-      else setActiveWord(next)
-    }, 500)
+      if (mode === 'line') {
+        const next = (activeLine ?? -1) + 1
+        if (next >= lines.length) setRunning(false)
+        else setActiveLine(next)
+      } else {
+        const next = readableWords[readableWords.indexOf(activeWord!) + 1]
+        if (next === undefined) setRunning(false)
+        else setActiveWord(next)
+      }
+    }, mode === 'line' ? 1000 : 500)
     return () => window.clearTimeout(timer)
-  }, [running, activeWord, readableWords])
+  }, [running, mode, activeWord, activeLine, readableWords, lines])
 
   const togglePlayback = () => {
     if (running) { setRunning(false); return }
-    if (!readableWords.length) return
-    if (activeWord === null || activeWord === readableWords[readableWords.length - 1]) setActiveWord(readableWords[0])
+    if (mode === 'line') {
+      if (!lines.length) return
+      if (activeLine === null || activeLine === lines.length - 1) setActiveLine(0)
+    } else {
+      if (!readableWords.length) return
+      if (activeWord === null || activeWord === readableWords[readableWords.length - 1]) setActiveWord(readableWords[0])
+    }
     setRunning(true)
   }
   const navigate = (target: number) => {
     if (!pages[target]) return
-    setRunning(false)
-    setActiveWord(null)
+    resetPlayback()
     anchor.current = pages[target].start
     setPage(target)
   }
+  const renderContent = (overlay = false) => content.map((piece) => <p key={piece.key} className={piece.scene ? 'speed-scene' : piece.continuation ? 'speed-continuation' : ''}>{piece.words.map((word, index) => <Fragment key={piece.start + index}>{index > 0 ? ' ' : ''}<span className={`speed-word${!overlay && mode === 'word' && activeWord === piece.start + index ? ' speed-word-active' : ''}`} data-word-index={piece.start + index}>{word}</span></Fragment>)}</p>)
+  const highlightedLine = mode === 'line' && activeLine !== null ? lines[activeLine] : undefined
   return <section className="speed-reader" aria-label={`Чтение — ${title}`}>
     <style>{`
       .speed-reader { min-width:0; color:#fff; }
@@ -160,17 +212,23 @@ export default function SpeedReader({ title }: { title: string }) {
       .speed-reader .speed-page .speed-continuation { text-indent:0; }
       .speed-reader .speed-page .speed-scene { text-align:center; text-indent:0; }
       .speed-reader .speed-page .speed-word { color:#fff; font:inherit; }
-      .speed-reader .speed-page .speed-word-active { color:#66ff88; text-shadow:0 0 6px #66ff8866; }
+      .speed-reader .speed-page .speed-word-active,
+      .speed-reader .speed-line-overlay .speed-word { color:#66ff88; text-shadow:0 0 6px #66ff8866; }
+      .speed-reader .speed-line-overlay { pointer-events:none; user-select:none; }
       .speed-reader .speed-controls { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:16px; margin:16px 0; }
+      .speed-reader .speed-playback-controls { flex-direction:column; gap:8px; }
       .speed-reader button { min-width:44px; min-height:44px; }
       .speed-reader button:disabled { opacity:.4; }
       .speed-reader select { font-size:16px; }
     `}</style>
-    <div className="speed-controls">
-      <button type="button" aria-pressed={running} disabled={!readableWords.length || !!error || !!layoutError} onClick={togglePlayback}>{running ? 'Пауза' : 'Пуск'}</button>
+    <div className="speed-controls speed-playback-controls">
+      <button type="button" aria-pressed={running} disabled={(mode === 'line' ? !lines.length : !readableWords.length) || !!error || !!layoutError} onClick={togglePlayback}>{running ? 'Пауза' : 'Пуск'}</button>
+      <label>Режим скорочтения <select aria-label="Режим скорочтения" value={mode} onChange={(event) => {
+        resetPlayback()
+        setMode(event.target.value as ReadingMode)
+      }}><option value="word">по слову</option><option value="line">построчный</option></select></label>
       <label>Размер шрифта <select aria-label="Размер шрифта" value={fontSize} onChange={(event) => {
-        setRunning(false)
-        setActiveWord(null)
+        resetPlayback()
         if (current) anchor.current = current.start
         setFontSize(Number(event.target.value))
       }}>{[12, 14, 16, 18, 20, 22, 24, 28, 32].map((size) => <option key={size} value={size}>{size} px</option>)}</select></label>
@@ -179,9 +237,10 @@ export default function SpeedReader({ title }: { title: string }) {
     {layoutError && <p role="alert">{layoutError}</p>}
     <div ref={frame} className="speed-frame" role="region" aria-label={`Скорочтение — ${title}`} data-testid="speed-reading-frame" style={{ fontSize }}>
       <div className="speed-inside" lang="fr">
-        <div className="speed-page" data-testid="speed-page" data-start={current?.start} data-end={current?.end}>
-          {content.map((piece) => <p key={piece.key} className={piece.scene ? 'speed-scene' : piece.continuation ? 'speed-continuation' : ''}>{piece.words.map((word, index) => <Fragment key={piece.start + index}>{index > 0 ? ' ' : ''}<span className={`speed-word${activeWord === piece.start + index ? ' speed-word-active' : ''}`} data-word-index={piece.start + index}>{word}</span></Fragment>)}</p>)}
+        <div ref={visiblePage} className="speed-page" data-testid="speed-page" data-start={current?.start} data-end={current?.end} data-line-count={lines.length}>
+          {renderContent()}
         </div>
+        {highlightedLine && <div className="speed-page speed-line-overlay" data-testid="speed-line-highlight" data-active-line={activeLine} data-line-top={highlightedLine.top} data-line-bottom={highlightedLine.bottom} aria-hidden="true" style={{ clipPath: `inset(${highlightedLine.top}px 0 calc(100% - ${highlightedLine.bottom}px) 0)` }}>{renderContent(true)}</div>}
         <div ref={measure} className="speed-page" aria-hidden="true" style={{ visibility: 'hidden', pointerEvents: 'none' }} />
       </div>
     </div>
