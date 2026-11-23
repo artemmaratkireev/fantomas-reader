@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 20,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 23855,
+    "end": 24939
+  },
+  "connectionNotes": [
+    "— Mademoiselle Daisy ?",
+    "— Qu’y a-t-il, Charley ? répondit Mme Davis…",
+    "bien au contraire.",
+    "Si la disparition du document photographique dont elle avait besoin,",
+    "Дэвис и Чарли ищут пропавшую плёнку в фотолаборатории; она находит сброшенную одежду Джоба и понимает, что тайна только усложнилась. Следующая часть продолжает её размышления о пропаже плёнки и бегстве негра."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Qu’y a-t-il, Charley ? répondit Mme Davis…",
+      "pronunciation": "— ки́ а ти́ль, ша́рли ? рэпо̃ди́ мада́м дэ́вис…",
+      "translation": "— Что такое, Чарли? — ответила Дэвис…",
+      "explanation": "Qu’y a-t-il ? — «что случилось?»; répondit — passé simple глагола répondre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Où avez-vous mis votre cliché ? je ne le trouve pas…",
+      "pronunciation": "— у́ авэ́ ву́ ми́ во́тр клише́ ? жё́ нё́ лё́ тру́в па́…",
+      "translation": "— Где вы положили свой снимок? Я не могу его найти…",
+      "explanation": "Où avez-vous mis… ? — вопрос с инверсией; cliché — здесь фотографический снимок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mme Davis, sinistrement inquiète, se précipitait à son tour",
+      "pronunciation": "мада́м дэ́вис, синистрёма́̃ э̃кье́т, сё́ прэсипитэ́ а́ со́̃ ту́р",
+      "translation": "Дэвис, мрачно встревоженная, в свою очередь бросилась",
+      "explanation": "À son tour — в свою очередь; se précipitait — imparfait, действие в развитии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "dans le cabinet noir.",
+      "pronunciation": "да́̃ лё́ кабинэ́ нуа́р.",
+      "translation": "в фотолабораторию.",
+      "explanation": "Cabinet noir — фотолаборатория; фрагмент продолжает предыдущую фразу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "En vain fouilla-t-elle avec l’employé les coins et recoins de la pièce,",
+      "pronunciation": "а́̃ вэ́̃ фуйа тэ́ль авэ́к ля̃плуайе́ ле́ куэ́̃ э́ рёкуэ́̃ дё́ ля́ пье́с,",
+      "translation": "Напрасно она вместе со служащим обшаривала все углы и закоулки комнаты,",
+      "explanation": "En vain требует инверсии: fouilla-t-elle (passé simple); les coins et recoins — «все углы и закоулки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "la précieuse pellicule représentant Mme Garrick",
+      "pronunciation": "ля́ прэсьё́з пэликю́ль рёпрэза̃та́̃ мада́м га́рик",
+      "translation": "драгоценная плёнка с изображением госпожи Гаррик",
+      "explanation": "Pellicule représentant… — плёнка, изображающая…; representant — participe présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "sur le pont du navire demeurait introuvable.",
+      "pronunciation": "сю́р лё́ по́̃ дю́ нави́р дёмёрэ́ э̃трува́бль.",
+      "translation": "на палубе корабля так и не нашлась.",
+      "explanation": "Pont здесь «палуба»; demeurait introuvable — оставалась ненайденной.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Mon Dieu !… Mon Dieu !… s’écria la femme détective,",
+      "pronunciation": "— мо́̃ дьё́ !… мо́̃ дьё́ !… сэкрийа́ ля́ фа́м дэтэкти́в,",
+      "translation": "— Боже мой!.. Боже мой!.. — воскликнула женщина-детектив,",
+      "explanation": "S’écria — passé simple глагола s’écrier; la femme détective — «женщина-детектив».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "quelle malchance s’acharne sur nous…",
+      "pronunciation": "кэ́ль мальша́̃с саша́рн сю́р ну́…",
+      "translation": "какое невезение преследует нас…",
+      "explanation": "S’acharner sur — упорно преследовать; quelle — восклицательное «какое».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mais elle poussait un ah ! de stupéfaction.",
+      "pronunciation": "мэ́ э́ль пусэ́ э́̃ а́ ! дё́ стюпэфаксьо́̃.",
+      "translation": "Но тут она вскрикнула от изумления.",
+      "explanation": "Poussait un ah ! de stupéfaction — вскрикнула «ах!» от изумления.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Dans la salle voisine elle apercevait, gisant sur le plancher,",
+      "pronunciation": "да́̃ ля́ са́ль вуази́н э́ль апэрсёвэ́, жиза́̃ сю́р лё́ пла̃ше́,",
+      "translation": "В соседней комнате она увидела лежащую на полу",
+      "explanation": "Gisant — причастие глагола gésir, «лежащий»; salle здесь комната.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "la somptueuse défroque du nègre Job.",
+      "pronunciation": "ля́ со̃птюё́з дэфро́к дю́ нэ́гр жо́б.",
+      "translation": "роскошную сброшенную одежду негра Джоба.",
+      "explanation": "Défroque — сброшенная или поношенная одежда; здесь ливрея Джоба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Qu’est-ce que cela signifie ? demanda-t-elle…",
+      "pronunciation": "— кэ́с кё́ сёла́ синьифи́ ? дёма̃да тэ́ль…",
+      "translation": "— Что это значит? — спросила она…",
+      "explanation": "Qu’est-ce que cela signifie ? — «что это значит?»; demanda-t-elle — инверсия после реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "En deux mots, Charley lui expliquait",
+      "pronunciation": "а́̃ дё́ мо́, ша́рли люи́ эксплике́",
+      "translation": "Чарли в двух словах объяснил ей",
+      "explanation": "En deux mots — в двух словах; expliquait — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "la récente décision prise par le nègre :",
+      "pronunciation": "ля́ рэса́̃т дэсизьо́̃ при́з па́р лё́ нэ́гр :",
+      "translation": "недавнее решение, принятое негром:",
+      "explanation": "Prise par le nègre — решение, принятое негром; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— J’ai cru comprendre, fit-il, que Job,",
+      "pronunciation": "— жэ́ крю́ ко̃пра́̃др, фи ти́ль, кё́ жо́б,",
+      "translation": "— Я понял так, — сказал он, — что Джоб,",
+      "explanation": "J’ai cru comprendre — «я понял так»; fit-il — вставная авторская ремарка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "vous ayant manqué de respect, n’osait plus reparaître devant vos yeux,",
+      "pronunciation": "ву́ эйя́̃ ма̃кэ́ дё́ рэспэ́, нозэ́ плю́ рёпарэ́тр дёва́̃ во́ йё́,",
+      "translation": "нагрубив вам, больше не смел показываться вам на глаза,",
+      "explanation": "Vous ayant manqué de respect — «проявив к вам неуважение»; n’osait plus — больше не осмеливался.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et que c’est pour cela qu’il quittait la maison…",
+      "pronunciation": "э́ кё́ сэ́ пу́р сёла́ ки́ль китэ́ ля́ мэзо́̃…",
+      "translation": "и что поэтому он покинул дом…",
+      "explanation": "Et que — повтор союза que после вставной ремарки; c’est pour cela que — именно поэтому.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Vraiment, fit sur un ton évasif et très énigmatique",
+      "pronunciation": "— врэма́̃, фи́ сю́р э́̃ то́̃ эвази́ф э́ трэ́ энигмати́к",
+      "translation": "— Вот как, — произнесла уклончиво и весьма загадочно",
+      "explanation": "Vraiment — здесь «вот как»; sur un ton évasif — уклончивым тоном.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "la femme détective qui resta quelques instants silencieuse, absorbée dans ses réflexions.",
+      "pronunciation": "ля́ фа́м дэтэкти́в ки́ рэста́ кэ́льк э̃ста́̃ силя̃сьё́з, апсорбэ́ да́̃ сэ́ рэфлэксьо́̃.",
+      "translation": "женщина-детектив, которая несколько мгновений молчала, погрузившись в размышления.",
+      "explanation": "Resta — passé simple глагола rester; absorbée — женский род, согласуется с la femme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Le mystère ne s’éclaircissait pas du tout à ses yeux,",
+      "pronunciation": "лё́ мистэ́р нё́ сэклэрсисэ́ па́ дю́ ту́ а́ сэ́ йё́,",
+      "translation": "Тайна ничуть не прояснялась в её глазах,",
+      "explanation": "S’éclaircissait — становилось яснее; ne… pas du tout — совсем не.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "bien au contraire.",
+      "pronunciation": "бье́̃ о́ ко̃трэ́р.",
+      "translation": "совсем наоборот.",
+      "explanation": "Bien au contraire — «совсем наоборот»; завершает предложение.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a-t-il": [
+      "а ти́ль",
+      "есть ли; инверсия глагола avoir"
+    ],
+    "absorbée": [
+      "апсорбэ́",
+      "погружённая; женский род"
+    ],
+    "ah": [
+      "а́",
+      "междометие «ах»"
+    ],
+    "apercevait": [
+      "апэрсёвэ́",
+      "замечала, видела"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez-vous": [
+      "авэ́ ву́",
+      "вы имеете; вы (с глаголом) — инверсия в вопросе"
+    ],
+    "ayant": [
+      "эйя́̃",
+      "имея; participe présent глагола avoir"
+    ],
+    "bien": [
+      "бье́̃",
+      "совсем; bien au contraire — совсем наоборот"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est pour cela — именно поэтому; c’est un — это"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "помещение; cabinet noir — фотолаборатория"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "charley": [
+      "ша́рли",
+      "Чарли"
+    ],
+    "cliché": [
+      "клише́",
+      "снимок, фотографический негатив"
+    ],
+    "coins": [
+      "куэ́̃",
+      "углы"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "contraire": [
+      "ко̃трэ́р",
+      "противоположное; au contraire — наоборот"
+    ],
+    "cru": [
+      "крю́",
+      "подумал; причастие глагола croire"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; из, от; de respect — уважения"
+    ],
+    "demanda-t-elle": [
+      "дёма̃да тэ́ль",
+      "спросила она"
+    ],
+    "demeurait": [
+      "дёмёрэ́",
+      "оставалась"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décision": [
+      "дэсизьо́̃",
+      "решение"
+    ],
+    "défroque": [
+      "дэфро́к",
+      "сброшенная или поношенная одежда"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en vain — напрасно; en deux mots — в двух словах"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expliquait": [
+      "эксплике́",
+      "объяснял"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit": [
+      "фи́",
+      "сказала, произнесла; passé simple глагола faire"
+    ],
+    "fit-il": [
+      "фи ти́ль",
+      "сказал он"
+    ],
+    "fouilla-t-elle": [
+      "фуйа тэ́ль",
+      "обшарила она; passé simple с инверсией"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "gisant": [
+      "жиза́̃",
+      "лежащий"
+    ],
+    "inquiète": [
+      "э̃кье́т",
+      "встревоженная; женский род"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "introuvable": [
+      "э̃трува́бль",
+      "такая, которую невозможно найти"
+    ],
+    "j'ai": [
+      "жэ́",
+      "я имею; вспомогательное avoir"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "l'employé": [
+      "ля̃плуайе́",
+      "служащий"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; его, ему"
+    ],
+    "les": [
+      "ле́",
+      "артикль множественного числа"
+    ],
+    "lui": [
+      "люи́",
+      "ей, ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом; здесь фирма"
+    ],
+    "malchance": [
+      "мальша́̃с",
+      "невезение"
+    ],
+    "manqué": [
+      "ма̃кэ́",
+      "нарушил; manqué de respect — проявил неуважение"
+    ],
+    "mis": [
+      "ми́",
+      "положил; причастие глагола mettre"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; Mon Dieu — Боже мой"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "mystère": [
+      "мистэ́р",
+      "тайна"
+    ],
+    "n'osait": [
+      "нозэ́",
+      "не осмеливался"
+    ],
+    "navire": [
+      "нави́р",
+      "корабль"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный; cabinet noir — фотолаборатория"
+    ],
+    "nous": [
+      "ну́",
+      "нас, нам"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "кем; через"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "pellicule": [
+      "пэликю́ль",
+      "фотоплёнка"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "plancher": [
+      "пла̃ше́",
+      "пол"
+    ],
+    "plus": [
+      "плю́",
+      "больше; n’osait plus — больше не осмеливался"
+    ],
+    "pont": [
+      "по́̃",
+      "палуба; мост"
+    ],
+    "pour": [
+      "пу́р",
+      "для; за"
+    ],
+    "poussait": [
+      "пусэ́",
+      "издавала"
+    ],
+    "prise": [
+      "при́з",
+      "принятое"
+    ],
+    "précieuse": [
+      "прэсьё́з",
+      "драгоценная"
+    ],
+    "précipitait": [
+      "прэсипитэ́",
+      "бросалась"
+    ],
+    "qu'est-ce": [
+      "кэ́с",
+      "часть оборота qu’est-ce que — что"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "что он"
+    ],
+    "qu'y": [
+      "ки́",
+      "что там; Qu’y a-t-il ? — что случилось?"
+    ],
+    "que": [
+      "кё́",
+      "что; который; союз после глагола"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "quelques": [
+      "кэ́льк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quittait": [
+      "китэ́",
+      "покидал"
+    ],
+    "recoins": [
+      "рёкуэ́̃",
+      "закоулки"
+    ],
+    "reparaître": [
+      "рёпарэ́тр",
+      "появляться снова"
+    ],
+    "représentant": [
+      "рёпрэза̃та́̃",
+      "изображающая; participe présent"
+    ],
+    "respect": [
+      "рэспэ́",
+      "уважение"
+    ],
+    "resta": [
+      "рэста́",
+      "осталась"
+    ],
+    "récente": [
+      "рэса́̃т",
+      "недавнее"
+    ],
+    "réflexions": [
+      "рэфлэксьо́̃",
+      "размышления"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответила; passé simple глагола répondre"
+    ],
+    "s'acharne": [
+      "саша́рн",
+      "упорно преследует"
+    ],
+    "s'éclaircissait": [
+      "сэклэрсисэ́",
+      "становилось яснее"
+    ],
+    "s'écria": [
+      "сэкрийа́",
+      "воскликнула; passé simple глагола s’écrier"
+    ],
+    "salle": [
+      "са́ль",
+      "комната, зал"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "ses": [
+      "сэ́",
+      "его, её; мн. число"
+    ],
+    "signifie": [
+      "синьифи́",
+      "означает"
+    ],
+    "silencieuse": [
+      "силя̃сьё́з",
+      "молчаливая"
+    ],
+    "sinistrement": [
+      "синистрёма́̃",
+      "мрачно, зловеще"
+    ],
+    "somptueuse": [
+      "со̃птюё́з",
+      "роскошная"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "stupéfaction": [
+      "стюпэфаксьо́̃",
+      "изумление"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; du tout — вовсе"
+    ],
+    "trouve": [
+      "тру́в",
+      "нахожу"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль; один"
+    ],
+    "vain": [
+      "вэ́̃",
+      "напрасный; en vain — напрасно"
+    ],
+    "voisine": [
+      "вуази́н",
+      "соседняя"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "vraiment": [
+      "врэма́̃",
+      "вот как; в самом деле"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в; в обороте à son tour — в свою очередь"
+    ],
+    "énigmatique": [
+      "энигмати́к",
+      "загадочный"
+    ],
+    "évasif": [
+      "эвази́ф",
+      "уклончивый"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "coins",
+      "pronunciation": "куэ́̃",
+      "translation": "углы",
+      "reversePrompt": "Углы; существительное мужского рода, мн. число.",
+      "reverseAnswer": "coins"
+    },
+    {
+      "original": "pellicule",
+      "pronunciation": "пэликю́ль",
+      "translation": "плёнка",
+      "reversePrompt": "Плёнка; существительное женского рода, ед. число.",
+      "reverseAnswer": "pellicule"
+    },
+    {
+      "original": "malchance",
+      "pronunciation": "мальша́̃с",
+      "translation": "неудача",
+      "reversePrompt": "Неудача; существительное женского рода, ед. число.",
+      "reverseAnswer": "malchance"
+    },
+    {
+      "original": "salle",
+      "pronunciation": "са́ль",
+      "translation": "зал",
+      "reversePrompt": "Зал; существительное женского рода, ед. число.",
+      "reverseAnswer": "salle"
+    },
+    {
+      "original": "plancher",
+      "pronunciation": "пла̃ше́",
+      "translation": "пол",
+      "reversePrompt": "Пол (настил); существительное мужского рода, ед. число.",
+      "reverseAnswer": "plancher"
+    },
+    {
+      "original": "respect",
+      "pronunciation": "рэспэ́",
+      "translation": "уважение",
+      "reversePrompt": "Уважение; существительное мужского рода, ед. число.",
+      "reverseAnswer": "respect"
+    },
+    {
+      "original": "yeux",
+      "pronunciation": "йё́",
+      "translation": "глаза",
+      "reversePrompt": "Глаза; существительное мужского рода, мн. число.",
+      "reverseAnswer": "yeux"
+    },
+    {
+      "original": "instants",
+      "pronunciation": "э̃ста́̃",
+      "translation": "мгновения",
+      "reversePrompt": "Мгновения; существительное мужского рода, мн. число.",
+      "reverseAnswer": "instants"
+    },
+    {
+      "original": "réflexions",
+      "pronunciation": "рэфлэксьо́̃",
+      "translation": "размышления",
+      "reversePrompt": "Размышления; существительное женского рода, мн. число.",
+      "reverseAnswer": "réflexions"
+    },
+    {
+      "original": "mystère",
+      "pronunciation": "мистэ́р",
+      "translation": "тайна",
+      "reversePrompt": "Тайна; существительное мужского рода, ед. число.",
+      "reverseAnswer": "mystère"
+    }
+  ],
+  "editorialExceptions": []
+}

@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 21,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 24940,
+    "end": 26135
+  },
+  "connectionNotes": [
+    "bien au contraire.",
+    "Si la disparition du document photographique dont elle avait besoin,",
+    "avant d’être portier chez le photographe, il dressait des puces savantes…",
+    "— Allo Shepard… que pensez-vous de sa mentalité ?…",
+    "Дэвис размышляет, случайны ли пропажа плёнки и бегство Джоба, и звонит в Скотленд-Ярд Шепарду. Он описывает Джоба как африканца, бывшего кочегара и вора; ответ о его уме открывает следующую часть."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Si la disparition du document photographique dont elle avait besoin,",
+      "pronunciation": "си́ ля́ диспарисьо́̃ дю́ докюма́̃ фотографи́к до́̃ э́ль авэ́ бёзуэ́̃,",
+      "translation": "Если пропажа нужного ей фотографического документа",
+      "explanation": "Si вводит условие; dont elle avait besoin — «в котором она нуждалась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et la fuite du nègre étaient concomitantes,",
+      "pronunciation": "э́ ля́ фюи́т дю́ нэ́гр этэ́ ко̃комита́̃т,",
+      "translation": "и бегство негра были связаны по времени,",
+      "explanation": "Concomitantes — совпадавшие по времени; женский род к disparition et fuite.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "fallait-il voir dans cela de simples coïncidences, ou alors une préméditation ?",
+      "pronunciation": "фалэ ти́ль вуа́р да́̃ сёла́ дё́ сэ́̃пль коэ̃сида́̃с, у́ ало́р ю́н прэмэдитасьо́̃ ?",
+      "translation": "следовало ли видеть в этом простые совпадения или же умысел?",
+      "explanation": "Fallait-il — imparfait с инверсией, «нужно ли было»; préméditation — заранее обдуманный умысел.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Cependant la perplexité de Mme Davis ne dura pas longtemps…",
+      "pronunciation": "сёпа̃да́̃ ля́ пэрплэксите́ дё́ мада́м дэ́вис нё́ дюра́ па́ ло̃та́̃…",
+      "translation": "Однако растерянность Дэвис длилась недолго…",
+      "explanation": "Ne… pas longtemps — ненадолго; dura — passé simple глагола durer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Sans fournir la moindre explication au jeune employé Charley,",
+      "pronunciation": "са́̃ фурни́р ля́ муэ́̃др экспликасьо́̃ о́ жё́н а̃плуайе́ ша́рли,",
+      "translation": "Не дав молодому служащему Чарли никаких объяснений,",
+      "explanation": "Sans fournir la moindre explication — «не давая ни малейшего объяснения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "elle alla s’enfermer dans la cabine téléphonique.",
+      "pronunciation": "э́ль ала́ са̃фэрмэ́ да́̃ ля́ каби́н тэлэфони́к.",
+      "translation": "она пошла запереться в телефонной кабине.",
+      "explanation": "Alla — passé simple глагола aller; s’enfermer — запереться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Allo… allo… Scotland Yard…",
+      "pronunciation": "— ало́… ало́… ско́тленд я́рд…",
+      "translation": "— Алло… алло… Скотленд-Ярд…",
+      "explanation": "Scotland Yard — английское название, пишется как в оригинале.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "On répondait de la préfecture de police.",
+      "pronunciation": "о́̃ рэпо̃дэ́ дё́ ля́ прэфэкти́р дё́ поли́с.",
+      "translation": "Ответили из полицейской префектуры.",
+      "explanation": "On répondait — неопределённо-личная форма, «отвечали»; préfecture de police — префектура полиции.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Mme Davis demanda à parler à Shepard,",
+      "pronunciation": "мада́м дэ́вис дёма̃да́ а́ парлэ́ а́ ше́пард,",
+      "translation": "Дэвис попросила позвать Шепарда,",
+      "explanation": "Demander à parler à — попросить разрешения поговорить с кем-то.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "elle donnait un numéro d’ordre qui certainement allait aviser",
+      "pronunciation": "э́ль донэ́ э́̃ нюмэро́ до́рдр ки́ сэртэнма́̃ алэ́ авизэ́",
+      "translation": "она назвала служебный номер, который наверняка должен был сообщить",
+      "explanation": "Numéro d’ordre — служебный номер; allait aviser — «должен был уведомить» (ближайшее будущее в прошедшем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "le détective de la qualité de son interlocuteur.",
+      "pronunciation": "лё́ дэтэкти́в дё́ ля́ калите́ дё́ со́̃ э̃тэрлокютё́р.",
+      "translation": "детективу о положении собеседника.",
+      "explanation": "Qualité — здесь служебное положение; interlocuteur — собеседник, мужской род как общая форма.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Quelques secondes se passaient,",
+      "pronunciation": "кэ́льк сёго́̃д сё́ пасэ́,",
+      "translation": "Прошло несколько секунд,",
+      "explanation": "Se passaient — imparfait, «проходили».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "puis Mme Davis reconnaissait la voix de son collègue :",
+      "pronunciation": "пюи́ мада́м дэ́вис рёконэсэ́ ля́ вуа́ дё́ со́̃ колэ́г :",
+      "translation": "затем Дэвис узнала голос своего коллеги:",
+      "explanation": "Reconnaissait la voix — узнавала голос; collègue — коллега.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Qu’y a-t-il pour votre service ? interrogeait celui-ci.",
+      "pronunciation": "— ки́ а ти́ль пу́р во́тр сэрви́с ? э̃тэрожэ́ сёлюи си́.",
+      "translation": "— Чем могу быть полезен? — спросил тот.",
+      "explanation": "Qu’y a-t-il pour votre service ? — «что вам угодно?»; celui-ci — последний из упомянутых.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Allo… Shepard… allo mon ami… J’ai besoin d’un renseignement…",
+      "pronunciation": "— ало́… ше́пард… ало́ мо́̃ ами́… жэ́ бёзуэ́̃ дэ́̃ ра̃сэньёма́̃…",
+      "translation": "— Алло… Шепард… алло, мой друг… Мне нужна справка…",
+      "explanation": "J’ai besoin d’un renseignement — «мне нужны сведения»; renseignement — справка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "connaissez-vous un certain nègre… se faisant appeler Job",
+      "pronunciation": "конэсэ ву́ э́̃ сэртэ́̃ нэ́гр… сё́ фёза́̃ апёле́ жо́б",
+      "translation": "знаете ли вы некоего негра… называющего себя Джобом",
+      "explanation": "Connaissez-vous — инверсия в вопросе; se faisant appeler — называющий себя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et employé ces derniers temps en qualité de portier",
+      "pronunciation": "э́ а̃плуайе́ сэ́ дэрнье́ та́̃ а́̃ калите́ дё́ портье́",
+      "translation": "и работавшего в последнее время швейцаром",
+      "explanation": "Ces derniers temps — в последнее время; en qualité de — в должности.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "dans la maison du photographe Sigissimons ?",
+      "pronunciation": "да́̃ ля́ мэзо́̃ дю́ фотогра́ф сижисимо́̃ ?",
+      "translation": "в доме фотографа Сижисимона?",
+      "explanation": "Maison здесь означает фирму; вопрос продолжается из предыдущих фрагментов.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "De sa voix grave, Shepard renseignait Mme Davis :",
+      "pronunciation": "дё́ са́ вуа́ гра́в, ше́пард ра̃сэньэ́ мада́м дэ́вис :",
+      "translation": "Шепард своим серьёзным голосом сообщил Дэвис:",
+      "explanation": "De sa voix grave — своим серьёзным голосом; renseignait — давал сведения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Job… parfaitement je le connais, c’est un Africain,",
+      "pronunciation": "— жо́б… парфэтма́̃ жё́ лё́ конэ́, сэ́ э́̃ африкэ́̃,",
+      "translation": "— Джоб… конечно, я его знаю, это африканец,",
+      "explanation": "Parfaitement — «вполне, конечно»; c’est un Africain — это африканец.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ancien chauffeur à bord des cargo-boats, ivrogne et voleur à l’occasion…",
+      "pronunciation": "а̃сье́̃ шофё́р а́ бо́р дэ́ карго-бо́тс, ивро́нь э́ волё́р а́ локазьо́̃…",
+      "translation": "бывший кочегар на грузовых судах, пьяница и при случае вор…",
+      "explanation": "Chauffeur здесь кочегар; à l’occasion — при случае; cargo-boats — грузовые суда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "avant d’être portier chez le photographe, il dressait des puces savantes…",
+      "pronunciation": "ава́̃ дэ́тр портье́ шэ́ лё́ фотогра́ф, и́ль дрэсэ́ дэ́ пю́с сава́̃т…",
+      "translation": "прежде чем стать швейцаром у фотографа, он дрессировал учёных блох…",
+      "explanation": "Avant d’être — перед тем как стать; puces savantes — дрессированные блохи.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a-t-il": [
+      "а ти́ль",
+      "есть ли; инверсия глагола avoir"
+    ],
+    "africain": [
+      "африкэ́̃",
+      "африканец"
+    ],
+    "alla": [
+      "ала́",
+      "пошла; passé simple глагола aller"
+    ],
+    "allait": [
+      "алэ́",
+      "должен был; allait aviser — должен был уведомить"
+    ],
+    "allo": [
+      "ало́",
+      "алло"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда, или же"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "ancien": [
+      "а̃сье́̃",
+      "бывший"
+    ],
+    "appeler": [
+      "апёле́",
+      "называть"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; вспомогательное avoir"
+    ],
+    "avant": [
+      "ава́̃",
+      "перед тем как"
+    ],
+    "aviser": [
+      "авизэ́",
+      "уведомить"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; avoir besoin de — нуждаться в"
+    ],
+    "bord": [
+      "бо́р",
+      "борт; à bord de — на борту"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est pour cela — именно поэтому; c’est un — это"
+    ],
+    "cabine": [
+      "каби́н",
+      "кабина"
+    ],
+    "cargo-boats": [
+      "карго-бо́тс",
+      "грузовые суда"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celui-ci": [
+      "сёлюи си́",
+      "тот, последний упомянутый"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "некий"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "наверняка"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "charley": [
+      "ша́рли",
+      "Чарли"
+    ],
+    "chauffeur": [
+      "шофё́р",
+      "кочегар; водитель"
+    ],
+    "chez": [
+      "шэ́",
+      "у"
+    ],
+    "collègue": [
+      "колэ́г",
+      "коллега"
+    ],
+    "concomitantes": [
+      "ко̃комита́̃т",
+      "совпадавшие по времени; женский род"
+    ],
+    "connais": [
+      "конэ́",
+      "знаю"
+    ],
+    "connaissez-vous": [
+      "конэсэ ву́",
+      "знаете ли вы; инверсия"
+    ],
+    "coïncidences": [
+      "коэ̃сида́̃с",
+      "совпадения"
+    ],
+    "d'ordre": [
+      "до́рдр",
+      "порядковый; numéro d’ordre — служебный номер"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "быть; de + être"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; qualité de — статус; de sa voix — своим голосом; de la — из, от"
+    ],
+    "demanda": [
+      "дёма̃да́",
+      "попросила"
+    ],
+    "derniers": [
+      "дэрнье́",
+      "последние"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; des cargo-boats — de + les, «грузовых судов»"
+    ],
+    "disparition": [
+      "диспарисьо́̃",
+      "исчезновение"
+    ],
+    "document": [
+      "докюма́̃",
+      "документ"
+    ],
+    "donnait": [
+      "донэ́",
+      "называла, давала"
+    ],
+    "dont": [
+      "до́̃",
+      "о котором; dont elle avait besoin — в котором она нуждалась"
+    ],
+    "dressait": [
+      "дрэсэ́",
+      "дрессировал"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dura": [
+      "дюра́",
+      "длилась; passé simple глагола durer"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "employé": [
+      "а̃плуайе́",
+      "служащий"
+    ],
+    "en": [
+      "а́̃",
+      "в; en qualité de — в должности, в качестве"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "explication": [
+      "экспликасьо́̃",
+      "объяснение"
+    ],
+    "faisant": [
+      "фёза́̃",
+      "делающий; se faisant appeler — называющий себя"
+    ],
+    "fallait-il": [
+      "фалэ ти́ль",
+      "нужно ли было; инверсия"
+    ],
+    "fournir": [
+      "фурни́р",
+      "давать, предоставлять"
+    ],
+    "fuite": [
+      "фюи́т",
+      "бегство"
+    ],
+    "grave": [
+      "гра́в",
+      "серьёзный, низкий"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interlocuteur": [
+      "э̃тэрлокютё́р",
+      "собеседник"
+    ],
+    "interrogeait": [
+      "э̃тэрожэ́",
+      "спрашивал"
+    ],
+    "ivrogne": [
+      "ивро́нь",
+      "пьяница"
+    ],
+    "j'ai": [
+      "жэ́",
+      "я имею; вспомогательное avoir"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодой"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "l'occasion": [
+      "локазьо́̃",
+      "случай; à l’occasion — при случае"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; его, ему"
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом; здесь фирма"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; mon ami — мой друг"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "numéro": [
+      "нюмэро́",
+      "номер"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное подлежащее; «отвечали»"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "parfaitement": [
+      "парфэтма́̃",
+      "вполне, конечно"
+    ],
+    "parler": [
+      "парлэ́",
+      "говорить"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "passaient": [
+      "пасэ́",
+      "проходили"
+    ],
+    "perplexité": [
+      "пэрплэксите́",
+      "растерянность"
+    ],
+    "photographe": [
+      "фотогра́ф",
+      "фотограф"
+    ],
+    "photographique": [
+      "фотографи́к",
+      "фотографический"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "portier": [
+      "портье́",
+      "швейцар"
+    ],
+    "pour": [
+      "пу́р",
+      "для; за"
+    ],
+    "préfecture": [
+      "прэфэкти́р",
+      "префектура"
+    ],
+    "préméditation": [
+      "прэмэдитасьо́̃",
+      "умысел"
+    ],
+    "puces": [
+      "пю́с",
+      "блохи"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'y": [
+      "ки́",
+      "что там; Qu’y a-t-il ? — что случилось?"
+    ],
+    "qualité": [
+      "калите́",
+      "служебное положение, статус"
+    ],
+    "quelques": [
+      "кэ́льк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "reconnaissait": [
+      "рёконэсэ́",
+      "узнавала"
+    ],
+    "renseignait": [
+      "ра̃сэньэ́",
+      "давал сведения"
+    ],
+    "renseignement": [
+      "ра̃сэньёма́̃",
+      "справка, сведения"
+    ],
+    "répondait": [
+      "рэпо̃дэ́",
+      "отвечал"
+    ],
+    "s'enfermer": [
+      "са̃фэрмэ́",
+      "запереться"
+    ],
+    "sa": [
+      "са́",
+      "его, её; своя"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savantes": [
+      "сава́̃т",
+      "учёные, дрессированные; женский род"
+    ],
+    "scotland": [
+      "ско́тленд",
+      "Скотленд"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "service": [
+      "сэрви́с",
+      "услуга; pour votre service — к вашим услугам"
+    ],
+    "shepard": [
+      "ше́пард",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sigissimons": [
+      "сижисимо́̃",
+      "Сижисимон"
+    ],
+    "simples": [
+      "сэ́̃пль",
+      "простые"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "téléphonique": [
+      "тэлэфони́к",
+      "телефонная"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль; один"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "voleur": [
+      "волё́р",
+      "вор"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "yard": [
+      "я́рд",
+      "Ярд"
+    ],
+    "à": [
+      "а́",
+      "к, в; в обороте à son tour — в свою очередь"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "disparition",
+      "pronunciation": "диспарисьо́̃",
+      "translation": "исчезновение",
+      "reversePrompt": "Исчезновение; существительное женского рода, ед. число.",
+      "reverseAnswer": "disparition"
+    },
+    {
+      "original": "fuite",
+      "pronunciation": "фюи́т",
+      "translation": "бегство",
+      "reversePrompt": "Бегство; существительное женского рода, ед. число.",
+      "reverseAnswer": "fuite"
+    },
+    {
+      "original": "préméditation",
+      "pronunciation": "прэмэдитасьо́̃",
+      "translation": "умысел",
+      "reversePrompt": "Умысел; существительное женского рода, ед. число.",
+      "reverseAnswer": "préméditation"
+    },
+    {
+      "original": "perplexité",
+      "pronunciation": "пэрплэксите́",
+      "translation": "растерянность",
+      "reversePrompt": "Растерянность; существительное женского рода, ед. число.",
+      "reverseAnswer": "perplexité"
+    },
+    {
+      "original": "préfecture",
+      "pronunciation": "прэфэкти́р",
+      "translation": "префектура",
+      "reversePrompt": "Префектура; существительное женского рода, ед. число.",
+      "reverseAnswer": "préfecture"
+    },
+    {
+      "original": "numéro",
+      "pronunciation": "нюмэро́",
+      "translation": "номер",
+      "reversePrompt": "Номер; существительное мужского рода, ед. число.",
+      "reverseAnswer": "numéro"
+    },
+    {
+      "original": "voix",
+      "pronunciation": "вуа́",
+      "translation": "голос",
+      "reversePrompt": "Голос; существительное женского рода, ед. число.",
+      "reverseAnswer": "voix"
+    },
+    {
+      "original": "portier",
+      "pronunciation": "портье́",
+      "translation": "швейцар",
+      "reversePrompt": "Швейцар; существительное мужского рода, ед. число.",
+      "reverseAnswer": "portier"
+    },
+    {
+      "original": "ivrogne",
+      "pronunciation": "ивро́нь",
+      "translation": "пьяница",
+      "reversePrompt": "Пьяница; существительное мужского рода, ед. число.",
+      "reverseAnswer": "ivrogne"
+    },
+    {
+      "original": "puces",
+      "pronunciation": "пю́с",
+      "translation": "блохи",
+      "reversePrompt": "Блохи; существительное женского рода, мн. число.",
+      "reverseAnswer": "puces"
+    }
+  ],
+  "editorialExceptions": []
+}
