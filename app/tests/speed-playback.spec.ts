@@ -37,14 +37,26 @@ test('only one green word, 500ms steps, pause and resume', async ({ page }) => {
 test('stops at the end of the page, can restart, and resets on navigation', async ({ page }) => {
   const text = page.getByTestId('speed-page')
   const active = text.locator('.speed-word-active')
-  const words = await text.locator('.speed-word').allTextContents()
-  const count = words.filter((word) => /[\p{L}\p{N}]/u.test(word)).length
+  const words = await text.locator('.speed-word').evaluateAll((nodes) => nodes
+    .filter((node) => /[\p{L}\p{N}]/u.test(node.textContent ?? ''))
+    .map((node) => ({ text: node.textContent ?? '', index: node.getAttribute('data-word-index')! })))
+  expect(words.length).toBeGreaterThan(1)
   const start = await text.getAttribute('data-start')
   await page.getByRole('button', { name: 'Пуск', exact: true }).click()
-  await page.clock.runFor(count * 500 + 500)
+  // Each React update installs the next timeout; wait for that word before advancing again.
+  for (let index = 0; index < words.length; index++) {
+    if (index > 0) await page.clock.runFor(500)
+    await expect(active).toHaveCount(1)
+    await expect(active).toHaveAttribute('data-word-index', words[index].index)
+    await expect(active).toHaveText(words[index].text)
+  }
+  await page.clock.runFor(500)
   await expect(page.getByRole('button', { name: 'Пуск', exact: true })).toBeVisible()
   await expect(active).toHaveCount(1)
-  await expect(active).toHaveText(words.filter((word) => /[\p{L}\p{N}]/u.test(word)).at(-1)!)
+  await expect(active).toHaveText(words.at(-1)!.text)
+  await expect(text).toHaveAttribute('data-start', start!)
+  await page.clock.runFor(1500)
+  await expect(active).toHaveAttribute('data-word-index', words.at(-1)!.index)
   await expect(text).toHaveAttribute('data-start', start!)
   await page.getByRole('button', { name: 'Пуск', exact: true }).click()
   await expect(active).toHaveText('Sur')
