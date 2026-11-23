@@ -18,7 +18,7 @@ avant d’être portier chez le photographe, il dressait des puces savantes…
 ### End of This Part
 dans le cabinet noir, non pas tant pour obtenir les faveurs de Mme Davis,
 ### Start of the Next Part
-que pour voir les photographies qu’elle développait…
+que pour voir les photographies qu’elle développait
 ### Narrative Connection
 Дэвис расспрашивает Шепарда об уме Джоба и слышит, что он глуп. Она всё же сомневается и выстраивает две гипотезы: Джоб бежал из страха наказания или разыграл любовную сцену в тёмной комнате ради иной цели; продолжение следующей части раскрывает эту цель.
 
@@ -27,31 +27,31 @@ que pour voir les photographies qu’elle développait…
 #### Scene Break Before This Fragment
 No
 #### Original
-— Allo Shepard… que pensez-vous de sa mentalité ?… le croyez-vous capable d’une initiative quelconque…
+— Allo Shepard… que pensez-vous de sa mentalité ?… le croyez-vous capable d’une initiative
 #### Pronunciation
-— ало́ ше́пард… кё́ пансэ́ ву́ дё́ са́ ма̃талите́ ?… лё́ круайе́ ву́ капа́бль дю́н инисьяти́в кэлько́̃к…
+— ало́ ше́пард… кё́ пансэ́ ву́ дё́ са́ ма̃талите́ ?… лё́ круайе́ ву́ капа́бль дю́н инисьяти́в
 #### Translation
-— Алло, Шепард… что вы думаете о его умственных способностях?.. считаете ли вы его способным на какую-нибудь инициативу…
+— Алло, Шепард… что вы думаете о его умственных способностях?.. считаете ли вы его способным на инициативу
 #### Explanation
-Mentalité здесь — склад ума; le croyez-vous capable — «считаете ли вы его способным», инверсия в вопросе.
+Mentalité здесь — склад ума; le croyez-vous capable — «считаете ли вы его способным», инверсия в вопросе; фраза продолжается во фрагменте 2.
 ### Fragment 2
 #### Scene Break Before This Fragment
 No
 #### Original
-peut-on lui confier une mission délicate ou audacieuse ?
+quelconque… peut-on lui confier une mission délicate ou audacieuse ?
 #### Pronunciation
-пё́ то́̃ лю́и ко̃фье́ ю́н мисьо́̃ дэлика́т у́ одасьё́з ?
+кэлько́̃к… пё́ то́̃ лю́и ко̃фье́ ю́н мисьо́̃ дэлика́т у́ одасьё́з ?
 #### Translation
-можно ли поручить ему деликатное или дерзкое задание?
+какую-нибудь… можно ли поручить ему деликатное или дерзкое задание?
 #### Explanation
-Peut-on — «можно ли»; confier — поручать, доверять; прилагательные согласуются с mission (ж. р.).
+Quelconque — какой-нибудь; peut-on — «можно ли»; confier — поручать, доверять; прилагательные согласуются с mission (ж. р.).
 ### Fragment 3
 #### Scene Break Before This Fragment
 No
 #### Original
 En un mot, est-ce un homme intelligent ou un imbécile ?…
 #### Pronunciation
-а̃ нэ́̃ мо́, э́с э̃н о́м э̃тэлижа́̃ у́ э̃н э̃бесил ?…
+а̃ нэ́̃ мо́, э́с э̃н о́м э̃тэлижа́̃ у́ э̃н э̃беси́л ?…
 #### Translation
 Одним словом, он умный человек или глупец?..
 #### Explanation
@@ -62,7 +62,7 @@ No
 #### Original
 — Un imbécile ! répondit Shepard sans la moindre hésitation…
 #### Pronunciation
-— э̃ э̃бесил ! рэпо̃ди́ ше́пард са̃ ла́ муэ́̃др эзитасьо́̃…
+— э̃ э̃беси́л ! рэпо̃ди́ ше́пард са̃ ла́ муэ́̃др эзитасьо́̃…
 #### Translation
 — Глупец! — ответил Шепард без малейшего колебания…
 #### Explanation
@@ -183,7 +183,7 @@ No
 #### Original
 C’était la version la plus plausible en apparence,
 #### Pronunciation
-сэтэ́ ля́ вэрсьо́̃ ля́ плю́ плозибль а̃н апара́̃с,
+сэтэ́ ля́ вэрсьо́̃ ля́ плю́ плози́бль а̃н апара́̃с,
 #### Translation
 Это была самая правдоподобная на вид версия,
 #### Explanation
@@ -418,14 +418,14 @@ audacieuse
 #### Source Form
 En
 #### Pronunciation
-а̃
+а́̃
 #### Contextual Meaning
 в; en un mot — одним словом; en réalité — в действительности; il y en avait — местоимение «их»
 ### Hint 23
 #### Source Form
 un
 #### Pronunciation
-э̃
+э́̃
 #### Contextual Meaning
 неопределённый артикль мужского рода; один
 ### Hint 24
@@ -460,7 +460,7 @@ intelligent
 #### Source Form
 imbécile
 #### Pronunciation
-э̃бесил
+э̃беси́л
 #### Contextual Meaning
 глупец, дурак
 ### Hint 29
@@ -943,7 +943,7 @@ plus
 #### Source Form
 plausible
 #### Pronunciation
-плозибль
+плози́бль
 #### Contextual Meaning
 правдоподобная
 ### Hint 98
