@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 22,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 26136,
+    "end": 27334
+  },
+  "connectionNotes": [
+    "avant d’être portier chez le photographe, il dressait des puces savantes…",
+    "— Allo Shepard… que pensez-vous de sa mentalité ?…",
+    "dans le cabinet noir, non pas tant pour obtenir les faveurs de Mme Davis,",
+    "que pour voir les photographies qu’elle développait",
+    "Дэвис расспрашивает Шепарда об уме Джоба и слышит, что он глуп. Она всё же сомневается и выстраивает две гипотезы: Джоб бежал из страха наказания или разыграл любовную сцену в тёмной комнате ради иной цели; продолжение следующей части раскрывает эту цель."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Allo Shepard… que pensez-vous de sa mentalité ?… le croyez-vous capable d’une initiative",
+      "pronunciation": "— ало́ ше́пард… кё́ пансэ́ ву́ дё́ са́ ма̃талите́ ?… лё́ круайе́ ву́ капа́бль дю́н инисьяти́в",
+      "translation": "— Алло, Шепард… что вы думаете о его умственных способностях?.. считаете ли вы его способным на инициативу",
+      "explanation": "Mentalité здесь — склад ума; le croyez-vous capable — «считаете ли вы его способным», инверсия в вопросе; фраза продолжается во фрагменте 2.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "quelconque… peut-on lui confier une mission délicate ou audacieuse ?",
+      "pronunciation": "кэлько́̃к… пё́ то́̃ лю́и ко̃фье́ ю́н мисьо́̃ дэлика́т у́ одасьё́з ?",
+      "translation": "какую-нибудь… можно ли поручить ему деликатное или дерзкое задание?",
+      "explanation": "Quelconque — какой-нибудь; peut-on — «можно ли»; confier — поручать, доверять; прилагательные согласуются с mission (ж. р.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "En un mot, est-ce un homme intelligent ou un imbécile ?…",
+      "pronunciation": "а̃ нэ́̃ мо́, э́с э̃н о́м э̃тэлижа́̃ у́ э̃н э̃беси́л ?…",
+      "translation": "Одним словом, он умный человек или глупец?..",
+      "explanation": "En un mot — одним словом; est-ce — вопросительный оборот «это ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Un imbécile ! répondit Shepard sans la moindre hésitation…",
+      "pronunciation": "— э̃ э̃беси́л ! рэпо̃ди́ ше́пард са̃ ла́ муэ́̃др эзитасьо́̃…",
+      "translation": "— Глупец! — ответил Шепард без малейшего колебания…",
+      "explanation": "Répondit — passé simple глагола répondre; sans la moindre hésitation — «без малейшего колебания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Allo… merci… à bientôt… je vous verrai à ce sujet…",
+      "pronunciation": "— ало́… мэрси́… а бьё̃то́… жё́ ву́ вэрэ́ а́ сё́ сюжэ́…",
+      "translation": "— Алло… спасибо… до скорого… я увижусь с вами по этому поводу…",
+      "explanation": "À bientôt — до скорого; verrai — будущее время глагола voir; à ce sujet — по этому поводу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Mme Davis raccrochait le récepteur, mais ne quittait pas la cabine.",
+      "pronunciation": "мада́м дэ́вис ракрошэ́ лё́ рэсэптё́р, мэ́ нё́ китэ́ па́ ля́ каби́н.",
+      "translation": "Дэвис повесила трубку, но не вышла из кабины.",
+      "explanation": "Raccrocher le récepteur — повесить трубку; ne… pas — отрицание; imparfait передаёт длящееся состояние.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Job lui avait fait la même impression qu’à Shepard ;",
+      "pronunciation": "жо́б лю́и авэ́ фэ́ ля́ мэ́м э̃пресьо́̃ ка́ ше́пард ;",
+      "translation": "Джоб произвёл на неё то же впечатление, что и на Шепарда;",
+      "explanation": "Lui avait fait — plus-que-parfait; la même… que — «такое же, как»; qu’à = que à.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "tous deux tenaient donc le nègre pour un parfait crétin.",
+      "pronunciation": "ту́ дё́ тёнэ́ до́̃к лё́ нэ́гр пу́р э̃ парфэ́ крэтэ́̃.",
+      "translation": "значит, оба считали негра совершенным кретином.",
+      "explanation": "Tenir pour — считать кем-то; tous deux — оба; parfait здесь усиливает слово crétin.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Mme Davis hésitait. Elle ne pouvait pas conclure absolument dans ce sens.",
+      "pronunciation": "мада́м дэ́вис эзитэ́. э́ль нё́ пувэ́ па́ ко̃клю́р абсолюма́̃ да́̃ сё́ са́̃с.",
+      "translation": "Дэвис колебалась. Она не могла твёрдо прийти к такому выводу.",
+      "explanation": "Conclure dans ce sens — делать вывод в этом направлении; absolument усиливает отрицание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "En réalité que redoutait-elle ?",
+      "pronunciation": "а̃ реалите́ кё́ рёдутэ́ тэ́ль ?",
+      "translation": "Чего же она в действительности опасалась?",
+      "explanation": "En réalité — на самом деле; redoutait-elle — imparfait с инверсией, глагол redouter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Deux hypothèses se présentaient à son esprit :",
+      "pronunciation": "дё́ зипотэ́з сё́ прэза̃тэ́ а́ со́̃ нэспри́ :",
+      "translation": "В её сознании возникали две гипотезы:",
+      "explanation": "Se présenter à l’esprit — приходить на ум; se présentaient — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Job, réellement amoureux d’elle, après avoir essayé de la violenter,",
+      "pronunciation": "жо́б, рээльма́̃ амурё́ дэ́ль, апрэ́ завуа́р эсэйе́ дё́ ля́ вьола̃те́,",
+      "translation": "Джоб, по-настоящему в неё влюблённый, после попытки применить к ней силу",
+      "explanation": "Après avoir essayé de — «после того как попытался»; violenter — насиловать, применять насилие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et, n’ayant pas réussi, redoutant un châtiment",
+      "pronunciation": "э́, нэйя́̃ па́ реюси́, рёдута́̃ э̃ шатима́̃",
+      "translation": "и, потерпев неудачу, опасаясь наказания,",
+      "explanation": "N’ayant pas réussi и redoutant — причастия, выражающие причину.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "s’était sauvé de la maison.",
+      "pronunciation": "сэтэ́ со́вэ дё́ ля́ мэзо́̃.",
+      "translation": "убежал из дома.",
+      "explanation": "S’était sauvé — plus-que-parfait возвратного глагола se sauver, «убежать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "C’était la version la plus plausible en apparence,",
+      "pronunciation": "сэтэ́ ля́ вэрсьо́̃ ля́ плю́ плози́бль а̃н апара́̃с,",
+      "translation": "Это была самая правдоподобная на вид версия,",
+      "explanation": "La plus plausible — превосходная степень; en apparence — по видимости.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "la plus simple aussi…",
+      "pronunciation": "ля́ плю́ сэ́̃пль оси́…",
+      "translation": "и самая простая тоже…",
+      "explanation": "Aussi здесь — «тоже, также»; la plus simple продолжает превосходную степень.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Mais il y en avait une autre, une autre plus compliquée,",
+      "pronunciation": "мэ́ и́ль и а̃н авэ́ ю́н о́тр, ю́н о́тр плю́ ко̃пликэ́,",
+      "translation": "Но была и другая, более сложная,",
+      "explanation": "Il y en avait une autre — «была ещё одна»; en заменяет существительное (version).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "à laquelle Mme Davis se serait volontiers arrêtée",
+      "pronunciation": "а ляквэ́ль мада́м дэ́вис сё́ сёрэ́ волонтье́ арэтэ́",
+      "translation": "на которой Дэвис охотно бы остановилась,",
+      "explanation": "S’arrêter à — остановиться на чём-то; se serait arrêtée — условное прошедшее, согласование в женском роде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "si elle avait pu se persuader de l’intelligence de Job.",
+      "pronunciation": "си́ э́ль авэ́ пю́ сё́ пэрсюадэ́ дё́ л’э̃тэлижа́̃с дё́ жо́б.",
+      "translation": "если бы смогла убедить себя в уме Джоба.",
+      "explanation": "Se persuader de — убедить себя в чём-то; si + plus-que-parfait выражает нереальное условие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "C’était la suivante :",
+      "pronunciation": "сэтэ́ ля́ сюива́̃т :",
+      "translation": "Вот какая:",
+      "explanation": "La suivante — следующая; двоеточие вводит изложение второй версии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Job aurait joué la comédie de l’amour et la scène de passion",
+      "pronunciation": "жо́б орэ́ жуэ́ ля́ комэди́ дё́ ла̃му́р э́ ля́ сэ́н дё́ пасьо́̃",
+      "translation": "Джоб разыграл бы комедию любви и сцену страсти",
+      "explanation": "Aurait joué — условное прошедшее, передаёт предположение; jouer la comédie — разыгрывать комедию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dans le cabinet noir, non pas tant pour obtenir les faveurs de Mme Davis,",
+      "pronunciation": "да́̃ лё́ кабинэ́ нуа́р, но́̃ па́ та́̃ пу́р оптёни́р лэ́ фавё́р дё́ мада́м дэ́вис,",
+      "translation": "в тёмной комнате не столько ради того, чтобы добиться благосклонности Дэвис,",
+      "explanation": "Non pas tant pour — «не столько ради»; faveurs — здесь благосклонность; фраза продолжается в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absolument": [
+      "абсолюма́̃",
+      "абсолютно, твёрдо"
+    ],
+    "allo": [
+      "ало́",
+      "алло"
+    ],
+    "amoureux": [
+      "амурё́",
+      "влюблённый"
+    ],
+    "apparence": [
+      "апара́̃с",
+      "внешний вид; en apparence — на вид"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "arrêtée": [
+      "арэтэ́",
+      "остановилась; женский род"
+    ],
+    "audacieuse": [
+      "одасьё́з",
+      "дерзкая, смелая; женский род"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы; условное наклонение avoir"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже, также"
+    ],
+    "autre": [
+      "о́тр",
+      "другая"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательное avoir; il y en avait — была"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; après avoir + participe — после того как"
+    ],
+    "bientôt": [
+      "бьё̃то́",
+      "скоро"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было"
+    ],
+    "cabine": [
+      "каби́н",
+      "кабина"
+    ],
+    "cabinet": [
+      "кабинэ́",
+      "комната; cabinet noir — тёмная фотокомната"
+    ],
+    "capable": [
+      "капа́бль",
+      "способный"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "châtiment": [
+      "шатима́̃",
+      "наказание"
+    ],
+    "compliquée": [
+      "ко̃пликэ́",
+      "сложная"
+    ],
+    "comédie": [
+      "комэди́",
+      "комедия, притворство"
+    ],
+    "conclure": [
+      "ко̃клю́р",
+      "делать вывод, заключать"
+    ],
+    "confier": [
+      "ко̃фье́",
+      "поручать, доверять"
+    ],
+    "croyez-vous": [
+      "круайе́ ву́",
+      "считаете ли вы; инверсия"
+    ],
+    "crétin": [
+      "крэтэ́̃",
+      "кретин, тупица"
+    ],
+    "d'elle": [
+      "дэ́ль",
+      "de + elle; в неё, о ней"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "о, из, от; de + inf. — предлог связи"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "donc": [
+      "до́̃к",
+      "следовательно, значит"
+    ],
+    "délicate": [
+      "дэлика́т",
+      "деликатная, щекотливая"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en un mot — одним словом; en réalité — в действительности; il y en avait — местоимение «их»"
+    ],
+    "esprit": [
+      "эспри́",
+      "ум, сознание"
+    ],
+    "essayé": [
+      "эсэйе́",
+      "попытался"
+    ],
+    "est-ce": [
+      "э́с",
+      "это ли; вопросительный оборот"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал, произвёл; participe passé глагола faire"
+    ],
+    "faveurs": [
+      "фавё́р",
+      "благосклонность, милости"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "hypothèses": [
+      "ипотэ́з",
+      "гипотезы"
+    ],
+    "hésitait": [
+      "эзитэ́",
+      "колебалась"
+    ],
+    "hésitation": [
+      "эзитасьо́̃",
+      "колебание"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное подлежащее"
+    ],
+    "imbécile": [
+      "э̃беси́л",
+      "глупец, дурак"
+    ],
+    "impression": [
+      "э̃пресьо́̃",
+      "впечатление"
+    ],
+    "initiative": [
+      "инисьяти́в",
+      "инициатива"
+    ],
+    "intelligent": [
+      "э̃тэлижа́̃",
+      "умный"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "joué": [
+      "жуэ́",
+      "сыграл, разыграл"
+    ],
+    "l'amour": [
+      "ла̃му́р",
+      "любовь"
+    ],
+    "l'intelligence": [
+      "л’э̃тэлижа́̃с",
+      "ум, интеллект"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода; её"
+    ],
+    "laquelle": [
+      "ляквэ́ль",
+      "которая; à laquelle — на которой"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль; его"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "лю́и",
+      "ему, ей"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом; здесь фирма"
+    ],
+    "mentalité": [
+      "ма̃талите́",
+      "склад ума, умственные способности"
+    ],
+    "merci": [
+      "мэрси́",
+      "спасибо"
+    ],
+    "mission": [
+      "мисьо́̃",
+      "задание, миссия"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же, такой же"
+    ],
+    "n'ayant": [
+      "нэйя́̃",
+      "не имея; ne + ayant"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный, тёмный"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "obtenir": [
+      "оптёни́р",
+      "получить, добиться"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "parfait": [
+      "парфэ́",
+      "совершенный, законченный"
+    ],
+    "pas": [
+      "па́",
+      "не"
+    ],
+    "passion": [
+      "пасьо́̃",
+      "страсть"
+    ],
+    "pensez-vous": [
+      "пансэ́ ву́",
+      "думаете ли вы; инверсия"
+    ],
+    "persuader": [
+      "пэрсюадэ́",
+      "убеждать; se persuader — убедить себя"
+    ],
+    "peut-on": [
+      "пё́ то́̃",
+      "можно ли; инверсия"
+    ],
+    "plausible": [
+      "плози́бль",
+      "правдоподобная"
+    ],
+    "plus": [
+      "плю́",
+      "более; la plus — самый"
+    ],
+    "pour": [
+      "пу́р",
+      "для, за; tenir pour — считать; pour obtenir — чтобы добиться"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "могла"
+    ],
+    "présentaient": [
+      "прэза̃тэ́",
+      "представлялись, возникали"
+    ],
+    "pu": [
+      "пю́",
+      "смогла; participe passé глагола pouvoir"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; «чем на», «как на»"
+    ],
+    "que": [
+      "кё́",
+      "что; который; в сравнении — чем"
+    ],
+    "quelconque": [
+      "кэлько́̃к",
+      "какая-нибудь, любая"
+    ],
+    "quittait": [
+      "китэ́",
+      "покидала"
+    ],
+    "raccrochait": [
+      "ракрошэ́",
+      "вешала, повесила"
+    ],
+    "redoutait-elle": [
+      "рёдутэ́ тэ́ль",
+      "опасалась ли она; инверсия"
+    ],
+    "redoutant": [
+      "рёдута́̃",
+      "опасаясь"
+    ],
+    "réalité": [
+      "реалите́",
+      "действительность; en réalité — на самом деле"
+    ],
+    "récepteur": [
+      "рэсэптё́р",
+      "телефонная трубка"
+    ],
+    "réellement": [
+      "рээльма́̃",
+      "действительно, по-настоящему"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил; passé simple"
+    ],
+    "réussi": [
+      "реюси́",
+      "сумел, добился успеха"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "себя был; вспомогательное être возвратного глагола"
+    ],
+    "sa": [
+      "са́",
+      "его, её; своя"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauvé": [
+      "со́вэ",
+      "убежал; se sauver — убегать"
+    ],
+    "scène": [
+      "сэ́н",
+      "сцена"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение"
+    ],
+    "sens": [
+      "са́̃с",
+      "смысл, направление; dans ce sens — в этом направлении"
+    ],
+    "serait": [
+      "сёрэ́",
+      "была бы; условное наклонение"
+    ],
+    "shepard": [
+      "ше́пард",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "simple": [
+      "сэ́̃пль",
+      "простая"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "suivante": [
+      "сюива́̃т",
+      "следующая"
+    ],
+    "sujet": [
+      "сюжэ́",
+      "тема, предмет; à ce sujet — по этому поводу"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; non pas tant — не столько"
+    ],
+    "tenaient": [
+      "тёнэ́",
+      "держали; tenir pour — считать"
+    ],
+    "tous": [
+      "ту́",
+      "все; tous deux — оба"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода; один"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "verrai": [
+      "вэрэ́",
+      "увижу; будущее время глагола voir"
+    ],
+    "version": [
+      "вэрсьо́̃",
+      "версия"
+    ],
+    "violenter": [
+      "вьола̃те́",
+      "применить насилие, принуждать силой"
+    ],
+    "volontiers": [
+      "волонтье́",
+      "охотно"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас, вам"
+    ],
+    "y": [
+      "и́",
+      "там; il y en avait — имелось"
+    ],
+    "à": [
+      "а́",
+      "к, в, на; à bientôt — до скорого; à ce sujet — по этому поводу"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "mentalité",
+      "pronunciation": "ма̃талите́",
+      "translation": "склад ума",
+      "reversePrompt": "Склад ума; существительное женского рода, ед. число.",
+      "reverseAnswer": "mentalité"
+    },
+    {
+      "original": "mission",
+      "pronunciation": "мисьо́̃",
+      "translation": "задание",
+      "reversePrompt": "Задание; существительное женского рода, ед. число.",
+      "reverseAnswer": "mission"
+    },
+    {
+      "original": "hésitation",
+      "pronunciation": "эзитасьо́̃",
+      "translation": "колебание",
+      "reversePrompt": "Колебание; существительное женского рода, ед. число.",
+      "reverseAnswer": "hésitation"
+    },
+    {
+      "original": "récepteur",
+      "pronunciation": "рэсэптё́р",
+      "translation": "телефонная трубка",
+      "reversePrompt": "Телефонная трубка; существительное мужского рода, ед. число.",
+      "reverseAnswer": "récepteur"
+    },
+    {
+      "original": "cabine",
+      "pronunciation": "каби́н",
+      "translation": "кабина",
+      "reversePrompt": "Кабина; существительное женского рода, ед. число.",
+      "reverseAnswer": "cabine"
+    },
+    {
+      "original": "hypothèses",
+      "pronunciation": "ипотэ́з",
+      "translation": "гипотезы",
+      "reversePrompt": "Гипотезы; существительное женского рода, мн. число.",
+      "reverseAnswer": "hypothèses"
+    },
+    {
+      "original": "châtiment",
+      "pronunciation": "шатима́̃",
+      "translation": "наказание",
+      "reversePrompt": "Наказание; существительное мужского рода, ед. число.",
+      "reverseAnswer": "châtiment"
+    },
+    {
+      "original": "comédie",
+      "pronunciation": "комэди́",
+      "translation": "комедия",
+      "reversePrompt": "Комедия; существительное женского рода, ед. число.",
+      "reverseAnswer": "comédie"
+    },
+    {
+      "original": "scène",
+      "pronunciation": "сэ́н",
+      "translation": "сцена",
+      "reversePrompt": "Сцена; существительное женского рода, ед. число.",
+      "reverseAnswer": "scène"
+    },
+    {
+      "original": "passion",
+      "pronunciation": "пасьо́̃",
+      "translation": "страсть",
+      "reversePrompt": "Страсть; существительное женского рода, ед. число.",
+      "reverseAnswer": "passion"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 22,
+      "kind": "length",
+      "reason": "Фрагмент содержит 14 слов вместо допустимых 12. Граница части проходит по запятой после «Mme Davis», а дробление разорвало бы оборот «non pas tant pour obtenir les faveurs de Mme Davis»."
+    }
+  ]
+}

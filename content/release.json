@@ -76,6 +76,10 @@
     {
       "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-21.json",
       "sha256": "95c54e903fd35711d463e6cebfd51eedd83aa37b9d846d828ca5325905cffefe"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch017/part-22.json",
+      "sha256": "79a867e25f79598ca3ed24f8f2857a3e8c8490fc1944a10335e438d5decb70d2"
     }
   ]
 }
