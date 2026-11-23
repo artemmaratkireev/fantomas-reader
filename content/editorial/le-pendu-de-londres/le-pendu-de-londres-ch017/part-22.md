@@ -1032,124 +1032,117 @@ si
 если
 ### Hint 110
 #### Source Form
-elle
-#### Pronunciation
-э́ль
-#### Contextual Meaning
-она
-### Hint 111
-#### Source Form
 pu
 #### Pronunciation
 пю́
 #### Contextual Meaning
 смогла; participe passé глагола pouvoir
-### Hint 112
+### Hint 111
 #### Source Form
 persuader
 #### Pronunciation
 пэрсюадэ́
 #### Contextual Meaning
 убеждать; se persuader — убедить себя
-### Hint 113
+### Hint 112
 #### Source Form
 l’intelligence
 #### Pronunciation
 л’э̃тэлижа́̃с
 #### Contextual Meaning
 ум, интеллект
-### Hint 114
+### Hint 113
 #### Source Form
 suivante
 #### Pronunciation
 сюива́̃т
 #### Contextual Meaning
 следующая
-### Hint 115
+### Hint 114
 #### Source Form
 aurait
 #### Pronunciation
 орэ́
 #### Contextual Meaning
 имел бы; условное наклонение avoir
-### Hint 116
+### Hint 115
 #### Source Form
 joué
 #### Pronunciation
 жуэ́
 #### Contextual Meaning
 сыграл, разыграл
-### Hint 117
+### Hint 116
 #### Source Form
 comédie
 #### Pronunciation
 комэди́
 #### Contextual Meaning
 комедия, притворство
-### Hint 118
+### Hint 117
 #### Source Form
 l’amour
 #### Pronunciation
 ла̃му́р
 #### Contextual Meaning
 любовь
-### Hint 119
+### Hint 118
 #### Source Form
 scène
 #### Pronunciation
 сэ́н
 #### Contextual Meaning
 сцена
-### Hint 120
+### Hint 119
 #### Source Form
 passion
 #### Pronunciation
 пасьо́̃
 #### Contextual Meaning
 страсть
-### Hint 121
+### Hint 120
 #### Source Form
 cabinet
 #### Pronunciation
 кабинэ́
 #### Contextual Meaning
 комната; cabinet noir — тёмная фотокомната
-### Hint 122
+### Hint 121
 #### Source Form
 noir
 #### Pronunciation
 нуа́р
 #### Contextual Meaning
 чёрный, тёмный
-### Hint 123
+### Hint 122
 #### Source Form
 non
 #### Pronunciation
 но́̃
 #### Contextual Meaning
 не
-### Hint 124
+### Hint 123
 #### Source Form
 tant
 #### Pronunciation
 та́̃
 #### Contextual Meaning
 столько; non pas tant — не столько
-### Hint 125
+### Hint 124
 #### Source Form
 obtenir
 #### Pronunciation
 оптёни́р
 #### Contextual Meaning
 получить, добиться
-### Hint 126
+### Hint 125
 #### Source Form
 les
 #### Pronunciation
 лэ́
 #### Contextual Meaning
 определённый артикль множественного числа
-### Hint 127
+### Hint 126
 #### Source Form
 faveurs
 #### Pronunciation
