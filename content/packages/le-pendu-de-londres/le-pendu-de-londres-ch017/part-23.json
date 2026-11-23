@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch017",
+  "partNumber": 23,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/17-un-negre-amoureux.fr.md",
+    "sha256": "7d181c591f1b28e5d3aacd2e37a499be6a6d8d870a89fd0a3e036df6e544e974",
+    "start": 27335,
+    "end": 28466
+  },
+  "connectionNotes": [
+    "dans le cabinet noir, non pas tant pour obtenir les faveurs de Mme Davis,",
+    "que pour voir les photographies qu’elle développait",
+    "Quels sont les terribles adversaires qui s’acharnent à sa perte ?",
+    "End of chapter",
+    "Дэвис допускает, что Джоб разыграл страсть по чьему-то поручению, чтобы уничтожить компрометирующие снимки. Не решив, умён он или глуп, она собирается просить Шепарда о слежке и с досадой думает о потерянных доказательствах и врагах Тома Боба. Глава заканчивается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "que pour voir les photographies qu’elle développait",
+      "pronunciation": "кё́ пу́р вуа́р лэ́ фотографи́ кэ́ль дэвлопэ́",
+      "translation": "сколько ради того, чтобы увидеть фотографии, которые она проявляла",
+      "explanation": "Фраза продолжает конец части 22: non pas tant pour… que pour — «не столько ради… сколько ради»; développait — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et pour, à l’occasion, assurer la destruction des plus compromettantes.",
+      "pronunciation": "э́ пу́р, а́ локазьо́̃, асюрэ́ ля́ дэстрюксьо́̃ дэ́ плю́ ко̃промэта́̃т.",
+      "translation": "и, при случае, обеспечить уничтожение самых компрометирующих.",
+      "explanation": "À l’occasion — при случае; des plus compromettantes — «из самых компрометирующих» (подразумеваются фотографии).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Si tel avait été le but visé par Job,",
+      "pronunciation": "си́ тэ́ль авэ́ этэ́ лё́ бю́т визэ́ па́р жо́б,",
+      "translation": "Если такова была цель, которую преследовал Джоб,",
+      "explanation": "Si + plus-que-parfait — нереальное условие; visé par — «поставленная кем-то (целью)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "il fallait dès lors reconnaître qu’il avait superbement joué sa comédie.",
+      "pronunciation": "и́ль фалэ́ дэ́ ло́р рёконэ́тр ки́ль авэ́ сюпэрбёма́̃ жуэ́ са́ комэди́.",
+      "translation": "следовало признать, что он блестяще сыграл свою комедию.",
+      "explanation": "Dès lors — в таком случае; il fallait — «следовало», imparfait; jouer sa comédie — разыгрывать комедию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Job, dans ce cas aurait agi pour le compte de quelqu’un",
+      "pronunciation": "жо́б, да́̃ сё́ ка́ орэ́ ажи́ пу́р лё́ ко́̃т дё́ кэлькэ́̃",
+      "translation": "Джоб в этом случае действовал бы по поручению кого-то,",
+      "explanation": "Pour le compte de — «за счёт, по поручению»; aurait agi — условное прошедшее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "ayant intérêt, non seulement à faire disparaître toute trace",
+      "pronunciation": "эйя́̃ э̃тэрэ́, но́̃ сёльма́̃ а́ фэ́р диспарэ́тр ту́т тра́с",
+      "translation": "заинтересованного не только в том, чтобы уничтожить всякий след",
+      "explanation": "Ayant intérêt à — «заинтересованный в»; non seulement… mais en outre — «не только… но и».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "du voyage de French en France, mais en outre tout document",
+      "pronunciation": "дю́ вуая́ж дё́ фрэ́нч а̃ фра́̃с, мэ́ а́̃ у́тр ту́ докюма́̃",
+      "translation": "поездки Френча во Францию, но и любой документ,",
+      "explanation": "Du = de + le; French — фамилия детектива; mais en outre — «но, кроме того».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "susceptible d’innocenter Tom Bob en révélant",
+      "pronunciation": "сюсэпти́бль д’иноса̃те́ то́м бо́б а́̃ рэвэла́̃",
+      "translation": "способный оправдать Тома Боба, раскрыв",
+      "explanation": "Susceptible de + inf. — «способный на что-то»; en révélant — деепричастие, «раскрывая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "l’existence certaine de Mme Garrick, sa femme.",
+      "pronunciation": "лэгзиста́̃с сэртэ́н дё́ мада́м гари́к, са́ фа́м.",
+      "translation": "несомненное существование мадам Гаррик, его жены.",
+      "explanation": "Certaine — здесь «несомненная, достоверная» (после существительного); sa femme — его жена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "À quelle opinion fallait-il s’arrêter ?",
+      "pronunciation": "а́ кэ́ль опиньо́̃ фалэ́ ти́ль сарэтэ́ ?",
+      "translation": "Какого мнения следовало держаться?",
+      "explanation": "S’arrêter à — остановиться на чём-то; fallait-il — imparfait с инверсией.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Job était-il intelligent ou bête ? Oui ou non ?",
+      "pronunciation": "жо́б этэ́ ти́ль э̃тэлижа́̃ у́ бэ́т ? уи́ у́ но́̃ ?",
+      "translation": "Джоб умён или глуп? Да или нет?",
+      "explanation": "Était-il — вопрос с инверсией; bête — глупый; oui ou non — «да или нет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Il faudra que j’en aie le cœur net, pensa Mme Davis,",
+      "pronunciation": "— и́ль фодра́ кё́ жа́̃ э́ лё́ кё́р нэ́т, па̃са́ мада́м дэ́вис,",
+      "translation": "— Надо во что бы то ни стало выяснить, — подумала Дэвис,",
+      "explanation": "Avoir le cœur net de — «выяснить до конца»; que j’en aie — subjonctif после il faudra que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qui décida aussitôt d’aller voir Shepard,",
+      "pronunciation": "ки́ дэсида́ осито́ далэ́ вуа́р ше́пард,",
+      "translation": "которая тут же решила пойти к Шепарду,",
+      "explanation": "Décida — passé simple глагола décider; décider de + inf. — решить сделать что-то.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "afin d’obtenir de lui la mise en filature,",
+      "pronunciation": "афэ́̃ доптёни́р дё́ лю́и ля́ ми́з а́̃ филатю́р,",
+      "translation": "чтобы добиться от него установления слежки,",
+      "explanation": "Afin de + inf. — «для того чтобы»; mise en filature — установление слежки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "peut-être même l’arrestation du nègre.",
+      "pronunciation": "пётэ́тр мэ́м ларэстасьо́̃ дю́ нэ́гр.",
+      "translation": "а может быть, и ареста негра.",
+      "explanation": "Peut-être — может быть; même — «даже»; du = de + le.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Mme Davis en s’en allant ne pouvait dissimuler son dépit.",
+      "pronunciation": "мада́м дэ́вис а̃ са̃ала́̃ нё́ пувэ́ дисимюлэ́ со́̃ дэпи́.",
+      "translation": "Уходя, Дэвис не могла скрыть своей досады.",
+      "explanation": "En s’en allant — деепричастие от s’en aller, «уходя»; dépit — досада.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— De tout cela, reconnaissait-elle, il résulte pour le moment ce fait unique",
+      "pronunciation": "— дё́ ту́ сёла́, рёконэсэ́ тэ́ль, и́ль рэзю́льт пу́р лё́ мома́̃ сё́ фэ́ юни́к",
+      "translation": "— Из всего этого, — признавала она, — пока следует лишь один факт:",
+      "explanation": "Il résulte de — «следует из»; pour le moment — пока; reconnaissait-elle — вводит прямую речь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que j’avais, voici deux heures des documents",
+      "pronunciation": "кё́ жавэ́, вуаси́ дё́ зёр дэ́ докюма́̃",
+      "translation": "что два часа назад у меня были документы,",
+      "explanation": "Voici deux heures — «вот два часа назад»; des documents — неопределённый артикль мн. числа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "prouvant l’innocence absolue de Tom Bob,",
+      "pronunciation": "прува́̃ линоса́̃с абсолю́ дё́ то́м бо́б,",
+      "translation": "доказывающие полную невиновность Тома Боба,",
+      "explanation": "Prouvant — причастие настоящего времени; innocence absolue — полная невиновность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et que désormais je ne les ai plus.",
+      "pronunciation": "э́ кё́ дэзормэ́ жё́ нё́ лэ́ зэ́ плю́.",
+      "translation": "а теперь их у меня больше нет.",
+      "explanation": "Ne… plus — «больше не»; les ai — прямое дополнение les перед вспомогательным глаголом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Qui donc peut en vouloir à notre ami ?",
+      "pronunciation": "ки́ до́̃к пё́ а̃ вулуа́р а́ но́тр ами́ ?",
+      "translation": "Кто же может желать зла нашему другу?",
+      "explanation": "En vouloir à quelqu’un — «иметь зло на кого-то»; donc здесь усиливает вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Quels sont les terribles adversaires qui s’acharnent à sa perte ?",
+      "pronunciation": "кэ́ль со́̃ лэ́ тэри́бль адвэрсэ́р ки́ саша́рн а́ са́ пэ́рт ?",
+      "translation": "Какие страшные противники добиваются его гибели?",
+      "explanation": "S’acharner à la perte de — упорно губить кого-то; à sa perte — «к его гибели».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absolue": [
+      "абсолю́",
+      "абсолютная, полная"
+    ],
+    "adversaires": [
+      "адвэрсэ́р",
+      "противники"
+    ],
+    "afin": [
+      "афэ́̃",
+      "afin de — чтобы"
+    ],
+    "agi": [
+      "ажи́",
+      "действовал; participe passé глагола agir"
+    ],
+    "ai": [
+      "э́",
+      "имею; je les ai — они у меня"
+    ],
+    "aie": [
+      "э́",
+      "имел бы; subjonctif глагола avoir"
+    ],
+    "allant": [
+      "ала́̃",
+      "идя, уходя; причастие настоящего времени aller"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "assurer": [
+      "асюрэ́",
+      "обеспечить"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы; условное наклонение avoir"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тут же, немедленно"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательное avoir"
+    ],
+    "ayant": [
+      "эйя́̃",
+      "имеющий; причастие настоящего времени avoir"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "but": [
+      "бю́т",
+      "цель"
+    ],
+    "bête": [
+      "бэ́т",
+      "глупый"
+    ],
+    "cas": [
+      "ка́",
+      "случай; dans ce cas — в этом случае"
+    ],
+    "ce": [
+      "сё́",
+      "этот; ce fait — этот факт"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "несомненная, достоверная"
+    ],
+    "compromettantes": [
+      "ко̃промэта́̃т",
+      "компрометирующие; женский род мн. числа"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт; pour le compte de — по поручению, за счёт"
+    ],
+    "comédie": [
+      "комэди́",
+      "комедия, притворство"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце; avoir le cœur net — выяснить до конца"
+    ],
+    "d'aller": [
+      "далэ́",
+      "de + aller; пойти"
+    ],
+    "d'innocenter": [
+      "д’иноса̃те́",
+      "de + innocenter; оправдать"
+    ],
+    "d'obtenir": [
+      "доптёни́р",
+      "de + obtenir; добиться, получить"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "о, из, от; предлог связи"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "destruction": [
+      "дэстрюксьо́̃",
+      "уничтожение"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть; faire disparaître — заставить исчезнуть"
+    ],
+    "dissimuler": [
+      "дисимюлэ́",
+      "скрывать"
+    ],
+    "document": [
+      "докюма́̃",
+      "документ"
+    ],
+    "documents": [
+      "докюма́̃",
+      "документы"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, значит"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dès": [
+      "дэ́",
+      "с, уже; dès lors — в таком случае"
+    ],
+    "décida": [
+      "дэсида́",
+      "решила; passé simple"
+    ],
+    "dépit": [
+      "дэпи́",
+      "досада"
+    ],
+    "désormais": [
+      "дэзормэ́",
+      "отныне, теперь"
+    ],
+    "développait": [
+      "дэвлопэ́",
+      "проявляла"
+    ],
+    "en": [
+      "а́̃",
+      "в; en France — во Франции; en révélant — раскрывая; en vouloir à — иметь зло на"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fait": [
+      "фэ́",
+      "факт"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было, следовало"
+    ],
+    "fallait-il": [
+      "фалэ́ ти́ль",
+      "следовало ли; инверсия"
+    ],
+    "faudra": [
+      "фодра́",
+      "придётся, надо будет; будущее время falloir"
+    ],
+    "femme": [
+      "фа́м",
+      "жена, женщина"
+    ],
+    "filature": [
+      "филатю́р",
+      "слежка"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч; фамилия детектива"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное подлежащее"
+    ],
+    "intelligent": [
+      "э̃тэлижа́̃",
+      "умный"
+    ],
+    "intérêt": [
+      "э̃тэрэ́",
+      "интерес, выгода"
+    ],
+    "j'avais": [
+      "жавэ́",
+      "je + avais; у меня было"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я (из этого)"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "joué": [
+      "жуэ́",
+      "сыграл, разыграл"
+    ],
+    "l'arrestation": [
+      "ларэстасьо́̃",
+      "арест"
+    ],
+    "l'existence": [
+      "лэгзиста́̃с",
+      "существование"
+    ],
+    "l'innocence": [
+      "линоса́̃с",
+      "невиновность"
+    ],
+    "l'occasion": [
+      "локазьо́̃",
+      "случай, возможность"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода; его"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lors": [
+      "ло́р",
+      "тогда; dès lors — с этого момента, в таком случае"
+    ],
+    "lui": [
+      "лю́и",
+      "ему, у него"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mise": [
+      "ми́з",
+      "помещение, установка; mise en filature — установление слежки"
+    ],
+    "mme": [
+      "мада́м",
+      "миссис; сокращение madame"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент; pour le moment — пока"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; тот же"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "net": [
+      "нэ́т",
+      "ясный, чистый"
+    ],
+    "non": [
+      "но́̃",
+      "нет; не"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий мужчина; историческое обозначение в оригинале"
+    ],
+    "opinion": [
+      "опиньо́̃",
+      "мнение"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "outre": [
+      "у́тр",
+      "сверх того; en outre — кроме того"
+    ],
+    "par": [
+      "па́р",
+      "кем; через"
+    ],
+    "pensa": [
+      "па̃са́",
+      "подумал(а); passé simple"
+    ],
+    "perte": [
+      "пэ́рт",
+      "гибель, потеря"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "может быть"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "plus": [
+      "плю́",
+      "более; des plus — «из самых»; ne… plus — больше не"
+    ],
+    "pour": [
+      "пу́р",
+      "ради, для"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "могла"
+    ],
+    "prouvant": [
+      "прува́̃",
+      "доказывающие"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; которые она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; который; не столько… сколько (que)"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая, какое"
+    ],
+    "quelqu'un": [
+      "кэлькэ́̃",
+      "кто-то"
+    ],
+    "quels": [
+      "кэ́ль",
+      "какие"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "reconnaissait-elle": [
+      "рёконэсэ́ тэ́ль",
+      "признавала она; инверсия"
+    ],
+    "reconnaître": [
+      "рёконэ́тр",
+      "признать"
+    ],
+    "résulte": [
+      "рэзю́льт",
+      "следует, вытекает"
+    ],
+    "révélant": [
+      "рэвэла́̃",
+      "раскрывая, обнаруживая"
+    ],
+    "s'acharnent": [
+      "саша́рн",
+      "упорствуют, упорно добиваются"
+    ],
+    "s'arrêter": [
+      "сарэтэ́",
+      "остановиться"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; s’en aller — уходить"
+    ],
+    "sa": [
+      "са́",
+      "его, её; своя"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "shepard": [
+      "ше́пард",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; свой"
+    ],
+    "sont": [
+      "со́̃",
+      "есть, суть; глагол être"
+    ],
+    "superbement": [
+      "сюпэрбёма́̃",
+      "блестяще"
+    ],
+    "susceptible": [
+      "сюсэпти́бль",
+      "способный (на что-то)"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такой"
+    ],
+    "terribles": [
+      "тэри́бль",
+      "страшные"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "весь, любой; de tout cela — из всего этого"
+    ],
+    "toute": [
+      "ту́т",
+      "всякая, любая; женский род от tout"
+    ],
+    "trace": [
+      "тра́с",
+      "след"
+    ],
+    "unique": [
+      "юни́к",
+      "единственный"
+    ],
+    "visé": [
+      "визэ́",
+      "поставленный целью, преследуемый"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот; voici deux heures — два часа назад"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vouloir": [
+      "вулуа́р",
+      "хотеть; en vouloir à — иметь зло на"
+    ],
+    "voyage": [
+      "вуая́ж",
+      "поездка, путешествие"
+    ],
+    "à": [
+      "а́",
+      "к, в, на; à l’occasion — при случае; à quelle — на какое"
+    ],
+    "était-il": [
+      "этэ́ ти́ль",
+      "был ли он; инверсия"
+    ],
+    "été": [
+      "этэ́",
+      "был; participe passé глагола être"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "photographies",
+      "pronunciation": "фотографи́",
+      "translation": "фотографии",
+      "reversePrompt": "Фотографии; существительное женского рода, мн. число.",
+      "reverseAnswer": "photographies"
+    },
+    {
+      "original": "destruction",
+      "pronunciation": "дэстрюксьо́̃",
+      "translation": "уничтожение",
+      "reversePrompt": "Уничтожение; существительное женского рода, ед. число.",
+      "reverseAnswer": "destruction"
+    },
+    {
+      "original": "trace",
+      "pronunciation": "тра́с",
+      "translation": "след",
+      "reversePrompt": "След; существительное женского рода, ед. число.",
+      "reverseAnswer": "trace"
+    },
+    {
+      "original": "voyage",
+      "pronunciation": "вуая́ж",
+      "translation": "путешествие",
+      "reversePrompt": "Путешествие; существительное мужского рода, ед. число.",
+      "reverseAnswer": "voyage"
+    },
+    {
+      "original": "document",
+      "pronunciation": "докюма́̃",
+      "translation": "документ",
+      "reversePrompt": "Документ; существительное мужского рода, ед. число.",
+      "reverseAnswer": "document"
+    },
+    {
+      "original": "opinion",
+      "pronunciation": "опиньо́̃",
+      "translation": "мнение",
+      "reversePrompt": "Мнение; существительное женского рода, ед. число.",
+      "reverseAnswer": "opinion"
+    },
+    {
+      "original": "filature",
+      "pronunciation": "филатю́р",
+      "translation": "слежка",
+      "reversePrompt": "Слежка; существительное женского рода, ед. число.",
+      "reverseAnswer": "filature"
+    },
+    {
+      "original": "dépit",
+      "pronunciation": "дэпи́",
+      "translation": "досада",
+      "reversePrompt": "Досада; существительное мужского рода, ед. число.",
+      "reverseAnswer": "dépit"
+    },
+    {
+      "original": "adversaires",
+      "pronunciation": "адвэрсэ́р",
+      "translation": "противники",
+      "reversePrompt": "Противники; существительное мужского рода, мн. число.",
+      "reverseAnswer": "adversaires"
+    },
+    {
+      "original": "perte",
+      "pronunciation": "пэ́рт",
+      "translation": "гибель",
+      "reversePrompt": "Гибель; существительное женского рода, ед. число.",
+      "reverseAnswer": "perte"
+    }
+  ],
+  "editorialExceptions": []
+}
