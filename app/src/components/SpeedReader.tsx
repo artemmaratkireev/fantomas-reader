@@ -1,15 +1,14 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 
 type Paragraph = { words: string[]; start: number; end: number; scene: boolean }
 type PageRange = { start: number; end: number }
 
 function slices(paragraphs: Paragraph[], range: PageRange) {
-  return paragraphs.filter((p) => p.end > range.start && p.start < range.end).map((p) => ({
-    key: p.start,
-    text: p.words.slice(Math.max(0, range.start - p.start), Math.min(p.words.length, range.end - p.start)).join(' '),
-    continuation: range.start > p.start,
-    scene: p.scene,
-  }))
+  return paragraphs.filter((p) => p.end > range.start && p.start < range.end).map((p) => {
+    const start = Math.max(range.start, p.start)
+    const words = p.words.slice(start - p.start, Math.min(p.words.length, range.end - p.start))
+    return { key: p.start, start, words, text: words.join(' '), continuation: range.start > p.start, scene: p.scene }
+  })
 }
 
 export default function SpeedReader({ title }: { title: string }) {
@@ -19,6 +18,8 @@ export default function SpeedReader({ title }: { title: string }) {
   const [fontSize, setFontSize] = useState(16)
   const [pages, setPages] = useState<PageRange[]>([])
   const [page, setPage] = useState(0)
+  const [running, setRunning] = useState(false)
+  const [activeWord, setActiveWord] = useState<number | null>(null)
   const frame = useRef<HTMLDivElement>(null)
   const measure = useRef<HTMLDivElement>(null)
   const anchor = useRef(0)
@@ -59,14 +60,22 @@ export default function SpeedReader({ title }: { title: string }) {
     const render = (range: PageRange) => {
       const nodes = slices(paragraphs, range).map((piece) => {
         const p = document.createElement('p')
-        p.textContent = piece.text
         p.className = piece.scene ? 'speed-scene' : piece.continuation ? 'speed-continuation' : ''
+        piece.words.forEach((word, index) => {
+          if (index) p.append(document.createTextNode(' '))
+          const span = document.createElement('span')
+          span.className = 'speed-word'
+          span.textContent = word
+          p.append(span)
+        })
         return p
       })
       element.replaceChildren(...nodes)
     }
     const paginate = () => {
       if (disposed || element.clientWidth === 0 || element.clientHeight === 0) return
+      setRunning(false)
+      setActiveWord(null)
       const next: PageRange[] = []
       let start = 0
       while (start < total) {
@@ -114,12 +123,32 @@ export default function SpeedReader({ title }: { title: string }) {
   }, [paragraphs, fontSize])
 
   const current = pages[page]
+  const content = useMemo(() => current ? slices(paragraphs, current) : [], [paragraphs, current])
+  const readableWords = useMemo(() => content.flatMap((piece) => piece.scene ? [] : piece.words.flatMap((word, index) => /[\p{L}\p{N}]/u.test(word) ? [piece.start + index] : [])), [content])
+
+  useEffect(() => {
+    if (!running || activeWord === null) return
+    const timer = window.setTimeout(() => {
+      const next = readableWords[readableWords.indexOf(activeWord) + 1]
+      if (next === undefined) setRunning(false)
+      else setActiveWord(next)
+    }, 500)
+    return () => window.clearTimeout(timer)
+  }, [running, activeWord, readableWords])
+
+  const togglePlayback = () => {
+    if (running) { setRunning(false); return }
+    if (!readableWords.length) return
+    if (activeWord === null || activeWord === readableWords[readableWords.length - 1]) setActiveWord(readableWords[0])
+    setRunning(true)
+  }
   const navigate = (target: number) => {
     if (!pages[target]) return
+    setRunning(false)
+    setActiveWord(null)
     anchor.current = pages[target].start
     setPage(target)
   }
-  const content = current ? slices(paragraphs, current) : []
   return <section className="speed-reader" aria-label={`Чтение — ${title}`}>
     <style>{`
       .speed-reader { min-width:0; color:#fff; }
@@ -130,13 +159,18 @@ export default function SpeedReader({ title }: { title: string }) {
       .speed-reader .speed-page p:last-child { margin-bottom:0; }
       .speed-reader .speed-page .speed-continuation { text-indent:0; }
       .speed-reader .speed-page .speed-scene { text-align:center; text-indent:0; }
+      .speed-reader .speed-page .speed-word { color:#fff; font:inherit; }
+      .speed-reader .speed-page .speed-word-active { color:#66ff88; text-shadow:0 0 6px #66ff8866; }
       .speed-reader .speed-controls { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:16px; margin:16px 0; }
       .speed-reader button { min-width:44px; min-height:44px; }
       .speed-reader button:disabled { opacity:.4; }
       .speed-reader select { font-size:16px; }
     `}</style>
     <div className="speed-controls">
+      <button type="button" aria-pressed={running} disabled={!readableWords.length || !!error || !!layoutError} onClick={togglePlayback}>{running ? 'Пауза' : 'Пуск'}</button>
       <label>Размер шрифта <select aria-label="Размер шрифта" value={fontSize} onChange={(event) => {
+        setRunning(false)
+        setActiveWord(null)
         if (current) anchor.current = current.start
         setFontSize(Number(event.target.value))
       }}>{[12, 14, 16, 18, 20, 22, 24, 28, 32].map((size) => <option key={size} value={size}>{size} px</option>)}</select></label>
@@ -146,7 +180,7 @@ export default function SpeedReader({ title }: { title: string }) {
     <div ref={frame} className="speed-frame" role="region" aria-label={`Скорочтение — ${title}`} data-testid="speed-reading-frame" style={{ fontSize }}>
       <div className="speed-inside" lang="fr">
         <div className="speed-page" data-testid="speed-page" data-start={current?.start} data-end={current?.end}>
-          {content.map((piece) => <p key={piece.key} className={piece.scene ? 'speed-scene' : piece.continuation ? 'speed-continuation' : ''}>{piece.text}</p>)}
+          {content.map((piece) => <p key={piece.key} className={piece.scene ? 'speed-scene' : piece.continuation ? 'speed-continuation' : ''}>{piece.words.map((word, index) => <Fragment key={piece.start + index}>{index > 0 ? ' ' : ''}<span className={`speed-word${activeWord === piece.start + index ? ' speed-word-active' : ''}`} data-word-index={piece.start + index}>{word}</span></Fragment>)}</p>)}
         </div>
         <div ref={measure} className="speed-page" aria-hidden="true" style={{ visibility: 'hidden', pointerEvents: 'none' }} />
       </div>
