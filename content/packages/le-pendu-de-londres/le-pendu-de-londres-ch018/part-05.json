@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 4450,
+    "end": 5669
+  },
+  "connectionNotes": [
+    "qu’ils avaient le plus de choses à se dire.",
+    "— Juve, demanda-t-il, que pensez-vous, au fond, de la condamnation de Garrick ?",
+    "Pourquoi ? C’est à la fois simple et incroyable.",
+    "— Pourquoi ? Vous êtes impossible, Juve, permettez que je vous le dise.",
+    "Мишель спрашивает, как Фантомас мог позволить себя арестовать и окончателен ли приговор Гаррику. Жюв сначала отвлекается на обилие полицейских и возможность спрятаться в их рядах. Вернувшись к вопросу, он объясняет лёгкость ареста тем, что Фантомас не пытался скрыться или защищаться. Саму причину такого поведения Жюв назовёт в следующей части."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Juve, demanda-t-il, que pensez-vous, au fond, de la condamnation de Garrick ?",
+      "pronunciation": "— жю́в, дёма̃да́-ти́ль, кё́ па̃сэ́-ву́, о́ фо́̃, дё́ ля́ ко̃данасьо́̃ дё́ гари́к ?",
+      "translation": "— Жюв, — спросил он, — что вы, в сущности, думаете об осуждении Гаррика?",
+      "explanation": "Demanda-t-il — passé simple с инверсией в словах автора. Au fond — «в сущности». Condamnation — осуждение, обвинительный приговор; речь о Гаррике.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "croyez-vous qu’elle soit définitive, se peut-il que Fantômas,",
+      "pronunciation": "круайе́-ву́ кэ́ль суа́ дэфинити́в, сё́ пё́-ти́ль кё́ фа̃то́мас,",
+      "translation": "Думаете ли вы, что оно окончательное? Возможно ли, чтобы Фантомас,",
+      "explanation": "Croyez-vous — вопросительная инверсия. Soit — subjonctif présent после вопроса о мнении. Se peut-il que… ? — «возможно ли, чтобы…?»; конструкция продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "puisque Garrick n’est autre que Fantômas,",
+      "pronunciation": "пюи́ск гари́к нэ́ то́тр кё́ фа̃то́мас,",
+      "translation": "ведь Гаррик — не кто иной, как Фантомас,",
+      "explanation": "Puisque — «ведь, поскольку». N’est autre que — «не кто иной, как». Это вставное пояснение Мишеля о тождестве Гаррика и Фантомаса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "se soit laissé prendre ainsi comme dans une souricière,",
+      "pronunciation": "сё́ суа́ лэсэ́ пра́̃др э̃си́ ко́м да́̃ зю́н сурисье́р,",
+      "translation": "позволил так поймать себя, словно в мышеловку?",
+      "explanation": "Se soit laissé prendre — subjonctif passé после se peut-il que: «позволил себя поймать». Comme dans une souricière — словно в мышеловку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "n’est-ce pas véritablement enfantin de sa part…, indigne de lui ?…",
+      "pronunciation": "нэ́с па́ вэритаблёма́̃ а̃фа̃тэ́̃ дё́ са́ па́р…, э̃ди́нь дё́ лю́и ?…",
+      "translation": "Не правда ли, это совершенно по-детски с его стороны… недостойно его?..",
+      "explanation": "N’est-ce pas… ? — «не правда ли…?». De sa part — с его стороны. Enfantin и indigne выражают недоумение Мишеля: такая оплошность не соответствует репутации Фантомаса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Juve, chaque fois que l’on prononçait le nom de Fantômas,",
+      "pronunciation": "жю́в, ша́к фуа́ кё́ ло́̃ проно̃сэ́ лё́ но́̃ дё́ фа̃то́мас,",
+      "translation": "Жюв всякий раз, когда произносили имя Фантомаса,",
+      "explanation": "Chaque fois que — всякий раз, когда. L’on — вариант on со вспомогательным l’, которое не меняет смысла. Prononçait — imparfait: повторяющееся действие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "baissait le ton, regardait machinalement autour de lui,",
+      "pronunciation": "бэсэ́ лё́ то́̃, рёгардэ́ машинальма́̃ оту́р дё́ лю́и,",
+      "translation": "понижал голос, машинально оглядывался вокруг,",
+      "explanation": "Baisser le ton — понижать голос. Baissait и regardait — imparfait, привычные действия Жюва. Machinalement — машинально, не задумываясь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "comme s’il craignait d’être écouté, épié.",
+      "pronunciation": "ко́м си́ль крэньэ́ дэ́тр э́кутэ́, эпье́.",
+      "translation": "словно боялся, что его подслушивают, за ним следят.",
+      "explanation": "Comme si + imparfait — «словно бы». Craignait — от craindre, «боялся». D’être écouté, épié — пассивные инфинитивы; être перед épié не повторено.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Avez-vous remarqué, Michel, que sur dix Anglais, on rencontre huit policemen…",
+      "pronunciation": "— авэ́-ву́ рёмаркэ́, мишэ́ль, кё́ сю́р ди́ за̃глэ́, о́̃ ра̃ко́̃тр юи́т поли́смэн…",
+      "translation": "— Вы заметили, Мишель, что на десять англичан приходится восемь полицейских?..",
+      "explanation": "Avez-vous remarqué — вопрос в passé composé. Sur dix Anglais — из десяти англичан. Policemen — английское множественное число policeman; преувеличение принадлежит Жюву, это не статистика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Ce sont décidément les fonctionnaires les plus nombreux du Royaume-Uni,",
+      "pronunciation": "сё́ со́̃ дэсидэма́̃ лэ́ фо̃ксьонэ́р лэ́ плю́ но̃брё́ дю́ руайо́м-юни́,",
+      "translation": "Это, решительно, самые многочисленные служащие Соединённого Королевства,",
+      "explanation": "Les plus nombreux — превосходная степень: самые многочисленные. Fonctionnaires — государственные служащие. Royaume-Uni — Соединённое Королевство.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et j’aime à croire que la meilleure façon de passer inaperçu",
+      "pronunciation": "э́ жэ́м а́ круа́р кё́ ля́ мэйё́р фасо́̃ дё́ пасэ́ инапэрсю́",
+      "translation": "и я склонен думать, что лучший способ остаться незамеченным",
+      "explanation": "J’aime à croire — «я склонен думать, мне хочется верить». La meilleure façon de — лучший способ что-либо сделать. Passer inaperçu — остаться незамеченным; мысль продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "pour quelqu’un qui voudrait se cacher,",
+      "pronunciation": "пу́р кэ́лькэ̃ ки́ вудрэ́ сё́ кашэ́,",
+      "translation": "для того, кто захотел бы спрятаться,",
+      "explanation": "Quelqu’un qui voudrait — кто-нибудь, кто захотел бы; voudrait — conditionnel présent от vouloir. Se cacher — прятаться. Далее следует сказуемое к la meilleure façon.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "serait de se faire recevoir dans le corps",
+      "pronunciation": "сэрэ́ дё́ сё́ фэ́р рёсёвуа́р да́̃ лё́ ко́р",
+      "translation": "состоял бы в том, чтобы добиться зачисления в ряды",
+      "explanation": "Serait — conditionnel présent. Se faire recevoir dans le corps de… — добиться приёма в ряды, поступить на службу; corps здесь организация, а не тело.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de ces sympathiques employés de Scotland Yard ?",
+      "pronunciation": "дё́ сэ́ сэ̃пати́к а̃плуайе́ дё́ ско́тлэнд я́рд ?",
+      "translation": "этих симпатичных служащих Скотленд-Ярда.",
+      "explanation": "Ces sympathiques employés — эти симпатичные служащие; ироническая характеристика в речи Жюва. De Scotland Yard уточняет corps и employés. Здесь заканчивается его вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Répondez-moi, dit Michel.",
+      "pronunciation": "— рэпо̃дэ́-муа́, ди́ мишэ́ль.",
+      "translation": "— Ответьте мне, — сказал Мишель.",
+      "explanation": "Répondez-moi — повелительное наклонение с ударным местоимением после глагола. Мишель возвращает Жюва к вопросу об осуждении Гаррика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Mon cher Michel, j’ai comme vous la conviction",
+      "pronunciation": "— мо́̃ шэ́р мишэ́ль, жэ́ ко́м ву́ ля́ ко̃виксьо́̃",
+      "translation": "— Мой дорогой Мишель, я, как и вы, убеждён,",
+      "explanation": "Avoir la conviction que — быть убеждённым в том, что. Comme vous — как и вы. Далее Жюв формулирует условное рассуждение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "que si Fantômas était sur ses gardes,",
+      "pronunciation": "кё́ си́ фа̃то́мас этэ́ сю́р сэ́ га́рд,",
+      "translation": "что, если бы Фантомас был настороже,",
+      "explanation": "Être sur ses gardes — быть настороже. Si + imparfait начинает условную конструкцию; далее присоединено второе условие в plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "s’il avait vraiment commis ce crime, et attendu d’être arrêté,",
+      "pronunciation": "си́ль авэ́ врэма́̃ коми́ сё́ кри́м, э́ ата̃дю́ дэ́тр арэтэ́,",
+      "translation": "если бы он действительно совершил это преступление и ожидал ареста,",
+      "explanation": "Avait commis и [avait] attendu — plus-que-parfait; вспомогательный глагол перед attendu опущен. Attendre d’être arrêté — ожидать ареста. D’être arrêté — пассивный инфинитив.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "la police aurait fait chou blanc Mais les choses ne se sont pas passées ainsi.",
+      "pronunciation": "ля́ поли́с орэ́ фэ́ шу́ бла́̃ мэ́ лэ́ шо́з нё́ сё́ со́̃ па́ пасэ́ э̃си́.",
+      "translation": "полиция осталась бы ни с чем. Но всё произошло иначе.",
+      "explanation": "Aurait fait — conditionnel passé. Faire chou blanc — потерпеть неудачу, остаться ни с чем. Ne se sont pas passées ainsi — passé composé: «произошли иначе». Между blanc и Mais в источнике нет точки; французский текст сохранён.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Fantômas a été arrêté le plus facilement du monde",
+      "pronunciation": "фа̃то́мас а́ этэ́ арэтэ́ лё́ плю́ фасильма́̃ дю́ мо́̃д",
+      "translation": "Фантомаса арестовали легче лёгкого,",
+      "explanation": "A été arrêté — пассивный passé composé: «был арестован». Le plus facilement du monde — усилительный оборот: легче лёгкого, без малейших затруднений.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "parce qu’il ne cherchait pas à se cacher ni à se défendre.",
+      "pronunciation": "па́рс ки́ль нё́ шэршэ́ па́ а́ сё́ кашэ́ ни́ а́ сё́ дэфа́̃др.",
+      "translation": "потому что он не пытался ни прятаться, ни защищаться.",
+      "explanation": "Parce qu’il — потому что он. Chercher à + infinitif — пытаться что-либо сделать. Ne… pas… ni… — отрицание двух действий: не прятался и не защищался.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Pourquoi ? C’est à la fois simple et incroyable.",
+      "pronunciation": "пуркуа́ ? сэ́ та́ ля́ фуа́ сэ́̃пль э́ э̃круая́бль.",
+      "translation": "Почему? Это одновременно просто и невероятно.",
+      "explanation": "À la fois — одновременно. Simple et incroyable — просто и невероятно: Жюв подготавливает парадоксальное объяснение. Причина ареста будет названа в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так, таким образом"
+    ],
+    "anglais": [
+      "а̃глэ́",
+      "англичане"
+    ],
+    "arrêté": [
+      "арэтэ́",
+      "арестованный; причастие arrêter"
+    ],
+    "attendu": [
+      "ата̃дю́",
+      "ожидал; причастие attendre"
+    ],
+    "au": [
+      "о́",
+      "à + le; au fond — в сущности"
+    ],
+    "aurait": [
+      "орэ́",
+      "вспомогательное avoir в conditionnel passé"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг"
+    ],
+    "autre": [
+      "о́тр",
+      "другой; n’est autre que — не кто иной, как"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait"
+    ],
+    "avez-vous": [
+      "авэ́-ву́",
+      "инверсия avez + vous в вопросе"
+    ],
+    "baissait": [
+      "бэсэ́",
+      "понижал; baissait le ton — понижал голос"
+    ],
+    "blanc": [
+      "бла́̃",
+      "белый; часть оборота faire chou blanc"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cacher": [
+      "кашэ́",
+      "прятать; se cacher — прятаться"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce sont — это есть"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "cherchait": [
+      "шэршэ́",
+      "искал; cherchait à — пытался"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи, дела; здесь события"
+    ],
+    "chou": [
+      "шу́",
+      "капуста; faire chou blanc — потерпеть неудачу"
+    ],
+    "comme": [
+      "ко́м",
+      "как, словно; как и"
+    ],
+    "commis": [
+      "коми́",
+      "совершил; причастие commettre"
+    ],
+    "condamnation": [
+      "ко̃данасьо́̃",
+      "осуждение, обвинительный приговор"
+    ],
+    "conviction": [
+      "ко̃виксьо́̃",
+      "убеждённость"
+    ],
+    "corps": [
+      "ко́р",
+      "корпус, организация; здесь ряды полицейской службы"
+    ],
+    "craignait": [
+      "крэньэ́",
+      "боялся; imparfait от craindre"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "croire": [
+      "круа́р",
+      "думать, верить"
+    ],
+    "croyez-vous": [
+      "круайе́-ву́",
+      "думаете ли вы; инверсия croire"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; перед инфинитивом"
+    ],
+    "demanda-t-il": [
+      "дёма̃да́-ти́ль",
+      "спросил он; passé simple с инверсией"
+    ],
+    "dit": [
+      "ди́",
+      "сказал; здесь passé simple от dire"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidément": [
+      "дэсидэма́̃",
+      "решительно, определённо"
+    ],
+    "défendre": [
+      "дэфа́̃др",
+      "защищать; se défendre — защищаться"
+    ],
+    "définitive": [
+      "дэфинити́в",
+      "окончательная"
+    ],
+    "employés": [
+      "а̃плуайе́",
+      "служащие"
+    ],
+    "enfantin": [
+      "а̃фа̃тэ́̃",
+      "детский, по-детски наивный"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "facilement": [
+      "фасильма́̃",
+      "легко"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; se faire recevoir — добиться приёма"
+    ],
+    "fait": [
+      "фэ́",
+      "сделала; aurait fait chou blanc — осталась бы ни с чем"
+    ],
+    "fantômas": [
+      "фа̃то́мас",
+      "Фантомас"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; à la fois — одновременно"
+    ],
+    "fonctionnaires": [
+      "фо̃ксьонэ́р",
+      "государственные служащие"
+    ],
+    "fond": [
+      "фо́̃",
+      "суть; au fond — в сущности"
+    ],
+    "gardes": [
+      "га́рд",
+      "в обороте sur ses gardes — настороже"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "inaperçu": [
+      "инапэрсю́",
+      "незамеченный"
+    ],
+    "incroyable": [
+      "э̃круая́бль",
+      "невероятный"
+    ],
+    "indigne": [
+      "э̃ди́нь",
+      "недостойный"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'aime": [
+      "жэ́м",
+      "je + aime; j’aime à croire — я склонен думать"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'on": [
+      "ло́̃",
+      "вариант неопределённо-личного местоимения on"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laissé": [
+      "лэсэ́",
+      "позволил; laissé prendre — позволил поймать"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "лю́и",
+      "он; de lui — его"
+    ],
+    "machinalement": [
+      "машинальма́̃",
+      "машинально"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "meilleure": [
+      "мэйё́р",
+      "лучшая"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; le plus facilement du monde — легче лёгкого"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; n’est autre que — не кто иной, как"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "ne + est-ce; начало вопроса «не правда ли?»"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания ne… pas"
+    ],
+    "ni": [
+      "ни́",
+      "ни"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "part": [
+      "па́р",
+      "сторона; de sa part — с его стороны"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "passer": [
+      "пасэ́",
+      "пройти; passer inaperçu — остаться незамеченным"
+    ],
+    "passées": [
+      "пасэ́",
+      "произошли; причастие passer, женский род, множественное число"
+    ],
+    "pensez-vous": [
+      "па̃сэ́-ву́",
+      "думаете ли вы; инверсия penser"
+    ],
+    "peut-il": [
+      "пё́-ти́ль",
+      "инверсия peut + il; se peut-il — возможно ли"
+    ],
+    "plus": [
+      "плю́",
+      "больше; les plus nombreux — самые многочисленные"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policemen": [
+      "поли́смэн",
+      "полицейские; английское множественное число"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "взять, поймать"
+    ],
+    "prononçait": [
+      "проно̃сэ́",
+      "произносил; imparfait от prononcer"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку, ведь"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; союз или вопросительное слово"
+    ],
+    "quelqu'un": [
+      "кэ́лькэ̃",
+      "кто-то, кто-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "recevoir": [
+      "рёсёвуа́р",
+      "принять; se faire recevoir — быть принятым"
+    ],
+    "regardait": [
+      "рёгардэ́",
+      "смотрел; regardait autour de lui — оглядывался"
+    ],
+    "remarqué": [
+      "рёмаркэ́",
+      "заметили; причастие remarquer"
+    ],
+    "rencontre": [
+      "ра̃ко́̃тр",
+      "встречает; on rencontre — встречается"
+    ],
+    "royaume-uni": [
+      "руайо́м-юни́",
+      "Соединённое Королевство"
+    ],
+    "répondez-moi": [
+      "рэпо̃дэ́-муа́",
+      "ответьте мне"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он, словно он после comme"
+    ],
+    "sa": [
+      "са́",
+      "его, своя; перед существительным женского рода"
+    ],
+    "scotland": [
+      "ско́тлэнд",
+      "Скотленд; часть названия Скотленд-Ярд"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть возвратных глаголов"
+    ],
+    "serait": [
+      "сэрэ́",
+      "был бы; conditionnel présent от être"
+    ],
+    "ses": [
+      "сэ́",
+      "его, свои; множественное число"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "simple": [
+      "сэ́̃пль",
+      "простой"
+    ],
+    "soit": [
+      "суа́",
+      "subjonctif présent от être; вспомогательный глагол в se soit laissé"
+    ],
+    "sont": [
+      "со́̃",
+      "являются; présent от être"
+    ],
+    "souricière": [
+      "сурисье́р",
+      "мышеловка"
+    ],
+    "sur": [
+      "сю́р",
+      "на; sur dix — из десяти"
+    ],
+    "sympathiques": [
+      "сэ̃пати́к",
+      "симпатичные"
+    ],
+    "ton": [
+      "то́̃",
+      "тон, голос"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "voudrait": [
+      "вудрэ́",
+      "захотел бы; conditionnel présent от vouloir"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас"
+    ],
+    "vraiment": [
+      "врэма́̃",
+      "действительно"
+    ],
+    "véritablement": [
+      "вэритаблёма́̃",
+      "действительно, совершенно"
+    ],
+    "yard": [
+      "я́рд",
+      "Ярд; часть названия Скотленд-Ярд"
+    ],
+    "à": [
+      "а́",
+      "в, на, к; предлог при инфинитиве"
+    ],
+    "écouté": [
+      "э́кутэ́",
+      "слушаемый; здесь подслушиваемый"
+    ],
+    "épié": [
+      "эпье́",
+      "выслеживаемый; за ним следили"
+    ],
+    "était": [
+      "этэ́",
+      "был; imparfait от être"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être; a été arrêté — был арестован"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "condamnation",
+      "pronunciation": "ко̃данасьо́̃",
+      "translation": "осуждение",
+      "reversePrompt": "Осуждение, обвинительный приговор; существительное женского рода, единственное число.",
+      "reverseAnswer": "condamnation"
+    },
+    {
+      "original": "souricière",
+      "pronunciation": "сурисье́р",
+      "translation": "мышеловка",
+      "reversePrompt": "Мышеловка; существительное женского рода, единственное число.",
+      "reverseAnswer": "souricière"
+    },
+    {
+      "original": "machinalement",
+      "pronunciation": "машинальма́̃",
+      "translation": "машинально",
+      "reversePrompt": "Машинально; наречие.",
+      "reverseAnswer": "machinalement"
+    },
+    {
+      "original": "fonctionnaires",
+      "pronunciation": "фо̃ксьонэ́р",
+      "translation": "государственные служащие",
+      "reversePrompt": "Государственные служащие; существительное мужского рода, множественное число.",
+      "reverseAnswer": "fonctionnaires"
+    },
+    {
+      "original": "façon",
+      "pronunciation": "фасо́̃",
+      "translation": "способ",
+      "reversePrompt": "Способ; существительное женского рода, единственное число.",
+      "reverseAnswer": "façon"
+    },
+    {
+      "original": "inaperçu",
+      "pronunciation": "инапэрсю́",
+      "translation": "незамеченный",
+      "reversePrompt": "Незамеченный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "inaperçu"
+    },
+    {
+      "original": "conviction",
+      "pronunciation": "ко̃виксьо́̃",
+      "translation": "убеждённость",
+      "reversePrompt": "Убеждённость; существительное женского рода, единственное число.",
+      "reverseAnswer": "conviction"
+    },
+    {
+      "original": "crime",
+      "pronunciation": "кри́м",
+      "translation": "преступление",
+      "reversePrompt": "Преступление; существительное мужского рода, единственное число.",
+      "reverseAnswer": "crime"
+    },
+    {
+      "original": "arrêté",
+      "pronunciation": "арэтэ́",
+      "translation": "арестованный",
+      "reversePrompt": "Арестованный; причастие прошедшего времени, мужской род, единственное число.",
+      "reverseAnswer": "arrêté"
+    },
+    {
+      "original": "incroyable",
+      "pronunciation": "э̃круая́бль",
+      "translation": "невероятный",
+      "reversePrompt": "Невероятный; прилагательное в единственном числе.",
+      "reverseAnswer": "incroyable"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 19,
+      "kind": "length",
+      "reason": "Сохранены 15 слов: целиком приведено следствие условной конструкции с оборотом faire chou blanc и немедленное противопоставление Mais les choses ne se sont pas passées ainsi. Такая граница сохраняет смысловой контраст и не маскирует отсутствие точки в источнике."
+    },
+    {
+      "fragmentIndex": 19,
+      "kind": "source-ambiguity",
+      "reason": "В источнике между blanc и Mais отсутствует знак препинания. Французский текст сохранён без добавления точки; в русском переводе предложения разделены для ясности."
+    }
+  ]
+}
