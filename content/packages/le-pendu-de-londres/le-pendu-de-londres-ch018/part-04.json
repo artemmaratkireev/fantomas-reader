@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 3426,
+    "end": 4449
+  },
+  "connectionNotes": [
+    "ait pu mettre son projet à exécution.",
+    "Un homme comme French, un détective, un membre du Conseil des Cinq,",
+    "qu’ils avaient le plus de choses à se dire.",
+    "— Juve, demanda-t-il, que pensez-vous, au fond, de la condamnation de Garrick ?",
+    "Жюв объясняет свои сомнения в причастности леди Бельтам и осторожно выдвигает новую версию: подозрительный человек, которого он, кажется, заметил на борту «Экосса». Пока это лишь гипотеза. Поезд готовится к отправлению; Мишель садится в купе, но продолжает расспрашивать Жюва через окно. Далее разговор перейдёт к осуждению Гаррика."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Un homme comme French, un détective, un membre du Conseil des Cinq,",
+      "pronunciation": "э́̃ но́м ко́м фрэ́нч, э́̃ дэтэкти́в, э́̃ ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к,",
+      "translation": "Такой человек, как Френч, сыщик, член Совета Пяти,",
+      "explanation": "Un homme comme French — «такой человек, как Френч». Un détective и un membre du Conseil des Cinq — приложения к homme. Подлежащее длинное; сказуемое следует в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "ne se laisse pas faire par une femme,",
+      "pronunciation": "нё́ сё́ лэ́с па́ фэ́р па́р ю́н фа́м,",
+      "translation": "не даст женщине так с собой расправиться,",
+      "explanation": "Ne pas se laisser faire — не дать с собой расправиться, не позволить себя одолеть. Жюв рассуждает о возможности нападения на Френча. Оценка способностей женщины принадлежит персонажу, а не является общим правилом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "même par lady Beltham.",
+      "pronunciation": "мэ́м па́р лэ́ди бэ́льтам.",
+      "translation": "даже леди Бельтам.",
+      "explanation": "Même — «даже», усиливает предыдущее une femme. Фрагмент заканчивает фразу о том, что, по мнению Жюва, Френч не дал бы одолеть себя даже леди Бельтам.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Alors, interrogea Michel, qui a tué ?",
+      "pronunciation": "— ало́р, э̃тэрожа́ мишэ́ль, ки́ а́ тюэ́ ?",
+      "translation": "— Тогда, — спросил Мишель, — кто убил?",
+      "explanation": "Interrogea — passé simple от interroger, «спросил». Qui a tué ? — «кто убил?»: прямое дополнение опущено, поскольку собеседники говорят о Френче.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Parbleu, dit Juve, c’est là toute la question…",
+      "pronunciation": "— парблё́, ди́ жю́в, сэ́ ля́ ту́т ля́ кэстьо́̃…",
+      "translation": "— Чёрт возьми, — сказал Жюв, — в этом-то весь вопрос…",
+      "explanation": "Parbleu — разговорное восклицание, здесь «чёрт возьми». C’est là toute la question — «в этом-то и весь вопрос». Dit — здесь passé simple от dire, а не participe passé: «сказал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "mais je serais tenté de croire",
+      "pronunciation": "мэ́ жё́ сэрэ́ та̃тэ́ дё́ круа́р",
+      "translation": "но я склонен был бы думать,",
+      "explanation": "Je serais tenté de croire — осторожное «я склонен был бы думать». Serais — conditionnel présent от être. Содержание предположения вводится союзом que в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que le coupable n’est autre qu’un certain voyou de mauvaise apparence,",
+      "pronunciation": "кё́ лё́ купа́бль нэ́ то́тр кэ́̃ сэртэ́̃ вуайу́ дё́ мовэ́з апара́̃с,",
+      "translation": "что виновник — не кто иной, как некий подозрительного вида бродяга,",
+      "explanation": "Ne… autre que — «не кто иной, как»; n’est здесь не создаёт обычного отрицания. Un certain voyou — некий бродяга, хулиган. De mauvaise apparence — подозрительного, непривлекательного вида; далее Жюв уточняет, где его заметил.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "que j’ai bien cru voir, au moment du départ,",
+      "pronunciation": "кё́ жэ́ бьэ́̃ крю́ вуа́р, о́ мома́̃ дю́ дэпа́р,",
+      "translation": "которого я, как мне показалось, видел в момент отплытия",
+      "explanation": "Que — относительное местоимение: «которого». J’ai bien cru voir — «мне действительно показалось, что я видел»: Жюв не выдаёт впечатление за доказанный факт. Au moment du départ — в момент отплытия судна; место названо далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "à bord de l’Écosse.",
+      "pronunciation": "а́ бо́р дё́ лэко́с.",
+      "translation": "на борту «Экосса».",
+      "explanation": "À bord de — на борту. L’Écosse — название парохода «Экосс», а не страна Шотландия в этом контексте. Фрагмент завершает относительное придаточное que j’ai bien cru voir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mes idées ne sont pas assez nettes encore",
+      "pronunciation": "мэ́ зидэ́ нё́ со́̃ па́ засэ́ нэ́т а̃ко́р",
+      "translation": "Мои мысли ещё недостаточно ясны",
+      "explanation": "Mes idées — мои мысли, представления. Assez nettes — достаточно ясные; nettes согласовано с idées, женский род, множественное число. Ne… pas assez — недостаточно. Синтаксическое продолжение следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "sur ce point pour que je puisse,",
+      "pronunciation": "сю́р сё́ пуэ́̃ пу́р кё́ жё́ пюи́с,",
+      "translation": "в этом отношении, чтобы я мог,",
+      "explanation": "Sur ce point — в этом отношении. Pour que je puisse — «чтобы я мог»; puisse — subjonctif présent от pouvoir. В сочетании с pas assez выражает недостигнутую степень ясности; инфинитив следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "même en pensée transformer mon hypothèse en certitude…,",
+      "pronunciation": "мэ́м а̃ па̃сэ́ тра̃сформэ́ мо́̃ нипотэ́з а̃ сэртитю́д…,",
+      "translation": "даже мысленно, превратить свою гипотезу в уверенность…",
+      "explanation": "Même en pensée — даже мысленно. Transformer une hypothèse en certitude — превратить гипотезу в уверенность. Transformer зависит от je puisse из предыдущего фрагмента. Необычная пунктуация certitude…, сохранена из источника.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "néanmoins, j’étudie la question,",
+      "pronunciation": "нэа̃муэ́̃, жэтюди́ ля́ кэстьо́̃,",
+      "translation": "Тем не менее я изучаю этот вопрос",
+      "explanation": "Néanmoins — тем не менее. J’étudie — présent от étudier, «я изучаю». La question — вопрос о личности убийцы Френча. Небольшой фрагмент сохраняет самостоятельный смысловой поворот от сомнения к дальнейшей работе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et d’ici quelques jours, j’espère être fixé.",
+      "pronunciation": "э́ диси́ кэ́лк жу́р, жэспэ́р э́тр фиксэ́.",
+      "translation": "и через несколько дней надеюсь получить определённость.",
+      "explanation": "D’ici quelques jours — через несколько дней, в ближайшие дни. Espérer + infinitif — надеяться сделать что-либо. Être fixé — получить определённость, окончательно разобраться; это не буквальное «быть закреплённым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Le train allait partir, on invitait les voyageurs à monter en wagon.",
+      "pronunciation": "лё́ тра́̃ алэ́ парти́р, о́̃ нэ̃витэ́ лэ́ вуаяжё́р а́ мо̃тэ́ а̃ ваго́̃.",
+      "translation": "Поезд уже собирался отправляться, пассажиров приглашали садиться в вагон.",
+      "explanation": "Allait partir — aller в imparfait + infinitif: поезд вот-вот должен был отправиться. On invitait — неопределённо-личное «приглашали». Inviter quelqu’un à monter en wagon — приглашать пассажиров садиться в вагон.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Michel s’installa dans son compartiment,",
+      "pronunciation": "мишэ́ль сэ̃сталя́ да́̃ со́̃ ко̃партима́̃,",
+      "translation": "Мишель устроился в своём купе,",
+      "explanation": "S’installa — passé simple от s’installer: «устроился, расположился». Son compartiment — его купе. Предложение продолжается противопоставлением: Мишель уже сел, но разговор не окончен.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mais, par la fenêtre, il interrogeait encore son maître et ami :",
+      "pronunciation": "мэ́, па́р ля́ фёнэ́тр, и́ль э̃тэрожэ́ а̃ко́р со́̃ мэ́тр э́ ами́ :",
+      "translation": "но через окно всё ещё расспрашивал своего учителя и друга:",
+      "explanation": "Par la fenêtre — через окно. Interrogeait — imparfait: продолжал расспрашивать. Son maître et ami — его учитель и друг; maître подчёркивает опыт и авторитет Жюва. Двоеточие источника сохранено; далее идёт замечание рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Il semblait que ces deux hommes qui, cependant,",
+      "pronunciation": "и́ль са̃блэ́ кё́ сэ́ дё́ зо́м ки́, сёпа̃да́̃,",
+      "translation": "Казалось, что эти двое мужчин, которые, однако,",
+      "explanation": "Il semblait que — безличное «казалось, что». Qui начинает относительное придаточное об обоих собеседниках, cependant — «однако». Продолжение этого придаточного находится в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "venaient de passer plusieurs jours en tête-à-tête,",
+      "pronunciation": "вёнэ́ дё́ пасэ́ плюзьё́р жу́р а̃ тэ́т-а́-тэ́т,",
+      "translation": "только что провели несколько дней наедине,",
+      "explanation": "Venir de + infinitif — только что сделать что-либо; venaient de passer — только что провели. En tête-à-tête — наедине, вдвоём. Здесь заканчивается придаточное с qui из предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "n’avaient pas encore eu le temps de se communiquer leurs impressions,",
+      "pronunciation": "навэ́ па́ за̃ко́р ю́ лё́ та́̃ дё́ сё́ комюникэ́ лё́р зэ̃прэсьо́̃,",
+      "translation": "ещё не успели поделиться друг с другом впечатлениями",
+      "explanation": "N’avaient pas encore eu le temps — plus-que-parfait от avoir: «ещё не успели». Avoir le temps de + infinitif — успеть сделать. Se communiquer — сообщить друг другу; возвратное местоимение имеет взаимное значение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et que c’était au moment de la séparation",
+      "pronunciation": "э́ кё́ сэтэ́ о́ мома́̃ дё́ ля́ сэпарасьо́̃",
+      "translation": "и что именно в момент расставания",
+      "explanation": "Et que продолжает конструкцию il semblait que из фрагмента 18. C’était… que — выделительная конструкция: «именно…». Au moment de la séparation — в момент расставания. Смысловое завершение следует в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qu’ils avaient le plus de choses à se dire.",
+      "pronunciation": "ки́ль завэ́ лё́ плю́ дё́ шо́з а́ сё́ ди́р.",
+      "translation": "им больше всего хотелось сказать друг другу.",
+      "explanation": "Qu’ils avaient завершает выделительную конструкцию c’était… que. Avoir des choses à se dire — иметь что сказать друг другу. Le plus de choses — больше всего вещей, здесь мыслей и новостей; se dire выражает взаимность.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался; allait partir — вот-вот должен был отправиться"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда, в таком случае"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "apparence": [
+      "апара́̃с",
+      "вид, внешность"
+    ],
+    "assez": [
+      "асэ́",
+      "достаточно"
+    ],
+    "au": [
+      "о́",
+      "à + le; в, на"
+    ],
+    "autre": [
+      "о́тр",
+      "другой; n’est autre que — не кто иной, как"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели; avoir des choses à dire — иметь что сказать"
+    ],
+    "beltham": [
+      "бэ́льтам",
+      "Бельтам"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "действительно; усиливает cru voir"
+    ],
+    "bord": [
+      "бо́р",
+      "борт; à bord de — на борту"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est là toute la question — в этом весь вопрос"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; c’était… que — именно…"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "некий, какой-то"
+    ],
+    "certitude": [
+      "сэртитю́д",
+      "уверенность"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи; здесь мысли, то, что хочется сказать"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять; часть названия Совета Пяти"
+    ],
+    "comme": [
+      "ко́м",
+      "как; такой, как"
+    ],
+    "communiquer": [
+      "комюникэ́",
+      "сообщить; se communiquer — сообщить друг другу"
+    ],
+    "compartiment": [
+      "ко̃партима́̃",
+      "купе"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет; Conseil des Cinq — Совет Пяти"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновник, преступник"
+    ],
+    "croire": [
+      "круа́р",
+      "думать, полагать"
+    ],
+    "cru": [
+      "крю́",
+      "подумал; cru voir — показалось, что видел"
+    ],
+    "d'ici": [
+      "диси́",
+      "de + ici; d’ici quelques jours — через несколько дней"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; предлог при инфинитиве"
+    ],
+    "des": [
+      "дэ́",
+      "de + les в названии Совета Пяти"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dit": [
+      "ди́",
+      "сказал; здесь passé simple от dire"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "départ": [
+      "дэпа́р",
+      "отправление; здесь отплытие"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "сыщик"
+    ],
+    "en": [
+      "а́̃",
+      "в; в качестве; en pensée — мысленно"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "причастие avoir; eu le temps — успели"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; se laisser faire — позволить себя одолеть"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fixé": [
+      "фиксэ́",
+      "определившийся; être fixé — получить определённость"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч"
+    ],
+    "homme": [
+      "о́м",
+      "мужчина, человек"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины, люди"
+    ],
+    "hypothèse": [
+      "ипотэ́з",
+      "гипотеза, предположение"
+    ],
+    "idées": [
+      "идэ́",
+      "мысли, представления"
+    ],
+    "il": [
+      "и́ль",
+      "он; в il semblait — безличное местоимение"
+    ],
+    "impressions": [
+      "э̃прэсьо́̃",
+      "впечатления"
+    ],
+    "interrogea": [
+      "э̃тэрожа́",
+      "спросил; passé simple от interroger"
+    ],
+    "interrogeait": [
+      "э̃тэрожэ́",
+      "расспрашивал; imparfait от interroger"
+    ],
+    "invitait": [
+      "э̃витэ́",
+      "приглашал; imparfait от inviter"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; вспомогательное avoir в passé composé"
+    ],
+    "j'espère": [
+      "жэспэ́р",
+      "je + espère; я надеюсь"
+    ],
+    "j'étudie": [
+      "жэтюди́",
+      "je + étudie; я изучаю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'écosse": [
+      "лэко́с",
+      "l’ + Écosse; пароход «Экосс»"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "laisse": [
+      "лэ́с",
+      "позволяет; ne se laisse pas faire — не даёт с собой расправиться"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "leurs": [
+      "лё́р",
+      "их, свои"
+    ],
+    "là": [
+      "ля́",
+      "там; c’est là — именно в этом"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mauvaise": [
+      "мовэ́з",
+      "плохая; de mauvaise apparence — подозрительного вида"
+    ],
+    "maître": [
+      "мэ́тр",
+      "учитель, наставник"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член организации"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; перед существительным женского рода на гласную в mon hypothèse"
+    ],
+    "monter": [
+      "мо̃тэ́",
+      "подняться; monter en wagon — сесть в вагон"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avaient": [
+      "навэ́",
+      "ne + avaient; вспомогательное avoir в отрицательном plus-que-parfait"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; n’est autre que — не кто иной, как"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания; ne… autre que — не кто иной, как"
+    ],
+    "nettes": [
+      "нэ́т",
+      "ясные, чёткие; женский род, множественное число"
+    ],
+    "néanmoins": [
+      "нэа̃муэ́̃",
+      "тем не менее"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение; on invitait — приглашали"
+    ],
+    "par": [
+      "па́р",
+      "кем-либо; через в par la fenêtre"
+    ],
+    "parbleu": [
+      "парблё́",
+      "чёрт возьми; разговорное восклицание"
+    ],
+    "partir": [
+      "парти́р",
+      "отправиться, уехать"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "passer": [
+      "пасэ́",
+      "провести; passer plusieurs jours — провести несколько дней"
+    ],
+    "pensée": [
+      "па̃сэ́",
+      "мысль; en pensée — мысленно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; le plus de choses — больше всего"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "point": [
+      "пуэ́̃",
+      "пункт, вопрос; sur ce point — в этом отношении"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour que — чтобы"
+    ],
+    "puisse": [
+      "пюи́с",
+      "мог; subjonctif présent от pouvoir"
+    ],
+    "qu'ils": [
+      "ки́ль",
+      "que + ils"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; здесь часть оборота «не кто иной, как некий»"
+    ],
+    "que": [
+      "кё́",
+      "что; которого; часть выделительной конструкции"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который"
+    ],
+    "s'installa": [
+      "сэ̃сталя́",
+      "устроился; passé simple от s’installer"
+    ],
+    "se": [
+      "сё́",
+      "себя; друг другу в se communiquer и se dire"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалось; imparfait от sembler"
+    ],
+    "serais": [
+      "сэрэ́",
+      "был бы; conditionnel présent от être"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "sont": [
+      "со́̃",
+      "есть, являются; présent от être"
+    ],
+    "sur": [
+      "сю́р",
+      "на; sur ce point — в этом отношении"
+    ],
+    "séparation": [
+      "сэпарасьо́̃",
+      "расставание"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tenté": [
+      "та̃тэ́",
+      "склонен; serais tenté de — склонен был бы"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; toute la question — весь вопрос"
+    ],
+    "train": [
+      "тра́̃",
+      "поезд"
+    ],
+    "transformer": [
+      "тра̃сформэ́",
+      "превратить"
+    ],
+    "tué": [
+      "тюэ́",
+      "убил; причастие tuer"
+    ],
+    "tête-à-tête": [
+      "тэ́т-а́-тэ́т",
+      "наедине; en tête-à-tête — вдвоём, с глазу на глаз"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venaient": [
+      "вёнэ́",
+      "приходили; venaient de — только что сделали"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voyageurs": [
+      "вуаяжё́р",
+      "пассажиры"
+    ],
+    "voyou": [
+      "вуайу́",
+      "бродяга, хулиган"
+    ],
+    "wagon": [
+      "ваго́̃",
+      "вагон"
+    ],
+    "à": [
+      "а́",
+      "в, на, к; предлог при инфинитиве"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "membre",
+      "pronunciation": "ма́̃бр",
+      "translation": "член организации",
+      "reversePrompt": "Член организации; существительное мужского рода, единственное число.",
+      "reverseAnswer": "membre"
+    },
+    {
+      "original": "coupable",
+      "pronunciation": "купа́бль",
+      "translation": "виновник",
+      "reversePrompt": "Виновник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "coupable"
+    },
+    {
+      "original": "apparence",
+      "pronunciation": "апара́̃с",
+      "translation": "внешность",
+      "reversePrompt": "Внешность, внешний вид; существительное женского рода, единственное число.",
+      "reverseAnswer": "apparence"
+    },
+    {
+      "original": "hypothèse",
+      "pronunciation": "ипотэ́з",
+      "translation": "гипотеза",
+      "reversePrompt": "Гипотеза; существительное женского рода, единственное число.",
+      "reverseAnswer": "hypothèse"
+    },
+    {
+      "original": "certitude",
+      "pronunciation": "сэртитю́д",
+      "translation": "уверенность",
+      "reversePrompt": "Уверенность; существительное женского рода, единственное число.",
+      "reverseAnswer": "certitude"
+    },
+    {
+      "original": "voyageurs",
+      "pronunciation": "вуаяжё́р",
+      "translation": "пассажиры",
+      "reversePrompt": "Пассажиры; существительное мужского рода, множественное число.",
+      "reverseAnswer": "voyageurs"
+    },
+    {
+      "original": "compartiment",
+      "pronunciation": "ко̃партима́̃",
+      "translation": "купе",
+      "reversePrompt": "Купе; существительное мужского рода, единственное число.",
+      "reverseAnswer": "compartiment"
+    },
+    {
+      "original": "fenêtre",
+      "pronunciation": "фёнэ́тр",
+      "translation": "окно",
+      "reversePrompt": "Окно; существительное женского рода, единственное число.",
+      "reverseAnswer": "fenêtre"
+    },
+    {
+      "original": "impressions",
+      "pronunciation": "э̃прэсьо́̃",
+      "translation": "впечатления",
+      "reversePrompt": "Впечатления; существительное женского рода, множественное число.",
+      "reverseAnswer": "impressions"
+    },
+    {
+      "original": "séparation",
+      "pronunciation": "сэпарасьо́̃",
+      "translation": "расставание",
+      "reversePrompt": "Расставание; существительное женского рода, единственное число.",
+      "reverseAnswer": "séparation"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 12,
+      "kind": "source-ambiguity",
+      "reason": "Сохранено исходное сочетание многоточия с запятой в certitude…,; запятая после puisse в предыдущем фрагменте и отсутствие второй запятой после en pensée также не исправлялись. Перевод передаёт смысл без изменения французского текста."
+    }
+  ]
+}
