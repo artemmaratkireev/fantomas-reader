@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 1155,
+    "end": 2352
+  },
+  "connectionNotes": [
+    "devait regagner son poste.",
+    "C’était précisément ce jour-là qu’expirait le délai,",
+    "un cas de force majeure terrible : la mort.",
+    "— Juve, vous croyez que French a été assassiné ?",
+    "Срок отпуска Мишеля истёк, и Жюв провожает его к поезду. Перед расставанием Мишель вновь расспрашивает коллегу об исчезновении Френча и предполагает, что тот служил Фантомасу. Жюв отвергает эту версию: он убеждён, что сыщику помешала завершить миссию смерть. Следующая часть начинается вопросом Мишеля о предполагаемом убийстве Френча."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "C’était précisément ce jour-là qu’expirait le délai,",
+      "pronunciation": "сэтэ́ прэсизэма́̃ сё́ жу́р-ля́ кэкспирэ́ лё́ дэлэ́,",
+      "translation": "Именно в этот день истекал срок,",
+      "explanation": "C’était… que — выделительная конструкция: «именно…»; jour-là — «тот день». Qu’expirait le délai — инверсия: подлежащее le délai стоит после глагола. Срок отпуска Мишеля истекает; предложение продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "il importait de réintégrer la Préfecture",
+      "pronunciation": "и́ль э̃портэ́ дё́ рэ̃тэгрэ́ ля́ прэфэктю́р",
+      "translation": "нужно было вернуться в префектуру",
+      "explanation": "Il importait de + infinitif — безличное «было необходимо». Réintégrer — вернуться на прежнее место, возобновить службу. La Préfecture — парижская префектура полиции; продолжение предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et de faire une réapparition au quai des Orfèvres.",
+      "pronunciation": "э́ дё́ фэ́р ю́н рэапарисьо́̃ о́ кэ́ дэ́ зорфэ́вр.",
+      "translation": "и вновь показаться на набережной Орфевр.",
+      "explanation": "Faire une réapparition — вновь появиться, показаться. Le quai des Orfèvres — адрес парижской уголовной полиции; здесь название места обозначает и место службы Мишеля.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Juve, libre, restait à Londres.",
+      "pronunciation": "жю́в, ли́бр, рэстэ́ а́ ло́̃др.",
+      "translation": "Жюв, ничем не связанный, оставался в Лондоне.",
+      "explanation": "Libre — здесь «свободный от необходимости уезжать», а не освобождённый из заключения. Restait — imparfait: Жюв остаётся в Лондоне, в отличие от Мишеля.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Cependant, il avait tenu à accompagner jusqu’au train, son collègue et ami.",
+      "pronunciation": "сёпа̃да́̃, и́ль авэ́ тёню́ а́ ако̃панье́ жюско́ тра́̃, со́̃ колэ́г э́ ами́.",
+      "translation": "Однако он непременно хотел проводить своего коллегу и друга до поезда.",
+      "explanation": "Avoir tenu à + infinitif — непременно захотеть, настоять на чём-либо. Avait tenu — plus-que-parfait. Accompagner quelqu’un jusqu’au train — проводить кого-либо до поезда; дополнение son collègue et ami стоит после обстоятельства.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Michel avait posé sa valise, retenu sa place.",
+      "pronunciation": "мишэ́ль авэ́ позэ́ са́ вали́з, рётёню́ са́ пля́с.",
+      "translation": "Мишель уже поставил чемодан и занял себе место.",
+      "explanation": "Avait posé и [avait] retenu — plus-que-parfait: действия уже совершены к моменту разговора. Перед retenu вспомогательный глагол не повторён. Retenir sa place — обеспечить, занять себе место.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "En attendant le signal du départ, il continuait à se promener",
+      "pronunciation": "а̃ ната̃да́̃ лё́ синья́ль дю́ дэпа́р, и́ль ко̃тинюэ́ а́ сё́ промнэ́",
+      "translation": "В ожидании сигнала к отправлению он продолжал прогуливаться",
+      "explanation": "En attendant — «в ожидании», буквально «ожидая». Continuer à + infinitif — продолжать делать что-либо; se promener — прогуливаться. С кем он прогуливался, указано в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "avec Juve, et les deux hommes continuaient à parler de leurs affaires.",
+      "pronunciation": "авэ́к жю́в, э́ лэ́ дё́ зо́м ко̃тинюэ́ а́ парлэ́ дё́ лё́р зафэ́р.",
+      "translation": "с Жювом, и оба мужчины продолжали говорить о своих делах.",
+      "explanation": "Avec Juve завершает se promener из предыдущего фрагмента. Les deux hommes — оба собеседника. Continuait и continuaient звучат одинаково, но имеют разные окончания единственного и множественного числа. Leurs affaires — их дела и расследования.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Décidément, il restait des trous.",
+      "pronunciation": "дэсидэма́̃, и́ль рэстэ́ дэ́ тру́.",
+      "translation": "Всё-таки оставались пробелы.",
+      "explanation": "Décidément — «всё-таки, решительно». Des trous — буквально «дыры», здесь пробелы в понимании дела. Il restait — безличное «оставались».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Pour la cinquantième fois, depuis quarante-huit heures, Michel demandait à Juve :",
+      "pronunciation": "пу́р ля́ сэ̃ка̃тьэ́м фуа́, дёпюи́ кара́̃т-юи́т ё́р, мишэ́ль дёма̃дэ́ а́ жю́в :",
+      "translation": "В пятидесятый раз за последние сорок восемь часов Мишель спрашивал Жюва:",
+      "explanation": "Pour la cinquantième fois — «в пятидесятый раз». Depuis quarante-huit heures — «за последние сорок восемь часов»: вопрос повторяется на протяжении этого времени. Demander à quelqu’un — спрашивать кого-либо; далее идёт прямая речь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Enfin, mon cher patron, que pensez-vous de la disparition du détective French ?",
+      "pronunciation": "— а̃фэ́̃, мо́̃ шэ́р патро́̃, кё́ па̃сэ́-ву́ дё́ ля́ диспарисьо́̃ дю́ дэтэкти́в фрэ́нч ?",
+      "translation": "— Ну, мой дорогой начальник, что вы думаете об исчезновении сыщика Френча?",
+      "explanation": "Enfin — нетерпеливое «ну же, наконец». Patron — уважительное обращение к старшему коллеге, «шеф». Que pensez-vous de… ? — «что вы думаете о…?»; инверсия в вопросе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le fait qu’il n’est pas revenu à Londres,",
+      "pronunciation": "лё́ фэ́ ки́ль нэ́ па́ рёвёню́ а́ ло́̃др,",
+      "translation": "То, что он не вернулся в Лондон,",
+      "explanation": "Le fait que — «тот факт, что». N’est pas revenu — passé composé глагола revenir со вспомогательным être. Подлежащее qu’il относится к Френчу. Перечень обстоятельств и основная мысль продолжаются далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’il n’a point paru au procès de Garrick,",
+      "pronunciation": "ки́ль на́ пуэ́̃ парю́ о́ просэ́ дё́ гари́к,",
+      "translation": "что он вовсе не появился на процессе Гаррика,",
+      "explanation": "Ne… point — книжное отрицание, соответствующее ne… pas; в контексте «вовсе не». N’a paru — passé composé от paraître. Au procès de Garrick — «на судебном процессе Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "me ferait plutôt croire que cet Irlandais détective était l’agent de Fantômas,",
+      "pronunciation": "мё́ фёрэ́ плюто́ круа́р кё́ сэ́ тирла̃дэ́ дэтэкти́в этэ́ ляжа́̃ дё́ фа̃то́мас,",
+      "translation": "скорее заставило бы меня думать, что этот ирландский сыщик был агентом Фантомаса,",
+      "explanation": "Me ferait croire — условное наклонение: «заставило бы меня думать»; подлежащее — Le fait из фрагмента 12. Plutôt — «скорее». Cet Irlandais détective — необычный порядок слов источника, «этот ирландский сыщик»; написание сохранено.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "plutôt qu’un représentant authentique du Conseil des Cinq ?",
+      "pronunciation": "плюто́ кэ́̃ рёпрэзанта́̃ ота̃ти́к дю́ ко̃сэ́й дэ́ сэ́̃к ?",
+      "translation": "а не подлинным представителем Совета Пяти.",
+      "explanation": "Plutôt qu’un — «скорее, чем», здесь противопоставление: «а не». Un représentant authentique — настоящий, подлинный представитель. Le Conseil des Cinq — Совет Пяти; завершение вопроса Мишеля.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve haussa les épaules :",
+      "pronunciation": "жю́в оса́ лэ́ зэпо́ль :",
+      "translation": "Жюв пожал плечами:",
+      "explanation": "Hausser les épaules — пожать плечами. Haussa — passé simple: разовое действие в повествовании. Двоеточие вводит ответ Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Mon cher Michel, répondait-il, votre conclusion est détestable ;",
+      "pronunciation": "— мо́̃ шэ́р мишэ́ль, рэпо̃дэ́-ти́ль, во́тр ко̃клюзьо́̃ э́ дэтэста́бль ;",
+      "translation": "— Мой дорогой Мишель, — отвечал он, — ваш вывод никуда не годится;",
+      "explanation": "Répondait-il — инверсия в словах автора: «отвечал он»; imparfait. Votre conclusion est détestable — буквально «ваш вывод отвратителен», по смыслу «ваш вывод никуда не годится». Реплика продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "French n’était pas du tout un envoyé de notre effroyable adversaire…",
+      "pronunciation": "фрэ́нч нэтэ́ па́ дю́ ту́ э́̃ навуайе́ дё́ но́тр эфруая́бль адвэрсэ́р…",
+      "translation": "Френч вовсе не был посланцем нашего ужасного противника…",
+      "explanation": "Ne… pas du tout — «совсем не, вовсе не». Un envoyé — посланец, эмиссар; существительное, образованное от причастия envoyer. De notre effroyable adversaire относится к envoyé: «нашего ужасного противника».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Je suis de plus en plus convaincu",
+      "pronunciation": "жё́ сюи́ дё́ плю́ за̃ плю́ ко̃вэ̃кю́",
+      "translation": "Я всё больше убеждаюсь в том,",
+      "explanation": "De plus en plus — «всё больше и больше». Je suis convaincu — «я убеждён». Далее que вводит содержание убеждения; фрагмент намеренно заканчивается до придаточного.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "que s’il n’a pas mené à bonne fin sa mission,",
+      "pronunciation": "кё́ си́ль на́ па́ мёнэ́ а́ бо́н фэ́̃ са́ мисьо́̃,",
+      "translation": "что, если он не довёл свою миссию до успешного конца,",
+      "explanation": "S’il — si + il, «если он». Mener à bonne fin — успешно завершить, довести до благополучного конца. N’a pas mené — passé composé. Придаточное условия продолжается объяснением причины в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "c’est qu’il en a été empêché par un cas de force majeure,",
+      "pronunciation": "сэ́ ки́ль а̃ на́ этэ́ а̃пэшэ́ па́р э́̃ ка́ дё́ фо́рс мажё́р,",
+      "translation": "то потому, что ему помешало обстоятельство непреодолимой силы,",
+      "explanation": "Si… c’est que… — «если…, то потому, что…». Qu’il en a été empêché — пассивный passé composé: «ему это не дали сделать»; en отсылает к завершению миссии. Un cas de force majeure — обстоятельство непреодолимой силы; уточнение следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "un cas de force majeure terrible : la mort.",
+      "pronunciation": "э́̃ ка́ дё́ фо́рс мажё́р тэри́бль : ля́ мо́р.",
+      "translation": "страшное обстоятельство непреодолимой силы: смерть.",
+      "explanation": "Повтор un cas de force majeure усиливает напряжение. Terrible согласовано с cas. После двоеточия Жюв прямо называет предполагаемую причину провала миссии Френча: la mort — смерть.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "accompagner": [
+      "ако̃панье́",
+      "провожать, сопровождать"
+    ],
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "affaires": [
+      "афэ́р",
+      "дела; здесь расследуемые дела"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "attendant": [
+      "ата̃да́̃",
+      "ожидая; en attendant — в ожидании"
+    ],
+    "au": [
+      "о́",
+      "à + le; в, на, к"
+    ],
+    "authentique": [
+      "ота̃ти́к",
+      "подлинный, настоящий"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait"
+    ],
+    "avec": [
+      "авэ́к",
+      "с, вместе с"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая, благополучная; à bonne fin — до успешного конца"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; si… c’est que… — если…, то потому, что…"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; c’était… que — именно…"
+    ],
+    "cas": [
+      "ка́",
+      "случай, обстоятельство"
+    ],
+    "ce": [
+      "сё́",
+      "этот; ce jour-là — в тот день"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако, тем не менее"
+    ],
+    "cet": [
+      "сэ́",
+      "этот; перед существительным мужского рода на гласную"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой; дружеское обращение"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять; часть названия Совета Пяти"
+    ],
+    "cinquantième": [
+      "сэ̃ка̃тьэ́м",
+      "пятидесятый"
+    ],
+    "collègue": [
+      "колэ́г",
+      "коллега"
+    ],
+    "conclusion": [
+      "ко̃клюзьо́̃",
+      "вывод, заключение"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет; Conseil des Cinq — Совет Пяти"
+    ],
+    "continuaient": [
+      "ко̃тинюэ́",
+      "продолжали; imparfait, мн. число"
+    ],
+    "continuait": [
+      "ко̃тинюэ́",
+      "продолжал; imparfait, ед. число"
+    ],
+    "convaincu": [
+      "ко̃вэ̃кю́",
+      "убеждённый; je suis convaincu — я убеждён"
+    ],
+    "croire": [
+      "круа́р",
+      "верить, полагать"
+    ],
+    "de": [
+      "дё́",
+      "предлог: из, от, о; также связь между словами"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "спрашивал; demander à — спрашивать у кого-либо"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, в течение; здесь за последние"
+    ],
+    "des": [
+      "дэ́",
+      "de + les в quai des Orfèvres и Conseil des Cinq; неопределённый артикль мн. числа в des trous"
+    ],
+    "deux": [
+      "дё́",
+      "два; les deux hommes — оба мужчины"
+    ],
+    "disparition": [
+      "диспарисьо́̃",
+      "исчезновение"
+    ],
+    "du": [
+      "дю́",
+      "de + le; предлог de с артиклем мужского рода"
+    ],
+    "décidément": [
+      "дэсидэма́̃",
+      "всё-таки, решительно"
+    ],
+    "délai": [
+      "дэлэ́",
+      "срок"
+    ],
+    "départ": [
+      "дэпа́р",
+      "отправление, отъезд"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "сыщик, детектив"
+    ],
+    "détestable": [
+      "дэтэста́бль",
+      "никуда не годный, отвратительный"
+    ],
+    "effroyable": [
+      "эфруая́бль",
+      "ужасный, страшный"
+    ],
+    "empêché": [
+      "а̃пэшэ́",
+      "лишён возможности; a été empêché — ему помешали"
+    ],
+    "en": [
+      "а́̃",
+      "en attendant — в ожидании; в qu’il en a été empêché заменяет de + действие, которому помешали"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец; в вопросе нетерпеливое «ну же»"
+    ],
+    "envoyé": [
+      "а̃вуайе́",
+      "посланец, эмиссар"
+    ],
+    "est": [
+      "э́",
+      "есть, является; présent глагола être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire une réapparition — вновь появиться"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; le fait que — то обстоятельство, что"
+    ],
+    "fantômas": [
+      "фа̃то́мас",
+      "Фантомас"
+    ],
+    "ferait": [
+      "фёрэ́",
+      "сделал бы; me ferait croire — заставило бы меня думать"
+    ],
+    "fin": [
+      "фэ́̃",
+      "конец; mener à bonne fin — успешно завершить"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "force": [
+      "фо́рс",
+      "сила; force majeure — непреодолимая сила"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "haussa": [
+      "оса́",
+      "поднял; haussa les épaules — пожал плечами"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины, люди"
+    ],
+    "il": [
+      "и́ль",
+      "он; в il importait и il restait — безличное местоимение"
+    ],
+    "importait": [
+      "э̃портэ́",
+      "было необходимо; il importait de — нужно было"
+    ],
+    "irlandais": [
+      "ирла̃дэ́",
+      "ирландец; в сочетании Irlandais détective — ирландский сыщик"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour-là": [
+      "жу́р-ля́",
+      "тот день"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "jusque + à + le; до самого"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'agent": [
+      "ляжа́̃",
+      "l’ + agent; агент"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "leurs": [
+      "лё́р",
+      "их, свои; притяжательное перед существительным мн. числа"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободный; здесь не обязанный уезжать"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "majeure": [
+      "мажё́р",
+      "непреодолимая в сочетании force majeure"
+    ],
+    "me": [
+      "мё́",
+      "мне, меня"
+    ],
+    "mené": [
+      "мёнэ́",
+      "довёл; mené à bonne fin — довёл до успешного конца"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mission": [
+      "мисьо́̃",
+      "миссия, поручение"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; притяжательное перед существительным мужского рода"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; вспомогательное avoir в отрицательных формах"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; часть отрицания n’est pas revenu"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "ne + était; не был"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "orfèvres": [
+      "орфэ́вр",
+      "Орфевр, часть названия набережной; буквально «ювелиры»"
+    ],
+    "par": [
+      "па́р",
+      "кем-либо, чем-либо; вводит причину в пассивной конструкции"
+    ],
+    "parler": [
+      "парлэ́",
+      "говорить, разговаривать"
+    ],
+    "paru": [
+      "парю́",
+      "появился; причастие paraître"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas; pas du tout — вовсе не"
+    ],
+    "patron": [
+      "патро́̃",
+      "начальник, шеф"
+    ],
+    "pensez-vous": [
+      "па̃сэ́-ву́",
+      "думаете ли вы; вопросительная инверсия penser"
+    ],
+    "place": [
+      "пля́с",
+      "место"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus en plus — всё больше и больше"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее; plutôt que — скорее, чем; а не"
+    ],
+    "point": [
+      "пуэ́̃",
+      "часть книжного отрицания ne… point: вовсе не"
+    ],
+    "posé": [
+      "позэ́",
+      "поставил, положил; причастие poser"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour la cinquantième fois — в пятидесятый раз"
+    ],
+    "procès": [
+      "просэ́",
+      "судебный процесс"
+    ],
+    "promener": [
+      "промнэ́",
+      "гулять; se promener — прогуливаться"
+    ],
+    "précisément": [
+      "прэсизэма́̃",
+      "именно, как раз"
+    ],
+    "préfecture": [
+      "прэфэктю́р",
+      "префектура; здесь парижская префектура полиции"
+    ],
+    "qu'expirait": [
+      "кэкспирэ́",
+      "que + expirait; когда истекал; здесь часть выделительной конструкции"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; в plutôt qu’un — а не какой-либо"
+    ],
+    "quai": [
+      "кэ́",
+      "набережная"
+    ],
+    "quarante-huit": [
+      "кара́̃т-юи́т",
+      "сорок восемь"
+    ],
+    "que": [
+      "кё́",
+      "что; союз или вопросительное слово"
+    ],
+    "représentant": [
+      "рёпрэзанта́̃",
+      "представитель"
+    ],
+    "restait": [
+      "рэстэ́",
+      "оставался; il restait des trous — оставались пробелы"
+    ],
+    "retenu": [
+      "рётёню́",
+      "занял, обеспечил себе; retenu sa place — занял себе место"
+    ],
+    "revenu": [
+      "рёвёню́",
+      "вернулся; причастие revenir"
+    ],
+    "réapparition": [
+      "рэапарисьо́̃",
+      "повторное появление"
+    ],
+    "réintégrer": [
+      "рэ̃тэгрэ́",
+      "вернуться на прежнее место службы"
+    ],
+    "répondait-il": [
+      "рэпо̃дэ́-ти́ль",
+      "отвечал он; инверсия в словах автора"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он"
+    ],
+    "sa": [
+      "са́",
+      "его, своя; притяжательное при существительном женского рода"
+    ],
+    "se": [
+      "сё́",
+      "возвратное местоимение; se promener — прогуливаться"
+    ],
+    "signal": [
+      "синья́ль",
+      "сигнал"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой; притяжательное при существительном мужского рода"
+    ],
+    "suis": [
+      "сюи́",
+      "есть, являюсь; je suis convaincu — я убеждён"
+    ],
+    "tenu": [
+      "тёню́",
+      "причастие tenir; avait tenu à — непременно хотел"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный, ужасный"
+    ],
+    "tout": [
+      "ту́",
+      "весь; pas du tout — вовсе не"
+    ],
+    "train": [
+      "тра́̃",
+      "поезд"
+    ],
+    "trous": [
+      "тру́",
+      "дыры; здесь пробелы в понимании дела"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "valise": [
+      "вали́з",
+      "чемодан"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "à": [
+      "а́",
+      "в, на, к; предлог при инфинитиве"
+    ],
+    "épaules": [
+      "эпо́ль",
+      "плечи"
+    ],
+    "était": [
+      "этэ́",
+      "был; imparfait глагола être"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être; a été empêché — ему помешали"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "délai",
+      "pronunciation": "дэлэ́",
+      "translation": "срок",
+      "reversePrompt": "Срок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "délai"
+    },
+    {
+      "original": "valise",
+      "pronunciation": "вали́з",
+      "translation": "чемодан",
+      "reversePrompt": "Чемодан; существительное женского рода, единственное число.",
+      "reverseAnswer": "valise"
+    },
+    {
+      "original": "signal",
+      "pronunciation": "синья́ль",
+      "translation": "сигнал",
+      "reversePrompt": "Сигнал; существительное мужского рода, единственное число.",
+      "reverseAnswer": "signal"
+    },
+    {
+      "original": "disparition",
+      "pronunciation": "диспарисьо́̃",
+      "translation": "исчезновение",
+      "reversePrompt": "Исчезновение; существительное женского рода, единственное число.",
+      "reverseAnswer": "disparition"
+    },
+    {
+      "original": "détective",
+      "pronunciation": "дэтэкти́в",
+      "translation": "сыщик",
+      "reversePrompt": "Сыщик; существительное мужского рода, единственное число.",
+      "reverseAnswer": "détective"
+    },
+    {
+      "original": "procès",
+      "pronunciation": "просэ́",
+      "translation": "судебный процесс",
+      "reversePrompt": "Судебный процесс; существительное мужского рода, единственное число.",
+      "reverseAnswer": "procès"
+    },
+    {
+      "original": "représentant",
+      "pronunciation": "рёпрэзанта́̃",
+      "translation": "представитель",
+      "reversePrompt": "Представитель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "représentant"
+    },
+    {
+      "original": "conclusion",
+      "pronunciation": "ко̃клюзьо́̃",
+      "translation": "вывод",
+      "reversePrompt": "Вывод; существительное женского рода, единственное число.",
+      "reverseAnswer": "conclusion"
+    },
+    {
+      "original": "adversaire",
+      "pronunciation": "адвэрсэ́р",
+      "translation": "противник",
+      "reversePrompt": "Противник; существительное единственного числа, в данном контексте мужского рода.",
+      "reverseAnswer": "adversaire"
+    },
+    {
+      "original": "mission",
+      "pronunciation": "мисьо́̃",
+      "translation": "миссия",
+      "reversePrompt": "Миссия, поручение; существительное женского рода, единственное число.",
+      "reverseAnswer": "mission"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 14,
+      "kind": "source-ambiguity",
+      "reason": "В источнике написано cet Irlandais détective с прописной буквой в Irlandais и необычным порядком слов. Эта форма сохранена без исправлений; перевод передаёт значение «этот ирландский сыщик»."
+    }
+  ]
+}
