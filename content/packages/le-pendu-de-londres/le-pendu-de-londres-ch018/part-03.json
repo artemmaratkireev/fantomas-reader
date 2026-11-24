@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 2353,
+    "end": 3425
+  },
+  "connectionNotes": [
+    "un cas de force majeure terrible : la mort.",
+    "— Juve, vous croyez que French a été assassiné ?",
+    "ait pu mettre son projet à exécution.",
+    "Un homme comme French, un détective, un membre du Conseil des Cinq,",
+    "После слов Жюва о смерти Френча Мишель спрашивает, считает ли он сыщика убитым. Жюв уверен в убийстве и предлагает сначала установить преступника, а уже затем искать мотив. Он исключает Фантомаса и рассматривает версию о леди Бельтам, но сомневается, что она могла осуществить такой замысел. В следующей части он объяснит эти сомнения."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Juve, vous croyez que French a été assassiné ?",
+      "pronunciation": "— жю́в, ву́ круайе́ кё́ фрэ́нч а́ этэ́ асасинэ́ ?",
+      "translation": "— Жюв, вы думаете, что Френч был убит?",
+      "explanation": "Vous croyez que… ? — вопрос с прямым порядком слов и вопросительной интонацией. A été assassiné — пассивный passé composé: «был убит». Мишель уточняет смысл слов Жюва о смерти Френча.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Je vous l’ai déjà dit,",
+      "pronunciation": "— жё́ ву́ лэ́ дэжа́ ди́,",
+      "translation": "— Я вам это уже говорил:",
+      "explanation": "Je vous l’ai déjà dit — «я вам это уже говорил». L’ заменяет сообщённую мысль; vous — «вам». Ai dit — passé composé от dire. Смысл ответа раскрывается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "je ne le crois pas, j’en suis sûr.",
+      "pronunciation": "жё́ нё́ лё́ круа́ па́, жа̃ сюи́ сю́р.",
+      "translation": "я не думаю — я в этом уверен.",
+      "explanation": "Le crois — «думаю так, считаю это верным»; j’en suis sûr — «я в этом уверен», где en заменяет de cela. Жюв противопоставляет предположение уверенности, а не отрицает убийство.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Mais par qui ? et pourquoi ? dans quel but ?",
+      "pronunciation": "— мэ́ па́р ки́ ? э́ пуркуа́ ? да́̃ кэ́ль бю́ ?",
+      "translation": "— Но кем? И почему? С какой целью?",
+      "explanation": "Par qui ? — «кем?» в пассивной конструкции. Pourquoi ? — «почему?». Dans quel but ? — «с какой целью?». Короткие вопросы Мишеля различают исполнителя, причину и цель убийства.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Oh oh ! s’écria Juve, vous allez trop vite mon bon ami.",
+      "pronunciation": "— о́ о́ ! сэкриа́ жю́в, ву́ залэ́ тро́ ви́т мо́̃ бо́н ами́.",
+      "translation": "— Ого! — воскликнул Жюв. — Вы слишком торопитесь, мой добрый друг.",
+      "explanation": "S’écria — passé simple от s’écrier, «воскликнул». Vous allez trop vite — буквально «вы идёте слишком быстро», здесь «вы торопитесь с вопросами». Oh oh ! передаёт удивление или мягкое предостережение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Tout d’abord, il importe de scinder la question.",
+      "pronunciation": "ту́ дабо́р, и́ль э̃по́рт дё́ сэ̃дэ́ ля́ кэстьо́̃.",
+      "translation": "Прежде всего нужно разделить вопрос на части.",
+      "explanation": "Tout d’abord — «прежде всего». Il importe de + infinitif — безличное «важно, необходимо». Scinder la question — разделить вопрос на отдельные составляющие: кто убил и почему.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Demandons-nous par qui French a pu être assassiné,",
+      "pronunciation": "дёма̃до́̃-ну́ па́р ки́ фрэ́нч а́ пю́ э́тр асасинэ́,",
+      "translation": "Спросим себя, кем мог быть убит Френч;",
+      "explanation": "Demandons-nous — повелительное наклонение, 1-е лицо множественного числа: «спросим себя». A pu être assassiné — «мог быть убит»: passé composé глагола pouvoir и пассивный инфинитив. Далее объясняется польза такого порядка рассуждения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "cela nous permettra peut-être, lorsque nous aurons",
+      "pronunciation": "сёля́ ну́ пэрмэтра́ пётэ́тр, ло́рск ну́ зоро́̃",
+      "translation": "это позволит нам, возможно, когда мы получим",
+      "explanation": "Permettra — futur simple от permettre: «позволит». Peut-être — «возможно». Lorsque nous aurons — будущее после lorsque: «когда мы получим». Прямое дополнение к aurons следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "la réponse à cette première question,",
+      "pronunciation": "ля́ рэпо́̃с а́ сэ́т прёмье́р кэстьо́̃,",
+      "translation": "ответ на этот первый вопрос,",
+      "explanation": "Avoir la réponse à une question — получить или иметь ответ на вопрос. Cette première question — кто убил Френча. Фрагмент завершает придаточное с lorsque, начатое ранее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "de solutionner la seconde, à savoir :",
+      "pronunciation": "дё́ солюсьонэ́ ля́ сёго́̃д, а́ савуа́р :",
+      "translation": "решить второй, а именно:",
+      "explanation": "Permettre à quelqu’un de + infinitif — позволить кому-либо сделать что-либо; de solutionner связано с cela nous permettra из фрагмента 8. La seconde заменяет la seconde question. À savoir — «а именно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Pourquoi French a-t-il été assassiné ?…",
+      "pronunciation": "пуркуа́ фрэ́нч а́-ти́ль этэ́ асасинэ́ ?…",
+      "translation": "почему Френч был убит?..",
+      "explanation": "A-t-il été assassiné — вопросительная инверсия в пассивном passé composé. Буква -t- между a и il нужна для благозвучия. Это второй вопрос Жюва: мотив убийства, а не личность убийцы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Je ne comprends pas, Juve, mais je vous écoute.",
+      "pronunciation": "— жё́ нё́ ко̃пра́̃ па́, жю́в, мэ́ жё́ ву́ зэку́т.",
+      "translation": "— Я не понимаю, Жюв, но слушаю вас.",
+      "explanation": "Je ne comprends pas — «я не понимаю»; comprends — présent от comprendre. Je vous écoute — «я вас слушаю»: écouter требует прямого дополнения; vous обозначает собеседника. Мишель не понимает порядка рассуждения Жюва, но готов его выслушать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Écoutez-moi, Michel : French a été assassiné, c’est certain, par qui ?",
+      "pronunciation": "— экутэ́-муа́, мишэ́ль : фрэ́нч а́ этэ́ асасинэ́, сэ́ сэртэ́̃, па́р ки́ ?",
+      "translation": "— Послушайте меня, Мишель: Френч был убит, это несомненно. Кем?",
+      "explanation": "Écoutez-moi — вежливое или множественное повелительное наклонение; ударное moi стоит после глагола через дефис. C’est certain — «это несомненно». Par qui ? возвращает рассуждение к личности убийцы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "éliminons d’abord l’hypothèse d’un crime commis par Fantômas.",
+      "pronunciation": "элимино́̃ дабо́р липотэ́з дэ́̃ кри́м коми́ па́р фа̃то́мас.",
+      "translation": "Исключим прежде всего версию о преступлении, совершённом Фантомасом.",
+      "explanation": "Éliminons — «исключим», повелительное наклонение, 1-е лицо множественного числа. L’hypothèse d’un crime commis par Fantômas — версия о преступлении, совершённом Фантомасом; commis — причастие от commettre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Fantômas est en prison. En outre,",
+      "pronunciation": "фа̃то́мас э́ та̃ призо́̃. а̃ ну́тр,",
+      "translation": "Фантомас в тюрьме. Кроме того,",
+      "explanation": "Être en prison — находиться в тюрьме. En outre — «кроме того». Жюв приводит один довод против версии об участии Фантомаса и переходит ко второму.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "il avait le plus haut intérêt à laisser French en vie,",
+      "pronunciation": "и́ль авэ́ лё́ плю́ о́ тэ̃тэрэ́ а́ лэсэ́ фрэ́нч а̃ ви́,",
+      "translation": "он был чрезвычайно заинтересован в том, чтобы оставить Френча в живых,",
+      "explanation": "Avoir le plus haut intérêt à + infinitif — быть крайне заинтересованным в чём-либо. Laisser quelqu’un en vie — оставить кого-либо в живых. Haut начинается с h aspiré: после plus здесь нет связывания с z.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "puisque French apportait à la justice la preuve de son innocence.",
+      "pronunciation": "пюи́ск фрэ́нч апортэ́ а́ ля́ жюсти́с ля́ прё́в дё́ со́̃ ниноса́̃с.",
+      "translation": "поскольку Френч нёс правосудию доказательство его невиновности.",
+      "explanation": "Puisque — «поскольку, ведь», вводит причину, которую говорящий считает установленной. Apportait — imparfait от apporter. La preuve de son innocence — доказательство его невиновности; son относится к Фантомасу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Reste lady Beltham. Lady Beltham a-t-elle assassiné French",
+      "pronunciation": "рэ́ст лэ́ди бэ́льтам. лэ́ди бэ́льтам а́-тэ́ль асасинэ́ фрэ́нч",
+      "translation": "Остаётся леди Бельтам. Не убила ли леди Бельтам Френча,",
+      "explanation": "Reste lady Beltham — «остаётся леди Бельтам»: подлежащее стоит после глагола. A-t-elle assassiné — вопросительная инверсия в passé composé. Жюв рассматривает следующую возможную подозреваемую; вопрос продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "pour ne pas être traînée de force devant la Cour criminelle",
+      "pronunciation": "пу́р нё́ па́ э́тр трэнэ́ дё́ фо́рс дёва́̃ ля́ ку́р криминэ́ль",
+      "translation": "чтобы её силой не привели в уголовный суд",
+      "explanation": "Pour ne pas être traînée — отрицательный пассивный инфинитив цели: «чтобы не быть приведённой силой». Traînée согласовано с lady Beltham в женском роде. De force — «силой». Название суда заканчивается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "d’Old Bailey ?… C’est assez invraisemblable,",
+      "pronunciation": "до́лд бэ́йли ?… сэ́ тасэ́ э̃врэса̃бля́бль,",
+      "translation": "Олд-Бейли?.. Это довольно неправдоподобно,",
+      "explanation": "D’Old Bailey завершает название Cour criminelle d’Old Bailey — уголовный суд Олд-Бейли. Old Bailey — английское имя, поэтому d’Old и Bailey произносятся приближённо по-английски. Assez invraisemblable — «довольно неправдоподобно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et je douterais en tout cas que cette grande dame",
+      "pronunciation": "э́ жё́ дутрэ́ а̃ ту́ ка́ кё́ сэ́т гра́̃д да́м",
+      "translation": "и я во всяком случае усомнился бы, что эта знатная дама",
+      "explanation": "Je douterais — conditionnel présent, осторожное суждение: «я усомнился бы». En tout cas — «во всяком случае». Cette grande dame — «эта знатная дама», характеристика общественного положения, а не роста. Придаточное продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ait pu mettre son projet à exécution.",
+      "pronunciation": "э́ пю́ мэ́тр со́̃ прожэ́ а́ эгзэкюсьо́̃.",
+      "translation": "смогла осуществить свой замысел.",
+      "explanation": "Ait pu — subjonctif passé от pouvoir после выражения сомнения je douterais que; «смогла». Mettre son projet à exécution — осуществить свой замысел. Следом Жюв объяснит, почему сомневается, что леди Бельтам могла справиться с Френчем.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "a-t-elle": [
+      "а́-тэ́ль",
+      "инверсия a + elle со связующим -t-; a-t-elle assassiné — убила ли она"
+    ],
+    "a-t-il": [
+      "а́-ти́ль",
+      "инверсия a + il со связующим -t-; a-t-il été assassiné — был ли он убит"
+    ],
+    "ait": [
+      "э́",
+      "форма avoir в subjonctif présent; вспомогательный глагол в ait pu"
+    ],
+    "allez": [
+      "алэ́",
+      "идёте; allez trop vite — слишком торопитесь"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "apportait": [
+      "апортэ́",
+      "приносил, доставлял; здесь предоставлял доказательство"
+    ],
+    "assassiné": [
+      "асасинэ́",
+      "убит; причастие assassiner"
+    ],
+    "assez": [
+      "асэ́",
+      "довольно, достаточно"
+    ],
+    "aurons": [
+      "оро́̃",
+      "будем иметь, получим; futur simple от avoir, форма nous"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait intérêt à — был заинтересован в"
+    ],
+    "bailey": [
+      "бэ́йли",
+      "Бейли; часть названия Олд-Бейли"
+    ],
+    "beltham": [
+      "бэ́льтам",
+      "Бельтам"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый, хороший"
+    ],
+    "but": [
+      "бю́",
+      "цель"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est certain — это несомненно"
+    ],
+    "cas": [
+      "ка́",
+      "случай; en tout cas — во всяком случае"
+    ],
+    "cela": [
+      "сёля́",
+      "это"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "несомненный, достоверный"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта; женский род, единственное число"
+    ],
+    "commis": [
+      "коми́",
+      "совершённый; причастие commettre"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю; présent от comprendre"
+    ],
+    "cour": [
+      "ку́р",
+      "суд; часть названия суда"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "criminelle": [
+      "криминэ́ль",
+      "уголовная; определение к Cour"
+    ],
+    "crois": [
+      "круа́",
+      "думаю, полагаю; présent от croire, форма je"
+    ],
+    "croyez": [
+      "круайе́",
+      "думаете, полагаете; présent от croire, форма vous"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала; tout d’abord — прежде всего"
+    ],
+    "d'old": [
+      "до́лд",
+      "de + Old; часть названия Олд-Бейли"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одного, какого-либо"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в; dans quel but — с какой целью"
+    ],
+    "de": [
+      "дё́",
+      "предлог связи; при инфинитиве — часть глагольной конструкции"
+    ],
+    "demandons-nous": [
+      "дёма̃до́̃-ну́",
+      "спросим себя; повелительное наклонение se demander"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед; перед судом, в суд"
+    ],
+    "dit": [
+      "ди́",
+      "сказал; причастие dire"
+    ],
+    "douterais": [
+      "дутрэ́",
+      "усомнился бы; conditionnel présent от douter"
+    ],
+    "déjà": [
+      "дэжа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "в; en prison — в тюрьме; en vie — в живых; en outre — кроме того; en tout cas — во всяком случае"
+    ],
+    "est": [
+      "э́",
+      "есть, находится; présent от être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécution": [
+      "эгзэкюсьо́̃",
+      "осуществление; mettre un projet à exécution — осуществить замысел"
+    ],
+    "fantômas": [
+      "фа̃то́мас",
+      "Фантомас"
+    ],
+    "force": [
+      "фо́рс",
+      "сила; de force — силой"
+    ],
+    "french": [
+      "фрэ́нч",
+      "Френч"
+    ],
+    "grande": [
+      "гра́̃д",
+      "великая, знатная; grande dame — знатная дама"
+    ],
+    "haut": [
+      "о́",
+      "высокий; le plus haut intérêt — крайняя заинтересованность"
+    ],
+    "il": [
+      "и́ль",
+      "он; il importe — безличное «важно»"
+    ],
+    "importe": [
+      "э̃по́рт",
+      "имеет значение; il importe de — важно, необходимо"
+    ],
+    "innocence": [
+      "иноса́̃с",
+      "невиновность"
+    ],
+    "intérêt": [
+      "э̃тэрэ́",
+      "интерес, заинтересованность"
+    ],
+    "invraisemblable": [
+      "э̃врэса̃бля́бль",
+      "неправдоподобный"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; j’en suis sûr — я в этом уверен"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'ai": [
+      "лэ́",
+      "le + ai; l’ai dit — это сказал"
+    ],
+    "l'hypothèse": [
+      "липотэ́з",
+      "l’ + hypothèse; гипотеза, версия"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "laisser": [
+      "лэсэ́",
+      "оставить"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; в le crois — местоимение «это»"
+    ],
+    "lorsque": [
+      "ло́рск",
+      "когда"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "поставить; mettre à exécution — осуществить"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "ne": [
+      "нё́",
+      "первая часть отрицания ne… pas"
+    ],
+    "nous": [
+      "ну́",
+      "мы; нам"
+    ],
+    "oh": [
+      "о́",
+      "о, ого; междометие"
+    ],
+    "outre": [
+      "у́тр",
+      "сверх; en outre — кроме того"
+    ],
+    "par": [
+      "па́р",
+      "кем-либо; предлог при исполнителе действия в пассиве"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "permettra": [
+      "пэрмэтра́",
+      "позволит; futur simple от permettre"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно, может быть"
+    ],
+    "plus": [
+      "плю́",
+      "больше; le plus haut intérêt — величайшая заинтересованность"
+    ],
+    "pour": [
+      "пу́р",
+      "для; перед инфинитивом выражает цель: чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "première": [
+      "прёмье́р",
+      "первая"
+    ],
+    "preuve": [
+      "прё́в",
+      "доказательство"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "projet": [
+      "прожэ́",
+      "замысел"
+    ],
+    "pu": [
+      "пю́",
+      "смог; причастие pouvoir"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку, ведь"
+    ],
+    "que": [
+      "кё́",
+      "что; союз перед придаточным"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой; мужской род, единственное число"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "кто; par qui — кем"
+    ],
+    "reste": [
+      "рэ́ст",
+      "остаётся"
+    ],
+    "réponse": [
+      "рэпо́̃с",
+      "ответ"
+    ],
+    "s'écria": [
+      "сэкриа́",
+      "воскликнул; passé simple от s’écrier"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать; à savoir — а именно"
+    ],
+    "scinder": [
+      "сэ̃дэ́",
+      "разделить на части"
+    ],
+    "seconde": [
+      "сёго́̃д",
+      "вторая; здесь второй вопрос"
+    ],
+    "solutionner": [
+      "солюсьонэ́",
+      "решить, найти решение"
+    ],
+    "son": [
+      "со́̃",
+      "его; свой; перед существительным женского рода на гласную в son innocence"
+    ],
+    "suis": [
+      "сюи́",
+      "форма être: je suis — я есть; здесь «я уверен»"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный; в мужском роде"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout d’abord — прежде всего; en tout cas — во всяком случае"
+    ],
+    "traînée": [
+      "трэнэ́",
+      "приведённая силой; причастие traîner, женский род"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь; en vie — в живых"
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас; вам"
+    ],
+    "à": [
+      "а́",
+      "к, в; предлог при дополнении и инфинитиве"
+    ],
+    "écoute": [
+      "эку́т",
+      "слушаю; présent от écouter"
+    ],
+    "écoutez-moi": [
+      "экутэ́-муа́",
+      "послушайте меня"
+    ],
+    "éliminons": [
+      "элимино́̃",
+      "исключим; повелительное наклонение éliminer"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être; a été assassiné — был убит"
+    ],
+    "être": [
+      "э́тр",
+      "быть; вспомогательный инфинитив пассивной конструкции"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "but",
+      "pronunciation": "бю́",
+      "translation": "цель",
+      "reversePrompt": "Цель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "but"
+    },
+    {
+      "original": "scinder",
+      "pronunciation": "сэ̃дэ́",
+      "translation": "разделить на части",
+      "reversePrompt": "Разделить на части; глагол в инфинитиве.",
+      "reverseAnswer": "scinder"
+    },
+    {
+      "original": "réponse",
+      "pronunciation": "рэпо́̃с",
+      "translation": "ответ",
+      "reversePrompt": "Ответ; существительное женского рода, единственное число.",
+      "reverseAnswer": "réponse"
+    },
+    {
+      "original": "crime",
+      "pronunciation": "кри́м",
+      "translation": "преступление",
+      "reversePrompt": "Преступление; существительное мужского рода, единственное число.",
+      "reverseAnswer": "crime"
+    },
+    {
+      "original": "prison",
+      "pronunciation": "призо́̃",
+      "translation": "тюрьма",
+      "reversePrompt": "Тюрьма; существительное женского рода, единственное число.",
+      "reverseAnswer": "prison"
+    },
+    {
+      "original": "preuve",
+      "pronunciation": "прё́в",
+      "translation": "доказательство",
+      "reversePrompt": "Доказательство; существительное женского рода, единственное число.",
+      "reverseAnswer": "preuve"
+    },
+    {
+      "original": "innocence",
+      "pronunciation": "иноса́̃с",
+      "translation": "невиновность",
+      "reversePrompt": "Невиновность; существительное женского рода, единственное число.",
+      "reverseAnswer": "innocence"
+    },
+    {
+      "original": "justice",
+      "pronunciation": "жюсти́с",
+      "translation": "правосудие",
+      "reversePrompt": "Правосудие; существительное женского рода, единственное число.",
+      "reverseAnswer": "justice"
+    },
+    {
+      "original": "invraisemblable",
+      "pronunciation": "э̃врэса̃бля́бль",
+      "translation": "неправдоподобный",
+      "reversePrompt": "Неправдоподобный; прилагательное в единственном числе.",
+      "reverseAnswer": "invraisemblable"
+    },
+    {
+      "original": "exécution",
+      "pronunciation": "эгзэкюсьо́̃",
+      "translation": "осуществление",
+      "reversePrompt": "Осуществление замысла; существительное женского рода, единственное число.",
+      "reverseAnswer": "exécution"
+    }
+  ],
+  "editorialExceptions": []
+}
