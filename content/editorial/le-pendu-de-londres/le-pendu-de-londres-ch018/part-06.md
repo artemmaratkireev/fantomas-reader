@@ -14,7 +14,7 @@ Template version: 1
 ### End of the Previous Part
 Pourquoi ? C’est à la fois simple et incroyable.
 ### Start of This Part
-— Pourquoi ? Vous êtes impossible, Juve, permettez que je vous le dise.
+— Pourquoi ? Vous êtes impossible, Juve,
 ### End of This Part
 Mais tout n’est pas fini…
 ### Start of the Next Part
