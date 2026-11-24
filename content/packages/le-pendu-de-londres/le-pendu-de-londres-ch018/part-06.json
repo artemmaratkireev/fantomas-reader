@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 5670,
+    "end": 6695
+  },
+  "connectionNotes": [
+    "Pourquoi ? C’est à la fois simple et incroyable.",
+    "— Pourquoi ? Vous êtes impossible, Juve,",
+    "Mais tout n’est pas fini…",
+    "— C’est par les femmes, n’est-ce pas, Juve, que vous espérez encore réussir ?",
+    "Мишель требует объяснения. По словам Жюва, Фантомас не готовился к аресту, потому что не совершал обсуждаемого преступления. Теперь исход зависит от появления госпожи Гаррик: освобождение или виселица. Жюв признаётся, что предпочёл бы разоблачить Фантомаса перед всеми, и намекает, что ещё не отказался от своих планов. Далее Мишель спросит о роли женщин в этих планах."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Pourquoi ? Vous êtes impossible, Juve,",
+      "pronunciation": "— пуркуа́ ? ву́ зэ́т э̃поси́бль, жю́в,",
+      "translation": "— Почему? Вы невыносимы, Жюв,",
+      "explanation": "Vous êtes impossible — разговорное «вы невыносимы, с вами невозможно». Мишель раздражён тем, что Жюв не сразу объясняет причину ареста. Реплика продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "permettez que je vous le dise.",
+      "pronunciation": "пэрмэтэ́ кё́ жё́ ву́ лё́ ди́з.",
+      "translation": "позвольте мне вам это сказать.",
+      "explanation": "Permettez que + subjonctif — «позвольте, чтобы…». Dise — subjonctif présent от dire. Le заменяет предыдущее суждение; vous означает «вам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Ne voyez-vous pas que je meurs d’impatience.",
+      "pronunciation": "нё́ вуайе́-ву́ па́ кё́ жё́ мё́р дэ̃пасьа́̃с.",
+      "translation": "Неужели вы не видите, что я умираю от нетерпения?",
+      "explanation": "Ne voyez-vous pas que… — вопросительная инверсия с отрицанием. Je meurs d’impatience — устойчивое преувеличение: «умираю от нетерпения». Точка вместо вопросительного знака сохранена в оригинале.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Fantômas a été arrêté parce qu’il n’avait pas commis ce crime.",
+      "pronunciation": "— фа̃то́мас а́ этэ́ арэтэ́ па́рс ки́ль навэ́ па́ коми́ сё́ кри́м.",
+      "translation": "— Фантомаса арестовали, потому что он не совершал этого преступления.",
+      "explanation": "A été arrêté — пассивный passé composé. N’avait pas commis — plus-que-parfait: не совершил преступления до ареста. Жюв говорит о невиновности в конкретном деле, а не обо всех действиях Фантомаса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "C’est l’ironie du Destin : Fantômas est innocent",
+      "pronunciation": "сэ́ лирони́ дю́ дэстэ́̃ : фа̃то́мас э́ тиноса́̃",
+      "translation": "В этом ирония Судьбы: Фантомас невиновен.",
+      "explanation": "L’ironie du Destin — ирония Судьбы; прописная буква сохранена. Innocent относится к обсуждаемому преступлению. В источнике после innocent нет точки; она не добавлена во французский текст.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "C’est la raison pour laquelle on l’a arrêté…",
+      "pronunciation": "сэ́ ля́ рэзо́̃ пу́р лякэ́ль о́̃ ля́ арэтэ́…",
+      "translation": "Именно по этой причине его арестовали…",
+      "explanation": "La raison pour laquelle — причина, по которой. L’a arrêté — le + a arrêté: «его арестовали». On — неопределённо-личное местоимение. Жюв подчёркивает парадокс своего объяснения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mais maintenant qu’il se trouve sur la paille humide des geôles,",
+      "pronunciation": "мэ́ мэ̃тна́̃ ки́ль сё́ тру́в сю́р ля́ па́й юми́д дэ́ жо́ль,",
+      "translation": "Но теперь, когда он лежит на сырой тюремной соломе,",
+      "explanation": "Maintenant que — теперь, когда. Se trouve — находится. La paille humide des geôles — сырая солома темниц, образ тюремного заключения. Главное предложение следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il doit se mordre les doigts.",
+      "pronunciation": "и́ль дуа́ сё́ мо́рдр лэ́ дуа́.",
+      "translation": "он, должно быть, кусает себе локти.",
+      "explanation": "Doit + infinitif здесь выражает предположение: «должно быть». Se mordre les doigts — горько сожалеть, буквально «кусать себе пальцы»; русский эквивалент — «кусать локти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Il connaît la question, le régime des prisons anglaises,",
+      "pronunciation": "и́ль конэ́ ля́ кэстьо́̃, лё́ рэжи́м дэ́ призо́̃ за̃глэ́з,",
+      "translation": "Он знает, что к чему, знает порядки английских тюрем,",
+      "explanation": "Connaître la question — знать, что к чему, разбираться в вопросе. Le régime des prisons anglaises — порядки, режим английских тюрем. Перечень того, что известно Фантомасу, продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "la façon dont on exécute les sentences rendues par les tribunaux.",
+      "pronunciation": "ля́ фасо́̃ до́̃ то́̃ нэгзэкю́т лэ́ са̃та́̃с ра̃дю́ па́р лэ́ трибюно́.",
+      "translation": "то, как исполняют приговоры, вынесенные судами.",
+      "explanation": "La façon dont… — то, как…; dont связано с façon. Exécuter une sentence — исполнить приговор. Rendues — причастие rendre, согласованное с sentences: вынесенные судами приговоры.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Vous me demandez ce qui va se produire ?",
+      "pronunciation": "ву́ мё́ дёма̃дэ́ сё́ ки́ ва́ сё́ продюи́р ?",
+      "translation": "Вы спрашиваете меня, что произойдёт?",
+      "explanation": "Ce qui — «то, что», подлежащее придаточного. Va se produire — aller в présent + инфинитив, ближайшее будущее: «произойдёт». Se produire — случиться, произойти.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "De deux choses l’une, Michel,",
+      "pronunciation": "дё́ дё́ шо́з лю́н, мишэ́ль,",
+      "translation": "Одно из двух, Мишель:",
+      "explanation": "De deux choses l’une — устойчивое «одно из двух». Далее Жюв противопоставляет два возможных исхода дела; варианты вводятся ou… ou… — либо… либо…",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "ou Mme Garrick paraît et on est bien forcé d’annuler,",
+      "pronunciation": "у́ мада́м гари́к парэ́ э́ о́̃ нэ́ бьэ́̃ форсэ́ данюлэ́,",
+      "translation": "либо госпожа Гаррик появляется, и приходится отменить приговор,",
+      "explanation": "Mme читается madame. Paraît — появляется. On est bien forcé de — приходится, поневоле необходимо. У annuler дополнение опущено; по контексту речь об отмене приговора.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de le remettre en liberté, et on recommence.",
+      "pronunciation": "дё́ лё́ рёмэ́тр а̃ либэртэ́, э́ о́̃ рёкома́̃с.",
+      "translation": "освободить его — и всё начинается заново.",
+      "explanation": "Remettre quelqu’un en liberté — освободить кого-либо. Le относится к Гаррику-Фантомасу. On recommence — начинают заново; Жюв подразумевает возобновление противостояния после освобождения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Ou Mme Garrick ne se montre pas",
+      "pronunciation": "у́ мада́м гари́к нё́ сё́ мо́̃тр па́",
+      "translation": "Либо госпожа Гаррик не появляется,",
+      "explanation": "Ou вводит второй из двух вариантов. Ne se montre pas — не появляется, не показывается. Речь о госпоже Гаррик; следствие её отсутствия названо далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et Fantômas est pendu haut et court.",
+      "pronunciation": "э́ фа̃то́мас э́ па̃дю́ о́ тэ́ ку́р.",
+      "translation": "и Фантомаса вешают.",
+      "explanation": "Pendu — причастие pendre, «повешенный». Pendre haut et court — устойчивый оборот о казни через повешение; haut et court не переводится буквально. В условном сценарии настоящее время передаёт ожидаемый исход.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Ce n’était pas la fin que vous espériez pour Fantômas,",
+      "pronunciation": "— сё́ нэтэ́ па́ ля́ фэ́̃ кё́ ву́ зэспэрье́ пу́р фа̃то́мас,",
+      "translation": "— Не такого конца вы желали Фантомасу,",
+      "explanation": "Ce n’était pas la fin que… — «это был не тот конец, которого…». Espériez — imparfait от espérer, форма vous. Мишель спрашивает, соответствует ли такой исход надеждам Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "n’est-ce pas Juve ?",
+      "pronunciation": "нэ́с па́ жю́в ?",
+      "translation": "не правда ли, Жюв?",
+      "explanation": "N’est-ce pas ? — присоединённый вопрос «не правда ли?». Juve — обращение. Короткий фрагмент завершает вопрос Мишеля из предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Non, Michel, non, je préférerais voir remettre Garrick en liberté,",
+      "pronunciation": "— но́̃, мишэ́ль, но́̃, жё́ прэфэррэ́ вуа́р рёмэ́тр гари́к а̃ либэртэ́,",
+      "translation": "— Нет, Мишель, нет, я предпочёл бы, чтобы Гаррика освободили,",
+      "explanation": "Je préférerais — conditionnel présent: «я предпочёл бы». Voir remettre Garrick en liberté — увидеть, как Гаррика освобождают; это желаемый исход, а не совершившееся событие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "je préférerais voir Fantômas reprendre sa personnalité de Tom Bob…",
+      "pronunciation": "жё́ прэфэррэ́ вуа́р фа̃то́мас рёпра́̃др са́ пэрсоналитэ́ дё́ то́м бо́б…",
+      "translation": "я предпочёл бы, чтобы Фантомас снова принял облик Тома Боба…",
+      "explanation": "Voir Fantômas reprendre — увидеть, как Фантомас снова принимает… Sa personnalité de Tom Bob — его личина, образ Тома Боба. Повтор je préférerais связывает желания Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je préférerais démasquer le monstre aux yeux de tous.",
+      "pronunciation": "жё́ прэфэррэ́ дэмаскэ́ лё́ мо́̃стр о́ зьё́ дё́ ту́с.",
+      "translation": "я предпочёл бы разоблачить чудовище перед всеми.",
+      "explanation": "Démasquer — разоблачить, сорвать маску. Le monstre — чудовище, так Жюв называет Фантомаса. Aux yeux de tous — перед всеми, в глазах всех.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Mais tout n’est pas fini…",
+      "pronunciation": "мэ́ ту́ нэ́ па́ фини́…",
+      "translation": "Но ещё не всё кончено…",
+      "explanation": "Tout n’est pas fini — «ещё не всё кончено», а не «всё не кончено». Жюв оставляет надежду на собственный план; далее Мишель спросит о роли женщин в этом плане.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "anglaises": [
+      "а̃глэ́з",
+      "английские; женский род, множественное число"
+    ],
+    "arrêté": [
+      "арэтэ́",
+      "арестован; причастие arrêter"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "здесь усиливает необходимость: поневоле, действительно"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; ce + est"
+    ],
+    "ce": [
+      "сё́",
+      "этот; ce qui — то, что"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи; de deux choses l’une — одно из двух"
+    ],
+    "commis": [
+      "коми́",
+      "совершил; причастие commettre"
+    ],
+    "connaît": [
+      "конэ́",
+      "знает; présent от connaître"
+    ],
+    "court": [
+      "ку́р",
+      "коротко; часть оборота pendre haut et court"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "d'annuler": [
+      "данюлэ́",
+      "de + annuler; отменить"
+    ],
+    "d'impatience": [
+      "дэ̃пасьа́̃с",
+      "de + impatience; от нетерпения"
+    ],
+    "de": [
+      "дё́",
+      "из; от; предлог при инфинитиве"
+    ],
+    "demandez": [
+      "дёма̃дэ́",
+      "спрашиваете"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "destin": [
+      "дэстэ́̃",
+      "Судьба"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dise": [
+      "ди́з",
+      "сказал; subjonctif présent от dire"
+    ],
+    "doigts": [
+      "дуа́",
+      "пальцы"
+    ],
+    "doit": [
+      "дуа́",
+      "должен; здесь должно быть"
+    ],
+    "dont": [
+      "до́̃",
+      "относительное местоимение; la façon dont — то, как"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "démasquer": [
+      "дэмаскэ́",
+      "разоблачить"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "espériez": [
+      "эспэрье́",
+      "надеялись, желали; imparfait от espérer"
+    ],
+    "est": [
+      "э́",
+      "есть; présent от être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécute": [
+      "эгзэкю́т",
+      "исполняет; здесь исполняет приговоры"
+    ],
+    "fantômas": [
+      "фа̃то́мас",
+      "Фантомас"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ; la façon dont — то, как"
+    ],
+    "fin": [
+      "фэ́̃",
+      "конец, исход"
+    ],
+    "fini": [
+      "фини́",
+      "кончено; причастие finir"
+    ],
+    "forcé": [
+      "форсэ́",
+      "вынужденный; est forcé de — вынужден"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "geôles": [
+      "жо́ль",
+      "темницы, тюрьмы"
+    ],
+    "haut": [
+      "о́",
+      "высоко; часть оборота pendre haut et court"
+    ],
+    "humide": [
+      "юми́д",
+      "сырой, влажный"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невыносимый; здесь характеристика собеседника"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'a": [
+      "ля́",
+      "le + a; его + вспомогательное avoir"
+    ],
+    "l'ironie": [
+      "лирони́",
+      "l’ + ironie; ирония"
+    ],
+    "l'une": [
+      "лю́н",
+      "l’ + une; одна"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laquelle": [
+      "лякэ́ль",
+      "которая; pour laquelle — по которой"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; местоимение «его, это»"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "liberté": [
+      "либэртэ́",
+      "свобода"
+    ],
+    "maintenant": [
+      "мэ̃тна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "меня; мне"
+    ],
+    "meurs": [
+      "мё́р",
+      "умираю; présent от mourir"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mme": [
+      "мада́м",
+      "сокращение Madame; госпожа"
+    ],
+    "monstre": [
+      "мо́̃стр",
+      "чудовище"
+    ],
+    "montre": [
+      "мо́̃тр",
+      "показывает; se montre — появляется"
+    ],
+    "mordre": [
+      "мо́рдр",
+      "кусать"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; вспомогательное avoir в plus-que-parfait"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; часть отрицательной конструкции"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "ne + est-ce; начало вопроса «не правда ли?»"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания ne… pas"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение"
+    ],
+    "ou": [
+      "у́",
+      "или; либо"
+    ],
+    "paille": [
+      "па́й",
+      "солома"
+    ],
+    "par": [
+      "па́р",
+      "кем-либо; предлог при исполнителе действия"
+    ],
+    "paraît": [
+      "парэ́",
+      "появляется; présent от paraître"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешенный; причастие pendre"
+    ],
+    "permettez": [
+      "пэрмэтэ́",
+      "позвольте; повелительное наклонение permettre"
+    ],
+    "personnalité": [
+      "пэрсоналитэ́",
+      "личность; здесь личина, образ"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour laquelle — по которой"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prisons": [
+      "призо́̃",
+      "тюрьмы"
+    ],
+    "produire": [
+      "продюи́р",
+      "производить; se produire — произойти"
+    ],
+    "préférerais": [
+      "прэфэррэ́",
+      "предпочёл бы; conditionnel présent от préférer"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; который; союз при subjonctif"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос; connaît la question — знает, что к чему"
+    ],
+    "qui": [
+      "ки́",
+      "кто; ce qui — то, что"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "причина"
+    ],
+    "recommence": [
+      "рёкома́̃с",
+      "начинает заново"
+    ],
+    "remettre": [
+      "рёмэ́тр",
+      "вернуть; remettre en liberté — освободить"
+    ],
+    "rendues": [
+      "ра̃дю́",
+      "вынесенные; причастие rendre, женский род, множественное число"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "снова принять, вернуть себе"
+    ],
+    "régime": [
+      "рэжи́м",
+      "режим, порядки"
+    ],
+    "sa": [
+      "са́",
+      "его, своя; перед существительным женского рода"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть возвратных глаголов"
+    ],
+    "sentences": [
+      "са̃та́̃с",
+      "приговоры"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tous": [
+      "ту́с",
+      "все; de tous — всех"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "tribunaux": [
+      "трибюно́",
+      "суды; множественное число tribunal"
+    ],
+    "trouve": [
+      "тру́в",
+      "se trouve — находится"
+    ],
+    "va": [
+      "ва́",
+      "идёт; va se produire — произойдёт"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть; voir + infinitif — видеть, как что-либо происходит"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас; вам"
+    ],
+    "voyez-vous": [
+      "вуайе́-ву́",
+      "видите ли вы; инверсия voir"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза; aux yeux de tous — перед всеми"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être; a été arrêté — был арестован"
+    ],
+    "êtes": [
+      "э́т",
+      "форма être: вы есть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "l’ironie",
+      "pronunciation": "лирони́",
+      "translation": "ирония",
+      "reversePrompt": "Ирония; существительное женского рода с определённым артиклем в сокращённой форме.",
+      "reverseAnswer": "l’ironie"
+    },
+    {
+      "original": "raison",
+      "pronunciation": "рэзо́̃",
+      "translation": "причина",
+      "reversePrompt": "Причина; существительное женского рода, единственное число.",
+      "reverseAnswer": "raison"
+    },
+    {
+      "original": "paille",
+      "pronunciation": "па́й",
+      "translation": "солома",
+      "reversePrompt": "Солома; существительное женского рода, единственное число.",
+      "reverseAnswer": "paille"
+    },
+    {
+      "original": "humide",
+      "pronunciation": "юми́д",
+      "translation": "сырой",
+      "reversePrompt": "Сырой, влажный; прилагательное в единственном числе.",
+      "reverseAnswer": "humide"
+    },
+    {
+      "original": "geôles",
+      "pronunciation": "жо́ль",
+      "translation": "темницы",
+      "reversePrompt": "Темницы; существительное женского рода, множественное число.",
+      "reverseAnswer": "geôles"
+    },
+    {
+      "original": "doigts",
+      "pronunciation": "дуа́",
+      "translation": "пальцы",
+      "reversePrompt": "Пальцы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "doigts"
+    },
+    {
+      "original": "régime",
+      "pronunciation": "рэжи́м",
+      "translation": "режим",
+      "reversePrompt": "Режим, порядки; существительное мужского рода, единственное число.",
+      "reverseAnswer": "régime"
+    },
+    {
+      "original": "sentences",
+      "pronunciation": "са̃та́̃с",
+      "translation": "приговоры",
+      "reversePrompt": "Приговоры; существительное женского рода, множественное число.",
+      "reverseAnswer": "sentences"
+    },
+    {
+      "original": "tribunaux",
+      "pronunciation": "трибюно́",
+      "translation": "суды",
+      "reversePrompt": "Суды; существительное мужского рода, множественное число.",
+      "reverseAnswer": "tribunaux"
+    },
+    {
+      "original": "démasquer",
+      "pronunciation": "дэмаскэ́",
+      "translation": "разоблачить",
+      "reversePrompt": "Разоблачить; глагол в инфинитиве.",
+      "reverseAnswer": "démasquer"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 3,
+      "kind": "source-ambiguity",
+      "reason": "В источнике вопрос Ne voyez-vous pas que je meurs d’impatience заканчивается точкой. Во французском оригинале знак сохранён; в русском переводе поставлен вопросительный знак."
+    },
+    {
+      "fragmentIndex": 5,
+      "kind": "source-ambiguity",
+      "reason": "Между innocent и следующим C’est в источнике отсутствует знак препинания. Граница фрагментов проходит в этом месте; французский текст не исправлен, в русском переводе предложение завершено точкой."
+    }
+  ]
+}
