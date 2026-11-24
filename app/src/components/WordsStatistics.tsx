@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
 import { partVocabulary } from '../lib/partVocabulary'
 import { reverseVocabulary, isChapterComplete } from '../lib/releasedContent'
+import { chapterReverseVocabulary } from '../lib/chapterReverseVocabulary'
 import VocabularyExam from './VocabularyExam'
 
 type Part = (typeof partVocabulary)[number]
 const hasReverse = (part: Part) => reverseVocabulary(part).length === 10
+const hasChapterReverse = (part: Part) => isChapterComplete(part.bookId, part.chapterId) && chapterReverseVocabulary(part, partVocabulary).length === 20
 const normalize = (text: string) => text.normalize('NFC').toLowerCase().trim().replace(/[’‘]/g, "'").replace(/\s+/g, ' ')
 const unaccent = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '')
 
@@ -50,9 +52,11 @@ function ReverseReview({ answers }: { answers: ReverseAnswer[] }) {
   })}</ol>
 }
 
-function ReverseExam({ target }: { target: Part }) {
-  const [reverseWords, setReverseWords] = useState(() => shuffle(reverseVocabulary(target)))
-  const key = `fantomas-reverse-exam:${target.bookId}:${target.chapterId}:${target.partNumber}`
+function ReverseExam({ target, chapter = false }: { target: Part; chapter?: boolean }) {
+  const buildWords = () => shuffle(chapter ? chapterReverseVocabulary(target, partVocabulary) : reverseVocabulary(target))
+  const [reverseWords, setReverseWords] = useState(buildWords)
+  const key = `fantomas-reverse-exam:${target.bookId}:${target.chapterId}:${chapter ? 'chapter' : target.partNumber}`
+  const title = chapter ? 'Обратный экзамен по главе' : 'Экзамен (обратный)'
   const [history, setHistory] = useState<ReverseAttempt[]>(() => {
     try {
       const stored: unknown = JSON.parse(localStorage.getItem(key) ?? '[]')
@@ -64,7 +68,7 @@ function ReverseExam({ target }: { target: Part }) {
   const [saveFailed, setSaveFailed] = useState(false)
   const question = reverseWords[answers.length]
   const back = new URLSearchParams({ book: target.bookId, chapter: target.chapterId, part: String(target.partNumber) })
-  useEffect(() => { document.title = 'Экзамен (обратный) — Фантомас' }, [])
+  useEffect(() => { document.title = `${title} — Фантомас` }, [title])
   function submitAnswer(value: string) {
     if (!question) return
     const next = [...answers, { prompt: question.translation, expected: question.original, input: value.trim(), points: gradeAnswer(value, question.original, reverseWords) }]
@@ -77,9 +81,9 @@ function ReverseExam({ target }: { target: Part }) {
     }
   }
   return <main className="catalog">
-    <a className="back" href={`#words?${back}`}>К словам этой части</a>
-    <h1>Экзамен (обратный)</h1>
-    <p>Глава {target.chapterNumber} · Часть {target.partNumber}</p>
+    <a className="back" href={`#words?${back}`}>{chapter ? 'К словам главы' : 'К словам этой части'}</a>
+    <h1>{title}</h1>
+    <p>Глава {target.chapterNumber}{!chapter && ` · Часть ${target.partNumber}`}</p>
     {question ? <form onSubmit={(event) => {
       event.preventDefault()
       if (input.trim()) submitAnswer(input)
@@ -94,15 +98,15 @@ function ReverseExam({ target }: { target: Part }) {
         <button className="nav-btn" type="submit" disabled={!input.trim()}>Ответить</button>
       </div>
     </form> : <>
-      <p>Оценка: {totalPoints(answers)}/10.</p>
+      <p>Оценка: {totalPoints(answers)}/{reverseWords.length}.</p>
       {saveFailed && <p role="alert">Не удалось сохранить попытку в этом браузере.</p>}
-      <button type="button" className="nav-btn" onClick={() => { setReverseWords(shuffle(reverseVocabulary(target))); setAnswers([]); setInput(''); setSaveFailed(false) }}>Пройти ещё раз</button>
+      <button type="button" className="nav-btn" onClick={() => { setReverseWords(buildWords()); setAnswers([]); setInput(''); setSaveFailed(false) }}>Пройти ещё раз</button>
       <h2 style={{ marginTop: '32px' }}>Разбор ответов</h2>
       <ReverseReview answers={answers} />
     </>}
     <h2 style={{ marginTop: '32px' }}>Предыдущие результаты</h2>
     {history.length === 0 ? <p>Пока нет завершённых попыток.</p> : <ol>{history.map((attempt) => <li key={attempt.date}><details>
-      <summary>{new Date(attempt.date).toLocaleString('ru-RU')} — {totalPoints(attempt.answers)}/10. Посмотреть ответы</summary>
+      <summary>{new Date(attempt.date).toLocaleString('ru-RU')} — {totalPoints(attempt.answers)}/{attempt.answers.length}. Посмотреть ответы</summary>
       <ReverseReview answers={attempt.answers} />
     </details></li>)}</ol>}
   </main>
@@ -136,6 +140,10 @@ export default function WordsStatistics({ hash }: { hash: string }) {
     if (targetId === 'words-heading') window.scrollTo(0, 0)
     else heading?.scrollIntoView({ block: 'start' })
   }, [hash, targetId, exam])
+  if (exam && query.get('mode') === 'reverse' && query.get('scope') === 'chapter') {
+    if (target && hasChapterReverse(target)) return <ReverseExam key={hash} target={target} chapter />
+    return <main className="catalog"><a href="#words">К словам</a><p role="alert">Обратный экзамен по этой главе пока недоступен.</p></main>
+  }
   if (exam && query.get('mode') === 'reverse' && !query.has('scope') && target && hasReverse(target)) return <ReverseExam key={hash} target={target} />
   if (exam) return <VocabularyExam key={hash} target={target} />
   const chapterLink = (part: Part) => `#words?${new URLSearchParams({ book: part.bookId, chapter: part.chapterId, part: String(part.partNumber), exam: '1', scope: 'chapter' })}`
@@ -146,6 +154,7 @@ export default function WordsStatistics({ hash }: { hash: string }) {
       <h2>Экзамены по главам</h2>
       <ul>{chapterExams.map((part) => <li key={JSON.stringify([part.bookId, part.chapterId])}>
         <a href={chapterLink(part)}>Экзамен по главе {part.chapterNumber} — {part.bookTitle}</a>
+        {hasChapterReverse(part) && <> · <a href={`${chapterLink(part)}&mode=reverse`}>Обратный экзамен по главе {part.chapterNumber}</a></>}
       </li>)}</ul>
     </nav>}
     <p>По 10 ключевых знаменательных слов из каждой добавленной части. Формы слов сохранены как в тексте, перевод дан по контексту.</p>
@@ -160,7 +169,7 @@ export default function WordsStatistics({ hash }: { hash: string }) {
         <p><a href={`#books/${encodeURIComponent(set.bookId)}/chapters/${encodeURIComponent(set.chapterId)}/parts/${set.partNumber}`}>Открыть часть в навигаторе</a></p>
         <p><a href={`#words?${params}`}>{hasReverse(set) ? 'Экзамен (прямой)' : 'Экзамен'}</a></p>
         {hasReverse(set) && <p><a href={`#words?${params}&mode=reverse`}>Экзамен (обратный)</a></p>}
-        {chapterExams.includes(set) && <p><a href={chapterLink(set)}>Экзамен по главе</a></p>}
+        {chapterExams.includes(set) && <p><a href={chapterLink(set)}>Экзамен по главе</a>{hasChapterReverse(set) && <> · <a href={`${chapterLink(set)}&mode=reverse`}>Обратный экзамен по главе</a></>}</p>}
         <ol>{set.words.map((word) => <li key={word.original} style={{ marginBottom: '1.25rem' }}>
           <div lang="fr" style={{ fontSize: '16pt' }}><strong>{word.original}</strong></div>
           <div lang="ru" style={{ color: '#8bd5ff', marginTop: '0.25rem', fontSize: '16pt' }}>{word.pronunciation}</div>
