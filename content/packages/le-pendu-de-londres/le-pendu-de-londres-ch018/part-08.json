@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 7794,
+    "end": 8908
+  },
+  "connectionNotes": [
+    "à laquelle succédaient d’apitoyants petits sanglots d’enfant…",
+    "— Comment est-ce que t’as dit, sale môme…",
+    "En face du logis de Nini, sur le même palier,",
+    "se trouvait une chambre misérablement meublée",
+    "Нини требует, чтобы Даниэль называл себя Джеком. Затем рассказчик описывает её убогое жильё в Уайтчепеле, дом и его обитателей. Часть заканчивается вводным указанием на помещение напротив её квартиры; в следующей части будет описана комната, где останавливаются Бедо и Бомом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Comment est-ce que t’as dit, sale môme…",
+      "pronunciation": "— кома́̃ эс кё́ та́ ди́, са́ль мо́м…",
+      "translation": "— Как это ты сказал, дрянной мальчишка…",
+      "explanation": "Est-ce que вводит вопрос. T’as — разговорное сокращение tu as; t’as dit — «ты сказал». Sale môme — грубое обращение к ребёнку; это речь Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "attends voir que je te dresse… obéiras-tu, nom de Dieu,",
+      "pronunciation": "ата́̃ вуа́р кё́ жё́ тё́ дрэ́с… обэира́-тю́, но́̃ дё́ дьё́,",
+      "translation": "погоди, я тебя выучу… будешь слушаться, чёрт подери,",
+      "explanation": "Attends voir que… — разговорная угроза «погоди, я тебе…». Dresser здесь значит выучить покорности. Obéiras-tu — futur simple с инверсией. Nom de Dieu — ругательство.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "dis voir comment tu t’appelles ?… dis que tu t’appelles Jack…",
+      "pronunciation": "ди́ вуа́р кома́̃ тю́ тапэ́ль ?… ди́ кё́ тю́ тапэ́ль джа́к…",
+      "translation": "ну-ка скажи, как тебя зовут?.. скажи, что тебя зовут Джек…",
+      "explanation": "Dis voir — разговорное «ну-ка скажи». Tu t’appelles — тебя зовут. Нини требует, чтобы ребёнок назвал себя Джеком, а не Даниэлем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Jack… C’est facile à comprendre, entends-tu bien…",
+      "pronunciation": "джа́к… сэ́ фаси́ль а́ ко̃пра́̃др, а̃та́̃-тю́ бьэ́̃…",
+      "translation": "Джек… Это же легко понять, слышишь ты…",
+      "explanation": "C’est facile à comprendre — это легко понять. Entends-tu — инверсия tu entends. Повтор имени Jack усиливает требование Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Daniel, ça n’existe pas… Toi, c’est Jack.",
+      "pronunciation": "даньэ́ль, са́ нэгзи́ст па́… туа́, сэ́ джа́к.",
+      "translation": "Даниэль — такого нет… Ты — Джек.",
+      "explanation": "Ça n’existe pas — такого не существует. Toi, c’est Jack — разговорная конструкция с вынесенным местоимением: «ты — Джек». Нини навязывает ребёнку чужое имя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Il était minuit. Nini Guinon venait de rentrer",
+      "pronunciation": "и́ль этэ́ минюи́. нини́ гино́̃ вёнэ́ дё́ ра̃трэ́",
+      "translation": "Была полночь. Нини Гинон только что вернулась",
+      "explanation": "Il était minuit — было двенадцать ночи. Venait de rentrer — venir de в imparfait + инфинитив: только что вернулась к этому моменту прошлого.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dans l’immonde logis qu’elle occupait au cœur de Whitechapel,",
+      "pronunciation": "да́̃ лимо́̃д ложи́ кэ́ль окюпэ́ о́ кё́р дё́ уайтчэ́пэл,",
+      "translation": "в мерзкое жилище, которое занимала в самом сердце Уайтчепела,",
+      "explanation": "L’immonde logis — мерзкое жилище. Qu’elle occupait — которое она занимала, где жила. Au cœur de — в самом центре, в сердце места.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "au N° 14 bis de Belmont Street.",
+      "pronunciation": "о́ нюмэро́ като́рз би́с дё́ бэ́лмонт стри́т.",
+      "translation": "в доме № 14-бис по Белмонт-стрит.",
+      "explanation": "N° читается numéro. Bis — добавление к номеру дома, а не дробное число. Во французской токенизации N и 14 учтены отдельно. Belmont Street — название улицы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Cet immeuble à quatre étages était un hôtel meublé",
+      "pronunciation": "сэ́ тимё́бль а́ ка́тр эта́ж этэ́ э̃ ноте́ль мёблэ́",
+      "translation": "Этот дом с четырьмя этажами над нижним был гостиницей с меблированными комнатами,",
+      "explanation": "Cet — форма ce перед гласным. Hôtel meublé здесь обозначает гостиницу со сдаваемыми меблированными комнатами. Quatre étages — четыре этажа над нижним rez-de-chaussée.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "dans lequel on accédait par un étroit couloir,",
+      "pronunciation": "да́̃ лёкэ́ль о́̃ наксэдэ́ па́р э̃ нэтруа́ кулуа́р,",
+      "translation": "в которую попадали через узкий коридор,",
+      "explanation": "Dans lequel относится к hôtel. Accéder à — получать доступ, попадать куда-либо; imparfait accédait описывает устройство входа. Étroit — узкий.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "au haut duquel on parvenait par un escalier étroit et tortueux…",
+      "pronunciation": "о́ о́ дюкэ́ль о́̃ парвёнэ́ па́р э̃ нэскалье́ этруа́ э́ тортюё́…",
+      "translation": "к верхнему концу которого вела узкая извилистая лестница…",
+      "explanation": "Au haut duquel — в верхнюю часть которого; duquel отсылает к couloir. Parvenait — imparfait от parvenir, добирались. Tortueux — извилистый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Deux bars interlopes occupaient les locaux du rez-de-chaussée.",
+      "pronunciation": "дё́ ба́р э̃тэрло́п окюпэ́ лэ́ локо́ дю́ рэ́-дё-шосэ́.",
+      "translation": "Два сомнительных бара занимали помещения нижнего этажа.",
+      "explanation": "Interlopes — сомнительные, с подозрительной репутацией. Locaux — помещения. Rez-de-chaussée — нижний этаж на уровне улицы; в русском счёте первый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Au premier et au second étage étaient installés",
+      "pronunciation": "о́ прёмье́ э́ о́ сёго́̃ нэта́ж этэ́ та̃сталэ́",
+      "translation": "На втором и третьем этажах размещались",
+      "explanation": "Французские premier и second étage соответствуют русским второму и третьему этажам, поскольку rez-de-chaussée считают отдельно. Étaient installés — размещались.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de vagues et misérables commerces, et au-dessus",
+      "pronunciation": "дё́ ва́г э́ мизэра́бль комэ́рс, э́ о-дёсю́",
+      "translation": "какие-то убогие торговые заведения, а выше",
+      "explanation": "De vagues et misérables commerces — какие-то неопределённые, убогие торговые заведения. De употреблено перед прилагательными во множественном числе. Au-dessus — выше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "c’étaient de pauvres logis, où vivaient dans une promiscuité répugnante",
+      "pronunciation": "сэтэ́ дё́ по́вр ложи́, у́ вивэ́ да́̃ зю́н промискюитэ́ рэпюньа́̃т",
+      "translation": "были жалкие жилища, где в отвратительной скученности обитало",
+      "explanation": "C’étaient de pauvres logis — это были жалкие жилища. Où vivaient… — инверсия: подлежащее названо далее. Promiscuité — вынужденная скученность, тесное совместное проживание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "trop de gens mal vêtus, mal éduqués,",
+      "pronunciation": "тро́ дё́ жа́̃ ма́ль вэ́тю, ма́ль эдюкэ́,",
+      "translation": "слишком много плохо одетых, невоспитанных людей,",
+      "explanation": "Trop de gens — слишком много людей. Vêtus — одетые, éduqués — воспитанные. Mal относится к обоим определениям. Резкая характеристика жильцов принадлежит рассказчику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "incapables du moindre travail et ne vivant que de rapines.",
+      "pronunciation": "э̃капа́бль дю́ муэ́̃др трава́й э́ нё́ вива́̃ кё́ дё́ рапи́н.",
+      "translation": "неспособных ни к какому труду и живших лишь грабежом.",
+      "explanation": "Incapables de — неспособные к чему-либо. Du moindre travail после incapables усиливает отрицательный смысл: ни к какому труду. Ne… que — только; vivant — participe présent от vivre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le bouge dans toute son horreur !",
+      "pronunciation": "лё́ бу́ж да́̃ ту́т со́̃ норё́р !",
+      "translation": "Притон во всём своём ужасе!",
+      "explanation": "Le bouge — притон, грязное подозрительное жилище. Dans toute son horreur — во всём своём ужасе; восклицательное обобщение описания. Son перед horreur употреблено из-за немого h, хотя существительное женского рода.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "C’était là que Nini Guinon était venue échouer.",
+      "pronunciation": "сэтэ́ ля́ кё́ нини́ гино́̃ этэ́ вёню́ эшуэ́.",
+      "translation": "Вот куда занесло Нини Гинон.",
+      "explanation": "C’était là que… — выделительная конструкция: именно там. Était venue — plus-que-parfait от venir. Venir échouer quelque part — оказаться, докатиться до какого-либо места.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "L’épouse de lord Duncan-Ascott habitait, au quatrième,",
+      "pronunciation": "лэпу́з дё́ ло́рд да́нкан-а́скот абитэ́, о́ катрье́м,",
+      "translation": "Супруга лорда Дункана-Аскотта жила на пятом этаже,",
+      "explanation": "L’épouse — супруга. Duncan-Ascott — фамилия лорда. Au quatrième означает четвёртый этаж над rez-de-chaussée, то есть пятый при русском счёте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "un logement composé d’une pièce et d’une cuisine.",
+      "pronunciation": "э̃ ложма́̃ ко̃позэ́ дю́н пьэ́с э́ дю́н кюизи́н.",
+      "translation": "в квартире из одной комнаты и кухни.",
+      "explanation": "Composé de — состоящий из; composé согласовано с logement. Une pièce et une cuisine — одна жилая комната и отдельная кухня.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "En face du logis de Nini, sur le même palier,",
+      "pronunciation": "а̃ фа́с дю́ ложи́ дё́ нини́, сю́р лё́ мэ́м палье́,",
+      "translation": "Напротив жилища Нини, на той же лестничной площадке,",
+      "explanation": "En face de — напротив. Sur le même palier — на той же лестничной площадке. Предложение продолжается в следующей части: далее будет названо помещение напротив.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "14": [
+      "като́рз",
+      "четырнадцать"
+    ],
+    "accédait": [
+      "аксэдэ́",
+      "попадали, проходили; imparfait от accéder"
+    ],
+    "attends": [
+      "ата́̃",
+      "погоди; повелительное наклонение attendre"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "au-dessus": [
+      "о-дёсю́",
+      "выше, наверху"
+    ],
+    "bars": [
+      "ба́р",
+      "бары"
+    ],
+    "belmont": [
+      "бэ́лмонт",
+      "Белмонт; часть названия улицы"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "хорошо; здесь усиливает требование понять"
+    ],
+    "bis": [
+      "би́с",
+      "бис; добавление к номеру дома"
+    ],
+    "bouge": [
+      "бу́ж",
+      "притон, грязное подозрительное жилище"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; ce + est"
+    ],
+    "c'étaient": [
+      "сэтэ́",
+      "ce + étaient; это были"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "ce + était; это было"
+    ],
+    "cet": [
+      "сэ́",
+      "этот; форма ce перед гласным"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "commerces": [
+      "комэ́рс",
+      "торговые заведения"
+    ],
+    "composé": [
+      "ко̃позэ́",
+      "состоящий из; причастие composer"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понимать"
+    ],
+    "couloir": [
+      "кулуа́р",
+      "коридор"
+    ],
+    "cuisine": [
+      "кюизи́н",
+      "кухня"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце; au cœur de — в самом центре"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог принадлежности; перед инфинитивом; перед прилагательным во множественном числе"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог; в ругательстве nom de Dieu"
+    ],
+    "dis": [
+      "ди́",
+      "скажи; повелительное наклонение dire"
+    ],
+    "dit": [
+      "ди́",
+      "сказал; причастие dire"
+    ],
+    "dresse": [
+      "дрэ́с",
+      "выучу покорности; subjonctif présent от dresser"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "duncan-ascott": [
+      "да́нкан-а́скот",
+      "Дункан-Аскотт"
+    ],
+    "duquel": [
+      "дюкэ́ль",
+      "de + lequel; которого"
+    ],
+    "en": [
+      "а́̃",
+      "в; часть оборота en face de"
+    ],
+    "entends-tu": [
+      "а̃та́̃-тю́",
+      "слышишь ли ты; инверсия entendre"
+    ],
+    "escalier": [
+      "эскалье́",
+      "лестница"
+    ],
+    "est-ce": [
+      "э́с",
+      "часть вопросительного оборота est-ce que"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "en face de — напротив"
+    ],
+    "facile": [
+      "фаси́ль",
+      "лёгкий; c’est facile — это легко"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "habitait": [
+      "абитэ́",
+      "жила; imparfait от habiter"
+    ],
+    "haut": [
+      "о́",
+      "верх; au haut de — в верхнюю часть"
+    ],
+    "horreur": [
+      "орё́р",
+      "ужас"
+    ],
+    "hôtel": [
+      "отэ́ль",
+      "гостиница"
+    ],
+    "il": [
+      "и́ль",
+      "безличное местоимение в il était minuit"
+    ],
+    "immeuble": [
+      "имё́бль",
+      "здание, дом"
+    ],
+    "incapables": [
+      "э̃капа́бль",
+      "неспособные"
+    ],
+    "installés": [
+      "э̃сталэ́",
+      "размещённые; étaient installés — размещались"
+    ],
+    "interlopes": [
+      "э̃тэрло́п",
+      "сомнительные, с подозрительной репутацией"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'immonde": [
+      "лимо́̃д",
+      "l’ + immonde; мерзкий, отвратительный"
+    ],
+    "l'épouse": [
+      "лэпу́з",
+      "l’ + épouse; супруга"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "который; dans lequel — в который"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "locaux": [
+      "локо́",
+      "помещения; множественное число local"
+    ],
+    "logement": [
+      "ложма́̃",
+      "жильё, квартира"
+    ],
+    "logis": [
+      "ложи́",
+      "жилище; форма одинакова в единственном и множественном числе"
+    ],
+    "lord": [
+      "ло́рд",
+      "лорд"
+    ],
+    "là": [
+      "ля́",
+      "там"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "meublé": [
+      "мёблэ́",
+      "меблированный"
+    ],
+    "minuit": [
+      "минюи́",
+      "полночь"
+    ],
+    "misérables": [
+      "мизэра́бль",
+      "убогие, жалкие"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же, одинаковый"
+    ],
+    "môme": [
+      "мо́м",
+      "мальчишка, ребёнок; разговорное"
+    ],
+    "n": [
+      "нюмэро́",
+      "токен сокращения N° — numéro, номер"
+    ],
+    "n'existe": [
+      "нэгзи́ст",
+      "ne + existe; не существует"
+    ],
+    "ne": [
+      "нё́",
+      "часть ограничительного оборота ne… que — только"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nom": [
+      "но́̃",
+      "имя; nom de Dieu — ругательство"
+    ],
+    "obéiras-tu": [
+      "обэира́-тю́",
+      "будешь ли ты слушаться; futur simple с инверсией"
+    ],
+    "occupaient": [
+      "окюпэ́",
+      "занимали; imparfait от occuper"
+    ],
+    "occupait": [
+      "окюпэ́",
+      "занимала; здесь жила"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "palier": [
+      "палье́",
+      "лестничная площадка"
+    ],
+    "par": [
+      "па́р",
+      "через; по"
+    ],
+    "parvenait": [
+      "парвёнэ́",
+      "добирались, достигали; imparfait от parvenir"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "pauvres": [
+      "по́вр",
+      "бедные; здесь жалкие"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый над нижним этажом; второй при русском счёте"
+    ],
+    "promiscuité": [
+      "промискюитэ́",
+      "вынужденная скученность, тесное совместное проживание"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; которое она"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "quatrième": [
+      "катрье́м",
+      "четвёртый над нижним этажом; пятый при русском счёте"
+    ],
+    "que": [
+      "кё́",
+      "что; часть вопроса и ограничительного оборота ne… que"
+    ],
+    "rapines": [
+      "рапи́н",
+      "грабежи"
+    ],
+    "rentrer": [
+      "ра̃трэ́",
+      "вернуться домой"
+    ],
+    "rez-de-chaussée": [
+      "рэ́-дё-шосэ́",
+      "нижний этаж на уровне улицы"
+    ],
+    "répugnante": [
+      "рэпюньа́̃т",
+      "отвратительная"
+    ],
+    "sale": [
+      "са́ль",
+      "грязный; здесь бранное определение"
+    ],
+    "second": [
+      "сёго́̃",
+      "второй над нижним этажом; третий при русском счёте"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой; son перед женским horreur с немым h"
+    ],
+    "street": [
+      "стри́т",
+      "стрит, улица; часть названия"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "t'appelles": [
+      "тапэ́ль",
+      "тебя зовут; présent от s’appeler"
+    ],
+    "t'as": [
+      "та́",
+      "разговорное tu as; t’as dit — ты сказал"
+    ],
+    "te": [
+      "тё́",
+      "тебя"
+    ],
+    "toi": [
+      "туа́",
+      "ты; ударное местоимение"
+    ],
+    "tortueux": [
+      "тортюё́",
+      "извилистый"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; dans toute son horreur — во всём своём ужасе"
+    ],
+    "travail": [
+      "трава́й",
+      "труд, работа"
+    ],
+    "trop": [
+      "тро́",
+      "слишком много"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vagues": [
+      "ва́г",
+      "какие-то неопределённые, невнятные"
+    ],
+    "venait": [
+      "вёнэ́",
+      "venait de — только что совершила действие в прошлом"
+    ],
+    "venue": [
+      "вёню́",
+      "пришла, оказалась; причастие venir, женский род"
+    ],
+    "vivaient": [
+      "вивэ́",
+      "жили, обитали; imparfait от vivre"
+    ],
+    "vivant": [
+      "вива́̃",
+      "живущие; participe présent от vivre"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть; в attends voir и dis voir усиливает разговорную реплику"
+    ],
+    "vêtus": [
+      "вэ́тю",
+      "одетые"
+    ],
+    "whitechapel": [
+      "уайтчэ́пэл",
+      "Уайтчепел"
+    ],
+    "à": [
+      "а́",
+      "в; к; предлог перед инфинитивом"
+    ],
+    "ça": [
+      "са́",
+      "это; разговорное"
+    ],
+    "échouer": [
+      "эшуэ́",
+      "оказаться в плохом положении; здесь докатиться до такого места"
+    ],
+    "éduqués": [
+      "эдюкэ́",
+      "воспитанные"
+    ],
+    "étage": [
+      "эта́ж",
+      "этаж"
+    ],
+    "étages": [
+      "эта́ж",
+      "этажи"
+    ],
+    "étaient": [
+      "этэ́",
+      "были; imparfait от être, множественное число"
+    ],
+    "était": [
+      "этэ́",
+      "был, была; imparfait от être"
+    ],
+    "étroit": [
+      "этруа́",
+      "узкий"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "minuit",
+      "pronunciation": "минюи́",
+      "translation": "полночь",
+      "reversePrompt": "Полночь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "minuit"
+    },
+    {
+      "original": "immeuble",
+      "pronunciation": "имё́бль",
+      "translation": "здание",
+      "reversePrompt": "Здание; существительное мужского рода, единственное число.",
+      "reverseAnswer": "immeuble"
+    },
+    {
+      "original": "couloir",
+      "pronunciation": "кулуа́р",
+      "translation": "коридор",
+      "reversePrompt": "Коридор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "couloir"
+    },
+    {
+      "original": "escalier",
+      "pronunciation": "эскалье́",
+      "translation": "лестница",
+      "reversePrompt": "Лестница; существительное мужского рода, единственное число.",
+      "reverseAnswer": "escalier"
+    },
+    {
+      "original": "tortueux",
+      "pronunciation": "тортюё́",
+      "translation": "извилистый",
+      "reversePrompt": "Извилистый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "tortueux"
+    },
+    {
+      "original": "interlopes",
+      "pronunciation": "э̃тэрло́п",
+      "translation": "сомнительные",
+      "reversePrompt": "Сомнительные, с подозрительной репутацией; прилагательное во множественном числе.",
+      "reverseAnswer": "interlopes"
+    },
+    {
+      "original": "promiscuité",
+      "pronunciation": "промискюитэ́",
+      "translation": "скученность",
+      "reversePrompt": "Вынужденная скученность; существительное женского рода, единственное число.",
+      "reverseAnswer": "promiscuité"
+    },
+    {
+      "original": "rapines",
+      "pronunciation": "рапи́н",
+      "translation": "грабежи",
+      "reversePrompt": "Грабежи; существительное женского рода, множественное число.",
+      "reverseAnswer": "rapines"
+    },
+    {
+      "original": "logement",
+      "pronunciation": "ложма́̃",
+      "translation": "квартира",
+      "reversePrompt": "Квартира, жильё; существительное мужского рода, единственное число.",
+      "reverseAnswer": "logement"
+    },
+    {
+      "original": "palier",
+      "pronunciation": "палье́",
+      "translation": "площадка",
+      "reversePrompt": "Лестничная площадка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "palier"
+    }
+  ],
+  "editorialExceptions": []
+}
