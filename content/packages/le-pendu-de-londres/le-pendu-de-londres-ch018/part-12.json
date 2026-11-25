@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 12171,
+    "end": 13230
+  },
+  "connectionNotes": [
+    "comme un soufflet de forge.",
+    "Tous les muscles de son corps se contractaient.",
+    "le serrer contre elle, avec des gestes câlins…",
+    "La plainte se transforme en gazouillis,",
+    "Продолжается описание ощущений спящей Нини. В её полусне возникают прошлое, родовые боли и таинственная женская фигура. Нини просит пить и замечает, как видение подходит к Даниэлю, поднимает его и прижимает к себе. Личность женщины пока не названа. Далее детский стон сменится ласковыми звуками."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tous les muscles de son corps se contractaient.",
+      "pronunciation": "ту́ лэ́ мю́скль дё́ со́̃ ко́р сё́ ко̃трактэ́.",
+      "translation": "Все мышцы её тела сокращались.",
+      "explanation": "Se contractaient — imparfait от se contracter: сокращались, сжимались. Tous les muscles de son corps — все мышцы её тела; son согласовано с corps, а не с Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Des milliers de piqûres d’épingles viennent lui chatouiller",
+      "pronunciation": "дэ́ милье́ дё́ пикю́р дэпэ́̃гль вье́н люи́ шатуйэ́",
+      "translation": "Тысячи игольных уколов щекочут ей",
+      "explanation": "Viennent — présent от venir: рассказчик переходит от imparfait к настоящему времени, делая ощущения непосредственными. Venir + infinitif здесь не passé récent: перед инфинитивом нет de. Piqûres d’épingles — игольные уколы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "l’extrémité des doigts, la plante des pieds.",
+      "pronunciation": "лэкстрэмитэ́ дэ́ дуа́, ля́ пла́̃т дэ́ пье́.",
+      "translation": "кончики пальцев, подошвы стоп.",
+      "explanation": "L’extrémité des doigts — кончики пальцев; la plante des pieds — подошвы стоп. Оба оборота дополняют chatouiller. Plante здесь не растение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Elle rêve à son passé : le logement",
+      "pronunciation": "э́ль рэ́в а́ со́̃ пасэ́ : лё́ ложма́̃",
+      "translation": "Ей снится её прошлое: квартира",
+      "explanation": "Rêver à — видеть во сне, грезить о чём-либо. Son passé — её прошлое. После двоеточия начинается перечисление воспоминаний.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de la rue Saint-Fargeau, l’assassinat du garçon de recette",
+      "pronunciation": "дё́ ля́ рю́ сэ̃-фаржо́, лясасина́ дю́ гарсо́̃ дё́ рёсэ́т",
+      "translation": "на улице Сен-Фаржо, убийство инкассатора",
+      "explanation": "Garçon de recette — служащий, собирающий и перевозящий деньги; здесь инкассатор, не официант. De la rue Saint-Fargeau уточняет logement. L’assassinat — убийство; виновник назван далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "par Paulet, son amant, le mariage avec Ascott,",
+      "pronunciation": "па́р полэ́, со́̃ нама́̃, лё́ марья́ж авэ́к аско́т,",
+      "translation": "её любовником Поле, брак с Аскотом,",
+      "explanation": "Par Paulet — Поле, то есть тем, кто совершил убийство. Son amant поясняет, кем он был для Нини. Le mariage avec Ascott — брак с Аскотом; перечисление продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "la naissance de l’enfant… Oui, ce sont les douleurs",
+      "pronunciation": "ля́ нэса́̃с дё́ ла̃фа́̃… уи́, сё́ со́̃ лэ́ дулё́р",
+      "translation": "рождение ребёнка… Да, это боли",
+      "explanation": "La naissance de l’enfant — рождение ребёнка. Oui, ce sont… передаёт узнавание во сне; les douleurs требует продолжения de l’accouchement.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "de l’accouchement… Elle ouvre les yeux. Où se trouve-t-elle ?",
+      "pronunciation": "дё́ лякушма́̃… э́ль у́вр лэ́ зьё́. у́ сё́ тру́в-тэ́ль ?",
+      "translation": "родов… Она открывает глаза. Где она находится?",
+      "explanation": "Douleurs de l’accouchement — родовые боли. Ouvre — présent от ouvrir. Où se trouve-t-elle ? — где она находится? Вопросительная инверсия с соединительным t; отрывок передаёт пробуждение внутри полусна.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Mais dans sa chambre de Belmont Street, au quatrième.",
+      "pronunciation": "мэ́ да́̃ са́ ша́̃бр дё́ бельмо́нт стри́т, о́ катриэ́м.",
+      "translation": "Да ведь в своей комнате на Белмонт-стрит, на четвёртом этаже.",
+      "explanation": "Au quatrième — на четвёртом этаже; подразумевается étage. Число в переводе сохранено как в оригинале. Belmont Street — адрес комнаты Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Un léger courant d’air passe sous le battant",
+      "pronunciation": "э̃ лэжэ́ кура́̃ дэ́р па́с су́ лё́ бата́̃",
+      "translation": "Лёгкий сквозняк проходит под створкой",
+      "explanation": "Courant d’air — сквозняк. Passe sous — проходит под чем-либо. Le battant — створка; de la fenêtre уточняет её в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de la fenêtre et le rayon de lune",
+      "pronunciation": "дё́ ля́ фёнэ́тр э́ лё́ рэ́йо̃ дё́ лю́н",
+      "translation": "окна, а лунный луч",
+      "explanation": "De la fenêtre завершает battant. Le rayon de lune — лунный луч; это подлежащее следующего orne. Продолжается одно предложение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "orne l’apparition de reflets argentés.",
+      "pronunciation": "о́рн ляпарисьо́̃ дё́ рэфлэ́ заржа̃тэ́.",
+      "translation": "украшает видение серебристыми бликами.",
+      "explanation": "Orner quelque chose de — украшать что-либо чем-либо. Reflets argentés — серебристые блики. L’apparition — появившаяся фигура, видение; её личность пока не установлена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "À coup sûr, c’est une forme humaine.",
+      "pronunciation": "а́ ку́ сю́р, сэ́ тю́н фо́рм юмэ́н.",
+      "translation": "Несомненно, это человеческая фигура.",
+      "explanation": "À coup sûr — несомненно, наверняка. Une forme humaine — человеческая фигура. Нини различает силуэт, но ещё не понимает, кто перед ней.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Un fantôme de femme, dirait-on, tout noir,",
+      "pronunciation": "э̃ фа̃то́м дё́ фа́м, дирэ́-то́̃, ту́ нуа́р,",
+      "translation": "Женский призрак, можно было бы сказать, весь чёрный,",
+      "explanation": "Dirait-on — можно было бы сказать; conditionnel présent и инверсия on. Tout noir относится к мужскому fantôme: чёрный силуэт женщины. Речь о зрительном впечатлении, не о цвете кожи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "un éclat doré à hauteur de la nuque.",
+      "pronunciation": "э̃ нэкля́ дорэ́ а́ отё́р дё́ ля́ ню́к.",
+      "translation": "золотой блеск на уровне затылка.",
+      "explanation": "Un éclat doré — золотой блеск. À hauteur de la nuque — на уровне затылка. Источник блеска здесь не назван; не следует домысливать украшение или цвет волос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Elle se glisse très lentement vers le lit",
+      "pronunciation": "э́ль сё́ гли́с трэ́ ла̃тма́̃ вэ́р лё́ ли́",
+      "translation": "Она очень медленно скользит к кровати,",
+      "explanation": "Se glisser — скользить, двигаться крадучись. Elle относится к появившейся женской фигуре, не к Нини. Vers le lit — к кровати; très lentement — очень медленно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "où repose Nini. — À boire, crie Nini,",
+      "pronunciation": "у́ рёпо́з нини́. — а́ буа́р, кри́ нини́,",
+      "translation": "где покоится Нини. — Пить! — кричит Нини,",
+      "explanation": "Où repose Nini — где покоится Нини; подлежащее стоит после глагола. À boire ! — пить! Это эллиптическая просьба дать воды или другого питья; что именно, не уточняется.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qui a voulu dire autre chose, mais sans y parvenir.",
+      "pronunciation": "ки́ а́ вулю́ ди́р о́тр шо́з, мэ́ са́̃ зи́ парвёни́р.",
+      "translation": "которая хотела сказать другое, но не сумела.",
+      "explanation": "A voulu — passé composé от vouloir. Sans y parvenir — не сумев этого сделать; y заменяет предполагаемое действие dire autre chose. Нини хотела произнести другие слова, но выкрикнула просьбу пить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Plainte sourde du petit Daniel. Nini se dit :",
+      "pronunciation": "плэ́̃т су́рд дю́ пёти́ даньэ́ль. нини́ сё́ ди́ :",
+      "translation": "Глухой стон маленького Даниэля. Нини говорит себе:",
+      "explanation": "Plainte sourde — глухой стон. Первая фраза без сказуемого передаёт звук. Se dit — говорит себе; далее прямо передана мысль Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "je me rendors. Mais comment se fait-il qu’elle puisse voir,",
+      "pronunciation": "жё́ мё́ ра̃до́р. мэ́ кома́̃ сё́ фэ́-ти́ль кэ́ль пюи́с вуа́р,",
+      "translation": "я опять засыпаю. Но как же она может видеть,",
+      "explanation": "Je me rendors — я снова засыпаю; présent от se rendormir. Comment se fait-il que… — как получается, что…; после этого оборота употреблено subjonctif puisse от pouvoir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "si elle dort, l’apparition s’approcher de l’enfant, relever le petit Daniel,",
+      "pronunciation": "си́ э́ль до́р, ляпарисьо́̃ сапрошэ́ дё́ ла̃фа́̃, рёлёвэ́ лё́ пёти́ даньэ́ль,",
+      "translation": "если спит, как видение приближается к ребёнку, поднимает маленького Даниэля,",
+      "explanation": "Voir l’apparition s’approcher…, relever… — видеть, как фигура приближается и поднимает ребёнка. Si elle dort — если она спит; elle здесь Нини. Действие же инфинитивов выполняет apparition.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "le serrer contre elle, avec des gestes câlins…",
+      "pronunciation": "лё́ сэрэ́ ко́̃тр э́ль, авэ́к дэ́ жэ́ст калэ́̃…",
+      "translation": "прижимает его к себе, нежно лаская…",
+      "explanation": "Le serrer contre elle — прижать его к себе; le заменяет Даниэля, elle — женскую фигуру. Avec des gestes câlins — ласковыми движениями. Это третий инфинитив после voir; дальше детский стон изменится.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "argentés": [
+      "аржа̃тэ́",
+      "серебристые"
+    ],
+    "ascott": [
+      "аско́т",
+      "Аскот"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autre": [
+      "о́тр",
+      "другое"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "battant": [
+      "бата́̃",
+      "створка"
+    ],
+    "belmont": [
+      "бельмо́нт",
+      "Белмонт; название улицы"
+    ],
+    "boire": [
+      "буа́р",
+      "пить"
+    ],
+    "c'est": [
+      "сэ́",
+      "ce + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "chatouiller": [
+      "шатуйэ́",
+      "щекотать"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь; autre chose — другое"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "contractaient": [
+      "ко̃трактэ́",
+      "сокращались; imparfait от se contracter"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "к; contre elle — к себе"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "coup": [
+      "ку́",
+      "à coup sûr — несомненно"
+    ],
+    "courant": [
+      "кура́̃",
+      "поток; courant d’air — сквозняк"
+    ],
+    "crie": [
+      "кри́",
+      "кричит"
+    ],
+    "câlins": [
+      "калэ́̃",
+      "ласковые"
+    ],
+    "d'air": [
+      "дэ́р",
+      "de + air; воздуха"
+    ],
+    "d'épingles": [
+      "дэпэ́̃гль",
+      "de + épingles; игольные, от булавок"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов и управления"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; также de + les"
+    ],
+    "dirait-on": [
+      "дирэ́-то́̃",
+      "можно было бы сказать; инверсия dire"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dit": [
+      "ди́",
+      "говорит; présent от dire"
+    ],
+    "doigts": [
+      "дуа́",
+      "пальцы рук"
+    ],
+    "dort": [
+      "до́р",
+      "спит; présent от dormir"
+    ],
+    "doré": [
+      "дорэ́",
+      "золотой, золотистый"
+    ],
+    "douleurs": [
+      "дулё́р",
+      "боли"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она; в зависимости от контекста Нини или женская фигура"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait-il": [
+      "фэ́-ти́ль",
+      "часть инверсии в comment se fait-il que"
+    ],
+    "fantôme": [
+      "фа̃то́м",
+      "призрак"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "forme": [
+      "фо́рм",
+      "фигура, очертание"
+    ],
+    "garçon": [
+      "гарсо́̃",
+      "garçon de recette — инкассатор"
+    ],
+    "gestes": [
+      "жэ́ст",
+      "движения, жесты"
+    ],
+    "glisse": [
+      "гли́с",
+      "скользит; в se glisser — движется крадучись"
+    ],
+    "hauteur": [
+      "отё́р",
+      "высота; à hauteur de — на уровне"
+    ],
+    "humaine": [
+      "юмэ́н",
+      "человеческая"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'accouchement": [
+      "лякушма́̃",
+      "l’ + accouchement; роды"
+    ],
+    "l'apparition": [
+      "ляпарисьо́̃",
+      "l’ + apparition; видение, появившаяся фигура"
+    ],
+    "l'assassinat": [
+      "лясасина́",
+      "l’ + assassinat; убийство"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'extrémité": [
+      "лэкстрэмитэ́",
+      "l’ + extrémité; конец, кончик"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; в le serrer — его"
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lit": [
+      "ли́",
+      "кровать"
+    ],
+    "logement": [
+      "ложма́̃",
+      "квартира, жилище"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "lune": [
+      "лю́н",
+      "луна"
+    ],
+    "léger": [
+      "лэжэ́",
+      "лёгкий"
+    ],
+    "mais": [
+      "мэ́",
+      "но; здесь да ведь"
+    ],
+    "mariage": [
+      "марья́ж",
+      "брак"
+    ],
+    "me": [
+      "мё́",
+      "часть je me rendors — я снова засыпаю"
+    ],
+    "milliers": [
+      "милье́",
+      "тысячи"
+    ],
+    "muscles": [
+      "мю́скль",
+      "мышцы"
+    ],
+    "naissance": [
+      "нэса́̃с",
+      "рождение"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный; о силуэте"
+    ],
+    "nuque": [
+      "ню́к",
+      "затылок"
+    ],
+    "orne": [
+      "о́рн",
+      "украшает"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "ouvre": [
+      "у́вр",
+      "открывает; présent от ouvrir"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "кем; здесь вводит совершившего убийство"
+    ],
+    "parvenir": [
+      "парвёни́р",
+      "суметь, добиться результата"
+    ],
+    "passe": [
+      "па́с",
+      "проходит"
+    ],
+    "passé": [
+      "пасэ́",
+      "прошлое"
+    ],
+    "paulet": [
+      "полэ́",
+      "Поле"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "pieds": [
+      "пье́",
+      "стопы, ноги"
+    ],
+    "piqûres": [
+      "пикю́р",
+      "уколы"
+    ],
+    "plainte": [
+      "плэ́̃т",
+      "стон, жалобный звук"
+    ],
+    "plante": [
+      "пла́̃т",
+      "подошва стопы"
+    ],
+    "puisse": [
+      "пюи́с",
+      "может; subjonctif présent от pouvoir"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "quatrième": [
+      "катриэ́м",
+      "четвёртый; au quatrième — на четвёртом этаже"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "rayon": [
+      "рэ́йо̃",
+      "луч"
+    ],
+    "recette": [
+      "рёсэ́т",
+      "сбор денег; часть garçon de recette"
+    ],
+    "reflets": [
+      "рэфлэ́",
+      "блики"
+    ],
+    "relever": [
+      "рёлёвэ́",
+      "поднять"
+    ],
+    "rendors": [
+      "ра̃до́р",
+      "снова засыпаю; présent от se rendormir"
+    ],
+    "repose": [
+      "рёпо́з",
+      "покоится"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "rêve": [
+      "рэ́в",
+      "видит во сне"
+    ],
+    "s'approcher": [
+      "сапрошэ́",
+      "приблизиться"
+    ],
+    "sa": [
+      "са́",
+      "её; согласуется с chambre"
+    ],
+    "saint-fargeau": [
+      "сэ̃-фаржо́",
+      "Сен-Фаржо; название улицы"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans + infinitif — не сделав чего-либо"
+    ],
+    "se": [
+      "сё́",
+      "часть местоименных глаголов"
+    ],
+    "serrer": [
+      "сэрэ́",
+      "прижать"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "её; согласуется с corps, passé и amant"
+    ],
+    "sont": [
+      "со́̃",
+      "есть; présent от être"
+    ],
+    "sourde": [
+      "су́рд",
+      "глухая"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "street": [
+      "стри́т",
+      "стрит, улица; часть английского адреса"
+    ],
+    "sûr": [
+      "сю́р",
+      "верный; à coup sûr — наверняка"
+    ],
+    "tous": [
+      "ту́",
+      "все"
+    ],
+    "tout": [
+      "ту́",
+      "весь, совсем"
+    ],
+    "trouve-t-elle": [
+      "тру́в-тэ́ль",
+      "находится ли она; часть вопросительной инверсии se trouver"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vers": [
+      "вэ́р",
+      "по направлению к"
+    ],
+    "viennent": [
+      "вье́н",
+      "приходят; здесь передаёт наступление ощущения"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voulu": [
+      "вулю́",
+      "хотела; причастие vouloir"
+    ],
+    "y": [
+      "и́",
+      "это; заменяет действие dire autre chose"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "предлог; часть оборотов и управления"
+    ],
+    "éclat": [
+      "экля́",
+      "блеск"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "chatouiller",
+      "pronunciation": "шатуйэ́",
+      "translation": "щекотать",
+      "reversePrompt": "Щекотать; инфинитив.",
+      "reverseAnswer": "chatouiller"
+    },
+    {
+      "original": "logement",
+      "pronunciation": "ложма́̃",
+      "translation": "жилище",
+      "reversePrompt": "Жилище, квартира; существительное мужского рода, единственное число.",
+      "reverseAnswer": "logement"
+    },
+    {
+      "original": "douleurs",
+      "pronunciation": "дулё́р",
+      "translation": "боли",
+      "reversePrompt": "Боли; существительное женского рода, множественное число.",
+      "reverseAnswer": "douleurs"
+    },
+    {
+      "original": "courant",
+      "pronunciation": "кура́̃",
+      "translation": "поток",
+      "reversePrompt": "Поток воздуха; существительное мужского рода, единственное число. Одно слово, без дополнения d’air.",
+      "reverseAnswer": "courant"
+    },
+    {
+      "original": "battant",
+      "pronunciation": "бата́̃",
+      "translation": "створка",
+      "reversePrompt": "Створка окна; существительное мужского рода, единственное число.",
+      "reverseAnswer": "battant"
+    },
+    {
+      "original": "reflets",
+      "pronunciation": "рэфлэ́",
+      "translation": "блики",
+      "reversePrompt": "Блики; существительное мужского рода, множественное число.",
+      "reverseAnswer": "reflets"
+    },
+    {
+      "original": "argentés",
+      "pronunciation": "аржа̃тэ́",
+      "translation": "серебристые",
+      "reversePrompt": "Серебристые; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "argentés"
+    },
+    {
+      "original": "fantôme",
+      "pronunciation": "фа̃то́м",
+      "translation": "призрак",
+      "reversePrompt": "Призрак; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fantôme"
+    },
+    {
+      "original": "nuque",
+      "pronunciation": "ню́к",
+      "translation": "затылок",
+      "reversePrompt": "Затылок; существительное женского рода, единственное число.",
+      "reverseAnswer": "nuque"
+    },
+    {
+      "original": "câlins",
+      "pronunciation": "калэ́̃",
+      "translation": "ласковые",
+      "reversePrompt": "Ласковые; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "câlins"
+    }
+  ],
+  "editorialExceptions": []
+}
