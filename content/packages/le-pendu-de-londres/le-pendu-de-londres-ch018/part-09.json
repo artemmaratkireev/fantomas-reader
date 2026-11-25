@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 8909,
+    "end": 9980
+  },
+  "connectionNotes": [
+    "En face du logis de Nini, sur le même palier,",
+    "se trouvait une chambre misérablement meublée de deux grabats",
+    "qu’impose le service des bourgeois.",
+    "On avait donc bien ri et bien bu,",
+    "Продолжается описание комнаты напротив квартиры Нини: здесь временами останавливаются Бедо и Бомом. Затем рассказчик возвращается к вечеру через двое суток после отъезда Мишеля: компания кутит и празднует возвращение Жоба. Следующая часть продолжит рассказ о попойке и о том, как ребёнку дали виски."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "se trouvait une chambre misérablement meublée de deux grabats",
+      "pronunciation": "сё́ трувэ́ ю́н ша́̃бр мизэраблёма́̃ мёблэ́ дё́ дё́ граба́",
+      "translation": "находилась убого обставленная комната с двумя жалкими койками",
+      "explanation": "Продолжение предложения из части 8. Se trouvait — находилась; подлежащее une chambre стоит после сказуемого. Misérablement meublée — убого обставленная; grabats — жалкие койки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et d’une table. Cette chambre ou pour mieux dire",
+      "pronunciation": "э́ дю́н та́бль. сэ́т ша́̃бр у́ пу́р мьё́ ди́р",
+      "translation": "и столом. Эта комната, или, вернее сказать,",
+      "explanation": "D’une table дополняет перечень мебели. Ou pour mieux dire — или, вернее сказать; рассказчик заменяет нейтральное chambre более резким словом далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ce repaire servait d’asile occasionnel et provisoire",
+      "pronunciation": "сё́ рэпэ́р сэрвэ́ дази́ль оказьонэ́ль э́ провизуа́р",
+      "translation": "это логово служило случайным временным пристанищем",
+      "explanation": "Servir d’asile à — служить кому-либо пристанищем. Repaire — логово. Occasionnel et provisoire подчёркивают, что жильём пользовались от случая к случаю и временно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "aux deux meilleurs amis de Nini Guinon,",
+      "pronunciation": "о́ дё́ мэйё́р зами́ дё́ нини́ гино́̃,",
+      "translation": "двум лучшим друзьям Нини Гинон,",
+      "explanation": "Aux = à + les; дополнение к servait d’asile. Meilleurs — превосходная степень bon: лучшие друзья. Далее названы их имена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "les apaches parisiens le Bedeau et Beaumôme qui,",
+      "pronunciation": "лэ́ запа́ш паризьэ́̃ лё́ бёдо́ э́ бомо́м ки́,",
+      "translation": "парижским бандитам Бедо и Бомому, которые",
+      "explanation": "Apaches — историческое парижское арго: уличные бандиты, не название коренного народа в этом контексте. Qui начинает придаточное, продолжающееся далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "de temps en temps, venaient là,",
+      "pronunciation": "дё́ та́̃ за̃ та́̃, вёнэ́ ля́,",
+      "translation": "время от времени приходили сюда,",
+      "explanation": "De temps en temps — время от времени. Venaient — imparfait от venir: повторяющиеся посещения. Là отсылает к описанной комнате.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "lorsqu’ils n’avaient rien de mieux à faire,",
+      "pronunciation": "лорски́ль навэ́ рьэ́̃ дё́ мьё́ за́ фэ́р,",
+      "translation": "когда у них не было дела получше,",
+      "explanation": "Lorsqu’ils — когда они. N’avaient rien de mieux à faire — им было нечем заняться получше. Mieux — сравнительная степень bien.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "lorsqu’ils ne s’endormaient pas, complètement ivres, sur les berges",
+      "pronunciation": "лорски́ль нё́ са̃дормэ́ па́, ко̃плэтма́̃ ти́вр, сю́р лэ́ бэ́рж",
+      "translation": "когда они не засыпали, совершенно пьяные, на берегах",
+      "explanation": "S’endormaient — imparfait от s’endormir, засыпали. Complètement ivres — совершенно пьяные. Les berges требует продолжения: берега какой реки?",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "de la Tamise, ou ne couchaient pas au poste",
+      "pronunciation": "дё́ ля́ тами́з, у́ нё́ кушэ́ па́ зо́ по́ст",
+      "translation": "Темзы или не ночевали в участке",
+      "explanation": "De la Tamise завершает оборот sur les berges. Coucher au poste — ночевать в полицейском участке; причина задержания следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "pour tapage nocturne. Ce soir-là, quarante-huit heures après",
+      "pronunciation": "пу́р тапа́ж ноктю́рн. сё́ суа́р-ля́, кара́̃т-юи́т ё́р апрэ́",
+      "translation": "за ночной дебош. В тот вечер, через сорок восемь часов после",
+      "explanation": "Tapage nocturne — ночной дебош, нарушение тишины. Ce soir-là — в тот вечер. Quarante-huit heures après — через сорок восемь часов после; отсчёт уточняется далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "le départ de Michel pour la France,",
+      "pronunciation": "лё́ дэпа́р дё́ мишэ́ль пу́р ля́ фра́̃с,",
+      "translation": "отъезда Мишеля во Францию,",
+      "explanation": "Le départ de Michel pour la France — отъезд Мишеля во Францию. Этот оборот завершает обстоятельство времени из предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Nini Guinon était rentrée pompette et le cœur joyeux.",
+      "pronunciation": "нини́ гино́̃ этэ́ ра̃трэ́ по̃пэ́т э́ лё́ кё́р жуаё́.",
+      "translation": "Нини Гинон вернулась навеселе и с радостным сердцем.",
+      "explanation": "Était rentrée — plus-que-parfait от rentrer, согласование rentrée с Нини. Pompette — разговорное «навеселе». Le cœur joyeux описывает её настроение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Elle avait, selon son expression, « bien rigolé toute la soirée ».",
+      "pronunciation": "э́ль авэ́, сёло́̃ со́̃ нэгспрэсьо́̃, « бьэ́̃ риголэ́ ту́т ля́ суарэ́ ».",
+      "translation": "По её выражению, она «весь вечер отлично веселилась».",
+      "explanation": "Avait bien rigolé — plus-que-parfait от разговорного rigoler: отлично повеселилась. Selon son expression и кавычки передают собственные слова Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Depuis cinq heures du soir, en effet,",
+      "pronunciation": "дёпюи́ сэ́̃к ё́р дю́ суа́р, а̃ нэфэ́,",
+      "translation": "С пяти часов вечера, в самом деле,",
+      "explanation": "Depuis cinq heures du soir — с пяти часов вечера. En effet — в самом деле: далее объясняется, как прошёл вечер.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "on n’avait pas arrêté de faire la bombe.",
+      "pronunciation": "о́̃ навэ́ па́ зарэтэ́ дё́ фэ́р ля́ бо́̃б.",
+      "translation": "они не переставали кутить.",
+      "explanation": "Ne pas arrêter de + infinitif — не переставать что-либо делать. Faire la bombe — разговорное «кутить», не буквальное изготовление бомбы. On обозначает компанию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Les hommes, qui par hasard avaient de l’argent,",
+      "pronunciation": "лэ́ зо́м, ки́ па́р аза́р авэ́ дё́ ляржа́̃,",
+      "translation": "Мужчины, у которых случайно оказались деньги,",
+      "explanation": "Par hasard — случайно. Qui относится к les hommes. De l’argent — деньги; в оригинале частичный артикль перед неисчисляемым существительным.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "avaient offert un dîner princier, on avait bu ensuite",
+      "pronunciation": "авэ́ тофэ́р э̃ динэ́ прэ̃сье́, о́̃ навэ́ бю́ а̃сюи́т",
+      "translation": "угостили роскошным ужином, а потом пили,",
+      "explanation": "Avaient offert и avait bu — plus-que-parfait от offrir и boire. Offrir un dîner — угостить ужином; princier — по-княжески роскошный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "pour fêter le retour du nègre Job,",
+      "pronunciation": "пу́р фэтэ́ лё́ рёту́р дю́ нэ́гр жо́б,",
+      "translation": "чтобы отпраздновать возвращение чернокожего Жоба,",
+      "explanation": "Pour fêter — чтобы отпраздновать. Nègre — расово оскорбительное в современном французском слово исторического оригинала; в переводе дано нейтральное «чернокожий». Job — Жоб.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qui décidément ne pouvait s’habituer à sa nouvelle place…",
+      "pronunciation": "ки́ дэсидэма́̃ нё́ пувэ́ сабитюэ́ а́ са́ нувэ́ль пля́с…",
+      "translation": "который всё никак не мог привыкнуть к своему новому месту…",
+      "explanation": "Ne pouvait s’habituer à — никак не мог привыкнуть к чему-либо. Place здесь — место службы, работа, а не географическая точка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Encore un auquel, malgré sa couleur d’esclave,",
+      "pronunciation": "а̃ко́р э̃ нокэ́ль, мальгрэ́ са́ кулё́р дэскля́в,",
+      "translation": "Ещё один, которому, несмотря на его «рабский» цвет кожи,",
+      "explanation": "Auquel относится к un, то есть Жобу, и связан с convenaient далее. Couleur d’esclave выражает расистский стереотип рассказчика: цвет кожи связывается с рабством; это не нейтральная характеристика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ne convenaient ni l’obéissance ni l’existence régulière",
+      "pronunciation": "нё́ ко̃вёнэ́ ни́ лобэиса́̃с ни́ лэгзиста́̃с рэгюлье́р",
+      "translation": "не подходили ни послушание, ни упорядоченная жизнь,",
+      "explanation": "Ne… ni… ni… — ни… ни… Convenaient согласовано с перечисленными подлежащими l’obéissance и l’existence. Régulière здесь — упорядоченная, размеренная. Продолжается предвзятое суждение рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qu’impose le service des bourgeois.",
+      "pronunciation": "кэ̃по́з лё́ сэрви́с дэ́ буржуа́.",
+      "translation": "которой требует служба у буржуа.",
+      "explanation": "Qu’impose — que + impose; que заменяет l’existence как дополнение, подлежащее le service стоит после глагола. Le service des bourgeois — служба у буржуа, в состоятельном доме.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "amis": [
+      "ами́",
+      "друзья"
+    ],
+    "apaches": [
+      "апа́ш",
+      "уличные бандиты; историческое парижское арго"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "arrêté": [
+      "арэтэ́",
+      "переставали; причастие arrêter в ne pas arrêter de"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auquel": [
+      "окэ́ль",
+      "которому"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели; также вспомогательное avoir в plus-que-parfait"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "berges": [
+      "бэ́рж",
+      "берега"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "хорошо; усиливает rigolé"
+    ],
+    "bombe": [
+      "бо́̃б",
+      "faire la bombe — кутить; здесь не о взрывном устройстве"
+    ],
+    "bourgeois": [
+      "буржуа́",
+      "буржуа; здесь состоятельные хозяева"
+    ],
+    "bu": [
+      "бю́",
+      "пили; причастие boire"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "complètement": [
+      "ко̃плэтма́̃",
+      "совершенно"
+    ],
+    "convenaient": [
+      "ко̃вёнэ́",
+      "подходили; imparfait от convenir"
+    ],
+    "couchaient": [
+      "кушэ́",
+      "ночевали; imparfait от coucher"
+    ],
+    "couleur": [
+      "кулё́р",
+      "цвет; здесь цвет кожи"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце"
+    ],
+    "d'asile": [
+      "дази́ль",
+      "de + asile; пристанищем"
+    ],
+    "d'esclave": [
+      "дэскля́в",
+      "de + esclave; раба, рабский; часть расистского суждения оригинала"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть устойчивых оборотов"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с; о начале периода"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidément": [
+      "дэсидэма́̃",
+      "всё-таки, решительно; усиливает вывод"
+    ],
+    "départ": [
+      "дэпа́р",
+      "отъезд"
+    ],
+    "dîner": [
+      "динэ́",
+      "ужин"
+    ],
+    "effet": [
+      "эфэ́",
+      "en effet — в самом деле"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "часть оборотов de temps en temps и en effet"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "затем"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expression": [
+      "экспрэсьо́̃",
+      "выражение"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire la bombe — кутить"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "fêter": [
+      "фэтэ́",
+      "праздновать"
+    ],
+    "grabats": [
+      "граба́",
+      "жалкие койки"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай; par hasard — случайно"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины"
+    ],
+    "ivres": [
+      "и́вр",
+      "пьяные"
+    ],
+    "job": [
+      "жо́б",
+      "Жоб"
+    ],
+    "joyeux": [
+      "жуаё́",
+      "радостный"
+    ],
+    "l'argent": [
+      "ляржа́̃",
+      "l’ + argent; деньги"
+    ],
+    "l'existence": [
+      "лэгзиста́̃с",
+      "l’ + existence; жизнь, существование"
+    ],
+    "l'obéissance": [
+      "лобэиса́̃с",
+      "l’ + obéissance; послушание"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lorsqu'ils": [
+      "лорски́ль",
+      "когда они"
+    ],
+    "là": [
+      "ля́",
+      "там, сюда"
+    ],
+    "malgré": [
+      "мальгрэ́",
+      "несмотря на"
+    ],
+    "meilleurs": [
+      "мэйё́р",
+      "лучшие"
+    ],
+    "meublée": [
+      "мёблэ́",
+      "обставленная мебелью; женский род"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "misérablement": [
+      "мизэраблёма́̃",
+      "убого, жалко"
+    ],
+    "n'avaient": [
+      "навэ́",
+      "ne + avaient; не имели"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; вспомогательный глагол при отрицании"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "ni": [
+      "ни́",
+      "ни; в отрицательном перечислении"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nocturne": [
+      "ноктю́рн",
+      "ночной"
+    ],
+    "nouvelle": [
+      "нувэ́ль",
+      "новая"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "историческое расовое обозначение; в современном французском оскорбительно"
+    ],
+    "occasionnel": [
+      "оказьонэ́ль",
+      "используемый от случая к случаю"
+    ],
+    "offert": [
+      "офэ́р",
+      "предложили, угостили; причастие offrir"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение; здесь вся компания"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "в par hasard — случайно"
+    ],
+    "parisiens": [
+      "паризьэ́̃",
+      "парижские"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "place": [
+      "пля́с",
+      "место службы, работа"
+    ],
+    "pompette": [
+      "по̃пэ́т",
+      "навеселе; разговорное"
+    ],
+    "poste": [
+      "по́ст",
+      "полицейский участок"
+    ],
+    "pour": [
+      "пу́р",
+      "для; чтобы; в pour mieux dire — вернее сказать"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог; imparfait от pouvoir"
+    ],
+    "princier": [
+      "прэ̃сье́",
+      "роскошный, княжеский"
+    ],
+    "provisoire": [
+      "провизуа́р",
+      "временный"
+    ],
+    "qu'impose": [
+      "кэ̃по́з",
+      "que + impose; которой требует"
+    ],
+    "quarante-huit": [
+      "кара́̃т-юи́т",
+      "сорок восемь"
+    ],
+    "qui": [
+      "ки́",
+      "которые; который"
+    ],
+    "rentrée": [
+      "ра̃трэ́",
+      "вернулась; причастие rentrer, женский род"
+    ],
+    "repaire": [
+      "рэпэ́р",
+      "логово"
+    ],
+    "retour": [
+      "рёту́р",
+      "возвращение"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего; rien de mieux — ничего лучшего"
+    ],
+    "rigolé": [
+      "риголэ́",
+      "повеселилась; причастие rigoler"
+    ],
+    "régulière": [
+      "рэгюлье́р",
+      "упорядоченная, размеренная"
+    ],
+    "s'endormaient": [
+      "са̃дормэ́",
+      "засыпали; imparfait от s’endormir"
+    ],
+    "s'habituer": [
+      "сабитюэ́",
+      "привыкнуть"
+    ],
+    "sa": [
+      "са́",
+      "его; согласуется с nouvelle place и couleur"
+    ],
+    "se": [
+      "сё́",
+      "часть se trouver — находиться"
+    ],
+    "selon": [
+      "сёло́̃",
+      "согласно, по словам"
+    ],
+    "servait": [
+      "сэрвэ́",
+      "служило; imparfait от servir"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба; здесь работа прислугой"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "soir-là": [
+      "суа́р-ля́",
+      "ce soir-là — в тот вечер"
+    ],
+    "soirée": [
+      "суарэ́",
+      "вечер как отрезок времени"
+    ],
+    "son": [
+      "со́̃",
+      "её; форма son перед женским expression, начинающимся с гласного"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "table": [
+      "та́бль",
+      "стол"
+    ],
+    "tamise": [
+      "тами́з",
+      "Темза"
+    ],
+    "tapage": [
+      "тапа́ж",
+      "шум, дебош"
+    ],
+    "temps": [
+      "та́̃",
+      "время; de temps en temps — время от времени"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; toute la soirée — весь вечер"
+    ],
+    "trouvait": [
+      "трувэ́",
+      "находилась; imparfait от trouver в se trouver"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода; также один человек"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venaient": [
+      "вёнэ́",
+      "приходили; imparfait от venir"
+    ],
+    "à": [
+      "а́",
+      "предлог перед инфинитивом; s’habituer à — привыкать к"
+    ],
+    "était": [
+      "этэ́",
+      "вспомогательное être в plus-que-parfait"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "grabats",
+      "pronunciation": "граба́",
+      "translation": "жалкие койки",
+      "reversePrompt": "Жалкие койки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "grabats"
+    },
+    {
+      "original": "repaire",
+      "pronunciation": "рэпэ́р",
+      "translation": "логово",
+      "reversePrompt": "Логово; существительное мужского рода, единственное число.",
+      "reverseAnswer": "repaire"
+    },
+    {
+      "original": "provisoire",
+      "pronunciation": "провизуа́р",
+      "translation": "временный",
+      "reversePrompt": "Временный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "provisoire"
+    },
+    {
+      "original": "berges",
+      "pronunciation": "бэ́рж",
+      "translation": "берега",
+      "reversePrompt": "Берега реки; существительное женского рода, множественное число.",
+      "reverseAnswer": "berges"
+    },
+    {
+      "original": "tapage",
+      "pronunciation": "тапа́ж",
+      "translation": "дебош",
+      "reversePrompt": "Дебош, шум; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tapage"
+    },
+    {
+      "original": "pompette",
+      "pronunciation": "по̃пэ́т",
+      "translation": "навеселе",
+      "reversePrompt": "Навеселе (разг.); прилагательное, единственное число.",
+      "reverseAnswer": "pompette"
+    },
+    {
+      "original": "rigolé",
+      "pronunciation": "риголэ́",
+      "translation": "повеселилась",
+      "reversePrompt": "Повеселиться (разг.); причастие прошедшего времени без вспомогательного глагола.",
+      "reverseAnswer": "rigolé"
+    },
+    {
+      "original": "princier",
+      "pronunciation": "прэ̃сье́",
+      "translation": "роскошный",
+      "reversePrompt": "Роскошный, княжеский; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "princier"
+    },
+    {
+      "original": "fêter",
+      "pronunciation": "фэтэ́",
+      "translation": "праздновать",
+      "reversePrompt": "Праздновать; инфинитив.",
+      "reverseAnswer": "fêter"
+    },
+    {
+      "original": "régulière",
+      "pronunciation": "рэгюлье́р",
+      "translation": "размеренная",
+      "reversePrompt": "Размеренная, упорядоченная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "régulière"
+    }
+  ],
+  "editorialExceptions": []
+}
