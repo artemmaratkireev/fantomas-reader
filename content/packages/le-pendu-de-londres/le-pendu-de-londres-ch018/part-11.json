@@ -1,0 +1,834 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 10981,
+    "end": 12170
+  },
+  "connectionNotes": [
+    "Nini, très gaie pourtant, n’avait pas le cœur à l’amour.",
+    "Brusquement, au moment où Beaumôme se croyait sûr de la victoire,",
+    "comme un soufflet de forge.",
+    "Tous les muscles de son corps",
+    "Нини захлопывает дверь перед Бомомом и продолжает навязывать Даниэлю имя Джек. Ребёнок упрямо повторяет настоящее имя и получает удары. После авторского разделителя рассказчик переходит к опьянению и снам: Нини засыпает, чувствует неладное и пульсацию в виске. Далее описание её ощущений продолжится."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Brusquement, au moment où Beaumôme se croyait sûr de la victoire,",
+      "pronunciation": "брюскёма́̃, о́ мома́̃ у́ бомо́м сё́ круайэ́ сю́р дё́ ля́ виктуа́р,",
+      "translation": "Внезапно, в тот момент, когда Бомом считал себя уверенным в победе,",
+      "explanation": "Se croyait sûr de — считал себя уверенным в чём-либо; imparfait от se croire. Au moment où — в тот момент, когда. Beaumôme ошибочно предвкушает успех.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "elle lui avait fermé la porte au nez, le laissant déconfit",
+      "pronunciation": "э́ль люи́ авэ́ фэрмэ́ ля́ по́рт о́ нэ́, лё́ лэса́̃ деко̃фи́",
+      "translation": "она захлопнула дверь перед его носом, оставив его обескураженным",
+      "explanation": "Fermer la porte au nez de quelqu’un — захлопнуть дверь перед чьим-либо носом. Avait fermé — plus-que-parfait. Le laissant déconfit — оставив его обескураженным; participe présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et titubant sur le palier, en tête à tête avec le Bedeau.",
+      "pronunciation": "э́ титюба́̃ сю́р лё́ палье́, а̃ тэ́т а́ тэ́т авэ́к лё́ бёдо́.",
+      "translation": "и пошатывающимся на лестничной площадке, с глазу на глаз с Бедо.",
+      "explanation": "Titubant — пошатывающийся; продолжение описания Бомома. En tête à tête avec — с глазу на глаз с кем-либо. Это не написанное через дефисы tête-à-tête: форма источника сохранена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Poursuivant une idée fixe d’ivrogne, Nini Guinon,",
+      "pronunciation": "пурсюива́̃ ю́н идэ́ фи́кс дивро́нь, нини́ гино́̃,",
+      "translation": "Одержимая пьяной навязчивой мыслью, Нини Гинон,",
+      "explanation": "Poursuivant une idée fixe — упорно следуя навязчивой мысли. D’ivrogne характеризует мысль как пьяную. Poursuivant — participe présent, относится к Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "tout en dévêtant de façon malhabile le pseudo petit Jack,",
+      "pronunciation": "ту́ та̃ дэвэта́̃ дё́ фасо́̃ малаби́ль лё́ псёдо́ пёти́ джа́к,",
+      "translation": "неловко раздевая мнимого маленького Джека,",
+      "explanation": "Tout en dévêtant — одновременно раздевая; gérondif с tout. De façon malhabile — неловко. Pseudo petit Jack — мнимый маленький Джек, то есть Даниэль под навязанным именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "s’efforçait de persuader, l’enfant qu’il ne s’appelait pas Daniel.",
+      "pronunciation": "сэфорсэ́ дё́ пэрсюадэ́, ла̃фа́̃ ки́ль нё́ сапэлэ́ па́ даньэ́ль.",
+      "translation": "старалась убедить ребёнка, что его зовут не Даниэль.",
+      "explanation": "S’efforçait de — старалась. Persuader quelqu’un que — убеждать кого-либо в том, что… Необычная запятая после persuader отделяет глагол от дополнения; она сохранена из источника.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le pauvre gosse, tout écœuré encore par l’affreuse boisson",
+      "pronunciation": "лё́ по́вр го́с, ту́ тэкёрэ́ а̃ко́р па́р лафрё́з буасо́̃",
+      "translation": "Бедный малыш, которого всё ещё мутило от мерзкого пойла,",
+      "explanation": "Écœuré par — испытывающий тошноту от чего-либо. Tout усиливает описание состояния. Affreuse boisson — мерзкий напиток, виски, который дали ребёнку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qu’on lui avait fait avaler, s’obstinait à répéter son nom…",
+      "pronunciation": "ко́̃ люи́ авэ́ фэ́ тавалэ́, сопстинэ́ а́ рэпэтэ́ со́̃ но́̃…",
+      "translation": "которое его заставили проглотить, упорно повторял своё имя…",
+      "explanation": "Faire avaler — заставить проглотить. S’obstinait à répéter — упорно продолжал повторять; imparfait подчёркивает повторяемость. Son nom — его настоящее имя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Or, à chaque fois qu’il disait s’appeler Daniel,",
+      "pronunciation": "о́р, а́ ша́к фуа́ ки́ль дизэ́ саплэ́ даньэ́ль,",
+      "translation": "Но каждый раз, когда он говорил, что его зовут Даниэль,",
+      "explanation": "Or вводит противопоставление: но, между тем. À chaque fois que — всякий раз, когда. Disait s’appeler — говорил, что его зовут.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "une taloche venait lui apprendre qu’il convenait",
+      "pronunciation": "ю́н тало́ш вёнэ́ люи́ апра́̃др ки́ль ко̃вёнэ́",
+      "translation": "очередная затрещина давала ему понять, что следовало",
+      "explanation": "Venait lui apprendre — давала ему понять, буквально приходила научить. Il convenait de — следовало; il безличное. Taloche — разговорное «затрещина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de mentir pour n’être pas battu…",
+      "pronunciation": "дё́ ма̃ти́р пу́р нэ́тр па́ батю́…",
+      "translation": "лгать, чтобы не быть битым…",
+      "explanation": "Pour n’être pas battu — чтобы не быть битым; отрицание охватывает пассивный инфинитив être battu. N’être pas — книжный порядок ne + infinitif + pas.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Hélas, l’enfant pouvait-il comprendre ce que voulait cette mégère ?",
+      "pronunciation": "эля́с, ла̃фа́̃ пувэ́-ти́ль ко̃пра́̃др сё́ кё́ вулэ́ сэ́т мэже́р ?",
+      "translation": "Увы, разве мог ребёнок понять, чего хотела эта мегера?",
+      "explanation": "Pouvait-il — инверсия вопроса. Ce que voulait cette mégère — чего хотела эта мегера; подлежащее cette mégère стоит после voulait. Hélas выражает сострадание ребёнку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "L’ivresse fait voir des choses qui sont",
+      "pronunciation": "ливрэ́с фэ́ вуа́р дэ́ шо́з ки́ со́̃",
+      "translation": "Опьянение заставляет видеть вещи, которые существуют",
+      "explanation": "После авторского разделителя начинается переход к сну Нини. Faire voir — заставлять видеть. Présent fait и sont придают замечанию рассказчика обобщающий характер.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 14,
+      "original": "ou ne sont pas, mais qui sont extraordinaires.",
+      "pronunciation": "у́ нё́ со́̃ па́, мэ́ ки́ со́̃ тэкстраординэ́р.",
+      "translation": "или не существуют, но которые необычайны.",
+      "explanation": "Ou ne sont pas — или не существуют; повтор sont связывает действительное и воображаемое. Extraordinaires — необычайные, не обязательно прекрасные.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Les vapeurs du whisky engendrent d’étranges images.",
+      "pronunciation": "лэ́ вапё́р дю́ уи́ски а̃жа́̃др дэтра́̃ж има́ж.",
+      "translation": "Пары виски порождают странные образы.",
+      "explanation": "Engendrer — порождать. D’étranges images — странные образы; de вместо des перед прилагательным во множественном числе. Это образное рассуждение рассказчика о выпивке и сне.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "On doit à l’eau-de-feu nationale de l’Angleterre, des rêves surprenants.",
+      "pronunciation": "о́̃ дуа́ а́ лодёфё́ насьона́ль дё́ ла̃глётэ́р, дэ́ рэ́в сюрпрёна́̃.",
+      "translation": "Национальной огненной воде Англии обязаны удивительными сновидениями.",
+      "explanation": "Devoir quelque chose à — быть обязанным чем-либо чему-либо. L’eau-de-feu — огненная вода, крепкий алкоголь; здесь виски, названный рассказчиком национальным напитком Англии. Речь не о проверенном географическом утверждении.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Rêve-t-on, à vrai dire, ou la réalité ne participe-t-elle pas au songe ?",
+      "pronunciation": "рэ́в-то́̃, а́ врэ́ ди́р, у́ ля́ рэалитэ́ нё́ партиси́п-тэ́ль па́ зо́ со́̃ж ?",
+      "translation": "Снятся ли нам сны, собственно говоря, или сама действительность тоже причастна ко сну?",
+      "explanation": "Rêve-t-on и participe-t-elle — вопросительные инверсии с соединительным t. À vrai dire — собственно говоря. Participer au songe — быть причастной ко сну: рассказчик размывает границу сна и яви.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "À peine Nini Guinon s’était-elle endormie",
+      "pronunciation": "а́ пэ́н нини́ гино́̃ сэтэ́-тэ́ль а̃дорми́",
+      "translation": "Едва Нини Гинон заснула,",
+      "explanation": "À peine… que… — едва… как… После начального à peine использована инверсия s’était-elle endormie; plus-que-parfait от s’endormir. Главное действие следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qu’elle sentit entre deux eaux, que quelque chose n’allait pas.",
+      "pronunciation": "кэ́ль са̃ти́ а̃тр дё́ зо́, кё́ кэ́льк шо́з налэ́ па́.",
+      "translation": "как в полусне почувствовала, что что-то не так.",
+      "explanation": "Sentit — passé simple от sentir. Entre deux eaux буквально «между двумя водами», здесь образ полусна. Quelque chose n’allait pas — что-то было не так; imparfait описывает состояние.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Étendue sur le dos, la bouche ouverte,",
+      "pronunciation": "эта̃дю́ сю́р лё́ до́, ля́ бу́ш увэ́рт,",
+      "translation": "Она лежала на спине, с открытым ртом,",
+      "explanation": "Étendue — лежащая, растянувшаяся; причастие женского рода, относится к Нини. Sur le dos — на спине. La bouche ouverte — с открытым ртом; описание продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "le souffle court et précipité, la tempe lui battait",
+      "pronunciation": "лё́ су́фль ку́р э́ прэсипитэ́, ля́ та́̃п люи́ батэ́",
+      "translation": "дыхание было коротким и частым, а висок пульсировал,",
+      "explanation": "Le souffle court et précipité — короткое частое дыхание; продолжение описания Нини. La tempe lui battait — в виске у неё стучало. Imparfait передаёт ощущение во сне.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "comme un soufflet de forge.",
+      "pronunciation": "ко́м э̃ суфлэ́ дё́ фо́рж.",
+      "translation": "словно кузнечные мехи.",
+      "explanation": "Comme un soufflet de forge — как кузнечные мехи. Soufflet — мехи, устройство для нагнетания воздуха; здесь не «пощёчина». Сравнение завершает предложение; далее описаны ощущения во всём теле.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "apprendre": [
+      "апра́̃др",
+      "учить; давать понять"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait"
+    ],
+    "avaler": [
+      "авалэ́",
+      "проглотить"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "battait": [
+      "батэ́",
+      "стучало, пульсировало; imparfait от battre"
+    ],
+    "battu": [
+      "батю́",
+      "битый; причастие battre"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "boisson": [
+      "буасо́̃",
+      "напиток"
+    ],
+    "bouche": [
+      "бу́ш",
+      "рот"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "внезапно"
+    ],
+    "ce": [
+      "сё́",
+      "в ce que — то, что"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь; quelque chose — что-то"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "convenait": [
+      "ко̃вёнэ́",
+      "il convenait de — следовало"
+    ],
+    "court": [
+      "ку́р",
+      "короткий"
+    ],
+    "croyait": [
+      "круайэ́",
+      "считал; imparfait от croire"
+    ],
+    "d'ivrogne": [
+      "дивро́нь",
+      "de + ivrogne; пьяницы, пьяная"
+    ],
+    "d'étranges": [
+      "дэтра́̃ж",
+      "de + étranges; странные"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов и управления"
+    ],
+    "des": [
+      "дэ́",
+      "неопределённый артикль множественного числа"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать; à vrai dire — собственно говоря"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил; imparfait от dire"
+    ],
+    "doit": [
+      "дуа́",
+      "обязан; doit à — обязан чему-либо"
+    ],
+    "dos": [
+      "до́",
+      "спина"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déconfit": [
+      "деко̃фи́",
+      "обескураженный"
+    ],
+    "dévêtant": [
+      "дэвэта́̃",
+      "раздевая; participe présent от dévêtir"
+    ],
+    "eaux": [
+      "о́",
+      "воды; entre deux eaux — здесь в полусне"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "часть en tête à tête и tout en dévêtant"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "всё ещё"
+    ],
+    "endormie": [
+      "а̃дорми́",
+      "заснула; причастие s’endormir, женский род"
+    ],
+    "engendrent": [
+      "а̃жа́̃др",
+      "порождают"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraordinaires": [
+      "экстраординэ́р",
+      "необычайные"
+    ],
+    "fait": [
+      "фэ́",
+      "причастие faire; fait avaler — заставили проглотить"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ; de façon malhabile — неловко"
+    ],
+    "fermé": [
+      "фэрмэ́",
+      "захлопнула; причастие fermer"
+    ],
+    "fixe": [
+      "фи́кс",
+      "навязчивая; idée fixe — навязчивая мысль"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "forge": [
+      "фо́рж",
+      "кузница"
+    ],
+    "gosse": [
+      "го́с",
+      "малыш; разговорное"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hélas": [
+      "эля́с",
+      "увы"
+    ],
+    "idée": [
+      "идэ́",
+      "мысль"
+    ],
+    "images": [
+      "има́ж",
+      "образы"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "l'affreuse": [
+      "лафрё́з",
+      "l’ + affreuse; мерзкая, ужасная"
+    ],
+    "l'angleterre": [
+      "ла̃глётэ́р",
+      "l’ + Angleterre; Англия"
+    ],
+    "l'eau-de-feu": [
+      "лодёфё́",
+      "l’ + eau-de-feu; огненная вода, крепкий алкоголь"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'ivresse": [
+      "ливрэ́с",
+      "l’ + ivresse; опьянение"
+    ],
+    "la": [
+      "ля́",
+      "артикль женского рода"
+    ],
+    "laissant": [
+      "лэса́̃",
+      "оставляя; participe présent от laisser"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; местоимение его в le laissant"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей; у неё — о виске Нини"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malhabile": [
+      "малаби́ль",
+      "неловкий"
+    ],
+    "mentir": [
+      "ма̃ти́р",
+      "лгать"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mégère": [
+      "мэже́р",
+      "мегера, злая сварливая женщина"
+    ],
+    "n'allait": [
+      "налэ́",
+      "ne + allait; n’allait pas — было не так"
+    ],
+    "n'être": [
+      "нэ́тр",
+      "ne + être; не быть"
+    ],
+    "nationale": [
+      "насьона́ль",
+      "национальная"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nez": [
+      "нэ́",
+      "нос; au nez — перед носом"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение"
+    ],
+    "or": [
+      "о́р",
+      "но, между тем"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "ouverte": [
+      "увэ́рт",
+      "открытая"
+    ],
+    "où": [
+      "у́",
+      "когда; au moment où — в тот момент, когда"
+    ],
+    "palier": [
+      "палье́",
+      "лестничная площадка"
+    ],
+    "par": [
+      "па́р",
+      "от; вводит причину состояния"
+    ],
+    "participe-t-elle": [
+      "партиси́п-тэ́ль",
+      "причастна ли она; вопросительная инверсия"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный, несчастный"
+    ],
+    "peine": [
+      "пэ́н",
+      "à peine… que… — едва… как…"
+    ],
+    "persuader": [
+      "пэрсюадэ́",
+      "убеждать"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "poursuivant": [
+      "пурсюива́̃",
+      "следуя, упорно продолжая; participe présent от poursuivre"
+    ],
+    "pouvait-il": [
+      "пувэ́-ти́ль",
+      "мог ли он; инверсия pouvoir"
+    ],
+    "précipité": [
+      "прэсипитэ́",
+      "частый, прерывистый; о дыхании"
+    ],
+    "pseudo": [
+      "псёдо́",
+      "мнимый, ненастоящий"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; как она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; в il convenait — безличное il"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; который (заставили проглотить)"
+    ],
+    "que": [
+      "кё́",
+      "что; часть оборотов и придаточных"
+    ],
+    "quelque": [
+      "кэ́льк",
+      "какой-то; quelque chose — что-то"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "réalité": [
+      "рэалитэ́",
+      "действительность"
+    ],
+    "répéter": [
+      "рэпэтэ́",
+      "повторять"
+    ],
+    "rêve-t-on": [
+      "рэ́в-то́̃",
+      "снятся ли нам сны; вопросительная инверсия"
+    ],
+    "rêves": [
+      "рэ́в",
+      "сновидения"
+    ],
+    "s'appelait": [
+      "сапэлэ́",
+      "его звали; imparfait от s’appeler"
+    ],
+    "s'appeler": [
+      "саплэ́",
+      "называться"
+    ],
+    "s'efforçait": [
+      "сэфорсэ́",
+      "старалась; imparfait от s’efforcer"
+    ],
+    "s'obstinait": [
+      "сопстинэ́",
+      "упорно продолжал; imparfait от s’obstiner"
+    ],
+    "s'était-elle": [
+      "сэтэ́-тэ́ль",
+      "инверсия se + était + elle, вспомогательная часть plus-que-parfait"
+    ],
+    "se": [
+      "сё́",
+      "часть se croire — считать себя"
+    ],
+    "sentit": [
+      "са̃ти́",
+      "почувствовала; passé simple от sentir"
+    ],
+    "son": [
+      "со́̃",
+      "его; согласуется с nom"
+    ],
+    "songe": [
+      "со́̃ж",
+      "сон"
+    ],
+    "sont": [
+      "со́̃",
+      "есть, существуют; présent от être"
+    ],
+    "souffle": [
+      "су́фль",
+      "дыхание"
+    ],
+    "soufflet": [
+      "суфлэ́",
+      "кузнечные мехи; здесь не пощёчина"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surprenants": [
+      "сюрпрёна́̃",
+      "удивительные"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный"
+    ],
+    "taloche": [
+      "тало́ш",
+      "затрещина"
+    ],
+    "tempe": [
+      "та́̃п",
+      "висок"
+    ],
+    "titubant": [
+      "титюба́̃",
+      "пошатывающийся"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; усиливает écœuré; tout en — одновременно с"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова; en tête à tête — с глазу на глаз"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vapeurs": [
+      "вапё́р",
+      "пары"
+    ],
+    "venait": [
+      "вёнэ́",
+      "venait lui apprendre — давала ему понять"
+    ],
+    "victoire": [
+      "виктуа́р",
+      "победа"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотела; imparfait от vouloir"
+    ],
+    "vrai": [
+      "врэ́",
+      "истинный; à vrai dire — собственно говоря"
+    ],
+    "whisky": [
+      "уи́ски",
+      "виски"
+    ],
+    "à": [
+      "а́",
+      "предлог; часть оборотов и управления"
+    ],
+    "écœuré": [
+      "экёрэ́",
+      "испытывающий тошноту"
+    ],
+    "étendue": [
+      "эта̃дю́",
+      "лежащая, растянувшаяся"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "déconfit",
+      "pronunciation": "деко̃фи́",
+      "translation": "обескураженный",
+      "reversePrompt": "Обескураженный; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "déconfit"
+    },
+    {
+      "original": "titubant",
+      "pronunciation": "титюба́̃",
+      "translation": "пошатывающийся",
+      "reversePrompt": "Пошатывающийся; причастная форма мужского рода, единственное число.",
+      "reverseAnswer": "titubant"
+    },
+    {
+      "original": "malhabile",
+      "pronunciation": "малаби́ль",
+      "translation": "неловкий",
+      "reversePrompt": "Неловкий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "malhabile"
+    },
+    {
+      "original": "écœuré",
+      "pronunciation": "экёрэ́",
+      "translation": "испытывающий тошноту",
+      "reversePrompt": "Испытывающий тошноту; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "écœuré"
+    },
+    {
+      "original": "boisson",
+      "pronunciation": "буасо́̃",
+      "translation": "напиток",
+      "reversePrompt": "Напиток; существительное женского рода, единственное число.",
+      "reverseAnswer": "boisson"
+    },
+    {
+      "original": "taloche",
+      "pronunciation": "тало́ш",
+      "translation": "затрещина",
+      "reversePrompt": "Затрещина; существительное женского рода, единственное число.",
+      "reverseAnswer": "taloche"
+    },
+    {
+      "original": "mentir",
+      "pronunciation": "ма̃ти́р",
+      "translation": "лгать",
+      "reversePrompt": "Лгать; инфинитив.",
+      "reverseAnswer": "mentir"
+    },
+    {
+      "original": "mégère",
+      "pronunciation": "мэже́р",
+      "translation": "мегера",
+      "reversePrompt": "Мегера, злая сварливая женщина; существительное женского рода, единственное число.",
+      "reverseAnswer": "mégère"
+    },
+    {
+      "original": "vapeurs",
+      "pronunciation": "вапё́р",
+      "translation": "пары",
+      "reversePrompt": "Пары; существительное женского рода, множественное число.",
+      "reverseAnswer": "vapeurs"
+    },
+    {
+      "original": "songe",
+      "pronunciation": "со́̃ж",
+      "translation": "сон",
+      "reversePrompt": "Сон; существительное мужского рода, единственное число.",
+      "reverseAnswer": "songe"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 6,
+      "kind": "source-ambiguity",
+      "reason": "В источнике напечатано «s’efforçait de persuader, l’enfant»: необычная запятая отделяет persuader от прямого дополнения l’enfant. Пунктуация сохранена без исправления; обычное управление persuader quelqu’un que объяснено во фрагменте."
+    }
+  ]
+}
