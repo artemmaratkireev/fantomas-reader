@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 9981,
+    "end": 10980
+  },
+  "connectionNotes": [
+    "qu’impose le service des bourgeois.",
+    "On avait donc bien ri et bien bu,",
+    "Nini, très gaie pourtant, n’avait pas le cœur à l’amour.",
+    "Brusquement, au moment où Beaumôme",
+    "Рассказчик продолжает описание попойки: Даниэля заставили выпить виски, и он едва не задохнулся. После выпивки компания с трудом разошлась по домам. Бедо и Бомом проводили Нини; Бомом рассчитывал воспользоваться её опьянением, но его ухаживания вновь остались безуспешными. Далее Нини захлопнет перед ним дверь."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "On avait donc bien ri et bien bu,",
+      "pronunciation": "о́̃ навэ́ до́̃к бьэ́̃ ри́ э́ бьэ́̃ бю́,",
+      "translation": "Итак, они вдоволь посмеялись и выпили,",
+      "explanation": "Avait ri и avait bu — plus-que-parfait от rire и boire. Повтор bien усиливает оба действия: вдоволь насмеялись и напились.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "mais on s’était surtout amusé de l’idée",
+      "pronunciation": "мэ́ о́̃ сэтэ́ сюрту́ тамюзэ́ дё́ лидэ́",
+      "translation": "но больше всего их позабавила мысль",
+      "explanation": "S’était amusé de — позабавился чем-либо; местоименное plus-que-parfait. On обозначает компанию и грамматически требует единственного числа. Чья это была идея, уточняется далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qu’avait eue Beaumôme de faire absorber un verre de whisky",
+      "pronunciation": "кавэ́ тю́ бомо́м дё́ фэ́р апсорбэ́ э̃ вэ́р дё́ уи́ски",
+      "translation": "Бомома заставить выпить стакан виски",
+      "explanation": "Qu’avait eue Beaumôme — инверсия подлежащего в придаточном. Eue согласовано с предшествующим прямым дополнением l’idée. Faire absorber — заставить выпить; далее назван ребёнок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "à l’enfant de Nini, au petit Jack.",
+      "pronunciation": "а́ ла̃фа́̃ дё́ нини́, о́ пёти́ джа́к.",
+      "translation": "ребёнка Нини, маленького Джека.",
+      "explanation": "À l’enfant обозначает того, кого заставили выпить. Au petit Jack уточняет того же ребёнка: Даниэля, которого Нини выдаёт за Джека.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Daniel avait failli étouffer, et même Nini",
+      "pronunciation": "даньэ́ль авэ́ фаи́ этуфэ́, э́ мэ́м нини́",
+      "translation": "Даниэль едва не задохнулся, и даже Нини",
+      "explanation": "Avait failli étouffer — едва не задохнулся; faillir + infinitif передаёт почти случившееся действие. Et même Nini начинает следующую часть предложения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "avait un instant craint de le voir",
+      "pronunciation": "авэ́ э̃ нэ̃ста́̃ крэ́̃ дё́ лё́ вуа́р",
+      "translation": "на мгновение испугалась, что он",
+      "explanation": "Avait craint — plus-que-parfait от craindre. Craindre de le voir… — бояться увидеть, как он… Le заменяет Даниэля; исход опасения раскрывается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "passer de vie à trépas.",
+      "pronunciation": "пасэ́ дё́ ви́ а́ трэпа́.",
+      "translation": "отправится на тот свет.",
+      "explanation": "Passer de vie à trépas — устойчивый книжный оборот «умереть, отправиться на тот свет». В оригинале употреблено без артиклей, форма сохранена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Mais le gosse avait fait de telles grimaces",
+      "pronunciation": "мэ́ лё́ го́с авэ́ фэ́ дё́ тэ́ль грима́с",
+      "translation": "Но малыш корчил такие гримасы,",
+      "explanation": "De telles grimaces que… — такие гримасы, что…; следствие дано далее. Avait fait — plus-que-parfait от faire. Gosse — разговорное обозначение ребёнка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "qu’il aurait été impossible au plus morose",
+      "pronunciation": "ки́ль орэ́ тэтэ́ э̃поси́бль о́ плю́ моро́з",
+      "translation": "что даже самому угрюмому было бы невозможно",
+      "explanation": "Aurait été — conditionnel passé: было бы. Au plus morose — даже самому угрюмому человеку; прилагательное употреблено как существительное. Инфинитив следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "de ne pas se tordre…",
+      "pronunciation": "дё́ нё́ па́ сё́ то́рдр…",
+      "translation": "не покатываться со смеху…",
+      "explanation": "Se tordre — буквально извиваться; здесь сокращённое se tordre de rire, покатываться со смеху. Реакция компании передаёт жестокость сцены, а не безобидную шутку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "À cette abominable scène avait succédé l’orgie habituelle.",
+      "pronunciation": "а́ сэ́т абомина́бль сэ́н авэ́ сюксэдэ́ лоржи́ абитюэ́ль.",
+      "translation": "За этой отвратительной сценой последовала обычная попойка.",
+      "explanation": "Succéder à — следовать за чем-либо. Подлежащее l’orgie habituelle стоит после avait succédé; plus-que-parfait продолжает рассказ о вечере. Orgie здесь — разгульная попойка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Hommes et femmes avaient absorbé verres sur verres,",
+      "pronunciation": "о́м э́ фа́м авэ́ тапсорбэ́ вэ́р сю́р вэ́р,",
+      "translation": "Мужчины и женщины поглощали стакан за стаканом,",
+      "explanation": "Avaient absorbé — plus-que-parfait от absorber. Verres sur verres — стакан за стаканом; содержимое названо через посуду.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "si bien qu’après avoir été mis à la porte",
+      "pronunciation": "си́ бьэ́̃ капрэ́ завуа́р этэ́ ми́ а́ ля́ по́рт",
+      "translation": "так что, после того как их выставили за дверь",
+      "explanation": "Si bien que — так что; qu’après = que + après. Après avoir été mis à la porte — после того как их выставили; пассивный infinitif passé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "du bar où l’on avait bu,",
+      "pronunciation": "дю́ ба́р у́ ло́̃ навэ́ бю́,",
+      "translation": "бара, где они пили,",
+      "explanation": "Du bar завершает mis à la porte du bar. Où вводит определение места, l’on — вариант on с добавочным l’. Avait bu — plus-que-parfait от boire.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "c’est à peine si chacun avait pu regagner son domicile.",
+      "pronunciation": "сэ́ та́ пэ́н си́ шакэ́̃ навэ́ пю́ рёганье́ со́̃ домиси́ль.",
+      "translation": "каждый едва сумел добраться до своего дома.",
+      "explanation": "C’est à peine si… — едва, с трудом; c’est сохранено в настоящем времени как в источнике. Avait pu regagner — сумел добраться обратно; domicile — жилище.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Pourtant Beaumôme et le Bedeau avaient accompagné Nini",
+      "pronunciation": "пурта́̃ бомо́м э́ лё́ бёдо́ авэ́ тако̃панье́ нини́",
+      "translation": "Однако Бомом и Бедо проводили Нини",
+      "explanation": "Avaient accompagné — plus-que-parfait от accompagner. Le Bedeau — имя-прозвище с артиклем. Jusque chez elle завершает предложение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "jusque chez elle. Il l’avaient aidée à remonter jusque chez elle.",
+      "pronunciation": "жю́скё шэ́ зэ́ль. и́ль лавэ́ эдэ́ а́ рёмо̃тэ́ жю́скё шэ́ зэ́ль.",
+      "translation": "до её квартиры. Они помогли ей подняться к себе домой.",
+      "explanation": "Jusque chez elle — к ней домой. В исходнике Il l’avaient aidée: Il не согласовано с avaient; вероятно, пропущено s в Ils. Оригинал сохранён; в переводе «они». Aidée согласовано с l’, заменяющим Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Beaumôme comptant sur l’ivresse de la jeune femme",
+      "pronunciation": "бомо́м ко̃та́̃ сю́р ливрэ́с дё́ ля́ жё́н фа́м",
+      "translation": "Бомом, рассчитывая на опьянение молодой женщины,",
+      "explanation": "Comptant sur — рассчитывая на; participe présent от compter. Бомом рассчитывает воспользоваться опьянением Нини. Главное сказуемое находится далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "ainsi que sur l’obscurité, avait espéré pouvoir",
+      "pronunciation": "э̃си́ кё́ сю́р лопскюритэ́, авэ́ тэспэрэ́ пувуа́р",
+      "translation": "а также на темноту, надеялся, что сможет",
+      "explanation": "Ainsi que — а также. Sur l’obscurité — на темноту; второе дополнение к comptant sur. Avait espéré pouvoir — надеялся, что сможет; plus-que-parfait + инфинитив.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "enfin faire sa conquête définitive, devenir son amant.",
+      "pronunciation": "а̃фэ́̃ фэ́р са́ ко̃кэ́т дэфинити́в, дёвёни́р со́̃ нама́̃.",
+      "translation": "наконец окончательно завоевать её, стать её любовником.",
+      "explanation": "Faire sa conquête — добиться её расположения, завоевать её; définitive подчёркивает желаемый окончательный успех. Devenir son amant поясняет цель Бомома.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Une fois encore, Beaumôme en avait été pour ses avances.",
+      "pronunciation": "ю́н фуа́ а̃ко́р, бомо́м а̃ навэ́ тэтэ́ пу́р сэ́ зава́̃с.",
+      "translation": "И снова ухаживания Бомома оказались напрасными.",
+      "explanation": "En être pour ses avances — остаться ни с чем после ухаживаний, напрасно оказывать знаки внимания. En avait été — plus-que-parfait от être. Une fois encore — в очередной раз.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Nini, très gaie pourtant, n’avait pas le cœur à l’amour.",
+      "pronunciation": "нини́, трэ́ гэ́ пурта́̃, навэ́ па́ лё́ кё́р а́ ляму́р.",
+      "translation": "Нини, хотя и была очень весела, было не до любви.",
+      "explanation": "Très gaie pourtant — хотя и очень весёлая. Ne pas avoir le cœur à — не быть расположенным к чему-либо, не иметь настроения. Далее Нини отвергнет Бомома.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "abominable": [
+      "абомина́бль",
+      "отвратительная"
+    ],
+    "absorber": [
+      "апсорбэ́",
+      "поглощать; здесь выпить"
+    ],
+    "absorbé": [
+      "апсорбэ́",
+      "поглощали, выпивали; причастие absorber"
+    ],
+    "accompagné": [
+      "ако̃панье́",
+      "проводили; причастие accompagner"
+    ],
+    "aidée": [
+      "эдэ́",
+      "помогли; причастие aider, согласовано с l’ — Нини"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так; ainsi que — а также"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "amusé": [
+      "амюзэ́",
+      "позабавился; причастие amuser в s’amuser"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aurait": [
+      "орэ́",
+      "вспомогательное avoir в conditionnel passé"
+    ],
+    "avaient": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait, множественное число"
+    ],
+    "avait": [
+      "авэ́",
+      "вспомогательное avoir в plus-que-parfait"
+    ],
+    "avances": [
+      "ава́̃с",
+      "ухаживания, знаки внимания"
+    ],
+    "avoir": [
+      "авуа́р",
+      "вспомогательный инфинитив avoir"
+    ],
+    "bar": [
+      "ба́р",
+      "бар"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "вдоволь, хорошо"
+    ],
+    "bu": [
+      "бю́",
+      "пили; причастие boire"
+    ],
+    "c'est": [
+      "сэ́",
+      "ce + est; это; часть оборота c’est à peine si"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chacun": [
+      "шакэ́̃",
+      "каждый"
+    ],
+    "chez": [
+      "шэ́",
+      "у; chez elle — у неё дома, к ней домой"
+    ],
+    "comptant": [
+      "ко̃та́̃",
+      "рассчитывая; participe présent от compter"
+    ],
+    "conquête": [
+      "ко̃кэ́т",
+      "завоевание; здесь покорение женщины"
+    ],
+    "craint": [
+      "крэ́̃",
+      "испугалась; причастие craindre"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце; ne pas avoir le cœur à — не быть расположенным к"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов и управления"
+    ],
+    "devenir": [
+      "дёвёни́р",
+      "стать"
+    ],
+    "domicile": [
+      "домиси́ль",
+      "жилище, дом"
+    ],
+    "donc": [
+      "до́̃к",
+      "итак, стало быть"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "définitive": [
+      "дэфинити́в",
+      "окончательная"
+    ],
+    "elle": [
+      "э́ль",
+      "она, неё"
+    ],
+    "en": [
+      "а́̃",
+      "часть en être pour ses avances — остаться ни с чем"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "снова, ещё"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "espéré": [
+      "эспэрэ́",
+      "надеялся; причастие espérer"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eue": [
+      "ю́",
+      "причастие avoir, женский род; относится к idée"
+    ],
+    "failli": [
+      "фаи́",
+      "едва не; причастие faillir перед инфинитивом"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire absorber — заставить выпить"
+    ],
+    "fait": [
+      "фэ́",
+      "делал; причастие faire"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "gaie": [
+      "гэ́",
+      "весёлая"
+    ],
+    "gosse": [
+      "го́с",
+      "малыш, ребёнок; разговорное"
+    ],
+    "grimaces": [
+      "грима́с",
+      "гримасы"
+    ],
+    "habituelle": [
+      "абитюэ́ль",
+      "обычная"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины"
+    ],
+    "il": [
+      "и́ль",
+      "в источнике Il перед avaient; вероятно, опечатка вместо Ils"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодая"
+    ],
+    "jusque": [
+      "жю́скё",
+      "в jusque chez elle — до её дома"
+    ],
+    "l'amour": [
+      "ляму́р",
+      "l’ + amour; любовь"
+    ],
+    "l'avaient": [
+      "лавэ́",
+      "l’ + avaient; её + вспомогательный avoir"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'idée": [
+      "лидэ́",
+      "l’ + idée; мысль, идея"
+    ],
+    "l'ivresse": [
+      "ливрэ́с",
+      "l’ + ivresse; опьянение"
+    ],
+    "l'obscurité": [
+      "лопскюритэ́",
+      "l’ + obscurité; темнота"
+    ],
+    "l'on": [
+      "ло́̃",
+      "вариант on с добавочным l’"
+    ],
+    "l'orgie": [
+      "лоржи́",
+      "l’ + orgie; здесь разгульная попойка"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "артикль мужского рода; в le voir — его"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mis": [
+      "ми́",
+      "причастие mettre; mis à la porte — выставлены за дверь"
+    ],
+    "morose": [
+      "моро́з",
+      "угрюмый"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имела"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение; здесь компания"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "passer": [
+      "пасэ́",
+      "перейти; passer de vie à trépas — умереть"
+    ],
+    "peine": [
+      "пэ́н",
+      "à peine — едва"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plus": [
+      "плю́",
+      "самый; часть превосходной степени"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "за; часть en être pour ses avances"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако; всё же"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "pu": [
+      "пю́",
+      "смог; причастие pouvoir"
+    ],
+    "qu'après": [
+      "капрэ́",
+      "que + après; что после"
+    ],
+    "qu'avait": [
+      "кавэ́",
+      "que + avait; относительное местоимение и вспомогательный глагол"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; здесь безличное il"
+    ],
+    "que": [
+      "кё́",
+      "часть ainsi que — а также"
+    ],
+    "regagner": [
+      "рёганье́",
+      "добраться обратно"
+    ],
+    "remonter": [
+      "рёмо̃тэ́",
+      "подняться обратно"
+    ],
+    "ri": [
+      "ри́",
+      "смеялись; причастие rire"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; вспомогательная часть местоименного plus-que-parfait"
+    ],
+    "sa": [
+      "са́",
+      "её; согласуется с conquête"
+    ],
+    "scène": [
+      "сэ́н",
+      "сцена"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть возвратного глагола"
+    ],
+    "ses": [
+      "сэ́",
+      "свои, его; относится к avances"
+    ],
+    "si": [
+      "си́",
+      "так; si bien que — так что; à peine si — едва"
+    ],
+    "son": [
+      "со́̃",
+      "свой, её; согласуется с domicile и amant"
+    ],
+    "succédé": [
+      "сюксэдэ́",
+      "последовала; причастие succéder"
+    ],
+    "sur": [
+      "сю́р",
+      "на; verres sur verres — стакан за стаканом"
+    ],
+    "surtout": [
+      "сюрту́",
+      "больше всего, особенно"
+    ],
+    "telles": [
+      "тэ́ль",
+      "такие; женский род, множественное число"
+    ],
+    "tordre": [
+      "то́рдр",
+      "скручиваться; se tordre — покатываться со смеху"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "trépas": [
+      "трэпа́",
+      "смерть; книжное"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "одна; неопределённый артикль женского рода"
+    ],
+    "verre": [
+      "вэ́р",
+      "стакан"
+    ],
+    "verres": [
+      "вэ́р",
+      "стаканы"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "whisky": [
+      "уи́ски",
+      "виски"
+    ],
+    "à": [
+      "а́",
+      "к; часть оборотов и управления"
+    ],
+    "étouffer": [
+      "этуфэ́",
+      "задохнуться"
+    ],
+    "été": [
+      "этэ́",
+      "причастие être; был, было"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "étouffer",
+      "pronunciation": "этуфэ́",
+      "translation": "задохнуться",
+      "reversePrompt": "Задохнуться; инфинитив.",
+      "reverseAnswer": "étouffer"
+    },
+    {
+      "original": "trépas",
+      "pronunciation": "трэпа́",
+      "translation": "смерть",
+      "reversePrompt": "Смерть (книжн.); существительное мужского рода, единственное число.",
+      "reverseAnswer": "trépas"
+    },
+    {
+      "original": "grimaces",
+      "pronunciation": "грима́с",
+      "translation": "гримасы",
+      "reversePrompt": "Гримасы; существительное женского рода, множественное число.",
+      "reverseAnswer": "grimaces"
+    },
+    {
+      "original": "morose",
+      "pronunciation": "моро́з",
+      "translation": "угрюмый",
+      "reversePrompt": "Угрюмый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "morose"
+    },
+    {
+      "original": "abominable",
+      "pronunciation": "абомина́бль",
+      "translation": "отвратительная",
+      "reversePrompt": "Отвратительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "abominable"
+    },
+    {
+      "original": "habituelle",
+      "pronunciation": "абитюэ́ль",
+      "translation": "обычная",
+      "reversePrompt": "Обычная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "habituelle"
+    },
+    {
+      "original": "domicile",
+      "pronunciation": "домиси́ль",
+      "translation": "жилище",
+      "reversePrompt": "Жилище, дом; существительное мужского рода, единственное число.",
+      "reverseAnswer": "domicile"
+    },
+    {
+      "original": "espéré",
+      "pronunciation": "эспэрэ́",
+      "translation": "надеялся",
+      "reversePrompt": "Надеяться; причастие прошедшего времени без вспомогательного глагола.",
+      "reverseAnswer": "espéré"
+    },
+    {
+      "original": "conquête",
+      "pronunciation": "ко̃кэ́т",
+      "translation": "завоевание",
+      "reversePrompt": "Завоевание, покорение; существительное женского рода, единственное число.",
+      "reverseAnswer": "conquête"
+    },
+    {
+      "original": "avances",
+      "pronunciation": "ава́̃с",
+      "translation": "ухаживания",
+      "reversePrompt": "Знаки внимания, ухаживания; существительное женского рода, множественное число.",
+      "reverseAnswer": "avances"
+    }
+  ],
+  "editorialExceptions": [
+    {
+      "fragmentIndex": 17,
+      "kind": "source-ambiguity",
+      "reason": "В источнике напечатано «Il l’avaient aidée»: местоимение Il единственного числа не согласовано с avaient. По контексту речь о Бомоме и Бедо, вероятно, имелось в виду Ils. Французский оригинал сохранён без исправления; в переводе использовано «они», особенность объяснена во фрагменте и подсказке к Il."
+    }
+  ]
+}
