@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 6696,
+    "end": 7793
+  },
+  "connectionNotes": [
+    "Mais tout n’est pas fini…",
+    "— C’est par les femmes, n’est-ce pas, Juve, que vous espérez encore réussir ?",
+    "à laquelle succédaient d’apitoyants petits sanglots d’enfant…",
+    "— Comment est-ce que t’as dit, sale môme…",
+    "Жюв связывает дело Гаррика с исчезновением Даниэля и ребёнком, которого Нини Гинон выдаёт за Джека. Мишель уезжает, а Жюв вновь намекает на план стать полисменом. После авторского разделителя начинается сцена с Даниэлем: ребёнок называет своё настоящее имя, и за этим следуют пощёчины и всхлипы. Далее Нини потребует, чтобы он называл себя Джеком."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— C’est par les femmes, n’est-ce pas, Juve, que vous espérez encore réussir ?",
+      "pronunciation": "— сэ́ па́р лэ́ фа́м, нэ́с па́, жю́в, кё́ ву́ зэспэрэ́ а̃ко́р рэюси́р ?",
+      "translation": "— Вы всё ещё надеетесь добиться успеха с помощью женщин, не так ли, Жюв?",
+      "explanation": "C’est par… que… — выделительная конструкция: именно с помощью женщин. N’est-ce pas — «не так ли?». Espérez — présent от espérer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Par les femmes, reprit le maître policier",
+      "pronunciation": "— па́р лэ́ фа́м, рёпри́ лё́ мэ́тр полисье́",
+      "translation": "— С помощью женщин, — подхватил опытный сыщик",
+      "explanation": "Reprit — passé simple от reprendre: подхватил разговор. Le maître policier — опытный, выдающийся сыщик, то есть Жюв; реплика продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "d’un air énigmatique, oui, peut-être…",
+      "pronunciation": "дэ̃ нэ́р энигмати́к, уи́, пётэ́тр…",
+      "translation": "с загадочным видом, — да, возможно…",
+      "explanation": "D’un air énigmatique — с загадочным видом. Peut-être — возможно. Жюв отвечает уклончиво.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "À l’affaire concernant Garrick, se trouve jointe une autre affaire,",
+      "pronunciation": "а́ лафэ́р ко̃сэрна́̃ гари́к, сё́ тру́в жуэ́̃т ю́н о́тр афэ́р,",
+      "translation": "К делу Гаррика примыкает ещё одно дело,",
+      "explanation": "À l’affaire… se trouve jointe une autre affaire — инверсия: подлежащее une autre affaire стоит после сказуемого. Jointe согласовано с affaire.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "encore plus compliquée que la police néglige à tort.",
+      "pronunciation": "а̃ко́р плю́ ко̃пликэ́ кё́ ля́ поли́с нэгли́ж а́ то́р.",
+      "translation": "ещё более запутанное, которым полиция напрасно пренебрегает.",
+      "explanation": "Que заменяет affaire как прямое дополнение к néglige. À tort — ошибочно, напрасно. Encore plus compliquée — ещё более сложное дело.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Vous savez, Michel, que Françoise Lemercier pleure toujours",
+      "pronunciation": "ву́ савэ́, мишэ́ль, кё́ фра̃суа́з лёмэрсье́ плё́р тужу́р",
+      "translation": "Вы знаете, Мишель, что Франсуаза Лемерсье по-прежнему оплакивает",
+      "explanation": "Vous savez que… — вы знаете, что… Pleurer здесь переходный глагол: оплакивать что-либо. Дополнение следует далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "la disparition de son petit garçon Daniel…",
+      "pronunciation": "ля́ диспарисьо́̃ дё́ со́̃ пёти́ гарсо́̃ даньэ́ль…",
+      "translation": "исчезновение своего маленького сына Даниэля…",
+      "explanation": "Son petit garçon — её маленький сын; son согласуется с garçon, а не с полом матери. Daniel — Даниэль.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Vous savez, aussi, que Nini Guinon exhibe partout",
+      "pronunciation": "ву́ савэ́, оси́, кё́ нини́ гино́̃ эгзи́б парту́",
+      "translation": "Вы знаете также, что Нини Гинон повсюду показывает",
+      "explanation": "Exhiber — выставлять напоказ, демонстрировать. Partout — повсюду. Далее уточняются манера и предмет этого показа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "avec une ostentation marquée un enfant",
+      "pronunciation": "авэ́к ю́н оста̃тасьо́̃ маркэ́ э̃ на̃фа́̃",
+      "translation": "с подчёркнутой демонстративностью ребёнка,",
+      "explanation": "Avec une ostentation marquée — с подчёркнутой демонстративностью. Marquée согласовано с ostentation. Определение ребёнка продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qu’elle prétend être son fils, son fils Jack.",
+      "pronunciation": "кэ́ль прэта́̃ дэ́тр со́̃ фи́с, со́̃ фи́с джа́к.",
+      "translation": "которого выдаёт за своего сына, своего сына Джека.",
+      "explanation": "Prétendre être — утверждать, что являешься кем-либо; здесь Нини утверждает, будто ребёнок — её сын. Повтор son fils подчёркивает настойчивость этой версии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Juve, murmura Michel, Juve, je vous en prie",
+      "pronunciation": "— жю́в, мюрмюра́ мишэ́ль, жю́в, жё́ ву́ за̃ при́",
+      "translation": "— Жюв, — пробормотал Мишель, — Жюв, прошу вас,",
+      "explanation": "Murmura — passé simple от murmurer, пробормотал. Je vous en prie — прошу вас; просьба продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "tenez-moi au courant, qu’allez-vous faire ?",
+      "pronunciation": "тёнэ́-муа́ о́ кура́̃, калэ́-ву́ фэ́р ?",
+      "translation": "держите меня в курсе: что вы собираетесь делать?",
+      "explanation": "Tenir quelqu’un au courant — держать кого-либо в курсе. Tenez-moi — повелительное наклонение с местоимением. Qu’allez-vous faire — что вы собираетесь делать?",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Pour toute réponse, le policier prit la main de Michel,",
+      "pronunciation": "пу́р ту́т рэпо́̃с, лё́ полисье́ при́ ля́ мэ́̃ дё́ мишэ́ль,",
+      "translation": "Вместо ответа сыщик взял Мишеля за руку,",
+      "explanation": "Pour toute réponse — вместо ответа. Prit — passé simple от prendre. Prendre la main de quelqu’un — взять кого-либо за руку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "la serra cordialement. Le train lentement s’ébranlait, sans bruit, sans secousses.",
+      "pronunciation": "ля́ сэра́ кордьяльма́̃. лё́ трэ́̃ ла̃тма́̃ сэбра̃лэ́, са́̃ брюи́, са́̃ сёку́с.",
+      "translation": "сердечно пожал её. Поезд медленно тронулся, без шума и толчков.",
+      "explanation": "La заменяет la main. Serra — passé simple от serrer. S’ébranlait — imparfait: поезд приходил в движение. Sans secousses — без толчков.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Et Juve prononça une dernière phrase :",
+      "pronunciation": "э́ жю́в проно̃са́ ю́н дэрнье́р фра́з :",
+      "translation": "И Жюв произнёс последнюю фразу:",
+      "explanation": "Prononça — passé simple от prononcer. Dernière — последняя в этом разговоре: поезд уже трогается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Je vous ai dit que le meilleur moyen",
+      "pronunciation": "— жё́ ву́ зэ́ ди́ кё́ лё́ мэйё́р муайэ́̃",
+      "translation": "— Я вам сказал, что лучший способ",
+      "explanation": "Je vous ai dit — я вам сказал, passé composé. Que вводит придаточное; характеристика лучшего способа продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "pour passer inaperçu en Angleterre, c’était de devenir policeman…",
+      "pronunciation": "пу́р пасэ́ инапэрсю́ а̃ на̃глётэ́р, сэтэ́ дё́ дёвёни́р полисмэ́н…",
+      "translation": "остаться незамеченным в Англии — это стать полисменом…",
+      "explanation": "Passer inaperçu — остаться незамеченным. C’était de devenir… раскрывает содержание meilleur moyen: стать полисменом. Policeman — английское заимствование в тексте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je vous répète, Michel, que j’ai mon idée…",
+      "pronunciation": "жё́ ву́ рэпэ́т, мишэ́ль, кё́ жэ́ мо́̃ нидэ́…",
+      "translation": "повторяю вам, Мишель, у меня есть свой замысел…",
+      "explanation": "Avoir son idée — иметь собственный замысел. J’ai mon idée — Жюв намекает на план, но не объясняет его Мишелю.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Comment t’appelles-tu ?",
+      "pronunciation": "— кома́̃ тапэ́ль-тю́ ?",
+      "translation": "— Как тебя зовут?",
+      "explanation": "После авторского разделителя начинается другая сцена. T’appelles-tu — инверсия tu t’appelles. Вопрос обращён к ребёнку.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 20,
+      "original": "— Daniel…",
+      "pronunciation": "— даньэ́ль…",
+      "translation": "— Даниэль…",
+      "explanation": "Ребёнок называет себя Даниэлем. Короткая самостоятельная реплика сохранена целиком; далее рассказчик описывает реакцию на этот ответ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "À chaque fois, le bruit d’une gifle magistrale retentissait,",
+      "pronunciation": "а́ ша́к фуа́, лё́ брюи́ дю́н жи́фль мажистра́ль рёта̃тисэ́,",
+      "translation": "Каждый раз раздавался звук увесистой пощёчины,",
+      "explanation": "Imparfait retentissait передаёт повторяемость: каждый раз раздавался звук. Gifle magistrale — увесистая пощёчина; magistrale здесь усилительное определение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à laquelle succédaient d’apitoyants petits sanglots d’enfant…",
+      "pronunciation": "а́ лякэ́ль сюксэдэ́ дапитуа́я̃ пёти́ са̃гло́ да̃фа́̃…",
+      "translation": "за которой следовали жалобные детские всхлипы…",
+      "explanation": "À laquelle относится к gifle. Succéder à — следовать за чем-либо; подлежащее sanglots стоит после глагола. D’apitoyants — de перед прилагательным во множественном числе; речь о вызывающих жалость детских всхлипах.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "ai": [
+      "э́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "air": [
+      "э́р",
+      "вид, выражение лица"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; ce + est, часть выделительной конструкции"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; здесь связывает способ и действие"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "compliquée": [
+      "ко̃пликэ́",
+      "сложная, запутанная"
+    ],
+    "concernant": [
+      "ко̃сэрна́̃",
+      "касающийся"
+    ],
+    "cordialement": [
+      "кордьяльма́̃",
+      "сердечно"
+    ],
+    "courant": [
+      "кура́̃",
+      "au courant — в курсе"
+    ],
+    "d'apitoyants": [
+      "дапитуа́я̃",
+      "de + apitoyants; жалобных, вызывающих жалость"
+    ],
+    "d'enfant": [
+      "да̃фа́̃",
+      "de + enfant; ребёнка, детские"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; в выражении d’un air — с видом"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "предлог принадлежности; частица перед инфинитивом"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последняя"
+    ],
+    "devenir": [
+      "дёвёни́р",
+      "стать"
+    ],
+    "disparition": [
+      "диспарисьо́̃",
+      "исчезновение"
+    ],
+    "dit": [
+      "ди́",
+      "сказал; причастие dire"
+    ],
+    "en": [
+      "а́̃",
+      "местоимение в обороте je vous en prie — прошу вас"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; по-прежнему"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "espérez": [
+      "эспэрэ́",
+      "надеетесь"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exhibe": [
+      "эгзи́б",
+      "выставляет напоказ"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "garçon": [
+      "гарсо́̃",
+      "мальчик; здесь сын"
+    ],
+    "gifle": [
+      "жи́фль",
+      "пощёчина"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "idée": [
+      "идэ́",
+      "идея, замысел"
+    ],
+    "inaperçu": [
+      "инапэрсю́",
+      "незамеченный"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jointe": [
+      "жуэ́̃т",
+      "присоединённая"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'affaire": [
+      "лафэ́р",
+      "l’ + affaire; дело"
+    ],
+    "la": [
+      "ля́",
+      "артикль женского рода; во фрагменте 14 — её, руку"
+    ],
+    "laquelle": [
+      "лякэ́ль",
+      "которая; à laquelle — за которой"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "magistrale": [
+      "мажистра́ль",
+      "увесистая, сильная"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука, кисть"
+    ],
+    "marquée": [
+      "маркэ́",
+      "подчёркнутая"
+    ],
+    "maître": [
+      "мэ́тр",
+      "мастер; здесь опытный сыщик"
+    ],
+    "meilleur": [
+      "мэйё́р",
+      "лучший"
+    ],
+    "michel": [
+      "мишэ́ль",
+      "Мишель"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "moyen": [
+      "муайэ́̃",
+      "способ"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "пробормотал; passé simple от murmurer"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "начало оборота n’est-ce pas — не так ли"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "néglige": [
+      "нэгли́ж",
+      "пренебрегает"
+    ],
+    "ostentation": [
+      "оста̃тасьо́̃",
+      "демонстративность"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "через; здесь с помощью"
+    ],
+    "partout": [
+      "парту́",
+      "повсюду"
+    ],
+    "pas": [
+      "па́",
+      "часть вопросительного оборота n’est-ce pas"
+    ],
+    "passer": [
+      "пасэ́",
+      "проходить; passer inaperçu — остаться незамеченным"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "petits": [
+      "пёти́",
+      "маленькие; здесь детские"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "phrase": [
+      "фра́з",
+      "фраза"
+    ],
+    "pleure": [
+      "плё́р",
+      "оплакивает"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policeman": [
+      "полисмэ́н",
+      "полисмен"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский, сыщик"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour toute réponse — вместо ответа"
+    ],
+    "prie": [
+      "при́",
+      "прошу; présent от prier"
+    ],
+    "prit": [
+      "при́",
+      "взял; passé simple от prendre"
+    ],
+    "prononça": [
+      "проно̃са́",
+      "произнёс; passé simple от prononcer"
+    ],
+    "prétend": [
+      "прэта́̃",
+      "утверждает, заявляет"
+    ],
+    "qu'allez-vous": [
+      "калэ́-ву́",
+      "que + allez-vous; что вы собираетесь"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; которого она"
+    ],
+    "que": [
+      "кё́",
+      "что; который; часть выделительной конструкции"
+    ],
+    "reprit": [
+      "рёпри́",
+      "подхватил разговор; passé simple от reprendre"
+    ],
+    "retentissait": [
+      "рёта̃тисэ́",
+      "раздавался; imparfait от retentir"
+    ],
+    "réponse": [
+      "рэпо́̃с",
+      "ответ"
+    ],
+    "répète": [
+      "рэпэ́т",
+      "повторяю"
+    ],
+    "réussir": [
+      "рэюси́р",
+      "добиться успеха"
+    ],
+    "s'ébranlait": [
+      "сэбра̃лэ́",
+      "трогался; imparfait от s’ébranler"
+    ],
+    "sanglots": [
+      "са̃гло́",
+      "всхлипы"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savez": [
+      "савэ́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "часть возвратного глагола se trouver"
+    ],
+    "secousses": [
+      "сёку́с",
+      "толчки"
+    ],
+    "serra": [
+      "сэра́",
+      "пожал; passé simple от serrer"
+    ],
+    "son": [
+      "со́̃",
+      "его, её; согласуется с последующим существительным"
+    ],
+    "succédaient": [
+      "сюксэдэ́",
+      "следовали; imparfait от succéder"
+    ],
+    "t'appelles-tu": [
+      "тапэ́ль-тю́",
+      "как тебя зовут; инверсия tu t’appelles"
+    ],
+    "tenez-moi": [
+      "тёнэ́-муа́",
+      "держите меня; повелительная форма tenir с местоимением"
+    ],
+    "tort": [
+      "то́р",
+      "неправота; à tort — ошибочно, напрасно"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всё ещё, по-прежнему"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; pour toute réponse — вместо ответа"
+    ],
+    "train": [
+      "трэ́̃",
+      "поезд"
+    ],
+    "trouve": [
+      "тру́в",
+      "se trouve jointe — оказывается присоединённой"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас; вам"
+    ],
+    "à": [
+      "а́",
+      "к; в; часть устойчивых оборотов"
+    ],
+    "énigmatique": [
+      "энигмати́к",
+      "загадочный"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "énigmatique",
+      "pronunciation": "энигмати́к",
+      "translation": "загадочный",
+      "reversePrompt": "Загадочный; прилагательное, единственное число.",
+      "reverseAnswer": "énigmatique"
+    },
+    {
+      "original": "jointe",
+      "pronunciation": "жуэ́̃т",
+      "translation": "присоединённая",
+      "reversePrompt": "Присоединённая; причастие женского рода, единственное число.",
+      "reverseAnswer": "jointe"
+    },
+    {
+      "original": "néglige",
+      "pronunciation": "нэгли́ж",
+      "translation": "пренебрегает",
+      "reversePrompt": "Пренебрегает; глагол, настоящее время, третье лицо единственного числа.",
+      "reverseAnswer": "néglige"
+    },
+    {
+      "original": "ostentation",
+      "pronunciation": "оста̃тасьо́̃",
+      "translation": "демонстративность",
+      "reversePrompt": "Демонстративность; существительное женского рода, единственное число.",
+      "reverseAnswer": "ostentation"
+    },
+    {
+      "original": "marquée",
+      "pronunciation": "маркэ́",
+      "translation": "подчёркнутая",
+      "reversePrompt": "Подчёркнутая; причастие женского рода, единственное число.",
+      "reverseAnswer": "marquée"
+    },
+    {
+      "original": "main",
+      "pronunciation": "мэ́̃",
+      "translation": "рука",
+      "reversePrompt": "Рука, кисть; существительное женского рода, единственное число.",
+      "reverseAnswer": "main"
+    },
+    {
+      "original": "cordialement",
+      "pronunciation": "кордьяльма́̃",
+      "translation": "сердечно",
+      "reversePrompt": "Сердечно; наречие.",
+      "reverseAnswer": "cordialement"
+    },
+    {
+      "original": "secousses",
+      "pronunciation": "сёку́с",
+      "translation": "толчки",
+      "reversePrompt": "Толчки; существительное женского рода, множественное число.",
+      "reverseAnswer": "secousses"
+    },
+    {
+      "original": "gifle",
+      "pronunciation": "жи́фль",
+      "translation": "пощёчина",
+      "reversePrompt": "Пощёчина; существительное женского рода, единственное число.",
+      "reverseAnswer": "gifle"
+    },
+    {
+      "original": "sanglots",
+      "pronunciation": "са̃гло́",
+      "translation": "всхлипы",
+      "reversePrompt": "Всхлипы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "sanglots"
+    }
+  ],
+  "editorialExceptions": []
+}
