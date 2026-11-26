@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 1221,
+    "end": 2384
+  },
+  "connectionNotes": [
+    "en allure d’ombres chinoises.",
+    "Un silence absolu régnait alentour.",
+    "— Je vous dirais de montrer votre carte, déclara-t-il.",
+    "Il achevait à peine sa phrase que son vœu était exaucé.",
+    "Рассказчик описывает тишину глухого квартала, нарушаемую лишь далёким шумом кошачьей охоты на крыс. Полисмен и штатский подходят вплотную и меряют друг друга взглядами; угроза ареста штатского не пугает, и рассказчик гадает, не пользуется ли он снисхождением полиции. Штатский насмешливо спрашивает, что сказал бы полисмен, будь он детективом Шепардом из Совета пятерых, и полисмен невозмутимо требует показать удостоверение. В следующей части требование будет тут же исполнено."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Un silence absolu régnait alentour.",
+      "pronunciation": "э́̃ сила́̃с апсолю́ рэнье́ ала̃ту́р.",
+      "translation": "Вокруг царила абсолютная тишина.",
+      "explanation": "Régnait — imparfait от régner: царила. Alentour — вокруг; фраза описывает обстановку после диалога из части 1.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "À peine, de temps en temps, une rumeur sourde",
+      "pronunciation": "а́ пэ́н, дё́ та́̃ за̃ та́̃, ю́н рюмё́р су́рд",
+      "translation": "Лишь изредка, время от времени, глухой гул",
+      "explanation": "À peine здесь — «едва, лишь изредка»; de temps en temps — время от времени. Rumeur sourde — глухой гул. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "se percevait-elle au loin, ou encore le bruit",
+      "pronunciation": "сё́ пэрсёвэ́-тэ́ль о́ луэ́̃, у́ а̃ко́р лё́ брюи́",
+      "translation": "доносился издалека, или же шум",
+      "explanation": "Se percevait-elle — инверсия после à peine: «ощущался, слышался». Au loin — вдали; ou encore — или же ещё.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "d’une course effrénée, d’une bataille que les chats",
+      "pronunciation": "дю́н ку́рс эфрэнэ́, дю́н бата́й кё́ лэ́ ша́",
+      "translation": "бешеной погони, битвы, которую кошки",
+      "explanation": "Le bruit d’une course effrénée, d’une bataille — «шум бешеной погони, драки»; que относится к bataille: которую вели кошки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de la Cité livraient aux innombrables rats",
+      "pronunciation": "дё́ ля́ ситэ́ ливрэ́ о́ зино̃бра́бль ра́",
+      "translation": "Сити вели с бесчисленными крысами,",
+      "explanation": "La Cité — Сити, старая часть Лондона. Livrer une bataille à — вести бой с кем-либо; aux innombrables rats — с бесчисленными крысами.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui pullulent dans le quartier pauvre et populeux de Londres.",
+      "pronunciation": "ки́ пюлю́ль да́̃ лё́ картье́ по́вр э́ попюлё́ дё́ ло́̃др.",
+      "translation": "кишащими в бедном и многолюдном квартале Лондона.",
+      "explanation": "Qui pullulent — «которые кишат»; pulluler — размножаться в огромном количестве. Quartier pauvre et populeux — бедный многолюдный квартал.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le policeman et le civil s’étaient rapprochés l’un de l’autre,",
+      "pronunciation": "лё́ поли́смэн э́ лё́ сиви́ль сэтэ́ рапрошэ́ лэ́̃ дё́ ло́тр,",
+      "translation": "Полисмен и штатский сошлись друг к другу вплотную,",
+      "explanation": "S’étaient rapprochés — plus-que-parfait от se rapprocher: сблизились. L’un de l’autre — друг к другу, вплотную.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et tout en parlant à mi-voix,",
+      "pronunciation": "э́ ту́ та̃ парла́̃ а́ ми-вуа́,",
+      "translation": "и, говоря вполголоса,",
+      "explanation": "Tout en parlant — «говоря при этом» (tout en + participe présent). À mi-voix — вполголоса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "comme s’ils redoutaient d’être entendus, ils s’étaient toisés du regard.",
+      "pronunciation": "ко́м си́ль рёдутэ́ дэ́тр а̃та̃дю́, и́ль сэтэ́ туазэ́ дю́ рёга́р.",
+      "translation": "словно боялись, что их услышат, они оглядели друг друга.",
+      "explanation": "Comme s’ils redoutaient — «как будто боялись»; d’être entendus — что их услышат. S’étaient toisés du regard — оглядели друг друга.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Désormais, les deux hommes étaient à se toucher,",
+      "pronunciation": "дэзормэ́, лэ́ дё́ зо́м этэ́ а́ сё́ тушэ́,",
+      "translation": "Теперь оба стояли почти вплотную,",
+      "explanation": "Désormais — теперь, с этого момента. Être à se toucher — стоять так близко, что почти касаются.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "s’observant les yeux dans les yeux, cherchant à se comprendre.",
+      "pronunciation": "собсэрва́̃ лэ́ зьё́ да́̃ лэ́ зьё́, шэрша́̃ а́ сё́ ко̃пра́̃др.",
+      "translation": "глядя друг другу в глаза, стараясь понять друг друга.",
+      "explanation": "S’observant les yeux dans les yeux — «наблюдая друг за другом глаза в глаза»; cherchant à se comprendre — стараясь понять друг друга.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "La menace du policeman n’avait pas paru effrayer outre mesure son interlocuteur.",
+      "pronunciation": "ля́ мёна́с дю́ поли́смэн навэ́ па́ парю́ эфрэйе́ у́тр мёзю́р со́̃ э̃тэрлокютё́р.",
+      "translation": "Угроза полисмена, похоже, ничуть не испугала его собеседника.",
+      "explanation": "N’avait pas paru effrayer — «не показалась пугающей»; outre mesure — чрезмерно, сверх меры. Interlocuteur — собеседник.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Ce personnage ironique, qui semblait insuffisamment respecter l’autorité,",
+      "pronunciation": "сё́ пэрсона́ж иро́ник, ки́ са̃блэ́ э̃сюфизама́̃ рэспэктэ́ лоторитэ́,",
+      "translation": "Этот ироничный человек, явно недостаточно уважавший власть,",
+      "explanation": "Insuffisamment respecter l’autorité — «недостаточно уважать власть». Qui semblait… — «который, казалось, …». Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "synthétisée par l’uniforme, avait sans doute l’habitude de se faire arrêter,",
+      "pronunciation": "сэ̃тэтизэ́ па́р люнифо́рм, авэ́ са́̃ ду́т лабитю́д дё́ сё́ фэ́р арэтэ́,",
+      "translation": "воплощённую в мундире, наверняка привык, что его арестовывают,",
+      "explanation": "Synthétisée par l’uniforme — «воплощённую в мундире»; avait l’habitude de se faire arrêter — «привык, что его арестовывают». Sans doute — вероятно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et ne craignait rien.",
+      "pronunciation": "э́ нё́ крэньэ́ рьэ́̃.",
+      "translation": "и ничего не боялся.",
+      "explanation": "Ne craignait rien — «ничего не боялся». Короткое завершение предыдущей фразы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Ou alors avait-il droit à l’indulgence de la police ?",
+      "pronunciation": "у́ ало́р авэ́-ти́ль друа́ а́ э̃дюлжа́̃с дё́ ля́ поли́с ?",
+      "translation": "А может, он имел право на снисхождение полиции?",
+      "explanation": "Avait-il droit à — инверсия: «имел ли он право на»; indulgence de la police — снисхождение полиции. Вопросительный знак отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Cette dernière hypothèse devait être la bonne.",
+      "pronunciation": "сэ́т дэрнье́р ипотэ́з дёвэ́ э́тр ля́ бо́н.",
+      "translation": "Эта последняя догадка, должно быть, была верной.",
+      "explanation": "Devait être la bonne — «должна была быть верной», то есть, скорее всего, верна. Dernière — последняя, из предложенных догадок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le civil se pencha à l’oreille du policeman,",
+      "pronunciation": "лё́ сиви́ль сё́ па̃ша́ а́ лорэ́й дю́ поли́смэн,",
+      "translation": "Штатский наклонился к уху полисмена",
+      "explanation": "Se pencher à l’oreille de — наклониться к уху. Passé simple pencha вводит быстрое действие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et d’une voix railleuse, souffla :",
+      "pronunciation": "э́ дю́н вуа́ райё́з, суфла́ :",
+      "translation": "и насмешливым голосом прошептал:",
+      "explanation": "D’une voix railleuse — насмешливым голосом; souffla — прошептал (passé simple souffler). Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Que diriez-vous si j’étais Shepard ? détective, membre du Conseil des Cinq ?",
+      "pronunciation": "— кё́ дирьэ́-ву́ си́ жэтэ́ шэ́пэрд ? дэтэкти́в, ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к ?",
+      "translation": "— Что бы вы сказали, если бы я был Шепард? сыщик, член Совета пятерых?",
+      "explanation": "Que diriez-vous si j’étais… — «что бы вы сказали, если бы я был…»; Shepard — детектив; Conseil des Cinq — Совет пятерых. Вопросов в реплике два.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Le policeman ne sourcilla pas :",
+      "pronunciation": "лё́ поли́смэн нё́ сурсия́ па́ :",
+      "translation": "Полисмен не нахмурился:",
+      "explanation": "Ne sourcilla pas — и бровью не повёл, не нахмурился; sourciller — passé simple. Двоеточие вводит ответ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Je vous dirais de montrer votre carte, déclara-t-il.",
+      "pronunciation": "— жё́ ву́ дирэ́ дё́ мо̃тре́ во́тр ка́рт, дэкляра́-ти́ль.",
+      "translation": "— Я бы сказал вам предъявить удостоверение, — заявил он.",
+      "explanation": "Je vous dirais de montrer — «я бы сказал вам предъявить»; carte — удостоверение. Déclara-t-il — инверсия после прямой речи: «заявил он».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absolu": [
+      "апсолю́",
+      "абсолютный"
+    ],
+    "alentour": [
+      "ала̃ту́р",
+      "вокруг"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда; ou alors — или же"
+    ],
+    "arrêter": [
+      "арэтэ́",
+      "арестовывать"
+    ],
+    "au": [
+      "о́",
+      "à + le; au loin — вдали"
+    ],
+    "aux": [
+      "о́",
+      "à + les; с, для"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательное avoir"
+    ],
+    "avait-il": [
+      "авэ́-ти́ль",
+      "имел ли он; инверсия"
+    ],
+    "bataille": [
+      "бата́й",
+      "битва, драка"
+    ],
+    "bonne": [
+      "бо́н",
+      "верная, хорошая"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум"
+    ],
+    "carte": [
+      "ка́рт",
+      "карточка, удостоверение"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chats": [
+      "ша́",
+      "кошки, коты"
+    ],
+    "cherchant": [
+      "шэрша́̃",
+      "стараясь; participe présent chercher"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "cité": [
+      "ситэ́",
+      "Сити, старая часть Лондона"
+    ],
+    "civil": [
+      "сиви́ль",
+      "штатский, человек в штатском"
+    ],
+    "comme": [
+      "ко́м",
+      "как; comme si — как будто"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "course": [
+      "ку́рс",
+      "бег, погоня"
+    ],
+    "craignait": [
+      "крэньэ́",
+      "боялся; imparfait craindre"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последняя"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была; здесь — вероятно, наверняка"
+    ],
+    "dirais": [
+      "дирэ́",
+      "сказал бы; conditionnel dire"
+    ],
+    "diriez-vous": [
+      "дирьэ́-ву́",
+      "сказали бы вы; conditionnel dire с инверсией"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du regard — взглядом"
+    ],
+    "déclara-t-il": [
+      "дэкляра́-ти́ль",
+      "заявил он; passé simple + инверсия после прямой речи"
+    ],
+    "désormais": [
+      "дэзормэ́",
+      "теперь, отныне"
+    ],
+    "détective": [
+      "дэтэкти́в",
+      "сыщик, детектив"
+    ],
+    "effrayer": [
+      "эфрэйе́",
+      "испугать"
+    ],
+    "effrénée": [
+      "эфрэнэ́",
+      "бешеная, неистовая; женский род"
+    ],
+    "en": [
+      "а́̃",
+      "в; часть de temps en temps; tout en parlant — говоря при этом"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; ou encore — или же ещё"
+    ],
+    "entendus": [
+      "а̃та̃дю́",
+      "услышанными; причастие entendre, мн. число"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; se faire arrêter — дать себя арестовать"
+    ],
+    "hommes": [
+      "о́м",
+      "люди, мужчины"
+    ],
+    "hypothèse": [
+      "ипотэ́з",
+      "предположение, догадка"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "innombrables": [
+      "ино̃бра́бль",
+      "бесчисленные"
+    ],
+    "insuffisamment": [
+      "э̃сюфизама́̃",
+      "недостаточно"
+    ],
+    "interlocuteur": [
+      "э̃тэрлокютё́р",
+      "собеседник"
+    ],
+    "ironique": [
+      "иро́ник",
+      "ироничный"
+    ],
+    "j'étais": [
+      "жэтэ́",
+      "je + étais; я был бы; imparfait после si"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'autorité": [
+      "лоторитэ́",
+      "l’ + autorité; власть"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'habitude": [
+      "лабитю́д",
+      "l’ + habitude; привычка"
+    ],
+    "l'indulgence": [
+      "э̃дюлжа́̃с",
+      "l’ + indulgence; снисхождение"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "l’ + oreille; ухо"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один; l’un de l’autre — друг к другу"
+    ],
+    "l'uniforme": [
+      "люнифо́рм",
+      "l’ + uniforme; мундир, форма"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "livraient": [
+      "ливрэ́",
+      "вели; imparfait livrer; livrer bataille — вести бой"
+    ],
+    "loin": [
+      "луэ́̃",
+      "далеко; au loin — вдали, издалека"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член"
+    ],
+    "menace": [
+      "мёна́с",
+      "угроза"
+    ],
+    "mesure": [
+      "мёзю́р",
+      "мера"
+    ],
+    "mi-voix": [
+      "ми-вуа́",
+      "à mi-voix — вполголоса"
+    ],
+    "montrer": [
+      "мо̃тре́",
+      "показать, предъявить"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "ou": [
+      "у́",
+      "или; ou encore — или же"
+    ],
+    "outre": [
+      "у́тр",
+      "сверх; outre mesure — чрезмерно"
+    ],
+    "par": [
+      "па́р",
+      "посредством; в"
+    ],
+    "parlant": [
+      "парла́̃",
+      "говоря; participe présent parler"
+    ],
+    "paru": [
+      "парю́",
+      "показалась; причастие paraître"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный"
+    ],
+    "peine": [
+      "пэ́н",
+      "трудность; à peine — едва, лишь изредка"
+    ],
+    "pencha": [
+      "па̃ша́",
+      "наклонился; passé simple se pencher"
+    ],
+    "percevait-elle": [
+      "пэрсёвэ́-тэ́ль",
+      "ощущалась ли; инверсия se percevait — слышалась"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж, человек"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен, английский полицейский"
+    ],
+    "populeux": [
+      "попюлё́",
+      "многолюдный"
+    ],
+    "pullulent": [
+      "пюлю́ль",
+      "кишат; présent pulluler"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал, район"
+    ],
+    "que": [
+      "кё́",
+      "что; который; здесь — которую"
+    ],
+    "qui": [
+      "ки́",
+      "который; которые"
+    ],
+    "railleuse": [
+      "райё́з",
+      "насмешливая; женский род"
+    ],
+    "rapprochés": [
+      "рапрошэ́",
+      "сблизились; причастие se rapprocher, мн. число"
+    ],
+    "rats": [
+      "ра́",
+      "крысы"
+    ],
+    "redoutaient": [
+      "рёдутэ́",
+      "боялись; imparfait redouter"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "respecter": [
+      "рэспэктэ́",
+      "уважать"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего"
+    ],
+    "rumeur": [
+      "рюмё́р",
+      "глухой шум, гул"
+    ],
+    "régnait": [
+      "рэнье́",
+      "царила; imparfait régner"
+    ],
+    "s'ils": [
+      "си́ль",
+      "si + ils; comme s’ils — как будто они"
+    ],
+    "s'observant": [
+      "собсэрва́̃",
+      "наблюдая друг за другом; participe présent s’observer"
+    ],
+    "s'étaient": [
+      "сэтэ́",
+      "se + étaient; вспомогательная часть plus-que-parfait"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans doute — вероятно"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть возвратных глаголов"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казался; imparfait sembler"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silence": [
+      "сила́̃с",
+      "тишина"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souffla": [
+      "суфла́",
+      "прошептал; passé simple souffler"
+    ],
+    "sourcilla": [
+      "сурсия́",
+      "нахмурился; passé simple sourciller; ne sourcilla pas — и бровью не повёл"
+    ],
+    "sourde": [
+      "су́рд",
+      "глухая, приглушённая; женский род"
+    ],
+    "synthétisée": [
+      "сэ̃тэтизэ́",
+      "воплощённая; причастие synthétiser, женский род"
+    ],
+    "temps": [
+      "та́̃",
+      "время; de temps en temps — время от времени"
+    ],
+    "toisés": [
+      "туазэ́",
+      "оглядели; причастие toiser; s’étaient toisés — оглядели друг друга"
+    ],
+    "toucher": [
+      "тушэ́",
+      "касаться; être à se toucher — стоять вплотную"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout en parlant — говоря при этом"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваше"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вам"
+    ],
+    "yeux": [
+      "зьё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "в, к; часть оборотов: à peine — едва, à mi-voix — вполголоса"
+    ],
+    "étaient": [
+      "этэ́",
+      "были; imparfait être"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "rumeur",
+      "pronunciation": "рюмё́р",
+      "translation": "гул",
+      "reversePrompt": "Глухой шум, гул; существительное женского рода, ед. число.",
+      "reverseAnswer": "rumeur"
+    },
+    {
+      "original": "sourde",
+      "pronunciation": "су́рд",
+      "translation": "глухая",
+      "reversePrompt": "Глухая, приглушённая; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "sourde"
+    },
+    {
+      "original": "effrénée",
+      "pronunciation": "эфрэнэ́",
+      "translation": "бешеная",
+      "reversePrompt": "Бешеная, неистовая; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "effrénée"
+    },
+    {
+      "original": "pullulent",
+      "pronunciation": "пюлю́ль",
+      "translation": "кишат",
+      "reversePrompt": "Кишат, во множестве водятся; глагол, настоящее время, 3-е лицо мн. числа.",
+      "reverseAnswer": "pullulent"
+    },
+    {
+      "original": "populeux",
+      "pronunciation": "попюлё́",
+      "translation": "многолюдный",
+      "reversePrompt": "Многолюдный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "populeux"
+    },
+    {
+      "original": "redoutaient",
+      "pronunciation": "рёдутэ́",
+      "translation": "опасались",
+      "reversePrompt": "Опасались, боялись; глагол, imparfait, 3-е лицо мн. числа.",
+      "reverseAnswer": "redoutaient"
+    },
+    {
+      "original": "interlocuteur",
+      "pronunciation": "э̃тэрлокютё́р",
+      "translation": "собеседник",
+      "reversePrompt": "Собеседник; существительное мужского рода, ед. число.",
+      "reverseAnswer": "interlocuteur"
+    },
+    {
+      "original": "insuffisamment",
+      "pronunciation": "э̃сюфизама́̃",
+      "translation": "недостаточно",
+      "reversePrompt": "Недостаточно; наречие.",
+      "reverseAnswer": "insuffisamment"
+    },
+    {
+      "original": "railleuse",
+      "pronunciation": "райё́з",
+      "translation": "насмешливая",
+      "reversePrompt": "Насмешливая; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "railleuse"
+    },
+    {
+      "original": "hypothèse",
+      "pronunciation": "ипотэ́з",
+      "translation": "догадка",
+      "reversePrompt": "Догадка, предположение; существительное женского рода, ед. число.",
+      "reverseAnswer": "hypothèse"
+    }
+  ],
+  "editorialExceptions": []
+}
