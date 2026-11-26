@@ -2,30 +2,42 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
 
+const chapters = [
+  { number: 18, file: '18-sur-un-air-de-whisky.fr.md' },
+  { number: 19, file: '19-le-policeman-416.fr.md' },
+]
+
 export function speedReading(root: string): Plugin {
-  const source = resolve(root, 'content/books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md')
-  const asset = 'speed/chapter18.json'
-  const payload = () => {
-    const markdown = readFileSync(source, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n')
+  const entries = chapters.map(({ number, file }) => ({
+    number,
+    source: resolve(root, 'content/books/le-pendu-de-londres/chapters', file),
+    asset: `speed/chapter${number}.json`,
+  }))
+  const payload = (entry: (typeof entries)[number]) => {
+    const markdown = readFileSync(entry.source, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n')
     const body = markdown.replace(/^##[^\n]*\n+/, '')
-    if (body === markdown) throw new Error('Missing chapter 18 heading')
+    if (body === markdown) throw new Error(`Missing chapter ${entry.number} heading`)
     const paragraphs = body.trim().split(/\n\s*\n/).map((p) => p.replace(/\s+/gu, ' ').trim()).filter(Boolean)
-    if (!paragraphs.length) throw new Error('Empty speed-reading chapter 18')
+    if (!paragraphs.length) throw new Error(`Empty speed-reading chapter ${entry.number}`)
     return JSON.stringify(paragraphs)
   }
   return {
-    name: 'speed-reading-chapter18',
-    buildStart() { this.addWatchFile(source) },
+    name: 'speed-reading',
+    buildStart() { for (const entry of entries) this.addWatchFile(entry.source) },
     configureServer(server) {
       server.middlewares.use((request, response, next) => {
-        if ((request.url ?? '').split('?')[0] !== `${server.config.base}${asset}`) return next()
+        const url = (request.url ?? '').split('?')[0]
+        const entry = entries.find((item) => url === `${server.config.base}${item.asset}`)
+        if (!entry) return next()
         try {
           response.setHeader('Content-Type', 'application/json; charset=utf-8')
           response.setHeader('Cache-Control', 'no-cache')
-          response.end(payload())
+          response.end(payload(entry))
         } catch (error) { next(error) }
       })
     },
-    generateBundle() { this.emitFile({ type: 'asset', fileName: asset, source: payload() }) },
+    generateBundle() {
+      for (const entry of entries) this.emitFile({ type: 'asset', fileName: entry.asset, source: payload(entry) })
+    },
   }
 }

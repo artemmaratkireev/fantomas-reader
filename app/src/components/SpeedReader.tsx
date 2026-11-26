@@ -13,7 +13,7 @@ function slices(paragraphs: Paragraph[], range: PageRange) {
   })
 }
 
-export default function SpeedReader({ title }: { title: string }) {
+export default function SpeedReader({ title, asset }: { title: string; asset: string }) {
   const [text, setText] = useState<string[] | null>(null)
   const [error, setError] = useState('')
   const [retry, setRetry] = useState(0)
@@ -40,7 +40,7 @@ export default function SpeedReader({ title }: { title: string }) {
   useEffect(() => {
     const controller = new AbortController()
     setError('')
-    fetch(`${import.meta.env.BASE_URL}speed/chapter18.json`, { signal: controller.signal, cache: 'no-cache' })
+    fetch(`${import.meta.env.BASE_URL}speed/${asset}.json`, { signal: controller.signal, cache: 'no-cache' })
       .then(async (response) => {
         if (!response.ok) throw new Error('Не удалось загрузить главу.')
         const data: unknown = await response.json()
@@ -50,7 +50,7 @@ export default function SpeedReader({ title }: { title: string }) {
         if (!controller.signal.aborted) setError(reason instanceof Error ? reason.message : 'Не удалось загрузить главу.')
       })
     return () => controller.abort()
-  }, [retry])
+  }, [retry, asset])
 
   const paragraphs = useMemo(() => {
     let offset = 0

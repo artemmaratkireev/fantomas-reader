@@ -4,6 +4,11 @@ import { publishedChapterIds } from './lib/releasedContent'
 import Navigator from './components/Navigator'
 import SpeedReader from './components/SpeedReader'
 
+const speedAssets: Readonly<Record<string, string>> = {
+  'le-pendu-de-londres-ch018': 'chapter18',
+  'le-pendu-de-londres-ch019': 'chapter19',
+}
+
 type Route =
   | { kind: 'welcome' }
   | { kind: 'catalog' }
@@ -67,12 +72,13 @@ export default function App() {
   if (route.kind === 'speed') {
     const chapter = book?.chapters.find((item) => item.id === route.chapterId)
     const available = chapter && publishedChapterIds.has(chapter.id)
+    const speedAsset = book?.id === 'le-pendu-de-londres' && chapter ? speedAssets[chapter.id] : undefined
     return (
       <main className="catalog" style={{ minHeight: '100dvh', boxSizing: 'border-box', background: '#111', color: '#fff' }}>
         <a className="back" href={book ? `#books/${encodeURIComponent(book.id)}` : '#books'}>К оглавлению</a>
         <h1 ref={heading} tabIndex={-1} style={{ overflowWrap: 'anywhere' }}>{available ? 'Скорочтение' : 'Глава не найдена'}</h1>
-        {available ? book?.id === 'le-pendu-de-londres' && chapter.id === 'le-pendu-de-londres-ch018'
-          ? <SpeedReader key={chapter.id} title={chapter.title} />
+        {available ? speedAsset
+          ? <SpeedReader key={chapter.id} title={chapter.title} asset={speedAsset} />
           : <div role="region" aria-label={`Скорочтение — ${chapter.title}`} data-testid="speed-reading-frame" style={{ border: '1px solid #fff', background: '#111', width: '100%', minHeight: '60dvh', boxSizing: 'border-box' }} />
           : <p>Эта глава пока недоступна.</p>}
       </main>
