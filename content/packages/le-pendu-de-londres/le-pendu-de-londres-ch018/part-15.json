@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 14722,
+    "end": 15529
+  },
+  "connectionNotes": [
+    "retourne dans son bouge.",
+    "Derrière elle, à pas de loup,",
+    "quelque indice du petit Daniel…",
+    "End of chapter",
+    "Нини возвращается к себе, а Бомом крадётся за ней, надеясь, что пьяный полумрак и недавняя суматоха помогут ему добиться своего. Нини в ярости отвечает ударом кулака, и избитый Бомом поспешно убегает. Оставшись одна на рассвете, она высовывается из окна и вглядывается в крыши Уайтчепела, надеясь найти хоть какой-нибудь след исчезнувшего Даниэля. Этой фразой заканчивается глава."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Derrière elle, à pas de loup,",
+      "pronunciation": "дэрьэ́р э́ль, а́ па́ дё́ лу́",
+      "translation": "Позади неё, крадучись,",
+      "explanation": "À pas de loup — крадучись, бесшумно (буквально «волчьим шагом»). Derrière elle — позади неё; elle — Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "se glisse Beaumôme…",
+      "pronunciation": "сё́ гли́с бомо́м…",
+      "translation": "скользит Бомом…",
+      "explanation": "Se glisser — проскальзывать, красться; подлежащее Beaumôme стоит после глагола. Многоточие передаёт напряжённую паузу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Nini Guinon est si absorbée",
+      "pronunciation": "нини́ гино́̃ э́ си́ абсорбэ́",
+      "translation": "Нини Гинон так поглощена своими мыслями,",
+      "explanation": "Absorbée — поглощена (мыслями); причастие женского рода, согласовано с Нини. Si… que — так… что.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qu’elle ne l’a pas entendu entrer…",
+      "pronunciation": "кэ́ль нё́ ла́ па́ а̃та̃дю́ а̃трэ́…",
+      "translation": "что не слышала, как он вошёл…",
+      "explanation": "Qu’elle ne l’a pas entendu entrer — что она не слышала, как он вошёл; l’ — его, то есть Бомома. Entendre + infinitif — слышать, как кто-то что-то делает.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le pâle voyou a cru l’occasion bonne.",
+      "pronunciation": "лё́ па́ль вуаю́ а́ крю́ локазьо́̃ бо́н.",
+      "translation": "Бледный хулиган решил, что случай удобный.",
+      "explanation": "A cru — passé composé от croire: решил. L’occasion bonne — удобный случай. Le pâle voyou — бледный хулиган, о Бомоме.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Audacieusement, il pince la taille",
+      "pronunciation": "одасьёзма́̃, и́ль пэ́̃с ля́ та́й",
+      "translation": "Дерзко он хватает за талию",
+      "explanation": "Audacieusement — дерзко; наречие. Il pince la taille — хватает за талию; pincer — щипать, здесь схватить.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "de celle dont il convoite les charmes",
+      "pronunciation": "дё́ сэ́ль до́̃ и́ль ко̃вуа́т лэ́ ша́рм",
+      "translation": "ту, чьими прелестями он вожделеет",
+      "explanation": "De celle dont… — той, чьими…; dont заменяет de + эти прелести. Convoiter — страстно желать; les charmes — прелести.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "depuis longtemps.",
+      "pronunciation": "дёпюи́ ло̃та́̃.",
+      "translation": "уже давно.",
+      "explanation": "Depuis longtemps — давно; завершает предложение, начатое в предыдущем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Hélas, ce n’est pas encore l’heure",
+      "pronunciation": "эла́с, сё́ нэ́ па́ а̃ко́р лё́р",
+      "translation": "Увы, ещё не пришёл час,",
+      "explanation": "Hélas — увы. Ce n’est pas encore l’heure — ещё не пришло время; l’heure — время, час.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "où ses vœux seront exaucés…",
+      "pronunciation": "у́ сэ́ вё́ сёро́̃ эгзосэ́…",
+      "translation": "когда его желания исполнятся…",
+      "explanation": "Où — когда (после l’heure). Ses vœux — его желания; seront exaucés — futur simple, страдательный залог: будут исполнены.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Nini est moins que jamais disposée",
+      "pronunciation": "нини́ э́ муэ́̃ кё́ жамэ́ диспозэ́",
+      "translation": "Нини как никогда не расположена",
+      "explanation": "Moins que jamais — меньше, чем когда-либо; disposée à — расположена к; причастие женского рода.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "à subir les fantaisies de Beaumôme…",
+      "pronunciation": "а́ сюби́р лэ́ фа̃тэзи́ дё́ бомо́м…",
+      "translation": "терпеть причуды Бомома…",
+      "explanation": "Subir — терпеть, сносить; les fantaisies — причуды, выходки. Фраза закрывает предложение о Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Elle se retourne tout d’une pièce,",
+      "pronunciation": "э́ль сё́ рёту́рн ту́ дюн пьэ́с,",
+      "translation": "Она резко оборачивается,",
+      "explanation": "Se retourne — présent от se retourner; tout d’une pièce — разом, резко, всем корпусом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et d’un violent coup de poing",
+      "pronunciation": "э́ дэ́̃ вьола́̃ ку́ дё́ пуэ́̃",
+      "translation": "и сильным ударом кулака",
+      "explanation": "D’un violent coup de poing — сильным ударом кулака; coup de poing — удар кулаком. Предложение продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "met en capilotade l’œil et le nez de son amoureux…",
+      "pronunciation": "мэ́ а̃ капилота́д лё́й э́ лё́ нэ́ дё́ со́̃ намурё́…",
+      "translation": "превращает в месиво глаз и нос своего воздыхателя…",
+      "explanation": "Mettre en capilotade — разг. «превратить в месиво»; l’œil et le nez — глаз и нос; amoureux — поклонник, здесь иронически.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Celui-ci en maugréant, prend la porte à toute allure.",
+      "pronunciation": "сёлюиси́ а̃ могрэа́̃, пра́̃ ла́ по́рт а́ ту́т алю́р.",
+      "translation": "Тот, ворча, стремглав выскакивает за дверь.",
+      "explanation": "Celui-ci — тот, о ком шла речь последним, то есть Бомом; en maugréant — ворча (gérondif); prendre la porte — уйти; à toute allure — на всей скорости.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Nini demeure seule chez elle. Le jour se lève.",
+      "pronunciation": "нини́ дёмё́р сё́ль ше́ э́ль. лё́ жу́р сё́ лэ́в.",
+      "translation": "Нини остаётся одна. Рассветает.",
+      "explanation": "Demeure — présent от demeurer: остаётся; seule chez elle — одна у себя. Le jour se lève — рассветает.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Machinalement, la mégère se penche à la fenêtre,",
+      "pronunciation": "машина́льма̃, ла́ мэжэ́р сё́ па́̃ш а́ ла́ фёнэ́тр,",
+      "translation": "Машинально мегера высовывается из окна,",
+      "explanation": "Machinalement — машинально; la mégère — злая баба, о Нини в раздражении; se pencher à — высовываться из чего-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "scrute des yeux la mer des toits innombrables",
+      "pronunciation": "скрю́т дэ́ зьё́ ла́ мэ́р дэ́ туа́ ино̃бра́бль",
+      "translation": "вглядывается в море бесчисленных крыш,",
+      "explanation": "Scruter — пристально разглядывать; des yeux — глазами; la mer des toits — море крыш; innombrables — бесчисленные.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "qui s’étendent à perte de vue devant elle,",
+      "pronunciation": "ки́ сэта́̃д а́ пэ́рт дё́ вю́ дёва́̃ э́ль,",
+      "translation": "что простираются до самого горизонта перед ней,",
+      "explanation": "S’étendre — простираться; à perte de vue — до самого горизонта; qui s’étendent относится к множественному toits.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "espérant qu’elle y découvrira quelque trace,",
+      "pronunciation": "эспэра́̃ кэ́ль и́ дэкуврира́ кэ́лькё тра́с,",
+      "translation": "надеясь обнаружить там какой-нибудь след,",
+      "explanation": "Espérant — participe présent: надеясь; y — там, в этом море крыш; découvrira — futur simple от découvrir; quelque trace — какой-нибудь след.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "quelque indice du petit Daniel…",
+      "pronunciation": "кэ́лькё э̃ди́с дю́ пёти́ даньэ́ль…",
+      "translation": "какую-нибудь примету маленького Даниэля…",
+      "explanation": "Quelque indice — какая-нибудь примета; du petit Daniel — маленького Даниэля. Многоточием заканчивается глава.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "absorbée": [
+      "абсорбэ́",
+      "поглощённая; причастие absorber, женский род"
+    ],
+    "allure": [
+      "алю́р",
+      "скорость, ход"
+    ],
+    "amoureux": [
+      "намурё́",
+      "поклонник, воздыхатель"
+    ],
+    "audacieusement": [
+      "одасьёзма́̃",
+      "дерзко, смело"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая, удобная; женский род"
+    ],
+    "capilotade": [
+      "капилота́д",
+      "mettre en capilotade — превратить в месиво"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; указательное местоимение женского рода"
+    ],
+    "celui-ci": [
+      "сёлюиси́",
+      "тот, последний названный"
+    ],
+    "charmes": [
+      "ша́рм",
+      "прелести"
+    ],
+    "chez": [
+      "ше́",
+      "у, дома у"
+    ],
+    "convoite": [
+      "ко̃вуа́т",
+      "страстно желает; présent от convoiter"
+    ],
+    "coup": [
+      "ку́",
+      "удар"
+    ],
+    "cru": [
+      "крю́",
+      "решил; причастие croire"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одним"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; из одной"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов"
+    ],
+    "demeure": [
+      "дёмё́р",
+      "остаётся; présent от demeurer"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже; depuis longtemps — давно"
+    ],
+    "derrière": [
+      "дэрьэ́р",
+      "позади, за"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; de + les"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "disposée": [
+      "диспозэ́",
+      "расположена; причастие disposer, женский род"
+    ],
+    "dont": [
+      "до́̃",
+      "чьими, о которой; относительное местоимение"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "découvrira": [
+      "дэкуврира́",
+      "обнаружит; futur simple от découvrir"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en capilotade — в месиво; en maugréant — ворча"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "слышала; причастие entendre"
+    ],
+    "entrer": [
+      "а̃трэ́",
+      "войти"
+    ],
+    "espérant": [
+      "эспэра́̃",
+      "надеясь; participe présent от espérer"
+    ],
+    "est": [
+      "э́",
+      "есть; présent от être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exaucés": [
+      "эгзосэ́",
+      "исполненные; причастие exaucer, множественное число"
+    ],
+    "fantaisies": [
+      "фа̃тэзи́",
+      "причуды, выходки"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "glisse": [
+      "гли́с",
+      "скользит, крадётся; présent от se glisser"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "indice": [
+      "э̃ди́с",
+      "примета, улика"
+    ],
+    "innombrables": [
+      "ино̃бра́бль",
+      "бесчисленные"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо; moins que jamais — как никогда"
+    ],
+    "jour": [
+      "жу́р",
+      "день, дневной свет"
+    ],
+    "l'a": [
+      "ла́",
+      "l’ + a; его + вспомогательное avoir"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час, время"
+    ],
+    "l'occasion": [
+      "локазьо́̃",
+      "l’ + occasion; случай, удобный момент"
+    ],
+    "l'œil": [
+      "лё́й",
+      "l’ + œil; глаз"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго; depuis longtemps — давно"
+    ],
+    "loup": [
+      "лу́",
+      "волк; à pas de loup — крадучись"
+    ],
+    "lève": [
+      "лэ́в",
+      "встаёт; le jour se lève — рассветает"
+    ],
+    "machinalement": [
+      "машина́льма̃",
+      "машинально"
+    ],
+    "maugréant": [
+      "могрэа́̃",
+      "ворча; participe présent от maugréer"
+    ],
+    "mer": [
+      "мэ́р",
+      "море; la mer des toits — море крыш"
+    ],
+    "met": [
+      "мэ́",
+      "ставит, превращает; présent от mettre"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; moins que jamais — как никогда"
+    ],
+    "mégère": [
+      "мэжэ́р",
+      "мегера, злая баба"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nez": [
+      "нэ́",
+      "нос"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "où": [
+      "у́",
+      "когда, где"
+    ],
+    "pas": [
+      "па́",
+      "шаг; à pas de loup — крадучись; ne… pas — отрицание"
+    ],
+    "penche": [
+      "па́̃ш",
+      "наклоняется; se pencher à — высовываться из"
+    ],
+    "perte": [
+      "пэ́рт",
+      "потеря; à perte de vue — до самого горизонта"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "pince": [
+      "пэ́̃с",
+      "хватает, щиплет; présent от pincer"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "часть, кусок; tout d’une pièce — разом"
+    ],
+    "poing": [
+      "пуэ́̃",
+      "кулак"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "prend": [
+      "пра́̃",
+      "берёт; prendre la porte — уйти"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "чем, что"
+    ],
+    "quelque": [
+      "кэ́лькё",
+      "какой-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который, что; подлежащее придаточного"
+    ],
+    "retourne": [
+      "рёту́рн",
+      "оборачивается; présent от se retourner"
+    ],
+    "s'étendent": [
+      "сэта́̃д",
+      "простираются; présent от s’étendre"
+    ],
+    "scrute": [
+      "скрю́т",
+      "пристально разглядывает; présent от scruter"
+    ],
+    "se": [
+      "сё́",
+      "часть местоименных глаголов"
+    ],
+    "seront": [
+      "сёро́̃",
+      "будут; futur simple от être"
+    ],
+    "ses": [
+      "сэ́",
+      "его; множественное число"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна; женский род"
+    ],
+    "si": [
+      "си́",
+      "так; si… que — так… что"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "subir": [
+      "сюби́р",
+      "терпеть, сносить"
+    ],
+    "taille": [
+      "та́й",
+      "талия"
+    ],
+    "toits": [
+      "туа́",
+      "крыши"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout d’une pièce — резко, разом"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; à toute allure — на всей скорости"
+    ],
+    "trace": [
+      "тра́с",
+      "след"
+    ],
+    "violent": [
+      "вьола́̃",
+      "сильный, яростный"
+    ],
+    "voyou": [
+      "вуаю́",
+      "хулиган"
+    ],
+    "vue": [
+      "вю́",
+      "зрение, вид; à perte de vue — до горизонта"
+    ],
+    "vœux": [
+      "вё́",
+      "желания"
+    ],
+    "y": [
+      "и́",
+      "там; заменяет место"
+    ],
+    "yeux": [
+      "зьё́",
+      "глаза; des yeux — глазами"
+    ],
+    "à": [
+      "а́",
+      "предлог; часть оборотов; à pas de loup — крадучись"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "absorbée",
+      "pronunciation": "абсорбэ́",
+      "translation": "поглощённая",
+      "reversePrompt": "Поглощённая (мыслями); причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "absorbée"
+    },
+    {
+      "original": "taille",
+      "pronunciation": "та́й",
+      "translation": "талия",
+      "reversePrompt": "Талия; существительное женского рода, единственное число.",
+      "reverseAnswer": "taille"
+    },
+    {
+      "original": "charmes",
+      "pronunciation": "ша́рм",
+      "translation": "прелести",
+      "reversePrompt": "Прелести; существительное мужского рода, множественное число.",
+      "reverseAnswer": "charmes"
+    },
+    {
+      "original": "vœux",
+      "pronunciation": "вё́",
+      "translation": "желания",
+      "reversePrompt": "Желания, пожелания; существительное мужского рода, множественное число.",
+      "reverseAnswer": "vœux"
+    },
+    {
+      "original": "poing",
+      "pronunciation": "пуэ́̃",
+      "translation": "кулак",
+      "reversePrompt": "Кулак; существительное мужского рода, единственное число.",
+      "reverseAnswer": "poing"
+    },
+    {
+      "original": "amoureux",
+      "pronunciation": "намурё́",
+      "translation": "поклонник",
+      "reversePrompt": "Поклонник, влюблённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "amoureux"
+    },
+    {
+      "original": "mégère",
+      "pronunciation": "мэжэ́р",
+      "translation": "мегера",
+      "reversePrompt": "Мегера, злая женщина; существительное женского рода, единственное число.",
+      "reverseAnswer": "mégère"
+    },
+    {
+      "original": "toits",
+      "pronunciation": "туа́",
+      "translation": "крыши",
+      "reversePrompt": "Крыши; существительное мужского рода, множественное число.",
+      "reverseAnswer": "toits"
+    },
+    {
+      "original": "trace",
+      "pronunciation": "тра́с",
+      "translation": "след",
+      "reversePrompt": "След; существительное женского рода, единственное число.",
+      "reverseAnswer": "trace"
+    },
+    {
+      "original": "indice",
+      "pronunciation": "э̃ди́с",
+      "translation": "примета",
+      "reversePrompt": "Примета, улика; существительное мужского рода, единственное число.",
+      "reverseAnswer": "indice"
+    }
+  ],
+  "editorialExceptions": []
+}
