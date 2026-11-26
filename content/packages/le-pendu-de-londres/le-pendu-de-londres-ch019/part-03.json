@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 2385,
+    "end": 3574
+  },
+  "connectionNotes": [
+    "— Je vous dirais de montrer votre carte, déclara-t-il.",
+    "Il achevait à peine sa phrase que son vœu était exaucé.",
+    "ce n’est pas mon secteur…",
+    "— En effet, reconnut Shepard qui venait de constater",
+    "Шепард показывает удостоверение, и полисмен вытягивается и салютует: перед ним действительно начальник. Но тут же, насмешливо покраснев, полисмен начинает: «А что бы вы сказали, господин Шепард, если бы я сам был…» — и обрывает фразу, не желая раскрывать себя. Шепард отходит к углу улицы, возвращается и просит помочь: он чует добычу. Полисмен отговаривается тем, что не на службе и не знает этот район."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Il achevait à peine sa phrase que son vœu était exaucé.",
+      "pronunciation": "и́ль ашёвэ́ а́ пэ́н са́ фра́з кё́ со́̃ вё́ этэ́ эгзосэ́.",
+      "translation": "Он едва успел договорить, как его желание исполнилось.",
+      "explanation": "À peine… que — «едва… как»; son vœu était exaucé — «его желание исполнилось»: просьба показать удостоверение выполнена. Exaucé — причастие exaucer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Le policeman, aussitôt rectifia la position, esquissa un salut :",
+      "pronunciation": "лё́ поли́смэн, осито́ рэктифья́ ля́ позисьо́̃, эскиса́ э́̃ салю́ :",
+      "translation": "Полисмен тотчас вытянулся и отдал честь:",
+      "explanation": "Rectifia la position — встал по стойке смирно (rectifier la position — «выправить положение»); esquissa un salut — сделал приветственный жест. Passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "c’était bien le chef, celui qu’il avait devant lui.",
+      "pronunciation": "сэтэ́ бьэ́̃ лё́ шэ́ф, сёлю́и ки́ль авэ́ дёва́̃ лю́и.",
+      "translation": "это был действительно начальник, тот, что стоял перед ним.",
+      "explanation": "C’était bien le chef — «это действительно был начальник»; celui qu’il avait devant lui — «тот, кто был перед ним».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Mais à peine avait-il fait cette démonstration de politesse",
+      "pronunciation": "мэ́ а́ пэ́н авэ́-ти́ль фэ́ сэ́т дэмо̃страсьо́̃ дё́ полите́с",
+      "translation": "Но едва он выказал эту вежливость,",
+      "explanation": "À peine avait-il fait… — инверсия после à peine: «едва он сделал…». Démonstration de politesse — проявление вежливости. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "que le visage du policeman, qui venait de s’empourprer",
+      "pronunciation": "кё́ лё́ виза́ж дю́ поли́смэн, ки́ вёнэ́ дё́ са̃пурпрэ́",
+      "translation": "как лицо полисмена, которое только что залилось краской",
+      "explanation": "Qui venait de s’empourprer — «который только что побагровел»; venir de + инфинитив — «только что сделать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "d’une rougeur subite, affectait à son tour une expression d’ironie :",
+      "pronunciation": "дю́н ружё́р сюби́т, афэктэ́ а́ со́̃ ту́р ю́н эксприсьо́̃ дирони́ :",
+      "translation": "внезапного румянца, в свою очередь приняло насмешливое выражение:",
+      "explanation": "D’une rougeur subite — от внезапного прилива краски; à son tour — в свою очередь; expression d’ironie — насмешливое выражение. Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Que diriez-vous à votre tour, Monsieur Shepard, si moi-même j’étais…",
+      "pronunciation": "— кё́ дирьэ́-ву́ а́ во́тр ту́р, мёсьё́ шэ́пэрд, си́ муа́-мэ́м жэтэ́…",
+      "translation": "— А что бы вы сказали, в свою очередь, господин Шепард, если бы я сам был…",
+      "explanation": "Que diriez-vous… si moi-même j’étais… — «что бы вы сказали, если бы я сам был…»; реплика оборвана многоточием. Monsieur Shepard — обращение «господин Шепард».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Mais le mystérieux gardien de l’ordre public s’arrêta net,",
+      "pronunciation": "мэ́ лё́ мистэрьё́ гардье́̃ дё́ ло́рдр пюбли́к сарэта́ нэ́т,",
+      "translation": "Но таинственный блюститель порядка вдруг осёкся,",
+      "explanation": "Mystérieux gardien de l’ordre public — таинственный блюститель общественного порядка, то есть полисмен. S’arrêta net — резко замолчал (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "sans doute ne jugeait-il pas opportun de sortir de l’anonymat",
+      "pronunciation": "са́̃ ду́т нё́ жюжэ́-ти́ль па́ опортэ́̃ дё́ сорти́р дё́ ланонима́",
+      "translation": "видимо, не сочтя уместным выходить из безвестности,",
+      "explanation": "Sans doute — вероятно; ne jugeait-il pas opportun de… — «не считал ли он уместным…»: инверсия, смысл «видимо, не считал нужным». Sortir de l’anonymat — выйти из безвестности.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que lui concédait l’uniforme.",
+      "pronunciation": "кё́ лю́и ко̃сэдэ́ люнифо́рм.",
+      "translation": "которую ему даровала форма.",
+      "explanation": "Que lui concédait l’uniforme — «которую ему предоставляла форма»: мундир скрывает личность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Shepard, au surplus, avait reculé de quelques pas.",
+      "pronunciation": "шэ́пэрд, о́ сюрплю́с, авэ́ рёкюлэ́ дё́ кэ́лк па́.",
+      "translation": "Шепард тем временем отступил на несколько шагов.",
+      "explanation": "Au surplus — впрочем, между тем; avait reculé — plus-que-parfait, «отступил»; de quelques pas — на несколько шагов.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Il avait gagné l’angle de la rue, rasant les murs,",
+      "pronunciation": "и́ль авэ́ ганье́ ла́̃гль дё́ ля́ рю́, раза́̃ лэ́ мю́р,",
+      "translation": "Он дошёл до угла улицы, держась вплотную к стенам,",
+      "explanation": "Avait gagné l’angle de la rue — «добрался до угла улицы»; rasant les murs — держась вплотную к стенам.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "frôlant les façades, en homme habitué à marcher sans bruit…",
+      "pronunciation": "фроля́̃ лэ́ фаса́д, а́̃ но́м абитюэ́ а́ маршэ́ са́̃ брюи́…",
+      "translation": "скользя вдоль фасадов, как человек, привыкший ходить бесшумно…",
+      "explanation": "Frôlant les façades — скользя вдоль фасадов; en homme habitué à + инфинитив — «как человек, привыкший…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Soudain il revenait précipitamment, interpellait à nouveau le policeman :",
+      "pronunciation": "суде́̃ и́ль рёвёнэ́ прэсипитама́̃, э̃тэрпэлэ́ а́ нуво́ лё́ поли́смэн :",
+      "translation": "Вдруг он стремительно вернулся и снова окликнул полисмена:",
+      "explanation": "Il revenait, interpellait — imparfait, описание действий; à nouveau — снова. Interpeller — окликнуть.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Hum, murmurait-il, ça sent le gibier par ici, vous allez m’aider…",
+      "pronunciation": "— ё́м, мюрмюрэ́-ти́ль, са́ са́̃ лё́ жибье́ па́р иси́, ву́ залэ́ мэдэ́…",
+      "translation": "— Гм, — пробормотал он, — тут пахнет дичью, вы мне поможете…",
+      "explanation": "Ça sent le gibier — «пахнет дичью», то есть добычей; par ici — здесь; vous allez m’aider — «вы мне поможете» (ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Celui-ci se gratta le menton et objecta :",
+      "pronunciation": "сёлю́и-си́ сё́ грата́ лё́ ма̃то́̃ э́ обжэкта́ :",
+      "translation": "Тот почесал подбородок и возразил:",
+      "explanation": "Celui-ci — «этот последний», то есть полисмен; se gratta le menton — почесал подбородок; objecta — возразил (passé simple objecter).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— C’est que, monsieur Shepard, je ne suis pas de service…",
+      "pronunciation": "— сэ́ кё́, мёсьё́ шэ́пэрд, жё́ нё́ сю́и па́ дё́ сэрви́с…",
+      "translation": "— Дело в том, господин Шепард, что я не на службе…",
+      "explanation": "C’est que… — «дело в том, что…»; ne pas être de service — не быть на дежурстве. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "ça n’est pas mon quartier… tout de même je vous donnerais",
+      "pronunciation": "са́ нэ́ па́ мо́̃ картье́… ту́ дё́ мэ́м жё́ ву́ донрэ́",
+      "translation": "это не мой участок… всё же я бы вам",
+      "explanation": "Tout de même — всё-таки; je vous donnerais — conditionnel, «я бы вам дал»; продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "bien volontiers un coup de main… mais excusez-moi",
+      "pronunciation": "бьэ́̃ волонтье́ э́̃ ку́ дё́ мэ́̃… мэ́ экскюзэ́-муа́",
+      "translation": "охотно помог… но простите меня,",
+      "explanation": "Un coup de main — помощь, подмога; excusez-moi — «извините меня», повелительное наклонение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "si je ne suis pas un aussi bon guide",
+      "pronunciation": "си́ жё́ нё́ сю́и па́ э́̃ осси́ бо́̃ ги́д",
+      "translation": "если я не такой хороший проводник,",
+      "explanation": "Aussi bon guide que… — «такой же хороший проводник, как…»; si je ne suis pas — «если я не…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "que je le voudrais, je vous répète,",
+      "pronunciation": "кё́ жё́ лё́ вудрэ́, жё́ ву́ рэпэ́т,",
+      "translation": "как мне хотелось бы; повторяю вам,",
+      "explanation": "Que je le voudrais — «как мне хотелось бы» (conditionnel vouloir); je vous répète — повторяю вам.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ce n’est pas mon secteur…",
+      "pronunciation": "сё́ нэ́ па́ мо́̃ сэктё́р…",
+      "translation": "это не мой район…",
+      "explanation": "Ce n’est pas mon secteur — «это не мой участок, не мой район»; многоточие завершает реплику.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "achevait": [
+      "ашёвэ́",
+      "заканчивал; imparfait achever"
+    ],
+    "affectait": [
+      "афэктэ́",
+      "принимало (вид); imparfait affecter"
+    ],
+    "allez": [
+      "алэ́",
+      "идёте; vous allez + инфинитив — вы собираетесь, вы будете"
+    ],
+    "au": [
+      "о́",
+      "à + le; au surplus — впрочем, между тем"
+    ],
+    "aussi": [
+      "осси́",
+      "так же; aussi bon que — такой же хороший, как"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас, сразу"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательное avoir"
+    ],
+    "avait-il": [
+      "авэ́-ти́ль",
+      "имел ли он; инверсия после à peine"
+    ],
+    "bien": [
+      "бьэ́̃",
+      "действительно, хорошо"
+    ],
+    "bon": [
+      "бо́̃",
+      "хороший"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; c’est que — дело в том, что"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это был"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce n’est pas — это не"
+    ],
+    "celui": [
+      "сёлю́и",
+      "тот; celui qui — тот, кто"
+    ],
+    "celui-ci": [
+      "сёлю́и-си́",
+      "этот, последний (о только что упомянутом)"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "concédait": [
+      "ко̃сэдэ́",
+      "предоставляла; imparfait concéder"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup de main — помощь"
+    ],
+    "d'ironie": [
+      "дирони́",
+      "de + ironie; иронии"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "diriez-vous": [
+      "дирьэ́-ву́",
+      "сказали бы вы; conditionnel dire с инверсией"
+    ],
+    "donnerais": [
+      "донрэ́",
+      "дал бы; conditionnel donner"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "démonstration": [
+      "дэмо̃страсьо́̃",
+      "проявление, демонстрация"
+    ],
+    "en": [
+      "а́̃",
+      "в; en homme habitué — как человек, привыкший"
+    ],
+    "esquissa": [
+      "эскиса́",
+      "сделал (лёгкий жест); passé simple esquisser"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exaucé": [
+      "эгзосэ́",
+      "исполнено; причастие exaucer"
+    ],
+    "excusez-moi": [
+      "экскюзэ́-муа́",
+      "извините меня; повелительное наклонение"
+    ],
+    "expression": [
+      "эксприсьо́̃",
+      "выражение"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; причастие faire"
+    ],
+    "façades": [
+      "фаса́д",
+      "фасады"
+    ],
+    "frôlant": [
+      "фроля́̃",
+      "скользя вдоль; participe présent frôler"
+    ],
+    "gagné": [
+      "ганье́",
+      "добрался до; причастие gagner"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "страж, блюститель"
+    ],
+    "gibier": [
+      "жибье́",
+      "дичь, добыча"
+    ],
+    "gratta": [
+      "грата́",
+      "почесал; passé simple gratter"
+    ],
+    "guide": [
+      "ги́д",
+      "проводник"
+    ],
+    "habitué": [
+      "абитюэ́",
+      "привыкший"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "hum": [
+      "ё́м",
+      "гм (междометие)"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное il; il achevait — он заканчивал"
+    ],
+    "interpellait": [
+      "э̃тэрпэлэ́",
+      "окликал; imparfait interpeller"
+    ],
+    "j'étais": [
+      "жэтэ́",
+      "je + étais; я был бы; imparfait после si"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jugeait-il": [
+      "жюжэ́-ти́ль",
+      "считал ли он; imparfait juger, инверсия"
+    ],
+    "l'angle": [
+      "ла́̃гль",
+      "l’ + angle; угол"
+    ],
+    "l'anonymat": [
+      "ланонима́",
+      "l’ + anonymat; безвестность, анонимность"
+    ],
+    "l'ordre": [
+      "ло́рдр",
+      "l’ + ordre; порядок"
+    ],
+    "l'uniforme": [
+      "люнифо́рм",
+      "l’ + uniforme; мундир, форма"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "лю́и",
+      "ему; ним"
+    ],
+    "m'aider": [
+      "мэдэ́",
+      "me + aider; помочь мне"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marcher": [
+      "маршэ́",
+      "ходить, идти"
+    ],
+    "menton": [
+      "ма̃то́̃",
+      "подбородок"
+    ],
+    "moi-même": [
+      "муа́-мэ́м",
+      "я сам"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "murmurait-il": [
+      "мюрмюрэ́-ти́ль",
+      "бормотал он; imparfait murmurer, инверсия"
+    ],
+    "murs": [
+      "мю́р",
+      "стены"
+    ],
+    "mystérieux": [
+      "мистэрьё́",
+      "таинственный"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же; tout de même — всё-таки"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "net": [
+      "нэ́т",
+      "резко, вдруг"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый; à nouveau — снова"
+    ],
+    "objecta": [
+      "обжэкта́",
+      "возразил; passé simple objecter"
+    ],
+    "opportun": [
+      "опортэ́̃",
+      "уместный"
+    ],
+    "par": [
+      "па́р",
+      "через; par ici — сюда, здесь"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания; также шаг"
+    ],
+    "peine": [
+      "пэ́н",
+      "трудность; à peine… que — едва… как"
+    ],
+    "phrase": [
+      "фра́з",
+      "фраза"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен, английский полицейский"
+    ],
+    "politesse": [
+      "полите́с",
+      "вежливость"
+    ],
+    "position": [
+      "позисьо́̃",
+      "положение, стойка"
+    ],
+    "précipitamment": [
+      "прэсипитама́̃",
+      "стремительно"
+    ],
+    "public": [
+      "пюбли́к",
+      "общественный"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которого он"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал, участок"
+    ],
+    "que": [
+      "кё́",
+      "что; как; который; à peine… que — едва… как"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "rasant": [
+      "раза́̃",
+      "держась вплотную; participe présent raser; rasant les murs — вдоль стен"
+    ],
+    "rectifia": [
+      "рэктифья́",
+      "выпрямился; passé simple rectifier; rectifier la position — встать по стойке смирно"
+    ],
+    "reculé": [
+      "рёкюлэ́",
+      "отступил; причастие reculer"
+    ],
+    "revenait": [
+      "рёвёнэ́",
+      "возвращался; imparfait revenir"
+    ],
+    "rougeur": [
+      "ружё́р",
+      "краснота, румянец"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "répète": [
+      "рэпэ́т",
+      "повторяю; présent répéter"
+    ],
+    "s'arrêta": [
+      "сарэта́",
+      "остановился; passé simple s’arrêter"
+    ],
+    "s'empourprer": [
+      "са̃пурпрэ́",
+      "se + empourprer; покраснеть, побагроветь"
+    ],
+    "sa": [
+      "са́",
+      "его, её; перед существительным женского рода"
+    ],
+    "salut": [
+      "салю́",
+      "приветствие, отдание чести"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans doute — вероятно"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть возвратных глаголов"
+    ],
+    "secteur": [
+      "сэктё́р",
+      "участок, район"
+    ],
+    "sent": [
+      "са́̃",
+      "пахнет; présent sentir"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба; de service — на дежурстве"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "subite": [
+      "сюби́т",
+      "внезапная; женский род"
+    ],
+    "suis": [
+      "сю́и",
+      "есть; je suis — я есть"
+    ],
+    "surplus": [
+      "сюрплю́с",
+      "излишек; au surplus — впрочем"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout de même — всё-таки"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что сделать"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "volontiers": [
+      "волонтье́",
+      "охотно"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voudrais": [
+      "вудрэ́",
+      "хотел бы; conditionnel vouloir"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вам"
+    ],
+    "vœu": [
+      "вё́",
+      "желание, пожелание"
+    ],
+    "à": [
+      "а́",
+      "в, к; à peine — едва; à son tour — в свою очередь; à nouveau — снова"
+    ],
+    "ça": [
+      "са́",
+      "это; ça sent — тут пахнет"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "aussitôt",
+      "pronunciation": "осито́",
+      "translation": "тотчас",
+      "reversePrompt": "Тотчас, сразу; наречие.",
+      "reverseAnswer": "aussitôt"
+    },
+    {
+      "original": "rougeur",
+      "pronunciation": "ружё́р",
+      "translation": "краснота",
+      "reversePrompt": "Краснота, румянец; существительное женского рода, ед. число.",
+      "reverseAnswer": "rougeur"
+    },
+    {
+      "original": "subite",
+      "pronunciation": "сюби́т",
+      "translation": "внезапная",
+      "reversePrompt": "Внезапная; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "subite"
+    },
+    {
+      "original": "mystérieux",
+      "pronunciation": "мистэрьё́",
+      "translation": "таинственный",
+      "reversePrompt": "Таинственный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "mystérieux"
+    },
+    {
+      "original": "gardien",
+      "pronunciation": "гардье́̃",
+      "translation": "страж",
+      "reversePrompt": "Страж, блюститель; существительное мужского рода, ед. число.",
+      "reverseAnswer": "gardien"
+    },
+    {
+      "original": "opportun",
+      "pronunciation": "опортэ́̃",
+      "translation": "уместный",
+      "reversePrompt": "Уместный, своевременный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "opportun"
+    },
+    {
+      "original": "précipitamment",
+      "pronunciation": "прэсипитама́̃",
+      "translation": "стремительно",
+      "reversePrompt": "Стремительно, поспешно; наречие.",
+      "reverseAnswer": "précipitamment"
+    },
+    {
+      "original": "gibier",
+      "pronunciation": "жибье́",
+      "translation": "дичь",
+      "reversePrompt": "Дичь, добыча; существительное мужского рода, ед. число.",
+      "reverseAnswer": "gibier"
+    },
+    {
+      "original": "menton",
+      "pronunciation": "ма̃то́̃",
+      "translation": "подбородок",
+      "reversePrompt": "Подбородок; существительное мужского рода, ед. число.",
+      "reverseAnswer": "menton"
+    },
+    {
+      "original": "volontiers",
+      "pronunciation": "волонтье́",
+      "translation": "охотно",
+      "reversePrompt": "Охотно, с удовольствием; наречие.",
+      "reverseAnswer": "volontiers"
+    }
+  ],
+  "editorialExceptions": []
+}
