@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 13231,
+    "end": 13794
+  },
+  "connectionNotes": [
+    "le serrer contre elle, avec des gestes câlins…",
+    "La plainte se transforme en gazouillis,",
+    "crie-t-elle.",
+    "Quelques instants plus tard les cris de l’ivrognesse",
+    "Видение превращает стон ребёнка в нежные звуки. Нини сквозь сон думает, что это «маленький Джек», кричит в тревоге и замечает, что видение ушло через окно. Она просыпается, зовёт Даниэля, зажигает лампу и обнаруживает, что ребёнок исчез. Её ругательство завершает сцену; перед следующей частью стоит авторский разделитель."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "La plainte se transforme en gazouillis,",
+      "pronunciation": "ла́ плэ́̃т сё́ тра̃сфо́рм а̃ газуйи́,",
+      "translation": "Жалоба превращается в лепет,",
+      "explanation": "Se transformer en — превращаться в что-либо. Gazouillis — лепет, щебет; здесь о детских звуках. Вопросительный знак стоит в конце следующего фрагмента: рассказчик передаёт недоумение Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "en chant attendri ?",
+      "pronunciation": "а̃ ша́̃ ата̃дри́ ?",
+      "translation": "в умилённое пение?",
+      "explanation": "Attendri — растроганный, умилённый; причастие от attendrir. En chant attendri — второе, что получается из стона: умилённое пение. Предложение завершается вопросом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Ce n’est pas Daniel, c’est le petit Jack,",
+      "pronunciation": "— сё́ нэ́ па́ даньэ́ль, сэ́ лё́ пёти́ джа́к,",
+      "translation": "— Это не Даниэль, это маленький Джек,",
+      "explanation": "Ce n’est pas A, c’est B — это не А, а Б. Реплика Нини — её внутренняя мысль; petit Jack — имя, которое она навязывает ребёнку, настоящее имя — Daniel.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "pense Nini.",
+      "pronunciation": "па́̃с нини́.",
+      "translation": "думает Нини.",
+      "explanation": "Pense — présent от penser. Подлежащее Nini стоит после глагола в авторской вставке после реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Pourvu qu’Ascott ne sache rien.",
+      "pronunciation": "пурвю́ каско́т нё́ са́ш рьэ́̃.",
+      "translation": "Лишь бы Аскот ничего не узнал.",
+      "explanation": "Pourvu que + subjonctif — лишь бы, только бы. Sache — subjonctif présent от savoir. Ne… rien — ничего не. Ascott — муж Нини, лорд Аскот.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Malheur ! crie Nini.",
+      "pronunciation": "— малё́р ! кри́ нини́.",
+      "translation": "— Беда! — кричит Нини.",
+      "explanation": "Malheur ! — беда, горе; восклицание. Crie — présent от crier. Нини выкрикивает слово во сне, затем выясняется причина.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Pourquoi ?",
+      "pronunciation": "пуркуа́ ?",
+      "translation": "Почему?",
+      "explanation": "Pourquoi ? — вопрос рассказчика к самому себе; ответ следует в следующих фрагментах.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Parce qu’il lui semble",
+      "pronunciation": "па́рс ки́ль люи́ са́̃бль",
+      "translation": "Потому что ей кажется,",
+      "explanation": "Parce que — потому что; qu’il = que + il, безличное. Il lui semble que — ей кажется, что; semble — présent от sembler.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que l’apparition est repartie",
+      "pronunciation": "кё́ ляпарисьо́̃ э́ рёпарти́",
+      "translation": "что видение ушло обратно",
+      "explanation": "Que l’apparition est repartie — что видение ушло обратно. Repartie — passé composé с être, женский род, согласовано с apparition. Re- указывает на возвращение тем же путём.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "par où elle est venue : la fenêtre.",
+      "pronunciation": "па́р у́ э́ль э́ вёню́ : ля́ фёнэ́тр.",
+      "translation": "тем путём, которым пришло: через окно.",
+      "explanation": "Par où elle est venue — тем путём, которым она пришла; venue — причастие от venir, женский род. После двоеточия назван путь: la fenêtre — окно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Et la femme du noble lord",
+      "pronunciation": "э́ ля́ фа́м дю́ но́бль ло́р",
+      "translation": "И супруга благородного лорда",
+      "explanation": "La femme du noble lord — супруга благородного лорда; описательное обозначение Нини, жены лорда Аскота. Noble — знатный. Предложение продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "se réveille, glacée.",
+      "pronunciation": "сё́ рэвэ́й, гласэ́.",
+      "translation": "просыпается, оцепенев.",
+      "explanation": "Se réveiller — просыпаться; réveille — présent. Glacée — оцепеневшая, похолодевшая; причастие женского рода, относится к Нини. Здесь передаёт страх и холод.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Daniel, appelle-t-elle,",
+      "pronunciation": "— даньэ́ль, апэ́ль-тэ́ль,",
+      "translation": "— Даниэль! — зовёт она,",
+      "explanation": "Appelle-t-elle — инверсия после прямой речи, présent от appeler; t — соединительная буква. Нини зовёт ребёнка по настоящему имени.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "le cœur serré par son rêve.",
+      "pronunciation": "лё́ кё́р сэрэ́ па́р со́̃ рэ́в.",
+      "translation": "с сердцем, сжавшимся от сна.",
+      "explanation": "Le cœur serré — с сжавшимся сердцем; абсолютная конструкция. Serré par — сжатое чем-то. Son rêve — её сон; son согласовано с мужским rêve.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Rien.",
+      "pronunciation": "рьэ́̃.",
+      "translation": "Ничего.",
+      "explanation": "Rien — ничего; здесь как самостоятельный ответ-пустота: никто не откликается. Односоставная реплика без ne.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Elle se lève.",
+      "pronunciation": "э́ль сё́ лэ́в.",
+      "translation": "Она встаёт.",
+      "explanation": "Se lever — вставать; lève — présent. Elle здесь Нини после пробуждения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Elle allume la lampe à pétrole.",
+      "pronunciation": "э́ль алю́м ля́ ла̃́п а́ петро́ль.",
+      "translation": "Она зажигает керосиновую лампу.",
+      "explanation": "Allumer — зажигать. Lampe à pétrole — керосиновая лампа; pétrole здесь керосин, а не нефть как сырьё.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le logement est vide.",
+      "pronunciation": "лё́ ложма́̃ э́ ви́д.",
+      "translation": "Квартира пуста.",
+      "explanation": "Logement — жильё, квартира. Est vide — пусто; vide — прилагательное. Причина пустоты названа далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Le petit Daniel a disparu.",
+      "pronunciation": "лё́ пёти́ даньэ́ль а́ диспарю́.",
+      "translation": "Маленький Даниэль исчез.",
+      "explanation": "A disparu — passé composé от disparaître: исчез. Petit Daniel — настоящее имя ребёнка в голосе рассказчика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Nini Guinon s’est laissé voler son enfant.",
+      "pronunciation": "нини́ гино́̃ сэ́ лэсэ́ волэ́ со́̃ на̃фа́̃.",
+      "translation": "Нини Гинон позволила украсть своего ребёнка.",
+      "explanation": "S’est laissé voler — позволила украсть у неё; laissé перед инфинитивом не согласуется. Voler — красть; здесь не «летать». Son enfant — её ребёнок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Ah ! nom de Dieu de nom de Dieu,",
+      "pronunciation": "— а́ ! но́̃ дё́ дьё́ дё́ но́̃ дё́ дьё́,",
+      "translation": "— Ах! Чёрт побери, чёрт побери,",
+      "explanation": "Ah ! — междометие. Nom de Dieu — грубое богохульное восклицание, здесь злость и отчаяние; в переводе смягчено как «чёрт побери». Повтор усиливает эмоцию; оригинал сохранён.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "crie-t-elle.",
+      "pronunciation": "кри́-тэ́ль.",
+      "translation": "кричит она.",
+      "explanation": "Crie-t-elle — инверсия после прямой речи, présent от crier; t — соединительная буква. Завершает реплику Нини; далее идёт авторский разделитель.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "ah": [
+      "а́",
+      "междометие: ах"
+    ],
+    "allume": [
+      "алю́м",
+      "зажигает; présent от allumer"
+    ],
+    "appelle-t-elle": [
+      "апэ́ль-тэ́ль",
+      "зовёт она; инверсия после прямой речи"
+    ],
+    "attendri": [
+      "ата̃дри́",
+      "растроганный, умилённый; причастие attendrir"
+    ],
+    "c'est": [
+      "сэ́",
+      "ce + est; это есть"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "chant": [
+      "ша́̃",
+      "пение, песня"
+    ],
+    "crie": [
+      "кри́",
+      "кричит; présent от crier"
+    ],
+    "crie-t-elle": [
+      "кри́-тэ́ль",
+      "кричит она; инверсия после прямой речи"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце"
+    ],
+    "daniel": [
+      "даньэ́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть nom de Dieu"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог; часть бранного восклицания"
+    ],
+    "disparu": [
+      "диспарю́",
+      "исчез; причастие disparaître"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; часть en chant и se transformer en"
+    ],
+    "enfant": [
+      "на̃фа́̃",
+      "ребёнок"
+    ],
+    "est": [
+      "э́",
+      "есть; вспомогательное être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина; здесь супруга"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "gazouillis": [
+      "газуйи́",
+      "лепет, щебет"
+    ],
+    "glacée": [
+      "гласэ́",
+      "оцепеневшая, похолодевшая; причастие glacer, женский род"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "l'apparition": [
+      "ляпарисьо́̃",
+      "l’ + apparition; видение"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laissé": [
+      "лэсэ́",
+      "позволила; причастие laisser, неизменяемое перед инфинитивом"
+    ],
+    "lampe": [
+      "ла̃́п",
+      "лампа"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "logement": [
+      "ложма́̃",
+      "квартира, жильё"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "lève": [
+      "лэ́в",
+      "встаёт; présent от se lever"
+    ],
+    "malheur": [
+      "малё́р",
+      "беда, горе"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть, не является"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "noble": [
+      "но́бль",
+      "знатный, благородный"
+    ],
+    "nom": [
+      "но́̃",
+      "имя; nom de Dieu — бранное восклицание"
+    ],
+    "où": [
+      "у́",
+      "где; par où — откуда, каким путём"
+    ],
+    "par": [
+      "па́р",
+      "через, по; par où — тем путём, которым"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания ne… pas"
+    ],
+    "pense": [
+      "па́̃с",
+      "думает; présent от penser"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plainte": [
+      "плэ́̃т",
+      "жалоба, стон"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pourvu": [
+      "пурвю́",
+      "pourvu que — лишь бы, только бы"
+    ],
+    "pétrole": [
+      "петро́ль",
+      "керосин"
+    ],
+    "qu'ascott": [
+      "каско́т",
+      "que + Ascott; чтобы Аскот"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что, безличное il"
+    ],
+    "que": [
+      "кё́",
+      "что; союз"
+    ],
+    "repartie": [
+      "рёпарти́",
+      "ушла обратно; причастие repartir, женский род"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего"
+    ],
+    "réveille": [
+      "рэвэ́й",
+      "просыпается; présent от se réveiller"
+    ],
+    "rêve": [
+      "рэ́в",
+      "сон"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est; вспомогательная часть s’est laissé"
+    ],
+    "sache": [
+      "са́ш",
+      "узнал бы; subjonctif présent от savoir"
+    ],
+    "se": [
+      "сё́",
+      "часть местоименных глаголов"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется; présent от sembler"
+    ],
+    "serré": [
+      "сэрэ́",
+      "сжатый; причастие serrer"
+    ],
+    "son": [
+      "со́̃",
+      "её, свой; согласуется с rêve и enfant"
+    ],
+    "transforme": [
+      "тра̃сфо́рм",
+      "превращается; présent от se transformer"
+    ],
+    "venue": [
+      "вёню́",
+      "пришла; причастие venir, женский род"
+    ],
+    "vide": [
+      "ви́д",
+      "пустой"
+    ],
+    "voler": [
+      "волэ́",
+      "красть, воровать"
+    ],
+    "à": [
+      "а́",
+      "к; часть lampe à pétrole"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "gazouillis",
+      "pronunciation": "газуйи́",
+      "translation": "лепет",
+      "reversePrompt": "Лепет, щебет; существительное мужского рода, единственное число.",
+      "reverseAnswer": "gazouillis"
+    },
+    {
+      "original": "attendri",
+      "pronunciation": "ата̃дри́",
+      "translation": "умилённый",
+      "reversePrompt": "Умилённый, растроганный; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "attendri"
+    },
+    {
+      "original": "plainte",
+      "pronunciation": "плэ́̃т",
+      "translation": "стон",
+      "reversePrompt": "Стон, жалоба; существительное женского рода, единственное число.",
+      "reverseAnswer": "plainte"
+    },
+    {
+      "original": "glacée",
+      "pronunciation": "гласэ́",
+      "translation": "оцепеневшая",
+      "reversePrompt": "Оцепеневшая, похолодевшая; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "glacée"
+    },
+    {
+      "original": "serré",
+      "pronunciation": "сэрэ́",
+      "translation": "сжатый",
+      "reversePrompt": "Сжатый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "serré"
+    },
+    {
+      "original": "lampe",
+      "pronunciation": "ла̃́п",
+      "translation": "лампа",
+      "reversePrompt": "Лампа; существительное женского рода, единственное число.",
+      "reverseAnswer": "lampe"
+    },
+    {
+      "original": "pétrole",
+      "pronunciation": "петро́ль",
+      "translation": "керосин",
+      "reversePrompt": "Керосин; существительное мужского рода, единственное число.",
+      "reverseAnswer": "pétrole"
+    },
+    {
+      "original": "vide",
+      "pronunciation": "ви́д",
+      "translation": "пустой",
+      "reversePrompt": "Пустой; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "vide"
+    },
+    {
+      "original": "disparu",
+      "pronunciation": "диспарю́",
+      "translation": "исчез",
+      "reversePrompt": "Исчез; причастие прошедшего времени без вспомогательного глагола.",
+      "reverseAnswer": "disparu"
+    },
+    {
+      "original": "voler",
+      "pronunciation": "волэ́",
+      "translation": "красть",
+      "reversePrompt": "Красть, воровать; инфинитив.",
+      "reverseAnswer": "voler"
+    }
+  ],
+  "editorialExceptions": []
+}
