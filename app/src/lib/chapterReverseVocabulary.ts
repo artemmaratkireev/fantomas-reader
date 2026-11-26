@@ -1,6 +1,8 @@
 import type { PartVocabulary } from './partVocabulary'
 import type { ReverseWord } from './contentRegistry'
 
+type ChapterReverseWord = { readonly original: string; readonly translation: string; readonly partNumber: number }
+
 // Exact exam words from the indicated parts, not glossary-only vocabulary.
 export const chapter17ReverseWords = [
   { original: 'châssis', translation: 'кассеты', partNumber: 16 },
@@ -25,13 +27,44 @@ export const chapter17ReverseWords = [
   { original: 'cabine', translation: 'кабина', partNumber: 22 },
 ] as const
 
+// Two exact exam words from each of parts 6-15 of chapter 18.
+export const chapter18ReverseWords = [
+  { original: 'démasquer', translation: 'разоблачить', partNumber: 6 },
+  { original: 'tribunaux', translation: 'суды', partNumber: 6 },
+  { original: 'énigmatique', translation: 'загадочный', partNumber: 7 },
+  { original: 'gifle', translation: 'пощёчина', partNumber: 7 },
+  { original: 'minuit', translation: 'полночь', partNumber: 8 },
+  { original: 'escalier', translation: 'лестница', partNumber: 8 },
+  { original: 'repaire', translation: 'логово', partNumber: 9 },
+  { original: 'tapage', translation: 'дебош', partNumber: 9 },
+  { original: 'étouffer', translation: 'задохнуться', partNumber: 10 },
+  { original: 'morose', translation: 'угрюмый', partNumber: 10 },
+  { original: 'taloche', translation: 'затрещина', partNumber: 11 },
+  { original: 'titubant', translation: 'пошатывающийся', partNumber: 11 },
+  { original: 'fantôme', translation: 'призрак', partNumber: 12 },
+  { original: 'nuque', translation: 'затылок', partNumber: 12 },
+  { original: 'gazouillis', translation: 'лепет', partNumber: 13 },
+  { original: 'lampe', translation: 'лампа', partNumber: 13 },
+  { original: 'voisinage', translation: 'соседи', partNumber: 14 },
+  { original: 'colossal', translation: 'громадный', partNumber: 14 },
+  { original: 'toits', translation: 'крыши', partNumber: 15 },
+  { original: 'poing', translation: 'кулак', partNumber: 15 },
+] as const
+
+const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
+  ['le-pendu-de-londres-ch017', chapter17ReverseWords],
+  ['le-pendu-de-londres-ch018', chapter18ReverseWords],
+])
+
 export function chapterReverseVocabulary(target: PartVocabulary, parts: readonly PartVocabulary[]): readonly ReverseWord[] {
-  if (target.bookId !== 'le-pendu-de-londres' || target.chapterId !== 'le-pendu-de-londres-ch017') return []
+  if (target.bookId !== 'le-pendu-de-londres') return []
+  const words = chapterReverseWords.get(target.chapterId)
+  if (!words) return []
   const chapter = parts.filter((part) => part.bookId === target.bookId && part.chapterId === target.chapterId)
-  if (chapter17ReverseWords.length !== 20 || new Set(chapter17ReverseWords.map((word) => word.original)).size !== 20 || new Set(chapter17ReverseWords.map((word) => word.translation)).size !== 20) throw new Error('Chapter reverse exam requires 20 distinct words and prompts')
-  for (const word of chapter17ReverseWords) {
+  if (words.length !== 20 || new Set(words.map((word) => word.original)).size !== 20 || new Set(words.map((word) => word.translation)).size !== 20) throw new Error('Chapter reverse exam requires 20 distinct words and prompts')
+  for (const word of words) {
     if (!/^\p{L}+$/u.test(word.original)) throw new Error('Chapter reverse answers must be single words')
     if (!chapter.some((part) => part.partNumber === word.partNumber && part.words.some((entry) => entry.original === word.original))) return []
   }
-  return chapter17ReverseWords.map(({ original, translation }) => ({ original, translation }))
+  return words.map(({ original, translation }) => ({ original, translation }))
 }
