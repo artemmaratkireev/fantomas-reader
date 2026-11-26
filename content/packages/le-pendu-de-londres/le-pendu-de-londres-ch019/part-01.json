@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 0,
+    "end": 1220
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "— Hop ! policeman… que diriez-vous policeman,",
+    "en allure d’ombres chinoises.",
+    "Un silence absolu régnait alentour.",
+    "Глава начинается без пояснений странным диалогом: штатский и полисмен под номером 416 по очереди спрашивают друг друга, что бы тот сказал в той или иной ситуации — например, если бы заметил на стене скобы, по которым можно подняться на крыши. Затем рассказчик называет место и время: глухая улица Уайтчепела, Белмонт-стрит, около четырёх утра, бледный рассвет над крышами. В следующей части описание тишины продолжится, а собеседники сблизятся."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Hop ! policeman… que diriez-vous policeman,",
+      "pronunciation": "— о́п ! поли́смэн… кё́ дирьэ́-ву́ поли́смэн,",
+      "translation": "— Эй! полисмен… что бы вы сказали, полисмен,",
+      "explanation": "Hop ! — окрик «эй!»; Que diriez-vous… — conditionnel présent с инверсией: «что бы вы сказали…». Фраза незавершена и продолжается далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "si l’on vous demandait de lever les yeux",
+      "pronunciation": "си́ ло́̃ ву́ дёма̃дэ́ дё́ лёвэ́ лэ́ зьё́",
+      "translation": "если бы вас попросили поднять глаза",
+      "explanation": "Si + imparfait задаёт условие: «если бы вас просили». L’on — вариант on с l’ для благозвучия; lever les yeux — поднять глаза.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "jusqu’à ce mur qui est devant vous, et de donner votre opinion ?",
+      "pronunciation": "жюска́ сё́ мю́р ки́ э́ дёва́̃ ву́, э́ дё́ донэ́ во́тр опиньо́̃ ?",
+      "translation": "до этой стены перед вами и высказать своё мнение?",
+      "explanation": "Jusqu’à ce mur — до этой стены, к ней; de donner votre opinion — высказать своё мнение. Вопросительный знак отделён пробелом по французской типографике.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je dirais, gentleman, que c’est là une question saugrenue,",
+      "pronunciation": "— жё́ дирэ́, дже́нтльмэн, кё́ сэ́ ля́ ю́н кэстьо́̃ согрёню́,",
+      "translation": "— Я бы сказал, джентльмен, что это нелепый вопрос,",
+      "explanation": "Je dirais — conditionnel: «я бы сказал». C’est là une question saugrenue — «это нелепый вопрос»; saugrenue согласовано с question.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qu’il ne m’est pas nécessaire d’examiner…",
+      "pronunciation": "ки́ль нё́ мэ́ па́ нэсэсэ́р дэгзаминэ́…",
+      "translation": "который мне нет необходимости разбирать…",
+      "explanation": "Qu’il ne m’est pas nécessaire d’examiner — «которую мне нет необходимости разбирать»; il безличное, m’ — «мне». Многоточие передаёт ироничную паузу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Que diriez-vous, policeman, si on vous faisait remarquer",
+      "pronunciation": "— кё́ дирьэ́-ву́, поли́смэн, си́ о́̃ ву́ фёзэ́ рёмаркэ́",
+      "translation": "— Что бы вы сказали, полисмен, если бы вам указали,",
+      "explanation": "Si on vous faisait remarquer que… — «если бы вам указали, что…»; faire remarquer — обратить чьё-либо внимание. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que ce mur immensément vieux est muni,",
+      "pronunciation": "кё́ сё́ мю́р има̃сэма́̃ вьё́ э́ мюни́,",
+      "translation": "что эта необычайно старая стена оснащена",
+      "explanation": "Immensément vieux — необычайно старая; muni (de) — снабжённый, оснащённый. Муж. род согласован с mur; дополнение идёт далее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "dans sa partie supérieure, de crampons qui forment une véritable échelle,",
+      "pronunciation": "да́̃ са́ парти́ сюпэрьё́р, дё́ кра̃по́̃ ки́ фо́рм ю́н вэрита́бль эшэ́ль,",
+      "translation": "в верхней части железными скобами, образующими настоящую лестницу,",
+      "explanation": "Dans sa partie supérieure — в её верхней части; crampons — железные скобы; qui forment… — «которые образуют». Véritable — настоящая.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "par laquelle on peut monter sur les toits ?…",
+      "pronunciation": "па́р лякэ́ль о́̃ пё́ мо̃тэ́ сю́р лэ́ туа́ ?…",
+      "translation": "по которой можно подняться на крыши?…",
+      "explanation": "Par laquelle — «по которой»; on peut monter — можно подняться. Sur les toits — на крыши; знак ?… завершает вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Je répondrais que ce n’est pas là un chemin d’honnête homme,",
+      "pronunciation": "— жё́ рэпо̃дрэ́ кё́ сё́ нэ́ па́ ля́ э́̃ шёмэ́̃ доне́т о́м,",
+      "translation": "— Я бы ответил, что это не путь порядочного человека,",
+      "explanation": "Je répondrais — conditionnel: «я бы ответил». Ce n’est pas là un chemin d’honnête homme — «это не дорога порядочного человека»; honnête homme — порядочный человек.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et je conseillerais à qui me parle de passer son chemin…",
+      "pronunciation": "э́ жё́ ко̃сэйрэ́ а́ ки́ мё́ па́рл дё́ пасэ́ со́̃ шёмэ́̃…",
+      "translation": "и посоветовал бы говорящему со мной идти своей дорогой…",
+      "explanation": "Conseiller à qui me parle de… — «посоветовать тому, кто со мной говорит…»; passer son chemin — идти своей дорогой, не задерживаться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Que diriez-vous, policeman…",
+      "pronunciation": "— кё́ дирьэ́-ву́, поли́смэн…",
+      "translation": "— Что бы вы сказали, полисмен…",
+      "explanation": "Короткая повторяющаяся реплика: собеседники по очереди ставят друг другу условие «что бы вы сказали». Многоточие оставляет фразу обрывом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Que diriez-vous, gentleman, si je vous invitais",
+      "pronunciation": "— кё́ дирьэ́-ву́, дже́нтльмэн, си́ жё́ ву́ зэ̃витэ́",
+      "translation": "— Что бы вы сказали, джентльмен, если бы я предложил вам",
+      "explanation": "Inviter à faire — предложить сделать; si je vous invitais — «если бы я предложил вам». Продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "à faire demi-tour et à déguerpir ?",
+      "pronunciation": "а́ фэ́р дёми-ту́р э́ а́ дэгэрпи́р ?",
+      "translation": "повернуть назад и убраться прочь?",
+      "explanation": "Faire demi-tour — повернуть назад; déguerpir — поспешно убраться, удрать (разг.). À повторяется перед каждым инфинитивом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Que diriez-vous, policeman, si je refusais de partir…",
+      "pronunciation": "— кё́ дирьэ́-ву́, поли́смэн, си́ жё́ рёфюзэ́ дё́ парти́р…",
+      "translation": "— Что бы вы сказали, полисмен, если бы я отказался уйти…",
+      "explanation": "Refuser de partir — отказаться уходить; imparfait refusais после si даёт условие. Реплика обрывается многоточием.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Que diriez-vous, vous même alors, si je vous arrêtais ?…",
+      "pronunciation": "— кё́ дирьэ́-ву́, ву́ мэ́м ало́р, си́ жё́ ву́ зарэтэ́ ?…",
+      "translation": "— А что бы вы сами тогда сказали, если бы я вас арестовал?…",
+      "explanation": "Vous même alors — «вы сами тогда» (в тексте vous même пишется раздельно, как в источнике); si je vous arrêtais — «если бы я арестовал вас». Завершает цепочку реплик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Cette étrange conversation avait lieu dans une rue écartée de Whitechapel,",
+      "pronunciation": "сэ́т этра́̃ж ко̃вэрсасьо́̃ авэ́ льё́ да́̃ зю́н рю́ экартэ́ дё́ уайтчэ́пэл,",
+      "translation": "Этот странный разговор происходил на глухой улице Уайтчепела,",
+      "explanation": "Cette étrange conversation — «этот странный разговор»; avoir lieu — происходить. Écartée — глухая, уединённая; Whitechapel — район Лондона.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "précisément dans Belmont Street, entre un robuste policeman – le « 416 » –",
+      "pronunciation": "прэсизэма́̃ да́̃ бэ́лмонт стри́т, а́̃тр э́̃ робю́ст поли́смэн – лё́ «ка́тр са́̃ сэ́з» –",
+      "translation": "а именно на Белмонт-стрит, между крепким полисменом — «номер 416» —",
+      "explanation": "Précisément — именно; Belmont Street — улица в Уайтчепеле. Le « 416 » — номер полисмена. Тире выделяют вставное пояснение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et un gaillard aux apparences non moins solides, modestement vêtu…",
+      "pronunciation": "э́ э́̃ гая́р о́ запара́̃с но́̃ муэ́̃ соли́д, модэстёма́̃ вэтю́…",
+      "translation": "и детиной, на вид не менее крепким, скромно одетым…",
+      "explanation": "Un gaillard — здоровенный детина; aux apparences non moins solides — «с не менее крепким видом»; modestement vêtu — скромно одетый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il était aux environs de quatre heures du matin.",
+      "pronunciation": "и́ль этэ́ о́ за̃виро́̃ дё́ ка́тр ё́р дю́ матэ́̃.",
+      "translation": "Было около четырёх часов утра.",
+      "explanation": "Il était aux environs de quatre heures — «было около четырёх часов». Il безличное; aux environs de — приблизительно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Une aube pâle pointait au-dessus des toits noirs de la ville,",
+      "pronunciation": "ю́н о́б па́ль пуэ̃тэ́ о-дёсю́ дэ́ туа́ нуа́р дё́ ля́ ви́ль,",
+      "translation": "Бледная заря занималась над чёрными крышами города,",
+      "explanation": "Une aube pâle pointait — «бледная заря занималась»; pointer здесь — появляться. Au-dessus de — над; toits noirs — чёрные крыши.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qui se silhouettaient sur le ciel jaune, en allure d’ombres chinoises.",
+      "pronunciation": "ки́ сё́ силуэтэ́ сю́р лё́ сьэ́ль жо́н, а̃ налю́р до́̃бр шинуа́з.",
+      "translation": "которые вырисовывались на жёлтом небе, словно китайские тени.",
+      "explanation": "Se silhouetter — вырисовываться силуэтом; en allure d’ombres chinoises — «похожие на китайские тени» (театр теней), то есть чёткие плоские силуэты.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать; номер полисмена"
+    ],
+    "allure": [
+      "алю́р",
+      "вид, облик; en allure de — похожие на"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "apparences": [
+      "апара́̃с",
+      "внешность, вид"
+    ],
+    "arrêtais": [
+      "арэтэ́",
+      "арестовал бы; imparfait arrêter после si"
+    ],
+    "au-dessus": [
+      "о-дёсю́",
+      "над; au-dessus des toits — над крышами"
+    ],
+    "aube": [
+      "о́б",
+      "заря, рассвет"
+    ],
+    "aux": [
+      "о́",
+      "à + les; с"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avoir lieu — происходить"
+    ],
+    "belmont": [
+      "бэ́лмонт",
+      "Белмонт"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это есть"
+    ],
+    "ce": [
+      "сё́",
+      "этот; в ce n’est pas — это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chemin": [
+      "шёмэ́̃",
+      "дорога, путь; passer son chemin — идти своей дорогой"
+    ],
+    "chinoises": [
+      "шинуа́з",
+      "китайские; ombres chinoises — театр теней"
+    ],
+    "ciel": [
+      "сьэ́ль",
+      "небо"
+    ],
+    "conseillerais": [
+      "ко̃сэйрэ́",
+      "посоветовал бы; conditionnel conseiller"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "crampons": [
+      "кра̃по́̃",
+      "железные скобы"
+    ],
+    "d'examiner": [
+      "дэгзаминэ́",
+      "de + examiner; рассматривать, разбирать"
+    ],
+    "d'honnête": [
+      "доне́т",
+      "de + honnête; порядочного"
+    ],
+    "d'ombres": [
+      "до́̃бр",
+      "de + ombres; теней"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог; перед инфинитивом — частица связи"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "просили; imparfait demander"
+    ],
+    "demi-tour": [
+      "дёми-ту́р",
+      "поворот назад"
+    ],
+    "des": [
+      "дэ́",
+      "артикль множественного числа; de + les"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dirais": [
+      "дирэ́",
+      "сказал бы; conditionnel dire"
+    ],
+    "diriez-vous": [
+      "дирьэ́-ву́",
+      "сказали бы вы; conditionnel présent dire с инверсией"
+    ],
+    "donner": [
+      "донэ́",
+      "дать; donner son opinion — высказать мнение"
+    ],
+    "du": [
+      "дю́",
+      "de + le; des heures du matin — часов утра"
+    ],
+    "déguerpir": [
+      "дэгэрпи́р",
+      "убраться, поспешно удрать"
+    ],
+    "en": [
+      "а́̃",
+      "в; en allure de — в виде, как"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между; entre… et… — между… и…"
+    ],
+    "environs": [
+      "а̃виро́̃",
+      "окрестности; aux environs de — около"
+    ],
+    "est": [
+      "э́",
+      "есть; présent être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire demi-tour — повернуть назад"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "заставлял, делал; faire remarquer — указать"
+    ],
+    "forment": [
+      "фо́рм",
+      "образуют; présent former"
+    ],
+    "gaillard": [
+      "гая́р",
+      "здоровяк, детина"
+    ],
+    "gentleman": [
+      "дже́нтльмэн",
+      "джентльмен, английское слово"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина; honnête homme — порядочный человек"
+    ],
+    "hop": [
+      "о́п",
+      "эй; окрик"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное il в il était quatre heures"
+    ],
+    "immensément": [
+      "има̃сэма́̃",
+      "необычайно, безмерно"
+    ],
+    "invitais": [
+      "э̃витэ́",
+      "предложил бы; imparfait inviter после si"
+    ],
+    "jaune": [
+      "жо́н",
+      "жёлтое"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до, вплоть до"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; неопределённо-личное «кто-либо»"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laquelle": [
+      "лякэ́ль",
+      "которая; par laquelle — по которой"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lever": [
+      "лёвэ́",
+      "поднять"
+    ],
+    "lieu": [
+      "льё́",
+      "место; avoir lieu — происходить"
+    ],
+    "là": [
+      "ля́",
+      "там; здесь: вот, это"
+    ],
+    "m'est": [
+      "мэ́",
+      "me + est; мне"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "me": [
+      "мё́",
+      "мне; мной"
+    ],
+    "modestement": [
+      "модэстёма́̃",
+      "скромно"
+    ],
+    "moins": [
+      "муэ́̃",
+      "менее"
+    ],
+    "monter": [
+      "мо̃тэ́",
+      "подняться"
+    ],
+    "muni": [
+      "мюни́",
+      "снабжённый, оснащённый"
+    ],
+    "mur": [
+      "мю́р",
+      "стена"
+    ],
+    "même": [
+      "мэ́м",
+      "сам; vous même — вы сами"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "noirs": [
+      "нуа́р",
+      "чёрные"
+    ],
+    "non": [
+      "но́̃",
+      "не; non moins — не менее"
+    ],
+    "nécessaire": [
+      "нэсэсэ́р",
+      "необходимый"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение; здесь «кто-то»"
+    ],
+    "opinion": [
+      "опиньо́̃",
+      "мнение"
+    ],
+    "par": [
+      "па́р",
+      "по; через"
+    ],
+    "parle": [
+      "па́рл",
+      "говорит; présent parler"
+    ],
+    "partie": [
+      "парти́",
+      "часть"
+    ],
+    "partir": [
+      "парти́р",
+      "уйти, уехать"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания; также шаг"
+    ],
+    "passer": [
+      "пасэ́",
+      "проходить; passer son chemin — идти своей дорогой"
+    ],
+    "peut": [
+      "пё́",
+      "может; présent pouvoir"
+    ],
+    "pointait": [
+      "пуэ̃тэ́",
+      "занималась, пробивалась; imparfait pointer"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен, английский полицейский"
+    ],
+    "précisément": [
+      "прэсизэма́̃",
+      "точнее, именно"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледная"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которую (безличное il в il ne m’est pas)"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "que": [
+      "кё́",
+      "что; que diriez-vous — что бы вы сказали"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто; тому, кто"
+    ],
+    "refusais": [
+      "рёфюзэ́",
+      "отказался бы; imparfait refuser после si"
+    ],
+    "remarquer": [
+      "рёмаркэ́",
+      "заметить; faire remarquer — обратить внимание"
+    ],
+    "robuste": [
+      "робю́ст",
+      "крепкий, сильный"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "répondrais": [
+      "рэпо̃дрэ́",
+      "ответил бы; conditionnel répondre"
+    ],
+    "sa": [
+      "са́",
+      "её, его; перед существительным женского рода"
+    ],
+    "saugrenue": [
+      "согрёню́",
+      "нелепая, дурацкая; женский род"
+    ],
+    "se": [
+      "сё́",
+      "себя; часть se silhouetter"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silhouettaient": [
+      "силуэтэ́",
+      "вырисовывались; imparfait se silhouetter"
+    ],
+    "solides": [
+      "соли́д",
+      "крепкие, мощные"
+    ],
+    "son": [
+      "со́̃",
+      "свой, его"
+    ],
+    "street": [
+      "стри́т",
+      "улица, английское слово"
+    ],
+    "supérieure": [
+      "сюпэрьё́р",
+      "верхняя; женский род"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "toits": [
+      "туа́",
+      "крыши"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "vieux": [
+      "вьё́",
+      "старый"
+    ],
+    "ville": [
+      "ви́ль",
+      "город"
+    ],
+    "votre": [
+      "во́тр",
+      "ваше"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас; вам"
+    ],
+    "véritable": [
+      "вэрита́бль",
+      "настоящая"
+    ],
+    "vêtu": [
+      "вэтю́",
+      "одетый"
+    ],
+    "whitechapel": [
+      "уайтчэ́пэл",
+      "Уайтчепел, район Лондона"
+    ],
+    "yeux": [
+      "зьё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в; перед инфинитивом — частица связи; conseiller à qui — посоветовать тому, кто"
+    ],
+    "écartée": [
+      "экартэ́",
+      "глухая, уединённая; женский род"
+    ],
+    "échelle": [
+      "эшэ́ль",
+      "лестница; здесь приставная, из скоб"
+    ],
+    "était": [
+      "этэ́",
+      "был; было"
+    ],
+    "étrange": [
+      "этра́̃ж",
+      "странный"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "saugrenue",
+      "pronunciation": "согрёню́",
+      "translation": "нелепая",
+      "reversePrompt": "Нелепая, дурацкая; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "saugrenue"
+    },
+    {
+      "original": "crampons",
+      "pronunciation": "кра̃по́̃",
+      "translation": "скобы",
+      "reversePrompt": "Железные скобы; существительное мужского рода, мн. число.",
+      "reverseAnswer": "crampons"
+    },
+    {
+      "original": "échelle",
+      "pronunciation": "эшэ́ль",
+      "translation": "лестница",
+      "reversePrompt": "Лестница (приставная); существительное женского рода, ед. число.",
+      "reverseAnswer": "échelle"
+    },
+    {
+      "original": "déguerpir",
+      "pronunciation": "дэгэрпи́р",
+      "translation": "убраться",
+      "reversePrompt": "Убраться, поспешно удрать; глагол в инфинитиве.",
+      "reverseAnswer": "déguerpir"
+    },
+    {
+      "original": "écartée",
+      "pronunciation": "экартэ́",
+      "translation": "глухая",
+      "reversePrompt": "Глухая, уединённая; причастие-прилагательное женского рода, ед. число.",
+      "reverseAnswer": "écartée"
+    },
+    {
+      "original": "gaillard",
+      "pronunciation": "гая́р",
+      "translation": "детина",
+      "reversePrompt": "Здоровяк, крепкий малый; существительное мужского рода, ед. число.",
+      "reverseAnswer": "gaillard"
+    },
+    {
+      "original": "robuste",
+      "pronunciation": "робю́ст",
+      "translation": "крепкий",
+      "reversePrompt": "Крепкий, сильный; прилагательное, ед. число.",
+      "reverseAnswer": "robuste"
+    },
+    {
+      "original": "modestement",
+      "pronunciation": "модэстёма́̃",
+      "translation": "скромно",
+      "reversePrompt": "Скромно; наречие.",
+      "reverseAnswer": "modestement"
+    },
+    {
+      "original": "apparences",
+      "pronunciation": "апара́̃с",
+      "translation": "внешность",
+      "reversePrompt": "Внешность, вид; существительное женского рода, мн. число.",
+      "reverseAnswer": "apparences"
+    },
+    {
+      "original": "aube",
+      "pronunciation": "о́б",
+      "translation": "заря",
+      "reversePrompt": "Заря, рассвет; существительное женского рода, ед. число.",
+      "reverseAnswer": "aube"
+    }
+  ],
+  "editorialExceptions": []
+}
