@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch018",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/18-sur-un-air-de-whisky.fr.md",
+    "sha256": "29fc497f6f519a94ca84ffd5e73f57aad03f088d60a0ffc188d4ecb7669c715b",
+    "start": 13795,
+    "end": 14721
+  },
+  "connectionNotes": [
+    "crie-t-elle.",
+    "Quelques instants plus tard",
+    "retourne dans son bouge.",
+    "Derrière elle, à pas de loup,",
+    "После авторского разделителя действие переходит к последствиям крика Нини: соседи разбужены, Бомом и Бедо прибегают встревоженными. Нини жалуется на кражу «Джека», но Бедо велит ей молчать до утра, а Бомом напоминает, что украденный ребёнок — не её настоящий сын, и полиция может это заметить. Нини понимает опасность и молча возвращается к себе. В следующей части Бомом крадучись идёт за ней."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Quelques instants plus tard",
+      "pronunciation": "кэ́лькё з а̃ста́̃ плю́ та́р",
+      "translation": "Несколько мгновений спустя",
+      "explanation": "Quelques instants plus tard — несколько мгновений спустя; plus tard указывает на время после предыдущей сцены. Перед этим фрагментом стоит авторский разделитель сцен.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "les cris de l’ivrognesse réveillaient le voisinage.",
+      "pronunciation": "лэ́ кри́ дё́ ливроньэ́с рэвэйэ́ лё́ вуазина́ж.",
+      "translation": "крики пьянчужки разбудили соседей.",
+      "explanation": "Les cris de l’ivrognesse — крики пьянчужки; ivrognesse — женская форма от ivrogne, здесь пренебрежительно о Нини. Réveillaient — imparfait от réveiller; le voisinage — соседи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Beaumôme et le Bedeau surgissent, la mine effarée,",
+      "pronunciation": "бомо́м э́ лё́ бёдо́ сюржи́с, ля́ ми́н эфарэ́,",
+      "translation": "Бомом и Бедо появляются с испуганным видом,",
+      "explanation": "Surgissent — présent от surgir: внезапно появляются; рассказчик переходит от imparfait к настоящему. La mine effarée — испуганный вид; effarée согласовано с mine. Le Bedeau — прозвище с артиклем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "demandent de quoi il s’agit…",
+      "pronunciation": "дёма́̃д дё́ куа́ и́ль сажи́…",
+      "translation": "спрашивают, в чём дело…",
+      "explanation": "Demandent de quoi il s’agit — спрашивают, в чём дело. Il s’agit de — речь идёт о; безличный оборот.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Nini Guinon hurle :",
+      "pronunciation": "нини́ гино́̃ ю́рль :",
+      "translation": "Нини Гинон вопит:",
+      "explanation": "Hurle — présent от hurler: вопит. Двоеточие вводит прямую речь Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— On m’a volé mon fils… mon Jack…",
+      "pronunciation": "— о́̃ ма́ волэ́ мо́̃ фи́с… мо́̃ джа́к…",
+      "translation": "— У меня украли сына… моего Джека…",
+      "explanation": "On m’a volé mon fils — у меня украли сына; on — неопределённо-личное, m’ — косвенное дополнение, volé — passé composé от voler. Нини настаивает на имени Jack.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "je vais me plaindre à la police,",
+      "pronunciation": "жё́ вэ́ мё́ пле́̃др а́ ля́ поли́с,",
+      "translation": "я пойду жаловаться в полицию,",
+      "explanation": "Se plaindre à — жаловаться кому-либо; à la police — в полицию. Je vais + infinitif — ближайшее будущее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "je veux qu’on le retrouve…",
+      "pronunciation": "жё́ вё́ ко́̃ лё́ рётру́в…",
+      "translation": "я хочу, чтобы его нашли…",
+      "explanation": "Je veux qu’on le retrouve — хочу, чтобы его нашли; после vouloir que стоит subjonctif, retrouve совпадает по форме с présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Ça va bien, murmure à l’oreille de Nini le colossal Bedeau,",
+      "pronunciation": "— са́ ва́ бье́̃, мюрмю́р а́ лорэ́й дё́ нини́ лё́ колоса́ль бёдо́,",
+      "translation": "— Ладно, ладно, — шепчет на ухо Нини громадный Бедо,",
+      "explanation": "Ça va bien — здесь «ладно, хватит»: успокаивающая реплика. Murmure à l’oreille de… — шепчет на ухо. Colossal — громадный; Bedeau стоит после глагола.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "tâche donc de la boucler… tout à l’heure il fera jour,",
+      "pronunciation": "та́ш до́̃к дё́ ла́ букле́… ту́ та́ лё́р иль фёра́ жу́р,",
+      "translation": "постарайся заткнуться… скоро рассветёт,",
+      "explanation": "Tâcher de — стараться; la boucler — разг. «заткнуться». Tout à l’heure — скоро, чуть позже; il fera jour — рассветёт.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "on s’occupera de retrouver ton salé…",
+      "pronunciation": "о́̃ сокюпёра́ дё́ рётрувэ́ то́̃ салэ́…",
+      "translation": "займёмся поисками твоего пацана…",
+      "explanation": "S’occupera de — займётся; on здесь означает «мы». Salé — арго «пацан, малец»; здесь о ребёнке.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Bouge pas, dit Beaumôme,",
+      "pronunciation": "— бу́ж па́, ди́ бомо́м,",
+      "translation": "— Не дёргайся, — говорит Бомом,",
+      "explanation": "Bouge pas — разговорное «не двигайся, не дёргайся» без ne. Dit Beaumôme — инверсия после прямой речи.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "ça ferait du vilain si jamais les policemen montaient ici,",
+      "pronunciation": "са́ фёрэ́ дю́ вилэ́̃ си́ жамэ́ лэ́ полисмэ́н мо̃тэ́ иси́,",
+      "translation": "выйдет скверно, если полисмены вдруг поднимутся сюда,",
+      "explanation": "Ça ferait du vilain — разг. «выйдет скверно»; ferait — conditionnel présent. Si jamais — если вдруг; montaient — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "rapport à ce que, entre nous soit dit,",
+      "pronunciation": "рапо́р а́ сё́ кё́, а́̃тр ну́ суа́ ди́,",
+      "translation": "а всё потому, что, между нами говоря,",
+      "explanation": "Rapport à ce que — разг. «из-за того, что»; entre nous soit dit — между нами говоря; soit — subjonctif в устойчивом обороте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le môme qu’on t’a soufflé et ton fils, le petit Jack,",
+      "pronunciation": "лё́ мо́м ко́̃ та́ суфлэ́ э́ то́̃ фи́с, лё́ пёти́ джа́к,",
+      "translation": "пацан, которого у тебя стащили, и твой сын, маленький Джек,",
+      "explanation": "Le môme — арго «ребёнок»; qu’on t’a soufflé — которого у тебя «сдули»: souffler здесь значит украсть. T’a = te a. Бомом отличает украденного ребёнка от «Джека».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "c’est pas tout à fait la même chose…",
+      "pronunciation": "сэ́ па́ ту́ та́ фэ́ ля́ мэ́м шо́з…",
+      "translation": "это не совсем одно и то же…",
+      "explanation": "C’est pas tout à fait la même chose — не совсем одно и то же; в разговорной речи ne опущено.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "des fois que la justice s’aviserait…",
+      "pronunciation": "дэ́ фуа́ кё́ ля́ жюсти́с савизрэ́…",
+      "translation": "а вдруг правосудие что-нибудь заподозрит…",
+      "explanation": "Des fois que — разг. «а вдруг»; s’aviserait — conditionnel présent от s’aviser: догадался бы, заметил бы. Многоточие передаёт недосказанность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Nini approuve du geste le pâle voyou. Elle a compris.",
+      "pronunciation": "нини́ апру́в дю́ жэ́ст лё́ па́ль вуаю́. э́ль а́ ко̃при́.",
+      "translation": "Нини жестом соглашается с бледным хулиганом. Она поняла.",
+      "explanation": "Approuve du geste — одобряет жестом; le pâle voyou — бледный хулиган, о Бомоме. Elle a compris — passé composé от comprendre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Il faut se taire, en effet…",
+      "pronunciation": "и́ль фо́ сё́ тэ́р, а̃ нэфэ́…",
+      "translation": "Действительно, надо молчать…",
+      "explanation": "Il faut se taire — надо молчать; en effet — действительно, и правда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Dévorant sa colère, ne sachant à qui s’en prendre,",
+      "pronunciation": "дэворо́̃ са́ колэ́р, нё́ сашо́̃ а́ ки́ са̃ пра́̃др,",
+      "translation": "Подавляя гнев, не зная, на ком сорвать злость,",
+      "explanation": "Dévorant sa colère — подавляя гнев; dévorant — participe présent. Ne sachant à qui s’en prendre — не зная, на ком сорвать злость; s’en prendre à — обрушиться на кого-либо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "furieuse à la fois contre elle-même et contre les événements,",
+      "pronunciation": "фюрьё́з а́ ля́ фуа́ ко́̃тр элмэ́м э́ ко́̃тр лэз эвэнмо́̃,",
+      "translation": "злая и на себя, и на обстоятельства,",
+      "explanation": "Furieuse — злая; согласовано с Нини. Contre elle-même et contre les événements — на себя и на обстоятельства; à la fois — одновременно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Nini Guinon, pensive, retourne dans son bouge.",
+      "pronunciation": "нини́ гино́̃ по̃си́в, рёту́рн да̃ со́̃ бу́ж.",
+      "translation": "Нини Гинон, задумчивая, возвращается в свою конуру.",
+      "explanation": "Pensive — задумчивая; bouge — убогое жильё, притон. Retourne — présent от retourner. Фраза завершает сцену; далее Бомом идёт за Нини.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательное avoir в passé composé"
+    ],
+    "approuve": [
+      "апру́в",
+      "одобряет; présent от approuver"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо; прозвище"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "boucler": [
+      "букле́",
+      "la boucler — заткнуться"
+    ],
+    "bouge": [
+      "бу́ж",
+      "двигайся; pas — разг. «не двигайся»; также бедное жильё, притон"
+    ],
+    "c'est": [
+      "сэ́",
+      "ce + est; это есть"
+    ],
+    "ce": [
+      "сё́",
+      "это; в ce que"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь, дело"
+    ],
+    "colossal": [
+      "колоса́ль",
+      "громадный"
+    ],
+    "colère": [
+      "колэ́р",
+      "гнев"
+    ],
+    "compris": [
+      "ко̃при́",
+      "поняла; причастие comprendre"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против, на"
+    ],
+    "cris": [
+      "кри́",
+      "крики"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов"
+    ],
+    "demandent": [
+      "дёма́̃д",
+      "спрашивают; présent от demander"
+    ],
+    "des": [
+      "дэ́",
+      "des fois que — разг. «а вдруг»"
+    ],
+    "dit": [
+      "ди́",
+      "говорит; в вводной вставке dit Beaumôme"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, так что; усиливает приказ"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du vilain — нечто скверное"
+    ],
+    "dévorant": [
+      "дэворо́̃",
+      "подавляя; participe présent от dévorer"
+    ],
+    "effarée": [
+      "эфарэ́",
+      "испуганная, растерянная; причастие effarer, женский род"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — действительно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "элмэ́м",
+      "она сама; себя"
+    ],
+    "en": [
+      "а́̃",
+      "в; en effet — действительно"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; tout à fait — совсем"
+    ],
+    "faut": [
+      "фо́",
+      "надо; il faut — нужно"
+    ],
+    "fera": [
+      "фёра́",
+      "будет делать; il fera jour — рассветёт"
+    ],
+    "ferait": [
+      "фёрэ́",
+      "сделало бы; conditionnel от faire"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; des fois que — а вдруг"
+    ],
+    "furieuse": [
+      "фюрьё́з",
+      "злая, разъярённая; женский род"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hurle": [
+      "ю́рль",
+      "вопит; présent от hurler"
+    ],
+    "ici": [
+      "иси́",
+      "здесь, сюда"
+    ],
+    "il": [
+      "и́ль",
+      "безличное il; il s’agit — речь идёт"
+    ],
+    "instants": [
+      "а̃ста́̃",
+      "мгновения"
+    ],
+    "jack": [
+      "джа́к",
+      "Джек"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-нибудь; si jamais — если вдруг"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день, дневной свет"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; tout à l’heure — скоро"
+    ],
+    "l'ivrognesse": [
+      "ливроньэ́с",
+      "l’ + ivrognesse; пьянчужка, пьяница"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "l’ + oreille; ухо"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода; в le retrouve — его"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "m'a": [
+      "ма́",
+      "m’ + a; мне; часть passé composé"
+    ],
+    "me": [
+      "мё́",
+      "часть se plaindre; я себя"
+    ],
+    "mine": [
+      "ми́н",
+      "вид, выражение лица"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "montaient": [
+      "мо̃тэ́",
+      "поднимались бы; imparfait от monter"
+    ],
+    "murmure": [
+      "мюрмю́р",
+      "шепчет; présent от murmurer"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же самый"
+    ],
+    "môme": [
+      "мо́м",
+      "арго: ребёнок, пацан"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания; ne sachant — не зная"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nous": [
+      "ну́",
+      "нами; entre nous — между нами"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение"
+    ],
+    "pas": [
+      "па́",
+      "не; в bouge pas и c’est pas — отрицание без ne"
+    ],
+    "pensive": [
+      "по̃си́в",
+      "задумчивая; женский род"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plaindre": [
+      "пле́̃др",
+      "жаловаться; se plaindre à"
+    ],
+    "plus": [
+      "плю́",
+      "более; plus tard — позже"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policemen": [
+      "полисмэ́н",
+      "полисмены; английское слово"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "брать; s’en prendre à — срываться на"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; чтобы кто-то"
+    ],
+    "que": [
+      "кё́",
+      "что; часть rapport à ce que"
+    ],
+    "quelques": [
+      "кэ́лькё",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "кто; à qui — на кого"
+    ],
+    "quoi": [
+      "куа́",
+      "что; de quoi — о чём"
+    ],
+    "rapport": [
+      "рапо́р",
+      "rapport à ce que — разг. «из-за того, что»"
+    ],
+    "retourne": [
+      "рёту́рн",
+      "возвращается; présent от retourner"
+    ],
+    "retrouve": [
+      "рётру́в",
+      "нашёл бы; subjonctif от retrouver"
+    ],
+    "retrouver": [
+      "рётрувэ́",
+      "найти снова"
+    ],
+    "réveillaient": [
+      "рэвэйэ́",
+      "будили; imparfait от réveiller"
+    ],
+    "s'agit": [
+      "сажи́",
+      "s’ + agit; il s’agit de — речь идёт о"
+    ],
+    "s'aviserait": [
+      "савизрэ́",
+      "догадался бы; conditionnel от s’aviser"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; s’en prendre à — обрушиться на"
+    ],
+    "s'occupera": [
+      "сокюпёра́",
+      "займётся; futur simple от s’occuper"
+    ],
+    "sa": [
+      "са́",
+      "её; согласуется с colère"
+    ],
+    "sachant": [
+      "сашо́̃",
+      "зная; participe présent от savoir"
+    ],
+    "salé": [
+      "салэ́",
+      "арго: пацан, малец"
+    ],
+    "se": [
+      "сё́",
+      "часть se taire"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soit": [
+      "суа́",
+      "пусть будет; subjonctif от être"
+    ],
+    "son": [
+      "со́̃",
+      "её, свой"
+    ],
+    "soufflé": [
+      "суфлэ́",
+      "арго: украл, «сдул»; причастие souffler"
+    ],
+    "surgissent": [
+      "сюржи́с",
+      "внезапно появляются; présent от surgir"
+    ],
+    "t'a": [
+      "та́",
+      "te + a; тебе; часть passé composé"
+    ],
+    "taire": [
+      "тэ́р",
+      "молчать; se taire"
+    ],
+    "tard": [
+      "та́р",
+      "поздно; plus tard — позже"
+    ],
+    "ton": [
+      "то́̃",
+      "твой"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout à l’heure — скоро; tout à fait — совсем"
+    ],
+    "tâche": [
+      "та́ш",
+      "старайся; повелительное от tâcher"
+    ],
+    "va": [
+      "ва́",
+      "идёт; ça va bien — ладно, хватит"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; je vais + infinitif — собираюсь"
+    ],
+    "veux": [
+      "вё́",
+      "хочу; présent от vouloir"
+    ],
+    "vilain": [
+      "вилэ́̃",
+      "скверное; du vilain — неприятность"
+    ],
+    "voisinage": [
+      "вуазина́ж",
+      "соседи, окрестные жители"
+    ],
+    "volé": [
+      "волэ́",
+      "украли; причастие voler"
+    ],
+    "voyou": [
+      "вуаю́",
+      "хулиган"
+    ],
+    "à": [
+      "а́",
+      "предлог; часть оборотов"
+    ],
+    "ça": [
+      "са́",
+      "это; ça va bien — ладно"
+    ],
+    "événements": [
+      "эвэнмо́̃",
+      "события, обстоятельства"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "voisinage",
+      "pronunciation": "вуазина́ж",
+      "translation": "соседи",
+      "reversePrompt": "Соседи, окрестные жители; существительное мужского рода, единственное число.",
+      "reverseAnswer": "voisinage"
+    },
+    {
+      "original": "effarée",
+      "pronunciation": "эфарэ́",
+      "translation": "испуганная",
+      "reversePrompt": "Испуганная, растерянная; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "effarée"
+    },
+    {
+      "original": "hurle",
+      "pronunciation": "ю́рль",
+      "translation": "вопит",
+      "reversePrompt": "Вопит, кричит во весь голос; форма 3-го лица единственного числа настоящего времени.",
+      "reverseAnswer": "hurle"
+    },
+    {
+      "original": "colossal",
+      "pronunciation": "колоса́ль",
+      "translation": "громадный",
+      "reversePrompt": "Громадный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "colossal"
+    },
+    {
+      "original": "voyou",
+      "pronunciation": "вуаю́",
+      "translation": "хулиган",
+      "reversePrompt": "Хулиган, уличный негодяй; существительное мужского рода, единственное число.",
+      "reverseAnswer": "voyou"
+    },
+    {
+      "original": "pensive",
+      "pronunciation": "по̃си́в",
+      "translation": "задумчивая",
+      "reversePrompt": "Задумчивая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "pensive"
+    },
+    {
+      "original": "police",
+      "pronunciation": "поли́с",
+      "translation": "полиция",
+      "reversePrompt": "Полиция; существительное женского рода, единственное число.",
+      "reverseAnswer": "police"
+    },
+    {
+      "original": "justice",
+      "pronunciation": "жюсти́с",
+      "translation": "правосудие",
+      "reversePrompt": "Правосудие; существительное женского рода, единственное число.",
+      "reverseAnswer": "justice"
+    },
+    {
+      "original": "colère",
+      "pronunciation": "колэ́р",
+      "translation": "гнев",
+      "reversePrompt": "Гнев, злость; существительное женского рода, единственное число.",
+      "reverseAnswer": "colère"
+    },
+    {
+      "original": "geste",
+      "pronunciation": "жэ́ст",
+      "translation": "жест",
+      "reversePrompt": "Жест; существительное мужского рода, единственное число.",
+      "reverseAnswer": "geste"
+    }
+  ],
+  "editorialExceptions": []
+}
