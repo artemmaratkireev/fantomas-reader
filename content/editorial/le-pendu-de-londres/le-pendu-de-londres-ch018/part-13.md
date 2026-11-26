@@ -16,7 +16,7 @@ le serrer contre elle, avec des gestes câlins…
 ### Start of This Part
 La plainte se transforme en gazouillis,
 ### End of This Part
-— Ah ! nom de Dieu de nom de Dieu, crie-t-elle.
+crie-t-elle.
 ### Start of the Next Part
 Quelques instants plus tard les cris de l’ivrognesse
 ### Narrative Connection
