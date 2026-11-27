@@ -16,11 +16,11 @@ ce n’est pas mon secteur…
 ### Start of This Part
 — En effet, reconnut Shepard qui venait de constater
 ### End of This Part
-— En effet, détective, je vois la maison que vous désignez…
+tout à côté du bar ?
 ### Start of the Next Part
-— Cet individu, poursuivit Shepard, est un Français.
+— En effet, détective, je vois la maison que vous désignez…
 ### Narrative Connection
-Шепард замечает, что у полисмена нет на рукаве сине-белой повязки дежурного, и спрашивает, что тот делает здесь в такой час. Они смеются над подружкой полисмена, но Шепард тут же переходит к делу: он ищет подозрительного человека, живущего в меблированном отеле у бара, и просит полисмена посмотреть на дом. Полисмен отвечает, что видит его. В следующей части Шепард назовёт искомого человека и скажет, что заметил на крышах странную возню.
+Шепард соглашается с полисменом, что тот не на службе — на рукаве нет повязки постового, — и спрашивает, что он делает в этом глухом квартале в такой час. Полисмен улыбается, и Шепард в шутку предполагает, что он идёт от возлюбленной. Затем Шепард объясняет цель поисков: подозрительный тип живёт в меблированном отеле в полусотне метров, рядом с баром. В следующей части полисмен подтвердит, что видит этот дом.
 
 ## Study Fragments
 ### Fragment 1
@@ -29,110 +29,110 @@ No
 #### Original
 — En effet, reconnut Shepard qui venait de constater
 #### Pronunciation
-— а̃нэфэ́, рёкону́ шэ́пэрд ки́ вёнэ́ дё́ ко̃статэ́
+— а̃ нэфэ́, рёконю́ шэ́пэрд ки́ вёнэ́ дё́ ко̃стате́
 #### Translation
 — В самом деле, — признал Шепард, только что заметивший,
 #### Explanation
-En effet — «в самом деле»; reconnut — passé simple reconnaître; qui venait de constater — «который только что заметил». Фраза длинная и продолжается.
+En effet — в самом деле; reconnut — passé simple от reconnaître: «признал»; qui venait de constater — «который только что заметил». Фраза идёт дальше.
 ### Fragment 2
 #### Scene Break Before This Fragment
 No
 #### Original
 en considérant d’un coup d’œil rapide la manche du policeman,
 #### Pronunciation
-а̃ ко̃сидэра́̃ дэ́̃ ку́ дё́й рапи́д ля́ ма́̃ш дю́ поли́смэн,
+а̃ ко̃сидэра́̃ дэ́̃ ку́ дё́й рапи́д ля́ ма̃ш дю́ поли́смэн,
 #### Translation
-окинув быстрым взглядом рукав полисмена,
+бросив быстрый взгляд на рукав полисмена,
 #### Explanation
-En considérant — деепричастие «окинув взглядом»; coup d’œil — беглый взгляд; manche — рукав.
+En considérant — деепричастие «рассматривая»; d’un coup d’œil rapide — быстрым взглядом, одним взглядом; la manche — рукав.
 ### Fragment 3
 #### Scene Break Before This Fragment
 No
 #### Original
 que celui-ci ne portait pas en évidence
 #### Pronunciation
-кё́ сёлю́и-си́ нё́ портэ́ па́ а̃ нэвида́̃с
+кё́ сёлю́и-си́ нё́ портэ́ па́ за̃ эвида́̃с
 #### Translation
 что тот не носит на виду
 #### Explanation
-Que celui-ci ne portait pas — «что тот не носил»; celui-ci — «этот последний», то есть полисмен; en évidence — на виду.
+Ne portait pas en évidence — «не носил на виду»; que вводит то, что констатировал Шепард. Celui-ci — «этот последний», то есть полисмен.
 ### Fragment 4
 #### Scene Break Before This Fragment
 No
 #### Original
-le brassard bleu et blanc
+le brassard bleu et blanc caractéristique
 #### Pronunciation
-лё́ браса́р блё́ э́ бла́̃
+лё́ браса́р блё́ э́ бла́̃ карактэристи́к
 #### Translation
-сине-белую нарукавную повязку,
+сине-белую повязку,
 #### Explanation
-Brassard bleu et blanc — сине-белая нарукавная повязка, знак полицейского на службе.
+Le brassard bleu et blanc — сине-белая нарукавная повязка; caractéristique — отличительная, характерная (знак постового).
 ### Fragment 5
 #### Scene Break Before This Fragment
 No
 #### Original
-caractéristique du gardien de la paix en service,
+du gardien de la paix en service,
 #### Pronunciation
-карактэри́стик дю́ гардье́̃ дё́ ля́ пэ́ а̃ сэрви́с,
+дю́ гардье́̃ дё́ ля́ пэ́ а̃ сэрви́с,
 #### Translation
-характерную для постового на службе, —
+отличающую постового на службе,
 #### Explanation
-Gardien de la paix — «постовой», рядовой полицейский; en service — на службе. Caractéristique — характерный для…
+Le gardien de la paix — постовой полицейский (так называют уличных агентов); en service — на службе, при исполнении.
 ### Fragment 6
 #### Scene Break Before This Fragment
 No
 #### Original
-en effet, je m’en aperçois, mais que faisiez-vous donc par ici ?…
+en effet, je m’en aperçois,
 #### Pronunciation
-а̃нэфэ́, жё́ ма̃ напэрсуа́, мэ́ кё́ фёзье́-ву́ до́̃к па́р иси́ ?…
+а̃ нэфэ́, жё́ ма̃ напэрсуа́,
 #### Translation
-да, я вижу, но что же вы делали здесь?…
+— в самом деле, я вижу,
 #### Explanation
-En effet, je m’en aperçois — «да, я это замечаю»; que faisiez-vous donc… — «что же вы делали…»: инверсия в вопросе, donc усиливает.
+En effet, je m’en aperçois — «в самом деле, я это замечаю»; s’apercevoir de qc — замечать что-либо, en заменяет «об этом».
 ### Fragment 7
 #### Scene Break Before This Fragment
 No
 #### Original
-à cette heure ?… dans ce quartier perdu ?
+mais que faisiez-vous donc par ici ?… à cette heure ?…
 #### Pronunciation
-а́ сэ́т ё́р ?… да́̃ сё́ картье́ пэрдю́ ?
+мэ́ кё́ фёзье́-ву́ до́̃к па́р иси́ ?… а́ сэ́т ё́р ?…
 #### Translation
-в такой час?… в этом глухом квартале?
+но что вы здесь делали?… в такой час?…
 #### Explanation
-À cette heure — в такой час; quartier perdu — глухой, захолустный квартал. Многоточия и вопросы передают быстрые вопросы подряд.
+Que faisiez-vous donc… — «что же вы делали…»: imparfait с инверсией, donc усиливает вопрос. Многоточия — паузы между вопросами; знаки ?… отделены пробелом.
 ### Fragment 8
 #### Scene Break Before This Fragment
 No
 #### Original
-Le policeman eut un sourire.
+dans ce quartier perdu ?
 #### Pronunciation
-лё́ поли́смэн ю́ э́̃ сури́р.
+да́̃ сё́ картье́ пэрдю́ ?
 #### Translation
-Полисмен улыбнулся.
+в этом глухом квартале?
 #### Explanation
-Eut un sourire — «улыбнулся» (passé simple avoir + существительное).
+Quartier perdu — глухой, захолустный район. Вопросительный знак отделён пробелом по французской типографике.
 ### Fragment 9
 #### Scene Break Before This Fragment
 No
 #### Original
-Shepard rit à son tour :
+Le policeman eut un sourire. Shepard rit à son tour :
 #### Pronunciation
-шэ́пэрд ри́ а́ со́̃ ту́р :
+лё́ поли́смэн ю́ э́̃ сури́р. шэ́пэрд ри́ а́ со́̃ ту́р :
 #### Translation
-Шепард в свою очередь рассмеялся:
+Полисмен улыбнулся. Шепард в свою очередь засмеялся:
 #### Explanation
-Rit à son tour — «в свою очередь засмеялся»; rit — passé simple rire. Двоеточие вводит реплику.
+Eut un sourire — «улыбнулся» (passé simple avoir + сущ.); rit — passé simple от rire; à son tour — в свою очередь.
 ### Fragment 10
 #### Scene Break Before This Fragment
 No
 #### Original
 — Parbleu, je comprends, fit-il,
 #### Pronunciation
-— па́рблё́, жё́ ко̃пра́̃, фи́-ти́ль,
+— парблё́, жё́ ко̃пра́̃, фи́-ти́ль,
 #### Translation
-— Чёрт возьми, понимаю, — заметил он, —
+— Чёрт возьми, понимаю, — сказал он,
 #### Explanation
-Parbleu — «чёрт возьми» (смягчённое восклицание); fit-il — «сказал он» (вставка с инверсией в прямой речи).
+Parbleu — ну конечно, чёрт возьми (смягчённое «par Dieu»); fit-il — «сказал он»: инверсия после реплики, passé simple faire.
 ### Fragment 11
 #### Scene Break Before This Fragment
 No
@@ -141,9 +141,9 @@ vous sortez au moins de chez votre petite amie…
 #### Pronunciation
 ву́ сортэ́ о́ муэ́̃ дё́ шэ́ во́тр пёти́т ами́…
 #### Translation
-вы, верно, возвращаетесь от своей подружки…
+вы, верно, возвращаетесь от своей милой…
 #### Explanation
-Vous sortez de chez… — «вы выходите от…»; au moins — «по крайней мере»; petite amie — подружка, любовница.
+Vous sortez de chez votre petite amie — «вы идёте от своей милой»; au moins — по меньшей мере, наверняка. Многоточие — лукавая пауза.
 ### Fragment 12
 #### Scene Break Before This Fragment
 No
@@ -152,9 +152,9 @@ No
 #### Pronunciation
 — э́ ! э́ !…
 #### Translation
-— Хе-хе!…
+— Хе! хе!…
 #### Explanation
-Hé ! hé !… — смешок, «хе-хе». Пробел перед ! — французская типографика.
+Hé ! hé !… — смущённый смешок, ответ полисмена. Знак ! отделён пробелом.
 ### Fragment 13
 #### Scene Break Before This Fragment
 No
@@ -165,7 +165,7 @@ Mais le membre du Conseil des Cinq avait mieux à faire
 #### Translation
 Но член Совета пятерых имел дела поважнее,
 #### Explanation
-Le membre du Conseil des Cinq — Шепард; avait mieux à faire — «имел дела поважнее».
+Le membre du Conseil des Cinq — «член Совета пятерых», то есть Шепард; avoir mieux à faire que de… — «иметь дела получше, чем…».
 ### Fragment 14
 #### Scene Break Before This Fragment
 No
@@ -176,7 +176,7 @@ que de s’inquiéter des amours du policeman.
 #### Translation
 чем интересоваться любовными делами полисмена.
 #### Explanation
-S’inquiéter de — «беспокоиться о, интересоваться»; amours — любовные дела (мн. ч.). Фраза завершает предыдущую.
+S’inquiéter de — беспокоиться, интересоваться чем-то; des amours — «любовными делами»; здесь множ. число, как в источнике.
 ### Fragment 15
 #### Scene Break Before This Fragment
 No
@@ -185,31 +185,31 @@ En deux mots il lui expliquait :
 #### Pronunciation
 а̃ дё́ мо́ и́ль лю́и эксплике́ :
 #### Translation
-В двух словах он объяснил:
+В двух словах он объяснил ему:
 #### Explanation
-En deux mots — «в двух словах»; expliquait — imparfait; двоеточие вводит реплику.
+En deux mots — в двух словах; il lui expliquait — imparfait, «он ему объяснял». Двоеточие вводит реплику.
 ### Fragment 16
 #### Scene Break Before This Fragment
 No
 #### Original
 — Je cherche dans ce coin un individu suspect
 #### Pronunciation
-— жё́ шэ́рш да́̃ сё́ куэ́̃ э́̃ э̃дивиду́ сюспэ́
+— жё́ шэ́рш да́̃ сё́ куэ́̃ э́̃ нэ̃дивидю́ сюспэ́
 #### Translation
-— Я ищу в этом закоулке подозрительного типа,
+— Я ищу в этих краях подозрительного типа,
 #### Explanation
-Je cherche — «я ищу»; un individu suspect — подозрительный тип. Фраза продолжается.
+Je cherche dans ce coin — «я ищу в этих краях»; un individu suspect — подозрительный тип. Фраза продолжается.
 ### Fragment 17
 #### Scene Break Before This Fragment
 No
 #### Original
 dont je tiens à connaître les moyens d’existence
 #### Pronunciation
-до́̃ жё́ тьэ́̃ а́ конэ́тр лэ́ муайэ́̃ дэгзиста́̃с
+до́̃ жё́ тье́̃ а́ конэ́тр лэ́ муаэ́̃ дэгзиста́̃с
 #### Translation
-о средствах к существованию которого хочу узнать
+о средствах к существованию которого я хочу узнать
 #### Explanation
-Dont je tiens à connaître… — «о котором мне важно знать…»; moyens d’existence — средства к существованию.
+Dont je tiens à connaître… — «о котором я хочу узнать»; tenir à + инфинитив — «дорожить, настаивать»; moyens d’existence — средства к существованию.
 ### Fragment 18
 #### Scene Break Before This Fragment
 No
@@ -218,53 +218,53 @@ et dont il importe que j’identifie le domicile.
 #### Pronunciation
 э́ до́̃ и́ль э̃по́рт кё́ жида̃тифи́ лё́ домиси́ль.
 #### Translation
-и чьё жилище мне важно установить.
+и чей адрес мне необходимо установить.
 #### Explanation
-Il importe que j’identifie — «важно, чтобы я установил» (subjonctif после безличного il importe que); domicile — местожительство.
+Dont il importe que j’identifie… — «чей… мне важно установить»; il importe que + subjonctif — «важно, чтобы…»; domicile — место жительства.
 ### Fragment 19
 #### Scene Break Before This Fragment
 No
 #### Original
-Cet homme habite un hôtel meublé dont la porte
+Cet homme habite un hôtel meublé
 #### Pronunciation
-сэ́т о́м аби́т э́̃ отэ́ль мёбле́ до́̃ ля́ по́рт
+сэ́ то́м аби́т э́̃ нотэ́ль мёбле́
 #### Translation
-Этот человек живёт в меблированном отеле, дверь которого
+Этот человек живёт в меблированном отеле,
 #### Explanation
-Un hôtel meublé — меблированный отель, дешёвые комнаты; dont la porte — «дверь которого».
+Un hôtel meublé — меблированные комнаты, дешёвая гостиница; habite — живёт. Продолжение — в следующем фрагменте.
 ### Fragment 20
 #### Scene Break Before This Fragment
 No
 #### Original
-est à cinquante mètres de nous… la voyez-vous là…
+dont la porte est à cinquante mètres de nous…
 #### Pronunciation
-э́ а́ сэ̃ка́̃т мэ́тр дё́ ну́… ля́ вуаье́-ву́ ля́…
+до́̃ ля́ по́рт э́ та́ сэ̃ка́̃т мэ́тр дё́ ну́…
 #### Translation
-в пятидесяти метрах от нас… видите?..
+дверь которого в пятидесяти метрах от нас…
 #### Explanation
-À cinquante mètres de nous — в пятидесяти метрах; la voyez-vous là… — «видите ли вы её там…»: инверсия.
+Dont la porte — «дверь которого»; à cinquante mètres de nous — в пятидесяти метрах от нас. Многоточие — Шепард указывает рукой.
 ### Fragment 21
 #### Scene Break Before This Fragment
 No
 #### Original
-à droite ? tout à côté du bar ?
+la voyez-vous là… à droite ?
 #### Pronunciation
-а́ друа́т ? ту́ та́ котэ́ дю́ ба́р ?
+ля́ вуайе́-ву́ ля́… а́ друа́т ?
 #### Translation
-справа? совсем рядом с баром?
+видите её там… справа?
 #### Explanation
-À droite — справа; tout à côté du bar — совсем рядом с баром. Вопросы в источнике отделены пробелом.
+La voyez-vous — инверсия: «видите ли вы её»; à droite — справа. Знак ? отделён пробелом.
 ### Fragment 22
 #### Scene Break Before This Fragment
 No
 #### Original
-— En effet, détective, je vois la maison que vous désignez…
+tout à côté du bar ?
 #### Pronunciation
-— а̃нэфэ́, дэтэкти́в, жё́ вуа́ ля́ мэзо́̃ кё́ ву́ дэзинье́…
+ту́ та́ коте́ дю́ ба́р ?
 #### Translation
-— Да, сыщик, вижу дом, на который вы указываете…
+рядом с баром?
 #### Explanation
-En effet — «да, в самом деле»; je vois la maison que vous désignez — «вижу дом, на который вы указываете».
+Tout à côté de — совсем рядом с; le bar — бар, кабак.
 
 ## Complete Hint Glossary
 ### Hint 1
@@ -273,19 +273,19 @@ En
 #### Pronunciation
 а́̃
 #### Contextual Meaning
-в; en effet — в самом деле; en considérant — рассматривая, окинув; en service — на службе
+в; en effet — в самом деле; en service — на службе; en évidence — на виду; en considérant — рассматривая
 ### Hint 2
 #### Source Form
 effet
 #### Pronunciation
 эфэ́
 #### Contextual Meaning
-следствие; en effet — в самом деле, действительно
+действие; en effet — в самом деле
 ### Hint 3
 #### Source Form
 reconnut
 #### Pronunciation
-рёкону́
+рёконю́
 #### Contextual Meaning
 признал; passé simple reconnaître
 ### Hint 4
@@ -301,14 +301,14 @@ qui
 #### Pronunciation
 ки́
 #### Contextual Meaning
-который; кто
+который
 ### Hint 6
 #### Source Form
 venait
 #### Pronunciation
 вёнэ́
 #### Contextual Meaning
-приходил; venait de + инфинитив — только что сделал
+приходил; venir de + инфинитив — только что сделать
 ### Hint 7
 #### Source Form
 de
@@ -320,9 +320,9 @@ de
 #### Source Form
 constater
 #### Pronunciation
-ко̃статэ́
+ко̃стате́
 #### Contextual Meaning
-заметить, констатировать
+констатировать, заметить
 ### Hint 9
 #### Source Form
 considérant
@@ -343,14 +343,14 @@ coup
 #### Pronunciation
 ку́
 #### Contextual Meaning
-удар; coup d’œil — беглый взгляд; coup de main — помощь
+удар; coup d’œil — взгляд
 ### Hint 12
 #### Source Form
 d’œil
 #### Pronunciation
 дё́й
 #### Contextual Meaning
-de + œil; coup d’œil — беглый взгляд
+de + œil; coup d’œil — взгляд
 ### Hint 13
 #### Source Form
 rapide
@@ -392,7 +392,7 @@ que
 #### Pronunciation
 кё́
 #### Contextual Meaning
-что; который
+что; чем; который
 ### Hint 19
 #### Source Form
 celui-ci
@@ -420,7 +420,7 @@ pas
 #### Pronunciation
 па́
 #### Contextual Meaning
-часть отрицания; также шаг
+часть отрицания
 ### Hint 23
 #### Source Form
 évidence
@@ -467,7 +467,7 @@ blanc
 #### Source Form
 caractéristique
 #### Pronunciation
-карактэри́стик
+карактэристи́к
 #### Contextual Meaning
 характерный, отличительный
 ### Hint 30
@@ -490,7 +490,7 @@ service
 #### Pronunciation
 сэрви́с
 #### Contextual Meaning
-служба; en service — на службе; de service — на дежурстве
+служба; en service — на службе
 ### Hint 33
 #### Source Form
 je
@@ -504,7 +504,7 @@ m’en
 #### Pronunciation
 ма́̃
 #### Contextual Meaning
-me + en; je m’en aperçois — я это замечаю
+me + en; m’en apercevoir — замечать это
 ### Hint 35
 #### Source Form
 aperçois
@@ -525,14 +525,14 @@ faisiez-vous
 #### Pronunciation
 фёзье́-ву́
 #### Contextual Meaning
-делали вы; imparfait faire с инверсией
+делали вы; imparfait faire, инверсия
 ### Hint 38
 #### Source Form
 donc
 #### Pronunciation
 до́̃к
 #### Contextual Meaning
-же, итак (усиление вопроса)
+же, так (усиливает вопрос)
 ### Hint 39
 #### Source Form
 par
@@ -553,7 +553,7 @@ ici
 #### Pronunciation
 а́
 #### Contextual Meaning
-в, к; à cette heure — в такой час; à droite — справа; à son tour — в свою очередь
+в, к; à droite — справа; à son tour — в свою очередь; tout à côté — совсем рядом
 ### Hint 42
 #### Source Form
 cette
@@ -567,7 +567,7 @@ heure
 #### Pronunciation
 ё́р
 #### Contextual Meaning
-час
+час, время
 ### Hint 44
 #### Source Form
 dans
@@ -588,21 +588,21 @@ quartier
 #### Pronunciation
 картье́
 #### Contextual Meaning
-квартал
+квартал, район
 ### Hint 47
 #### Source Form
 perdu
 #### Pronunciation
 пэрдю́
 #### Contextual Meaning
-глухой, затерянный; причастие perdre
+глухой, захолустный; причастие perdre
 ### Hint 48
 #### Source Form
 eut
 #### Pronunciation
 ю́
 #### Contextual Meaning
-имел; passé simple avoir; eut un sourire — улыбнулся
+имел; eut un sourire — улыбнулся (passé simple avoir)
 ### Hint 49
 #### Source Form
 un
@@ -630,7 +630,7 @@ son
 #### Pronunciation
 со́̃
 #### Contextual Meaning
-его
+его, свой
 ### Hint 53
 #### Source Form
 tour
@@ -642,9 +642,9 @@ tour
 #### Source Form
 Parbleu
 #### Pronunciation
-па́рблё́
+парблё́
 #### Contextual Meaning
-чёрт возьми (восклицание)
+ну конечно, чёрт возьми
 ### Hint 55
 #### Source Form
 comprends
@@ -658,42 +658,42 @@ fit-il
 #### Pronunciation
 фи́-ти́ль
 #### Contextual Meaning
-сказал он; passé simple faire в авторской вставке
+сказал он; passé simple faire с инверсией после прямой речи
 ### Hint 57
 #### Source Form
 vous
 #### Pronunciation
 ву́
 #### Contextual Meaning
-вы; вам
+вы
 ### Hint 58
 #### Source Form
 sortez
 #### Pronunciation
 сортэ́
 #### Contextual Meaning
-выходите, возвращаетесь; présent sortir
+выходите; présent sortir
 ### Hint 59
 #### Source Form
 au
 #### Pronunciation
 о́
 #### Contextual Meaning
-à + le; au moins — по крайней мере
+à + le; au moins — по меньшей мере
 ### Hint 60
 #### Source Form
 moins
 #### Pronunciation
 муэ́̃
 #### Contextual Meaning
-меньше; au moins — по крайней мере
+меньше; au moins — по меньшей мере, наверняка
 ### Hint 61
 #### Source Form
 chez
 #### Pronunciation
 шэ́
 #### Contextual Meaning
-у; от; к (дому, человеку)
+у, от; chez votre amie — от вашей подруги
 ### Hint 62
 #### Source Form
 votre
@@ -707,7 +707,7 @@ petite
 #### Pronunciation
 пёти́т
 #### Contextual Meaning
-маленькая; petite amie — подружка
+маленькая; petite amie — милая, подружка
 ### Hint 64
 #### Source Form
 amie
@@ -721,7 +721,7 @@ Hé
 #### Pronunciation
 э́
 #### Contextual Meaning
-эй; хе (смешок)
+эй, хе (междометие)
 ### Hint 66
 #### Source Form
 membre
@@ -756,35 +756,35 @@ avait
 #### Pronunciation
 авэ́
 #### Contextual Meaning
-имел
+имел; avait mieux à faire — имел дела получше
 ### Hint 71
 #### Source Form
 mieux
 #### Pronunciation
 мьё́
 #### Contextual Meaning
-лучше; avoir mieux à faire — иметь дела поважнее
+лучше
 ### Hint 72
 #### Source Form
 faire
 #### Pronunciation
 фэ́р
 #### Contextual Meaning
-делать
+делать; se faire arrêter
 ### Hint 73
 #### Source Form
 s’inquiéter
 #### Pronunciation
 сэ̃кьетэ́
 #### Contextual Meaning
-se + inquiéter; беспокоиться, интересоваться (de)
+se + inquiéter; беспокоиться, интересоваться (чем-то)
 ### Hint 74
 #### Source Form
 amours
 #### Pronunciation
 аму́р
 #### Contextual Meaning
-любовные дела; множественное число amour
+любовь, любовные дела (мн. число)
 ### Hint 75
 #### Source Form
 deux
@@ -805,7 +805,7 @@ il
 #### Pronunciation
 и́ль
 #### Contextual Meaning
-он; безличное il в il importe que
+он
 ### Hint 78
 #### Source Form
 lui
@@ -833,12 +833,12 @@ coin
 #### Pronunciation
 куэ́̃
 #### Contextual Meaning
-угол, закоулок
+угол; здесь — уголок, район
 ### Hint 82
 #### Source Form
 individu
 #### Pronunciation
-э̃дивиду́
+э̃дивидю́
 #### Contextual Meaning
 человек, тип
 ### Hint 83
@@ -854,14 +854,14 @@ dont
 #### Pronunciation
 до́̃
 #### Contextual Meaning
-о котором; чей
+о котором; чей, которого
 ### Hint 85
 #### Source Form
 tiens
 #### Pronunciation
-тьэ́̃
+тье́̃
 #### Contextual Meaning
-держу; je tiens à + инфинитив — мне важно, я хочу
+держу; tenir à — дорожить, стремиться
 ### Hint 86
 #### Source Form
 connaître
@@ -880,9 +880,9 @@ les
 #### Source Form
 moyens
 #### Pronunciation
-муайэ́̃
+муаэ́̃
 #### Contextual Meaning
-средства; moyens d’existence — средства к существованию
+средства
 ### Hint 89
 #### Source Form
 d’existence
@@ -903,21 +903,21 @@ j’identifie
 #### Pronunciation
 жида̃тифи́
 #### Contextual Meaning
-je + identifie; установлю; subjonctif identifier
+je + identifie; устанавливаю (личность, адрес); subjonctif identifier
 ### Hint 92
 #### Source Form
 domicile
 #### Pronunciation
 домиси́ль
 #### Contextual Meaning
-местожительство, жилище
+место жительства
 ### Hint 93
 #### Source Form
 Cet
 #### Pronunciation
 сэ́т
 #### Contextual Meaning
-этот
+этот (перед гласной)
 ### Hint 94
 #### Source Form
 homme
@@ -938,7 +938,7 @@ hôtel
 #### Pronunciation
 отэ́ль
 #### Contextual Meaning
-отель, гостиница
+гостиница, отель
 ### Hint 97
 #### Source Form
 meublé
@@ -959,7 +959,7 @@ est
 #### Pronunciation
 э́
 #### Contextual Meaning
-есть; est à cinquante mètres — находится в пятидесяти метрах
+есть; présent être
 ### Hint 100
 #### Source Form
 cinquante
@@ -980,14 +980,14 @@ nous
 #### Pronunciation
 ну́
 #### Contextual Meaning
-нас, нам
+мы; нас
 ### Hint 103
 #### Source Form
 voyez-vous
 #### Pronunciation
-вуаье́-ву́
+вуайе́-ву́
 #### Contextual Meaning
-видите ли вы; инверсия
+видите ли вы; présent voir, инверсия
 ### Hint 104
 #### Source Form
 là
@@ -1001,19 +1001,19 @@ droite
 #### Pronunciation
 друа́т
 #### Contextual Meaning
-правая сторона; à droite — справа
+правая; à droite — справа
 ### Hint 106
 #### Source Form
 tout
 #### Pronunciation
 ту́
 #### Contextual Meaning
-весь; tout à côté de — совсем рядом с
+весь; tout à côté — совсем рядом
 ### Hint 107
 #### Source Form
 côté
 #### Pronunciation
-котэ́
+коте́
 #### Contextual Meaning
 сторона; à côté de — рядом с
 ### Hint 108
@@ -1022,35 +1022,7 @@ bar
 #### Pronunciation
 ба́р
 #### Contextual Meaning
-бар
-### Hint 109
-#### Source Form
-détective
-#### Pronunciation
-дэтэкти́в
-#### Contextual Meaning
-сыщик, детектив
-### Hint 110
-#### Source Form
-vois
-#### Pronunciation
-вуа́
-#### Contextual Meaning
-вижу; présent voir
-### Hint 111
-#### Source Form
-maison
-#### Pronunciation
-мэзо́̃
-#### Contextual Meaning
-дом
-### Hint 112
-#### Source Form
-désignez
-#### Pronunciation
-дэзинье́
-#### Contextual Meaning
-указываете; présent désigner
+бар, кабак
 
 ## Exam Vocabulary
 ### Exam Word 1
@@ -1079,14 +1051,25 @@ brassard
 #### French Form
 caractéristique
 #### Pronunciation
-карактэри́стик
+карактэристи́к
 #### Forward Exam Translation
-характерный
+отличительный
 #### Reverse Exam Prompt
 Характерный, отличительный; прилагательное, ед. число.
 #### Reverse Exam Answer
 caractéristique
 ### Exam Word 4
+#### French Form
+aperçois
+#### Pronunciation
+апэрсуа́
+#### Forward Exam Translation
+замечаю
+#### Reverse Exam Prompt
+Замечаю; глагол, настоящее время, 1-е лицо ед. числа.
+#### Reverse Exam Answer
+aperçois
+### Exam Word 5
 #### French Form
 sourire
 #### Pronunciation
@@ -1097,17 +1080,6 @@ sourire
 Улыбка; существительное мужского рода, ед. число.
 #### Reverse Exam Answer
 sourire
-### Exam Word 5
-#### French Form
-amie
-#### Pronunciation
-ами́
-#### Forward Exam Translation
-подруга
-#### Reverse Exam Prompt
-Подруга; существительное женского рода, ед. число.
-#### Reverse Exam Answer
-amie
 ### Exam Word 6
 #### French Form
 amours
@@ -1132,35 +1104,35 @@ suspect
 suspect
 ### Exam Word 8
 #### French Form
-domicile
-#### Pronunciation
-домиси́ль
-#### Forward Exam Translation
-жилище
-#### Reverse Exam Prompt
-Местожительство, жилище; существительное мужского рода, ед. число.
-#### Reverse Exam Answer
-domicile
-### Exam Word 9
-#### French Form
 meublé
 #### Pronunciation
 мёбле́
 #### Forward Exam Translation
 меблированный
 #### Reverse Exam Prompt
-Меблированный; причастие-прилагательное мужского рода, ед. число.
+Меблированный; прилагательное мужского рода, ед. число.
 #### Reverse Exam Answer
 meublé
+### Exam Word 9
+#### French Form
+domicile
+#### Pronunciation
+домиси́ль
+#### Forward Exam Translation
+жилище
+#### Reverse Exam Prompt
+Место жительства, жилище; существительное мужского рода, ед. число.
+#### Reverse Exam Answer
+domicile
 ### Exam Word 10
 #### French Form
 individu
 #### Pronunciation
-э̃дивиду́
+э̃дивидю́
 #### Forward Exam Translation
-тип
+субъект
 #### Reverse Exam Prompt
-Человек, тип (о незнакомце); существительное мужского рода, ед. число.
+Субъект, тип (о человеке); существительное мужского рода, ед. число.
 #### Reverse Exam Answer
 individu
 
