@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 9108,
+    "end": 10516
+  },
+  "connectionNotes": [
+    "En rentrant dans leur chambre il n’avait pas retrouvé le Bedeau.",
+    "Peu importait, du reste, à Beaumôme, pourvu qu’on le laissât tranquille.",
+    "dans leur sommeil aient pu s’apercevoir de ce dont il s’agissait…",
+    "Cependant, le policeman, qui venait de frapper à un logement dont l’entrée se trouvait tout au fond du couloir vit, derrière la porte qui s’entrebâillait, surgir un énorme nègre, gris de peur.",
+    "Беомом облегчённо вздыхает: Шепард его отпустил и шёпотом велит полисмену обыскать левую часть этажа, а сам займётся остальным. Он описывает Бедо — толстый, безбородый, лысый — и приказывает арестовывать всех похожих; Беомому запрещено покидать жильё. Оба полицейских расходятся и без стыда обыскивают убогие жилища. Дальше полисмен постучит в дальнюю дверь."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Peu importait, du reste, à Beaumôme, pourvu qu’on le laissât tranquille.",
+      "pronunciation": "пё́ э̃портэ́, дю́ рэ́ст, а́ бомо́м, пурвю́ ко́̃ лё́ лесэ́ тра̃ки́ль.",
+      "translation": "Беомому, впрочем, было всё равно, лишь бы его оставили в покое.",
+      "explanation": "Peu importait — «было неважно»; pourvu que + subjonctif — «лишь бы»; laissât — subjonctif imparfait от laisser.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Beaumôme poussa un soupir de satisfaction.",
+      "pronunciation": "бомо́м пуса́ э́̃ супи́р дё́ сатисфаксьо́̃.",
+      "translation": "Беомом вздохнул с облегчением.",
+      "explanation": "Poussa un soupir — «испустил вздох» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Le détective venait de le lâcher.",
+      "pronunciation": "лё́ детекти́в вёнэ́ дё́ лё́ лаше́.",
+      "translation": "Детектив только что отпустил его.",
+      "explanation": "Venait de + инфинитив — «только что сделал»; le = Beaumôme.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "À mots précipités, il murmurait à l’oreille du policeman :",
+      "pronunciation": "а́ мо́ прэсипите́, и́ль мюрмюрэ́ а́ лорэ́й дю́ поли́смэн :",
+      "translation": "Торопливыми словами он шептал на ухо полисмену:",
+      "explanation": "À mots précipités — «второпях»; murmurait — «шептал»; à l’oreille de — на ухо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— L’individu que je cherche n’est peut-être pas très loin… nous allons fouiller l’étage,",
+      "pronunciation": "— лэ̃дивидю́ кё́ жё́ шэ́рш нэ́ пёт-э́тр па́ трэ́ луэ́̃… ну́ але́̃ фуйе́ лета́ж,",
+      "translation": "— Тот, кого я ищу, возможно, не так уж далеко… мы обыщем этаж,",
+      "explanation": "Nous allons fouiller — «мы собираемся обыскать» (aller + инфинитив); l’étage — этаж.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "faites-moi le plaisir de visiter les logements du côté gauche,",
+      "pronunciation": "фэт-муа́ лё́ плэзи́р дё́ визите́ лэ́ ложма́̃ дю́ коте́ го́ш,",
+      "translation": "сделайте мне одолжение, осмотрите жильё по левой стороне,",
+      "explanation": "Faites-moi le plaisir de + инфинитив — «будьте добры»; du côté gauche — слева.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "moi je verrai le reste… Le Bedeau est un homme gros, glabre et chauve…",
+      "pronunciation": "муа́ жё́ вэрэ́ лё́ рэ́ст… лё́ бёдо́ э́ э́̃ о́м гро́, гла́бр э́ шо́в…",
+      "translation": "я займусь остальным… Бедо — человек толстый, безбородый и лысый…",
+      "explanation": "Je verrai — futur от voir; glabre — безбородый, гладко выбритый; chauve — лысый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "arrêtez-moi tous ceux qui répondront plus ou moins à ce signalement…",
+      "pronunciation": "арэтэ-муа́ ту́с сё́ ки́ рэпо̃дро́̃ плю́с у́ муэ́̃ а́ сё́ синьяльма́̃…",
+      "translation": "арестуйте мне всякого, кто более или менее подойдёт под это описание…",
+      "explanation": "Arrêtez-moi — императив с «этическим дательным» moi; répondront — futur от répondre; le signalement — приметы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Quant à vous, poursuivit le détective en s’adressant à Beaumôme,",
+      "pronunciation": "ка́̃ а́ ву́, пурсюиви́ лё́ детекти́в а́̃ садрэса́̃ а́ бомо́м,",
+      "translation": "Что до вас, — продолжил детектив, обращаясь к Беомому, —",
+      "explanation": "Quant à vous — «что до вас»; poursuivit — passé simple от poursuivre; en s’adressant à — «обращаясь к».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "défense de quitter votre logement jusqu’à nouvel ordre.",
+      "pronunciation": "дефа́̃с дё́ китте́ во́тр ложма́̃ жюска́ нувэ́ль о́рдр.",
+      "translation": "запрещаю покидать ваше жильё до нового распоряжения.",
+      "explanation": "Défense de + инфинитив — «запрещается»; jusqu’à nouvel ordre — до нового распоряжения. Конец реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Beaumôme pour toute réponse alla s’étendre sur son grabat…",
+      "pronunciation": "бомо́м пу́р ту́т рэпо́̃с ала́ сета́̃др сю́р со́̃ граба́…",
+      "translation": "Беомом вместо ответа улёгся на своё жалкое ложе…",
+      "explanation": "Pour toute réponse — «вместо ответа»; alla s’étendre — «пошёл лечь»; le grabat — убогая постель.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Les deux policiers s’étaient séparés.",
+      "pronunciation": "лэ́ дё́ полиси́е сетэ́ сэпаре́.",
+      "translation": "Оба полицейских разошлись.",
+      "explanation": "S’étaient séparés — plus-que-parfait от se séparer: «разошлись».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Sans la moindre vergogne, l’un et l’autre effectuaient leurs perquisitions domiciliaires.",
+      "pronunciation": "са́̃ ля́ муэ́̃др вэрго́нь, лэ́̃ э́ ло́тр эфэктюэ́ лё́р пэркизисьо́̃ домисилье́р.",
+      "translation": "Без малейшего стыда оба производили свои обыски в жилищах.",
+      "explanation": "Sans la moindre vergogne — «без малейшего стыда»; l’un et l’autre — «и тот и другой»; effectuaient — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Elles avaient quelque chose de sinistre et de déconcertant, de macabre,",
+      "pronunciation": "э́ль авэ́ кэ́лк шо́з дё́ сини́стр э́ дё́ деко̃сэрта́̃, дё́ мака́бр,",
+      "translation": "В них было что-то зловещее, обескураживающее, жуткое,",
+      "explanation": "Elles = perquisitions; quelque chose de + прилагательное — «нечто зловещее». Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "leurs incursions dans ces misérables logis où grouillait une foule innombrable d’individus dépenaillés…",
+      "pronunciation": "лё́р э̃кюрсьо́̃ да́̃ сэ́ мизера́бль ложи́ у́ груйэ́ ю́н фу́ль иномбра́бль дэ̃дивидю́ депёнайе́…",
+      "translation": "эти вторжения в убогие каморки, кишевшие множеством оборванных людей…",
+      "explanation": "Leurs incursions — подлежащее в конце (повтор); où grouillait — «где кишела»; dépenaillés — оборванные. 13 слов: одна картина.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Shepard d’un côté, le policeman de l’autre,",
+      "pronunciation": "шэ́пэрд дэ́̃ коте́, лё́ поли́смэн дё́ ло́тр,",
+      "translation": "Шепард с одной стороны, полисмен с другой,",
+      "explanation": "D’un côté… de l’autre — с одной стороны… с другой. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "lorsqu’un coup violent frappé à la porte",
+      "pronunciation": "лорскэ́̃ ку́ виола́̃ фрапе́ а́ ля́ по́рт",
+      "translation": "когда сильного стука в дверь",
+      "explanation": "Lorsqu’un = lorsque + un; un coup frappé à la porte — «стук в дверь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "ne leur suffisait pas pour se faire ouvrir,",
+      "pronunciation": "нё́ лё́р сюфизэ́ па́ пу́р сё́ фэ́р уври́р,",
+      "translation": "было недостаточно, чтобы им открыли,",
+      "explanation": "Ne leur suffisait pas — «им не хватало»; se faire ouvrir — «добиться, чтобы открыли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "crochetaient froidement les serrures, projetaient à l’intérieur des mansardes",
+      "pronunciation": "крошётэ́ фруадма́̃ лэ́ сэрю́р, прожетэ́ а́ лэ̃терьё́р дэ́ ма̃са́рд",
+      "translation": "хладнокровно взламывали замки, направляли внутрь мансард",
+      "explanation": "Crochetaient — imparfait от crocheter: «вскрывали отмычкой»; projetaient — «направляли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "la lueur aveuglante d’une lanterne sourde, puis refermaient les portes",
+      "pronunciation": "ля́ люэ́р авёгла́̃т дю́н ла̃тэ́рн су́рд, пюи́ рёфэрмэ́ лэ́ по́рт",
+      "translation": "слепящий свет потайного фонаря, а затем закрывали двери,",
+      "explanation": "La lueur aveuglante — слепящий свет; une lanterne sourde — потайной фонарь; refermaient — закрывали вновь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "s’ils n’avaient rien découvert de suspect, avant même que les habitants surpris",
+      "pronunciation": "си́ль навэ́ рье́̃ декувэ́р дё́ сюспэ́, ава́̃ мэ́м кё́ лэ́ абита́̃ сюрпри́",
+      "translation": "если не находили ничего подозрительного, прежде чем застигнутые",
+      "explanation": "S’ils n’avaient rien découvert — plus-que-parfait после si; avant même que — «ещё до того, как».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dans leur sommeil aient pu s’apercevoir de ce dont il s’agissait…",
+      "pronunciation": "да́̃ лё́р сомэ́й э́ пю́ сапэрсёвуа́р дё́ сё́ до́̃ и́ль сажисэ́…",
+      "translation": "во сне жильцы успевали понять, что происходит…",
+      "explanation": "Aient pu — subjonctif после avant que; s’apercevoir de — заметить; ce dont il s’agissait — «о чём шла речь». Конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aient": [
+      "э́",
+      "имели бы"
+    ],
+    "alla": [
+      "ала́",
+      "пошёл"
+    ],
+    "allons": [
+      "але́̃",
+      "идём; собираемся"
+    ],
+    "arrêtez-moi": [
+      "арэтэ-муа́",
+      "арестуйте мне"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "aveuglante": [
+      "авёгла́̃т",
+      "слепящая"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "ceux": [
+      "сё́",
+      "те (кто)"
+    ],
+    "chauve": [
+      "шо́в",
+      "лысый"
+    ],
+    "cherche": [
+      "шэ́рш",
+      "ищу"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "coup": [
+      "ку́",
+      "удар, стук"
+    ],
+    "crochetaient": [
+      "крошётэ́",
+      "вскрывали отмычкой"
+    ],
+    "côté": [
+      "коте́",
+      "сторона"
+    ],
+    "d'individus": [
+      "дэ̃дивидю́",
+      "de + individus"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "domiciliaires": [
+      "домисилье́р",
+      "на дому"
+    ],
+    "dont": [
+      "до́̃",
+      "о чём"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déconcertant": [
+      "деко̃сэрта́̃",
+      "обескураживающий"
+    ],
+    "découvert": [
+      "декувэ́р",
+      "обнаружил"
+    ],
+    "défense": [
+      "дефа́̃с",
+      "запрет"
+    ],
+    "dépenaillés": [
+      "депёнайе́",
+      "оборванные"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "effectuaient": [
+      "эфэктюэ́",
+      "производили"
+    ],
+    "elles": [
+      "э́ль",
+      "они"
+    ],
+    "en": [
+      "а́̃",
+      "в; деепричастие"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faites-moi": [
+      "фэт-муа́",
+      "сделайте мне"
+    ],
+    "fouiller": [
+      "фуйе́",
+      "обыскивать"
+    ],
+    "foule": [
+      "фу́ль",
+      "толпа"
+    ],
+    "frappé": [
+      "фрапе́",
+      "нанесённый"
+    ],
+    "froidement": [
+      "фруадма́̃",
+      "хладнокровно"
+    ],
+    "gauche": [
+      "го́ш",
+      "левый"
+    ],
+    "glabre": [
+      "гла́бр",
+      "безбородый"
+    ],
+    "grabat": [
+      "граба́",
+      "лежанка"
+    ],
+    "gros": [
+      "гро́",
+      "толстый"
+    ],
+    "grouillait": [
+      "груйэ́",
+      "кишела"
+    ],
+    "habitants": [
+      "абита́̃",
+      "жильцы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "importait": [
+      "э̃портэ́",
+      "было важно"
+    ],
+    "incursions": [
+      "э̃кюрсьо́̃",
+      "вторжения"
+    ],
+    "innombrable": [
+      "иномбра́бль",
+      "несметная"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "другой"
+    ],
+    "l'individu": [
+      "лэ̃дивидю́",
+      "человек, тип"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "внутренность"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "ухо"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "один"
+    ],
+    "l'étage": [
+      "лета́ж",
+      "этаж"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissât": [
+      "лесэ́",
+      "оставили бы"
+    ],
+    "lanterne": [
+      "ла̃тэ́рн",
+      "фонарь"
+    ],
+    "le": [
+      "лё́",
+      "артикль; его"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "им; их"
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "logement": [
+      "ложма́̃",
+      "жильё"
+    ],
+    "logements": [
+      "ложма́̃",
+      "жилые помещения"
+    ],
+    "logis": [
+      "ложи́",
+      "жилище"
+    ],
+    "loin": [
+      "луэ́̃",
+      "далеко"
+    ],
+    "lorsqu'un": [
+      "лорскэ́̃",
+      "lorsque + un"
+    ],
+    "lueur": [
+      "люэ́р",
+      "свет"
+    ],
+    "lâcher": [
+      "лаше́",
+      "отпустить"
+    ],
+    "macabre": [
+      "мака́бр",
+      "жуткий"
+    ],
+    "mansardes": [
+      "ма̃са́рд",
+      "мансарды"
+    ],
+    "misérables": [
+      "мизера́бль",
+      "убогие"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "moins": [
+      "муэ́̃",
+      "менее"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "murmurait": [
+      "мюрмюрэ́",
+      "шептал"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avaient": [
+      "навэ́",
+      "ne + avaient"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nouvel": [
+      "нувэ́ль",
+      "новый"
+    ],
+    "ordre": [
+      "о́рдр",
+      "приказ"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "ouvrir": [
+      "уври́р",
+      "открывать"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perquisitions": [
+      "пэркизисьо́̃",
+      "обыски"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "plaisir": [
+      "плэзи́р",
+      "удовольствие"
+    ],
+    "plus": [
+      "плю́с",
+      "более"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policiers": [
+      "полиси́е",
+      "полицейские"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "portes": [
+      "по́рт",
+      "двери"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "pourvu": [
+      "пурвю́",
+      "лишь бы"
+    ],
+    "poussa": [
+      "пуса́",
+      "издал"
+    ],
+    "projetaient": [
+      "прожетэ́",
+      "направляли"
+    ],
+    "précipités": [
+      "прэсипите́",
+      "торопливые"
+    ],
+    "pu": [
+      "пю́",
+      "смогли"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on"
+    ],
+    "quant": [
+      "ка́̃",
+      "что касается"
+    ],
+    "que": [
+      "кё́",
+      "что; которого"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который, кто"
+    ],
+    "quitter": [
+      "китте́",
+      "покидать"
+    ],
+    "refermaient": [
+      "рёфэрмэ́",
+      "закрывали вновь"
+    ],
+    "reste": [
+      "рэ́ст",
+      "остальное"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répondront": [
+      "рэпо̃дро́̃",
+      "будут соответствовать"
+    ],
+    "réponse": [
+      "рэпо́̃с",
+      "ответ"
+    ],
+    "s'adressant": [
+      "садрэса́̃",
+      "обращаясь"
+    ],
+    "s'agissait": [
+      "сажисэ́",
+      "шла речь"
+    ],
+    "s'apercevoir": [
+      "сапэрсёвуа́р",
+      "заметить"
+    ],
+    "s'ils": [
+      "си́ль",
+      "si + ils"
+    ],
+    "s'étaient": [
+      "сетэ́",
+      "se + étaient"
+    ],
+    "s'étendre": [
+      "сета́̃др",
+      "лечь"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "satisfaction": [
+      "сатисфаксьо́̃",
+      "удовлетворение"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "serrures": [
+      "сэрю́р",
+      "замки"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "signalement": [
+      "синьяльма́̃",
+      "приметы"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "sommeil": [
+      "сомэ́й",
+      "сон"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soupir": [
+      "супи́р",
+      "вздох"
+    ],
+    "sourde": [
+      "су́рд",
+      "глухая"
+    ],
+    "suffisait": [
+      "сюфизэ́",
+      "хватало"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surpris": [
+      "сюрпри́",
+      "застигнутые врасплох"
+    ],
+    "suspect": [
+      "сюспэ́",
+      "подозрительный"
+    ],
+    "séparés": [
+      "сэпаре́",
+      "разошлись"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "toute": [
+      "ту́т",
+      "всякая"
+    ],
+    "tranquille": [
+      "тра̃ки́ль",
+      "спокойный"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de — только что"
+    ],
+    "vergogne": [
+      "вэрго́нь",
+      "стыд"
+    ],
+    "verrai": [
+      "вэрэ́",
+      "увижу, займусь"
+    ],
+    "violent": [
+      "виола́̃",
+      "сильный"
+    ],
+    "visiter": [
+      "визите́",
+      "осматривать"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "précipités",
+      "pronunciation": "прэсипите́",
+      "translation": "торопливые",
+      "reversePrompt": "Торопливые; прилагательное, мн. число.",
+      "reverseAnswer": "précipités"
+    },
+    {
+      "original": "glabre",
+      "pronunciation": "гла́бр",
+      "translation": "безбородый",
+      "reversePrompt": "Безбородый; прилагательное.",
+      "reverseAnswer": "glabre"
+    },
+    {
+      "original": "chauve",
+      "pronunciation": "шо́в",
+      "translation": "лысый",
+      "reversePrompt": "Лысый; прилагательное.",
+      "reverseAnswer": "chauve"
+    },
+    {
+      "original": "signalement",
+      "pronunciation": "синьяльма́̃",
+      "translation": "приметы",
+      "reversePrompt": "Приметы; существительное, м. р.",
+      "reverseAnswer": "signalement"
+    },
+    {
+      "original": "grabat",
+      "pronunciation": "граба́",
+      "translation": "жалкое ложе",
+      "reversePrompt": "Убогая постель; существительное, м. р.",
+      "reverseAnswer": "grabat"
+    },
+    {
+      "original": "vergogne",
+      "pronunciation": "вэрго́нь",
+      "translation": "стыд",
+      "reversePrompt": "Стыд; существительное, ж. р.",
+      "reverseAnswer": "vergogne"
+    },
+    {
+      "original": "perquisitions",
+      "pronunciation": "пэркизисьо́̃",
+      "translation": "обыски",
+      "reversePrompt": "Обыски; существительное, ж. р., мн. число.",
+      "reverseAnswer": "perquisitions"
+    },
+    {
+      "original": "innombrable",
+      "pronunciation": "иномбра́бль",
+      "translation": "несметная",
+      "reversePrompt": "Несметная; прилагательное.",
+      "reverseAnswer": "innombrable"
+    },
+    {
+      "original": "serrures",
+      "pronunciation": "сэрю́р",
+      "translation": "замки",
+      "reversePrompt": "Замки (дверные); существительное, ж. р., мн. число.",
+      "reverseAnswer": "serrures"
+    },
+    {
+      "original": "aveuglante",
+      "pronunciation": "авёгла́̃т",
+      "translation": "слепящая",
+      "reversePrompt": "Слепящая; прилагательное, ж. р.",
+      "reverseAnswer": "aveuglante"
+    }
+  ],
+  "editorialExceptions": []
+}
