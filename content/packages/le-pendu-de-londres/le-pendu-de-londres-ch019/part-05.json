@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 4466,
+    "end": 5607
+  },
+  "connectionNotes": [
+    "tout à côté du bar ?",
+    "— En effet, détective, je vois la maison que vous désignez…",
+    "atteignirent rapidement le niveau des toits.",
+    "Cette ascension achevée, ils se trouvèrent à la hauteur d’une multitude de cheminées",
+    "Полисмен подтверждает Шепарду, что видит указанный дом. Шепард называет разыскиваемого — француза по прозвищу Бедо — и говорит, что крыши его дома выглядели подозрительно. Полисмен, хотя и не на службе, тоже заметил, как минут десять назад кто-то крался вдоль карниза: по его словам, не женщина, а скорее негр. Шепард велит следовать за ним и спрашивает, вооружён ли полисмен; тот отвечает, что у него заряженный револьвер. Оба забираются по железным скобам и достигают уровня крыш. В следующей части они окажутся среди труб и мансард."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— En effet, détective, je vois la maison que vous désignez…",
+      "pronunciation": "— а́̃ эфэ́, детекти́в, жё́ вуа́ ля́ мэзо́̃ кё́ ву́ дезиньэ́…",
+      "translation": "В самом деле, детектив, я вижу дом, на который вы указываете…",
+      "explanation": "Реплика полисмена — ответ на вопрос Шепарда из конца части 4. En effet — в самом деле; je vois la maison que vous désignez — «я вижу дом, который вы указываете»; que — относительное местоимение-дополнение, désigner — указывать, обозначать. Полисмен называет Шепарда détective.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Cet individu, poursuivit Shepard, est un Français.",
+      "pronunciation": "— сэ́т э̃дивидю́, пурсюиви́ шэ́пэрд, э́ э́̃ фра̃сэ́.",
+      "translation": "Этот тип, — продолжил Шепард, — француз.",
+      "explanation": "Poursuivit — passé simple от poursuivre: «продолжал». Вставка poursuivit Shepard разделяет реплику запятыми. Un Français — француз (с заглавной буквы как название национальности).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "On l’appelle le Bedeau… je n’ai pas besoin de vous en dire plus.",
+      "pronunciation": "о́̃ ляпэ́л лё́ бёдо́… жё́ нэ́ па́ бёзуэ́̃ дё́ ву́ а́̃ ди́р плю́с.",
+      "translation": "Его зовут Бедо (Церковный сторож)… мне не нужно вам больше ничего говорить.",
+      "explanation": "On l’appelle — «его называют» (l’ = le, прямое дополнение); le Bedeau — прозвище: bedeau — церковный служитель, «бедо» (персонаж серии), в переводе — Бедо, «Церковный сторож». Je n’ai pas besoin de — мне не нужно; en dire plus — сказать об этом больше (en = «об этом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Il m’a semblé tout à l’heure que précisément les toits",
+      "pronunciation": "и́ль ма́ са̃бле́ ту́ а́ лё́р кё́ прэсизема́̃ лэ́ туа́",
+      "translation": "Мне только что показалось, что именно крыши",
+      "explanation": "Il m’a semblé que — «мне показалось, что» (passé composé); tout à l’heure — только что, недавно (в прошлом) или чуть позже (в будущем), здесь — «недавно»; précisément — именно. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de la maison où il demeure présentaient une activité anormale…",
+      "pronunciation": "дё́ ля́ мэзо́̃ у́ и́ль дёмё́р прэза̃тэ́ ю́н активите́ анорма́ль…",
+      "translation": "дома, где он живёт, проявляли необычную активность…",
+      "explanation": "Où il demeure — «где он живёт»; demeurer — проживать. Présentaient — imparfait от présenter, сказуемое к les toits. Une activité anormale — ненормальная, подозрительная активность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le policeman interrompit le chef :",
+      "pronunciation": "лё́ поли́смэн э̃тэроми́ лё́ шэ́ф :",
+      "translation": "Полисмен перебил начальника:",
+      "explanation": "Interrompit — passé simple от interrompre. Le chef — начальник, старший (о Шепарде, члене Совета пятерых). Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Bien que n’étant pas de service, je crois monsieur Shepard,",
+      "pronunciation": "— бье́̃ кё́ нэта́̃ па́ дё́ сэрви́с, жё́ круа́ мёсьё́ шэ́пэрд,",
+      "translation": "— Хотя я не на службе, мне кажется, господин Шепард,",
+      "explanation": "Bien que + participe/subjonctif: «хотя»; n’étant pas — отрицательная форма причастия étant (от être). Pas de service — не при исполнении; ср. часть 4. Je crois — я полагаю. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "avoir fait la même remarque que vous,",
+      "pronunciation": "авуа́р фэ́ ля́ мэ́м рёма́рк кё́ ву́,",
+      "translation": "что я сделал то же замечание, что и вы,",
+      "explanation": "Avoir fait — прошедший инфинитив: «сделать, сделавши». La même… que — тот же… что; remarque — замечание, наблюдение. Продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "il m’a semblé, voici dix minutes environ,",
+      "pronunciation": "и́ль ма́ са̃бле́, вуаси́ ди́ мину́т а̃виро́̃,",
+      "translation": "мне показалось, минут десять назад,",
+      "explanation": "Voici dix minutes — «вот десять минут (назад)», voici здесь выражает «назад»; environ — приблизительно. Il m’a semblé — «мне показалось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "voir quelqu’un se glisser le long de cette corniche…",
+      "pronunciation": "вуа́р кэлькэ́̃ сё́ глисэ́ лё́ ло́̃ дё́ сэ́т корни́ш…",
+      "translation": "что кто-то крадётся вдоль этого карниза…",
+      "explanation": "Voir quelqu’un se glisser — «видеть, как кто-то скользит, пробирается»; se glisser — прокрадываться; le long de — вдоль; la corniche — карниз.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Une femme, n’est-ce pas ? interrogea Shepard…",
+      "pronunciation": "— ю́н фа́м, нэ́с па́ ? э̃тэрожа́ шэ́пэрд…",
+      "translation": "— Женщина, не так ли? — спросил Шепард…",
+      "explanation": "N’est-ce pas ? — «не так ли?»; interrogea — passé simple от interroger. Шепард ждёт ответа, что это женщина. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Une femme ? non, répliqua le policeman",
+      "pronunciation": "— ю́н фа́м ? но́̃, рэплика́ лё́ поли́смэн",
+      "translation": "— Женщина? Нет, — возразил полисмен",
+      "explanation": "Répliqua — passé simple от répliquer: «возразил, ответил». Реплика продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "après une légère hésitation, je crois plutôt que c’était un nègre…",
+      "pronunciation": "апрэ́ ю́н лежэ́р эзитасьо́̃, жё́ круа́ плюто́ кё́ сэтэ́ э́̃ нэ́гр…",
+      "translation": "после лёгкого колебания, — скорее, я думаю, это был негр…",
+      "explanation": "Après une légère hésitation — «после лёгкого колебания»; je crois plutôt que — «я скорее думаю, что»; c’était — imparfait от c’est. Слово nègre — употребление эпохи романа (начало XX в.), в переводе сохраняется как в источнике.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Policeman, reprit le détective, ne perdons pas une minute,",
+      "pronunciation": "— поли́смэн, рёпри́ лё́ детекти́в, нё́ пэрдо́̃ па́ ю́н мину́т,",
+      "translation": "— Полисмен, — снова заговорил детектив, — не будем терять ни минуты,",
+      "explanation": "Reprit — passé simple от reprendre: «продолжил». Ne perdons pas — повелительное наклонение 1 л. мн. ч. («не будем терять»). Une minute — минута.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "suivez-moi… Êtes-vous armé ?",
+      "pronunciation": "сюивэ-муа́… э́т-ву арме́ ?",
+      "translation": "следуйте за мной… Вы вооружены?",
+      "explanation": "Suivez-moi — императив suivre + moi, дефис. Êtes-vous armé ? — вопрос с инверсией: «вы вооружены?». Короткий фрагмент — законченная реплика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Bien que n’étant pas de service, répondit le policeman,",
+      "pronunciation": "— бье́̃ кё́ нэта́̃ па́ дё́ сэрви́с, рэпо̃ди́ лё́ поли́смэн,",
+      "translation": "— Хотя я не на службе, — ответил полисмен, —",
+      "explanation": "Повтор оборота bien que n’étant pas de service из реплики полисмена выше — его присказка. Répondit — passé simple от répondre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "j’ai toujours mon revolver chargé de six balles.",
+      "pronunciation": "жэ́ тужу́р мо́̃ рёволвэ́р шарже́ дё́ си́с ба́л.",
+      "translation": "у меня всегда с собой револьвер, заряженный шестью патронами.",
+      "explanation": "J’ai toujours mon revolver — «у меня всегда мой револьвер»; chargé de six balles — «заряженный шестью пулями» (participe passé chargé от charger).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Se hissant sur un muretin haut de deux mètres environ,",
+      "pronunciation": "сё́ иса́̃ сю́р э́̃ мюрёте́̃ о́ дё́ дё́ мэ́тр а̃виро́̃,",
+      "translation": "Взобравшись на невысокую стенку метра два высотой,",
+      "explanation": "Se hissant — participe présent от se hisser: «взбираясь, подтягиваясь»; un muretin — невысокая стенка; haut de deux mètres environ — «высотой около двух метров». Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et profitant des crampons de fer dont le détective Shepard",
+      "pronunciation": "э́ профита́̃ дэ́ кра̃по́̃ дё́ фэ́р до́̃ лё́ детекти́в шэ́пэрд",
+      "translation": "и пользуясь железными скобами, о которых детектив Шепард",
+      "explanation": "Profitant de — «пользуясь» (profiter de); les crampons de fer — железные скобы; dont — «о которых» (с signaler l’existence). Продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "avait signalé l’existence quelques instants auparavant,",
+      "pronunciation": "авэ́ синьяле́ лэгзиста́̃с кэ́лк э̃ста́̃ опарава́̃,",
+      "translation": "упомянул незадолго до этого,",
+      "explanation": "Avait signalé — plus-que-parfait: «указал». Signaler l’existence de — сообщить о существовании чего-либо; quelques instants auparavant — за несколько мгновений до того. Ср. начало главы.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "les deux représentants de la police londonienne",
+      "pronunciation": "лэ́ дё́ рёпрэза̃та́̃ дё́ ля́ поли́с ло̃дониэ́н",
+      "translation": "двое представителей лондонской полиции",
+      "explanation": "Подлежащее к atteignirent из следующего фрагмента. Les deux représentants — «оба представителя»; londonienne — лондонская (прилагательное жен. рода, согласовано с la police).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "atteignirent rapidement le niveau des toits.",
+      "pronunciation": "атэньи́р рапидёма́̃ лё́ ниво́ дэ́ туа́.",
+      "translation": "быстро достигли уровня крыш.",
+      "explanation": "Atteignirent — passé simple от atteindre: «достигли». Rapidement — наречие от rapide; le niveau des toits — уровень крыш. Конец абзаца и части; далее — осмотр крыш.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "activité": [
+      "активите́",
+      "активность, деятельность"
+    ],
+    "anormale": [
+      "анорма́ль",
+      "ненормальная, необычная"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "armé": [
+      "арме́",
+      "вооружённый"
+    ],
+    "atteignirent": [
+      "атэньи́р",
+      "достигли; passé simple atteindre"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее, прежде"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; здесь — вспомогательный глагол plus-que-parfait"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; avoir fait — сделать (прошедший инфинитив)"
+    ],
+    "balles": [
+      "ба́л",
+      "пули, патроны"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "бедо, церковный служитель; здесь — прозвище француза"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; avoir besoin de — нуждаться в"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; bien que — хотя"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было; imparfait c’est"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот (перед гласной)"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chargé": [
+      "шарже́",
+      "заряженный; participe passé charger"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник, шеф"
+    ],
+    "corniche": [
+      "корни́ш",
+      "карниз"
+    ],
+    "crampons": [
+      "кра̃по́̃",
+      "скобы"
+    ],
+    "crois": [
+      "круа́",
+      "думаю, полагаю; présent croire"
+    ],
+    "de": [
+      "дё́",
+      "предлог: «из, от, о»; часть оборотов"
+    ],
+    "demeure": [
+      "дёмё́р",
+      "живёт; présent demeurer"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dix": [
+      "ди́",
+      "десять"
+    ],
+    "dont": [
+      "до́̃",
+      "о котором; чей"
+    ],
+    "désignez": [
+      "дезиньэ́",
+      "указываете; présent désigner — указывать, обозначать"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив, сыщик"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие, следствие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; en effet — в самом деле"
+    ],
+    "environ": [
+      "а̃виро́̃",
+      "приблизительно"
+    ],
+    "est": [
+      "э́",
+      "есть; présent être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; participe passé faire"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fer": [
+      "фэ́р",
+      "железо"
+    ],
+    "français": [
+      "фра̃сэ́",
+      "француз"
+    ],
+    "glisser": [
+      "глисэ́",
+      "скользить, прокрадываться"
+    ],
+    "haut": [
+      "о́",
+      "высокий; haut de deux mètres — высотой в два метра"
+    ],
+    "hissant": [
+      "иса́̃",
+      "взбираясь; participe présent hisser; se hisser — взбираться"
+    ],
+    "hésitation": [
+      "эзитасьо́̃",
+      "колебание"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "individu": [
+      "э̃дивидю́",
+      "человек, тип"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "interrogea": [
+      "э̃тэрожа́",
+      "спросил; passé simple interroger"
+    ],
+    "interrompit": [
+      "э̃тэроми́",
+      "перебил; passé simple interrompre"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; у меня есть"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'appelle": [
+      "ляпэ́л",
+      "l’ = le; appelle — зовёт; on l’appelle — его зовут"
+    ],
+    "l'existence": [
+      "лэгзиста́̃с",
+      "l’ = la; existence — существование"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ = la; heure — час, время"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "londonienne": [
+      "ло̃дониэ́н",
+      "лондонская"
+    ],
+    "long": [
+      "ло́̃",
+      "длина; le long de — вдоль"
+    ],
+    "légère": [
+      "лежэ́р",
+      "лёгкая"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; il m’a semblé — мне показалось"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "minute": [
+      "мину́т",
+      "минута"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "muretin": [
+      "мюрёте́̃",
+      "невысокая стенка"
+    ],
+    "mètres": [
+      "мэ́тр",
+      "метры"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же самый"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; je n’ai pas besoin — мне не нужно"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "ne + est-ce; n’est-ce pas ? — не так ли?"
+    ],
+    "n'étant": [
+      "нэта́̃",
+      "ne + étant; participe présent être с отрицанием"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "niveau": [
+      "ниво́",
+      "уровень"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "негр (слово эпохи романа; как в источнике)"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение: «люди, кто-то»"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "perdons": [
+      "пэрдо́̃",
+      "будем терять; императив perdre, 1 л. мн. ч."
+    ],
+    "plus": [
+      "плю́с",
+      "больше"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжал; passé simple poursuivre"
+    ],
+    "profitant": [
+      "профита́̃",
+      "пользуясь; participe présent profiter"
+    ],
+    "précisément": [
+      "прэсизема́̃",
+      "точно, именно"
+    ],
+    "présentaient": [
+      "прэза̃тэ́",
+      "представляли, проявляли; imparfait présenter"
+    ],
+    "que": [
+      "кё́",
+      "что; который (относительное местоимение); в bien que — хотя"
+    ],
+    "quelqu'un": [
+      "кэлькэ́̃",
+      "кто-то"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "rapidement": [
+      "рапидёма́̃",
+      "быстро"
+    ],
+    "remarque": [
+      "рёма́рк",
+      "замечание, наблюдение"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил; passé simple reprendre"
+    ],
+    "représentants": [
+      "рёпрэза̃та́̃",
+      "представители"
+    ],
+    "revolver": [
+      "рёволвэ́р",
+      "револьвер"
+    ],
+    "répliqua": [
+      "рэплика́",
+      "возразил, ответил; passé simple répliquer"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил; passé simple répondre"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратное местоимение"
+    ],
+    "semblé": [
+      "са̃бле́",
+      "показалось; participe passé sembler"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба; de service — на дежурстве"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард (детектив, член Совета пятерых)"
+    ],
+    "signalé": [
+      "синьяле́",
+      "указал, сообщил; participe passé signaler"
+    ],
+    "six": [
+      "си́с",
+      "шесть"
+    ],
+    "suivez-moi": [
+      "сюивэ-муа́",
+      "следуйте за мной; императив suivre + moi"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "toits": [
+      "туа́",
+      "крыши"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout à l’heure — недавно, только что"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода; один"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот; здесь — «назад» (о времени)"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vois": [
+      "вуа́",
+      "вижу; présent voir"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "в, к; tout à l’heure — недавно"
+    ],
+    "êtes-vous": [
+      "э́т-ву",
+      "вы ли; être с инверсией"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "maison",
+      "pronunciation": "мэзо́̃",
+      "translation": "дом",
+      "reversePrompt": "Дом, жилище; существительное женского рода, ед. число.",
+      "reverseAnswer": "maison"
+    },
+    {
+      "original": "désignez",
+      "pronunciation": "дезиньэ́",
+      "translation": "указываете",
+      "reversePrompt": "Указываете, обозначаете; глагол, настоящее время, 2-е лицо мн. числа.",
+      "reverseAnswer": "désignez"
+    },
+    {
+      "original": "corniche",
+      "pronunciation": "корни́ш",
+      "translation": "карниз",
+      "reversePrompt": "Карниз; существительное женского рода, ед. число.",
+      "reverseAnswer": "corniche"
+    },
+    {
+      "original": "hésitation",
+      "pronunciation": "эзитасьо́̃",
+      "translation": "колебание",
+      "reversePrompt": "Колебание, нерешительность; существительное женского рода, ед. число.",
+      "reverseAnswer": "hésitation"
+    },
+    {
+      "original": "muretin",
+      "pronunciation": "мюрёте́̃",
+      "translation": "невысокая стенка",
+      "reversePrompt": "Невысокая стенка, низкая ограда; существительное мужского рода, ед. число.",
+      "reverseAnswer": "muretin"
+    },
+    {
+      "original": "crampons",
+      "pronunciation": "кра̃по́̃",
+      "translation": "скобы",
+      "reversePrompt": "Железные скобы, крюки; существительное мужского рода, мн. число.",
+      "reverseAnswer": "crampons"
+    },
+    {
+      "original": "revolver",
+      "pronunciation": "рёволвэ́р",
+      "translation": "револьвер",
+      "reversePrompt": "Револьвер; существительное мужского рода, ед. число.",
+      "reverseAnswer": "revolver"
+    },
+    {
+      "original": "représentants",
+      "pronunciation": "рёпрэза̃та́̃",
+      "translation": "представители",
+      "reversePrompt": "Представители; существительное мужского рода, мн. число.",
+      "reverseAnswer": "représentants"
+    },
+    {
+      "original": "atteignirent",
+      "pronunciation": "атэньи́р",
+      "translation": "достигли",
+      "reversePrompt": "Достигли; глагол, passé simple, 3-е лицо мн. числа.",
+      "reverseAnswer": "atteignirent"
+    },
+    {
+      "original": "anormale",
+      "pronunciation": "анорма́ль",
+      "translation": "ненормальная",
+      "reversePrompt": "Ненормальная, необычная; прилагательное женского рода, ед. число.",
+      "reverseAnswer": "anormale"
+    }
+  ],
+  "editorialExceptions": []
+}
