@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 5608,
+    "end": 6847
+  },
+  "connectionNotes": [
+    "atteignirent rapidement le niveau des toits.",
+    "Cette ascension achevée, ils se trouvèrent à la hauteur",
+    "les toits sur lesquels elle donnait.",
+    "À peine toutefois avait-il fait ce geste qu’il avait eu un brusque recul en arrière,",
+    "Шепард и полисмен поднялись на уровень крыш. Теперь они видят множество труб и мансардных окон. Шепард ловко движется по крышам, как акробат, а полисмен без труда следует за ним. Шепард радуется, что у него такой напарник. Затем он вдруг знаком велит остановиться и прячется за окном. Окно открывается, и из него высовывается человек с разбойничьей физиономией, настороженно оглядывающий крыши. В следующей части человек отпрянет, но Шепард схватит его."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Cette ascension achevée, ils se trouvèrent à la hauteur",
+      "pronunciation": "сэ́т аса̃сьо́̃ ашёве́, и́ль сё́ труве́р а́ ля́ отё́р",
+      "translation": "Закончив подъём, они оказались на уровне",
+      "explanation": "Cette ascension achevée — абсолютная конструкция: «этот подъём закончен», т. е. «закончив подъём»; ils se trouvèrent — passé simple от se trouver: «они оказались»; à la hauteur de — на уровне, на высоте. Ср. конец части 5. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "d’une multitude de cheminées qui se dressaient vers le ciel,",
+      "pronunciation": "дю́н мюльтитю́д дё́ шёмине́ ки́ сё́ дрэсэ́ вэ́р лё́ сьэ́ль,",
+      "translation": "множества труб, которые возвышались к небу,",
+      "explanation": "Une multitude de — множество (глагол обычно во мн. ч.); la cheminée — дымовая труба; se dresser — возвышаться, вздыматься (imparfait); vers le ciel — к небу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "isolées au milieu des toitures de tuiles,",
+      "pronunciation": "изоле́ о́ милье́ дэ́ туатю́р дё́ тюи́ль,",
+      "translation": "стоявших поодиночке среди черепичных кровель,",
+      "explanation": "Isolées — причастие жен. рода мн. ч., согласовано с cheminées: «обособленные»; au milieu de — посреди; la toiture — кровля; la tuile — черепица.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "ou alors adossées à des fenêtres mansardées",
+      "pronunciation": "у́ ало́р адосе́ а́ дэ́ фёнэ́тр ма̃сарде́",
+      "translation": "или же примкнувших к мансардным окнам",
+      "explanation": "Ou alors — «или же»; adossées à — «прислонённые к»; fenêtre mansardée — мансардное (слуховое) окно, прорезанное в скате крыши.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qui s’ouvraient, soit sur la rue, soit sur des courettes intérieures.",
+      "pronunciation": "ки́ сувре́, суа́ сю́р ля́ рю́, суа́ сю́р дэ́ куре́т э̃терьё́р.",
+      "translation": "которые выходили то на улицу, то на внутренние дворики.",
+      "explanation": "S’ouvrir sur — «выходить на» (imparfait); soit… soit… — «то… то», «либо… либо»; une courette — маленький двор, дворик; intérieures — внутренние.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Shepard devait savoir exactement où il voulait aller,",
+      "pronunciation": "шэ́пэрд дёвэ́ савуа́р эгзактёма́̃ у́ и́ль вулэ́ але́,",
+      "translation": "Шепард, должно быть, точно знал, куда хочет идти,",
+      "explanation": "Devait — imparfait от devoir в значении предположения: «должно быть»; savoir exactement où — знать точно, куда; il voulait aller — «он хотел идти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "car, avec une adresse d’acrobate, il passait d’un immeuble à l’autre,",
+      "pronunciation": "ка́р, авэ́к ю́н адрэ́с дакроба́т, и́ль пасэ́ дэ́̃ имё́бль а́ ло́тр,",
+      "translation": "ведь с ловкостью акробата он переходил из дома в дом,",
+      "explanation": "Car — потому что, ведь; une adresse — здесь «ловкость, сноровка»; d’acrobate — «акробата»; d’un immeuble à l’autre — «из одного здания в другое».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "montait sur des charpentes pointues, s’accrochait à des gouttières, avec une habileté toute professionnelle.",
+      "pronunciation": "мо̃тэ́ сю́р дэ́ шарпа́̃т пуэ̃тю́, сакрошэ́ а́ дэ́ гутье́р, авэ́к ю́н абилтэ́ ту́т професьоне́ль.",
+      "translation": "взбирался на остроконечные стропила, цеплялся за водосточные желоба с чисто профессиональным мастерством.",
+      "explanation": "Подлежащее — il из предыдущего фрагмента. Une charpente — стропильная конструкция; pointues — остроконечные; s’accrocher à — цепляться за; une gouttière — водосточный желоб; toute professionnelle — «вполне профессиональный» (toute — наречие, согласуется с жен. родом). Фрагмент длиннее 12 слов (14): делить нет смысла, так как перечень действий составляет одно целое.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le policeman, nullement gêné dans son lourd uniforme, le suivait sans la moindre difficulté.",
+      "pronunciation": "лё́ поли́смэн, нюльма́̃ жэне́ да́̃ со́̃ лу́р юнифо́рм, лё́ сюивэ́ са́̃ ля́ муэ́̃др дификюльте́.",
+      "translation": "Полисмен, ничуть не стеснённый тяжёлой формой, следовал за ним без малейшего труда.",
+      "explanation": "Nullement gêné — «нисколько не стеснённый»; lourd uniforme — тяжёлая форма; le suivait — «следовал за ним» (le = Shepard); sans la moindre difficulté — без малейшего затруднения. Фрагмент в 14 слов — одна законченная фраза.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le membre du Conseil des Cinq s’en aperçut",
+      "pronunciation": "лё́ ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к са́̃ апэрсю́",
+      "translation": "Член Совета пятерых заметил это",
+      "explanation": "Le membre du Conseil des Cinq — Шепард; s’en apercevoir — заметить это (en = «об этом»); passé simple aperçut.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et se félicita que le hasard l’eût mis en présence",
+      "pronunciation": "э́ сё́ фелисита́ кё́ лё́ аза́р лю́ ми́ а́̃ прэза́̃с",
+      "translation": "и порадовался, что случай свёл его",
+      "explanation": "Se féliciter que + subjonctif — радоваться тому, что; l’eût mis — plus-que-parfait du subjonctif (литературная форма, ср. «свёл бы»): «свёл его»; mettre en présence de — свести лицом к лицу с. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "d’un second aussi habile à se promener dans ces parages",
+      "pronunciation": "дэ́̃ сёго́̃ оси́ аби́ль а́ сё́ промёне́ да́̃ сэ́ пара́ж",
+      "translation": "с напарником, столь же ловким в прогулках по этим местам,",
+      "explanation": "Un second — здесь «помощник, напарник»; aussi habile à… que à… — «такой же ловкий в… как и в…»; ces parages — эти края, эти места.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’à monter la garde sur un refuge au milieu du Strand.",
+      "pronunciation": "ка́ мо̃те́ ля́ га́рд сю́р э́̃ рёфю́ж о́ милье́ дю́ стра́нд.",
+      "translation": "как и в несении поста на островке безопасности посреди Стрэнда.",
+      "explanation": "Монтаж сравнения: aussi… à… qu’à… — «так же… в… как и в…»; monter la garde — стоять на посту; un refuge — островок безопасности на проезжей части; le Strand — Стрэнд, улица Лондона. Шутка: Шепард встретил полицейского, привычного к посту на Стрэнде.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Combien de temps cette promenade aérienne allait-elle durer ?",
+      "pronunciation": "ко̃бье́̃ дё́ та́̃ сэ́т промена́д аэрье́н алэтэ́ль дюре́ ?",
+      "translation": "Сколько времени продлится эта воздушная прогулка?",
+      "explanation": "Allait-elle durer — «будет ли она длиться» (aller + инфинитив, imparfait, инверсия); aérienne — воздушная, на высоте. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Shepard, soudain, fit un signe de la main",
+      "pronunciation": "шэ́пэрд, суде́̃, фи́ э́̃ си́нь дё́ ля́ мэ́̃",
+      "translation": "Шепард вдруг сделал рукой знак",
+      "explanation": "Soudain — вдруг; fit — passé simple от faire; faire un signe de la main — сделать знак рукой. Продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "à son compagnon, lui signifiant de s’arrêter.",
+      "pronunciation": "а́ со́̃ ко̃паньо́̃, лю́и синьифья́̃ дё́ сарэте́.",
+      "translation": "своему спутнику, веля ему остановиться.",
+      "explanation": "Signifier à qqn de + инфинитив — «велеть, дать знать, чтобы»; signifiant — participe présent; s’arrêter — остановиться.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Le détective s’accroupit derrière une fenêtre,",
+      "pronunciation": "лё́ детекти́в сакрупи́ дэрье́р ю́н фёнэ́тр,",
+      "translation": "Детектив присел за окном,",
+      "explanation": "S’accroupit — passé simple от s’accroupir: «присел на корточки»; derrière une fenêtre — за окном.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "prêt à bondir si d’aventure quelque chose surgissait.",
+      "pronunciation": "прэ́ а́ бо̃ди́р си́ давёнтю́р кэ́лк шо́з сюржисэ́.",
+      "translation": "готовый прыгнуть, если вдруг что-нибудь появится.",
+      "explanation": "Prêt à + инфинитив — готовый к…; bondir — прыгнуть, броситься; si d’aventure — «если вдруг, если случайно»; surgissait — imparfait от surgir, после si.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Une fenêtre venait de se relever :",
+      "pronunciation": "ю́н фёнэ́тр вёнэ́ дё́ сё́ рёлёве́ :",
+      "translation": "Окно только что подняли:",
+      "explanation": "Venir de + инфинитив — только что сделать (imparfait: «только что»); se relever — здесь о раме: «подняться, открыться». Двоеточие вводит объяснение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "un individu à la face patibulaire avait passé le haut du corps",
+      "pronunciation": "э́̃ э̃дивидю́ а́ ля́ фа́с патибюлэ́р авэ́ пасе́ лё́ о́ дю́ ко́р",
+      "translation": "человек с разбойничьей физиономией высунул верхнюю часть тела",
+      "explanation": "Un individu — тип, человек; une face patibulaire — «виселичная» физиономия, злодейский вид (от patibulaire — «относящийся к виселице»); avait passé — plus-que-parfait: «просунул»; le haut du corps — верхняя часть тела.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "par cette fenêtre, et considéré d’un air méfiant",
+      "pronunciation": "па́р сэ́т фёнэ́тр, э́ ко̃сидере́ дэ́̃ э́р мефья́̃",
+      "translation": "в это окно и с недоверием оглядел",
+      "explanation": "Passer par — просунуть через; considéré — participe passé (avait considéré): «осмотрел»; d’un air méfiant — «недоверчивым видом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "les toits sur lesquels elle donnait.",
+      "pronunciation": "лэ́ туа́ сю́р лекэ́ль э́ль донэ́.",
+      "translation": "крыши, на которые оно выходило.",
+      "explanation": "Sur lesquels — «на которые» (lequel после предлога, мн. ч. м. р. согласуется с toits); donner sur — выходить на; elle = la fenêtre. Конец абзаца и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "achevée": [
+      "ашёве́",
+      "законченная; participe passé achever"
+    ],
+    "adossées": [
+      "адосе́",
+      "прислонённые, примкнувшие"
+    ],
+    "adresse": [
+      "адрэ́с",
+      "ловкость, сноровка; также адрес"
+    ],
+    "air": [
+      "э́р",
+      "вид; d’un air — с видом"
+    ],
+    "allait-elle": [
+      "алэтэ́ль",
+      "будет ли она; imparfait aller с инверсией"
+    ],
+    "aller": [
+      "але́",
+      "идти"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда; ou alors — или же"
+    ],
+    "aperçut": [
+      "апэрсю́",
+      "заметил; passé simple apercevoir"
+    ],
+    "ascension": [
+      "аса̃сьо́̃",
+      "подъём"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "так же, столь"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол plus-que-parfait"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aérienne": [
+      "аэрье́н",
+      "воздушная"
+    ],
+    "bondir": [
+      "бо̃ди́р",
+      "прыгнуть, броситься"
+    ],
+    "car": [
+      "ка́р",
+      "ибо, ведь"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "charpentes": [
+      "шарпа́̃т",
+      "стропила, каркас кровли"
+    ],
+    "cheminées": [
+      "шёмине́",
+      "дымовые трубы"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь, нечто"
+    ],
+    "ciel": [
+      "сьэ́ль",
+      "небо"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "combien": [
+      "ко̃бье́̃",
+      "сколько; combien de temps — сколько времени"
+    ],
+    "compagnon": [
+      "ко̃паньо́̃",
+      "спутник"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "considéré": [
+      "ко̃сидере́",
+      "осмотрел; participe passé considérer"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "courettes": [
+      "куре́т",
+      "дворики"
+    ],
+    "d'acrobate": [
+      "дакроба́т",
+      "de + acrobate; акробата"
+    ],
+    "d'aventure": [
+      "давёнтю́р",
+      "случайно; si d’aventure — если вдруг"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог: «из, от, о»; часть оборотов"
+    ],
+    "derrière": [
+      "дэрье́р",
+      "за, позади"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был; здесь — «должно быть»; imparfait devoir"
+    ],
+    "difficulté": [
+      "дификюльте́",
+      "трудность"
+    ],
+    "donnait": [
+      "донэ́",
+      "выходила; donner sur — выходить на; imparfait"
+    ],
+    "dressaient": [
+      "дрэсэ́",
+      "возвышались; imparfait se dresser"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "durer": [
+      "дюре́",
+      "длиться"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; mettre en présence — свести лицом к лицу"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exactement": [
+      "эгзактёма́̃",
+      "точно"
+    ],
+    "face": [
+      "фа́с",
+      "лицо, физиономия"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fenêtres": [
+      "фёнэ́тр",
+      "окна"
+    ],
+    "fit": [
+      "фи́",
+      "сделал; passé simple faire"
+    ],
+    "félicita": [
+      "фелисита́",
+      "порадовался; passé simple se féliciter"
+    ],
+    "garde": [
+      "га́рд",
+      "караул, пост"
+    ],
+    "gouttières": [
+      "гутье́р",
+      "водосточные желоба"
+    ],
+    "gêné": [
+      "жэне́",
+      "стеснённый; participe passé gêner"
+    ],
+    "habile": [
+      "аби́ль",
+      "ловкий"
+    ],
+    "habileté": [
+      "абилтэ́",
+      "ловкость, мастерство"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай"
+    ],
+    "haut": [
+      "о́",
+      "верх, верхняя часть; haut du corps — верхняя часть тела"
+    ],
+    "hauteur": [
+      "отё́р",
+      "высота"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "immeuble": [
+      "имё́бль",
+      "здание, дом"
+    ],
+    "individu": [
+      "э̃дивидю́",
+      "человек, тип"
+    ],
+    "intérieures": [
+      "э̃терьё́р",
+      "внутренние"
+    ],
+    "isolées": [
+      "изоле́",
+      "обособленные, стоящие отдельно"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ = le; autre — другой"
+    ],
+    "l'eût": [
+      "лю́",
+      "le + eût; plus-que-parfait du subjonctif de avoir"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lesquels": [
+      "лекэ́ль",
+      "которые; sur lesquels — на которые"
+    ],
+    "lourd": [
+      "лу́р",
+      "тяжёлый"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mansardées": [
+      "ма̃сарде́",
+      "мансардные"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член"
+    ],
+    "milieu": [
+      "милье́",
+      "середина; au milieu de — посреди"
+    ],
+    "mis": [
+      "ми́",
+      "поставил, свёл; participe passé mettre"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "montait": [
+      "мо̃тэ́",
+      "взбирался; imparfait monter"
+    ],
+    "monter": [
+      "мо̃те́",
+      "подниматься; monter la garde — стоять на посту"
+    ],
+    "multitude": [
+      "мюльтитю́д",
+      "множество"
+    ],
+    "méfiant": [
+      "мефья́̃",
+      "недоверчивый"
+    ],
+    "nullement": [
+      "нюльма́̃",
+      "ничуть, нисколько"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "куда, где"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "parages": [
+      "пара́ж",
+      "окрестности, места"
+    ],
+    "passait": [
+      "пасэ́",
+      "переходил; imparfait passer"
+    ],
+    "passé": [
+      "пасе́",
+      "просунул; participe passé passer"
+    ],
+    "patibulaire": [
+      "патибюлэ́р",
+      "злодейский, «виселичный»"
+    ],
+    "pointues": [
+      "пуэ̃тю́",
+      "острые, остроконечные"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "professionnelle": [
+      "професьоне́ль",
+      "профессиональная"
+    ],
+    "promenade": [
+      "промена́д",
+      "прогулка"
+    ],
+    "promener": [
+      "промёне́",
+      "прогуливаться; se promener — прогуливаться"
+    ],
+    "présence": [
+      "прэза́̃с",
+      "присутствие, встреча"
+    ],
+    "prêt": [
+      "прэ́",
+      "готовый"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; как и в"
+    ],
+    "que": [
+      "кё́",
+      "что; чем; который"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-нибудь; quelque chose — что-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "refuge": [
+      "рёфю́ж",
+      "островок безопасности (на проезжей части); убежище"
+    ],
+    "relever": [
+      "рёлёве́",
+      "поднять; se relever — подняться"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "s'accrochait": [
+      "сакрошэ́",
+      "цеплялся; imparfait s’accrocher"
+    ],
+    "s'accroupit": [
+      "сакрупи́",
+      "присел на корточки; passé simple s’accroupir"
+    ],
+    "s'arrêter": [
+      "сарэте́",
+      "остановиться"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; s’en apercevoir — заметить это"
+    ],
+    "s'ouvraient": [
+      "сувре́",
+      "открывались, выходили; imparfait s’ouvrir"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратное местоимение"
+    ],
+    "second": [
+      "сёго́̃",
+      "второй; здесь — помощник"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signe": [
+      "си́нь",
+      "знак"
+    ],
+    "signifiant": [
+      "синьифья́̃",
+      "давая понять, веля; participe présent signifier"
+    ],
+    "soit": [
+      "суа́",
+      "либо; soit… soit… — то… то"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "strand": [
+      "стра́нд",
+      "Стрэнд (улица в Лондоне)"
+    ],
+    "suivait": [
+      "сюивэ́",
+      "следовал; imparfait suivre"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surgissait": [
+      "сюржисэ́",
+      "появлялся; imparfait surgir"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "toits": [
+      "туа́",
+      "крыши"
+    ],
+    "toitures": [
+      "туатю́р",
+      "кровли"
+    ],
+    "toute": [
+      "ту́т",
+      "совсем, вполне (наречие)"
+    ],
+    "trouvèrent": [
+      "труве́р",
+      "оказались; passé simple se trouver"
+    ],
+    "tuiles": [
+      "тюи́ль",
+      "черепицы"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "uniforme": [
+      "юнифо́рм",
+      "форма, мундир"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что сделать"
+    ],
+    "vers": [
+      "вэ́р",
+      "к, по направлению к"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел; imparfait vouloir"
+    ],
+    "à": [
+      "а́",
+      "в, к, на; à la hauteur de — на уровне"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "cheminées",
+      "pronunciation": "шёмине́",
+      "translation": "трубы",
+      "reversePrompt": "Дымовые трубы; существительное женского рода, мн. число.",
+      "reverseAnswer": "cheminées"
+    },
+    {
+      "original": "mansardées",
+      "pronunciation": "ма̃сарде́",
+      "translation": "мансардные",
+      "reversePrompt": "Мансардные (об окнах); причастие/прилагательное женского рода, мн. число.",
+      "reverseAnswer": "mansardées"
+    },
+    {
+      "original": "courettes",
+      "pronunciation": "куре́т",
+      "translation": "дворики",
+      "reversePrompt": "Маленькие дворы, дворики; существительное женского рода, мн. число.",
+      "reverseAnswer": "courettes"
+    },
+    {
+      "original": "charpentes",
+      "pronunciation": "шарпа́̃т",
+      "translation": "стропила",
+      "reversePrompt": "Стропила, каркас кровли; существительное женского рода, мн. число.",
+      "reverseAnswer": "charpentes"
+    },
+    {
+      "original": "gouttières",
+      "pronunciation": "гутье́р",
+      "translation": "водосточные желоба",
+      "reversePrompt": "Водосточные желоба; существительное женского рода, мн. число.",
+      "reverseAnswer": "gouttières"
+    },
+    {
+      "original": "habileté",
+      "pronunciation": "абилтэ́",
+      "translation": "ловкость",
+      "reversePrompt": "Ловкость, мастерство; существительное женского рода, ед. число.",
+      "reverseAnswer": "habileté"
+    },
+    {
+      "original": "refuge",
+      "pronunciation": "рёфю́ж",
+      "translation": "островок безопасности",
+      "reversePrompt": "Островок безопасности, убежище; существительное мужского рода, ед. число.",
+      "reverseAnswer": "refuge"
+    },
+    {
+      "original": "s’accroupit",
+      "pronunciation": "сакрупи́",
+      "translation": "присел",
+      "reversePrompt": "Присел на корточки; возвратный глагол, passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "s’accroupit"
+    },
+    {
+      "original": "patibulaire",
+      "pronunciation": "патибюлэ́р",
+      "translation": "злодейский",
+      "reversePrompt": "Злодейский, разбойничий (о лице); прилагательное, ед. число.",
+      "reverseAnswer": "patibulaire"
+    },
+    {
+      "original": "méfiant",
+      "pronunciation": "мефья́̃",
+      "translation": "недоверчивый",
+      "reversePrompt": "Недоверчивый; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "méfiant"
+    }
+  ],
+  "editorialExceptions": []
+}
