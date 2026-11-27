@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 3575,
+    "end": 4465
+  },
+  "connectionNotes": [
+    "ce n’est pas mon secteur…",
+    "— En effet, reconnut Shepard qui venait de constater",
+    "tout à côté du bar ?",
+    "— En effet, détective, je vois la maison que vous désignez…",
+    "Шепард соглашается с полисменом: на его рукаве нет повязки постового, значит, он не на службе. Шепард спрашивает, что тот делает в этом глухом квартале в такой час. Полисмен улыбается, и Шепард в шутку предполагает, что он возвращается от возлюбленной. Затем Шепард объясняет цель поисков: подозрительный тип живёт в меблированном отеле в пятидесяти метрах отсюда, рядом с баром. В следующей части полисмен подтвердит, что видит этот дом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— En effet, reconnut Shepard qui venait de constater",
+      "pronunciation": "— а̃ нэфэ́, рёконю́ шэ́пэрд ки́ вёнэ́ дё́ ко̃стате́",
+      "translation": "— В самом деле, — признал Шепард, только что заметивший,",
+      "explanation": "En effet — в самом деле; reconnut — passé simple от reconnaître: «признал»; qui venait de constater — «который только что заметил». Фраза идёт дальше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "en considérant d’un coup d’œil rapide la manche du policeman,",
+      "pronunciation": "а̃ ко̃сидэра́̃ дэ́̃ ку́ дё́й рапи́д ля́ ма̃ш дю́ поли́смэн,",
+      "translation": "бросив быстрый взгляд на рукав полисмена,",
+      "explanation": "En considérant — деепричастие «рассматривая»; d’un coup d’œil rapide — быстрым взглядом, одним взглядом; la manche — рукав.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que celui-ci ne portait pas en évidence",
+      "pronunciation": "кё́ сёлю́и-си́ нё́ портэ́ па́ за̃ эвида́̃с",
+      "translation": "что тот не носит на виду",
+      "explanation": "Ne portait pas en évidence — «не носил на виду»; que вводит то, что констатировал Шепард. Celui-ci — «этот последний», то есть полисмен.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "le brassard bleu et blanc caractéristique",
+      "pronunciation": "лё́ браса́р блё́ э́ бла́̃ карактэристи́к",
+      "translation": "сине-белую повязку,",
+      "explanation": "Le brassard bleu et blanc — сине-белая нарукавная повязка; caractéristique — отличительная, характерная (знак постового).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "du gardien de la paix en service,",
+      "pronunciation": "дю́ гардье́̃ дё́ ля́ пэ́ а̃ сэрви́с,",
+      "translation": "отличающую постового на службе,",
+      "explanation": "Le gardien de la paix — постовой полицейский (так называют уличных агентов); en service — на службе, при исполнении.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "en effet, je m’en aperçois,",
+      "pronunciation": "а̃ нэфэ́, жё́ ма̃ напэрсуа́,",
+      "translation": "— в самом деле, я вижу,",
+      "explanation": "En effet, je m’en aperçois — «в самом деле, я это замечаю»; s’apercevoir de qc — замечать что-либо, en заменяет «об этом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "mais que faisiez-vous donc par ici ?… à cette heure ?…",
+      "pronunciation": "мэ́ кё́ фёзье́-ву́ до́̃к па́р иси́ ?… а́ сэ́т ё́р ?…",
+      "translation": "но что вы здесь делали?… в такой час?…",
+      "explanation": "Que faisiez-vous donc… — «что же вы делали…»: imparfait с инверсией подлежащего; donc придаёт вопросу нетерпеливый оттенок. Многоточия — паузы между вопросами, знаки ?… отделены пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "dans ce quartier perdu ?",
+      "pronunciation": "да́̃ сё́ картье́ пэрдю́ ?",
+      "translation": "в этом глухом квартале?",
+      "explanation": "Quartier perdu — глухой, захолустный район. Вопросительный знак отделён пробелом по французской типографике.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le policeman eut un sourire. Shepard rit à son tour :",
+      "pronunciation": "лё́ поли́смэн ю́ э́̃ сури́р. шэ́пэрд ри́ а́ со́̃ ту́р :",
+      "translation": "Полисмен улыбнулся. Шепард в свою очередь засмеялся:",
+      "explanation": "Eut un sourire — «улыбнулся» (passé simple avoir + сущ.); rit — passé simple от rire; à son tour — в свою очередь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Parbleu, je comprends, fit-il,",
+      "pronunciation": "— парблё́, жё́ ко̃пра́̃, фи́-ти́ль,",
+      "translation": "— Чёрт возьми, понимаю, — сказал он,",
+      "explanation": "Parbleu — ну конечно, чёрт возьми (смягчённое «par Dieu»); fit-il — «сказал он»: инверсия после реплики, passé simple faire.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "vous sortez au moins de chez votre petite amie…",
+      "pronunciation": "ву́ сортэ́ о́ муэ́̃ дё́ шэ́ во́тр пёти́т ами́…",
+      "translation": "вы, верно, возвращаетесь от своей милой…",
+      "explanation": "Vous sortez de chez votre petite amie — «вы идёте от своей милой»; au moins — по меньшей мере, наверняка. Многоточие — лукавая пауза.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Hé ! hé !…",
+      "pronunciation": "— э́ ! э́ !…",
+      "translation": "— Хе! хе!…",
+      "explanation": "Hé ! hé !… — смущённый смешок, ответ полисмена. Знак ! отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mais le membre du Conseil des Cinq avait mieux à faire",
+      "pronunciation": "мэ́ лё́ ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к авэ́ мьё́ а́ фэ́р",
+      "translation": "Но член Совета пятерых имел дела поважнее,",
+      "explanation": "Le membre du Conseil des Cinq — «член Совета пятерых», то есть Шепард; avoir mieux à faire que de… — «иметь дела получше, чем…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "que de s’inquiéter des amours du policeman.",
+      "pronunciation": "кё́ дё́ сэ̃кьетэ́ дэ́ заму́р дю́ поли́смэн.",
+      "translation": "чем интересоваться любовными делами полисмена.",
+      "explanation": "S’inquiéter de — беспокоиться, интересоваться чем-то; des amours — «любовными делами»; здесь множ. число, как в источнике.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "En deux mots il lui expliquait :",
+      "pronunciation": "а̃ дё́ мо́ и́ль лю́и эксплике́ :",
+      "translation": "В двух словах он объяснил ему:",
+      "explanation": "En deux mots — в двух словах; il lui expliquait — imparfait, «он ему объяснял». Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Je cherche dans ce coin un individu suspect",
+      "pronunciation": "— жё́ шэ́рш да́̃ сё́ куэ́̃ э́̃ нэ̃дивидю́ сюспэ́",
+      "translation": "— Я ищу в этих краях подозрительного типа,",
+      "explanation": "Je cherche dans ce coin — «я ищу в этих краях»; un individu suspect — подозрительный тип. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "dont je tiens à connaître les moyens d’existence",
+      "pronunciation": "до́̃ жё́ тье́̃ а́ конэ́тр лэ́ муаэ́̃ дэгзиста́̃с",
+      "translation": "о средствах к существованию которого я хочу узнать",
+      "explanation": "Dont je tiens à connaître… — «о котором я хочу узнать»; tenir à + инфинитив — «дорожить, настаивать»; moyens d’existence — средства к существованию.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et dont il importe que j’identifie le domicile.",
+      "pronunciation": "э́ до́̃ и́ль э̃по́рт кё́ жида̃тифи́ лё́ домиси́ль.",
+      "translation": "и чей адрес мне необходимо установить.",
+      "explanation": "Dont il importe que j’identifie… — «чей… мне важно установить»; il importe que + subjonctif — «важно, чтобы…»; domicile — место жительства.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Cet homme habite un hôtel meublé",
+      "pronunciation": "сэ́ то́м аби́т э́̃ нотэ́ль мёбле́",
+      "translation": "Этот человек живёт в меблированном отеле,",
+      "explanation": "Un hôtel meublé — меблированные комнаты, дешёвая гостиница; habite — живёт. Продолжение — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "dont la porte est à cinquante mètres de nous…",
+      "pronunciation": "до́̃ ля́ по́рт э́ та́ сэ̃ка́̃т мэ́тр дё́ ну́…",
+      "translation": "дверь которого в пятидесяти метрах от нас…",
+      "explanation": "Dont la porte — «дверь которого»; à cinquante mètres de nous — в пятидесяти метрах от нас. Многоточие — Шепард указывает рукой.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "la voyez-vous là… à droite ?",
+      "pronunciation": "ля́ вуайе́-ву́ ля́… а́ друа́т ?",
+      "translation": "видите её там… справа?",
+      "explanation": "La voyez-vous — инверсия: «видите ли вы её»; à droite — справа. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "tout à côté du bar ?",
+      "pronunciation": "ту́ та́ коте́ дю́ ба́р ?",
+      "translation": "рядом с баром?",
+      "explanation": "Tout à côté de — совсем рядом с; le bar — бар, кабак.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "amours": [
+      "аму́р",
+      "любовь, любовные дела (мн. число)"
+    ],
+    "aperçois": [
+      "апэрсуа́",
+      "замечаю; présent apercevoir"
+    ],
+    "au": [
+      "о́",
+      "à + le; au moins — по меньшей мере"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait mieux à faire — имел дела получше"
+    ],
+    "bar": [
+      "ба́р",
+      "бар, кабак"
+    ],
+    "blanc": [
+      "бла́̃",
+      "белый"
+    ],
+    "bleu": [
+      "блё́",
+      "синий"
+    ],
+    "brassard": [
+      "браса́р",
+      "нарукавная повязка"
+    ],
+    "caractéristique": [
+      "карактэристи́к",
+      "характерный, отличительный"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "celui-ci": [
+      "сёлю́и-си́",
+      "этот, последний (о только что упомянутом)"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот (перед гласной)"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cherche": [
+      "шэ́рш",
+      "ищу; présent chercher"
+    ],
+    "chez": [
+      "шэ́",
+      "у, от; chez votre amie — от вашей подруги"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "cinquante": [
+      "сэ̃ка́̃т",
+      "пятьдесят"
+    ],
+    "coin": [
+      "куэ́̃",
+      "угол; здесь — уголок, район"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю; présent comprendre"
+    ],
+    "connaître": [
+      "конэ́тр",
+      "знать, узнать"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "considérant": [
+      "ко̃сидэра́̃",
+      "рассматривая; participe présent considérer"
+    ],
+    "constater": [
+      "ко̃стате́",
+      "констатировать, заметить"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup d’œil — взгляд"
+    ],
+    "côté": [
+      "коте́",
+      "сторона; à côté de — рядом с"
+    ],
+    "d'existence": [
+      "дэгзиста́̃с",
+      "de + existence; существования"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'œil": [
+      "дё́й",
+      "de + œil; coup d’œil — взгляд"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог; часть оборотов"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "domicile": [
+      "домиси́ль",
+      "место жительства"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, так (усиливает вопрос)"
+    ],
+    "dont": [
+      "до́̃",
+      "о котором; чей, которого"
+    ],
+    "droite": [
+      "друа́т",
+      "правая; à droite — справа"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; en effet — в самом деле; en service — на службе; en évidence — на виду; en considérant — рассматривая"
+    ],
+    "est": [
+      "э́",
+      "есть; présent être"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел; eut un sourire — улыбнулся (passé simple avoir)"
+    ],
+    "expliquait": [
+      "эксплике́",
+      "объяснял; imparfait expliquer"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; se faire arrêter"
+    ],
+    "faisiez-vous": [
+      "фёзье́-ву́",
+      "делали вы; imparfait faire, инверсия"
+    ],
+    "fit-il": [
+      "фи́-ти́ль",
+      "сказал он; passé simple faire с инверсией после прямой речи"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "страж; gardien de la paix — постовой полицейский"
+    ],
+    "habite": [
+      "аби́т",
+      "живёт; présent habiter"
+    ],
+    "heure": [
+      "ё́р",
+      "час, время"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "hé": [
+      "э́",
+      "эй, хе (междометие)"
+    ],
+    "hôtel": [
+      "отэ́ль",
+      "гостиница, отель"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "importe": [
+      "э̃по́рт",
+      "важно; il importe que — важно, чтобы"
+    ],
+    "individu": [
+      "э̃дивидю́",
+      "человек, тип"
+    ],
+    "j'identifie": [
+      "жида̃тифи́",
+      "je + identifie; устанавливаю (личность, адрес); subjonctif identifier"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "là": [
+      "ля́",
+      "там"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; m’en apercevoir — замечать это"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manche": [
+      "ма́̃ш",
+      "рукав"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член"
+    ],
+    "meublé": [
+      "мёбле́",
+      "меблированный"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; au moins — по меньшей мере, наверняка"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "moyens": [
+      "муаэ́̃",
+      "средства"
+    ],
+    "mètres": [
+      "мэ́тр",
+      "метры"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "nous": [
+      "ну́",
+      "мы; нас"
+    ],
+    "paix": [
+      "пэ́",
+      "мир"
+    ],
+    "par": [
+      "па́р",
+      "через; par ici — здесь, сюда"
+    ],
+    "parbleu": [
+      "парблё́",
+      "ну конечно, чёрт возьми"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "глухой, захолустный; причастие perdre"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая; petite amie — милая, подружка"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен, английский полицейский"
+    ],
+    "portait": [
+      "портэ́",
+      "носил; imparfait porter"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал, район"
+    ],
+    "que": [
+      "кё́",
+      "что; чем; который"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "reconnut": [
+      "рёконю́",
+      "признал; passé simple reconnaître"
+    ],
+    "rit": [
+      "ри́",
+      "засмеялся; passé simple rire"
+    ],
+    "s'inquiéter": [
+      "сэ̃кьетэ́",
+      "se + inquiéter; беспокоиться, интересоваться (чем-то)"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба; en service — на службе"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "sortez": [
+      "сортэ́",
+      "выходите; présent sortir"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка"
+    ],
+    "suspect": [
+      "сюспэ́",
+      "подозрительный"
+    ],
+    "tiens": [
+      "тье́̃",
+      "держу; tenir à — дорожить, стремиться"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout à côté — совсем рядом"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что сделать"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyez-vous": [
+      "вуайе́-ву́",
+      "видите ли вы; présent voir, инверсия"
+    ],
+    "à": [
+      "а́",
+      "в, к; à droite — справа; à son tour — в свою очередь; tout à côté — совсем рядом"
+    ],
+    "évidence": [
+      "эвида́̃с",
+      "очевидность; en évidence — на виду"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "manche",
+      "pronunciation": "ма́̃ш",
+      "translation": "рукав",
+      "reversePrompt": "Рукав; существительное женского рода, ед. число.",
+      "reverseAnswer": "manche"
+    },
+    {
+      "original": "brassard",
+      "pronunciation": "браса́р",
+      "translation": "повязка",
+      "reversePrompt": "Нарукавная повязка; существительное мужского рода, ед. число.",
+      "reverseAnswer": "brassard"
+    },
+    {
+      "original": "caractéristique",
+      "pronunciation": "карактэристи́к",
+      "translation": "отличительный",
+      "reversePrompt": "Характерный, отличительный; прилагательное, ед. число.",
+      "reverseAnswer": "caractéristique"
+    },
+    {
+      "original": "aperçois",
+      "pronunciation": "апэрсуа́",
+      "translation": "замечаю",
+      "reversePrompt": "Замечаю; глагол, настоящее время, 1-е лицо ед. числа.",
+      "reverseAnswer": "aperçois"
+    },
+    {
+      "original": "sourire",
+      "pronunciation": "сури́р",
+      "translation": "улыбка",
+      "reversePrompt": "Улыбка; существительное мужского рода, ед. число.",
+      "reverseAnswer": "sourire"
+    },
+    {
+      "original": "amours",
+      "pronunciation": "аму́р",
+      "translation": "любовные дела",
+      "reversePrompt": "Любовные дела, увлечения; существительное женского рода, мн. число.",
+      "reverseAnswer": "amours"
+    },
+    {
+      "original": "suspect",
+      "pronunciation": "сюспэ́",
+      "translation": "подозрительный",
+      "reversePrompt": "Подозрительный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "suspect"
+    },
+    {
+      "original": "meublé",
+      "pronunciation": "мёбле́",
+      "translation": "меблированный",
+      "reversePrompt": "Меблированный; прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "meublé"
+    },
+    {
+      "original": "domicile",
+      "pronunciation": "домиси́ль",
+      "translation": "жилище",
+      "reversePrompt": "Место жительства, жилище; существительное мужского рода, ед. число.",
+      "reverseAnswer": "domicile"
+    },
+    {
+      "original": "individu",
+      "pronunciation": "э̃дивидю́",
+      "translation": "субъект",
+      "reversePrompt": "Субъект, тип (о человеке); существительное мужского рода, ед. число.",
+      "reverseAnswer": "individu"
+    }
+  ],
+  "editorialExceptions": []
+}
