@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 8042,
+    "end": 9107
+  },
+  "connectionNotes": [
+    "une exclamation de satisfaction :",
+    "— Comment vous appelle-t-on ? interrogea Shepard en secouant son prisonnier…",
+    "En rentrant dans leur chambre il n’avait pas retrouvé le Bedeau.",
+    "Peu importait, du reste, à Beaumôme, pourvu qu’on le laissât tranquille.",
+    "Полисмен издал возглас удовлетворения, и Шепард спрашивает пленника, как его зовут. Тот отвечает: Беомом, и признаёт, что его сосед по комнате — Бедо. На вопрос, где Бедо, Беомом отвечает «не знаю». Шепард озадачен чёткостью ответов, а Беомом, поняв, что лично к нему претензий нет, осмелел и нагло лжёт: будто Бедо давно уехал во Францию. Автор поясняет, что Беомом лжёт: допрос идёт через полчаса после сцены с Нини, а вернувшись, он не нашёл Бедо."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Comment vous appelle-t-on ? interrogea Shepard en secouant son prisonnier…",
+      "pronunciation": "— кома́̃ ву́ апэльто́̃ ? э̃тэрожа́ шэ́пэрд а́̃ сёкуа́̃ со́̃ призонье́…",
+      "translation": "— Как вас зовут? — спросил Шепард, встряхнув своего пленника…",
+      "explanation": "Appelle-t-on — «зовут ли (вас)»: on + глагол с инверсией, -t- соединительное; comment vous appelle-t-on — «как вас зовут?»; interrogea — passé simple от interroger; en secouant — деепричастие «встряхивая»; prisonnier — пленник, задержанный. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Celui-ci articula lentement :",
+      "pronunciation": "сёлюи-си́ артикюля́ ла̃тёма́̃ :",
+      "translation": "Тот медленно произнёс:",
+      "explanation": "Celui-ci — «этот последний», т. е. пленник; articula — passé simple от articuler: «произнёс чётко»; lentement — медленно. Двоеточие вводит ответ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Beaumôme.",
+      "pronunciation": "— бомо́м.",
+      "translation": "— Беомом.",
+      "explanation": "Beaumôme — прозвище или имя апаша (парижского уличного бандита). Ответ из одного слова — отрывистый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "L’interrogatoire se poursuivit :",
+      "pronunciation": "лэ̃тэрогато́р сё́ пурсюиви́ :",
+      "translation": "Допрос продолжился:",
+      "explanation": "L’interrogatoire — допрос; se poursuivit — passé simple от se poursuivre: «продолжался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Qui est votre compagnon de chambre ?",
+      "pronunciation": "— ки́ э́ во́тр ко̃паньо́̃ дё́ ша́̃бр ?",
+      "translation": "— Кто ваш сосед по комнате?",
+      "explanation": "Qui est votre compagnon de chambre ? — «кто ваш сосед по комнате?»; compagnon de chambre — товарищ по комнате, сосед.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Le Bedeau.",
+      "pronunciation": "— лё́ бёдо́.",
+      "translation": "— Бедо.",
+      "explanation": "Le Bedeau — прозвище разыскиваемого француза; артикль le входит в прозвище.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Où est-il ?",
+      "pronunciation": "— у́ эти́ль ?",
+      "translation": "— Где он?",
+      "explanation": "Où est-il ? — «где он?»; инверсия est-il, дефис. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Je ne sais pas.",
+      "pronunciation": "— жё́ нё́ сэ́ па́.",
+      "translation": "— Не знаю.",
+      "explanation": "Je ne sais pas — «я не знаю»; sais — présent от savoir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Shepard, un peu interloqué par la netteté des réponses",
+      "pronunciation": "шэ́пэрд, э́̃ пё́ э̃тэрлоке́ па́р ля́ нэтте́ дэ́ рэпо́̃с",
+      "translation": "Шепард, несколько озадаченный чёткостью ответов,",
+      "explanation": "Un peu interloqué — «слегка озадаченный»; la netteté — чёткость, ясность; des réponses — ответов. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui lui étaient faites, s’arrêta. Beaumôme s’enhardit alors.",
+      "pronunciation": "ки́ лю́и этэ́ фэ́т, сарэта́. бомо́м са̃арди́ ало́р.",
+      "translation": "которые ему давали, остановился. Беомом тогда осмелел.",
+      "explanation": "Qui lui étaient faites — «которые ему давались» (étaient faites — страдательный залог, imparfait); s’arrêta — «остановился»; s’enhardir — «осмелеть»; alors — тогда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il avait compris qu’on ne lui en voulait pas à lui personnellement,",
+      "pronunciation": "и́ль авэ́ ко̃при́ ко́̃ нё́ лю́и а́̃ вулэ́ па́ а́ лю́и пэрсонэльма́̃,",
+      "translation": "Он понял, что лично к нему претензий нет,",
+      "explanation": "Il avait compris — plus-que-parfait: «он понял»; qu’on ne lui en voulait pas — «что на него не держат зла» (en vouloir à qqn — иметь зуб на кого-то); personnellement — лично.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "dès lors il était tout prêt à se montrer aimable avec la police",
+      "pronunciation": "дэ́ ло́р и́ль этэ́ ту́ прэ́ а́ сё́ мо̃тре́ эма́бль авэ́к ля́ поли́с",
+      "translation": "а потому был вполне готов быть любезным с полицией",
+      "explanation": "Dès lors — «с этого момента, а потому»; il était tout prêt à — «он был вполне готов»; se montrer aimable — показать себя любезным; avec la police — с полицией.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dans l’espoir que celle-ci ne tarderait pas à s’en aller…",
+      "pronunciation": "да́̃ лэспуа́р кё́ сэль-си́ нё́ тардёрэ́ па́ а́ са́̃ але́…",
+      "translation": "в надежде, что она вскоре уйдёт…",
+      "explanation": "Dans l’espoir que — «в надежде, что»; celle-ci — «эта (полиция)»; ne tarderait pas à — «не замедлит» (условное наклонение в прошедшем: будущее в прошедшем); s’en aller — уйти.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Le Bedeau, affirma-t-il effrontément, est parti depuis une dizaine de jours",
+      "pronunciation": "— лё́ бёдо́, афирма-ти́ль эфро̃тема́̃, э́ парти́ дёпюи́ ю́н дизэ́н дё́ жу́р",
+      "translation": "— Бедо, — нагло заявил он, — уехал дней десять назад",
+      "explanation": "Affirma-t-il — passé simple + инверсия: «утверждал он»; effrontément — нагло, бесстыдно; est parti — «уехал»; depuis une dizaine de jours — «уже около десяти дней» (une dizaine — около десяти).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pour la France. Depuis il n’est pas revenu…",
+      "pronunciation": "пу́р ля́ фра́̃с. дёпюи́ и́ль нэ́ па́ рёвёню́…",
+      "translation": "во Францию. С тех пор он не возвращался…",
+      "explanation": "Pour la France — «во Францию»; depuis — с тех пор; il n’est pas revenu — «он не вернулся» (passé composé с être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "J’en suis même fort ennuyé car il ne m’a pas laissé",
+      "pronunciation": "жа́̃ сюи́ мэ́м фо́р а̃нюие́ ка́р и́ль нё́ ма́ па́ лесе́",
+      "translation": "Мне даже очень досадно, потому что он не оставил мне",
+      "explanation": "J’en suis même fort ennuyé — «я даже очень этим раздосадован»; fort — очень (литературное); car — потому что; il ne m’a pas laissé — «он не оставил мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "sa part de loyer, et je me demande comment je paierai",
+      "pronunciation": "са́ па́р дё́ луайе́, э́ жё́ мё́ дёма́̃д кома́̃ жё́ пэрэ́",
+      "translation": "своей доли квартплаты, и не знаю, как я заплачу",
+      "explanation": "Sa part de loyer — его доля платы за жильё; je me demande comment — «я спрашиваю себя, как» (не знаю, как); paierai — futur от payer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "le logeur à la fin de cette semaine…",
+      "pronunciation": "лё́ ложё́р а́ ля́ фэ́̃ дё́ сэ́т сёмэ́н…",
+      "translation": "хозяину в конце этой недели…",
+      "explanation": "Le logeur — квартирный хозяин; à la fin de cette semaine — в конце этой недели.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Beaumôme mentait.",
+      "pronunciation": "бомо́м ма̃тэ́.",
+      "translation": "Беомом лгал.",
+      "explanation": "Mentait — imparfait от mentir: «лгал»; короткий абзац — авторская оценка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Son interrogatoire avait lieu précisément une demi-heure à peine après la scène",
+      "pronunciation": "со́̃ э̃тэрогато́р авэ́ льё́ прэсизема́̃ ю́н дёми-ё́р а́ пэ́н апрэ́ ля́ сэ́н",
+      "translation": "Допрос происходил ровно через полчаса после сцены,",
+      "explanation": "Avait lieu — «происходил»; précisément — ровно, именно; une demi-heure à peine — «едва полчаса»; après la scène — после сцены. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "au cours de laquelle il avait essayé d’aller consoler Nini dont l’enfant venait de disparaître…",
+      "pronunciation": "о́ ку́р дё́ лакэ́ль и́ль авэ́ эсэйе́ дале́ ко̃соле́ нини́ до́̃ ла̃фа́̃ вёнэ́ дё́ диспарэ́тр…",
+      "translation": "в ходе которой он пытался пойти утешить Нини, чей ребёнок только что исчез…",
+      "explanation": "Au cours de laquelle — «в ходе которой»; il avait essayé de — «он пытался»; consoler — утешать; dont l’enfant — «чей ребёнок»; venait de disparaître — «только что пропал». Фрагмент в 15 слов: цепочка придаточных, делить неудобно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "En rentrant dans leur chambre il n’avait pas retrouvé le Bedeau.",
+      "pronunciation": "а́̃ ра̃тра́̃ да́̃ лё́р ша́̃бр и́ль навэ́ па́ рётруве́ лё́ бёдо́.",
+      "translation": "Вернувшись в свою комнату, он не нашёл Бедо.",
+      "explanation": "En rentrant — деепричастие: «возвращаясь»; leur chambre — «их (общая) комната»; il n’avait pas retrouvé — plus-que-parfait: «он не нашёл (снова)». Конец абзаца и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affirma-t-il": [
+      "афирма-ти́ль",
+      "заявил он; passé simple с инверсией"
+    ],
+    "aimable": [
+      "эма́бль",
+      "любезный"
+    ],
+    "aller": [
+      "але́",
+      "идти; s’en aller — уйти"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "appelle-t-on": [
+      "апэльто́̃",
+      "зовут ли; on appelle — зовут (с инверсией)"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "articula": [
+      "артикюля́",
+      "произнёс; passé simple articuler"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол plus-que-parfait"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом (прозвище апаша)"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "бедо, церковный служитель; прозвище"
+    ],
+    "car": [
+      "ка́р",
+      "потому что"
+    ],
+    "celle-ci": [
+      "сэль-си́",
+      "эта (последняя)"
+    ],
+    "celui-ci": [
+      "сёлюи-си́",
+      "этот последний"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "compagnon": [
+      "ко̃паньо́̃",
+      "товарищ, сосед"
+    ],
+    "compris": [
+      "ко̃при́",
+      "понял; participe passé comprendre"
+    ],
+    "consoler": [
+      "ко̃соле́",
+      "утешать"
+    ],
+    "cours": [
+      "ку́р",
+      "ход; au cours de — в ходе"
+    ],
+    "d'aller": [
+      "дале́",
+      "de + aller"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог: «из, от, о»; часть оборотов"
+    ],
+    "demande": [
+      "дёма́̃д",
+      "спрашиваю; je me demande — я спрашиваю себя"
+    ],
+    "demi-heure": [
+      "дёми-ё́р",
+      "полчаса"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, с тех пор"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль множественного числа"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть"
+    ],
+    "dizaine": [
+      "дизэ́н",
+      "десяток; une dizaine de — около десяти"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, о котором"
+    ],
+    "dès": [
+      "дэ́",
+      "с; dès lors — с тех пор, поэтому"
+    ],
+    "effrontément": [
+      "эфро̃тема́̃",
+      "нагло"
+    ],
+    "en": [
+      "а́̃",
+      "в; en + participe présent — деепричастие"
+    ],
+    "ennuyé": [
+      "а̃нюие́",
+      "раздосадованный"
+    ],
+    "essayé": [
+      "эсэйе́",
+      "пытался; participe passé essayer"
+    ],
+    "est": [
+      "э́",
+      "есть; présent être"
+    ],
+    "est-il": [
+      "эти́ль",
+      "он есть ли; être с инверсией"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faites": [
+      "фэ́т",
+      "сделанные, данные; participe passé faire (жен. мн.)"
+    ],
+    "fin": [
+      "фэ́̃",
+      "конец"
+    ],
+    "fort": [
+      "фо́р",
+      "очень (литературное)"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interloqué": [
+      "э̃тэрлоке́",
+      "озадаченный"
+    ],
+    "interrogatoire": [
+      "э̃тэрогато́р",
+      "допрос"
+    ],
+    "interrogea": [
+      "э̃тэрожа́",
+      "спросил; passé simple interroger"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ = le; enfant — ребёнок"
+    ],
+    "l'espoir": [
+      "лэспуа́р",
+      "l’ = le; espoir — надежда"
+    ],
+    "l'interrogatoire": [
+      "лэ̃тэрогато́р",
+      "l’ = le; interrogatoire — допрос"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laissé": [
+      "лесе́",
+      "оставил; participe passé laisser"
+    ],
+    "laquelle": [
+      "лакэ́ль",
+      "которая"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "lentement": [
+      "ла̃тёма́̃",
+      "медленно"
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "lieu": [
+      "льё́",
+      "место; avoir lieu — происходить"
+    ],
+    "logeur": [
+      "ложё́р",
+      "квартирный хозяин"
+    ],
+    "lors": [
+      "ло́р",
+      "тогда; dès lors — с тех пор"
+    ],
+    "loyer": [
+      "луайе́",
+      "квартирная плата"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a"
+    ],
+    "me": [
+      "мё́",
+      "меня, себя"
+    ],
+    "mentait": [
+      "ма̃тэ́",
+      "лгал; imparfait mentir"
+    ],
+    "montrer": [
+      "мо̃тре́",
+      "показать; se montrer — показать себя"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; тот же"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "ne": [
+      "нё́",
+      "часть отрицания"
+    ],
+    "netteté": [
+      "нэтте́",
+      "чёткость"
+    ],
+    "nini": [
+      "нини́",
+      "Нини (имя женщины)"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paierai": [
+      "пэрэ́",
+      "заплачу; futur payer"
+    ],
+    "par": [
+      "па́р",
+      "из-за, от; par + причина"
+    ],
+    "part": [
+      "па́р",
+      "доля"
+    ],
+    "parti": [
+      "парти́",
+      "уехал; participe passé partir"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "personnellement": [
+      "пэрсонэльма́̃",
+      "лично"
+    ],
+    "peu": [
+      "пё́",
+      "мало; un peu — немного"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "pour": [
+      "пу́р",
+      "для, в"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжался; passé simple se poursuivre"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "пленник, задержанный"
+    ],
+    "précisément": [
+      "прэсизема́̃",
+      "точно, именно"
+    ],
+    "prêt": [
+      "прэ́",
+      "готовый"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "rentrant": [
+      "ра̃тра́̃",
+      "возвращаясь; participe présent rentrer"
+    ],
+    "retrouvé": [
+      "рётруве́",
+      "нашёл вновь; participe passé retrouver"
+    ],
+    "revenu": [
+      "рёвёню́",
+      "вернулся; participe passé revenir"
+    ],
+    "réponses": [
+      "рэпо́̃с",
+      "ответы"
+    ],
+    "s'arrêta": [
+      "сарэта́",
+      "остановился; passé simple s’arrêter"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; s’en aller — уйти"
+    ],
+    "s'enhardit": [
+      "са̃арди́",
+      "осмелел; passé simple s’enhardir"
+    ],
+    "sa": [
+      "са́",
+      "его, свой (жен. род)"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю; présent savoir"
+    ],
+    "scène": [
+      "сэ́н",
+      "сцена"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратное местоимение"
+    ],
+    "secouant": [
+      "сёкуа́̃",
+      "встряхивая; participe présent secouer"
+    ],
+    "semaine": [
+      "сёмэ́н",
+      "неделя"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "suis": [
+      "сюи́",
+      "есмь; présent être"
+    ],
+    "tarderait": [
+      "тардёрэ́",
+      "замедлила бы; conditionnel tarder"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout prêt — вполне готов"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода; один"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что сделать"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел; imparfait vouloir; en vouloir à — иметь зуб на"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "в, к; à lui — к нему"
+    ],
+    "étaient": [
+      "этэ́",
+      "были; imparfait être"
+    ],
+    "était": [
+      "этэ́",
+      "был; imparfait être"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "interloqué",
+      "pronunciation": "э̃тэрлоке́",
+      "translation": "озадаченный",
+      "reversePrompt": "Озадаченный, ошарашенный; причастие/прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "interloqué"
+    },
+    {
+      "original": "netteté",
+      "pronunciation": "нэтте́",
+      "translation": "чёткость",
+      "reversePrompt": "Чёткость, ясность; существительное женского рода, ед. число.",
+      "reverseAnswer": "netteté"
+    },
+    {
+      "original": "s’enhardit",
+      "pronunciation": "са̃арди́",
+      "translation": "осмелел",
+      "reversePrompt": "Осмелел; возвратный глагол, passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "s’enhardit"
+    },
+    {
+      "original": "aimable",
+      "pronunciation": "эма́бль",
+      "translation": "любезный",
+      "reversePrompt": "Любезный, приветливый; прилагательное, ед. число.",
+      "reverseAnswer": "aimable"
+    },
+    {
+      "original": "effrontément",
+      "pronunciation": "эфро̃тема́̃",
+      "translation": "нагло",
+      "reversePrompt": "Нагло, бесстыдно; наречие.",
+      "reverseAnswer": "effrontément"
+    },
+    {
+      "original": "dizaine",
+      "pronunciation": "дизэ́н",
+      "translation": "десяток",
+      "reversePrompt": "Десяток, около десяти; существительное женского рода, ед. число.",
+      "reverseAnswer": "dizaine"
+    },
+    {
+      "original": "ennuyé",
+      "pronunciation": "а̃нюие́",
+      "translation": "раздосадованный",
+      "reversePrompt": "Раздосадованный; причастие/прилагательное мужского рода, ед. число.",
+      "reverseAnswer": "ennuyé"
+    },
+    {
+      "original": "loyer",
+      "pronunciation": "луайе́",
+      "translation": "квартплата",
+      "reversePrompt": "Квартирная плата; существительное мужского рода, ед. число.",
+      "reverseAnswer": "loyer"
+    },
+    {
+      "original": "logeur",
+      "pronunciation": "ложё́р",
+      "translation": "квартирный хозяин",
+      "reversePrompt": "Квартирный хозяин; существительное мужского рода, ед. число.",
+      "reverseAnswer": "logeur"
+    },
+    {
+      "original": "consoler",
+      "pronunciation": "ко̃соле́",
+      "translation": "утешать",
+      "reversePrompt": "Утешать; глагол, инфинитив.",
+      "reverseAnswer": "consoler"
+    }
+  ],
+  "editorialExceptions": []
+}
