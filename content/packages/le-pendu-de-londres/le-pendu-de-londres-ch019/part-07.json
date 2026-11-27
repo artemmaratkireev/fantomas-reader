@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 6848,
+    "end": 8041
+  },
+  "connectionNotes": [
+    "les toits sur lesquels elle donnait.",
+    "À peine toutefois avait-il fait ce geste",
+    "une exclamation de satisfaction :",
+    "— Comment vous appelle-t-on ? interrogea Shepard en secouant son prisonnier…",
+    "Человек в окне резко отпрянул, подавил крик и попытался скрыться, но Шепард схватил его за запястье и втащил внутрь дома; полисмен прыгнул следом. Оба оказались в убогой мансарде с двумя кроватями и сундуком, набитым хламом. Шепард осветил пленника карманным фонарём и разочарованно понял, что это не тот, кого он ищет. Полисмен же, по странному совпадению, издал возглас удовлетворения. В следующей части начнётся допрос задержанного."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "À peine toutefois avait-il fait ce geste",
+      "pronunciation": "а́ пэ́н тутфуа́ авэти́ль фэ́ сё́ жэ́ст",
+      "translation": "Едва он, однако, сделал это движение,",
+      "explanation": "À peine… que — «едва… как»; toutefois — однако, тем не менее; avait-il fait — plus-que-parfait с инверсией после à peine; ce geste — этот жест. Фраза продолжается; «он» — человек в окне из части 6.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’il avait eu un brusque recul en arrière,",
+      "pronunciation": "ки́ль авэ́ ю́ э́̃ брю́ск рёкю́ль а́̃ арье́р,",
+      "translation": "как отпрянул назад,",
+      "explanation": "Avait eu un brusque recul — «резко отпрянул» (avoir un recul — отшатнуться); en arrière — назад.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "étouffa un cri, tenta de disparaître. Trop tard !",
+      "pronunciation": "этуфа́ э́̃ кри́, та̃та́ дё́ диспарэ́тр. тро́ та́р !",
+      "translation": "подавил крик, попытался скрыться. Слишком поздно!",
+      "explanation": "Étouffa un cri — «подавил крик» (passé simple étouffer); tenta de + инфинитив — попытался; Trop tard ! — «Слишком поздно!», знак ! отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Shepard, plus vif que l’éclair, l’avait appréhendé par le poignet,",
+      "pronunciation": "шэ́пэрд, плю́ ви́ф кё́ лекле́р, лавэ́ апреа̃де́ па́р лё́ пуаньэ́,",
+      "translation": "Шепард, проворнее молнии, схватил его за запястье,",
+      "explanation": "Plus vif que l’éclair — «проворнее молнии»; l’avait appréhendé — plus-que-parfait: «схватил, задержал» (appréhender — арестовать, схватить); par le poignet — за запястье.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "avait sauté avec lui à l’intérieur de la maison, le maintenant vigoureusement.",
+      "pronunciation": "авэ́ сотэ́ авэ́к лю́и а́ лэ̃терьё́р дё́ ля́ мэзо́̃, лё́ мэ̃тёна́̃ вигурёзма́̃.",
+      "translation": "прыгнул вместе с ним внутрь дома, крепко удерживая его.",
+      "explanation": "Avait sauté — «прыгнул»; à l’intérieur de — внутрь, в; le maintenant — participe présent с местоимением le: «удерживая его»; vigoureusement — крепко, сильно.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Quant au policeman qui avait suivi le mouvement de son chef,",
+      "pronunciation": "ка́̃ о́ поли́смэн ки́ авэ́ сюиви́ лё́ мувма́̃ дё́ со́̃ шэ́ф,",
+      "translation": "Что до полисмена, последовавшего за движением своего начальника,",
+      "explanation": "Quant à — что касается (здесь quant au = quant à + le); qui avait suivi le mouvement — «последовавший за движением»; son chef — его начальник. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il avait bondi à son tour par la croisée entrebâillée",
+      "pronunciation": "и́ль авэ́ бо̃ди́ а́ со́̃ ту́р па́р ля́ круазе́ а̃трёбайе́",
+      "translation": "то он в свою очередь прыгнул в приоткрытое окно,",
+      "explanation": "Il avait bondi — «он прыгнул»; à son tour — в свою очередь; la croisée — оконная рама, окно; entrebâillée — приоткрытая.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "dans la pièce qu’elle faisait communiquer avec les toits.",
+      "pronunciation": "да́̃ ля́ пьэ́с кэ́ль фёзэ́ комюнике́ авэ́к лэ́ туа́.",
+      "translation": "в комнату, которую оно соединяло с крышами.",
+      "explanation": "La pièce qu’elle faisait communiquer avec les toits — «комната, которую оно (окно) связывало с крышами»; faire communiquer — соединять; qu’elle = que + elle.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Les deux policiers se trouvaient dans la mansarde,",
+      "pronunciation": "лэ́ дё́ полиси́е сё́ труве́ да́̃ ля́ ма̃са́рд,",
+      "translation": "Оба полицейских оказались в мансарде,",
+      "explanation": "Se trouvaient — imparfait от se trouver: «находились»; la mansarde — мансарда, чердачная комната.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "à peine éclairée par une lampe fumeuse.",
+      "pronunciation": "а́ пэ́н эклэре́ па́р ю́н ла́̃п фюмё́з.",
+      "translation": "едва освещённой коптящей лампой.",
+      "explanation": "À peine éclairée — «едва освещённая»; une lampe fumeuse — коптящая лампа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Deux lits sordides constituaient le seul ameublement de cette pièce,",
+      "pronunciation": "дё́ ли́ сорди́д ко̃ститюэ́ лё́ сё́ль амёбльма́̃ дё́ сэ́т пьэ́с,",
+      "translation": "Всю обстановку этой комнаты составляли две убогие кровати,",
+      "explanation": "Constituaient — imparfait от constituer: «составляли»; le seul ameublement — единственная обстановка, мебель; sordides — убогие, грязные. Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "avec une grande malle noire et plate,",
+      "pronunciation": "авэ́к ю́н гра́̃д ма́ль нуа́р э́ пла́т,",
+      "translation": "да большой чёрный плоский сундук,",
+      "explanation": "Avec — «вместе с, да ещё»; une grande malle noire et plate — большой чёрный плоский сундук.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dont le couvercle ouvert montrait un intérieur sordide,",
+      "pronunciation": "до́̃ лё́ кувэ́рк увэ́р мо̃трэ́ э́̃ э̃терьё́р сорди́д,",
+      "translation": "чья открытая крышка показывала убогое нутро,",
+      "explanation": "Dont le couvercle — «чья крышка»; ouvert — открытая; montrait — imparfait: «показывала»; un intérieur sordide — убогое нутро.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "encombré d’objets hétéroclites : vieux vêtements, bouteilles vides, objets de toilette, chaussures dépareillées…",
+      "pronunciation": "а̃ко̃бре́ добже́ этерокли́т : вьё́ вэтма́̃, бутэ́й ви́д, обже́ дё́ туале́т, шосю́р депарэйе́…",
+      "translation": "забитое разнородными вещами: старой одеждой, пустыми бутылками, туалетными принадлежностями, разрозненной обувью…",
+      "explanation": "Encombré de — забитый чем-то; hétéroclites — разнородные, пёстрые; objets de toilette — туалетные принадлежности; dépareillées — разрозненные, не парные. Фрагмент в 12 слов — перечень содержимого сундука; двоеточие вводит перечисление.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Shepard qui n’avait toujours pas lâché son homme,",
+      "pronunciation": "шэ́пэрд ки́ навэ́ тужу́р па́ лаше́ со́̃ о́м,",
+      "translation": "Шепард, так и не отпустивший своего человека,",
+      "explanation": "N’avait toujours pas lâché — «всё ещё не отпустил» (toujours здесь «всё ещё»); lâcher — выпускать; son homme — «его человека, пленника». Подлежащее ждёт сказуемого — venait d’allumer.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "venait d’allumer sa lanterne de poche",
+      "pronunciation": "вёнэ́ далюме́ са́ ла̃тэ́рн дё́ по́ш",
+      "translation": "только что зажёг карманный фонарь",
+      "explanation": "Venait de + инфинитив — «только что сделал»; allumer — зажигать; une lanterne de poche — карманный фонарь.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qu’il braqua en plein sur le locataire de la mansarde.",
+      "pronunciation": "ки́ль брака́ а́̃ пле́̃ сю́р лё́ локатэ́р дё́ ля́ ма̃са́рд.",
+      "translation": "и направил его прямо на жильца мансарды.",
+      "explanation": "Braqua — passé simple от braquer: «навёл, направил»; en plein sur — прямо на; le locataire — жилец.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le policier eut un geste de désappointement :",
+      "pronunciation": "лё́ полиси́е ю́ э́̃ жэ́ст дё́ дезапуэ̃тёма́̃ :",
+      "translation": "Полицейский сделал жест разочарования:",
+      "explanation": "Le policier — полицейский (Шепард); eut un geste de — «сделал жест»; désappointement — разочарование. Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Ce n’est pas lui, murmura-t-il…",
+      "pronunciation": "— сё́ нэ́ па́ лю́и, мюрмюра-ти́ль…",
+      "translation": "— Это не он, — пробормотал он…",
+      "explanation": "Ce n’est pas lui — «это не он»; murmura-t-il — passé simple + инверсия, -t- соединительное. Шепард надеялся найти Бедо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais, chose curieuse, en même temps qu’il marquait son dépit,",
+      "pronunciation": "мэ́, шо́з кюрьё́з, а́̃ мэ́м та́̃ ки́ль маркэ́ со́̃ депи́,",
+      "translation": "Но, любопытное дело, в то самое время, как он выражал досаду,",
+      "explanation": "Chose curieuse — «любопытно»; en même temps que — в то время как; marquait son dépit — «выражал досаду»; le dépit — досада.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "le policeman qui l’accompagnait avait laissé échapper",
+      "pronunciation": "лё́ поли́смэн ки́ лакопаньэ́ авэ́ лесе́ эшапе́",
+      "translation": "сопровождавший его полисмен издал",
+      "explanation": "Le policeman qui l’accompagnait — «сопровождавший его полисмен»; avait laissé échapper — «вырвалось у него, он издал» (laisser échapper). Фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "une exclamation de satisfaction :",
+      "pronunciation": "ю́н эксламасьо́̃ дё́ сатисфаксьо́̃ :",
+      "translation": "возглас удовлетворения:",
+      "explanation": "Une exclamation de satisfaction — возглас удовлетворения. Двоеточие вводит следующую реплику (в части 8).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ameublement": [
+      "амёбльма́̃",
+      "обстановка, мебель"
+    ],
+    "appréhendé": [
+      "апреа̃де́",
+      "схватил, задержал; participe passé appréhender"
+    ],
+    "arrière": [
+      "арье́р",
+      "зад; en arrière — назад"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол plus-que-parfait"
+    ],
+    "avait-il": [
+      "авэти́ль",
+      "имел ли он; здесь — plus-que-parfait с инверсией"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bondi": [
+      "бо̃ди́",
+      "прыгнул; participe passé bondir"
+    ],
+    "bouteilles": [
+      "бутэ́й",
+      "бутылки"
+    ],
+    "braqua": [
+      "брака́",
+      "навёл; passé simple braquer"
+    ],
+    "brusque": [
+      "брю́ск",
+      "резкий"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chaussures": [
+      "шосю́р",
+      "обувь"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь; chose curieuse — любопытно"
+    ],
+    "communiquer": [
+      "комюнике́",
+      "сообщаться, соединять"
+    ],
+    "constituaient": [
+      "ко̃ститюэ́",
+      "составляли; imparfait constituer"
+    ],
+    "couvercle": [
+      "кувэ́рк",
+      "крышка"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "croisée": [
+      "круазе́",
+      "оконная рама, окно"
+    ],
+    "curieuse": [
+      "кюрьё́з",
+      "любопытная, странная"
+    ],
+    "d'allumer": [
+      "далюме́",
+      "de + allumer; зажечь"
+    ],
+    "d'objets": [
+      "добже́",
+      "de + objets"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "предлог: «из, от, о»; tenter de — пытаться"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, о котором"
+    ],
+    "dépareillées": [
+      "депарэйе́",
+      "разрозненные, непарные"
+    ],
+    "dépit": [
+      "депи́",
+      "досада"
+    ],
+    "désappointement": [
+      "дезапуэ̃тёма́̃",
+      "разочарование"
+    ],
+    "en": [
+      "а́̃",
+      "в; en arrière — назад"
+    ],
+    "encombré": [
+      "а̃ко̃бре́",
+      "забитый, загромождённый"
+    ],
+    "entrebâillée": [
+      "а̃трёбайе́",
+      "приоткрытая"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел; participe passé avoir"
+    ],
+    "eut": [
+      "ю́",
+      "имел; passé simple avoir; eut un geste — сделал жест"
+    ],
+    "exclamation": [
+      "эксламасьо́̃",
+      "возглас"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; imparfait faire; faire communiquer — соединять"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; participe passé faire"
+    ],
+    "fumeuse": [
+      "фюмё́з",
+      "коптящая"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест, движение"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "hétéroclites": [
+      "этерокли́т",
+      "разнородные, пёстрые"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "intérieur": [
+      "э̃терьё́р",
+      "внутренность, нутро"
+    ],
+    "l'accompagnait": [
+      "лакопаньэ́",
+      "le + accompagnait; сопровождал его"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "le + avait; plus-que-parfait: «схватил его»"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ = le; intérieur — внутренность; à l’intérieur de — внутрь"
+    ],
+    "l'éclair": [
+      "лекле́р",
+      "молния"
+    ],
+    "la": [
+      "ля́",
+      "определённый артикль женского рода"
+    ],
+    "laissé": [
+      "лесе́",
+      "позволил, оставил; participe passé laisser"
+    ],
+    "lampe": [
+      "ла́̃п",
+      "лампа"
+    ],
+    "lanterne": [
+      "ла̃тэ́рн",
+      "фонарь"
+    ],
+    "le": [
+      "лё́",
+      "определённый артикль мужского рода"
+    ],
+    "les": [
+      "лэ́",
+      "определённый артикль множественного числа"
+    ],
+    "lits": [
+      "ли́",
+      "кровати"
+    ],
+    "locataire": [
+      "локатэ́р",
+      "жилец, съёмщик"
+    ],
+    "lui": [
+      "лю́и",
+      "ему, ним"
+    ],
+    "lâché": [
+      "лаше́",
+      "отпустил; participe passé lâcher"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "удерживая; participe présent maintenir (также «теперь»)"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "malle": [
+      "ма́ль",
+      "сундук"
+    ],
+    "mansarde": [
+      "ма̃са́рд",
+      "мансарда"
+    ],
+    "marquait": [
+      "маркэ́",
+      "выражал; imparfait marquer"
+    ],
+    "montrait": [
+      "мо̃трэ́",
+      "показывал; imparfait montrer"
+    ],
+    "mouvement": [
+      "мувма́̃",
+      "движение"
+    ],
+    "murmura-t-il": [
+      "мюрмюра-ти́ль",
+      "пробормотал он; passé simple с инверсией"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же; en même temps — в то же время"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "noire": [
+      "нуа́р",
+      "чёрная"
+    ],
+    "objets": [
+      "обже́",
+      "предметы, вещи"
+    ],
+    "ouvert": [
+      "увэ́р",
+      "открытый"
+    ],
+    "par": [
+      "па́р",
+      "за, через; par le poignet — за запястье"
+    ],
+    "pas": [
+      "па́",
+      "часть отрицания"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд, трудность; à peine — едва"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "plate": [
+      "пла́т",
+      "плоская"
+    ],
+    "plein": [
+      "пле́̃",
+      "полный; en plein sur — прямо на"
+    ],
+    "plus": [
+      "плю́",
+      "более; plus… que — более… чем"
+    ],
+    "poche": [
+      "по́ш",
+      "карман"
+    ],
+    "poignet": [
+      "пуаньэ́",
+      "запястье"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policier": [
+      "полиси́е",
+      "полицейский"
+    ],
+    "policiers": [
+      "полиси́е",
+      "полицейские"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "quant": [
+      "ка́̃",
+      "что касается; quant au — что до"
+    ],
+    "que": [
+      "кё́",
+      "чем; что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "recul": [
+      "рёкю́ль",
+      "отступление, отпрянуть"
+    ],
+    "sa": [
+      "са́",
+      "его, свой (жен. род)"
+    ],
+    "satisfaction": [
+      "сатисфаксьо́̃",
+      "удовлетворение"
+    ],
+    "sauté": [
+      "сотэ́",
+      "прыгнул; participe passé sauter"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратное местоимение"
+    ],
+    "seul": [
+      "сё́ль",
+      "единственный"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "sordide": [
+      "сорди́д",
+      "убогий, грязный"
+    ],
+    "sordides": [
+      "сорди́д",
+      "убогие, грязные"
+    ],
+    "suivi": [
+      "сюиви́",
+      "последовал; participe passé suivre"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tard": [
+      "та́р",
+      "поздно"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tenta": [
+      "та̃та́",
+      "попытался; passé simple tenter"
+    ],
+    "toilette": [
+      "туале́т",
+      "туалет; objets de toilette — туалетные принадлежности"
+    ],
+    "toits": [
+      "туа́",
+      "крыши"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всё ещё; всегда"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако, тем не менее"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "trouvaient": [
+      "труве́",
+      "находились; imparfait se trouver"
+    ],
+    "un": [
+      "э́̃",
+      "неопределённый артикль мужского рода"
+    ],
+    "une": [
+      "ю́н",
+      "неопределённый артикль женского рода"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что сделать"
+    ],
+    "vides": [
+      "ви́д",
+      "пустые"
+    ],
+    "vieux": [
+      "вьё́",
+      "старые"
+    ],
+    "vif": [
+      "ви́ф",
+      "проворный, живой"
+    ],
+    "vigoureusement": [
+      "вигурёзма́̃",
+      "крепко, энергично"
+    ],
+    "vêtements": [
+      "вэтма́̃",
+      "одежда"
+    ],
+    "à": [
+      "а́",
+      "в, к; à peine — едва"
+    ],
+    "échapper": [
+      "эшапе́",
+      "ускользнуть; laisser échapper — выпустить, издать"
+    ],
+    "éclairée": [
+      "эклэре́",
+      "освещённая; participe passé éclairer"
+    ],
+    "étouffa": [
+      "этуфа́",
+      "подавил; passé simple étouffer"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "brusque",
+      "pronunciation": "брю́ск",
+      "translation": "резкий",
+      "reversePrompt": "Резкий, внезапный; прилагательное, ед. число.",
+      "reverseAnswer": "brusque"
+    },
+    {
+      "original": "recul",
+      "pronunciation": "рёкю́ль",
+      "translation": "отступление",
+      "reversePrompt": "Отпрянуть, отступление; существительное мужского рода, ед. число.",
+      "reverseAnswer": "recul"
+    },
+    {
+      "original": "poignet",
+      "pronunciation": "пуаньэ́",
+      "translation": "запястье",
+      "reversePrompt": "Запястье; существительное мужского рода, ед. число.",
+      "reverseAnswer": "poignet"
+    },
+    {
+      "original": "croisée",
+      "pronunciation": "круазе́",
+      "translation": "оконная рама",
+      "reversePrompt": "Окно, оконная рама; существительное женского рода, ед. число.",
+      "reverseAnswer": "croisée"
+    },
+    {
+      "original": "entrebâillée",
+      "pronunciation": "а̃трёбайе́",
+      "translation": "приоткрытая",
+      "reversePrompt": "Приоткрытая; причастие/прилагательное женского рода, ед. число.",
+      "reverseAnswer": "entrebâillée"
+    },
+    {
+      "original": "mansarde",
+      "pronunciation": "ма̃са́рд",
+      "translation": "мансарда",
+      "reversePrompt": "Мансарда, чердачная комната; существительное женского рода, ед. число.",
+      "reverseAnswer": "mansarde"
+    },
+    {
+      "original": "ameublement",
+      "pronunciation": "амёбльма́̃",
+      "translation": "обстановка",
+      "reversePrompt": "Обстановка, мебель; существительное мужского рода, ед. число.",
+      "reverseAnswer": "ameublement"
+    },
+    {
+      "original": "hétéroclites",
+      "pronunciation": "этерокли́т",
+      "translation": "разнородные",
+      "reversePrompt": "Разнородные, пёстрые; прилагательное, мн. число.",
+      "reverseAnswer": "hétéroclites"
+    },
+    {
+      "original": "dépareillées",
+      "pronunciation": "депарэйе́",
+      "translation": "разрозненные",
+      "reversePrompt": "Разрозненные, непарные; причастие/прилагательное женского рода, мн. число.",
+      "reverseAnswer": "dépareillées"
+    },
+    {
+      "original": "locataire",
+      "pronunciation": "локатэ́р",
+      "translation": "жилец",
+      "reversePrompt": "Жилец, съёмщик; существительное, ед. число.",
+      "reverseAnswer": "locataire"
+    }
+  ],
+  "editorialExceptions": []
+}
