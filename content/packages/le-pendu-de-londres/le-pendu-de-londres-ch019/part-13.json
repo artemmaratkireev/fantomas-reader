@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 14079,
+    "end": 15232
+  },
+  "connectionNotes": [
+    "— Policeman ?",
+    "L’interpellé rompit aussitôt l’entretien qu’il avait avec Beaumôme,",
+    "qui, cependant, sont des gens ayant bien souvent soif.",
+    "Shepard et son compagnon, debout le long du comptoir, devisaient à voix basse.",
+    "Полисмен бросает Беомома и спускается к Шепарду. Тот предлагает горячее виски, и полисмен охотно соглашается, хотя сегодня не на службе. Оба заходят в только что открывшийся бар. Рассказ отвлекается на то, почему лондонские хозяева баров рады полицейским."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "L’interpellé rompit aussitôt l’entretien qu’il avait avec Beaumôme,",
+      "pronunciation": "лэ̃тэрпеле́ ро̃пи́ осито́ ла̃трётье́̃ ки́ль авэ́ авэ́к бомо́м,",
+      "translation": "Окликнутый полисмен тотчас прервал разговор с Беомомом,",
+      "explanation": "L’interpellé — «тот, кого окликнули» (причастие как существительное); rompit — passé simple от rompre; l’entretien — разговор, беседа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "laissant libre l’apache étonné de tant de condescendance,",
+      "pronunciation": "лэса́̃ ли́бр лапа́ш этоне́ дё́ та́̃ дё́ ко̃деса̃да́̃с,",
+      "translation": "оставив апаша на свободе, удивлённого такой снисходительностью,",
+      "explanation": "Laissant libre — «оставляя свободным»; étonné de — «удивлённый (чем-то)»; la condescendance — снисходительность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "puis, à pas pressés, descendit l’escalier pour rejoindre son chef…",
+      "pronunciation": "пюи́, а́ па́ прэсе́, деса̃ди́ лэскалье́ пу́р рёжуэ́̃др со́̃ шэ́ф…",
+      "translation": "затем торопливым шагом спустился по лестнице, чтобы догнать своего начальника…",
+      "explanation": "À pas pressés — «поспешным шагом»; descendit — passé simple; pour + инфинитив — «чтобы»; rejoindre — догнать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Un petit whisky chaud, policeman ?",
+      "pronunciation": "— э́̃ пёти́ уиски́ шо́, поли́смэн ?",
+      "translation": "— Горячего виски, полисмен?",
+      "explanation": "Un petit whisky chaud — «стаканчик горячего виски»; petit смягчает просьбу. Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Ma foi, monsieur Shepard, ça n’est pas de refus ;",
+      "pronunciation": "— ма́ фуа́, мёсьё́ шэ́пэрд, са́ нэ́ па́ дё́ рёфю́ ;",
+      "translation": "— Право, господин Шепард, от этого не откажусь;",
+      "explanation": "Ma foi — «право, ей-богу»; ça n’est pas de refus — «не откажусь» (разг.: «это не отказ»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "bien que n’étant pas de service,",
+      "pronunciation": "бье́̃ кё́ нета́̃ па́ дё́ сэрви́с,",
+      "translation": "хотя я и не на службе,",
+      "explanation": "Bien que + причастие/герундий — «хотя»; n’étant pas de service — «не будучи при исполнении».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "je n’ai pas mal travaillé.",
+      "pronunciation": "жё́ нэ́ па́ ма́ль траваие́.",
+      "translation": "я поработал неплохо.",
+      "explanation": "Je n’ai pas mal travaillé — «я неплохо поработал»; pas mal — «довольно хорошо». Конец реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Les deux policiers, qui, une demi-heure auparavant,",
+      "pronunciation": "лэ́ дё́ полисье́, ки́, ю́н дёми-ё́р опарава́̃,",
+      "translation": "Двое полицейских, полчаса назад ещё находившиеся",
+      "explanation": "Les deux policiers — «двое полицейских»; une demi-heure auparavant — «полчаса назад»; étaient — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "étaient encore dans l’immeuble louche et mal fréquenté de Belmont Street,",
+      "pronunciation": "этэ́ а̃ко́р да́̃ лимё́бль лу́ш э́ ма́ль фрека̃те́ дё́ бэ́льмо̃ стри́т,",
+      "translation": "в подозрительном и дурно посещаемом доме на Белмонт-стрит,",
+      "explanation": "L’immeuble louche et mal fréquenté — «подозрительный, с дурной репутацией дом»; Belmont Street — улица в Уайтчепеле.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "profitaient désormais du petit jour levé,",
+      "pronunciation": "профитэ́ дезормэ́ дю́ пёти́ жу́р лёве́,",
+      "translation": "теперь пользовались наступившим днём",
+      "explanation": "Profitaient de — «пользовались»; désormais — «отныне, теперь»; le petit jour — «рассвет, ранний день».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et de l’ouverture de quelques boutiques pour se réconforter.",
+      "pronunciation": "э́ дё́ лувэртю́р дё́ кэ́лк бути́к пу́р сё́ рекофорте́.",
+      "translation": "и открытием нескольких лавок, чтобы подкрепиться.",
+      "explanation": "L’ouverture de quelques boutiques — «открытие нескольких лавок»; se réconforter — «подкрепиться, согреться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Un bar avait relevé sa devanture",
+      "pronunciation": "э́̃ ба́р авэ́ рёлёве́ са́ дёва̃тю́р",
+      "translation": "Бар поднял свою витрину,",
+      "explanation": "Un bar avait relevé sa devanture — «бар поднял ставни»; la devanture — витрина, фасад лавки.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et le patron de l’établissement, tout en fourbissant ses cuivres dès l’aube,",
+      "pronunciation": "э́ лё́ патро́̃ дё́ летаблисма́̃, ту́ а́̃ фурбиса́̃ сэ́ кюи́вр дэ́ ло́б,",
+      "translation": "а хозяин заведения, с самого рассвета начищая свою медную утварь,",
+      "explanation": "Tout en fourbissant — «в то время как начищал»; les cuivres — медные приборы; dès l’aube — «с самого рассвета».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "était enchanté de servir à boire",
+      "pronunciation": "этэ́ а̃ша̃те́ дё́ сэрви́р а́ буа́р",
+      "translation": "был рад подать выпивку",
+      "explanation": "Était enchanté de + инфинитив — «был в восторге от того, чтобы»; servir à boire — «подавать напитки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "à des consommateurs levés dès potron-minet,",
+      "pronunciation": "а́ дэ́ ко̃сомато́р лёве́ дэ́ потро̃-минэ́,",
+      "translation": "посетителям, поднявшимся ни свет ни заря,",
+      "explanation": "Des consommateurs levés dès potron-minet — «посетителям, вставшим с первыми петухами»; potron-minet — самая рань.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "ou alors pas encore couchés, pensait-il.",
+      "pronunciation": "у́ але́р па́ а̃ко́р куше́, па̃сэ-ти́ль.",
+      "translation": "или ещё не ложившимся, как он думал.",
+      "explanation": "Ou alors — «или же»; pas encore couchés — «ещё не легшим»; pensait-il — вставная фраза с инверсией.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Les tenanciers de bar sont toujours satisfaits de voir venir chez eux les policemen ;",
+      "pronunciation": "лэ́ тёна̃сье́ дё́ ба́р со́̃ тужу́р сатисфэ́ дё́ вуа́р вёни́р ше́ ё́ лэ́ поли́смэн ;",
+      "translation": "Содержатели баров всегда рады, когда к ним заходят полисмены;",
+      "explanation": "Les tenanciers — «содержатели, владельцы»; sont satisfaits de voir venir — «довольны видеть, как приходят».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "la présence dans leur boutique des représentants de l’autorité",
+      "pronunciation": "ля́ прэза́̃с да́̃ лё́р бути́к дэ́ рэпрэза̃та́̃ дё́ лоторите́",
+      "translation": "присутствие в их заведении представителей власти",
+      "explanation": "La présence … des représentants de l’autorité — «присутствие представителей власти»; boutique здесь — заведение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "est pour eux une garantie de bon renom",
+      "pronunciation": "э́ пу́р ё́ ю́н гара̃ти́ дё́ бо́̃ рёно́̃",
+      "translation": "служит для них гарантией доброго имени,",
+      "explanation": "Est une garantie de bon renom — «является гарантией хорошей репутации»; le renom — репутация.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et nombreux sont les patrons, à Londres,",
+      "pronunciation": "э́ но̃брё́ со́̃ лэ́ патро́̃, а́ ло́̃др,",
+      "translation": "и многие лондонские хозяева",
+      "explanation": "Nombreux sont les patrons — инверсия «многочисленны хозяева»; à Londres — вставное уточнение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui sont trop flattés de désaltérer pour rien ces messieurs les agents",
+      "pronunciation": "ки́ со́̃ тро́ флате́ дё́ дезальтере́ пу́р рье́̃ сэ́ мэсьё́ лэ́ ажа́̃",
+      "translation": "слишком польщены, чтобы даром поить этих господ агентов,",
+      "explanation": "Sont trop flattés de + инфинитив — «слишком польщены, чтобы»; désaltérer — напоить; pour rien — даром.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qui, cependant, sont des gens ayant bien souvent soif.",
+      "pronunciation": "ки́, сёпа̃да́̃, со́̃ дэ́ жа́̃ эя́̃ бье́̃ сува́̃ суа́ф.",
+      "translation": "у которых, впрочем, нередко бывает жажда.",
+      "explanation": "Qui, cependant, sont des gens ayant soif — «которые, впрочем, люди, часто испытывающие жажду»; bien souvent — «весьма часто». Конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "agents": [
+      "ажа́̃",
+      "агенты"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "прежде"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "ayant": [
+      "эя́̃",
+      "имея"
+    ],
+    "bar": [
+      "ба́р",
+      "бар"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "belmont": [
+      "бэ́льмо̃",
+      "Белмонт"
+    ],
+    "bien": [
+      "бье́̃",
+      "хотя; bien que — хотя"
+    ],
+    "boire": [
+      "буа́р",
+      "пить"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "boutiques": [
+      "бути́к",
+      "лавки"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chaud": [
+      "шо́",
+      "горячий"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "condescendance": [
+      "ко̃деса̃да́̃с",
+      "снисходительность"
+    ],
+    "consommateurs": [
+      "ко̃сомато́р",
+      "посетители"
+    ],
+    "couchés": [
+      "куше́",
+      "лёгшие спать"
+    ],
+    "cuivres": [
+      "кюи́вр",
+      "медные приборы"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demi-heure": [
+      "дёми-ё́р",
+      "полчаса"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "descendit": [
+      "деса̃ди́",
+      "спустился"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devanture": [
+      "дёва̃тю́р",
+      "витрина"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dès": [
+      "дэ́",
+      "с, уже с"
+    ],
+    "désaltérer": [
+      "дезальтере́",
+      "напоить"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "теперь"
+    ],
+    "en": [
+      "а́̃",
+      "в; деепричастие"
+    ],
+    "enchanté": [
+      "а̃ша̃те́",
+      "довольный"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eux": [
+      "ё́",
+      "них"
+    ],
+    "flattés": [
+      "флате́",
+      "польщённые"
+    ],
+    "foi": [
+      "фуа́",
+      "вера; ma foi — право"
+    ],
+    "fourbissant": [
+      "фурбиса́̃",
+      "начищая"
+    ],
+    "fréquenté": [
+      "фрека̃те́",
+      "посещаемый"
+    ],
+    "garantie": [
+      "гара̃ти́",
+      "гарантия"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "апаш"
+    ],
+    "l'aube": [
+      "ло́б",
+      "рассвет"
+    ],
+    "l'autorité": [
+      "лоторите́",
+      "власть"
+    ],
+    "l'entretien": [
+      "ла̃трётье́̃",
+      "разговор"
+    ],
+    "l'escalier": [
+      "лэскалье́",
+      "лестница"
+    ],
+    "l'immeuble": [
+      "лимё́бль",
+      "дом"
+    ],
+    "l'interpellé": [
+      "лэ̃тэрпеле́",
+      "окликнутый"
+    ],
+    "l'ouverture": [
+      "лувэртю́р",
+      "открытие"
+    ],
+    "l'établissement": [
+      "летаблисма́̃",
+      "заведение"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissant": [
+      "лэса́̃",
+      "оставляя"
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "levé": [
+      "лёве́",
+      "наступивший"
+    ],
+    "levés": [
+      "лёве́",
+      "поднявшиеся"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободным"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "louche": [
+      "лу́ш",
+      "подозрительный"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "messieurs": [
+      "мэсьё́",
+      "господа"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "n'étant": [
+      "нета́̃",
+      "ne + étant"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "pas": [
+      "па́",
+      "шаг; не (отрицание)"
+    ],
+    "patron": [
+      "патро́̃",
+      "хозяин"
+    ],
+    "patrons": [
+      "патро́̃",
+      "хозяева"
+    ],
+    "pensait-il": [
+      "па̃сэ-ти́ль",
+      "думал он"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policemen": [
+      "поли́смэн",
+      "полисмены"
+    ],
+    "policiers": [
+      "полисье́",
+      "полицейские"
+    ],
+    "potron-minet": [
+      "потро̃-минэ́",
+      "самая рань"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pressés": [
+      "прэсе́",
+      "торопливые"
+    ],
+    "profitaient": [
+      "профитэ́",
+      "пользовались"
+    ],
+    "présence": [
+      "прэза́̃с",
+      "присутствие"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "refus": [
+      "рёфю́",
+      "отказ"
+    ],
+    "rejoindre": [
+      "рёжуэ́̃др",
+      "догнать"
+    ],
+    "relevé": [
+      "рёлёве́",
+      "поднял"
+    ],
+    "renom": [
+      "рёно́̃",
+      "репутация"
+    ],
+    "représentants": [
+      "рэпрэза̃та́̃",
+      "представители"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего; pour rien — даром"
+    ],
+    "rompit": [
+      "ро̃пи́",
+      "прервал"
+    ],
+    "réconforter": [
+      "рекофорте́",
+      "подкрепиться"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "satisfaits": [
+      "сатисфэ́",
+      "довольные"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба"
+    ],
+    "servir": [
+      "сэрви́р",
+      "подавать"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "soif": [
+      "суа́ф",
+      "жажда"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "souvent": [
+      "сува́̃",
+      "часто"
+    ],
+    "street": [
+      "стри́т",
+      "улица"
+    ],
+    "tant": [
+      "та́̃",
+      "столько"
+    ],
+    "tenanciers": [
+      "тёна̃сье́",
+      "держатели"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout en — в то время как"
+    ],
+    "travaillé": [
+      "траваие́",
+      "работал"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "приходить"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "whisky": [
+      "уиски́",
+      "виски"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étonné": [
+      "этоне́",
+      "удивлённый"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "condescendance",
+      "pronunciation": "ко̃деса̃да́̃с",
+      "translation": "снисходительность",
+      "reversePrompt": "Снисходительность; существительное, ж. р.",
+      "reverseAnswer": "condescendance"
+    },
+    {
+      "original": "réconforter",
+      "pronunciation": "рекофорте́",
+      "translation": "подкрепиться",
+      "reversePrompt": "Подкрепить, согреть; глагол, инфинитив.",
+      "reverseAnswer": "réconforter"
+    },
+    {
+      "original": "devanture",
+      "pronunciation": "дёва̃тю́р",
+      "translation": "витрина",
+      "reversePrompt": "Витрина, фасад лавки; существительное, ж. р.",
+      "reverseAnswer": "devanture"
+    },
+    {
+      "original": "fourbissant",
+      "pronunciation": "фурбиса́̃",
+      "translation": "начищая",
+      "reversePrompt": "Начищая; participe présent.",
+      "reverseAnswer": "fourbissant"
+    },
+    {
+      "original": "cuivres",
+      "pronunciation": "кюи́вр",
+      "translation": "медная утварь",
+      "reversePrompt": "Медные изделия; существительное, м. р., мн. число.",
+      "reverseAnswer": "cuivres"
+    },
+    {
+      "original": "potron-minet",
+      "pronunciation": "потро̃-минэ́",
+      "translation": "рань",
+      "reversePrompt": "Рань, рассвет (в выражении dès potron-minet); существительное.",
+      "reverseAnswer": "potron-minet"
+    },
+    {
+      "original": "tenanciers",
+      "pronunciation": "тёна̃сье́",
+      "translation": "содержатели",
+      "reversePrompt": "Содержатели, хозяева; существительное, м. р., мн. число.",
+      "reverseAnswer": "tenanciers"
+    },
+    {
+      "original": "désaltérer",
+      "pronunciation": "дезальтере́",
+      "translation": "напоить",
+      "reversePrompt": "Утолить жажду; глагол, инфинитив.",
+      "reverseAnswer": "désaltérer"
+    },
+    {
+      "original": "flattés",
+      "pronunciation": "флате́",
+      "translation": "польщены",
+      "reversePrompt": "Польщены; причастие, м. р., мн. число.",
+      "reverseAnswer": "flattés"
+    },
+    {
+      "original": "louche",
+      "pronunciation": "лу́ш",
+      "translation": "подозрительный",
+      "reversePrompt": "Подозрительный; прилагательное.",
+      "reverseAnswer": "louche"
+    }
+  ],
+  "editorialExceptions": []
+}
