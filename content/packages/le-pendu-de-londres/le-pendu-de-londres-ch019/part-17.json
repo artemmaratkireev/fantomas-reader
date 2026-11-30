@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 17,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 18611,
+    "end": 19600
+  },
+  "connectionNotes": [
+    "avant de reprendre la parole. Enfin, préoccupé, soucieux, il demanda à son supérieur :",
+    "— Que diriez-vous, monsieur Shepard,",
+    "et plusieurs sandwichs au jambon…",
+    "Shepard éprouvait désormais la plus grande sympathie pour ce policeman décidément intelligent et qui, chose curieuse, semblait, quoique n’étant pas du quartier, fort bien connaître tous les habitants de Belmont Street,",
+    "Полисмен спрашивает, что подумал бы Шепард о матери, у которой украли ребёнка, но которая скрывает это от полиции. Шепард находит такую женщину подозрительной, и полисмен получает нужный ответ. Затем, после разделителя сцены, оба выходят из бара через час, выпив много виски и съев сэндвичи."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Que diriez-vous, monsieur Shepard,",
+      "pronunciation": "— кё́ дирие-ву́, мёсьё́ шэ́пэрд,",
+      "translation": "— Что бы вы сказали, господин Шепард,",
+      "explanation": "Que diriez-vous — условное наклонение: «что бы вы сказали»; monsieur Shepard — обращение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "si une femme, une mère à qui l’on vient de voler son enfant",
+      "pronunciation": "си́ ю́н фа́м, ю́н мэ́р а́ ки́ ло́̃ вье́̃ дё́ воле́ со́̃ а̃фа́̃",
+      "translation": "если бы женщина, мать, у которой только что похитили ребёнка,",
+      "explanation": "Si + imparfait — условное придаточное; qui l’on vient de voler son enfant — «у которой только что украли ребёнка»; venir de + инфинитив — «только что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "avait, après le vol, la chance inespérée",
+      "pronunciation": "авэ́, апрэ́ лё́ во́ль, ля́ ша́̃с инэспере́",
+      "translation": "имела после кражи неожиданную удачу —",
+      "explanation": "Avait… la chance inespérée — «имела неожиданную удачу»; après le vol — «после кражи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de rencontrer des représentants de l’autorité,",
+      "pronunciation": "дё́ ра̃ко̃тре́ дэ́ рэпрэза̃та́̃ дё́ лоторите́,",
+      "translation": "встретить представителей власти,",
+      "explanation": "Rencontrer des représentants de l’autorité — «встретить представителей власти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et qu’elle n’en profite pas",
+      "pronunciation": "э́ кэ́ль на́̃ профи́т па́",
+      "translation": "и не воспользовалась этим,",
+      "explanation": "Qu’elle n’en profite pas — «и не воспользовалась бы этим»; profiter de — «пользоваться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "pour les aviser de ce malheur ?",
+      "pronunciation": "пу́р лэ́ авизе́ дё́ сё́ малё́р ?",
+      "translation": "чтобы известить их об этом несчастье?",
+      "explanation": "Aviser de — «известить о»; ce malheur — «это несчастье».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Si, au contraire, elle taisait prudemment les détails de ce vol,",
+      "pronunciation": "си́, о́ ко̃трэ́р, э́ль тэзэ́ прюдама́̃ лэ́ дета́й дё́ сё́ во́ль,",
+      "translation": "Если, наоборот, она осторожно умалчивала бы о подробностях этой кражи,",
+      "explanation": "Si, au contraire — «если, напротив»; elle taisait prudemment — «она осторожно умалчивала»; les détails de ce vol — «подробности кражи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "dissimulait son émotion et son chagrin ?…",
+      "pronunciation": "дисимюлэ́ со́̃ эмосьо́̃ э́ со́̃ шагрэ́̃ ?…",
+      "translation": "скрывала бы своё волнение и горе?…",
+      "explanation": "Dissimulait son émotion et son chagrin — «скрывала волнение и горе»; ?… — вопрос с многоточием.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Où voulez-vous en venir ? interrogea Shepard…",
+      "pronunciation": "— у́ вулэ-ву́ а́̃ вёни́р ? э̃терожеа́ шэ́пэрд…",
+      "translation": "— К чему вы клоните? — спросил Шепард…",
+      "explanation": "Où voulez-vous en venir — «к чему вы клоните»; interrogea — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— À rien, poursuivit le policeman,",
+      "pronunciation": "— а́ рье́̃, пурсюиви́ лё́ поли́смэн,",
+      "translation": "— Ни к чему, — продолжил полисмен, —",
+      "explanation": "À rien — «ни к чему»; poursuivit — passé simple от poursuivre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "je demande simplement ce que vous penseriez",
+      "pronunciation": "жё́ дёма́̃д сэ̃плёма́̃ сё́ кё́ ву́ па̃сёрье́",
+      "translation": "я просто спрашиваю, что вы подумали бы",
+      "explanation": "Je demande simplement — «я просто спрашиваю»; ce que vous penseriez — «что бы вы подумали».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "d’une femme qui aurait une telle attitude ?",
+      "pronunciation": "дю́н фа́м ки́ орэ́ ю́н тэ́ль атитю́д ?",
+      "translation": "о женщине, которая вела бы себя таким образом?",
+      "explanation": "D’une femme qui aurait une telle attitude — «о женщине, которая имела бы такое поведение»; attitude — поведение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Ma foi, déclara le détective,",
+      "pronunciation": "— ма́ фуа́, деклара́ лё́ детекти́в,",
+      "translation": "— Право, — ответил детектив, —",
+      "explanation": "Ma foi — «право, ей-богу»; déclara — «заявил, ответил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "je me demanderais si cette femme n’est pas elle-même bien suspecte,",
+      "pronunciation": "жё́ мё́ дёма̃дёрэ́ си́ сэ́т фа́м нэ́ па́ эль-мэ́м бье́̃ сюспэ́кт,",
+      "translation": "я задался бы вопросом, не подозрительна ли эта женщина сама,",
+      "explanation": "Je me demanderais si — «я спросил бы себя, не»; elle-même — «сама»; bien suspecte — «весьма подозрительна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "bien sujette à caution pour hésiter ainsi à solliciter l’appui de la justice…",
+      "pronunciation": "бье́̃ сюжэ́т а́ косьо́̃ пу́р езите́ э̃си́ а́ солисите́ лапюи́ дё́ ля́ жюсти́с…",
+      "translation": "весьма сомнительна, раз так колеблется просить поддержки у правосудия…",
+      "explanation": "Sujette à caution — «вызывающая сомнения»; hésiter à + инфинитив — «колебаться»; solliciter l’appui de la justice — «просить поддержки у правосудия».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— C’est ce que je voulais vous faire dire,",
+      "pronunciation": "— сэ́ сё́ кё́ жё́ вулэ́ ву́ фэ́р ди́р,",
+      "translation": "— Это я и хотел заставить вас сказать, —",
+      "explanation": "C’est ce que je voulais vous faire dire — «именно это я хотел заставить вас сказать»; voulais — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "conclut le policeman…",
+      "pronunciation": "ко̃клю́ лё́ поли́смэн…",
+      "translation": "заключил полисмен…",
+      "explanation": "Conclut — passé simple от conclure: «заключил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Voulez-vous, monsieur Shepard, accepter un autre whisky chaud ?",
+      "pronunciation": "вулэ-ву́, мёсьё́ шэ́пэрд, аксэпте́ э́̃ о́тр уиски́ шо́ ?",
+      "translation": "Не желаете ли, господин Шепард, ещё горячего виски?",
+      "explanation": "Voulez-vous… accepter — «не желаете ли принять»; un autre whisky chaud — «ещё один горячий виски».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Une heure après seulement,",
+      "pronunciation": "ю́н ё́р апрэ́ сёльма́̃,",
+      "translation": "Всего через час",
+      "explanation": "Une heure après seulement — «лишь час спустя»; перед фрагментом в источнике разделитель сцены ***.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 20,
+      "original": "le détective et le policeman sortirent du bar.",
+      "pronunciation": "лё́ детекти́в э́ лё́ поли́смэн сорти́р дю́ ба́р.",
+      "translation": "детектив и полисмен вышли из бара.",
+      "explanation": "Sortirent — passé simple от sortir: «вышли»; le détective et le policeman — подлежащее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Ils avaient absorbé de nombreux verres d’alcool",
+      "pronunciation": "и́ль авэ́ абсорбе́ дё́ но̃брё́ вэ́р далко́ль",
+      "translation": "Они выпили много стаканов спиртного",
+      "explanation": "Ils avaient absorbé — plus-que-parfait: «поглотили, выпили»; de nombreux verres d’alcool — «много стаканов спиртного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et plusieurs sandwichs au jambon…",
+      "pronunciation": "э́ плюзьё́р са̃дви́ч о́ жа̃бо́̃…",
+      "translation": "и съели несколько бутербродов с ветчиной…",
+      "explanation": "Plusieurs sandwichs au jambon — «несколько бутербродов с ветчиной». Конец абзаца и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absorbé": [
+      "абсорбе́",
+      "поглотили"
+    ],
+    "accepter": [
+      "аксэпте́",
+      "принять"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "attitude": [
+      "атитю́д",
+      "поведение"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aurait": [
+      "орэ́",
+      "имела бы"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "aviser": [
+      "авизе́",
+      "уведомить"
+    ],
+    "bar": [
+      "ба́р",
+      "бар"
+    ],
+    "bien": [
+      "бье́̃",
+      "весьма"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "caution": [
+      "косьо́̃",
+      "поручительство; sujet à caution — сомнительный"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "chance": [
+      "ша́̃с",
+      "удача"
+    ],
+    "chaud": [
+      "шо́",
+      "горячий"
+    ],
+    "conclut": [
+      "ко̃клю́",
+      "заключил"
+    ],
+    "contraire": [
+      "ко̃трэ́р",
+      "противоположное; au contraire — наоборот"
+    ],
+    "d'alcool": [
+      "далко́ль",
+      "de + alcool"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demande": [
+      "дёма́̃д",
+      "спрашиваю"
+    ],
+    "demanderais": [
+      "дёма̃дёрэ́",
+      "спросил бы себя"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "diriez-vous": [
+      "дирие-ву́",
+      "сказали бы вы"
+    ],
+    "dissimulait": [
+      "дисимюлэ́",
+      "скрывала"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "эль-мэ́м",
+      "она сама"
+    ],
+    "en": [
+      "а́̃",
+      "в; из этого"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; делать"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "foi": [
+      "фуа́",
+      "вера; ma foi — право"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hésiter": [
+      "езите́",
+      "колебаться"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "inespérée": [
+      "инэспере́",
+      "неожиданная"
+    ],
+    "interrogea": [
+      "э̃терожеа́",
+      "спросил"
+    ],
+    "jambon": [
+      "жа̃бо́̃",
+      "ветчина"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие"
+    ],
+    "l'appui": [
+      "лапюи́",
+      "поддержка"
+    ],
+    "l'autorité": [
+      "лоторите́",
+      "власть"
+    ],
+    "l'on": [
+      "ло́̃",
+      "on с артиклем"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "malheur": [
+      "малё́р",
+      "несчастье"
+    ],
+    "me": [
+      "мё́",
+      "меня, себя"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "mère": [
+      "мэ́р",
+      "мать"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "où": [
+      "у́",
+      "куда"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "penseriez": [
+      "па̃сёрье́",
+      "подумали бы"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "profite": [
+      "профи́т",
+      "воспользуется"
+    ],
+    "prudemment": [
+      "прюдама́̃",
+      "осторожно"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle"
+    ],
+    "que": [
+      "кё́",
+      "что; как"
+    ],
+    "qui": [
+      "ки́",
+      "которой"
+    ],
+    "rencontrer": [
+      "ра̃ко̃тре́",
+      "встретить"
+    ],
+    "représentants": [
+      "рэпрэза̃та́̃",
+      "представители"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "sandwichs": [
+      "са̃дви́ч",
+      "сэндвичи"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "simplement": [
+      "сэ̃плёма́̃",
+      "просто"
+    ],
+    "solliciter": [
+      "солисите́",
+      "просить"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sortirent": [
+      "сорти́р",
+      "вышли"
+    ],
+    "sujette": [
+      "сюжэ́т",
+      "подверженная"
+    ],
+    "suspecte": [
+      "сюспэ́кт",
+      "подозрительная"
+    ],
+    "taisait": [
+      "тэзэ́",
+      "умалчивала"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "verres": [
+      "вэ́р",
+      "стаканы"
+    ],
+    "vient": [
+      "вье́̃",
+      "приходит; venir de — только что"
+    ],
+    "vol": [
+      "во́ль",
+      "кража"
+    ],
+    "voler": [
+      "воле́",
+      "украсть"
+    ],
+    "voulais": [
+      "вулэ́",
+      "хотел"
+    ],
+    "voulez-vous": [
+      "вулэ-ву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "whisky": [
+      "уиски́",
+      "виски"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "inespérée",
+      "pronunciation": "инэспере́",
+      "translation": "неожиданная",
+      "reversePrompt": "Неожиданная; причастие/прилагательное, ж. р.",
+      "reverseAnswer": "inespérée"
+    },
+    {
+      "original": "aviser",
+      "pronunciation": "авизе́",
+      "translation": "известить",
+      "reversePrompt": "Известить, уведомить; глагол, инфинитив.",
+      "reverseAnswer": "aviser"
+    },
+    {
+      "original": "taisait",
+      "pronunciation": "тэзэ́",
+      "translation": "умалчивала",
+      "reversePrompt": "Умалчивала; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "taisait"
+    },
+    {
+      "original": "prudemment",
+      "pronunciation": "прюдама́̃",
+      "translation": "осторожно",
+      "reversePrompt": "Осторожно; наречие.",
+      "reverseAnswer": "prudemment"
+    },
+    {
+      "original": "dissimulait",
+      "pronunciation": "дисимюлэ́",
+      "translation": "скрывала",
+      "reversePrompt": "Скрывала; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "dissimulait"
+    },
+    {
+      "original": "chagrin",
+      "pronunciation": "шагрэ́̃",
+      "translation": "горе",
+      "reversePrompt": "Горе, печаль; существительное, м. р.",
+      "reverseAnswer": "chagrin"
+    },
+    {
+      "original": "suspecte",
+      "pronunciation": "сюспэ́кт",
+      "translation": "подозрительная",
+      "reversePrompt": "Подозрительная; прилагательное, ж. р.",
+      "reverseAnswer": "suspecte"
+    },
+    {
+      "original": "hésiter",
+      "pronunciation": "езите́",
+      "translation": "колебаться",
+      "reversePrompt": "Колебаться; глагол, инфинитив.",
+      "reverseAnswer": "hésiter"
+    },
+    {
+      "original": "solliciter",
+      "pronunciation": "солисите́",
+      "translation": "просить",
+      "reversePrompt": "Просить, ходатайствовать; глагол, инфинитив.",
+      "reverseAnswer": "solliciter"
+    },
+    {
+      "original": "absorbé",
+      "pronunciation": "абсорбе́",
+      "translation": "выпили",
+      "reversePrompt": "Поглотили, выпили; причастие.",
+      "reverseAnswer": "absorbé"
+    }
+  ],
+  "editorialExceptions": []
+}
