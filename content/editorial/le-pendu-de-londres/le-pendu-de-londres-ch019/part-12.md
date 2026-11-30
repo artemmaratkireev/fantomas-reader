@@ -353,7 +353,7 @@ regret
 сожаление
 ### Hint 13
 #### Source Form
-all’
+all
 #### Pronunciation
 а́л
 #### Contextual Meaning
