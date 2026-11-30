@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 11811,
+    "end": 13077
+  },
+  "connectionNotes": [
+    "— Non… Non… C’est pas moi… Job pas voleur…",
+    "Puis il avait bondi hors de la mansarde et plongé dans l’escalier noir…",
+    "Tu dois savoir ousqu’elle a cavalé ? Jaspine…",
+    "Subjugué, Beaumôme répondit sans barguigner :",
+    "Джоб сбегает по лестнице и падает. Полицейский прячет найденную фотоплёнку и сияет от удачи. Услышав шум, он находит у двери Беомома и, к его удивлению, обращается к нему на парижском жаргоне, расспрашивая о Нини Гинон. Дальше Беомом, подчинившись, отвечает."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Puis il avait bondi hors de la mansarde et plongé dans l’escalier noir…",
+      "pronunciation": "пюи́ и́ль авэ́ бо̃ди́ о́р дё́ ля́ ма̃са́рд э́ пло̃же́ да́̃ лэскалье́ нуа́р…",
+      "translation": "Затем он выскочил из мансарды и нырнул в тёмную лестницу…",
+      "explanation": "Avait bondi, avait plongé — plus-que-parfait (одно подлежащее il, с общим avait); l’escalier noir — тёмная лестница.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "au bas duquel un grand cri avait éclaté…",
+      "pronunciation": "о́ ба́ дюкэ́ль э́̃ гра́̃ кри́ авэ́ эклате́…",
+      "translation": "внизу которой раздался громкий крик…",
+      "explanation": "Au bas duquel — «внизу которой» (duquel = de + lequel); avait éclaté — «раздался, грянул».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "En se sauvant, le pauvre Job devait avoir fait une chute grave.",
+      "pronunciation": "а́̃ сё́ сова́̃, лё́ по́вр жо́б дёвэ́ авуа́р фэ́ ю́н шю́т гра́в.",
+      "translation": "Спасаясь бегством, бедняга Джоб, должно быть, тяжело упал.",
+      "explanation": "En se sauvant — деепричастие «убегая»; devait avoir fait — «должно быть, совершил»; une chute grave — серьёзное падение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Sans broncher, le policier avait ouvert le coffret,",
+      "pronunciation": "са́̃ бро̃ше́, лё́ полиси́е авэ́ уве́р лё́ кофрэ́,",
+      "translation": "Не дрогнув, полицейский открыл шкатулку,",
+      "explanation": "Sans broncher — «не дрогнув»; le coffret — шкатулка (уменьшительное от coffre).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "il en avait extrait une pellicule photographique",
+      "pronunciation": "и́ль а́̃ авэ́ экстрэ́ ю́н пэлику́ль фотографи́к",
+      "translation": "извлёк из неё фотографическую плёнку,",
+      "explanation": "En — «из неё»; avait extrait — plus-que-parfait от extraire; une pellicule photographique — фотоплёнка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "aussitôt glissée dans la poche intérieure de sa tunique.",
+      "pronunciation": "осито́ глисе́ да́̃ ля́ по́ш э̃терьё́р дё́ са́ тюни́к.",
+      "translation": "тотчас спрятанную во внутренний карман мундира.",
+      "explanation": "Aussitôt glissée — «тотчас спрятанную» (причастие); la tunique — мундир, форменный китель.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Son visage était transfiguré, il rayonnait.",
+      "pronunciation": "со́̃ виза́ж этэ́ тра̃сфигюре́, и́ль рэйонэ́.",
+      "translation": "Лицо его было преображено, оно сияло.",
+      "explanation": "Transfiguré — «преображённый»; rayonnait — imparfait: «сиял». Конец абзаца.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Par exemple, murmura-t-il, c’est un coup de veine",
+      "pronunciation": "— па́р эгза́̃пль, мюрмюра-ти́ль, сэ́ э́̃ ку́ дё́ вэ́н",
+      "translation": "— Вот так так, — прошептал он, — это удача,",
+      "explanation": "Par exemple — «вот так так!»; murmura-t-il — passé simple с инверсией; un coup de veine — «удача, везение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ou je ne m’y connais pas. Non, véritablement, c’est de la chance…",
+      "pronunciation": "у́ жё́ нё́ ми́ кона́ па́. но́̃, веритабльма́̃, сэ́ дё́ ля́ ша́̃с…",
+      "translation": "или я ничего не смыслю. Нет, право, это везение…",
+      "explanation": "Je ne m’y connais pas — «я в этом не разбираюсь»; véritablement — поистине; de la chance — удача.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mais une porte s’entrebâillait.",
+      "pronunciation": "мэ́ ю́н по́рт сатрёбайе́.",
+      "translation": "Но дверь приоткрылась.",
+      "explanation": "Mais — но; s’entrebâillait — imparfait: «приоткрывалась». Короткий абзац.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Était-ce le Bedeau, pourchassé par Shepard, qui, ayant échappé aux premières recherches, tentait de fuir ?",
+      "pronunciation": "этэ-сё́ лё́ бёдо́, пуршасе́ па́р шэ́пэрд, ки́, эя́̃ эшапе́ о́ прёмье́р рёшэ́рш, та̃тэ́ дё́ фюи́р ?",
+      "translation": "Был ли это Бедо, преследуемый Шепардом, который, ускользнув от первых поисков, пытался бежать?",
+      "explanation": "Était-ce — инверсия «был ли это»; pourchassé par — «преследуемый»; ayant échappé — «ускользнув»; tentait de + инфинитив — «пытался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "D’un bond, le policeman fut à l’endroit d’où le bruit partait.",
+      "pronunciation": "дэ́̃ бо́̃, лё́ поли́смэн фю́ а́ ла̃друа́ ду́ лё́ брюи́ партэ́.",
+      "translation": "Одним прыжком полисмен оказался там, откуда доносился шум.",
+      "explanation": "D’un bond — одним прыжком; fut à l’endroit d’où — «оказался в месте, откуда»; partait — «доносился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Une porte, en effet, s’était ouverte, celle de la mansarde",
+      "pronunciation": "ю́н по́рт, а́̃ эфэ́, сетэ́ уве́рт, сэ́ль дё́ ля́ ма̃са́рд",
+      "translation": "Дверь, действительно, открылась — дверь той мансарды,",
+      "explanation": "En effet — «в самом деле»; s’était ouverte — plus-que-parfait; celle de la mansarde — «та, что в мансарде».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "par la fenêtre de laquelle le détective et le policier étaient entrés quelques instants auparavant…",
+      "pronunciation": "па́р ля́ фёнэ́тр дё́ лакэ́ль лё́ детекти́в э́ лё́ полиси́е этэ́ а̃тре́ кэ́лк э̃ста́̃ опарава́̃…",
+      "translation": "в окно которой незадолго до того влезли детектив и полицейский…",
+      "explanation": "Par la fenêtre de laquelle — «через окно которой»; étaient entrés — «вошли»; quelques instants auparavant — «несколько мгновений назад».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Mais ce n’était pas le Bedeau que le policeman aperçut,",
+      "pronunciation": "мэ́ сё́ нетэ́ па́ лё́ бёдо́ кё́ лё́ поли́смэн апэрсю́,",
+      "translation": "Но полисмен увидел не Бедо,",
+      "explanation": "Ce n’était pas… que — выделительный оборот «это был не… кого»; aperçut — passé simple от apercevoir.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mais Beaumôme, Beaumôme attiré par le bruit de la chute de Job,",
+      "pronunciation": "мэ́ бомо́м, бомо́м атире́ па́р лё́ брюи́ дё́ ля́ шю́т дё́ жо́б,",
+      "translation": "а Беомома, привлечённого шумом падения Джоба,",
+      "explanation": "Attiré par le bruit — «привлечённый шумом»; la chute de Job — падение Джоба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et qui venait aux renseignements.",
+      "pronunciation": "э́ ки́ вёнэ́ о́ ра̃сэньма́̃.",
+      "translation": "пришедшего узнать, что случилось.",
+      "explanation": "Venait aux renseignements — «пришёл разузнать» (renseignements — сведения).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le policeman posa la main sur l’épaule de l’apache.",
+      "pronunciation": "лё́ поли́смэн поза́ ля́ мэ́̃ сю́р лепо́ль дё́ лапа́ш.",
+      "translation": "Полисмен положил руку на плечо апаша.",
+      "explanation": "Posa la main sur l’épaule — «положил руку на плечо»; l’apache — апаш, парижский хулиган.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Décidément, c’était un policeman bizarre,",
+      "pronunciation": "десидема́̃, сетэ́ э́̃ поли́смэн биза́р,",
+      "translation": "Решительно, это был странный полисмен:",
+      "explanation": "Décidément — «решительно, право»; bizarre — странный.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "voilà qu’il s’exprimait dans le plus pur des argots de Paris :",
+      "pronunciation": "вуала́ ки́ль сэкспримэ́ да́̃ лё́ плю́ пю́р дэ́ арго́ дё́ пари́ :",
+      "translation": "он вдруг заговорил на чистейшем парижском жаргоне:",
+      "explanation": "Voilà qu’il s’exprimait — «вдруг он заговорил»; argots de Paris — парижский жаргон. Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— La Nini Guinon… elle s’est débinée de sa piaule ?",
+      "pronunciation": "— ля́ нини́ гино́̃… э́ль сэ́ дебине́ дё́ са́ пьо́ль ?",
+      "translation": "— Нини Гинон… она смылась из своей берлоги?",
+      "explanation": "Argot: se débiner — «смыться»; la piaule — «берлога, комната»; elle s’est débinée — passé composé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Tu dois savoir ousqu’elle a cavalé ? Jaspine…",
+      "pronunciation": "тю́ дуа́ савуа́р уске́ль а́ кавале́ ? жаспи́н…",
+      "translation": "Ты должен знать, куда она удрала. Говори…",
+      "explanation": "Argot: ousqu’elle = où est-ce qu’elle; cavaler — «удирать»; jaspiner — «болтать, говорить»; tu dois savoir — «ты должен знать».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "aperçut": [
+      "апэрсю́",
+      "заметил"
+    ],
+    "argots": [
+      "арго́",
+      "жаргоны"
+    ],
+    "attiré": [
+      "атире́",
+      "привлечённый"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "прежде"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "ayant": [
+      "эя́̃",
+      "имея"
+    ],
+    "bas": [
+      "ба́",
+      "низ"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "bizarre": [
+      "биза́р",
+      "странный"
+    ],
+    "bond": [
+      "бо́̃",
+      "прыжок"
+    ],
+    "bondi": [
+      "бо̃ди́",
+      "прыгнул"
+    ],
+    "broncher": [
+      "бро̃ше́",
+      "дрогнуть"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "c'était": [
+      "сетэ́",
+      "это был"
+    ],
+    "cavalé": [
+      "кавале́",
+      "удрала"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та, что"
+    ],
+    "chance": [
+      "ша́̃с",
+      "удача"
+    ],
+    "chute": [
+      "шю́т",
+      "падение"
+    ],
+    "coffret": [
+      "кофрэ́",
+      "шкатулка"
+    ],
+    "connais": [
+      "кона́",
+      "знаю"
+    ],
+    "coup": [
+      "ку́",
+      "удар"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "d'où": [
+      "ду́",
+      "откуда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "из"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "duquel": [
+      "дюкэ́ль",
+      "внизу которой"
+    ],
+    "débinée": [
+      "дебине́",
+      "смылась"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "решительно"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; деепричастие"
+    ],
+    "entrés": [
+      "а̃тре́",
+      "вошли"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exemple": [
+      "эгза́̃пль",
+      "пример"
+    ],
+    "extrait": [
+      "экстрэ́",
+      "извлёк"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fuir": [
+      "фюи́р",
+      "бежать"
+    ],
+    "fut": [
+      "фю́",
+      "был"
+    ],
+    "glissée": [
+      "глисе́",
+      "скользнувшая, спрятанная"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "grave": [
+      "гра́в",
+      "серьёзный"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hors": [
+      "о́р",
+      "вне, из"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "intérieure": [
+      "э̃терьё́р",
+      "внутренний"
+    ],
+    "jaspine": [
+      "жаспи́н",
+      "говори"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "апаш"
+    ],
+    "l'endroit": [
+      "ла̃друа́",
+      "место"
+    ],
+    "l'escalier": [
+      "лэскалье́",
+      "лестница"
+    ],
+    "l'épaule": [
+      "лепо́ль",
+      "плечо"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laquelle": [
+      "лакэ́ль",
+      "которой"
+    ],
+    "le": [
+      "лё́",
+      "артикль; его"
+    ],
+    "m'y": [
+      "ми́",
+      "me + y"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mansarde": [
+      "ма̃са́рд",
+      "мансарда"
+    ],
+    "murmura-t-il": [
+      "мюрмюра-ти́ль",
+      "прошептал он"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "noir": [
+      "нуа́р",
+      "тёмный"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "ousqu'elle": [
+      "уске́ль",
+      "где она"
+    ],
+    "ouvert": [
+      "уве́р",
+      "открыл"
+    ],
+    "ouverte": [
+      "уве́рт",
+      "открылась"
+    ],
+    "par": [
+      "па́р",
+      "по, через"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "partait": [
+      "партэ́",
+      "доносился"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный"
+    ],
+    "pellicule": [
+      "пэлику́ль",
+      "плёнка"
+    ],
+    "photographique": [
+      "фотографи́к",
+      "фотографическая"
+    ],
+    "piaule": [
+      "пьо́ль",
+      "комната, берлога"
+    ],
+    "plongé": [
+      "пло̃же́",
+      "нырнул"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "poche": [
+      "по́ш",
+      "карман"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policier": [
+      "полиси́е",
+      "полицейский"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "posa": [
+      "поза́",
+      "положил"
+    ],
+    "pourchassé": [
+      "пуршасе́",
+      "преследуемый"
+    ],
+    "premières": [
+      "прёмье́р",
+      "первые"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pur": [
+      "пю́р",
+      "чистый"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "что; которого"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rayonnait": [
+      "рэйонэ́",
+      "сиял"
+    ],
+    "recherches": [
+      "рёшэ́рш",
+      "поиски"
+    ],
+    "renseignements": [
+      "ра̃сэньма́̃",
+      "сведения"
+    ],
+    "s'entrebâillait": [
+      "сатрёбайе́",
+      "приоткрывалась"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est"
+    ],
+    "s'exprimait": [
+      "сэкспримэ́",
+      "выражался"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauvant": [
+      "сова́̃",
+      "спасаясь"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tentait": [
+      "та̃тэ́",
+      "пытался"
+    ],
+    "transfiguré": [
+      "тра̃сфигюре́",
+      "преображённый"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "tunique": [
+      "тюни́к",
+      "мундир"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veine": [
+      "вэ́н",
+      "везение"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот"
+    ],
+    "véritablement": [
+      "веритабльма́̃",
+      "поистине"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "échappé": [
+      "эшапе́",
+      "ускользнув"
+    ],
+    "éclaté": [
+      "эклате́",
+      "раздался"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "était-ce": [
+      "этэ-сё́",
+      "было ли это"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "broncher",
+      "pronunciation": "бро̃ше́",
+      "translation": "дрогнуть",
+      "reversePrompt": "Дрогнуть, шелохнуться; глагол, инфинитив.",
+      "reverseAnswer": "broncher"
+    },
+    {
+      "original": "coffret",
+      "pronunciation": "кофрэ́",
+      "translation": "шкатулка",
+      "reversePrompt": "Шкатулка; существительное, м. р.",
+      "reverseAnswer": "coffret"
+    },
+    {
+      "original": "pellicule",
+      "pronunciation": "пэлику́ль",
+      "translation": "плёнка",
+      "reversePrompt": "Фотоплёнка; существительное, ж. р.",
+      "reverseAnswer": "pellicule"
+    },
+    {
+      "original": "tunique",
+      "pronunciation": "тюни́к",
+      "translation": "мундир",
+      "reversePrompt": "Мундир, китель; существительное, ж. р.",
+      "reverseAnswer": "tunique"
+    },
+    {
+      "original": "transfiguré",
+      "pronunciation": "тра̃сфигюре́",
+      "translation": "преображённый",
+      "reversePrompt": "Преображённый; причастие/прилагательное.",
+      "reverseAnswer": "transfiguré"
+    },
+    {
+      "original": "pourchassé",
+      "pronunciation": "пуршасе́",
+      "translation": "преследуемый",
+      "reversePrompt": "Преследуемый; причастие.",
+      "reverseAnswer": "pourchassé"
+    },
+    {
+      "original": "renseignements",
+      "pronunciation": "ра̃сэньма́̃",
+      "translation": "сведения",
+      "reversePrompt": "Сведения; существительное, м. р., мн. число.",
+      "reverseAnswer": "renseignements"
+    },
+    {
+      "original": "l’épaule",
+      "pronunciation": "лепо́ль",
+      "translation": "плечо",
+      "reversePrompt": "Плечо; существительное, ж. р.",
+      "reverseAnswer": "l’épaule"
+    },
+    {
+      "original": "bizarre",
+      "pronunciation": "биза́р",
+      "translation": "странный",
+      "reversePrompt": "Странный; прилагательное.",
+      "reverseAnswer": "bizarre"
+    },
+    {
+      "original": "débinée",
+      "pronunciation": "дебине́",
+      "translation": "смылась",
+      "reversePrompt": "Смылась (жарг.); причастие, ж. р.",
+      "reverseAnswer": "débinée"
+    }
+  ],
+  "editorialExceptions": []
+}
