@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 17479,
+    "end": 18610
+  },
+  "connectionNotes": [
+    "maintenant que j’y pense, je trouve ça surprenant…",
+    "Le policeman cligna des yeux, regarda fixement Shepard",
+    "avant de reprendre la parole. Enfin, préoccupé, soucieux, il demanda à son supérieur :",
+    "— Que diriez-vous, monsieur Shepard, si une femme, une mère à qui l’on vient de voler son enfant avait, après le vol, la chance inespérée de rencontrer des représentants de l’autorité, et qu’elle n’en profite pas pour les aviser de ce malheur ?",
+    "Полисмен спрашивает, знакомли ли Шепард с Жювом, и тот резко отвечает, что нет. Шепард сетует на бесполезный обыск и перечисляет встреченных людей: Беомома, упавшего негра и Нини Гинон. Полисмен уточняет, не жаловалась ли Нини, и, услышав «нет», надолго задумывается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le policeman cligna des yeux, regarda fixement Shepard",
+      "pronunciation": "лё́ поли́смэн клиньа́ дэ́ иё́, рёгарда́ фиксёма́̃ шэ́пэрд",
+      "translation": "Полисмен моргнул, пристально посмотрел на Шепарда",
+      "explanation": "Cligna des yeux — «моргнул»; regarda fixement — «посмотрел пристально»; оба глагола в passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et, avec un léger sourire, lui demanda :",
+      "pronunciation": "э́, авэ́к э́̃ леже́ сури́р, лю́и дёма̃да́ :",
+      "translation": "и с лёгкой улыбкой спросил:",
+      "explanation": "Avec un léger sourire — «с лёгкой улыбкой»; lui demanda — «спросил его»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Le connaissez-vous personnellement ?",
+      "pronunciation": "— лё́ конэсе-ву́ пэрсонэльма́̃ ?",
+      "translation": "— Вы лично с ним знакомы?",
+      "explanation": "Le connaissez-vous — вопрос с инверсией: «знаете ли вы его»; personnellement — «лично».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Qui donc ?",
+      "pronunciation": "— ки́ до́̃к ?",
+      "translation": "— С кем?",
+      "explanation": "Qui donc — «да с кем же»; donc усиливает вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Hé ! parbleu, Juve, M. Juve…",
+      "pronunciation": "— э́ ! парблё́, жю́в, мёсьё́. жю́в…",
+      "translation": "— Да ведь, чёрт возьми, с Жювом, с господином Жювом…",
+      "explanation": "Hé ! parbleu — «эй, ещё бы»; M. Juve — «господин Жюв»; знак ! отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Non, fit Shepard brusquement, mais peu importe,",
+      "pronunciation": "— но́̃, фи́ шэ́пэрд брюскёма́̃, мэ́ пё́ э̃по́рт,",
+      "translation": "— Нет, — резко сказал Шепард, — но это неважно,",
+      "explanation": "Fit Shepard brusquement — «резко сказал Шепард»; mais peu importe — «но это неважно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ce n’est pas de cela qu’il s’agit.",
+      "pronunciation": "сё́ нэ́ па́ дё́ сёла́ ки́ль сажи́.",
+      "translation": "речь не об этом.",
+      "explanation": "Ce n’est pas de cela qu’il s’agit — «речь идёт не об этом»; il s’agit de — «речь о».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Je regrette vivement que la perquisition de cette nuit ne m’ait pas donné satisfaction.",
+      "pronunciation": "жё́ рёгрэ́т вивма́̃ кё́ ля́ пэркизисьо́̃ дё́ сэ́т нюи́ нё́ мэ́ па́ доне́ сатисфаксьо́̃.",
+      "translation": "Я очень сожалею, что ночной обыск не принёс мне удовлетворения.",
+      "explanation": "Je regrette vivement que + subjonctif — «очень сожалею, что»; m’ait donné — subjonctif passé: «не дал мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "J’ai manqué le Bedeau, peut-être de quelques minutes seulement.",
+      "pronunciation": "жэ́ ма̃ке́ лё́ бёдо́, пёт-э́тр дё́ кэ́лк мину́т сёльма́̃.",
+      "translation": "Я упустил Бедо, быть может, всего на несколько минут.",
+      "explanation": "J’ai manqué — «упустил»; peut-être de quelques minutes seulement — «возможно, всего на несколько минут».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Par contre, j’ai perdu mon temps avec des gens insignifiants…",
+      "pronunciation": "па́р ко́̃тр, жэ́ пэрдю́ мо́̃ та́̃ авэ́к дэ́ жа́̃ э̃синьифиа́̃…",
+      "translation": "Зато я потерял время на ничтожных людей…",
+      "explanation": "Par contre — «зато»; j’ai perdu mon temps avec — «потерял время на»; des gens insignifiants — «ничтожные люди».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "ce jeune apache… ce Beaumôme ne m’inspire certainement pas grande confiance,",
+      "pronunciation": "сё́ жё́н апа́ш… сё́ бомо́м нё́ мэ̃спи́р сэртэнма́̃ па́ гра́̃д ко̃фья́̃с,",
+      "translation": "этот молодой апаш… этот Беомом не внушает мне особого доверия,",
+      "explanation": "Ce jeune apache — «этот молодой апаш»; ne m’inspire pas grande confiance — «не внушает мне большого доверия».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "mais, en tout cas, je n’ai rien à lui reprocher…",
+      "pronunciation": "мэ́, а́̃ ту́ ка́, жё́ нэ́ рье́̃ а́ лю́и рёпроше́…",
+      "translation": "но во всяком случае мне не в чём его упрекнуть…",
+      "explanation": "En tout cas — «во всяком случае»; je n’ai rien à lui reprocher — «мне не в чём его упрекнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "ce nègre, ivrogne et imbécile, qui est tombé dans l’escalier,",
+      "pronunciation": "сё́ нэ́гр, ивро́нь э́ э̃беси́ль, ки́ э́ то̃бе́ да́̃ лэскалье́,",
+      "translation": "этот негр, пьяница и глупец, упавший с лестницы,",
+      "explanation": "Ce nègre, ivrogne et imbécile — «этот негр, пьяница и глупец»; qui est tombé dans l’escalier — «который упал на лестнице».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "s’est cassé trois ou quatre dents… et enfin cette femme perdue,",
+      "pronunciation": "сэ́ касе́ труа́ у́ ка́тр да́̃… э́ а̃фэ́̃ сэ́т фа́м пэрдю́,",
+      "translation": "и выбивший себе три-четыре зуба… и, наконец, эта пропащая женщина,",
+      "explanation": "S’est cassé trois ou quatre dents — «сломал себе три-четыре зуба»; enfin — «наконец»; une femme perdue — «пропащая женщина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "cette malheureuse Française, cette Nini Guinon…",
+      "pronunciation": "сэ́т малёрё́з фра̃сэ́з, сэ́т нини́ гино́̃…",
+      "translation": "эта несчастная француженка, эта Нини Гинон…",
+      "explanation": "Cette malheureuse Française — «эта несчастная француженка»; Nini Guinon — имя; фраза обрывается многоточием.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Nini… interrompit le policeman, l’avez-vous vue tout à l’heure ?…",
+      "pronunciation": "— нини́… э̃терэ̃пи́ лё́ поли́смэн, лавэ-ву́ вю́ ту́ а́ лё́р ?…",
+      "translation": "— Нини… — прервал его полисмен, — вы видели её недавно?…",
+      "explanation": "Interrompit — passé simple от interrompre; l’avez-vous vue — «видели ли вы её»; tout à l’heure — «недавно, только что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Eh bien, oui, fit Shepard, elle était installée chez une voisine…",
+      "pronunciation": "— э́ бье́̃, уи́, фи́ шэ́пэрд, э́ль этэ́ э̃стале́ ше́ ю́н вуази́н…",
+      "translation": "— Ну да, — сказал Шепард, — она сидела у одной соседки…",
+      "explanation": "Eh bien, oui — «ну да»; elle était installée chez — «она расположилась у»; une voisine — соседка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Elle ne vous a rien dit ?",
+      "pronunciation": "— э́ль нё́ ву́ а́ рье́̃ ди́ ?",
+      "translation": "— Она вам ничего не сказала?",
+      "explanation": "Elle ne vous a rien dit — «она вам ничего не сказала»; ne… rien — отрицание «ничего».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Elle ne s’est plainte de rien ?",
+      "pronunciation": "э́ль нё́ сэ́ пле́̃т дё́ рье́̃ ?",
+      "translation": "Ни на что не пожаловалась?",
+      "explanation": "Elle ne s’est plainte de rien — «она ни на что не жаловалась»; se plaindre de — «жаловаться на».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Non…",
+      "pronunciation": "— но́̃…",
+      "translation": "— Нет…",
+      "explanation": "Non — «нет»; короткая реплика Шепарда.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il y eut un silence. Le policeman sembla réfléchir profondément",
+      "pronunciation": "и́ль и́ ю́ э́̃ сила́̃с. лё́ поли́смэн са̃бла́ рефлеши́р профо̃дема́̃",
+      "translation": "Наступило молчание. Полисмен, казалось, глубоко задумался",
+      "explanation": "Il y eut un silence — «наступила тишина»; sembla réfléchir profondément — «казалось, глубоко задумался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "avant de reprendre la parole. Enfin, préoccupé, soucieux, il demanda à son supérieur :",
+      "pronunciation": "ава́̃ дё́ рёпра́̃др ля́ паро́ль. а̃фэ́̃, прэокюпе́, сусьё́, и́ль дёма̃да́ а́ со́̃ сюперьё́р :",
+      "translation": "прежде чем снова заговорить. Наконец, озабоченный и встревоженный, он спросил своего начальника:",
+      "explanation": "Avant de reprendre la parole — «прежде чем снова заговорить»; préoccupé, soucieux — «озабоченный, встревоженный»; supérieur — начальник. Конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "apache": [
+      "апа́ш",
+      "апаш"
+    ],
+    "avant": [
+      "ава́̃",
+      "перед"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "bien": [
+      "бье́̃",
+      "ну"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "резко"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "cassé": [
+      "касе́",
+      "сломал"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "несомненно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "cligna": [
+      "клиньа́",
+      "моргнул"
+    ],
+    "confiance": [
+      "ко̃фья́̃с",
+      "доверие"
+    ],
+    "connaissez-vous": [
+      "конэсе-ву́",
+      "знаете ли вы"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против; par contre — зато"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda": [
+      "дёма̃да́",
+      "спросил"
+    ],
+    "dents": [
+      "да́̃",
+      "зубы"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "donné": [
+      "доне́",
+      "дал"
+    ],
+    "eh": [
+      "э́",
+      "эх"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "было"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit": [
+      "фи́",
+      "сказал"
+    ],
+    "fixement": [
+      "фиксёма́̃",
+      "пристально"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "француженка"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hé": [
+      "э́",
+      "эй"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imbécile": [
+      "э̃беси́ль",
+      "глупец"
+    ],
+    "importe": [
+      "э̃по́рт",
+      "неважно"
+    ],
+    "insignifiants": [
+      "э̃синьифиа́̃",
+      "ничтожные"
+    ],
+    "installée": [
+      "э̃стале́",
+      "устроившаяся"
+    ],
+    "interrompit": [
+      "э̃терэ̃пи́",
+      "прервал"
+    ],
+    "ivrogne": [
+      "ивро́нь",
+      "пьяница"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодой"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'avez-vous": [
+      "лавэ-ву́",
+      "видели ли вы её"
+    ],
+    "l'escalier": [
+      "лэскалье́",
+      "лестница"
+    ],
+    "l'heure": [
+      "лё́р",
+      "час; tout à l’heure — недавно"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль; его"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "léger": [
+      "леже́",
+      "лёгкий"
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (M.)"
+    ],
+    "m'ait": [
+      "мэ́",
+      "me + ait"
+    ],
+    "m'inspire": [
+      "мэ̃спи́р",
+      "внушает мне"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "manqué": [
+      "ма̃ке́",
+      "упустил"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "негр"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "по, через"
+    ],
+    "parbleu": [
+      "парблё́",
+      "ещё бы"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерял"
+    ],
+    "perdue": [
+      "пэрдю́",
+      "пропащая"
+    ],
+    "perquisition": [
+      "пэркизисьо́̃",
+      "обыск"
+    ],
+    "personnellement": [
+      "пэрсонэльма́̃",
+      "лично"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "plainte": [
+      "пле́̃т",
+      "жалоба"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "profondément": [
+      "профо̃дема́̃",
+      "глубоко"
+    ],
+    "préoccupé": [
+      "прэокюпе́",
+      "озабоченный"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "regarda": [
+      "рёгарда́",
+      "посмотрел"
+    ],
+    "regrette": [
+      "рёгрэ́т",
+      "сожалею"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "возобновить"
+    ],
+    "reprocher": [
+      "рёпроше́",
+      "упрекнуть"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réfléchir": [
+      "рефлеши́р",
+      "размышлять"
+    ],
+    "s'agit": [
+      "сажи́",
+      "речь идёт"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est"
+    ],
+    "satisfaction": [
+      "сатисфаксьо́̃",
+      "удовлетворение"
+    ],
+    "sembla": [
+      "са̃бла́",
+      "казалось"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "silence": [
+      "сила́̃с",
+      "молчание"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soucieux": [
+      "сусьё́",
+      "встревоженный"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка"
+    ],
+    "supérieur": [
+      "сюперьё́р",
+      "начальник"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tombé": [
+      "то̃бе́",
+      "упал"
+    ],
+    "tout": [
+      "ту́",
+      "весь; en tout cas — во всяком случае"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vivement": [
+      "вивма́̃",
+      "живо, очень"
+    ],
+    "voisine": [
+      "вуази́н",
+      "соседка"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vue": [
+      "вю́",
+      "видела"
+    ],
+    "y": [
+      "и́",
+      "там"
+    ],
+    "yeux": [
+      "иё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "cligna",
+      "pronunciation": "клиньа́",
+      "translation": "моргнул",
+      "reversePrompt": "Моргнул; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "cligna"
+    },
+    {
+      "original": "fixement",
+      "pronunciation": "фиксёма́̃",
+      "translation": "пристально",
+      "reversePrompt": "Пристально; наречие.",
+      "reverseAnswer": "fixement"
+    },
+    {
+      "original": "perquisition",
+      "pronunciation": "пэркизисьо́̃",
+      "translation": "обыск",
+      "reversePrompt": "Обыск; существительное, ж. р.",
+      "reverseAnswer": "perquisition"
+    },
+    {
+      "original": "insignifiants",
+      "pronunciation": "э̃синьифиа́̃",
+      "translation": "ничтожные",
+      "reversePrompt": "Ничтожные; прилагательное, м. р., мн. число.",
+      "reverseAnswer": "insignifiants"
+    },
+    {
+      "original": "ivrogne",
+      "pronunciation": "ивро́нь",
+      "translation": "пьяница",
+      "reversePrompt": "Пьяница; существительное.",
+      "reverseAnswer": "ivrogne"
+    },
+    {
+      "original": "reprocher",
+      "pronunciation": "рёпроше́",
+      "translation": "упрекнуть",
+      "reversePrompt": "Упрекнуть; глагол, инфинитив.",
+      "reverseAnswer": "reprocher"
+    },
+    {
+      "original": "installée",
+      "pronunciation": "э̃стале́",
+      "translation": "устроившаяся",
+      "reversePrompt": "Устроившаяся; причастие, ж. р.",
+      "reverseAnswer": "installée"
+    },
+    {
+      "original": "voisine",
+      "pronunciation": "вуази́н",
+      "translation": "соседка",
+      "reversePrompt": "Соседка; существительное, ж. р.",
+      "reverseAnswer": "voisine"
+    },
+    {
+      "original": "réfléchir",
+      "pronunciation": "рефлеши́р",
+      "translation": "размышлять",
+      "reversePrompt": "Размышлять; глагол, инфинитив.",
+      "reverseAnswer": "réfléchir"
+    },
+    {
+      "original": "soucieux",
+      "pronunciation": "сусьё́",
+      "translation": "встревоженный",
+      "reversePrompt": "Встревоженный; прилагательное.",
+      "reverseAnswer": "soucieux"
+    }
+  ],
+  "editorialExceptions": []
+}
