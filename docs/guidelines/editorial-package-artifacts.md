@@ -1,5 +1,7 @@
 # Repository-Side Editorial Package Generation
 
+Scope note (2026-11-30): this page describes the `Prepare editorial packages` workflow (`prepare-editorial-packages.yml`) as it runs on `feature/content-publication-pipeline`. Content added on `main` is published by `publish-main-editorial.yml`, which generates the package and its `content/release.json` pin in a single bot commit; see [Current content publication process](../current-publication-process.md). Statements below that the workflow does not run on `main` or that `release.json` is a separate approved commit apply only to this feature-branch workflow.
+
 The `Prepare editorial packages` workflow generates JSON from committed editorial Markdown and, on `feature/content-publication-pipeline`, saves new packages in a separate bot commit. No user download or upload of JSON is needed.
 
 ## Sequence
@@ -16,7 +18,7 @@ The write job is restricted to the content pipeline branch. It does not run on m
 
 Committing an approved editorial Markdown to this branch authorizes deterministic package generation and the subsequent content-only bot commit. This authorization does not permit changing language fields or selecting content for publication.
 
-`content/release.json` remains a separate, explicitly approved commit. This workflow never merges into main or publishes a new selection. Artifacts remain available for audit, but are not a required user handoff.
+On this branch, `content/release.json` remains a separate, explicitly approved commit. This workflow never merges into main or publishes a new selection. Artifacts remain available for audit, but are not a required user handoff.
 
 A push made with GITHUB_TOKEN does not launch a second push-triggered verification run. Therefore this workflow performs full generated-state checks before the bot commit; its successful run belongs to the source SHA, not a separately verified bot SHA. Do not claim a second CI run occurred. The later release-selection commit goes through normal CI and Preview acceptance.
 

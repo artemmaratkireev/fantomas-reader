@@ -11,7 +11,6 @@ Only French is registered; UI language, translations and pronunciation are separ
 `chapterTitleSource: first-markdown-heading` means the title is read from the
 first ATX heading in each language's Markdown, with the hash marker removed.
 Do not duplicate its chapter number. Titles are not guessed from filenames.
-The title loader and reader UI are not implemented yet.
 Images use optional `attachments` with `type: image` and a local `path`.
 The checker verifies existence, not image decoding. No source text is changed.
 
@@ -24,6 +23,12 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 
 The script checks basic metadata, links, headings and identifiers. It is not a
 JSON Schema validator and does not reject all unknown properties. Formal schemas
-are in `schemas/` (draft 2020-12). Schema-validator dependencies and CI are deferred.
-Tests use temporary fixtures. Run the first command in a full checkout to check
-the actual library. SQLite, progress and learning fragments remain unimplemented.
+are in `schemas/` (draft 2020-12). Tests use temporary fixtures. Run the first
+command in a full checkout to check the actual library.
+
+This page covers library metadata only. The SQLite library is built by
+`tools/build_library_sqlite.py`, learning content for new parts is published as
+generated packages (see [content package format](content-package-format.md) and
+[Current content publication process](current-publication-process.md)), and CI
+runs these checks in `.github/workflows/`. Reading progress is stored locally in
+the browser; see [local statistics](local-statistics.md).

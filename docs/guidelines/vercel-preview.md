@@ -1,5 +1,7 @@
 # Vercel Preview After Verification
 
+Scope note (2026-11-30): this page describes the Preview job of the `Verify reader` workflow for `feature/content-publication-pipeline`. The `main` publication workflow `publish-main-editorial.yml` has no Vercel step, and the repository checks do not prove a production deployment; verify deployments in Vercel. The IDs, branch, and policy below were recorded for the feature branch and PR 4 and have not been re-checked against current Vercel settings.
+
 The `Vercel Preview` job in `Verify reader` depends on successful verification and deploys the same branch-head SHA that the verification job checks. Pull request verification now explicitly checks the PR head, not GitHub's synthetic merge ref.
 
 ## Existing Target

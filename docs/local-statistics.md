@@ -15,7 +15,7 @@ No account, analytics service or server-side storage is used. A separate SQLite 
 - The whole database is exported for checkpoints. Measure performance for large histories; a Worker or incremental storage may be needed later.
 
 ## Verification status
-SQL schema, idempotent test inserts and integrity were checked with SQLite while preparing the patch. TypeScript build, Vite, lint, Playwright and production have NOT been run or verified in this environment.
+Historical note from the original patch: SQL schema, idempotent test inserts and integrity were checked with SQLite while preparing it, and the TypeScript build, Vite, lint, Playwright and production had not been run in that environment. The `main` publication workflow now runs `npm run lint`, `npm run test:e2e`, and `npm run build` when new content is published, but this page has not been re-audited against the current tests, and the manual acceptance steps below are not recorded as completed.
 
 ## Build and test
 From app/: npm ci; npm run build; npm run lint.
