@@ -1259,5 +1259,11 @@ collègues
 коллеги
 #### Reverse Exam Prompt
 Коллеги; существительное, м. р., мн. число.
-#### Reverse Exam Archive
-placeholder
+#### Reverse Exam Answer
+collègues
+
+## Editorial Exceptions
+None
+
+## Questions for Approval
+None
