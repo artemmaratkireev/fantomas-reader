@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 10517,
+    "end": 11810
+  },
+  "connectionNotes": [
+    "dans leur sommeil aient pu s’apercevoir de ce dont il s’agissait…",
+    "Cependant, le policeman, qui venait de frapper à un logement",
+    "— Non… Non… C’est pas moi… Job pas voleur…",
+    "Puis il avait bondi hors de la mansarde et plongé dans l’escalier noir… au bas duquel un grand cri avait éclaté… En se sauvant, le pauvre Job devait avoir fait une chute grave.",
+    "Полисмен стучит в дальнюю дверь, и перед ним возникает перепуганный негр, уверяющий, что он ни при чём. Полицейский входит в комнату женщины и, называя имя Нини Гинон, обыскивает её вещи. Когда он находит чёрный сундучок, негр Джоб в ужасе стонет, что он не вор. Дальше Джоб бросится вниз по лестнице."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Cependant, le policeman, qui venait de frapper à un logement",
+      "pronunciation": "сёпа̃да́̃, лё́ поли́смэн, ки́ вёнэ́ дё́ фрапе́ а́ э́̃ ложма́̃",
+      "translation": "Тем временем полисмен, только что постучавший в одно жильё,",
+      "explanation": "Cependant — тем временем; venait de + инфинитив — «только что»; frapper à — стучать в.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "dont l’entrée se trouvait tout au fond du couloir",
+      "pronunciation": "до́̃ ла̃тре́ сё́ труве́ ту́ о́ фо́̃ дю́ кулуа́р",
+      "translation": "вход в которое находился в самом конце коридора,",
+      "explanation": "Dont l’entrée — «вход в которое»; au fond de — в глубине, в конце.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "vit, derrière la porte qui s’entrebâillait,",
+      "pronunciation": "ви́, дэрье́р ля́ по́рт ки́ сатрёбайе́,",
+      "translation": "увидел за приоткрывшейся дверью",
+      "explanation": "Vit — passé simple от voir; s’entrebâillait — imparfait: «приоткрывалась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "surgir un énorme nègre, gris de peur.",
+      "pronunciation": "сюржи́р э́̃ эно́рм нэ́гр, гри́ дё́ пё́р.",
+      "translation": "огромного негра, серого от страха.",
+      "explanation": "Surgir — «возникнуть» (инфинитив после vit); gris de peur — «серый от страха».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Bon monsieur, dit le nègre, moi pas méchant.",
+      "pronunciation": "— бо́̃ мёсьё́, ди́ лё́ нэ́гр, муа́ па́ меша́̃.",
+      "translation": "— Добрый господин, — сказал негр, — я не злой.",
+      "explanation": "Bon monsieur — обращение; moi pas méchant — «я не злой» (упрощённая речь негра, без глагола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Moi rien fait. Moi pas aller en prison. Ici personne.",
+      "pronunciation": "муа́ рье́̃ фэ́. муа́ па́ але́ а́̃ призо́̃. иси́ пэрсо́н.",
+      "translation": "Я ничего не делал. Я в тюрьму не идти. Тут никого.",
+      "explanation": "Речь негра намеренно ломаная: moi rien fait, moi pas aller — без спряжения глаголов.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le policier l’écarta sans l’écouter et s’introduisit dans le logement.",
+      "pronunciation": "лё́ полиси́е лекарта́ са́̃ лекуте́ э́ сэ̃тродюизи́ да́̃ лё́ ложма́̃.",
+      "translation": "Полицейский отстранил его, не слушая, и вошёл в жильё.",
+      "explanation": "L’écarta — passé simple от écarter; sans l’écouter — «не слушая его»; s’introduisit — «проник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Une femme devait habiter ici : des jupes pendaient au mur,",
+      "pronunciation": "ю́н фа́м дёвэ́ абите́ иси́ : дэ́ жю́п па̃дэ́ о́ мю́р,",
+      "translation": "Здесь, должно быть, жила женщина: на стене висели юбки,",
+      "explanation": "Devait habiter — «должно быть, жила»; pendaient — imparfait от pendre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "des chapeaux à plume étaient accrochés aux clous.",
+      "pronunciation": "дэ́ шапо́ а́ плю́м этэ́ акроше́ о́ клу́.",
+      "translation": "на гвоздях были развешаны шляпы с перьями.",
+      "explanation": "Étaient accrochés — «были повешены»; à plume — с пером.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Des bottines sans boutons voisinaient sur la table-toilette avec un peigne édenté,",
+      "pronunciation": "дэ́ бо́тин са́̃ буто́̃ вуазинэ́ сю́р ля́ табль-туале́т авэ́к э́̃ пэ́нь эда̃те́,",
+      "translation": "Ботинки без пуговиц лежали на туалетном столике рядом с щербатой расчёской,",
+      "explanation": "Voisinaient avec — «соседствовали с»; édenté — «беззубый», о расчёске: с выломанными зубьями.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "le savon encore humide où collaient les épingles à cheveux… Partout, un désordre à l’avenant.",
+      "pronunciation": "лё́ сава́̃ а̃ко́р юми́д у́ колэ́ лэ́ эпэ́̃гль а́ шёвё́… парту́, э́̃ дезо́рдр а́ лавна́̃.",
+      "translation": "влажным ещё мылом с налипшими шпильками… Повсюду соответствующий беспорядок.",
+      "explanation": "Où collaient — «где липли»; à l’avenant — «в том же духе».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le policier paraissait prodigieusement intéressé, en proie à une sorte de passion, presque.",
+      "pronunciation": "лё́ полиси́е парэсэ́ продижьёзма́̃ э̃терэсе́, а́̃ пруа́ а́ ю́н со́рт дё́ пасьо́̃, прэ́ск.",
+      "translation": "Полицейский казался чрезвычайно заинтересованным, во власти какой-то страсти, почти.",
+      "explanation": "Prodigieusement — чрезвычайно; en proie à — «во власти»; presque — почти.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Tellement, qu’il en parlait à mi-voix, répétait un nom comme une litanie :",
+      "pronunciation": "тэльма́̃, ки́ль а́̃ парлэ́ а́ ми-вуа́, рэпетэ́ э́̃ но́̃ ко́м ю́н литани́ :",
+      "translation": "Настолько, что говорил вполголоса, повторяя имя, как литанию:",
+      "explanation": "Tellement que — «настолько, что»; à mi-voix — вполголоса; comme une litanie — «как молитвенное повторение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Nini… Nini… Nini Guinon…",
+      "pronunciation": "— нини́… нини́… нини́ гино́̃…",
+      "translation": "— Нини… Нини… Нини Гинон…",
+      "explanation": "Nini Guinon — имя женщины; повтор имени создаёт эффект литании.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Un peu après, il ajouta :",
+      "pronunciation": "э́̃ пё́ апрэ́, и́ль ажута́ :",
+      "translation": "Немного погодя он добавил:",
+      "explanation": "Un peu après — «немного спустя»; ajouta — passé simple от ajouter.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— La misérable !… Quelle déchéance !",
+      "pronunciation": "— ля́ мизера́бль !… кэ́ль дешеа́̃с !",
+      "translation": "— Несчастная!.. Какое падение!",
+      "explanation": "La misérable — «несчастная, жалкая»; la déchéance — падение, упадок.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Puis, après cette minute d’émotion, il manifesta une surprenante activité, ouvrant les placards,",
+      "pronunciation": "пюи́, апрэ́ сэ́т мину́т демосьо́̃, и́ль манифеста́ ю́н сюрпрёна́̃т активите́, увра́̃ лэ́ плака́р,",
+      "translation": "Затем, после этой минуты волнения, он проявил удивительную деятельность, открывая шкафы,",
+      "explanation": "Manifesta — «проявил»; surprenante — удивительная; ouvrant — participe présent.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "fouillant les tiroirs sans rien négliger, inventoriant jusqu’au moindre recoin de la pièce.",
+      "pronunciation": "фуйа́̃ лэ́ тируа́р са́̃ рье́̃ неглиже́, э̃ва̃торья́̃ жюско́ муэ́̃др рёкуэ́̃ дё́ ля́ пьэ́с.",
+      "translation": "перерывая ящики, ничего не упуская, осматривая каждый уголок комнаты.",
+      "explanation": "Inventoriant — «осматривая, перечисляя»; jusqu’au moindre recoin — «вплоть до малейшего угла».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Au moment où il avait mis la main sur un petit coffre noir,",
+      "pronunciation": "о́ мома́̃ у́ и́ль авэ́ ми́ ля́ мэ́̃ сю́р э́̃ пёти́ ко́фр нуа́р,",
+      "translation": "В тот миг, когда он наложил руку на маленький чёрный сундучок,",
+      "explanation": "Au moment où — «в тот момент, когда»; avait mis la main sur — «наложил руку на».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "le nègre resté silencieux devant la porte,",
+      "pronunciation": "лё́ нэ́гр рэсте́ сила̃сьё́ дёва́̃ ля́ по́рт,",
+      "translation": "негр, молча стоявший перед дверью,",
+      "explanation": "Resté silencieux — «оставшийся молчаливым» (причастие: «молча стоявший»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "avait poussé un gémissement de terreur, et gémit :",
+      "pronunciation": "авэ́ пусе́ э́̃ жемисма́̃ дё́ тэрё́р, э́ жеми́ :",
+      "translation": "издал стон ужаса и простонал:",
+      "explanation": "Avait poussé — plus-que-parfait; gémit — passé simple от gémir. Двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Non… Non… C’est pas moi… Job pas voleur…",
+      "pronunciation": "— но́̃… но́̃… сэ́ па́ муа́… жо́б па́ волё́р…",
+      "translation": "— Нет… Нет… Это не я… Джоб не вор…",
+      "explanation": "Job pas voleur — «Джоб не вор» (без глагола, ломаная речь). Конец абзаца и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accrochés": [
+      "акроше́",
+      "повешены"
+    ],
+    "activité": [
+      "активите́",
+      "деятельность"
+    ],
+    "ajouta": [
+      "ажута́",
+      "добавил"
+    ],
+    "aller": [
+      "але́",
+      "идти"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый"
+    ],
+    "bottines": [
+      "бо́тин",
+      "ботинки"
+    ],
+    "boutons": [
+      "буто́̃",
+      "пуговицы"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chapeaux": [
+      "шапо́",
+      "шляпы"
+    ],
+    "cheveux": [
+      "шёвё́",
+      "волосы"
+    ],
+    "clous": [
+      "клу́",
+      "гвозди"
+    ],
+    "coffre": [
+      "ко́фр",
+      "сундучок"
+    ],
+    "collaient": [
+      "колэ́",
+      "липли"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "couloir": [
+      "кулуа́р",
+      "коридор"
+    ],
+    "d'émotion": [
+      "демосьо́̃",
+      "de + émotion"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "derrière": [
+      "дэрье́р",
+      "за, позади"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dont": [
+      "до́̃",
+      "которого, чей"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déchéance": [
+      "дешеа́̃с",
+      "падение"
+    ],
+    "désordre": [
+      "дезо́рдр",
+      "беспорядок"
+    ],
+    "en": [
+      "а́̃",
+      "в; о нём"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fond": [
+      "фо́̃",
+      "глубина, конец"
+    ],
+    "fouillant": [
+      "фуйа́̃",
+      "обыскивая"
+    ],
+    "frapper": [
+      "фрапе́",
+      "стучать"
+    ],
+    "gris": [
+      "гри́",
+      "серый"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "gémissement": [
+      "жемисма́̃",
+      "стон"
+    ],
+    "gémit": [
+      "жеми́",
+      "простонал"
+    ],
+    "habiter": [
+      "абите́",
+      "жить"
+    ],
+    "humide": [
+      "юми́д",
+      "влажный"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "intéressé": [
+      "э̃терэсе́",
+      "заинтересованный"
+    ],
+    "inventoriant": [
+      "э̃ва̃торья́̃",
+      "описывая"
+    ],
+    "job": [
+      "жо́б",
+      "Джоб"
+    ],
+    "jupes": [
+      "жю́п",
+      "юбки"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "вплоть до"
+    ],
+    "l'avenant": [
+      "лавна́̃",
+      "соответствующий"
+    ],
+    "l'entrée": [
+      "ла̃тре́",
+      "вход"
+    ],
+    "l'écarta": [
+      "лекарта́",
+      "оттолкнул"
+    ],
+    "l'écouter": [
+      "лекуте́",
+      "слушать его"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль; его"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "litanie": [
+      "литани́",
+      "литания"
+    ],
+    "logement": [
+      "ложма́̃",
+      "жильё"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "manifesta": [
+      "манифеста́",
+      "проявил"
+    ],
+    "mi-voix": [
+      "ми-вуа́",
+      "вполголоса"
+    ],
+    "minute": [
+      "мину́т",
+      "минута"
+    ],
+    "mis": [
+      "ми́",
+      "положил"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "несчастная"
+    ],
+    "moi": [
+      "муа́",
+      "я"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "mur": [
+      "мю́р",
+      "стена"
+    ],
+    "méchant": [
+      "меша́̃",
+      "злой"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "негр"
+    ],
+    "négliger": [
+      "неглиже́",
+      "упускать"
+    ],
+    "ouvrant": [
+      "увра́̃",
+      "открывая"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paraissait": [
+      "парэсэ́",
+      "казался"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "partout": [
+      "парту́",
+      "везде"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passion": [
+      "пасьо́̃",
+      "страсть"
+    ],
+    "peigne": [
+      "пэ́нь",
+      "расчёска"
+    ],
+    "pendaient": [
+      "па̃дэ́",
+      "висели"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никого"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "placards": [
+      "плака́р",
+      "шкафы"
+    ],
+    "plume": [
+      "плю́м",
+      "перо"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policier": [
+      "полиси́е",
+      "полицейский"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "poussé": [
+      "пусе́",
+      "издал"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prodigieusement": [
+      "продижьёзма́̃",
+      "чрезвычайно"
+    ],
+    "proie": [
+      "пруа́",
+      "добыча; en proie à — во власти"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какое"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "recoin": [
+      "рёкуэ́̃",
+      "закоулок"
+    ],
+    "resté": [
+      "рэсте́",
+      "оставшийся"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répétait": [
+      "рэпетэ́",
+      "повторял"
+    ],
+    "s'entrebâillait": [
+      "сатрёбайе́",
+      "приоткрывалась"
+    ],
+    "s'introduisit": [
+      "сэ̃тродюизи́",
+      "проник"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savon": [
+      "сава́̃",
+      "мыло"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "silencieux": [
+      "сила̃сьё́",
+      "молчаливый"
+    ],
+    "sorte": [
+      "со́рт",
+      "род, вид"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surgir": [
+      "сюржи́р",
+      "появиться"
+    ],
+    "surprenante": [
+      "сюрпрёна́̃т",
+      "удивительная"
+    ],
+    "table-toilette": [
+      "табль-туале́т",
+      "туалетный столик"
+    ],
+    "tellement": [
+      "тэльма́̃",
+      "до такой степени"
+    ],
+    "terreur": [
+      "тэрё́р",
+      "ужас"
+    ],
+    "tiroirs": [
+      "тируа́р",
+      "ящики"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "trouvait": [
+      "труве́",
+      "находился"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de — только что"
+    ],
+    "vit": [
+      "ви́",
+      "увидел"
+    ],
+    "voisinaient": [
+      "вуазинэ́",
+      "соседствовали"
+    ],
+    "voleur": [
+      "волё́р",
+      "вор"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "édenté": [
+      "эда̃те́",
+      "беззубый"
+    ],
+    "énorme": [
+      "эно́рм",
+      "огромный"
+    ],
+    "épingles": [
+      "эпэ́̃гль",
+      "шпильки"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "énorme",
+      "pronunciation": "эно́рм",
+      "translation": "огромный",
+      "reversePrompt": "Огромный; прилагательное.",
+      "reverseAnswer": "énorme"
+    },
+    {
+      "original": "gris",
+      "pronunciation": "гри́",
+      "translation": "серый",
+      "reversePrompt": "Серый; прилагательное.",
+      "reverseAnswer": "gris"
+    },
+    {
+      "original": "surgir",
+      "pronunciation": "сюржи́р",
+      "translation": "появиться",
+      "reversePrompt": "Появиться, возникнуть; глагол, инфинитив.",
+      "reverseAnswer": "surgir"
+    },
+    {
+      "original": "jupes",
+      "pronunciation": "жю́п",
+      "translation": "юбки",
+      "reversePrompt": "Юбки; существительное, ж. р., мн. число.",
+      "reverseAnswer": "jupes"
+    },
+    {
+      "original": "édenté",
+      "pronunciation": "эда̃те́",
+      "translation": "беззубый",
+      "reversePrompt": "Беззубый; прилагательное/причастие.",
+      "reverseAnswer": "édenté"
+    },
+    {
+      "original": "épingles",
+      "pronunciation": "эпэ́̃гль",
+      "translation": "шпильки",
+      "reversePrompt": "Шпильки; существительное, ж. р., мн. число.",
+      "reverseAnswer": "épingles"
+    },
+    {
+      "original": "déchéance",
+      "pronunciation": "дешеа́̃с",
+      "translation": "падение",
+      "reversePrompt": "Падение, упадок; существительное, ж. р.",
+      "reverseAnswer": "déchéance"
+    },
+    {
+      "original": "placards",
+      "pronunciation": "плака́р",
+      "translation": "шкафы",
+      "reversePrompt": "Шкафы; существительное, м. р., мн. число.",
+      "reverseAnswer": "placards"
+    },
+    {
+      "original": "gémissement",
+      "pronunciation": "жемисма́̃",
+      "translation": "стон",
+      "reversePrompt": "Стон; существительное, м. р.",
+      "reverseAnswer": "gémissement"
+    },
+    {
+      "original": "voleur",
+      "pronunciation": "волё́р",
+      "translation": "вор",
+      "reversePrompt": "Вор; существительное, м. р.",
+      "reverseAnswer": "voleur"
+    }
+  ],
+  "editorialExceptions": []
+}
