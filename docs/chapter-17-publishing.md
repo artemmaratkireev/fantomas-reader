@@ -1,10 +1,10 @@
-# Publishing the next part of Chapter 17
+# Publishing the next part of Chapter 17 (archived)
 
-When Part 2 is ready, add `content/books/le-pendu-de-londres/navigator/ch017/parts/part-02.json` with its next 22 fragments and connection notes. Continue immediately after Part 1 in the French manuscript and preserve punctuation and scene breaks. Add the new clickable tokens to `glossary.json`, then set `partCount` to `2` in `meta.json`. The count is the number of published parts, not the planned total. Do not add placeholders.
+Status: historical. This page described the original manual procedure for adding the first hand-built Chapter 17 parts to `content/books/le-pendu-de-londres/navigator/ch017/`. It no longer applies to new parts.
 
-Keep `inProgress: true` while the published fragments cover only the opening. Remove it or set it to `false` when the chapter is complete: the builder will then require a full manuscript match again. Update the Chapter 17 Python and browser tests to assert the new published range and that the next unpublished part is unavailable.
+As of 2026-11-30, `content/release.json` pins Chapter 17 parts 3–23 as generated packages, and Chapters 18 and 19 are published the same way. Add new parts as editorial Markdown and follow [Current content publication process](current-publication-process.md). Do not edit `navigator/ch017/` files, `glossary.json`, `meta.json`, or `app/public/library.sqlite` by hand to add a part.
 
-From the repository root, regenerate and commit `app/public/library.sqlite` along with the JSON changes, and run:
+The legacy checks for the committed database still run in the publication workflow (`python3 tools/build_library_sqlite.py` followed by a clean `git diff` of `app/public/library.sqlite`), together with the Python tests, lint, and Playwright suite. The commands remain useful for local verification:
 
 ```sh
 python3 tools/build_library_sqlite.py
@@ -16,5 +16,3 @@ npm run lint
 npx playwright install chromium
 npm run test:e2e
 ```
-
-The Playwright suite builds and serves the production reader before testing.

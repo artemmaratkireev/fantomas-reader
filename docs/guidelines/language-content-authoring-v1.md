@@ -6,7 +6,7 @@ This format is intended for a French-language specialist without programming ski
 
 The template headings and instructions are in English. This does not change the learning content: the original and exam answers remain in French; translations, explanations, contextual hints, and reverse exam prompts remain in Russian; pronunciation uses the agreed Cyrillic notation.
 
-This is a proposed format for a future processor. The processor has not been implemented yet. The first completed example will be Chapter 17, Part 7; Part 6 does not need to be reformatted.
+The Markdown processor is implemented (`tools/import_editorial_markdown.py`) and is used by the automated publication pipeline; see [Current content publication process](../current-publication-process.md). Parts of Chapters 17, 18, and 19 have been published this way. The template is `docs/templates/language-content-v1.md`.
 
 ## General Formatting Rules
 
@@ -27,6 +27,8 @@ This is a proposed format for a future processor. The processor has not been imp
 - "Scene Break Before This Fragment" must contain only "Yes" or "No". "Yes" means that a source separator `***` occurs immediately before this fragment. Do not include the separator in "Original" or count it as a fragment.
 - Use the agreed approximate Cyrillic pronunciation system: guiding stress marks with ◌́ and nasal vowels with ◌̃. This is a learning aid, not IPA and not a claim that French has Russian-style lexical stress.
 - Explain difficulties specific to the passage: grammar, expressions, literary tenses, references, and continuations.
+- The validator does not enforce part-length balance. Check that the part is close to the 176–264 word range implied by the [partition specification](../chapter-partition-22-fragments.md) before submitting it.
+- For the last part of a chapter, the "Start of the Next Part" boundary field is `End of chapter`.
 
 ## Complete Hint Glossary
 
@@ -92,10 +94,9 @@ The author is not required to calculate checksums, character offsets, or the com
 ## Boundary Between Workflow Stages
 
 1. Prepare all language material using the template.
-2. Obtain the user's approval and separately commit the exact Markdown version to the repository.
-3. Technically convert that specific version to JSON and validate the source, glossary, exams, and schema. If data is missing, stop and return feedback to the author without inventing content.
-4. After approval, commit the content package separately.
-5. Only after successful CI, separately select the package in `release.json` for Preview.
-6. Verify CI and Preview and obtain acceptance.
+2. Obtain the user's approval of the exact Markdown version.
+3. Push only the new `part-NN.md` file(s) to `main` in a commit that changes nothing else. The publication workflow converts the file to JSON, validates the source, glossary, exams, and schema, runs the application checks, and commits the package and its pin in `content/release.json` itself. If data is missing, the run stops; return feedback to the author without inventing content.
+4. Confirm the publication by finding the bot commit `Publish validated editorial content` whose body names your source commit, before pushing anything else to `main`.
+5. Verify Preview/production separately in Vercel and obtain acceptance.
 
-Markdown is the editable language source. JSON is a derived package: corrections must first be made in Markdown and approved, then the package is rebuilt. Previously published parts are not automatically reformatted.
+Markdown is the editable language source. JSON is a derived package: corrections must first be made in Markdown and approved. A correction pushed before the bot has published the part is picked up by the next run; a correction to an already published part is rejected by the pipeline and needs a separate reviewed migration. Previously published parts are not automatically reformatted.
