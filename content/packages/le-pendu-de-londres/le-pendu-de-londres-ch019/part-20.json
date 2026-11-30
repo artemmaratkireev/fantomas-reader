@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 20,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 21508,
+    "end": 22891
+  },
+  "connectionNotes": [
+    "mais je ne lui dirai pas à quelle besogne…",
+    "Le policeman scruta du regard le visage de Shepard",
+    "souriait silencieusement en le regardant partir.",
+    "End of chapter",
+    "Полисмен испытывает Шепарда вопросами и заручается его покровительством в обмен на преданность. Шепард просит помощи через семь дней, 14 и 15 июня, и полисмен сам догадывается, что речь о казни Гаррика. Шепард уходит, а полисмен молча улыбается ему вслед. Этой сценой заканчивается глава."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le policeman scruta du regard le visage de Shepard",
+      "pronunciation": "лё́ поли́смэн скрюта́ дю́ рёга́р лё́ виза́ж дё́ шэ́пэрд",
+      "translation": "Полисмен пристально посмотрел в лицо Шепарду,",
+      "explanation": "Scruta du regard — «пристально оглядел»; le visage de Shepard — «лицо Шепарда»; scruta — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pour bien lire le fond de sa pensée :",
+      "pronunciation": "пу́р бье́̃ ли́р лё́ фо́̃ дё́ са́ па̃се́ :",
+      "translation": "чтобы прочесть в нём суть его мысли:",
+      "explanation": "Pour + инфинитив — «чтобы»; lire le fond de sa pensée — «прочесть суть мысли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Vous voulez, demanda-t-il, que je m’engage à commettre avec vous… même une illégalité ?",
+      "pronunciation": "— ву́ вуле́, дёма̃да-ти́ль, кё́ жё́ ма̃га́ж а́ комэ́тр авэ́к ву́… мэ́м ю́н илегалите́ ?",
+      "translation": "— Вы хотите, — спросил он, — чтобы я взялся совершить вместе с вами… даже беззаконие?",
+      "explanation": "Vous voulez que je m’engage — subjonctif после vouloir: «хотите, чтобы я обязался»; commettre — «совершить»; une illégalité — «беззаконие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Peut-être… avoua Shepard…",
+      "pronunciation": "— пёт-э́тр… авуа́ шэ́пэрд…",
+      "translation": "— Возможно… — признал Шепард…",
+      "explanation": "Peut-être — «возможно»; avoua — passé simple от avouer: «признался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le policeman baissa les yeux, considéra attentivement la pointe de ses souliers,",
+      "pronunciation": "лё́ поли́смэн бэса́ лэ́ иё́, ко̃сидера́ ата̃тивма́̃ ля́ пуэ́̃т дё́ сэ́ сулье́,",
+      "translation": "Полисмен опустил глаза, внимательно разглядывая носки своих башмаков,",
+      "explanation": "Baissa les yeux — «опустил глаза»; considéra attentivement — «внимательно рассмотрел»; la pointe de ses souliers — «носки башмаков».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "puis, relevant la tête, il déclara :",
+      "pronunciation": "пюи́, рёлёва́̃ ля́ тэ́т, и́ль деклара́ :",
+      "translation": "затем, подняв голову, заявил:",
+      "explanation": "Relevant la tête — «подняв голову»: participe présent; déclara — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Je suis assez ambitieux et désireux d’arriver rapidement",
+      "pronunciation": "— жё́ сюи́ асе́ а̃бисьё́ э́ дезирё́ дариве́ рапидма́̃",
+      "translation": "— Я довольно честолюбив и желаю быстро дослужиться",
+      "explanation": "Assez — «довольно»; ambitieux et désireux de — «честолюбив и желает»; d’arriver — «добраться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "au grade de « sergeant ». Votre protection me sera fort utile.",
+      "pronunciation": "о́ гра́д дё́ « сэржа́̃ ». во́тр протэксьо́̃ мё́ сёра́ фо́р юти́ль.",
+      "translation": "до звания «сержант». Ваше покровительство мне очень пригодится.",
+      "explanation": "Au grade de — «до звания»; me sera fort utile — будущее: «будет весьма полезно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Si je vous promets mon dévouement, pourrai-je compter sur vous à mon tour ?",
+      "pronunciation": "си́ жё́ ву́ промэ́ мо́̃ девума́̃, пурэ-жё́ ко̃те́ сю́р ву́ а́ мо́̃ ту́р ?",
+      "translation": "Если я обещаю вам преданность, смогу ли я в свою очередь рассчитывать на вас?",
+      "explanation": "Si + présent — условие; pourrai-je compter sur — «смогу ли рассчитывать на»; à mon tour — «в свою очередь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le détective sourit. Du geste, il interrompit le brave policeman : on pouvait compter du lui.",
+      "pronunciation": "лё́ детекти́в сури́. дю́ жэ́ст, и́ль э̃терэ̃пи́ лё́ бра́в поли́смэн : о́̃ пувэ́ ко̃те́ дю́ лю́и.",
+      "translation": "Детектив улыбнулся. Жестом он прервал славного полисмена: на него можно было рассчитывать.",
+      "explanation": "Du geste — «жестом»; interrompit — passé simple; on pouvait compter du lui — в оригинале опечатка вместо de lui: «на него можно было рассчитывать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Changeant alors de ton, le policeman interrogea : — Quand avez-vous besoin de moi, chef ?",
+      "pronunciation": "ша̃жа́̃ але́р дё́ то́̃, лё́ поли́смэн э̃терожеа́ : — ка́̃ авэ-ву́ бёзуэ́̃ дё́ муа́, шэ́ф ?",
+      "translation": "Меняя тон, полисмен спросил: — Когда я вам понадоблюсь, шеф?",
+      "explanation": "Changeant alors de ton — «меняя тогда тон»; avez-vous besoin de moi — «нуждаетесь ли вы во мне»; interrogea — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Dans sept jours et pour quarante-huit heures, particulièrement les 14 et 15 juin…",
+      "pronunciation": "— да́̃ сэ́т жу́р э́ пу́р кара̃т-юи́т ё́р, партикюльерма́̃ лэ́ като́рз э́ кэ́̃з жюэ́̃…",
+      "translation": "— Через семь дней и на сорок восемь часов, особенно 14 и 15 июня…",
+      "explanation": "Dans sept jours — «через семь дней»; quarante-huit heures — «сорок восемь часов»; particulièrement — «в особенности».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Les deux hommes allaient se quitter.",
+      "pronunciation": "лэ́ дё́ о́м алэ́ сё́ ките́.",
+      "translation": "Двое мужчин собирались расстаться.",
+      "explanation": "Allaient se quitter — «собирались расстаться»; les deux hommes — «двое мужчин».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Au moment où ils se séparèrent, le policeman lâcha un dernier mot :",
+      "pronunciation": "о́ мома́̃ у́ и́ль сё́ сепарэ́р, лё́ поли́смэн лаша́ э́̃ дэрнье́ мо́ :",
+      "translation": "В момент, когда они расставались, полисмен бросил последнее слово:",
+      "explanation": "Au moment où — «в момент, когда»; séparèrent — passé simple; lâcha un dernier mot — «обронил последнее слово».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— La nuit du 14 au 15 juin… c’est à cette date, n’est-ce pas,",
+      "pronunciation": "— ля́ нюи́ дю́ като́рз о́ кэ́̃з жюэ́̃… сэ́ а́ сэ́т да́т, нэ́с па́,",
+      "translation": "— В ночь с 14 на 15 июня… ведь именно к этой дате,",
+      "explanation": "La nuit du 14 au 15 juin — «ночь с 14 на 15 июня»; c’est à cette date — «именно к этой дате»; n’est-ce pas — «не так ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "que doit avoir lieu l’exécution de Garrick ?",
+      "pronunciation": "кё́ дуа́ авуа́р льё́ лэгзекюсьо́̃ дё́ гари́к ?",
+      "translation": "приурочена казнь Гаррика?",
+      "explanation": "Que doit avoir lieu l’exécution — «должна состояться казнь»; avoir lieu — «состояться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Shepard eut un haut-le-corps : décidément ce policeman était d’une rare intelligence,",
+      "pronunciation": "шэ́пэрд ю́ э́̃ о-лё-ко́р : десидема́̃ сё́ поли́смэн этэ́ дю́н ра́р э̃телижа́̃с,",
+      "translation": "Шепард вздрогнул: решительно, этот полисмен был редкого ума,",
+      "explanation": "Eut un haut-le-corps — «вздрогнул, отшатнулся»; décidément — «решительно»; d’une rare intelligence — «редкого ума».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "il comprenait à demi-mot… il devinait avant qu’on lui expliquât.",
+      "pronunciation": "и́ль ко̃прёнэ́ а́ дёми-мо́… и́ль дёвинэ́ ава́̃ ко́̃ лю́и эксплика́.",
+      "translation": "он понимал с полуслова… угадывал прежде, чем ему объясняли.",
+      "explanation": "À demi-mot — «с полуслова»; devinait avant qu’on lui expliquât — subjonctif imparfait: «угадывал раньше, чем объясняли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Oui, dit Shepard, c’est en effet, pour l’exécution de Garrick que j’ai besoin de vous.",
+      "pronunciation": "— уи́, ди́ шэ́пэрд, сэ́ а́̃ эфэ́, пу́р лэгзекюсьо́̃ дё́ гари́к кё́ жэ́ бёзуэ́̃ дё́ ву́.",
+      "translation": "— Да, — сказал Шепард, — именно для казни Гаррика вы мне и нужны.",
+      "explanation": "Oui, dit Shepard — «да, сказал Шепард»; c’est en effet pour — «действительно, именно для»; j’ai besoin de vous — «вы мне нужны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Puis il s’éloigna à grands pas,",
+      "pronunciation": "пюи́ и́ль елуаньа́ а́ гра́̃ па́,",
+      "translation": "Затем он удалился большими шагами,",
+      "explanation": "Puis il s’éloigna — «затем он удалился»; s’éloigna — passé simple; à grands pas — «большими шагами».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "cependant que le policeman demeuré immobile sur le trottoir",
+      "pronunciation": "сёпа̃да́̃ кё́ лё́ поли́смэн дёмёре́ имоби́ль сю́р лё́ тротуа́р",
+      "translation": "между тем как полисмен, оставшись неподвижно на тротуаре,",
+      "explanation": "Cependant que — «между тем как»; demeuré immobile — «оставшийся неподвижным»; sur le trottoir — «на тротуаре».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "souriait silencieusement en le regardant partir.",
+      "pronunciation": "суриэ́ сила̃сьёзма́̃ а́̃ лё́ рёгарда́̃ парти́р.",
+      "translation": "молча улыбался, глядя ему вслед.",
+      "explanation": "Souriait silencieusement — «молча улыбался»; en le regardant partir — «глядя, как он уходит». Конец главы.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "14": [
+      "като́рз",
+      "четырнадцать"
+    ],
+    "15": [
+      "кэ́̃з",
+      "пятнадцать"
+    ],
+    "allaient": [
+      "алэ́",
+      "собирались"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "ambitieux": [
+      "а̃бисьё́",
+      "честолюбивый"
+    ],
+    "assez": [
+      "асе́",
+      "довольно"
+    ],
+    "attentivement": [
+      "ата̃тивма́̃",
+      "внимательно"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez-vous": [
+      "авэ-ву́",
+      "имеете ли вы"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "avoua": [
+      "авуа́",
+      "признался"
+    ],
+    "baissa": [
+      "бэса́",
+      "опустил"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "brave": [
+      "бра́в",
+      "славный"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "changeant": [
+      "ша̃жа́̃",
+      "меняя"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "commettre": [
+      "комэ́тр",
+      "совершить"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимал"
+    ],
+    "compter": [
+      "ко̃те́",
+      "рассчитывать"
+    ],
+    "considéra": [
+      "ко̃сидера́",
+      "рассмотрел"
+    ],
+    "d'arriver": [
+      "дариве́",
+      "добраться"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "через; в"
+    ],
+    "date": [
+      "да́т",
+      "дата"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda-t-il": [
+      "дёма̃да-ти́ль",
+      "спросил он"
+    ],
+    "demeuré": [
+      "дёмёре́",
+      "оставшийся"
+    ],
+    "demi-mot": [
+      "дёми-мо́",
+      "полслова"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devinait": [
+      "дёвинэ́",
+      "угадывал"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "doit": [
+      "дуа́",
+      "должна"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "решительно"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил"
+    ],
+    "désireux": [
+      "дезирё́",
+      "желающий"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "dévouement": [
+      "девума́̃",
+      "преданность"
+    ],
+    "effet": [
+      "эфэ́",
+      "действительно"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел; eut un haut-le-corps — вздрогнул"
+    ],
+    "expliquât": [
+      "эксплика́",
+      "объяснили бы"
+    ],
+    "fond": [
+      "фо́̃",
+      "глубина, суть"
+    ],
+    "fort": [
+      "фо́р",
+      "весьма"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест"
+    ],
+    "grade": [
+      "гра́д",
+      "звание"
+    ],
+    "grands": [
+      "гра́̃",
+      "большие"
+    ],
+    "haut-le-corps": [
+      "о-лё-ко́р",
+      "вздрагивание"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "illégalité": [
+      "илегалите́",
+      "беззаконие"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "immobile": [
+      "имоби́ль",
+      "неподвижный"
+    ],
+    "intelligence": [
+      "э̃телижа́̃с",
+      "ум"
+    ],
+    "interrogea": [
+      "э̃терожеа́",
+      "спросил"
+    ],
+    "interrompit": [
+      "э̃терэ̃пи́",
+      "прервал"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juin": [
+      "жюэ́̃",
+      "июнь"
+    ],
+    "l'exécution": [
+      "лэгзекюсьо́̃",
+      "казнь"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lieu": [
+      "льё́",
+      "место; avoir lieu — состояться"
+    ],
+    "lire": [
+      "ли́р",
+      "читать"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "lâcha": [
+      "лаша́",
+      "бросил"
+    ],
+    "m'engage": [
+      "ма̃га́ж",
+      "обязуюсь"
+    ],
+    "me": [
+      "мё́",
+      "меня, мне"
+    ],
+    "moi": [
+      "муа́",
+      "я, меня"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "не так ли"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "on": [
+      "о́̃",
+      "можно, говорят"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "où": [
+      "у́",
+      "где; когда"
+    ],
+    "particulièrement": [
+      "партикюльерма́̃",
+      "в особенности"
+    ],
+    "partir": [
+      "парти́р",
+      "уходить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensée": [
+      "па̃се́",
+      "мысль"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "pointe": [
+      "пуэ́̃т",
+      "носок, остриё"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourrai-je": [
+      "пурэ-жё́",
+      "смогу ли я"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "promets": [
+      "промэ́",
+      "обещаю"
+    ],
+    "protection": [
+      "протэксьо́̃",
+      "покровительство"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "quarante-huit": [
+      "кара̃т-юи́т",
+      "сорок восемь"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quitter": [
+      "ките́",
+      "расстаться"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "rare": [
+      "ра́р",
+      "редкий"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "regardant": [
+      "рёгарда́̃",
+      "глядя"
+    ],
+    "relevant": [
+      "рёлёва́̃",
+      "поднимая"
+    ],
+    "s'éloigna": [
+      "елуаньа́",
+      "удалился"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "scruta": [
+      "скрюта́",
+      "пристально рассмотрел"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sept": [
+      "сэ́т",
+      "семь"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "sergeant": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silencieusement": [
+      "сила̃сьёзма́̃",
+      "молча"
+    ],
+    "souliers": [
+      "сулье́",
+      "башмаки"
+    ],
+    "souriait": [
+      "суриэ́",
+      "улыбался"
+    ],
+    "sourit": [
+      "сури́",
+      "улыбнулся"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "séparèrent": [
+      "сепарэ́р",
+      "расстались"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à mon tour — в свою очередь"
+    ],
+    "trottoir": [
+      "тротуа́р",
+      "тротуар"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "utile": [
+      "юти́ль",
+      "полезный"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez": [
+      "вуле́",
+      "хотите"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "иё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "scruta",
+      "pronunciation": "скрюта́",
+      "translation": "пристально рассмотрел",
+      "reversePrompt": "Пристально рассмотрел; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "scruta"
+    },
+    {
+      "original": "illégalité",
+      "pronunciation": "илегалите́",
+      "translation": "беззаконие",
+      "reversePrompt": "Беззаконие; существительное, ж. р.",
+      "reverseAnswer": "illégalité"
+    },
+    {
+      "original": "souliers",
+      "pronunciation": "сулье́",
+      "translation": "башмаки",
+      "reversePrompt": "Башмаки; существительное, м. р., мн. число.",
+      "reverseAnswer": "souliers"
+    },
+    {
+      "original": "ambitieux",
+      "pronunciation": "а̃бисьё́",
+      "translation": "честолюбивый",
+      "reversePrompt": "Честолюбивый; прилагательное, м. р.",
+      "reverseAnswer": "ambitieux"
+    },
+    {
+      "original": "désireux",
+      "pronunciation": "дезирё́",
+      "translation": "желающий",
+      "reversePrompt": "Желающий; прилагательное, м. р.",
+      "reverseAnswer": "désireux"
+    },
+    {
+      "original": "dévouement",
+      "pronunciation": "девума́̃",
+      "translation": "преданность",
+      "reversePrompt": "Преданность; существительное, м. р.",
+      "reverseAnswer": "dévouement"
+    },
+    {
+      "original": "interrompit",
+      "pronunciation": "э̃терэ̃пи́",
+      "translation": "прервал",
+      "reversePrompt": "Прервал; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "interrompit"
+    },
+    {
+      "original": "lâcha",
+      "pronunciation": "лаша́",
+      "translation": "бросил",
+      "reversePrompt": "Бросил, обронил; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "lâcha"
+    },
+    {
+      "original": "immobile",
+      "pronunciation": "имоби́ль",
+      "translation": "неподвижный",
+      "reversePrompt": "Неподвижный; прилагательное.",
+      "reverseAnswer": "immobile"
+    },
+    {
+      "original": "silencieusement",
+      "pronunciation": "сила̃сьёзма́̃",
+      "translation": "молча",
+      "reversePrompt": "Молча, тихо; наречие.",
+      "reverseAnswer": "silencieusement"
+    }
+  ],
+  "editorialExceptions": []
+}
