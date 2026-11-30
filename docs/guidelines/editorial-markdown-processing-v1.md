@@ -2,7 +2,7 @@
 
 The editable language source is `content/editorial/<book-id>/<chapter-id>/part-NN.md`.
 Use `docs/templates/language-content-v1.md` and `docs/guidelines/language-content-authoring-v1.md`.
-The application continues to consume validated JSON packages. Adding Markdown does not select content for publication.
+The application consumes validated JSON packages generated from the Markdown. Pushing new editorial Markdown to `main` starts the automated pipeline in [Current content publication process](../current-publication-process.md), which generates the package and pins it in `content/release.json`.
 
 ## Validate Without Writing
 
@@ -16,16 +16,16 @@ The default mode writes no files. It validates ordered headings, required fields
 The report includes the exact Markdown SHA-256, source SHA-256, computed source range, canonical package SHA-256, warnings, and proposed output path.
 Linguistic field text is preserved; only source matching uses whitespace compaction and glossary keys use the existing token normalization.
 
-## Generate a Package Explicitly
+## Generate a Package Manually
 
-After approving the Markdown revision:
+The publication workflow does this automatically for new parts. For local debugging only:
 
 ```sh
 python3 tools/import_editorial_markdown.py content/editorial/le-pendu-de-londres/le-pendu-de-londres-ch017/part-07.md --write
 ```
 
 This creates `content/packages/<book-id>/<chapter-id>/part-NN.json` only after validation and refuses to overwrite an existing file.
-The command does not commit, change `content/release.json`, edit source text, or publish content. Review the diff and commit the package separately. Do not edit generated language fields independently of the Markdown.
+The command does not commit, change `content/release.json`, edit source text, or publish content. Do not commit manually generated packages for normal additions: the workflow regenerates them and refuses to publish a part whose package already exists. Do not edit generated language fields independently of the Markdown.
 
 ## Strict v1 Contract
 
@@ -47,5 +47,6 @@ python3 -m unittest discover -s tests -p 'test_editorial_markdown.py' -v
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
-Existing CI already discovers `test_*.py`. Tests include isolated synthetic documents, CLI no-write/no-overwrite behavior, path safety, source continuity, invalid inputs, and conversion of committed editorial Markdown without writes.
-Commit importer code and tests separately from a generated content package. After the package commit passes CI, select it in `content/release.json` in a separate approved commit, then verify Preview and obtain acceptance.
+Tests include isolated synthetic documents, CLI no-write/no-overwrite behavior, path safety, source continuity, invalid inputs, and conversion of committed editorial Markdown without writes.
+
+Publication of new parts is performed by the workflow `Publish main editorial Markdown`: it accepts a commit only when every changed file is a new or modified `content/editorial/.../part-NN.md`, runs the repository and browser checks, and commits the package and pin itself. Corrections to already published parts are rejected. Preview verification and production deployment are separate steps; see [Current content publication process](../current-publication-process.md).
