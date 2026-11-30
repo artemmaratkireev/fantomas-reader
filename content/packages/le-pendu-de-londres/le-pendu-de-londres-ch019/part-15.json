@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 16348,
+    "end": 17478
+  },
+  "connectionNotes": [
+    "Mais, au fait, cela ne vous regarde pas…",
+    "— Vous avez raison, continua le policeman,",
+    "maintenant que j’y pense, je trouve ça surprenant…",
+    "Le policeman cligna des yeux, regarda fixement Shepard et, avec un léger sourire, lui demanda :",
+    "Полисмен спокойно говорит, что его не касается поездка Френча в Париж за госпожой Гаррик. Шепард ошеломлён: простак знает больше, чем должен. Растроганный виски, он выкладывает опасения, историю исчезновения Френча и кражу фотографий. Полисмен замечает, что Жюв с ним так и не связался, и Шепард признаёт, что это странно."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Vous avez raison, continua le policeman,",
+      "pronunciation": "— ву́ авэ́ рэзо́̃, ко̃тинюа́ лё́ поли́смэн,",
+      "translation": "— Вы правы, — продолжил полисмен, —",
+      "explanation": "Vous avez raison — «вы правы»; continua — passé simple от continuer; вставная фраза в середине реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "cela ne me regarde pas de savoir que French,",
+      "pronunciation": "сёла́ нё́ мё́ рёга́рд па́ дё́ савуа́р кё́ фрэ́нш,",
+      "translation": "меня это не касается — знать, что Френч,",
+      "explanation": "Cela ne me regarde pas — «меня это не касается»; de savoir que — «знать, что»; French — имя детектива.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "membre du Conseil des Cinq, était parti pour Paris",
+      "pronunciation": "ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к, этэ́ парти́ пу́р пари́",
+      "translation": "член Совета Пяти, уехал в Париж,",
+      "explanation": "Membre du Conseil des Cinq — «член Совета Пяти»; était parti — plus-que-parfait: «уехал, отправился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "afin de retrouver Mme Garrick, si toutefois celle-ci existait…",
+      "pronunciation": "афэ́̃ дё́ рётруве́ мада́м гари́к, си́ тутфуа́ сэль-си́ эгзистэ́…",
+      "translation": "чтобы найти госпожу Гаррик, если она вообще существовала…",
+      "explanation": "Afin de + инфинитив — «чтобы»; Mme = Madame; si toutefois celle-ci existait — «если она вообще существовала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Shepard, cette fois, regarda le policeman, les yeux ronds.",
+      "pronunciation": "шэ́пэрд, сэ́т фуа́, рёгарда́ лё́ поли́смэн, лэ́ иё́ ро́̃.",
+      "translation": "Шепард на этот раз вытаращил на полисмена глаза.",
+      "explanation": "Cette fois — «на этот раз»; les yeux ronds — «круглые глаза» (от удивления); regarda — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Décidément, cet homme n’était pas un imbécile…",
+      "pronunciation": "десидема́̃, сэ́т о́м нетэ́ па́ э́̃ э̃беси́ль…",
+      "translation": "Решительно, этот человек был не дурак…",
+      "explanation": "Décidément — «решительно, право»; n’était pas un imbécile — «не был глупцом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Il n’y avait pas lieu de faire de mystère avec lui…",
+      "pronunciation": "и́ль ни́ авэ́ па́ льё́ дё́ фэ́р дё́ мистэ́р авэ́к лю́и…",
+      "translation": "Не было причин делать из этого тайну…",
+      "explanation": "Il n’y avait pas lieu de + инфинитив — «не было повода»; faire de mystère — «делать тайну».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Shepard, alors, auquel le whisky déliait la langue,",
+      "pronunciation": "шэ́пэрд, але́р, окэ́ль лё́ уиски́ делиэ́ ля́ ла́̃г,",
+      "translation": "Шепард, у которого от виски развязался язык,",
+      "explanation": "Auquel le whisky déliait la langue — «которому виски развязывало язык»; auquel = à + lequel.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "d’autant plus qu’il se trouvait en tête à tête avec un subordonné sympathique,",
+      "pronunciation": "дота́̃ плю́ ки́ль сё́ труве́ а́̃ тэ́т а́ тэ́т авэ́к э́̃ сюбордоне́ сэ̃пати́к,",
+      "translation": "тем более что он был с глазу на глаз с симпатичным подчинённым,",
+      "explanation": "D’autant plus que — «тем более что»; en tête à tête — «с глазу на глаз»; un subordonné — подчинённый.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "confia au policier toutes ses appréhensions, toutes ses craintes.",
+      "pronunciation": "ко̃фья́ о́ полиси́е ту́т сэ́ апреа̃сьо́̃, ту́т сэ́ кра́̃т.",
+      "translation": "поведал полицейскому все свои опасения и страхи.",
+      "explanation": "Confia — passé simple от confier: «доверил»; toutes ses appréhensions, toutes ses craintes — «все опасения, все страхи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il lui racontait l’extraordinaire disparition de French,",
+      "pronunciation": "и́ль лю́и рако̃тэ́ лэкстраординэ́р диспарисьо́̃ дё́ фрэ́нш,",
+      "translation": "Он рассказывал ему о необыкновенном исчезновении Френча,",
+      "explanation": "Il lui racontait — «рассказывал ему»; l’extraordinaire disparition — «необыкновенное исчезновение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "le vol non moins surprenant des photographies",
+      "pronunciation": "лё́ во́ль но́̃ муэ́̃ сюрпрёна́̃ дэ́ фотографи́",
+      "translation": "о не менее удивительной краже фотографий,",
+      "explanation": "Le vol non moins surprenant — «не менее удивительная кража»; vol здесь — кража, а не полёт.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "découvertes par Mme Davis dans l’officine de Sigissimons…",
+      "pronunciation": "декуве́рт па́р мада́м дави́с да́̃ лофиси́н дё́ сижисимо́̃…",
+      "translation": "обнаруженных госпожой Дэвис в конторе Сижисимона…",
+      "explanation": "Découvertes par Mme Davis — «обнаруженных госпожой Дэвис»; l’officine de Sigissimons — «контора Сижисимона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Le policeman l’arrêta pour déclarer :",
+      "pronunciation": "лё́ поли́смэн ларета́ пу́р декларе́ :",
+      "translation": "Полисмен остановил его и заявил:",
+      "explanation": "L’arrêta — «остановил его»; pour déclarer — «чтобы заявить»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Dans toutes ces aventures, monsieur Shepard,",
+      "pronunciation": "— да́̃ ту́т сэ́ ава̃тю́р, мёсьё́ шэ́пэрд,",
+      "translation": "— Во всех этих приключениях, господин Шепард,",
+      "explanation": "Toutes ces aventures — «все эти приключения»; monsieur Shepard — обращение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "il ne me semble pas que vous ayez eu la moindre communication",
+      "pronunciation": "и́ль нё́ мё́ са́̃бль па́ кё́ ву́ эйе́ ю́ ля́ муэ́̃др комюникасьо́̃",
+      "translation": "мне кажется, у вас не было ни малейшей связи",
+      "explanation": "Il ne me semble pas que vous ayez eu — «мне не кажется, что у вас была» (сослагательное после semble pas); la moindre — «малейшая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "avec la personnalité policière que French, votre collègue,",
+      "pronunciation": "авэ́к ля́ пэрсоналите́ полисье́р кё́ фрэ́нш, во́тр коле́г,",
+      "translation": "с полицейской знаменитостью, к которой ваш коллега Френч",
+      "explanation": "La personnalité policière — «полицейская личность»; que French, votre collègue — «которую Френч, ваш коллега».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "était allé voir à Paris ?…",
+      "pronunciation": "этэ́ але́ вуа́р а́ пари́ ?…",
+      "translation": "поехал в Париж?…",
+      "explanation": "Était allé voir — plus-que-parfait: «поехал повидать»; Знак ?… — вопрос с многоточием.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Ce M. Juve, ce « fameux Juve », comme on dit,",
+      "pronunciation": "сё́ мёсьё́. жю́в, сё́ « фамё́ жю́в », ко́м о́̃ ди́,",
+      "translation": "Этот господин Жюв, «знаменитый Жюв», как говорят,",
+      "explanation": "Ce M. Juve — «этот господин Жюв» (M. = Monsieur); comme on dit — «как говорят».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ne s’est-il donc pas mis en relations avec vous ?…",
+      "pronunciation": "нё́ сэти́ль до́̃к па́ ми́ а́̃ рёласьо́̃ авэ́к ву́ ?…",
+      "translation": "разве не вступил с вами в связь?…",
+      "explanation": "Ne s’est-il donc pas mis en relations avec vous — «разве он не вышел на связь с вами»; mis — причастие от mettre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Ma foi non, répondit Shepard,",
+      "pronunciation": "— ма́ фуа́ но́̃, рэпо̃ди́ шэ́пэрд,",
+      "translation": "— Право, нет, — ответил Шепард, —",
+      "explanation": "Ma foi non — «право, нет»; répondit — passé simple от répondre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "maintenant que j’y pense, je trouve ça surprenant…",
+      "pronunciation": "мэ̃тёна́̃ кё́ жи́ па́̃с, жё́ тру́в са́ сюрпрёна́̃…",
+      "translation": "теперь, когда я об этом думаю, я нахожу это удивительным…",
+      "explanation": "Maintenant que j’y pense — «теперь, когда я об этом думаю»; je trouve ça surprenant — «нахожу это удивительным». Конец реплики и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "afin": [
+      "афэ́̃",
+      "чтобы; afin de — чтобы"
+    ],
+    "allé": [
+      "але́",
+      "пошёл"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "appréhensions": [
+      "апреа̃сьо́̃",
+      "опасения"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auquel": [
+      "окэ́ль",
+      "которому"
+    ],
+    "avait": [
+      "авэ́",
+      "было; il y avait — было"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aventures": [
+      "ава̃тю́р",
+      "приключения"
+    ],
+    "avez": [
+      "авэ́",
+      "имеете"
+    ],
+    "ayez": [
+      "эйе́",
+      "имели бы"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celle-ci": [
+      "сэль-си́",
+      "эта"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "collègue": [
+      "коле́г",
+      "коллега"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "communication": [
+      "комюникасьо́̃",
+      "связь"
+    ],
+    "confia": [
+      "ко̃фья́",
+      "доверил"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "continua": [
+      "ко̃тинюа́",
+      "продолжил"
+    ],
+    "craintes": [
+      "кра́̃т",
+      "страхи"
+    ],
+    "d'autant": [
+      "дота́̃",
+      "тем более"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "disparition": [
+      "диспарисьо́̃",
+      "исчезновение"
+    ],
+    "dit": [
+      "ди́",
+      "говорят"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "решительно"
+    ],
+    "déclarer": [
+      "декларе́",
+      "заявить"
+    ],
+    "découvertes": [
+      "декуве́рт",
+      "обнаруженные"
+    ],
+    "déliait": [
+      "делиэ́",
+      "развязывал"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "eu": [
+      "ю́",
+      "имел"
+    ],
+    "existait": [
+      "эгзистэ́",
+      "существовала"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fameux": [
+      "фамё́",
+      "знаменитый"
+    ],
+    "foi": [
+      "фуа́",
+      "вера; ma foi — право"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imbécile": [
+      "э̃беси́ль",
+      "глупец"
+    ],
+    "j'y": [
+      "жи́",
+      "je + y"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'arrêta": [
+      "ларета́",
+      "остановил его"
+    ],
+    "l'extraordinaire": [
+      "лэкстраординэ́р",
+      "необыкновенное"
+    ],
+    "l'officine": [
+      "лофиси́н",
+      "контора"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "langue": [
+      "ла́̃г",
+      "язык"
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lieu": [
+      "льё́",
+      "повод; il y a lieu — есть повод"
+    ],
+    "lui": [
+      "лю́и",
+      "ним"
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (сокращение M.)"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "me": [
+      "мё́",
+      "меня, мне"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член"
+    ],
+    "mis": [
+      "ми́",
+      "поставил"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа"
+    ],
+    "moindre": [
+      "муэ́̃др",
+      "малейший"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "mystère": [
+      "мистэ́р",
+      "тайна"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "non": [
+      "но́̃",
+      "нет; не"
+    ],
+    "on": [
+      "о́̃",
+      "говорят, мы"
+    ],
+    "par": [
+      "па́р",
+      "по, через"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "parti": [
+      "парти́",
+      "уехавший"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pense": [
+      "па́̃с",
+      "думаю"
+    ],
+    "personnalité": [
+      "пэрсоналите́",
+      "личность"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policier": [
+      "полиси́е",
+      "полицейский"
+    ],
+    "policière": [
+      "полисье́р",
+      "полицейская"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; в"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "racontait": [
+      "рако̃тэ́",
+      "рассказывал"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "правота; avoir raison — быть правым"
+    ],
+    "regarda": [
+      "рёгарда́",
+      "посмотрел"
+    ],
+    "regarde": [
+      "рёга́рд",
+      "касается"
+    ],
+    "relations": [
+      "рёласьо́̃",
+      "связи"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "ronds": [
+      "ро́̃",
+      "круглые"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил"
+    ],
+    "s'est-il": [
+      "сэти́ль",
+      "se + est-il"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sigissimons": [
+      "сижисимо́̃",
+      "Сижисимон"
+    ],
+    "subordonné": [
+      "сюбордоне́",
+      "подчинённый"
+    ],
+    "surprenant": [
+      "сюрпрёна́̃",
+      "удивительный"
+    ],
+    "sympathique": [
+      "сэ̃пати́к",
+      "симпатичный"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "trouvait": [
+      "труве́",
+      "находился"
+    ],
+    "trouve": [
+      "тру́в",
+      "нахожу"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова; tête à tête — с глазу на глаз"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vol": [
+      "во́ль",
+      "кража"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "whisky": [
+      "уиски́",
+      "виски"
+    ],
+    "yeux": [
+      "иё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "déliait",
+      "pronunciation": "делиэ́",
+      "translation": "развязывал",
+      "reversePrompt": "Развязывал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "déliait"
+    },
+    {
+      "original": "subordonné",
+      "pronunciation": "сюбордоне́",
+      "translation": "подчинённый",
+      "reversePrompt": "Подчинённый; существительное, м. р.",
+      "reverseAnswer": "subordonné"
+    },
+    {
+      "original": "appréhensions",
+      "pronunciation": "апреа̃сьо́̃",
+      "translation": "опасения",
+      "reversePrompt": "Опасения; существительное, ж. р., мн. число.",
+      "reverseAnswer": "appréhensions"
+    },
+    {
+      "original": "craintes",
+      "pronunciation": "кра́̃т",
+      "translation": "страхи",
+      "reversePrompt": "Страхи; существительное, ж. р., мн. число.",
+      "reverseAnswer": "craintes"
+    },
+    {
+      "original": "disparition",
+      "pronunciation": "диспарисьо́̃",
+      "translation": "исчезновение",
+      "reversePrompt": "Исчезновение; существительное, ж. р.",
+      "reverseAnswer": "disparition"
+    },
+    {
+      "original": "surprenant",
+      "pronunciation": "сюрпрёна́̃",
+      "translation": "удивительный",
+      "reversePrompt": "Удивительный; прилагательное.",
+      "reverseAnswer": "surprenant"
+    },
+    {
+      "original": "l’officine",
+      "pronunciation": "лофиси́н",
+      "translation": "контора",
+      "reversePrompt": "Контора; существительное, ж. р.",
+      "reverseAnswer": "l’officine"
+    },
+    {
+      "original": "communication",
+      "pronunciation": "комюникасьо́̃",
+      "translation": "связь",
+      "reversePrompt": "Связь, сообщение; существительное, ж. р.",
+      "reverseAnswer": "communication"
+    },
+    {
+      "original": "collègue",
+      "pronunciation": "коле́г",
+      "translation": "коллега",
+      "reversePrompt": "Коллега; существительное.",
+      "reverseAnswer": "collègue"
+    },
+    {
+      "original": "fameux",
+      "pronunciation": "фамё́",
+      "translation": "знаменитый",
+      "reversePrompt": "Знаменитый; прилагательное.",
+      "reverseAnswer": "fameux"
+    }
+  ],
+  "editorialExceptions": []
+}
