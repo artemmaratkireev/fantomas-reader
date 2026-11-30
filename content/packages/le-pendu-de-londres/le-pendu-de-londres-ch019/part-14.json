@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 15233,
+    "end": 16347
+  },
+  "connectionNotes": [
+    "qui, cependant, sont des gens ayant bien souvent soif.",
+    "Shepard et son compagnon, debout le long du comptoir, devisaient à voix basse.",
+    "Mais, au fait, cela ne vous regarde pas…",
+    "— Vous avez raison, continua le policeman, cela ne me regarde pas de savoir que French, membre du Conseil des Cinq, était parti pour Paris afin de retrouver Mme Garrick, si toutefois celle-ci existait…",
+    "Шепард и полисмен тихо беседуют у стойки. Шепард раздосадован, что не нашёл Бедо, но уверен, что тот в Лондоне. Полисмен делает вид простака и поддакивает, а потом спрашивает, зачем ищут Бедо. Шепард раздражённо объясняет: Бедо подозревают в исчезновении детектива Френча."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Shepard et son compagnon, debout le long du comptoir, devisaient à voix basse.",
+      "pronunciation": "шэ́пэрд э́ со́̃ ко̃панье́̃, дёбу́ лё́ ло́̃ дю́ ко̃туа́р, дёвизэ́ а́ вуа́ ба́с.",
+      "translation": "Шепард и его спутник, стоя у стойки, вполголоса беседовали.",
+      "explanation": "Debout le long du comptoir — «стоя у стойки»; devisaient — imparfait от deviser: «беседовали»; à voix basse — вполголоса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Shepard semblait ennuyé.",
+      "pronunciation": "шэ́пэрд са̃блэ́ а̃нюие́.",
+      "translation": "Шепард казался раздосадованным.",
+      "explanation": "Semblait + прилагательное — «казался»; ennuyé — «раздосадованный, огорчённый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Aucun résultat intéressant.",
+      "pronunciation": "око́̃ резюльта́ э̃терэса́̃.",
+      "translation": "Никаких интересных результатов.",
+      "explanation": "Aucun résultat intéressant — «никакого интересного результата»; назывной оборот без глагола.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "En dépit de ses efforts, il n’avait pu mettre la main",
+      "pronunciation": "а́̃ депи́ дё́ сэ́ эфо́р, и́ль навэ́ пю́ мэ́тр ля́ мэ́̃",
+      "translation": "Несмотря на все усилия, ему не удалось наложить руку",
+      "explanation": "En dépit de — «несмотря на»; il n’avait pu — plus-que-parfait от pouvoir: «не смог».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "sur le Bedeau qu’il recherchait depuis plusieurs jours.",
+      "pronunciation": "сю́р лё́ бёдо́ ки́ль рёшэршэ́ дёпюи́ плюзьё́р жу́р.",
+      "translation": "на Бедо, которого он разыскивал уже несколько дней.",
+      "explanation": "Mettre la main sur — «наложить руку на, поймать»; qu’il recherchait depuis — imparfait + depuis: «разыскивал уже».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "C’était vexant, mais la partie n’était pas perdue.",
+      "pronunciation": "сетэ́ вэкса́̃, мэ́ ля́ парти́ нетэ́ па́ пэрдю́.",
+      "translation": "Это было досадно, но партия не была проиграна.",
+      "explanation": "C’était vexant — «это было досадно»; la partie n’était pas perdue — «игра не проиграна» (переносно: ещё не всё потеряно).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Shepard avait sa conviction,",
+      "pronunciation": "шэ́пэрд авэ́ са́ ко̃виксьо́̃,",
+      "translation": "У Шепарда было своё убеждение,",
+      "explanation": "Avait sa conviction — «имел своё убеждение»; la conviction — убеждённость.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "en dépit de ce que lui avait déclaré Beaumôme,",
+      "pronunciation": "а́̃ депи́ дё́ сё́ кё́ лю́и авэ́ декларе́ бомо́м,",
+      "translation": "вопреки тому, что заявил ему Беомом,",
+      "explanation": "En dépit de ce que — «вопреки тому, что»; lui avait déclaré — plus-que-parfait: «заявил ему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que le Bedeau n’était pas à Paris, mais à Londres…",
+      "pronunciation": "кё́ лё́ бёдо́ нетэ́ па́ а́ пари́, мэ́ а́ ло́̃др…",
+      "translation": "что Бедо не в Париже, а в Лондоне…",
+      "explanation": "Que le Bedeau n’était pas à Paris, mais à Londres — придаточное после conviction: «не в Париже, а в Лондоне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Il exposait sa façon de voir avec un grand luxe de détails,",
+      "pronunciation": "и́ль экспозэ́ са́ фасо́̃ дё́ вуа́р авэ́к э́̃ гра́̃ лю́кс дё́ дета́й,",
+      "translation": "Он излагал свой взгляд с большим обилием подробностей,",
+      "explanation": "Exposait — imparfait; un grand luxe de détails — «большая роскошь подробностей», то есть «множество деталей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et le policeman, pendant ce temps,",
+      "pronunciation": "э́ лё́ поли́смэн, па̃да́̃ сё́ та́̃,",
+      "translation": "а полисмен тем временем,",
+      "explanation": "Pendant ce temps — «тем временем»; le policeman — подлежащее, продолжение в следующих фрагментах.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "tout en se grattant violemment la gorge",
+      "pronunciation": "ту́ а́̃ сё́ грата́̃ вьолама́̃ ля́ го́рж",
+      "translation": "с силой почёсывая горло,",
+      "explanation": "Tout en se grattant — «почёсывая себе»; violemment — «сильно»; la gorge — горло.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "comme quelqu’un qu’étoufferait un whisky trop fort,",
+      "pronunciation": "ко́м кэлкё́̃ кетуфрэ́ э́̃ уиски́ тро́ фо́р,",
+      "translation": "как человек, которого душит слишком крепкое виски,",
+      "explanation": "Comme quelqu’un qu’étoufferait — условное наклонение: «как тот, кого душило бы»; whisky trop fort — «слишком крепкое виски».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "prenait l’air d’un imbécile qui approuve de temps à autre,",
+      "pronunciation": "прёнэ́ лэ́р дэ́̃ э̃беси́ль ки́ апру́в дё́ та́̃ а́ о́тр,",
+      "translation": "принимал вид глупца, который время от времени одобряет",
+      "explanation": "Prenait l’air de — «принимал вид»; de temps à autre — «время от времени»; approuve — «одобряет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "par des hochements de tête, les pronostics et déductions de son chef…",
+      "pronunciation": "па́р дэ́ ошма́̃ дё́ тэ́т, лэ́ проности́к э́ дедюксьо́̃ дё́ со́̃ шэ́ф…",
+      "translation": "кивками головы прогнозы и выводы своего начальника…",
+      "explanation": "Par des hochements de tête — «кивками головы»; les pronostics et déductions — «прогнозы и выводы»; son chef — его начальник.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Mais, interrogea-t-il enfin, pourquoi recherchez-vous ce Bedeau ?",
+      "pronunciation": "— мэ́, э̃терожеа-ти́ль а̃фэ́̃, пуркуа́ рёшэрше-ву́ сё́ бёдо́ ?",
+      "translation": "— Но почему же, — наконец спросил он, — вы разыскиваете этого Бедо?",
+      "explanation": "Interrogea-t-il — passé simple с инверсией: «спросил он»; pourquoi recherchez-vous — «почему вы ищете»; ce Bedeau — «этот Бедо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Shepard toisa le policeman.",
+      "pronunciation": "шэ́пэрд туаза́ лё́ поли́смэн.",
+      "translation": "Шепард смерил полисмена взглядом.",
+      "explanation": "Toisa — passé simple от toiser: «смерил взглядом»; le policeman — прямое дополнение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Quelle question idiote. Il répondit néanmoins :",
+      "pronunciation": "кэ́ль кэстьо́̃ идьо́т. и́ль рэпо̃ди́ неа̃муэ́̃ :",
+      "translation": "Какой глупый вопрос. Но всё же ответил:",
+      "explanation": "Quelle question idiote — «какой глупый вопрос»; néanmoins — «тем не менее»; répondit — passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Parbleu, j’ai mes raisons pour croire que cet individu est coupable",
+      "pronunciation": "— парблё́, жэ́ мэ́ рэзо́̃ пу́р круа́р кё́ сэ́т э̃дивидю́ э́ купа́бль",
+      "translation": "— Ещё бы, у меня есть основания считать, что этот тип виновен",
+      "explanation": "Parbleu — «ещё бы, разумеется»; j’ai mes raisons pour croire que — «у меня есть причины полагать, что»; coupable — виновен.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "d’avoir fait disparaître un détective de nos collègues…",
+      "pronunciation": "давуа́р фэ́ диспарэ́тр э́̃ детекти́в дё́ но́ коле́г…",
+      "translation": "в том, что заставил исчезнуть одного детектива из наших коллег…",
+      "explanation": "Avoir fait disparaître — «заставил исчезнуть, устранил»; un détective de nos collègues — «детектив из числа наших коллег».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "le détective French, qui était en mission en France pour retrouver…",
+      "pronunciation": "лё́ детекти́в фрэ́нш, ки́ этэ́ а́̃ мисьо́̃ а́̃ фра́̃с пу́р рётруве́…",
+      "translation": "детектива Френча, который был в командировке во Франции, чтобы найти…",
+      "explanation": "Qui était en mission en France — «который был в командировке во Франции»; pour retrouver — «чтобы найти» (фраза обрывается).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Mais, au fait, cela ne vous regarde pas…",
+      "pronunciation": "мэ́, о́ фэ́, сёла́ нё́ ву́ рёга́рд па́…",
+      "translation": "Впрочем, к слову, вас это не касается…",
+      "explanation": "Au fait — «кстати, к слову»; cela ne vous regarde pas — «это вас не касается». Конец реплики и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "approuve": [
+      "апру́в",
+      "одобряет"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aucun": [
+      "око́̃",
+      "никакой"
+    ],
+    "autre": [
+      "о́тр",
+      "другой; de temps à autre — время от времени"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "basse": [
+      "ба́с",
+      "низкий"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "c'était": [
+      "сетэ́",
+      "это было"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "collègues": [
+      "коле́г",
+      "коллеги"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "спутник"
+    ],
+    "comptoir": [
+      "ко̃туа́р",
+      "стойка"
+    ],
+    "conviction": [
+      "ко̃виксьо́̃",
+      "убеждение"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновен"
+    ],
+    "croire": [
+      "круа́р",
+      "думать"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "debout": [
+      "дёбу́",
+      "стоя"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devisaient": [
+      "дёвизэ́",
+      "беседовали"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclaré": [
+      "декларе́",
+      "заявил"
+    ],
+    "déductions": [
+      "дедюксьо́̃",
+      "выводы"
+    ],
+    "dépit": [
+      "депи́",
+      "досада; en dépit de — несмотря на"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "efforts": [
+      "эфо́р",
+      "усилия"
+    ],
+    "en": [
+      "а́̃",
+      "в; по"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "ennuyé": [
+      "а̃нюие́",
+      "раздосадованный"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exposait": [
+      "экспозэ́",
+      "излагал"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ, манера"
+    ],
+    "fort": [
+      "фо́р",
+      "крепкий"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "gorge": [
+      "го́рж",
+      "горло"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "grattant": [
+      "грата́̃",
+      "почёсывая"
+    ],
+    "hochements": [
+      "ошма́̃",
+      "кивки"
+    ],
+    "idiote": [
+      "идьо́т",
+      "глупый"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imbécile": [
+      "э̃беси́ль",
+      "глупец"
+    ],
+    "individu": [
+      "э̃дивидю́",
+      "субъект"
+    ],
+    "interrogea-t-il": [
+      "э̃терожеа-ти́ль",
+      "спросил он"
+    ],
+    "intéressant": [
+      "э̃терэса́̃",
+      "интересный"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'air": [
+      "лэ́р",
+      "вид"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "long": [
+      "ло́̃",
+      "вдоль; le long de — вдоль"
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "luxe": [
+      "лю́кс",
+      "роскошь"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "положить; mettre la main sur — наложить руку на"
+    ],
+    "mission": [
+      "мисьо́̃",
+      "задание"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "nos": [
+      "но́",
+      "наши"
+    ],
+    "néanmoins": [
+      "неа̃муэ́̃",
+      "тем не менее"
+    ],
+    "par": [
+      "па́р",
+      "по, через"
+    ],
+    "parbleu": [
+      "парблё́",
+      "ещё бы"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "partie": [
+      "парти́",
+      "партия, игра"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "во время"
+    ],
+    "perdue": [
+      "пэрдю́",
+      "проигранная"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "для, чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prenait": [
+      "прёнэ́",
+      "принимал"
+    ],
+    "pronostics": [
+      "проности́к",
+      "прогнозы"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "qu'étoufferait": [
+      "кетуфрэ́",
+      "que + étoufferait"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelqu'un": [
+      "кэлкё́̃",
+      "кто-то"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "raisons": [
+      "рэзо́̃",
+      "причины"
+    ],
+    "recherchait": [
+      "рёшэршэ́",
+      "разыскивал"
+    ],
+    "recherchez-vous": [
+      "рёшэрше-ву́",
+      "разыскиваете ли вы"
+    ],
+    "regarde": [
+      "рёга́рд",
+      "касается"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил"
+    ],
+    "résultat": [
+      "резюльта́",
+      "результат"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казался"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "toisa": [
+      "туаза́",
+      "смерил взглядом"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout en — в то время как"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "vexant": [
+      "вэкса́̃",
+      "досадный"
+    ],
+    "violemment": [
+      "вьолама́̃",
+      "сильно"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "whisky": [
+      "уиски́",
+      "виски"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "devisaient",
+      "pronunciation": "дёвизэ́",
+      "translation": "беседовали",
+      "reversePrompt": "Беседовали; imparfait, 3-е лицо мн. числа.",
+      "reverseAnswer": "devisaient"
+    },
+    {
+      "original": "ennuyé",
+      "pronunciation": "а̃нюие́",
+      "translation": "раздосадованный",
+      "reversePrompt": "Раздосадованный; причастие/прилагательное.",
+      "reverseAnswer": "ennuyé"
+    },
+    {
+      "original": "vexant",
+      "pronunciation": "вэкса́̃",
+      "translation": "досадный",
+      "reversePrompt": "Досадный; прилагательное.",
+      "reverseAnswer": "vexant"
+    },
+    {
+      "original": "conviction",
+      "pronunciation": "ко̃виксьо́̃",
+      "translation": "убеждение",
+      "reversePrompt": "Убеждение; существительное, ж. р.",
+      "reverseAnswer": "conviction"
+    },
+    {
+      "original": "grattant",
+      "pronunciation": "грата́̃",
+      "translation": "почёсывая",
+      "reversePrompt": "Почёсывая; participe présent.",
+      "reverseAnswer": "grattant"
+    },
+    {
+      "original": "hochements",
+      "pronunciation": "ошма́̃",
+      "translation": "кивки",
+      "reversePrompt": "Кивки; существительное, м. р., мн. число.",
+      "reverseAnswer": "hochements"
+    },
+    {
+      "original": "pronostics",
+      "pronunciation": "проности́к",
+      "translation": "прогнозы",
+      "reversePrompt": "Прогнозы; существительное, м. р., мн. число.",
+      "reverseAnswer": "pronostics"
+    },
+    {
+      "original": "toisa",
+      "pronunciation": "туаза́",
+      "translation": "смерил взглядом",
+      "reversePrompt": "Смерил взглядом; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "toisa"
+    },
+    {
+      "original": "coupable",
+      "pronunciation": "купа́бль",
+      "translation": "виновный",
+      "reversePrompt": "Виновный; прилагательное.",
+      "reverseAnswer": "coupable"
+    },
+    {
+      "original": "collègues",
+      "pronunciation": "коле́г",
+      "translation": "коллеги",
+      "reversePrompt": "Коллеги; существительное, м. р., мн. число.",
+      "reverseAnswer": "collègues"
+    }
+  ],
+  "editorialExceptions": []
+}
