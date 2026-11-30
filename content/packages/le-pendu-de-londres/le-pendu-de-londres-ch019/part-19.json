@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 19,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 20490,
+    "end": 21507
+  },
+  "connectionNotes": [
+    "dit à son compagnon :",
+    "— Écoutez, policeman, un vieux dicton anglais",
+    "mais je ne lui dirai pas à quelle besogne…",
+    "Le policeman scruta du regard le visage de Shepard pour bien lire le fond de sa pensée :",
+    "Прощаясь, Шепард хвалит полисмена за ценные сведения о французской колонии и просит о новой услуге: помочь спасти невиновного, который к тому же коллега. Полисмен загадочно соглашается быть к его услугам, а Шепард уточняет, что ему нужен почти партнёр, и обещает уладить дело с бригадиром, не раскрывая цели."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Écoutez, policeman, un vieux dicton anglais",
+      "pronunciation": "— екуте́, поли́смэн, э́̃ вьё́ дикто́̃ а̃глэ́",
+      "translation": "— Послушайте, полисмен, старая английская поговорка",
+      "explanation": "Écoutez — повелительное наклонение: «послушайте»; un vieux dicton anglais — «старая английская поговорка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "prétend que pour exercer votre métier,",
+      "pronunciation": "прета́̃ кё́ пу́р эгзэрсе́ во́тр метье́,",
+      "translation": "утверждает, что для вашего ремесла",
+      "explanation": "Prétend que — «утверждает, что»; exercer votre métier — «заниматься вашим ремеслом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il faut être à la fois grand et bête…",
+      "pronunciation": "и́ль фо́ э́тр а́ ля́ фуа́ гра́̃ э́ бэ́т…",
+      "translation": "нужно быть одновременно высоким и глупым…",
+      "explanation": "Il faut + инфинитив — «нужно»; à la fois — «одновременно»; bête — «глупый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "or, vous n’êtes ni l’un ni l’autre",
+      "pronunciation": "о́р, ву́ нэ́т ни́ лэ́̃ ни́ ло́тр",
+      "translation": "но вы ни то ни другое",
+      "explanation": "Ni l’un ni l’autre — «ни то ни другое»; or — «между тем, а».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et, sans que je sache d’où vous tenez vos renseignements",
+      "pronunciation": "э́, са́̃ кё́ жё́ са́ш ду́ ву́ тёне́ во́ ра̃сэньёма́̃",
+      "translation": "и, не зная, откуда вы берёте свои сведения",
+      "explanation": "Sans que + subjonctif — «не зная, чтобы»; je sache — subjonctif от savoir; d’où — «откуда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "– ce qui ne me regarde pas mais fait honneur à vos capacités –",
+      "pronunciation": "– сё́ ки́ нё́ мё́ рёга́рд па́ мэ́ фэ́ оне́р а́ во́ капасите́ –",
+      "translation": "– что меня не касается, но делает честь вашим способностям –",
+      "explanation": "Ce qui ne me regarde pas — «что меня не касается»; fait honneur à — «делает честь»; capacités — «способности».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "j’estime qu’en me renseignant sur cette colonie française",
+      "pronunciation": "жэсти́м ка́̃ мё́ ра̃сэнья́̃ сю́р сэ́т колони́ фра̃сэ́з",
+      "translation": "я считаю, что, расспрашивая обо всей этой французской колонии,",
+      "explanation": "J’estime que — «я считаю, что»; en me renseignant — «информируя меня»: герундий.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "vous m’avez rendu cette nuit un signalé service…",
+      "pronunciation": "ву́ мавэ́ ра̃дю́ сэ́т нюи́ э́̃ синьяле́ сэрви́с…",
+      "translation": "вы оказали мне этой ночью выдающуюся услугу…",
+      "explanation": "Vous m’avez rendu un service — «вы оказали мне услугу»; signalé — «выдающийся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Je veux que vous m’en rendiez un autre.",
+      "pronunciation": "жё́ вё́ кё́ ву́ ма́̃ ра̃дье́ э́̃ о́тр.",
+      "translation": "Я хочу, чтобы вы оказали мне ещё одну.",
+      "explanation": "Je veux que + subjonctif — «я хочу, чтобы»; rendiez — subjonctif imparfait: «оказали бы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Les bons comptes ensuite feront de bons amis…",
+      "pronunciation": "лэ́ бо́̃ ко́̃т а̃сюи́т фёро́̃ дё́ бо́̃ ами́…",
+      "translation": "Хорошие расчёты потом сделают хороших друзей…",
+      "explanation": "Les bons comptes font les bons amis — пословица: «чистые счёты — крепкая дружба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Vous pourrez espérer ma protection…",
+      "pronunciation": "ву́ пурэ́ эспере́ ма́ протэксьо́̃…",
+      "translation": "Вы сможете рассчитывать на моё покровительство…",
+      "explanation": "Pourrez espérer — «сможете надеяться»; ma protection — «моё покровительство».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Policeman, êtes-vous disposé à m’aider de votre mieux",
+      "pronunciation": "поли́смэн, этэ-ву́ диспозе́ а́ мэде́ дё́ во́тр мьё́",
+      "translation": "Полисмен, готовы ли вы помочь мне, чем можете,",
+      "explanation": "Êtez-vous disposé à + инфинитив — «готовы ли вы»; de votre mieux — «как можете лучше».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "pour sauver un innocent qui est en même temps un collègue ?",
+      "pronunciation": "пу́р сове́ э́̃ иноса́̃ ки́ э́ а́̃ мэ́м та́̃ э́̃ коле́г ?",
+      "translation": "чтобы спасти невиновного, который вместе с тем и коллега?",
+      "explanation": "Sauver un innocent — «спасти невиновного»; en même temps — «в то же время».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Énigmatique, le policeman répondit :",
+      "pronunciation": "энигмати́к, лё́ поли́смэн рэпо̃ди́ :",
+      "translation": "Загадочно ответил полисмен:",
+      "explanation": "Énigmatique — «загадочный»; répondit — passé simple от répondre.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Chef, je serai toujours à votre disposition.",
+      "pronunciation": "— шэ́ф, жё́ сёрэ́ тужу́р а́ во́тр диспозисьо́̃.",
+      "translation": "— Шеф, я всегда к вашим услугам.",
+      "explanation": "À votre disposition — «в вашем распоряжении»; serai — будущее время от être.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Il faut être mieux qu’à ma disposition, policeman.",
+      "pronunciation": "— и́ль фо́ э́тр мьё́ ка́ ма́ диспозисьо́̃, поли́смэн.",
+      "translation": "— Нужно быть больше, чем просто к моим услугам, полисмен.",
+      "explanation": "Mieux qu’à ma disposition — «лучше, чем в моём распоряжении»; смысл: нужен не подчинённый, а почти партнёр.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Il faut être presque mon associé…",
+      "pronunciation": "и́ль фо́ э́тр прэ́ск мо́̃ асосье́…",
+      "translation": "Нужно быть почти моим партнёром…",
+      "explanation": "Il faut être presque mon associé — «нужно быть почти моим партнёром».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Je vous ai prévenu qu’il s’agissait d’une affaire délicate,",
+      "pronunciation": "жё́ ву́ э́ прэвёню́ ки́ль сажисэ́ дю́н афэ́р делика́т,",
+      "translation": "Я предупредил вас, что речь идёт о деликатном деле,",
+      "explanation": "Je vous ai prévenu — «я вас предупредил»; il s’agissait de — «речь шла о»; une affaire délicate — «деликатное дело».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "puis-je compter que vous m’aiderez ?",
+      "pronunciation": "пюи-жё́ ко̃те́ кё́ ву́ мэдрэ́ ?",
+      "translation": "могу ли я рассчитывать, что вы мне поможете?",
+      "explanation": "Puis-je compter que — инверсия: «могу ли я рассчитывать, что»; m’aiderez — будущее от aider.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Naturellement, j’obtiendrai de votre chef de brigade",
+      "pronunciation": "натюрэльма́̃, жоптье̃дрэ́ дё́ во́тр шэ́ф дё́ брига́д",
+      "translation": "Разумеется, я получу от вашего бригадира",
+      "explanation": "Naturellement — «разумеется»; j’obtiendrai — будущее от obtenir: «получу»; chef de brigade — «начальник бригады».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "l’autorisation de vous employer,",
+      "pronunciation": "лоторизасьо́̃ дё́ ву́ а̃плуаие́,",
+      "translation": "разрешение использовать вас,",
+      "explanation": "L’autorisation de vous employer — «разрешение использовать вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "mais je ne lui dirai pas à quelle besogne…",
+      "pronunciation": "мэ́ жё́ нё́ лю́и дирэ́ па́ а́ кэ́ль бёзо́нь…",
+      "translation": "но не скажу ему, для какой работы…",
+      "explanation": "Je ne lui dirai pas — «я ему не скажу»; à quelle besogne — «для какой работы». Конец реплики и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "ai": [
+      "э́",
+      "имею"
+    ],
+    "amis": [
+      "ами́",
+      "друзья"
+    ],
+    "anglais": [
+      "а̃глэ́",
+      "английский"
+    ],
+    "associé": [
+      "асосье́",
+      "партнёр"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "besogne": [
+      "бёзо́нь",
+      "работа"
+    ],
+    "bons": [
+      "бо́̃",
+      "хорошие"
+    ],
+    "brigade": [
+      "брига́д",
+      "бригада"
+    ],
+    "bête": [
+      "бэ́т",
+      "глупый"
+    ],
+    "capacités": [
+      "капасите́",
+      "способности"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "collègue": [
+      "коле́г",
+      "коллега"
+    ],
+    "colonie": [
+      "колони́",
+      "колония"
+    ],
+    "compter": [
+      "ко̃те́",
+      "рассчитывать"
+    ],
+    "comptes": [
+      "ко́̃т",
+      "счета"
+    ],
+    "d'où": [
+      "ду́",
+      "откуда"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dicton": [
+      "дикто́̃",
+      "поговорка"
+    ],
+    "dirai": [
+      "дирэ́",
+      "скажу"
+    ],
+    "disposition": [
+      "диспозисьо́̃",
+      "распоряжение"
+    ],
+    "disposé": [
+      "диспозе́",
+      "расположенный"
+    ],
+    "délicate": [
+      "делика́т",
+      "деликатное"
+    ],
+    "employer": [
+      "а̃плуаие́",
+      "использовать"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "затем"
+    ],
+    "espérer": [
+      "эспере́",
+      "надеяться"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exercer": [
+      "эгзэрсе́",
+      "исполнять"
+    ],
+    "fait": [
+      "фэ́",
+      "делает"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "feront": [
+      "фёро́̃",
+      "сделают"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; à la fois — одновременно"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "французская"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "honneur": [
+      "оне́р",
+      "честь"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "j'estime": [
+      "жэсти́м",
+      "считаю"
+    ],
+    "j'obtiendrai": [
+      "жоптье̃дрэ́",
+      "получу"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'autorisation": [
+      "лоторизасьо́̃",
+      "разрешение"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "другой"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "один из двух"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "лю́и",
+      "ему"
+    ],
+    "m'aider": [
+      "мэде́",
+      "помочь мне"
+    ],
+    "m'aiderez": [
+      "мэдрэ́",
+      "поможете мне"
+    ],
+    "m'avez": [
+      "мавэ́",
+      "me + avez"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "меня, мне"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "métier": [
+      "метье́",
+      "ремесло"
+    ],
+    "même": [
+      "мэ́м",
+      "самый"
+    ],
+    "n'êtes": [
+      "нэ́т",
+      "ne + êtes"
+    ],
+    "naturellement": [
+      "натюрэльма́̃",
+      "разумеется"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "ni": [
+      "ни́",
+      "ни"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "or": [
+      "о́р",
+      "между тем"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pourrez": [
+      "пурэ́",
+      "сможете"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "protection": [
+      "протэксьо́̃",
+      "покровительство"
+    ],
+    "prétend": [
+      "прета́̃",
+      "утверждает"
+    ],
+    "prévenu": [
+      "прэвёню́",
+      "предупредил"
+    ],
+    "puis-je": [
+      "пюи-жё́",
+      "могу ли я"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "qui": [
+      "ки́",
+      "что; который"
+    ],
+    "regarde": [
+      "рёга́рд",
+      "касается"
+    ],
+    "rendiez": [
+      "ра̃дье́",
+      "оказали бы"
+    ],
+    "rendu": [
+      "ра̃дю́",
+      "оказали"
+    ],
+    "renseignant": [
+      "ра̃сэнья́̃",
+      "информируя"
+    ],
+    "renseignements": [
+      "ра̃сэньёма́̃",
+      "сведения"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил"
+    ],
+    "s'agissait": [
+      "сажисэ́",
+      "речь шла"
+    ],
+    "sache": [
+      "са́ш",
+      "знал бы"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "serai": [
+      "сёрэ́",
+      "буду"
+    ],
+    "service": [
+      "сэрви́с",
+      "услуга"
+    ],
+    "signalé": [
+      "синьяле́",
+      "выдающийся"
+    ],
+    "sur": [
+      "сю́р",
+      "о, на"
+    ],
+    "temps": [
+      "та́̃",
+      "время; en même temps — в то же время"
+    ],
+    "tenez": [
+      "тёне́",
+      "получаете"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vieux": [
+      "вьё́",
+      "старый"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "écoutez": [
+      "екуте́",
+      "слушайте"
+    ],
+    "énigmatique": [
+      "энигмати́к",
+      "загадочный"
+    ],
+    "êtes-vous": [
+      "этэ-ву́",
+      "являетесь ли вы"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "exercer",
+      "pronunciation": "эгзэрсе́",
+      "translation": "заниматься",
+      "reversePrompt": "Заниматься, исполнять; глагол, инфинитив.",
+      "reverseAnswer": "exercer"
+    },
+    {
+      "original": "métier",
+      "pronunciation": "метье́",
+      "translation": "ремесло",
+      "reversePrompt": "Ремесло, профессия; существительное, м. р.",
+      "reverseAnswer": "métier"
+    },
+    {
+      "original": "bête",
+      "pronunciation": "бэ́т",
+      "translation": "глупый",
+      "reversePrompt": "Глупый; прилагательное.",
+      "reverseAnswer": "bête"
+    },
+    {
+      "original": "renseignements",
+      "pronunciation": "ра̃сэньёма́̃",
+      "translation": "сведения",
+      "reversePrompt": "Сведения; существительное, м. р., мн. число.",
+      "reverseAnswer": "renseignements"
+    },
+    {
+      "original": "capacités",
+      "pronunciation": "капасите́",
+      "translation": "способности",
+      "reversePrompt": "Способности; существительное, ж. р., мн. число.",
+      "reverseAnswer": "capacités"
+    },
+    {
+      "original": "signalé",
+      "pronunciation": "синьяле́",
+      "translation": "выдающийся",
+      "reversePrompt": "Выдающийся; прилагательное, м. р.",
+      "reverseAnswer": "signalé"
+    },
+    {
+      "original": "disposé",
+      "pronunciation": "диспозе́",
+      "translation": "готовый",
+      "reversePrompt": "Готовый, расположенный; прилагательное, м. р.",
+      "reverseAnswer": "disposé"
+    },
+    {
+      "original": "sauver",
+      "pronunciation": "сове́",
+      "translation": "спасти",
+      "reversePrompt": "Спасти; глагол, инфинитив.",
+      "reverseAnswer": "sauver"
+    },
+    {
+      "original": "associé",
+      "pronunciation": "асосье́",
+      "translation": "партнёр",
+      "reversePrompt": "Партнёр; существительное, м. р.",
+      "reverseAnswer": "associé"
+    },
+    {
+      "original": "besogne",
+      "pronunciation": "бёзо́нь",
+      "translation": "работа",
+      "reversePrompt": "Работа, задача; существительное, ж. р.",
+      "reverseAnswer": "besogne"
+    }
+  ],
+  "editorialExceptions": []
+}
