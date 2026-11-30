@@ -1267,7 +1267,7 @@ soucieux
 #### Reverse Exam Prompt
 Встревоженный; прилагательное.
 #### Reverse Exam Answer
-réfléchir
+soucieux
 
 ## Editorial Exceptions
 None
