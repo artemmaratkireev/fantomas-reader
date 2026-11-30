@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 13078,
+    "end": 14078
+  },
+  "connectionNotes": [
+    "Tu dois savoir ousqu’elle a cavalé ? Jaspine…",
+    "Subjugué, Beaumôme répondit sans barguigner :",
+    "— Policeman ?",
+    "L’interpellé rompit aussitôt l’entretien qu’il avait avec Beaumôme, laissant libre l’apache étonné de tant de condescendance, puis, à pas pressés, descendit l’escalier pour rejoindre son chef…",
+    "Беомом, подчинившись, рассказывает, что Нини вернулась пьяная около полуночи, а в два часа кричала, потому что у неё пропал ребёнок. Он считает, что мальчика украл кто-то посторонний, а мать теперь гоняется за ним. Разговор прерывается: снизу зовёт Шепард."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Subjugué, Beaumôme répondit sans barguigner :",
+      "pronunciation": "сюбжюге́, бомо́м рэпо̃ди́ са́̃ баргинье́ :",
+      "translation": "Покорённый, Беомом без колебаний ответил:",
+      "explanation": "Subjugué — «покорённый» (причастие); répondit — passé simple; sans barguigner — «без колебаний» (barguigner — мяться).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— La Nini, fit-il lentement, comme à regret, all’ s’est pourtant ramenée ici ce soir,",
+      "pronunciation": "— ля́ нини́, фи-ти́ль ла̃тёма́̃, ко́м а́ рёгрэ́, а́л сэ́ пурта́̃ рамёне́ иси́ сё́ суа́р,",
+      "translation": "— Нини, — медленно, словно нехотя, сказал он, — она всё же вернулась сюда сегодня вечером,",
+      "explanation": "Fit-il — passé simple с инверсией: «сказал он»; comme à regret — «словно с неохотой»; all’ = elle (жаргон); s’est ramenée — «вернулась, притащилась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "vers les douze plombes… même qu’elle était fin saoule…",
+      "pronunciation": "вэ́р лэ́ ду́з пло́̃б… мэ́м кэ́ль этэ́ фэ́̃ су́ль…",
+      "translation": "около двенадцати часов… да ещё в стельку пьяная…",
+      "explanation": "Les douze plombes — жарг. «двенадцать часов»; même que — «да ещё»; fin saoule — «вдрызг пьяная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Puis, comme ça sur le coup de deux heures,",
+      "pronunciation": "пюи́, ко́м са́ сю́р лё́ ку́ дё́ дё́ ё́р,",
+      "translation": "Потом, около двух часов ночи,",
+      "explanation": "Puis — потом; sur le coup de deux heures — «ровно в два часа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "on l’a entendue qui gueulait tant que ça peut…",
+      "pronunciation": "о́̃ ла́ а̃та̃дю́ ки́ гёлэ́ та́̃ кё́ са́ пё́…",
+      "translation": "слышно было, как она орёт во всю глотку…",
+      "explanation": "On l’a entendue qui gueulait — «её слышали, как она орала»; tant que ça peut — «изо всех сил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Pourquoi ?",
+      "pronunciation": "— пуркуа́ ?",
+      "translation": "— Почему?",
+      "explanation": "Pourquoi ? — «почему?». Знак ? отделён пробелом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Est-ce que je sais, moi…",
+      "pronunciation": "— э́с кё́ жё́ сэ́, муа́…",
+      "translation": "— А я почём знаю…",
+      "explanation": "Est-ce que je sais, moi — «разве я знаю?», «откуда мне знать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Allons… allons… poursuivit le policeman, ne fais pas de magnes,",
+      "pronunciation": "— але́̃… але́̃… пурсюиви́ лё́ поли́смэн, нё́ фэ́ па́ дё́ ма́нь,",
+      "translation": "— Ну же… ну же… — продолжил полисмен. — Не ломайся,",
+      "explanation": "Allons — «ну же»; poursuivit — passé simple; ne fais pas de magnes — «не ломайся» (magnes — ужимки, жарг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "autant te mettre à table tout de suite…",
+      "pronunciation": "ота́̃ тё́ мэ́тр а́ та́бль ту́ дё́ сюи́т…",
+      "translation": "лучше сразу выкладывай всё начистоту…",
+      "explanation": "Autant + инфинитив — «лучше уж»; se mettre à table — «выложить всё, признаться» (жарг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "c’est peut-être le meilleur moyen pour éviter la boîte…",
+      "pronunciation": "сэ́ пёт-э́тр лё́ мэйё́р муаие́̃ пу́р эвите́ ля́ буа́т…",
+      "translation": "это, пожалуй, лучший способ избежать каталажки…",
+      "explanation": "Peut-être — возможно; la boîte — «каталажка» (жарг.: тюрьма); éviter — избежать.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Je crois que la Nini gueulait rapport",
+      "pronunciation": "— жё́ круа́ кё́ ля́ нини́ гёлэ́ рапо́р",
+      "translation": "— Я думаю, Нини орала из-за того,",
+      "explanation": "Je crois que — «я думаю, что»; rapport à — «из-за» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "à ce qu’on lui a chauffé son gosse…",
+      "pronunciation": "а́ сё́ ко́̃ лю́и а́ шофе́ со́̃ го́с…",
+      "translation": "что у неё стащили сынишку…",
+      "explanation": "Chauffer — «стащить» (жарг.); lui — «у неё»; le gosse — «ребёнок, пацан».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Chauffé son gosse ?",
+      "pronunciation": "— шофе́ со́̃ го́с ?",
+      "translation": "— Стащили сынишку?",
+      "explanation": "Chauffé son gosse ? — переспрос; son gosse — «её пацан».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Oui, le mignard s’est barré… or, probable qu’il ne s’est pas carapaté",
+      "pronunciation": "— уи́, лё́ миньа́р сэ́ баре́… о́р, проба́бль ки́ль нё́ сэ́ па́ карапате́",
+      "translation": "— Да, малыш смылся… а, вероятно, сам он не смылся бы",
+      "explanation": "Le mignard — «малыш» (жарг.); s’est barré — «смылся»; carapaté — «удрал»; probable que — «вероятно, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "tout seul comme ça, dans la nuit… faut croire plutôt",
+      "pronunciation": "ту́ сё́ль ко́м са́, да́̃ ля́ нюи́… фо́ круа́р плюто́",
+      "translation": "вот так, ночью… надо думать скорее,",
+      "explanation": "Tout seul — «совсем один»; faut croire = il faut croire — «надо полагать»; plutôt — скорее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "que c’est quelqu’un qui aura eu envie de se payer un salé",
+      "pronunciation": "кё́ сэ́ кэлкё́̃ ки́ ора́ ю́ а̃ви́ дё́ сё́ пейе́ э́̃ сале́",
+      "translation": "что это кто-то, кому захотелось завести себе малыша",
+      "explanation": "Aura eu envie de — futur antérieur: «захотелось»; se payer — «позволить себе, завести»; un salé — «малыш» (жарг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "sans avoir la barbe et l’honneur de le mettre au monde…",
+      "pronunciation": "са́̃ авуа́р ля́ ба́рб э́ лонё́р дё́ лё́ мэ́тр о́ мо́̃д…",
+      "translation": "без бороды и без чести произвести его на свет…",
+      "explanation": "Sans avoir la barbe — шутка: «не будучи бородатым (взрослым)»; l’honneur de le mettre au monde — «честь произвести на свет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Qu’est-ce qu’elle est devenue ensuite ?",
+      "pronunciation": "— кэ́с кэ́ль э́ дёвёню́ а̃сюи́т ?",
+      "translation": "— А что с ней стало потом?",
+      "explanation": "Qu’est-ce qu’elle est devenue — «что с ней стало»; ensuite — потом.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Probable qu’elle cavale après le salé…",
+      "pronunciation": "— проба́бль кэ́ль кава́ль апрэ́ лё́ сале́…",
+      "translation": "— Должно быть, гоняется за малышом…",
+      "explanation": "Probable que — «вероятно, что»; cavaler après — «гоняться за» (жарг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "La conversation s’interrompit.",
+      "pronunciation": "ля́ ко̃вэрсасьо́̃ сэ̃тэрмпи́.",
+      "translation": "Разговор прервался.",
+      "explanation": "S’interrompit — passé simple от s’interrompre: «прервался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Shepard, de l’étage inférieur, appelait impérativement :",
+      "pronunciation": "шэ́пэрд, дё́ лета́ж э̃фэрьё́р, апёлэ́ э̃перативма́̃ :",
+      "translation": "Шепард с нижнего этажа повелительно звал:",
+      "explanation": "De l’étage inférieur — «с нижнего этажа»; appelait — imparfait; impérativement — «повелительно, настойчиво».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Policeman ?",
+      "pronunciation": "— поли́смэн ?",
+      "translation": "— Полисмен?",
+      "explanation": "Policeman ? — обращение; конец реплики и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "all": [
+      "а́л",
+      "она (жарг.: elle)"
+    ],
+    "allons": [
+      "але́̃",
+      "ну же"
+    ],
+    "appelait": [
+      "апёлэ́",
+      "звал"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aura": [
+      "ора́",
+      "будет иметь"
+    ],
+    "autant": [
+      "ота́̃",
+      "лучше"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "barbe": [
+      "ба́рб",
+      "борода"
+    ],
+    "barguigner": [
+      "баргинье́",
+      "мяться, колебаться"
+    ],
+    "barré": [
+      "баре́",
+      "сбежал (жарг.)"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "boîte": [
+      "буа́т",
+      "тюрьма (жарг.)"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "carapaté": [
+      "карапате́",
+      "смылся (жарг.)"
+    ],
+    "cavale": [
+      "кава́ль",
+      "удирает (жарг.)"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "chauffé": [
+      "шофе́",
+      "стащили (жарг.)"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "coup": [
+      "ку́",
+      "удар; sur le coup de — ровно в"
+    ],
+    "croire": [
+      "круа́р",
+      "думать"
+    ],
+    "crois": [
+      "круа́",
+      "думаю"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devenue": [
+      "дёвёню́",
+      "стала"
+    ],
+    "douze": [
+      "ду́з",
+      "двенадцать"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "потом"
+    ],
+    "entendue": [
+      "а̃та̃дю́",
+      "слышали"
+    ],
+    "envie": [
+      "а̃ви́",
+      "желание"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "est-ce": [
+      "э́с",
+      "ли"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел"
+    ],
+    "fais": [
+      "фэ́",
+      "делай"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fin": [
+      "фэ́̃",
+      "совсем"
+    ],
+    "fit-il": [
+      "фи-ти́ль",
+      "сказал он"
+    ],
+    "gosse": [
+      "го́с",
+      "ребёнок (разг.)"
+    ],
+    "gueulait": [
+      "гёлэ́",
+      "орала"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "impérativement": [
+      "э̃перативма́̃",
+      "повелительно"
+    ],
+    "inférieur": [
+      "э̃фэрьё́р",
+      "нижний"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'a": [
+      "ла́",
+      "её + a"
+    ],
+    "l'honneur": [
+      "лонё́р",
+      "честь"
+    ],
+    "l'étage": [
+      "лета́ж",
+      "этаж"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "lentement": [
+      "ла̃тёма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "лю́и",
+      "ему, у неё"
+    ],
+    "magnes": [
+      "ма́нь",
+      "ломание, манерничанье"
+    ],
+    "meilleur": [
+      "мэйё́р",
+      "лучший"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "положить; se mettre à table — признаться"
+    ],
+    "mignard": [
+      "миньа́р",
+      "малыш (жарг.)"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир, свет"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; même que — да ещё"
+    ],
+    "ne": [
+      "нё́",
+      "не (отрицание)"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, мы"
+    ],
+    "or": [
+      "о́р",
+      "но, так вот"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "payer": [
+      "пейе́",
+      "позволить себе"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "plombes": [
+      "пло́̃б",
+      "часы (жарг.)"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "всё же"
+    ],
+    "probable": [
+      "проба́бль",
+      "вероятно"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle"
+    ],
+    "qu'est-ce": [
+      "кэ́с",
+      "что"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on"
+    ],
+    "que": [
+      "кё́",
+      "что; как"
+    ],
+    "quelqu'un": [
+      "кэлкё́̃",
+      "кто-то"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "ramenée": [
+      "рамёне́",
+      "вернулась"
+    ],
+    "rapport": [
+      "рапо́р",
+      "из-за; rapport à — по причине"
+    ],
+    "regret": [
+      "рёгрэ́",
+      "сожаление"
+    ],
+    "répondit": [
+      "рэпо̃ди́",
+      "ответил"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est"
+    ],
+    "s'interrompit": [
+      "сэ̃тэрмпи́",
+      "прервался"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "salé": [
+      "сале́",
+      "малыш (жарг., букв. «солёный»)"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "saoule": [
+      "су́ль",
+      "пьяная"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "seul": [
+      "сё́ль",
+      "один"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "subjugué": [
+      "сюбжюге́",
+      "подчинённый, покорённый"
+    ],
+    "suite": [
+      "сюи́т",
+      "продолжение; tout de suite — сразу"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "table": [
+      "та́бль",
+      "стол"
+    ],
+    "tant": [
+      "та́̃",
+      "так сильно"
+    ],
+    "te": [
+      "тё́",
+      "себя, тебя"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "un": [
+      "э́̃",
+      "артикль, один"
+    ],
+    "vers": [
+      "вэ́р",
+      "около"
+    ],
+    "à": [
+      "а́",
+      "в, к"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "éviter": [
+      "эвите́",
+      "избежать"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "barguigner",
+      "pronunciation": "баргинье́",
+      "translation": "мяться",
+      "reversePrompt": "Мяться, колебаться; глагол, инфинитив.",
+      "reverseAnswer": "barguigner"
+    },
+    {
+      "original": "regret",
+      "pronunciation": "рёгрэ́",
+      "translation": "сожаление",
+      "reversePrompt": "Сожаление; существительное, м. р.",
+      "reverseAnswer": "regret"
+    },
+    {
+      "original": "ramenée",
+      "pronunciation": "рамёне́",
+      "translation": "вернулась",
+      "reversePrompt": "Вернулась (жарг.); причастие, ж. р.",
+      "reverseAnswer": "ramenée"
+    },
+    {
+      "original": "saoule",
+      "pronunciation": "су́ль",
+      "translation": "пьяная",
+      "reversePrompt": "Пьяная; прилагательное, ж. р.",
+      "reverseAnswer": "saoule"
+    },
+    {
+      "original": "gueulait",
+      "pronunciation": "гёлэ́",
+      "translation": "орала",
+      "reversePrompt": "Орала (разг.); imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "gueulait"
+    },
+    {
+      "original": "boîte",
+      "pronunciation": "буа́т",
+      "translation": "каталажка",
+      "reversePrompt": "Каталажка (жарг.); существительное, ж. р.",
+      "reverseAnswer": "boîte"
+    },
+    {
+      "original": "mignard",
+      "pronunciation": "миньа́р",
+      "translation": "малыш",
+      "reversePrompt": "Малыш (жарг.); существительное, м. р.",
+      "reverseAnswer": "mignard"
+    },
+    {
+      "original": "carapaté",
+      "pronunciation": "карапате́",
+      "translation": "смылся",
+      "reversePrompt": "Смылся (жарг.); причастие, м. р.",
+      "reverseAnswer": "carapaté"
+    },
+    {
+      "original": "envie",
+      "pronunciation": "а̃ви́",
+      "translation": "желание",
+      "reversePrompt": "Желание; существительное, ж. р.",
+      "reverseAnswer": "envie"
+    },
+    {
+      "original": "impérativement",
+      "pronunciation": "э̃перативма́̃",
+      "translation": "повелительно",
+      "reversePrompt": "Повелительно; наречие.",
+      "reverseAnswer": "impérativement"
+    }
+  ],
+  "editorialExceptions": []
+}
