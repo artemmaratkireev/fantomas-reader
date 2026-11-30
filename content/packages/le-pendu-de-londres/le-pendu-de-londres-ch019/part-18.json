@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch019",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/19-le-policeman-416.fr.md",
+    "sha256": "ba6109774bd6672432a37472e81cab01c93ee16c8ae060e5dca13d887fe06b29",
+    "start": 19601,
+    "end": 20489
+  },
+  "connectionNotes": [
+    "et plusieurs sandwichs au jambon…",
+    "Shepard éprouvait désormais la plus grande sympathie",
+    "dit à son compagnon :",
+    "— Écoutez, policeman, un vieux dicton anglais prétend que pour exercer votre métier, il faut être à la fois grand et bête…",
+    "Шепард проникается симпатией к умному полисмену, хорошо знающему французскую колонию, а полисмен про себя забавляется упоминанием Жюва. После разделителя сцены наступает утро в Уайтчепеле: Шепард и полисмен собираются расстаться, но детектив озабочен и что-то хочет сказать."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Shepard éprouvait désormais la plus grande sympathie",
+      "pronunciation": "шэ́пэрд епрувэ́ дезорме́ ля́ плю́ гра́̃д сэ̃пати́",
+      "translation": "Шепард отныне испытывал величайшую симпатию",
+      "explanation": "Éprouvait — imparfait: «испытывал»; la plus grande sympathie — превосходная степень: «величайшая симпатия».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pour ce policeman décidément intelligent",
+      "pronunciation": "пу́р сё́ поли́смэн десидема́̃ э̃телижа́̃",
+      "translation": "к этому полисмену, решительно неглупому",
+      "explanation": "Décidément — «решительно, несомненно»; intelligent — «умный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et qui, chose curieuse, semblait,",
+      "pronunciation": "э́ ки́, шо́з кюрьё́з, са̃блэ́,",
+      "translation": "и, что любопытно, казавшемуся,",
+      "explanation": "Chose curieuse — «любопытная вещь, любопытно»; semblait — «казался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "quoique n’étant pas du quartier,",
+      "pronunciation": "куакё́ нета́̃ па́ дю́ картье́,",
+      "translation": "хотя он и не из этого квартала,",
+      "explanation": "Quoique + participe présent — «хотя и»; n’étant pas du quartier — «не будучи из квартала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "fort bien connaître tous les habitants de Belmont Street,",
+      "pronunciation": "фо́р бье́̃ конэ́тр ту́с лэ́ абита́̃ дё́ бэльмо́̃ стри́т,",
+      "translation": "отлично знающим всех жителей Белмонт-стрит",
+      "explanation": "Fort bien connaître — «очень хорошо знать»; tous les habitants — «всех жителей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et fréquenter la petite colonie française",
+      "pronunciation": "э́ фрека̃те́ ля́ пёти́т колони́ фра̃сэ́з",
+      "translation": "и посещающим маленькую французскую колонию,",
+      "explanation": "Fréquenter — «часто бывать, посещать»; la petite colonie française — «маленькая французская колония».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dont les apaches, tels que Beaumôme, le Bedeau,",
+      "pronunciation": "до́̃ лэ́ апа́ш, тэ́ль кё́ бомо́м, лё́ бёдо́,",
+      "translation": "самыми яркими украшениями которой были апаши, такие как Беомом, Бедо,",
+      "explanation": "Dont — «из которой, чьими»; tels que — «такие как»; les apaches — «апаши, парижские бандиты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "les femmes telles que Nini, le nègre tel que Job,",
+      "pronunciation": "лэ́ фа́м тэ́ль кё́ нини́, лё́ нэ́гр тэ́ль кё́ жо́б,",
+      "translation": "женщины вроде Нини, негр вроде Жоба —",
+      "explanation": "Telles que Nini — «такие как Нини»; le nègre tel que Job — «негр вроде Жоба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "étaient les plus beaux ornements…",
+      "pronunciation": "этэ́ лэ́ плю́ бо́ орнёма́̃…",
+      "translation": "были самыми красивыми украшениями…",
+      "explanation": "Étaient les plus beaux ornements — «были самыми красивыми украшениями» (в иронии).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Quant au policeman, il s’était prodigieusement amusé",
+      "pronunciation": "ка́̃ о́ поли́смэн, и́ль сетэ́ продижьёзма́̃ амюзе́",
+      "translation": "Что до полисмена, он невероятно позабавился,",
+      "explanation": "Quant à — «что до»; s’était prodigieusement amusé — «чрезвычайно позабавился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "lorsque Shepard avait parlé du policier français,",
+      "pronunciation": "лорскё́ шэ́пэрд авэ́ парле́ дю́ полиси́е фра̃сэ́,",
+      "translation": "когда Шепард заговорил о французском полицейском,",
+      "explanation": "Lorsque + plus-que-parfait — «когда»; avait parlé du policier français — «говорил о французском полицейском».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Juve en particulier.",
+      "pronunciation": "жю́в а́̃ партикюлье́.",
+      "translation": "в частности о Жюве.",
+      "explanation": "En particulier — «в частности»; Juve — французский сыщик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’était le matin, le mouvement recommençait dans Whitechapel,",
+      "pronunciation": "сетэ́ лё́ матэ́̃, лё́ мувма́̃ рёкома̃сэ́ да́̃ уайтчапэ́ль,",
+      "translation": "Было утро, движение в Уайтчепеле возобновлялось,",
+      "explanation": "C’était le matin — «было утро»; recommençait — imparfait: «возобновлялось».",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 14,
+      "original": "quartier sinistre la nuit,",
+      "pronunciation": "картье́ сини́стр ля́ нюи́,",
+      "translation": "квартале, мрачном ночью,",
+      "explanation": "Quartier sinistre la nuit — «квартал, зловещий ночью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "mais qui, au grand jour,",
+      "pronunciation": "мэ́ ки́, о́ гра́̃ жу́р,",
+      "translation": "но который при свете дня",
+      "explanation": "Au grand jour — «средь бела дня, при свете дня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "avait repris le caractère nettement commercial",
+      "pronunciation": "авэ́ рёпри́ лё́ карактэ́р нэтма́̃ комэрсья́ль",
+      "translation": "снова обрёл явно торговый характер",
+      "explanation": "Avait repris — plus-que-parfait: «вернул себе»; nettement commercial — «явно торговый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "de tous les autres quartiers de Londres.",
+      "pronunciation": "дё́ ту́с лэ́ о́тр картье́ дё́ ло́̃др.",
+      "translation": "всех остальных кварталов Лондона.",
+      "explanation": "Tous les autres quartiers — «все остальные кварталы»; de Londres — «Лондона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Shepard et le policeman allaient se séparer,",
+      "pronunciation": "шэ́пэрд э́ лё́ поли́смэн алэ́ сё́ сепаре́,",
+      "translation": "Шепард и полисмен собирались расстаться,",
+      "explanation": "Allaient se séparer — «собирались расстаться»; aller + инфинитив — ближайшее будущее.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "mais au moment des adieux",
+      "pronunciation": "мэ́ о́ мома́̃ дэ́ адье́",
+      "translation": "но в момент прощания",
+      "explanation": "Au moment des adieux — «в момент прощания»; adieux — всегда во мн. числе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "le détective qui, depuis quelques instants",
+      "pronunciation": "лё́ детекти́в ки́, дёпюи́ кэ́лк э̃ста́̃",
+      "translation": "детектив, который уже несколько мгновений",
+      "explanation": "Depuis quelques instants — «уже несколько мгновений».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "semblait préoccupé, soucieux,",
+      "pronunciation": "са̃блэ́ прэокюпе́, сусье́,",
+      "translation": "казался озабоченным, встревоженным,",
+      "explanation": "Semblait préoccupé, soucieux — «казался озабоченным, встревоженным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dit à son compagnon :",
+      "pronunciation": "ди́ а́ со́̃ ко̃панье́̃ :",
+      "translation": "сказал своему спутнику:",
+      "explanation": "Dit à son compagnon — «сказал своему спутнику»; двоеточие вводит реплику. Конец абзаца и части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adieux": [
+      "адье́",
+      "прощание"
+    ],
+    "allaient": [
+      "алэ́",
+      "собирались"
+    ],
+    "amusé": [
+      "амюзе́",
+      "позабавился"
+    ],
+    "apaches": [
+      "апа́ш",
+      "апаши"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Беомом"
+    ],
+    "beaux": [
+      "бо́",
+      "красивые"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "belmont": [
+      "бэльмо́̃",
+      "Бельмонт"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'était": [
+      "сетэ́",
+      "это было"
+    ],
+    "caractère": [
+      "карактэ́р",
+      "характер"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "colonie": [
+      "колони́",
+      "колония"
+    ],
+    "commercial": [
+      "комэрсья́ль",
+      "торговый"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "спутник"
+    ],
+    "connaître": [
+      "конэ́тр",
+      "знать"
+    ],
+    "curieuse": [
+      "кюрьё́з",
+      "любопытная; chose curieuse — любопытно"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dont": [
+      "до́̃",
+      "из которых"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "решительно"
+    ],
+    "désormais": [
+      "дезорме́",
+      "отныне"
+    ],
+    "détective": [
+      "детекти́в",
+      "детектив"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fort": [
+      "фо́р",
+      "весьма"
+    ],
+    "français": [
+      "фра̃сэ́",
+      "французский"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "французская"
+    ],
+    "fréquenter": [
+      "фрека̃те́",
+      "посещать"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой; au grand jour — средь бела дня"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "habitants": [
+      "абита́̃",
+      "жители"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "intelligent": [
+      "э̃телижа́̃",
+      "умный"
+    ],
+    "job": [
+      "жо́б",
+      "Жоб (имя)"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mouvement": [
+      "мувма́̃",
+      "движение"
+    ],
+    "n'étant": [
+      "нета́̃",
+      "будучи не"
+    ],
+    "nettement": [
+      "нэтма́̃",
+      "явно"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "негр"
+    ],
+    "ornements": [
+      "орнёма́̃",
+      "украшения"
+    ],
+    "parlé": [
+      "парле́",
+      "говорил"
+    ],
+    "particulier": [
+      "партикюлье́",
+      "частность; en particulier — в частности"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "plus": [
+      "плю́",
+      "больше; la plus grande — самая большая"
+    ],
+    "policeman": [
+      "поли́смэн",
+      "полисмен"
+    ],
+    "policier": [
+      "полиси́е",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "к; для"
+    ],
+    "prodigieusement": [
+      "продижьёзма́̃",
+      "чрезвычайно"
+    ],
+    "préoccupé": [
+      "прэокюпе́",
+      "озабоченный"
+    ],
+    "quant": [
+      "ка́̃",
+      "что до; quant à — что до"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал"
+    ],
+    "quartiers": [
+      "картье́",
+      "кварталы"
+    ],
+    "que": [
+      "кё́",
+      "как; что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quoique": [
+      "куакё́",
+      "хотя"
+    ],
+    "recommençait": [
+      "рёкома̃сэ́",
+      "возобновлялось"
+    ],
+    "repris": [
+      "рёпри́",
+      "вернул"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казался"
+    ],
+    "shepard": [
+      "шэ́пэрд",
+      "Шепард"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soucieux": [
+      "сусье́",
+      "встревоженный"
+    ],
+    "street": [
+      "стри́т",
+      "улица"
+    ],
+    "sympathie": [
+      "сэ̃пати́",
+      "симпатия"
+    ],
+    "séparer": [
+      "сепаре́",
+      "расстаться"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такой"
+    ],
+    "telles": [
+      "тэ́ль",
+      "такие (ж. р.)"
+    ],
+    "tels": [
+      "тэ́ль",
+      "такие"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "whitechapel": [
+      "уайтчапэ́ль",
+      "Уайтчепел"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "éprouvait": [
+      "епрувэ́",
+      "испытывал"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "éprouvait",
+      "pronunciation": "епрувэ́",
+      "translation": "испытывал",
+      "reversePrompt": "Испытывал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "éprouvait"
+    },
+    {
+      "original": "désormais",
+      "pronunciation": "дезорме́",
+      "translation": "отныне",
+      "reversePrompt": "Отныне; наречие.",
+      "reverseAnswer": "désormais"
+    },
+    {
+      "original": "décidément",
+      "pronunciation": "десидема́̃",
+      "translation": "решительно",
+      "reversePrompt": "Решительно; наречие.",
+      "reverseAnswer": "décidément"
+    },
+    {
+      "original": "fréquenter",
+      "pronunciation": "фрека̃те́",
+      "translation": "посещать",
+      "reversePrompt": "Посещать, бывать; глагол, инфинитив.",
+      "reverseAnswer": "fréquenter"
+    },
+    {
+      "original": "ornements",
+      "pronunciation": "орнёма́̃",
+      "translation": "украшения",
+      "reversePrompt": "Украшения; существительное, м. р., мн. число.",
+      "reverseAnswer": "ornements"
+    },
+    {
+      "original": "prodigieusement",
+      "pronunciation": "продижьёзма́̃",
+      "translation": "невероятно",
+      "reversePrompt": "Невероятно; наречие.",
+      "reverseAnswer": "prodigieusement"
+    },
+    {
+      "original": "amusé",
+      "pronunciation": "амюзе́",
+      "translation": "позабавился",
+      "reversePrompt": "Позабавился; причастие.",
+      "reverseAnswer": "amusé"
+    },
+    {
+      "original": "recommençait",
+      "pronunciation": "рёкома̃сэ́",
+      "translation": "возобновлялось",
+      "reversePrompt": "Возобновлялось; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "recommençait"
+    },
+    {
+      "original": "séparer",
+      "pronunciation": "сепаре́",
+      "translation": "расстаться",
+      "reversePrompt": "Расстаться; глагол, инфинитив.",
+      "reverseAnswer": "séparer"
+    },
+    {
+      "original": "adieux",
+      "pronunciation": "адье́",
+      "translation": "прощание",
+      "reversePrompt": "Прощание; существительное, м. р., мн. число.",
+      "reverseAnswer": "adieux"
+    }
+  ],
+  "editorialExceptions": []
+}
