@@ -1,4 +1,6 @@
-# PR 4 pre-merge readiness audit
+# PR 4 pre-merge readiness audit (historical)
+
+Status: historical record written for the draft PR before its content reached `main`. Hashes, run IDs, and the "remaining gates" below describe that moment and are not current status. For how content is published on `main` now, see [Current content publication process](current-publication-process.md). Production deployment ownership, branch protection, and Vercel settings were not verified by this audit and are not verified by this note.
 
 ## Scope and evidence
 
@@ -19,7 +21,7 @@ Inspection covered the PR file changes, runtime release plugin and compiler, leg
 
 Five focused workflow-contract tests were run locally, and YAML was parsed before commit approval. The full Python, npm, browser and deployment checks for this revision have not yet run. Static contract tests do not replace GitHub's own workflow validation.
 
-## Remaining merge gates
+## Remaining merge gates (at the time of the audit)
 
 - Require successful `verify`, `Verify merge candidate`, and the corresponding Preview for the final reviewed revision. If head/base changes, verify the new combination again; a clean merge state alone is insufficient.
 - Confirm production deployment ownership and external Vercel Git-integration settings before authorizing merge. Existing Preview guards do not prove that an independent production deployment path is gated by these checks.

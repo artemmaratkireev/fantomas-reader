@@ -1,10 +1,10 @@
 # Content package format v1
 
-This is the validation and editorial-review foundation of the [authoring process](content-authoring.md). Runtime import, release selection, and deployment are separate implementation stages. Saving a package does not publish it.
+This is the validation and editorial-review foundation of the [authoring process](content-authoring.md). Runtime import and release selection are implemented (`tools/compile_content.py`, `tools/content_selection.py`); see [Current content publication process](current-publication-process.md). Saving a package by hand does not publish it, and normal packages are generated from editorial Markdown by the publication workflow rather than written manually.
 
 ## Contract
 
-Prepare packages under `content/packages/<bookId>/<chapterId>/part-XX.json`. The [JSON Schema](../schemas/content-package.schema.json) describes structural editing; `tools/content_packages.py` performs semantic validation using Python 3.10+ and the standard library.
+Packages live under `content/packages/<bookId>/<chapterId>/part-XX.json`. The [JSON Schema](../schemas/content-package.schema.json) describes structural editing; `tools/content_packages.py` performs semantic validation using Python 3.10+ and the standard library.
 
 Required fields are `schemaVersion` (integer 1), stable `bookId` and `chapterId`, positive `partNumber`, `source`, `connectionNotes`, `fragments`, `glossary`, and `vocabulary`. Unknown fields and duplicate JSON keys are rejected. `editorialExceptions` is optional.
 
@@ -30,6 +30,6 @@ python3 -m unittest discover -s tests -p 'test_content_packages.py' -v
 
 Multiple explicit package paths are supported. Duplicate identities are rejected. The command emits a JSON report and exits nonzero on failure. No review documents are generated when any input fails validation.
 
-The generated review includes all reading layers, notes, hints, exam prompts and expected answers, exceptions, and available validation results. Edit the JSON and regenerate the review rather than maintaining two independently edited sources.
+The generated review includes all reading layers, notes, hints, exam prompts and expected answers, exceptions, and available validation results. Edit the Markdown source and regenerate the package and review rather than maintaining several independently edited copies.
 
 Reports and reviews include the package SHA-256: SHA-256 of UTF-8 JSON with sorted keys, unescaped Unicode, and compact separators. This changes when educational content changes even if the source-file hash is unchanged. It is not a commit hash or an approval record. The handoff must also identify the repository commit and the user's approval of that package revision. Local validation does not imply a successful full application build, CI run, or deployment.

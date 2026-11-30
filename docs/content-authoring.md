@@ -1,6 +1,6 @@
 # Content Authoring and Editorial Approval
 
-Status: Target process specification. The unified package format and automation described here are not a statement of implemented functionality.
+Status: Process specification, partly implemented. The package format, Markdown importer, validators, and an automated publication workflow now exist; see [Current content publication process](current-publication-process.md) for what the repository actually does on `main`. Sections below that describe approval gates beyond that behavior remain process requirements, not automation.
 
 Companion document: [Content Publication Workflow](content-publication-workflow.md).
 
@@ -15,7 +15,7 @@ Content work excludes React changes, UI design, grading-engine changes, database
 ## 2. Responsibilities
 
 - The user chooses the source and requested scope, reviews the educational material, requests corrections, and approves a specific revision.
-- The content author prepares the package and readable review document, follows the editorial rules, and reports unresolved issues.
+- The content author prepares the part and readable review document, follows the editorial rules, and reports unresolved issues.
 - Validators check objective constraints and report errors. They do not silently rewrite translations or decide literary meaning.
 - The publication pipeline consumes the approved revision without creating or changing its educational content.
 
@@ -26,9 +26,9 @@ Content work excludes React changes, UI design, grading-engine changes, database
 3. For a new chapter, prepare and review a whole-chapter partition plan before authoring individual parts.
 4. Prepare the requested parts, including pronunciation, translation, explanations, hints, and exam words.
 5. Run available content validation and generate a readable review document from the structured package.
-6. Deliver the package, review document, validation results, and any exceptions to the user. Clearly distinguish checks that ran from checks merely proposed.
+6. Deliver the material, review document, validation results, and any exceptions to the user. Clearly distinguish checks that ran from checks merely proposed.
 7. Apply editorial corrections until the user approves a specific revision. Content changes after approval require renewed editorial approval.
-8. Store the approved package in the repository and hand its exact commit and scope to the publication workflow. Storing the package must not itself authorize production publication.
+8. Store the approved Markdown in the repository and hand its exact commit and scope to the publication workflow. On `main`, pushing new editorial Markdown is itself what triggers package generation and pinning, so that push is the point of approval; it is not a production deployment, which is verified separately in Vercel.
 
 ## 4. Partitioning and source integrity
 
@@ -37,6 +37,7 @@ The [chapter partition specification](chapter-partition-22-fragments.md) remains
 - Determine the number of parts separately for each chapter. Do not reuse another chapter's total.
 - Every part, including the final part, contains exactly 22 nonempty study fragments.
 - Aim for approximately ten French words per fragment and prefer natural semantic and grammatical boundaries. Apply the existing review and justification rules for length exceptions.
+- Keep parts of comparable length; automated validation does not check this.
 - Preserve source order, wording, punctuation, capitalization, and scene separators. Joining the fragments must reproduce the source; only permitted spacing differences may be normalized for comparison.
 - Scene separators are structural markers, not extra study fragments.
 - Preserve approved published boundaries and stable identifiers unless the user separately approves a revision.
@@ -44,9 +45,9 @@ The [chapter partition specification](chapter-partition-22-fragments.md) remains
 
 ## 5. One canonical package per part
 
-The target storage format is a versioned JSON package. A possible future location is `content/packages/<bookId>/<chapterId>/part-XX.json`. This path is a proposal, not an existing loader contract. The exact schema and migration must be implemented in a separate technical task.
+The storage format is a versioned JSON package at `content/packages/<bookId>/<chapterId>/part-XX.json`, generated from the editorial Markdown `content/editorial/<bookId>/<chapterId>/part-XX.md`. See [content package format](content-package-format.md) for the schema and validation.
 
-The package must carry the following information:
+The package carries the following information:
 
 | Section | Required information |
 | --- | --- |
@@ -73,21 +74,21 @@ The forward exam must have enough distinct, unambiguous translations to generate
 
 ## 6. Review format
 
-Generate a readable Markdown document or equivalent preview from the canonical package. For each fragment, show the original, pronunciation, translation, and explanation together. Include connection notes, glossary hints, exam vocabulary and expected answers, and a summary of validation results and exceptions.
+The editorial Markdown is itself the readable review document: for each fragment it shows the original, pronunciation, translation, and explanation together, plus connection notes, glossary hints, exam vocabulary and expected answers, and exceptions. `tools/content_packages.py --review-dir` can also generate a review from a package.
 
-Do not maintain a separately edited review copy as another source of truth. If feedback is written on the review document, apply it to the canonical package and regenerate the review document. Both representations must identify the same revision.
+Do not maintain a separately edited review copy as another source of truth. If feedback is written on a review document, apply it to the editorial Markdown and regenerate the package. All representations must identify the same revision.
 
 ## 7. Approval and handoff
 
 The handoff must identify:
 
-- The repository commit containing the approved packages.
-- The exact package paths and book, chapter, and part scope.
+- The repository commit containing the approved Markdown.
+- The exact paths and book, chapter, and part scope.
 - The authoritative source revision and validation report.
-- The user's editorial approval of that package revision.
+- The user's editorial approval of that revision.
 - Whether the next requested operation is validation, preview, or production publication.
 
-Preparing content, accepting its language quality, writing repository files, and authorizing production publication are distinct operations. Each must have an explicit status. A technical failure does not justify silently modifying approved content.
+Preparing content, accepting its language quality, writing repository files, and authorizing production publication are distinct operations. On `main`, the push of new editorial Markdown starts validation and package pinning automatically; production deployment is a separate step. A technical failure does not justify silently modifying approved content.
 
 ## 8. Editorial acceptance checklist
 
@@ -99,10 +100,11 @@ Preparing content, accepting its language quality, writing repository files, and
 - [ ] Connection notes accurately describe transitions.
 - [ ] Glossary hints cover all clickable words and resolve contextual conflicts.
 - [ ] Each part has ten valid exam entries and explicit reverse answers.
-- [ ] The review document matches the canonical package revision.
+- [ ] The part length is comparable to other parts of the chapter.
+- [ ] The review document matches the revision pushed to the repository.
 - [ ] Exceptions and unperformed checks are disclosed.
 - [ ] The user has approved the exact revision handed to publication.
 
 ## 9. Boundary with implementation
 
-Implementing the schema, import tools, automatic discovery, validators, and publication workflow is a separate development project. This document alone does not migrate existing content or change runtime behavior. See the [publication specification](content-publication-workflow.md) for that target process.
+The schema, import tools, validators, and the `main` publication workflow are implemented; see [Current content publication process](current-publication-process.md). Changes to them, to grading, or to runtime behavior are separate development tasks. See the [publication specification](content-publication-workflow.md) for the broader target process and its remaining gaps.

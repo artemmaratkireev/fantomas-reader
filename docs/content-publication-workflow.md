@@ -1,6 +1,6 @@
 # Content Publication Workflow
 
-Status: Target architecture and implementation plan. This is not a claim that the proposed pipeline is already available.
+Status: Target architecture with a partial implementation. The `main` workflow `publish-main-editorial.yml` already validates new editorial Markdown, generates packages, pins them in `content/release.json`, runs the Python, lint, browser, and build checks, and commits the result; see [Current content publication process](current-publication-process.md). Items in this document that go beyond that (an operation parameter such as `validate`/`preview`/`publish`, production authorization gates, a single deployment owner, reproducible generated databases, release provenance reports) are not claimed to be implemented. As of this writing the workflow still verifies that the committed `app/public/library.sqlite` is in sync, so the legacy committed database policy remains in effect.
 
 Companion document: [Content Authoring and Editorial Approval](content-authoring.md).
 
@@ -101,6 +101,8 @@ Retain enough provenance to identify which content and application revision is d
 9. Retire superseded chapter-specific automation only after the replacement is verified. Do not delete existing workflows or data merely by adopting this document.
 
 Keep this migration separate from ordinary content authoring. Do not introduce a CMS, a second repository, or a new server unless a concrete requirement justifies it; begin with separation inside the existing repository.
+
+Progress as of 2026-11-30: steps 2, 3, and a main-branch form of step 7 exist (schema, template, validators, importer, `publish-main-editorial.yml`), and several parts of Chapters 17–19 have been published through them. Steps 5 and 9 are not done: the committed SQLite synchronization check still runs, and older workflows (for example the feature-branch preview and one-off chapter workflows) remain in `.github/workflows/`.
 
 ## 6. Definition of done
 
