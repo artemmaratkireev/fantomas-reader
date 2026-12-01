@@ -51,9 +51,34 @@ export const chapter18ReverseWords = [
   { original: 'poing', translation: 'кулак', partNumber: 15 },
 ] as const
 
+// One exact exam word from each of parts 1-20 of chapter 19.
+export const chapter19ReverseWords = [
+  { original: 'saugrenue', translation: 'нелепая', partNumber: 1 },
+  { original: 'rumeur', translation: 'гул', partNumber: 2 },
+  { original: 'rougeur', translation: 'краснота', partNumber: 3 },
+  { original: 'brassard', translation: 'повязка', partNumber: 4 },
+  { original: 'maison', translation: 'дом', partNumber: 5 },
+  { original: 'cheminées', translation: 'трубы', partNumber: 6 },
+  { original: 'recul', translation: 'отступление', partNumber: 7 },
+  { original: 'netteté', translation: 'чёткость', partNumber: 8 },
+  { original: 'glabre', translation: 'безбородый', partNumber: 9 },
+  { original: 'énorme', translation: 'огромный', partNumber: 10 },
+  { original: 'coffret', translation: 'шкатулка', partNumber: 11 },
+  { original: 'regret', translation: 'сожаление', partNumber: 12 },
+  { original: 'condescendance', translation: 'снисходительность', partNumber: 13 },
+  { original: 'devisaient', translation: 'беседовали', partNumber: 14 },
+  { original: 'subordonné', translation: 'подчинённый', partNumber: 15 },
+  { original: 'cligna', translation: 'моргнул', partNumber: 16 },
+  { original: 'aviser', translation: 'известить', partNumber: 17 },
+  { original: 'désormais', translation: 'отныне', partNumber: 18 },
+  { original: 'métier', translation: 'ремесло', partNumber: 19 },
+  { original: 'illégalité', translation: 'беззаконие', partNumber: 20 },
+] as const
+
 const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
   ['le-pendu-de-londres-ch017', chapter17ReverseWords],
   ['le-pendu-de-londres-ch018', chapter18ReverseWords],
+  ['le-pendu-de-londres-ch019', chapter19ReverseWords],
 ])
 
 export function chapterReverseVocabulary(target: PartVocabulary, parts: readonly PartVocabulary[]): readonly ReverseWord[] {
