@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 3599,
+    "end": 4664
+  },
+  "connectionNotes": [
+    "je viens au nom de tous les membres du Conseil des Cinq.",
+    "Tom Bob il ne faut pas que vous mourriez…",
+    "— William Hope, je ne vous comprends pas ?…",
+    "— Tom Bob, reprit le révérend, calmez-vous je vous en prie, calmez-vous, ce que je vous dis est simple et j’ai besoin de toute votre attention…",
+    "Хоуп заканчивает фразу: Гаррик не должен умереть. Гаррик поражён, что Совет пятерых хочет спасти осуждённого вожака, и требует клятвы, что коллеги не сомневаются в его невиновности. Хоуп отвечает, что клятва не нужна: он пришёл спросить, как спасти Гаррика. Гаррик не понимает. Часть заканчивается его вопросом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tom Bob il ne faut pas que vous mourriez…",
+      "pronunciation": "то́м бо́б и́ль нё́ фо́ па́ кё́ ву́ мурье́…",
+      "translation": "Том Боб, вы не должны умереть…",
+      "explanation": "Il ne faut pas que + subjonctif — «нельзя, чтобы»: «вы не должны умереть»; mourriez — форма после que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Garrick en entendant ces étranges paroles – car il était, en vérité, étrange",
+      "pronunciation": "гари́к а́̃ а̃та̃да́̃ сэ́ етра́̃ж паро́ль – ка́р и́ль этэ́, а́̃ верите́, етра́̃ж",
+      "translation": "Гаррик, услышав эти странные слова, — ведь было, по правде, странно,",
+      "explanation": "En entendant — герундий: «услышав»; car — «ведь»; en vérité — «по правде»; тире выделяют вставку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que les membres du Conseil des Cinq eussent seulement pensé à sauver",
+      "pronunciation": "кё́ лэ́ ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к ю́с сёльма́̃ па̃се́ а́ сове́",
+      "translation": "что члены Совета пятерых вообще подумали спасти",
+      "explanation": "Que + subjonctif imparfait (eussent pensé) — «что… подумали (бы)»; penser à sauver — «подумать о спасении»; seulement — «вообще, даже».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "leur malheureux chef, certes, injustement condamné,",
+      "pronunciation": "лё́р малёрё́ шэ́ф, сэ́рт, э̃жюстёма́̃ ко̃дане́,",
+      "translation": "своего несчастного вожака, пусть и несправедливо осуждённого,",
+      "explanation": "Leur malheureux chef — «их несчастный вожак»; certes — «правда, пусть»; injustement condamné — «несправедливо осуждённый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "mais hélas bel et bien condamné, irrémédiablement perdu de ce fait –",
+      "pronunciation": "мэ́ эла́с бэ́ль э́ бье́̃ ко̃дане́, иремедьябльма́̃ пэрдю́ дё́ сё́ фэ́ –",
+      "translation": "но, увы, всё же осуждённого, безвозвратно погибшего из-за этого, —",
+      "explanation": "Bel et bien — «на самом деле»; irrémédiablement perdu — «безвозвратно погиб»; de ce fait — «в силу этого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Garrick avait pâli… Il se leva…",
+      "pronunciation": "гари́к авэ́ пали́… и́ль сё́ лёва́…",
+      "translation": "Гаррик побледнел… Он встал…",
+      "explanation": "Avait pâli — plus-que-parfait: «побледнел»; se leva — passé simple от se lever: «встал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— William Hope, vous venez au nom des Cinq ?…",
+      "pronunciation": "— уи́льям хо́уп, ву́ вёне́ о́ но́̃ дэ́ сэ́̃к ?…",
+      "translation": "— Уильям Хоуп, вы пришли от имени Пятерых?..",
+      "explanation": "Vous venez au nom des Cinq — «вы приходите от имени Пятерых»; вопрос без инверсии.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Oui !",
+      "pronunciation": "— уи́ !",
+      "translation": "— Да!",
+      "explanation": "Oui — «да»; короткая реплика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Alors, jurez-moi, sur votre honneur –",
+      "pronunciation": "— ало́р, жюре-муа́, сю́р во́тр оне́р –",
+      "translation": "— Тогда поклянитесь мне, честью своей —",
+      "explanation": "Jurez-moi — императив с me: «поклянитесь мне»; sur votre honneur — «честью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "c’est la dernière consolation que je puisse espérer –",
+      "pronunciation": "сэ́ ля́ дернье́р ко̃солясьо́̃ кё́ жё́ пюи́с эспере́ –",
+      "translation": "это последнее утешение, на какое я могу надеяться —",
+      "explanation": "La dernière consolation que je puisse espérer — «последнее утешение, на какое я могу надеяться» (puisse — subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "que pas un de nos collègues ne doute de moi ?",
+      "pronunciation": "кё́ па́ э́̃ дё́ но́ коле́г нё́ ду́т дё́ муа́ ?",
+      "translation": "что ни один из наших коллег не сомневается во мне?",
+      "explanation": "Que pas un de… ne doute — «что ни один из… не сомневается»; douter de moi — «сомневаться во мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qu’aucun ne se refuse à admettre mon innocence ?",
+      "pronunciation": "кокэ́̃ нё́ сё́ рёфю́з а́ адмэ́тр мо́̃ иноса́̃с ?",
+      "translation": "что никто не отказывается признать мою невиновность?",
+      "explanation": "Qu’aucun ne se refuse à + инфинитив — «что никто не отказывается»; admettre mon innocence — «признать мою невиновность».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Devant l’émotion de son chef,",
+      "pronunciation": "дёва́̃ лемосьо́̃ дё́ со́̃ шэ́ф,",
+      "translation": "Перед волнением своего вожака,",
+      "explanation": "Devant l’émotion de son chef — «перед волнением своего вожака»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "ne cherchant plus qu’à mourir avec une réputation intacte,",
+      "pronunciation": "нё́ шэрша́̃ плю́ ка́ мури́р авэ́к ю́н репютасьо́̃ э̃та́кт,",
+      "translation": "который хотел лишь умереть с неопороченной репутацией,",
+      "explanation": "Ne… plus qu’à mourir — «лишь умереть»; une réputation intacte — «неопороченная репутация».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le pasteur se sentit encore plus troublé…",
+      "pronunciation": "лё́ пастё́р сё́ са̃ти́ а̃ко́р плю́ трубле́…",
+      "translation": "пастор почувствовал себя ещё более смущённым…",
+      "explanation": "Se sentit — passé simple от se sentir: «почувствовал себя»; encore plus troublé — «ещё более смущён».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Vous ne comprenez pas, Tom Bob, l’importance des paroles que je viens de prononcer…",
+      "pronunciation": "— ву́ нё́ ко̃прёне́ па́, то́м бо́б, лэ̃порта́̃с дэ́ паро́ль кё́ жё́ вье́̃ дё́ прононсе́…",
+      "translation": "— Вы не понимаете, Том Боб, важности слов, которые я только что произнёс…",
+      "explanation": "Vous ne comprenez pas — «вы не понимаете»; que je viens de prononcer — «которые я только что произнёс» (venir de + инфинитив). Фрагмент из 14 слов оставлен без деления: придаточное нельзя оторвать от существительного.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Le serment, je vous le fais bien volontiers, mais, pour Dieu, il est inutile,",
+      "pronunciation": "лё́ сэрма́̃, жё́ ву́ лё́ фэ́ бье́̃ волонтье́, мэ́, пу́р дьё́, и́ль э́ инюти́ль,",
+      "translation": "Клятву я дам охотно, но, ради Бога, она ни к чему,",
+      "explanation": "Je vous le fais — «я даю вам её» (le — клятва); pour Dieu — «ради Бога»; il est inutile — «она бесполезна». 14 слов: две части реплики тесно связаны.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "puisque si je suis ici, c’est pour vous demander,",
+      "pronunciation": "пюи́ск си́ жё́ сюи́ иси́, сэ́ пу́р ву́ дёма̃де́,",
+      "translation": "ведь если я здесь, то затем, чтобы спросить",
+      "explanation": "Puisque si je suis ici — «ведь если я здесь»; c’est pour + инфинитив — «это затем, чтобы»; demander — «спросить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à vous, Tom Bob, comment nous pouvons vous sauver ?",
+      "pronunciation": "а́ ву́, то́м бо́б, кома́̃ ну́ пуво́̃ ву́ сове́ ?",
+      "translation": "у вас, Том Боб, как нам вас спасти?",
+      "explanation": "À vous — «у вас»; comment nous pouvons vous sauver — «как мы можем вас спасти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Me demander cela ? à moi ?",
+      "pronunciation": "— мё́ дёма̃де́ сёла́ ? а́ муа́ ?",
+      "translation": "— Меня об этом спрашивать? Меня?",
+      "explanation": "Me demander cela ? à moi ? — «меня об этом спрашивать? мне?»; ударение на удивлении.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— À vous ….",
+      "pronunciation": "— а́ ву́ ….",
+      "translation": "— Вас….",
+      "explanation": "À vous — «вас, у вас»; многоточие и точка сохранены как в оригинале.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— William Hope, je ne vous comprends pas ?…",
+      "pronunciation": "— уи́льям хо́уп, жё́ нё́ ву́ ко̃пра́̃ па́ ?…",
+      "translation": "— Уильям Хоуп, я вас не понимаю?..",
+      "explanation": "Je ne vous comprends pas — «я вас не понимаю»; вопросительный знак сохранён как в оригинале. Часть заканчивается; следующая часть начинается с реплики Хоупа.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "admettre": [
+      "адмэ́тр",
+      "признать, допустить"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "au": [
+      "о́",
+      "à + le; от имени; au nom de — от имени"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait pâli — побледнел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bel": [
+      "бэ́ль",
+      "bel et bien — на самом деле"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; bel et bien — на самом деле"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "car": [
+      "ка́р",
+      "ведь, ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это; de ce fait — по этой причине"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certes": [
+      "сэ́рт",
+      "правда, конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chef": [
+      "шэ́ф",
+      "вожак, глава"
+    ],
+    "cherchant": [
+      "шэрша́̃",
+      "стремясь"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "collègues": [
+      "коле́г",
+      "коллеги"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю"
+    ],
+    "comprenez": [
+      "ко̃прёне́",
+      "понимаете"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "consolation": [
+      "ко̃солясьо́̃",
+      "утешение"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de ce fait — по этой причине"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "спросить"
+    ],
+    "dernière": [
+      "дернье́р",
+      "последняя"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "doute": [
+      "ду́т",
+      "сомневается"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "en": [
+      "а́̃",
+      "при; en entendant — услышав; en vérité — по правде"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendant": [
+      "а̃та̃да́̃",
+      "услышав"
+    ],
+    "espérer": [
+      "эспере́",
+      "надеяться"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eussent": [
+      "ю́с",
+      "имели бы; eussent pensé — подумали бы"
+    ],
+    "fais": [
+      "фэ́",
+      "даю, делаю; je vous le fais — я даю вам её"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; de ce fait — по этой причине"
+    ],
+    "faut": [
+      "фо́",
+      "нужно; il faut — нужно, надо"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "honneur": [
+      "оне́р",
+      "честь"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он; il ne faut pas — нельзя, не должно"
+    ],
+    "injustement": [
+      "э̃жюстёма́̃",
+      "несправедливо"
+    ],
+    "innocence": [
+      "иноса́̃с",
+      "невиновность"
+    ],
+    "intacte": [
+      "э̃та́кт",
+      "нетронутая, безупречная"
+    ],
+    "inutile": [
+      "инюти́ль",
+      "бесполезная"
+    ],
+    "irrémédiablement": [
+      "иремедьябльма́̃",
+      "безвозвратно"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jurez-moi": [
+      "жюре-муа́",
+      "поклянитесь мне"
+    ],
+    "l'importance": [
+      "лэ̃порта́̃с",
+      "l’ + importance; важность"
+    ],
+    "l'émotion": [
+      "лемосьо́̃",
+      "l’ + émotion; волнение"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их, свой"
+    ],
+    "leva": [
+      "лёва́",
+      "встал"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "me": [
+      "мё́",
+      "меня, мне"
+    ],
+    "membres": [
+      "ма́̃бр",
+      "члены"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "mourriez": [
+      "мурье́",
+      "умерли; il ne faut pas que vous mourriez — вы не должны умереть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nos": [
+      "но́",
+      "наши"
+    ],
+    "nous": [
+      "ну́",
+      "мы, нам"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pasteur": [
+      "пастё́р",
+      "пастор"
+    ],
+    "pensé": [
+      "па̃се́",
+      "подумали"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерянный, погибший"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne… plus que — только; encore plus — ещё более"
+    ],
+    "pour": [
+      "пу́р",
+      "для, ради; pour Dieu — ради Бога"
+    ],
+    "pouvons": [
+      "пуво́̃",
+      "можем"
+    ],
+    "prononcer": [
+      "прононсе́",
+      "произнести"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку"
+    ],
+    "puisse": [
+      "пюи́с",
+      "мог бы"
+    ],
+    "pâli": [
+      "пали́",
+      "побледнел"
+    ],
+    "qu'aucun": [
+      "кокэ́̃",
+      "que + aucun; никто"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; ne… plus qu’à — лишь"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "refuse": [
+      "рёфю́з",
+      "отказывается"
+    ],
+    "réputation": [
+      "репютасьо́̃",
+      "репутация"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; se leva — встал; se refuse — отказывается; se sentit — почувствовал себя"
+    ],
+    "sentit": [
+      "са̃ти́",
+      "почувствовал"
+    ],
+    "serment": [
+      "сэрма́̃",
+      "клятва"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "вообще, даже"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "suis": [
+      "сюи́",
+      "нахожусь"
+    ],
+    "sur": [
+      "сю́р",
+      "на; sur votre honneur — честью"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "troublé": [
+      "трубле́",
+      "смущённый"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один; pas un — ни один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venez": [
+      "вёне́",
+      "приходите"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу; je viens de — я только что"
+    ],
+    "volontiers": [
+      "волонтье́",
+      "охотно"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "к, в; à sauver — спасти; il se refuse à — отказывается"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étrange": [
+      "етра́̃ж",
+      "странно"
+    ],
+    "étranges": [
+      "етра́̃ж",
+      "странные"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "injustement",
+      "pronunciation": "э̃жюстёма́̃",
+      "translation": "несправедливо",
+      "reversePrompt": "Несправедливо; наречие.",
+      "reverseAnswer": "injustement"
+    },
+    {
+      "original": "irrémédiablement",
+      "pronunciation": "иремедьябльма́̃",
+      "translation": "безвозвратно",
+      "reversePrompt": "Безвозвратно, непоправимо; наречие.",
+      "reverseAnswer": "irrémédiablement"
+    },
+    {
+      "original": "hélas",
+      "pronunciation": "эла́с",
+      "translation": "увы",
+      "reversePrompt": "Увы; междометие.",
+      "reverseAnswer": "hélas"
+    },
+    {
+      "original": "pâli",
+      "pronunciation": "пали́",
+      "translation": "побледнел",
+      "reversePrompt": "Побледнел; причастие прошедшего времени.",
+      "reverseAnswer": "pâli"
+    },
+    {
+      "original": "eussent",
+      "pronunciation": "ю́с",
+      "translation": "имели бы",
+      "reversePrompt": "Имели бы; subjonctif imparfait, 3-е лицо мн. числа от avoir.",
+      "reverseAnswer": "eussent"
+    },
+    {
+      "original": "honneur",
+      "pronunciation": "оне́р",
+      "translation": "честь",
+      "reversePrompt": "Честь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "honneur"
+    },
+    {
+      "original": "réputation",
+      "pronunciation": "репютасьо́̃",
+      "translation": "репутация",
+      "reversePrompt": "Репутация; существительное женского рода, единственное число.",
+      "reverseAnswer": "réputation"
+    },
+    {
+      "original": "intacte",
+      "pronunciation": "э̃та́кт",
+      "translation": "нетронутая",
+      "reversePrompt": "Нетронутая, безупречная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "intacte"
+    },
+    {
+      "original": "serment",
+      "pronunciation": "сэрма́̃",
+      "translation": "клятва",
+      "reversePrompt": "Клятва, присяга; существительное мужского рода, единственное число.",
+      "reverseAnswer": "serment"
+    },
+    {
+      "original": "troublé",
+      "pronunciation": "трубле́",
+      "translation": "смущённый",
+      "reversePrompt": "Смущённый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "troublé"
+    }
+  ],
+  "editorialExceptions": []
+}

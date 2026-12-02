@@ -236,6 +236,10 @@
     {
       "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch020/part-03.json",
       "sha256": "47ea8e80d0cf85fda88851f066ee8adbb555dcc71c1fd52a45400cd8c665a8f1"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch020/part-04.json",
+      "sha256": "eb18d60fa6c23437b30ee6377535efed425d81d0f2d109cdf9139b59fda2a542"
     }
   ]
 }
