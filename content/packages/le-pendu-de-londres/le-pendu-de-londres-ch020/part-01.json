@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 0,
+    "end": 1227
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Garrick marchait de long en large dans l’étroite cellule",
+    "Soudain, le condamné s’arrêta.",
+    "Se trompait-il ? Était-il victime d’une de ces hallucinations comme en ont les condamnés, précisément ?",
+    "Глава начинается в тюремной камере. Гаррик, приговорённый к повешению, ходит по крошечной камере, как хищник в клетке, и повторяет себе, что скоро умрёт. Часть заканчивается тем, что он вдруг останавливается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Garrick marchait de long en large dans l’étroite cellule",
+      "pronunciation": "гари́к марше́ дё́ ло́̃ а́̃ ла́рж да́̃ летруа́т сэлю́ль",
+      "translation": "Гаррик шагал взад и вперёд по тесной камере,",
+      "explanation": "De long en large — «взад и вперёд»; marchait — imparfait: длительное действие в прошлом; l’étroite cellule — «тесная камера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "où il attendait la mort…",
+      "pronunciation": "у́ и́ль ата̃дэ́ ля́ мо́р…",
+      "translation": "где ждал смерти…",
+      "explanation": "Où — относительное слово «где, в которой»; attendait la mort — «ждал смерти»; многоточие создаёт напряжённую паузу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Il faisait clair dans ce réduit qu’éclairait une petite fenêtre,",
+      "pronunciation": "и́ль фёзэ́ кле́р да́̃ сё́ реди́ кеклере́ ю́н пёти́т фёнэ́тр,",
+      "translation": "В этой каморке было светло: её освещало небольшое окно,",
+      "explanation": "Il faisait clair — безличный оборот «было светло»; qu’éclairait — «которую освещало» (que — прямое дополнение, подлежащее стоит после глагола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "parcimonieusement percée dans une muraille épaisse à enlever tout espoir d’évasion possible…",
+      "pronunciation": "парсимоньёзма́̃ персе́ да́̃ ю́н мюра́й епэ́с а́ а̃лёве́ ту́ эспуа́р девазьо́̃ поси́бль…",
+      "translation": "скупо прорезанное в такой толстой стене, что оно лишало всякой надежды на побег…",
+      "explanation": "Parcimonieusement — «скупо»; à enlever tout espoir — «настолько (толстой), чтобы лишить всякой надежды»; d’évasion possible — «возможного побега».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le condamné pouvait juste faire quelques pas",
+      "pronunciation": "лё́ ко̃дане́ пувэ́ жю́ст фэ́р кэ́лькё па́",
+      "translation": "Осуждённый мог пройти всего несколько шагов",
+      "explanation": "Le condamné — «осуждённый» (причастие как существительное); pouvait juste faire — «мог лишь сделать»; quelques pas — «несколько шагов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "de la lourde porte à la muraille.",
+      "pronunciation": "дё́ ля́ лу́рд по́рт а́ ля́ мюра́й.",
+      "translation": "от тяжёлой двери до стены.",
+      "explanation": "De… à… — «от… до…»; la lourde porte — «тяжёлая дверь»; фраза продолжает предыдущую.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Pour tout meuble, une couchette de bois,",
+      "pronunciation": "пу́р ту́ мё́бль, ю́н кушэ́т дё́ буа́,",
+      "translation": "Из мебели — деревянная койка",
+      "explanation": "Pour tout meuble — «в качестве всей мебели»; une couchette de bois — «деревянная койка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "un escabeau dont les pieds de fer étaient fixés au sol.",
+      "pronunciation": "э́̃ эскабо́ до́̃ лэ́ пье́ дё́ фэ́р этэ́ фиксе́ о́ со́ль.",
+      "translation": "и табурет, железные ножки которого были прикреплены к полу.",
+      "explanation": "Dont — «у которого, чьи»; les pieds de fer — «железные ножки»; étaient fixés au sol — страдательный залог в imparfait: «были прикреплены к полу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Les mains derrière le dos, le front sombre, la mine soucieuse,",
+      "pronunciation": "лэ́ мэ́̃ дерье́р лё́ до́, лё́ фро́̃ со́̃бр, ля́ ми́н сусьё́з,",
+      "translation": "Заложив руки за спину, с мрачным лбом и озабоченным видом,",
+      "explanation": "Les mains derrière le dos — «руки за спиной»; le front sombre, la mine soucieuse — «мрачный лоб, озабоченный вид»: описание без глагола.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Garrick, en sa promenade écourtée, donnait l’impression d’un fauve en cage,",
+      "pronunciation": "гари́к, а́̃ са́ промна́д екурте́, донэ́ лэ̃прэсьо́̃ дэ́̃ фо́в а́̃ ка́ж,",
+      "translation": "Гаррик в своей короткой прогулке производил впечатление хищника в клетке,",
+      "explanation": "En sa promenade écourtée — «во время своей укороченной прогулки»; donnait l’impression de — «производил впечатление»; un fauve en cage — «хищник в клетке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "perpétuellement soucieux de découvrir entre les barreaux un moyen d’évasion…",
+      "pronunciation": "перпетюэльма́̃ сусьё́ дё́ декуври́р а́̃тр лэ́ баро́ э́̃ муаие́̃ девазьо́̃…",
+      "translation": "неотступно стремящегося найти между прутьями путь к бегству…",
+      "explanation": "Perpétuellement soucieux de + инфинитив — «постоянно озабоченный тем, чтобы…»; entre les barreaux — «между прутьями»; moyen d’évasion — «способ бежать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Il est plus facile de fuir la cage de fer",
+      "pronunciation": "и́ль э́ плю́ фаси́ль дё́ фюи́р ля́ ка́ж дё́ фэ́р",
+      "translation": "Легче бежать из железной клетки,",
+      "explanation": "Il est plus facile de + инфинитив — «легче»; fuir — «бежать (откуда-то)»; la cage de fer — «железная клетка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’une prison britannique, et Garrick condamné à être pendu par le cou",
+      "pronunciation": "кю́н призо́̃ британи́к, э́ гари́к ко̃дане́ а́ э́тр па̃дю́ па́р лё́ ку́",
+      "translation": "чем из британской тюрьмы, а Гаррик, приговорённый к повешению за шею,",
+      "explanation": "Qu’une prison britannique — «чем британская тюрьма»; condamné à être pendu — «приговорённый к повешению»; par le cou — «за шею».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "savait qu’il le serait, obligatoirement, nécessairement, sans rémission.",
+      "pronunciation": "савэ́ ки́ль лё́ сёрэ́, облигаторма́̃, несесэрма́̃, са́̃ ремисьо́̃.",
+      "translation": "знал, что его повесят — непременно, неизбежно, без пощады.",
+      "explanation": "Savait qu’il le serait — «знал, что так и будет» (le заменяет pendu); sans rémission — «без пощады, без отсрочки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Chaque moment, chaque mouvement du balancier hâtait la terrible minute.",
+      "pronunciation": "ша́к мома́̃, ша́к мувма́̃ дю́ бала̃сье́ атэ́ ля́ тери́бль мину́т.",
+      "translation": "Каждый миг, каждое движение маятника приближало ужасную минуту.",
+      "explanation": "Hâtait — imparfait от hâter: «торопил, ускорял»; le balancier — «маятник» (часов); la terrible minute — «ужасная минута».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Chaque instant vécu dans l’angoisse de la mort prochaine",
+      "pronunciation": "ша́к э̃ста́̃ векю́ да́̃ ла̃гуа́с дё́ ля́ мо́р проше́н",
+      "translation": "Каждое мгновение, прожитое в тоске перед близкой смертью,",
+      "explanation": "Chaque instant vécu — «каждый прожитый миг»; l’angoisse de la mort prochaine — «тоска перед близкой смертью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "rendait encore plus certaine la venue de celle-ci.",
+      "pronunciation": "ра̃дэ́ а̃ко́р плю́ сэртэ́н ля́ вёню́ дё́ сэль-си́.",
+      "translation": "делало её приход ещё более несомненным.",
+      "explanation": "Rendait… plus certaine — «делал более несомненным»; la venue de celle-ci — «приход последней» (то есть смерти).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Et Garrick, inlassablement se répétait ces quelques mots",
+      "pronunciation": "э́ гари́к, э̃ласабльма́̃ сё́ репетэ́ сэ́ кэ́лькё мо́",
+      "translation": "И Гаррик неутомимо повторял себе несколько слов,",
+      "explanation": "Inlassablement — «неутомимо»; se répétait — «повторял себе»; ces quelques mots — «эти несколько слов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qui finissaient par n’avoir plus de sens à son oreille,",
+      "pronunciation": "ки́ финисэ́ па́р навуа́р плю́ дё́ са́̃с а́ со́̃ орэ́й,",
+      "translation": "которые в конце концов теряли для его слуха всякий смысл,",
+      "explanation": "Finissaient par + инфинитив — «в конце концов переставали»; n’avoir plus de sens — «больше не иметь смысла»; à son oreille — «для его уха».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "mais qui reprenaient toute leur valeur dans l’éclair d’une pensée :",
+      "pronunciation": "мэ́ ки́ рёпрёнэ́ ту́т лё́р валё́р да́̃ леклэ́р дю́н па̃се́ :",
+      "translation": "но обретали всю свою силу во вспышке мысли:",
+      "explanation": "Mais — «но»; reprenaient toute leur valeur — «вновь обретали всю свою ценность»; dans l’éclair d’une pensée — «во вспышке мысли»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Je vais mourir.",
+      "pronunciation": "— жё́ вэ́ мури́р.",
+      "translation": "— Я умру.",
+      "explanation": "Je vais mourir — «я собираюсь умереть»: ближайшее будущее (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Soudain, le condamné s’arrêta.",
+      "pronunciation": "суде́̃, лё́ ко̃дане́ сарета́.",
+      "translation": "Вдруг осуждённый остановился.",
+      "explanation": "Soudain — «вдруг»; s’arrêta — passé simple от s’arrêter: «остановился». Часть заканчивается на границе абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "attendait": [
+      "ата̃дэ́",
+      "ждал"
+    ],
+    "au": [
+      "о́",
+      "à + le; к, в"
+    ],
+    "balancier": [
+      "бала̃сье́",
+      "маятник"
+    ],
+    "barreaux": [
+      "баро́",
+      "прутья решётки"
+    ],
+    "bois": [
+      "буа́",
+      "дерево"
+    ],
+    "britannique": [
+      "британи́к",
+      "британская"
+    ],
+    "cage": [
+      "ка́ж",
+      "клетка"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "celle-ci": [
+      "сэль-си́",
+      "эта, последняя названная"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "несомненная"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "clair": [
+      "кле́р",
+      "светлый; il faisait clair — было светло"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый, приговорённый"
+    ],
+    "cou": [
+      "ку́",
+      "шея"
+    ],
+    "couchette": [
+      "кушэ́т",
+      "койка"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'évasion": [
+      "девазьо́̃",
+      "de + évasion; побега"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de long en large — взад и вперёд; de la — от"
+    ],
+    "derrière": [
+      "дерье́р",
+      "за, позади"
+    ],
+    "donnait": [
+      "донэ́",
+      "давала; donner l'impression — производить впечатление"
+    ],
+    "dont": [
+      "до́̃",
+      "у которого, чьи"
+    ],
+    "dos": [
+      "до́",
+      "спина"
+    ],
+    "du": [
+      "дю́",
+      "de + le; маятника"
+    ],
+    "découvrir": [
+      "декуври́р",
+      "найти, обнаружить"
+    ],
+    "en": [
+      "а́̃",
+      "в, по; de long en large — взад и вперёд; en sa promenade — во время своей прогулки"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enlever": [
+      "а̃лёве́",
+      "отнимать; здесь: лишать"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "escabeau": [
+      "эскабо́",
+      "табурет"
+    ],
+    "espoir": [
+      "эспуа́р",
+      "надежда"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "facile": [
+      "фаси́ль",
+      "легко, легче"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; il faisait clair — было светло"
+    ],
+    "fauve": [
+      "фо́в",
+      "хищный зверь"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fer": [
+      "фэ́р",
+      "железо"
+    ],
+    "finissaient": [
+      "финисэ́",
+      "кончали тем, что"
+    ],
+    "fixés": [
+      "фиксе́",
+      "прикреплены"
+    ],
+    "front": [
+      "фро́̃",
+      "лоб"
+    ],
+    "fuir": [
+      "фюи́р",
+      "бежать, убегать из"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hâtait": [
+      "атэ́",
+      "ускорял"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il faisait clair — было светло"
+    ],
+    "inlassablement": [
+      "э̃ласабльма́̃",
+      "неутомимо"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "миг"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juste": [
+      "жю́ст",
+      "всего лишь, только"
+    ],
+    "l'angoisse": [
+      "ла̃гуа́с",
+      "l’ + angoisse; тоска, страх"
+    ],
+    "l'impression": [
+      "лэ̃прэсьо́̃",
+      "l’ + impression; впечатление"
+    ],
+    "l'éclair": [
+      "леклэ́р",
+      "l’ + éclair; вспышка"
+    ],
+    "l'étroite": [
+      "летруа́т",
+      "l’ + étroite; тесная"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "large": [
+      "ла́рж",
+      "ширина; de long en large — взад и вперёд"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их, свою"
+    ],
+    "long": [
+      "ло́̃",
+      "длина; de long en large — взад и вперёд"
+    ],
+    "lourde": [
+      "лу́рд",
+      "тяжёлая"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marchait": [
+      "марше́",
+      "шагал, ходил"
+    ],
+    "meuble": [
+      "мё́бль",
+      "мебель"
+    ],
+    "mine": [
+      "ми́н",
+      "вид, выражение лица"
+    ],
+    "minute": [
+      "мину́т",
+      "минута"
+    ],
+    "moment": [
+      "мома́̃",
+      "мгновение"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "mouvement": [
+      "мувма́̃",
+      "движение"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ, средство"
+    ],
+    "muraille": [
+      "мюра́й",
+      "стена"
+    ],
+    "n'avoir": [
+      "навуа́р",
+      "ne + avoir; не иметь"
+    ],
+    "nécessairement": [
+      "несесэрма́̃",
+      "неизбежно"
+    ],
+    "obligatoirement": [
+      "облигаторма́̃",
+      "непременно"
+    ],
+    "oreille": [
+      "орэ́й",
+      "ухо"
+    ],
+    "où": [
+      "у́",
+      "в которой, где"
+    ],
+    "par": [
+      "па́р",
+      "за, через; par le cou — за шею"
+    ],
+    "parcimonieusement": [
+      "парсимоньёзма́̃",
+      "скупо, скудно"
+    ],
+    "pas": [
+      "па́",
+      "шаги"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешенный"
+    ],
+    "pensée": [
+      "па̃се́",
+      "мысли"
+    ],
+    "percée": [
+      "персе́",
+      "прорезанная"
+    ],
+    "perpétuellement": [
+      "перпетюэльма́̃",
+      "постоянно, непрестанно"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "pieds": [
+      "пье́",
+      "ножки"
+    ],
+    "plus": [
+      "плю́",
+      "более; ne… plus — больше не"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможного"
+    ],
+    "pour": [
+      "пу́р",
+      "для, в качестве; pour tout meuble — из мебели"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prochaine": [
+      "проше́н",
+      "близкая"
+    ],
+    "promenade": [
+      "промна́д",
+      "прогулка"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'une": [
+      "кю́н",
+      "que + une; чем"
+    ],
+    "qu'éclairait": [
+      "кеклере́",
+      "que + éclairait; которую освещало"
+    ],
+    "quelques": [
+      "кэ́лькё",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "делала"
+    ],
+    "reprenaient": [
+      "рёпрёнэ́",
+      "вновь обретали"
+    ],
+    "réduit": [
+      "реди́",
+      "каморка"
+    ],
+    "rémission": [
+      "ремисьо́̃",
+      "пощада, снисхождение"
+    ],
+    "répétait": [
+      "репетэ́",
+      "повторял"
+    ],
+    "s'arrêta": [
+      "сарета́",
+      "остановился"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sens": [
+      "са́̃с",
+      "смысл"
+    ],
+    "serait": [
+      "сёрэ́",
+      "будет, должен был быть"
+    ],
+    "sol": [
+      "со́ль",
+      "пол"
+    ],
+    "sombre": [
+      "со́̃бр",
+      "мрачный"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soucieuse": [
+      "сусьё́з",
+      "озабоченная"
+    ],
+    "soucieux": [
+      "сусьё́",
+      "озабоченный"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "terrible": [
+      "тери́бль",
+      "ужасный"
+    ],
+    "tout": [
+      "ту́",
+      "любой, всякий; tout meuble — любая мебель, вся мебель"
+    ],
+    "toute": [
+      "ту́т",
+      "вся"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; одна"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; je vais mourir — я умру"
+    ],
+    "valeur": [
+      "валё́р",
+      "значение, ценность"
+    ],
+    "venue": [
+      "вёню́",
+      "приход"
+    ],
+    "vécu": [
+      "векю́",
+      "прожитый"
+    ],
+    "à": [
+      "а́",
+      "к, в; à enlever — настолько, что лишала; à son oreille — для его слуха"
+    ],
+    "écourtée": [
+      "екурте́",
+      "укороченная"
+    ],
+    "épaisse": [
+      "епэ́с",
+      "толстая"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "parcimonieusement",
+      "pronunciation": "парсимоньёзма́̃",
+      "translation": "скупо",
+      "reversePrompt": "Скупо, скудно; наречие.",
+      "reverseAnswer": "parcimonieusement"
+    },
+    {
+      "original": "escabeau",
+      "pronunciation": "эскабо́",
+      "translation": "табурет",
+      "reversePrompt": "Табурет, скамеечка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "escabeau"
+    },
+    {
+      "original": "fauve",
+      "pronunciation": "фо́в",
+      "translation": "хищник",
+      "reversePrompt": "Хищный зверь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fauve"
+    },
+    {
+      "original": "perpétuellement",
+      "pronunciation": "перпетюэльма́̃",
+      "translation": "постоянно",
+      "reversePrompt": "Постоянно, непрестанно; наречие.",
+      "reverseAnswer": "perpétuellement"
+    },
+    {
+      "original": "barreaux",
+      "pronunciation": "баро́",
+      "translation": "прутья",
+      "reversePrompt": "Прутья решётки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "barreaux"
+    },
+    {
+      "original": "balancier",
+      "pronunciation": "бала̃сье́",
+      "translation": "маятник",
+      "reversePrompt": "Маятник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "balancier"
+    },
+    {
+      "original": "hâtait",
+      "pronunciation": "атэ́",
+      "translation": "ускорял",
+      "reversePrompt": "Ускорял, торопил; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "hâtait"
+    },
+    {
+      "original": "inlassablement",
+      "pronunciation": "э̃ласабльма́̃",
+      "translation": "неутомимо",
+      "reversePrompt": "Неутомимо, не уставая; наречие.",
+      "reverseAnswer": "inlassablement"
+    },
+    {
+      "original": "rémission",
+      "pronunciation": "ремисьо́̃",
+      "translation": "пощада",
+      "reversePrompt": "Пощада, снисхождение; существительное женского рода, единственное число.",
+      "reverseAnswer": "rémission"
+    },
+    {
+      "original": "écourtée",
+      "pronunciation": "екурте́",
+      "translation": "укороченная",
+      "reversePrompt": "Укороченная, короткая; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "écourtée"
+    }
+  ],
+  "editorialExceptions": []
+}
