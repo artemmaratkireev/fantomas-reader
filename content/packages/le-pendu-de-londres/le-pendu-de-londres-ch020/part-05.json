@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 4665,
+    "end": 5812
+  },
+  "connectionNotes": [
+    "— William Hope, je ne vous comprends pas ?…",
+    "— Tom Bob, reprit le révérend, calmez-vous je vous en prie,",
+    "que nous ne voulions pas que vous mouriez…",
+    "nous nous sommes, hélas, avoué, aussi, que nous ne savions pas comment empêcher votre mort…",
+    "Хоуп просит Гаррика успокоиться и объясняет: Совет пятерых теперь состоит из троих (Френч, видимо, мёртв), и они решили спасти Гаррика вопреки закону. Гаррик сомневается, что его ещё можно спасти, и спрашивает о плане побега. Хоуп признаётся, что плана нет: три часа обсуждений ничего не дали. Часть заканчивается внутри той же реплики Хоупа."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Tom Bob, reprit le révérend, calmez-vous je vous en prie,",
+      "pronunciation": "— то́м бо́б, рёпри́ лё́ ревера́̃, калме-ву́ жё́ ву́ а́̃ при́,",
+      "translation": "— Том Боб, — продолжил преподобный, — успокойтесь, прошу вас,",
+      "explanation": "Reprit — passé simple от reprendre: «продолжил»; calmez-vous — императив возвратного глагола; je vous en prie — «прошу вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "calmez-vous, ce que je vous dis est simple et j’ai besoin de toute votre attention…",
+      "pronunciation": "калме-ву́, сё́ кё́ жё́ ву́ ди́ э́ се́̃пль э́ же́ бёзуэ́̃ дё́ ту́т во́тр ата̃сьо́̃…",
+      "translation": "успокойтесь: то, что я говорю, просто, и мне нужно всё ваше внимание…",
+      "explanation": "Ce que je vous dis — «то, что я вам говорю»; j’ai besoin de + существительное — «мне нужно». Фрагмент из 15 слов оставлен целым: это одно связное сказуемое.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Écoutez-moi, Tom Bob : ce matin nous nous sommes tous réunis…",
+      "pronunciation": "екуте-муа́, то́м бо́б : сё́ мате́̃ ну́ ну́ со́м ту́с реюни́…",
+      "translation": "Слушайте меня, Том Боб: сегодня утром мы все собрались…",
+      "explanation": "Écoutez-moi — императив с местоимением; ce matin — «сегодня утром»; nous nous sommes réunis — passé composé возвратного глагола: «мы собрались».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Tous, hélas, nous ne sommes plus très nombreux.",
+      "pronunciation": "ту́с, эла́с, ну́ нё́ со́м плю́ тре́ но̃брё́.",
+      "translation": "Нас, увы, осталось уже не очень много.",
+      "explanation": "Ne… plus très nombreux — «уже не очень многочисленны»; hélas — «увы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "French est mort sans aucun doute…",
+      "pronunciation": "фре́нч э́ мо́р са́̃ окэ́̃ ду́т…",
+      "translation": "Френч, без сомнения, мёртв…",
+      "explanation": "Sans aucun doute — «без всякого сомнения»; est mort — «мёртв» (mort — прилагательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "notre pauvre Conseil des Cinq est réduit à trois membres :",
+      "pronunciation": "но́тр по́вр ко̃сэ́й дэ́ сэ́̃к э́ реди́ а́ труа́ ма́̃бр :",
+      "translation": "наш бедный Совет пятерых сведён к трём членам:",
+      "explanation": "Est réduit à — «сведён к»; trois membres — «три члена»; двоеточие вводит перечисление.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Shepard, Mistress Davis et moi… eh bien, nous trois, Tom, nous trois, vous m’entendez,",
+      "pronunciation": "ше́пар, ми́стрис дэ́вис э́ муа́… э́ бье́̃, ну́ труа́, то́м, ну́ труа́, ву́ ма̃та̃де́,",
+      "translation": "Шепард, миссис Дэвис и я… так вот, нас трое, Том, нас трое, вы слышите,",
+      "explanation": "Eh bien — «ну так вот»; nous trois — «мы трое»; vous m’entendez — «вы меня слышите». Фрагмент из 14 слов: перечисление и продолжение одного предложения.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "voyant que vous alliez être irrémédiablement exécuté,",
+      "pronunciation": "вуаья́̃ кё́ ву́ алье́ э́тр иремедьябльма́̃ эгзекюте́,",
+      "translation": "видя, что вас безвозвратно собираются казнить,",
+      "explanation": "Voyant que — «видя, что»; vous alliez être exécuté — «вас должны были казнить» (aller + инфинитив); irrémédiablement — «безвозвратно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que nous n’avions aucun moyen légal de vous tirer d’affaire,",
+      "pronunciation": "кё́ ну́ навьо́̃ окэ́̃ муаие́̃ лега́ль дё́ ву́ тире́ дафэ́р,",
+      "translation": "что у нас нет никакого законного способа вас выручить,",
+      "explanation": "N’avions aucun moyen légal de — «не имели никакого законного способа»; tirer d’affaire — «выручить из беды».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "nous avons résolu, de vous sauver quand même…",
+      "pronunciation": "ну́ аво́̃ резолю́, дё́ ву́ сове́ ка́̃ мэ́м…",
+      "translation": "мы решили всё равно вас спасти…",
+      "explanation": "Nous avons résolu de — «мы решили»; quand même — «всё равно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de vous sauver, Tom Bob, je le répète, quand même…",
+      "pronunciation": "дё́ ву́ сове́, то́м бо́б, жё́ лё́ репэ́т, ка́̃ мэ́м…",
+      "translation": "вас спасти, Том Боб, повторяю, всё равно…",
+      "explanation": "Je le répète — «повторяю»; повтор de vous sauver усиливает решение.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Hélas, Hope, on ne peut plus me sauver…",
+      "pronunciation": "— эла́с, хо́уп, о́̃ нё́ пё́ плю́ мё́ сове́…",
+      "translation": "— Увы, Хоуп, меня уже не спасти…",
+      "explanation": "On ne peut plus me sauver — «меня уже нельзя спасти» (ne… plus — «больше не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Tom Bob, ne parlez pas ainsi…",
+      "pronunciation": "— то́м бо́б, нё́ парле́ па́ э̃си́…",
+      "translation": "— Том Боб, не говорите так…",
+      "explanation": "Ne parlez pas ainsi — отрицательный императив: «не говорите так».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Vous avez donc un plan, Hope ? un plan d’évasion ?",
+      "pronunciation": "— ву́ аве́ до́̃к э́̃ пла́̃, хо́уп ? э́̃ пла́̃ девазьо́̃ ?",
+      "translation": "— Значит, у вас есть план, Хоуп? План побега?",
+      "explanation": "Vous avez donc un plan — «значит, у вас есть план» (donc — «значит»); un plan d’évasion — «план побега».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Le Révérend secoua la tête : — Non ! avouait-il, non, Tom.",
+      "pronunciation": "лё́ ревера́̃ сёкуа́ ля́ тэ́т : — но́̃ ! авуэти́ль, но́̃, то́м.",
+      "translation": "Преподобный покачал головой: — Нет! — признался он. — Нет, Том.",
+      "explanation": "Secoua la tête — passé simple: «покачал головой»; avouait-il — imparfait с инверсией: «признавался он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Tenez, ce matin, nous avons discuté, trois heures durant,",
+      "pronunciation": "тёне́, сё́ мате́̃, ну́ аво́̃ дискюте́, труа́ ё́р дюра́̃,",
+      "translation": "Послушайте: сегодня утром мы три часа обсуждали,",
+      "explanation": "Tenez — здесь «послушайте»; trois heures durant — «в течение трёх часов»; nous avons discuté — passé composé.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "nous avons échafaudé les projets les plus fous,",
+      "pronunciation": "ну́ аво́̃ ешафоде́ лэ́ проже́ лэ́ плю́ фу́,",
+      "translation": "мы строили самые безумные планы,",
+      "explanation": "Nous avons échafaudé — «мы построили»; les projets les plus fous — «самые безумные планы» (превосходная степень).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "nous avons envisagé les combinaisons les plus téméraires…",
+      "pronunciation": "ну́ аво́̃ а̃визаже́ лэ́ ко̃бинэзо́̃ лэ́ плю́ темере́р…",
+      "translation": "мы рассматривали самые дерзкие комбинации…",
+      "explanation": "Envisagé — «рассмотрели»; les combinaisons les plus téméraires — «самые дерзкие комбинации».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "nous n’avons pu rien arrêter…",
+      "pronunciation": "ну́ наво́̃ пю́ рье́̃ арете́…",
+      "translation": "ничего не удалось выбрать…",
+      "explanation": "N’avons pu rien arrêter — «не смогли ничего решить» (arrêter — «зафиксировать, решить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Tom Bob, en conseil, nous avons décidé,",
+      "pronunciation": "то́м бо́б, а́̃ ко̃сэ́й, ну́ аво́̃ десиде́,",
+      "translation": "Том Боб, на совете мы решили,",
+      "explanation": "En conseil — «на совете»; nous avons décidé — «мы решили»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "nous, les chefs de la police anglaise,",
+      "pronunciation": "ну́, лэ́ шэ́ф дё́ ля́ поли́с а̃гле́з,",
+      "translation": "мы, главы английской полиции,",
+      "explanation": "Les chefs de la police anglaise — «главы английской полиции»; nous, — выделение подлежащего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que nous ne voulions pas que vous mouriez…",
+      "pronunciation": "кё́ ну́ нё́ вульо́̃ па́ кё́ ву́ мурье́…",
+      "translation": "что не хотим, чтобы вы умерли…",
+      "explanation": "Que nous ne voulions pas que vous mouriez — «что мы не хотим, чтобы вы умерли»; после que — subjonctif. Часть заканчивается; следующая продолжает ту же реплику Хоупа.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "alliez": [
+      "алье́",
+      "собирались; vous alliez être — вас собирались"
+    ],
+    "anglaise": [
+      "а̃гле́з",
+      "английская"
+    ],
+    "arrêter": [
+      "арете́",
+      "остановить, решить"
+    ],
+    "attention": [
+      "ата̃сьо́̃",
+      "внимание"
+    ],
+    "aucun": [
+      "окэ́̃",
+      "никакой"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем"
+    ],
+    "avouait-il": [
+      "авуэти́ль",
+      "признавался он"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; j’ai besoin de — мне нужно"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; eh bien — ну что ж"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "calmez-vous": [
+      "калме-ву́",
+      "успокойтесь"
+    ],
+    "ce": [
+      "сё́",
+      "это, этот; ce que — то, что"
+    ],
+    "chefs": [
+      "шэ́ф",
+      "главы"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "combinaisons": [
+      "ко̃бинэзо́̃",
+      "комбинации"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "d'affaire": [
+      "дафэ́р",
+      "de + affaire; из беды"
+    ],
+    "d'évasion": [
+      "девазьо́̃",
+      "de + évasion; побега"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "discuté": [
+      "дискюте́",
+      "обсуждали"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение"
+    ],
+    "durant": [
+      "дюра́̃",
+      "в течение"
+    ],
+    "décidé": [
+      "десиде́",
+      "решили"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "en": [
+      "а́̃",
+      "в; en conseil — на совете"
+    ],
+    "envisagé": [
+      "а̃визаже́",
+      "рассмотрели"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécuté": [
+      "эгзекюте́",
+      "казнён"
+    ],
+    "fous": [
+      "фу́",
+      "безумные"
+    ],
+    "french": [
+      "фре́нч",
+      "Френч"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "irrémédiablement": [
+      "иремедьябльма́̃",
+      "безвозвратно"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "légal": [
+      "лега́ль",
+      "законный"
+    ],
+    "m'entendez": [
+      "ма̃та̃де́",
+      "me + entendez; вы меня слышите"
+    ],
+    "matin": [
+      "мате́̃",
+      "утро; ce matin — сегодня утром"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "membres": [
+      "ма́̃бр",
+      "члены"
+    ],
+    "mistress": [
+      "ми́стрис",
+      "миссис"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне"
+    ],
+    "mort": [
+      "мо́р",
+      "мёртв"
+    ],
+    "mouriez": [
+      "мурье́",
+      "умерли; que vous mouriez — чтобы вы умерли"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ, средство"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; quand même — всё равно"
+    ],
+    "n'avions": [
+      "навьо́̃",
+      "ne + avions; у нас не было"
+    ],
+    "n'avons": [
+      "наво́̃",
+      "ne + avons; мы не"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "мы, люди"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный"
+    ],
+    "peut": [
+      "пё́",
+      "может; on ne peut plus — уже нельзя"
+    ],
+    "plan": [
+      "пла́̃",
+      "план"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne… plus très — уже не очень"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "prie": [
+      "при́",
+      "прошу; je vous en prie — прошу вас"
+    ],
+    "projets": [
+      "проже́",
+      "планы"
+    ],
+    "pu": [
+      "пю́",
+      "смогли"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда; quand même — всё равно"
+    ],
+    "que": [
+      "кё́",
+      "что, который; то, что"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réduit": [
+      "реди́",
+      "сведён"
+    ],
+    "répète": [
+      "репэ́т",
+      "повторяю"
+    ],
+    "résolu": [
+      "резолю́",
+      "решили"
+    ],
+    "réunis": [
+      "реюни́",
+      "собравшиеся"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans doute — без сомнения"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "secoua": [
+      "сёкуа́",
+      "покачал; secouer la tête — покачать головой"
+    ],
+    "shepard": [
+      "ше́пар",
+      "Шепард"
+    ],
+    "simple": [
+      "се́̃пль",
+      "просто"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся; nous nous sommes réunis — мы собрались"
+    ],
+    "tenez": [
+      "тёне́",
+      "послушайте"
+    ],
+    "tirer": [
+      "тире́",
+      "вытащить; tirer d’affaire — выручить"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "toute": [
+      "ту́т",
+      "вся"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "très": [
+      "тре́",
+      "очень"
+    ],
+    "téméraires": [
+      "темере́р",
+      "дерзкие, безрассудные"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulions": [
+      "вульо́̃",
+      "хотели"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "voyant": [
+      "вуаья́̃",
+      "видя"
+    ],
+    "à": [
+      "а́",
+      "к, в; réduit à trois membres — сведён к трём"
+    ],
+    "échafaudé": [
+      "ешафоде́",
+      "построили"
+    ],
+    "écoutez-moi": [
+      "екуте-муа́",
+      "послушайте меня"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "réunis",
+      "pronunciation": "реюни́",
+      "translation": "собравшиеся",
+      "reversePrompt": "Собравшиеся, объединённые; причастие прошедшего времени, мужской род, множественное число.",
+      "reverseAnswer": "réunis"
+    },
+    {
+      "original": "nombreux",
+      "pronunciation": "но̃брё́",
+      "translation": "многочисленные",
+      "reversePrompt": "Многочисленные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "nombreux"
+    },
+    {
+      "original": "réduit",
+      "pronunciation": "реди́",
+      "translation": "сведён",
+      "reversePrompt": "Сведён, уменьшен; причастие прошедшего времени, мужской род, единственное число.",
+      "reverseAnswer": "réduit"
+    },
+    {
+      "original": "légal",
+      "pronunciation": "лега́ль",
+      "translation": "законный",
+      "reversePrompt": "Законный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "légal"
+    },
+    {
+      "original": "résolu",
+      "pronunciation": "резолю́",
+      "translation": "решили",
+      "reversePrompt": "Решили, постановили; причастие прошедшего времени.",
+      "reverseAnswer": "résolu"
+    },
+    {
+      "original": "répète",
+      "pronunciation": "репэ́т",
+      "translation": "повторяю",
+      "reversePrompt": "Повторяю; présent, 1-е лицо ед. числа.",
+      "reverseAnswer": "répète"
+    },
+    {
+      "original": "échafaudé",
+      "pronunciation": "ешафоде́",
+      "translation": "построили",
+      "reversePrompt": "Построили, возвели; причастие прошедшего времени.",
+      "reverseAnswer": "échafaudé"
+    },
+    {
+      "original": "téméraires",
+      "pronunciation": "темере́р",
+      "translation": "дерзкие",
+      "reversePrompt": "Дерзкие, безрассудные; прилагательное, множественное число.",
+      "reverseAnswer": "téméraires"
+    },
+    {
+      "original": "envisagé",
+      "pronunciation": "а̃визаже́",
+      "translation": "рассмотрели",
+      "reversePrompt": "Рассмотрели, предусмотрели; причастие прошедшего времени.",
+      "reverseAnswer": "envisagé"
+    },
+    {
+      "original": "combinaisons",
+      "pronunciation": "ко̃бинэзо́̃",
+      "translation": "комбинации",
+      "reversePrompt": "Комбинации, планы; существительное женского рода, множественное число.",
+      "reverseAnswer": "combinaisons"
+    }
+  ],
+  "editorialExceptions": []
+}
