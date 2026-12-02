@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 2378,
+    "end": 3598
+  },
+  "connectionNotes": [
+    "Garrick entendait son pas s’éloigner puis se rapprocher.",
+    "Les grincements de serrure se firent de nouveau entendre,",
+    "je viens au nom de tous les membres du Conseil des Cinq.",
+    "Tom Bob il ne faut pas que vous mourriez…",
+    "Тюремщик впускает преподобного Уильяма Хоупа, называет срок свидания и уходит. Оставшись одни, Гаррик и Хоуп обнимаются, Хоуп подбадривает друга, а Гаррик отвечает, что мужества у него хватает, но всё равно страшно. Хоуп торопит его и сообщает, что пришёл как посол Совета пятерых. Часть заканчивается внутри той же речи Хоупа."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les grincements de serrure se firent de nouveau entendre,",
+      "pronunciation": "лэ́ грэ̃сма́̃ дё́ сэрю́р сё́ фи́р дё́ нуво́ а̃та́̃др,",
+      "translation": "Снова послышался скрежет замка,",
+      "explanation": "Les grincements de serrure — «скрежет замка»; se firent entendre — passé simple: «послышались»; de nouveau — «снова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "la porte s’entrebâilla une seconde fois,",
+      "pronunciation": "ля́ по́рт са̃трёбая́ ю́н сёго́̃д фуа́,",
+      "translation": "дверь приоткрылась во второй раз,",
+      "explanation": "S’entrebâilla — passé simple от s’entrebâiller: «приоткрылась»; une seconde fois — «во второй раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "le geôlier, respectant les formes, annonçait suivant l’usage :",
+      "pronunciation": "лё́ жеоле́, респекта́̃ лэ́ фо́рм, ано̃сэ́ сюива́̃ люза́ж :",
+      "translation": "и тюремщик, соблюдая формальности, объявил по обычаю:",
+      "explanation": "Le geôlier — «тюремщик»; respectant les formes — «соблюдая формальности»; suivant l’usage — «по обычаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Garrick, voici l’aumônier, le Révérend William Hope !",
+      "pronunciation": "— гари́к, вуаси́ ломонье́, лё́ ревера́̃ уи́льям хо́уп !",
+      "translation": "— Гаррик, вот священник, преподобный Уильям Хоуп!",
+      "explanation": "Voici — «вот»; le Révérend William Hope — титул «преподобный» перед именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Monsieur le Révérend, vous êtes autorisé à passer une heure avec le condamné.",
+      "pronunciation": "мёсьё́ лё́ ревера́̃, ву́ э́т оторизе́ а́ пасе́ ю́н ё́р авэ́к лё́ ко̃дане́.",
+      "translation": "Господин преподобный, вам разрешено провести час с осуждённым.",
+      "explanation": "Vous êtes autorisé à + инфинитив — «вам разрешено»; passer une heure — «провести час»; avec le condamné — «с осуждённым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Dans une heure je reviendrai vous prendre,",
+      "pronunciation": "да́̃ ю́н ё́р жё́ рёвье̃дрэ́ ву́ пра́̃др,",
+      "translation": "Через час я вернусь за вами,",
+      "explanation": "Dans une heure — «через час»; je reviendrai — futur simple от revenir; vous prendre — «забрать вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "mais si vous vouliez vous en aller avant,",
+      "pronunciation": "мэ́ си́ ву́ вулье́ ву́ а́̃ але́ ава́̃,",
+      "translation": "но если вы захотите уйти раньше,",
+      "explanation": "Si vous vouliez — imparfait после si: «если бы вы захотели»; vous en aller — «уйти»; avant — «раньше».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "vous n’auriez qu’à frapper trois coups contre la porte…",
+      "pronunciation": "ву́ норье́ ка́ фрапе́ труа́ ку́ ко́̃тр ля́ по́рт…",
+      "translation": "вам достаточно трижды стукнуть в дверь…",
+      "explanation": "N’auriez qu’à + инфинитив — «вам достаточно только»; frapper trois coups — «ударить три раза»; contre la porte — «в дверь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Puis le geôlier se retira,",
+      "pronunciation": "пюи́ лё́ жеоле́ сё́ рётира́,",
+      "translation": "Затем тюремщик ушёл,",
+      "explanation": "Puis — «затем»; se retira — passé simple от se retirer: «удалился, ушёл».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "enfermant le Révérend William Hope en tête à tête avec Garrick.",
+      "pronunciation": "а̃фэрма́̃ лё́ ревера́̃ уи́льям хо́уп а́̃ тэ́т а́ тэ́т авэ́к гари́к.",
+      "translation": "оставив преподобного Уильяма Хоупа наедине с Гарриком.",
+      "explanation": "Enfermant — «запирая (вместе)»; en tête à tête — «с глазу на глаз, наедине»; avec Garrick — «с Гарриком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "À peine étaient-ils seuls que les deux hommes,",
+      "pronunciation": "а́ пэ́н этэти́ль сё́ль кё́ лэ́ дё́ о́м,",
+      "translation": "Едва оставшись одни, оба мужчины,",
+      "explanation": "À peine… que — «едва… как»; étaient-ils seuls — «они остались одни» (инверсия после à peine); les deux hommes — «оба мужчины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "les mains tendues, échangeaient une étreinte rapide :",
+      "pronunciation": "лэ́ мэ́̃ та̃дю́, ешанжэ́ ю́н этрэ́̃т рапи́д :",
+      "translation": "протянув руки, быстро обнялись:",
+      "explanation": "Les mains tendues — «с протянутыми руками»; échangeaient une étreinte rapide — «быстро обнялись»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Mon bon ami murmura William Hope… Du courage…",
+      "pronunciation": "— мо́̃ бо́̃ ами́ мюрмюра́ уи́льям хо́уп… дю́ кура́ж…",
+      "translation": "— Мой добрый друг, — прошептал Уильям Хоуп… — Мужайтесь…",
+      "explanation": "Mon bon ami — «мой добрый друг»; murmura — passé simple; Du courage — «мужайтесь, держитесь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Du courage ? j’en ai, riposta Garrick-Tom Bob ;",
+      "pronunciation": "— дю́ кура́ж ? жа́̃ э́, рипоста́ гари́к-том бо́б ;",
+      "translation": "— Мужаться? Мужества мне хватает, — ответил Гаррик-Том Боб;",
+      "explanation": "Du courage ? j’en ai — «мужества у меня хватает» (en — «его»); riposta — passé simple: «возразил, ответил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "j’en ai à revendre, du courage… mais c’est affreux quand même…",
+      "pronunciation": "жа́̃ э́ а́ рёва́̃др, дю́ кура́ж… мэ́ сэ́ афрё́ ка́̃ мэ́м…",
+      "translation": "мужества у меня хоть отбавляй… но всё равно это ужасно…",
+      "explanation": "À revendre — «с избытком, хоть отбавляй»; quand même — «всё равно»; affreux — «ужасно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Le Révérend William Hope, la tête basse,",
+      "pronunciation": "лё́ ревера́̃ уи́льям хо́уп, ля́ тэ́т ба́с,",
+      "translation": "Преподобный Уильям Хоуп, опустив голову,",
+      "explanation": "La tête basse — «с опущенной головой»; фраза продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "l’air profondément ému, laissait parler le prisonnier…",
+      "pronunciation": "лэ́р профо̃дема́̃ эмю́, лесэ́ парле́ лё́ призонье́…",
+      "translation": "с глубоко взволнованным видом, давал узнику выговориться…",
+      "explanation": "L’air profondément ému — «с глубоко взволнованным видом»; laissait parler — «давал говорить»; le prisonnier — «узник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Il se dégagea enfin de la poignée de main que Garrick éternisait,",
+      "pronunciation": "и́ль сё́ дегажа́ а̃фэ́̃ дё́ ля́ пуанье́ дё́ мэ́̃ кё́ гари́к етернизэ́,",
+      "translation": "Наконец он высвободился из рукопожатия, которое Гаррик затягивал,",
+      "explanation": "Se dégagea — passé simple: «высвободился»; la poignée de main — «рукопожатие»; que Garrick éternisait — «которое Гаррик затягивал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "repoussa le malheureux vers le lit, cependant que lui-même s’installait sur l’escabeau…",
+      "pronunciation": "рёпуса́ лё́ малёрё́ вэ́р лё́ ли́, сёпа̃да́̃ кё́ люи-мэ́м са̃сталэ́ сю́р лэскабо́…",
+      "translation": "отвёл беднягу к койке, а сам сел на табурет…",
+      "explanation": "Repoussa le malheureux vers le lit — «оттеснил беднягу к кровати»; cependant que lui-même — «в то время как сам»; s’installait — imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Tom Bob, dit-il d’une voix tremblante, ne perdons pas de temps…",
+      "pronunciation": "— то́м бо́б, дити́ль дю́н вуа́ тра̃бла́̃т, нё́ пэрдо́̃ па́ дё́ та́̃…",
+      "translation": "— Том Боб, — сказал он дрожащим голосом, — не будем терять времени…",
+      "explanation": "Dit-il — вставка автора с инверсией; d’une voix tremblante — «дрожащим голосом»; ne perdons pas de temps — «не будем терять времени».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "les minutes sont précieuses… je viens ici en ambassadeur,",
+      "pronunciation": "лэ́ мину́т со́̃ пресьё́з… жё́ вье́̃ иси́ а́̃ а̃басадё́р,",
+      "translation": "минуты драгоценны… я пришёл сюда как посол,",
+      "explanation": "Les minutes sont précieuses — «минуты драгоценны»; je viens ici en ambassadeur — «я прихожу сюда как посол».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "je viens au nom de tous les membres du Conseil des Cinq.",
+      "pronunciation": "жё́ вье́̃ о́ но́̃ дё́ ту́с лэ́ ма́̃бр дю́ ко̃сэ́й дэ́ сэ́̃к.",
+      "translation": "я пришёл от имени всех членов Совета пятерых.",
+      "explanation": "Au nom de — «от имени»; tous les membres du Conseil des Cinq — «все члены Совета пятерых». Часть заканчивается; следующая часть начинается с продолжения речи Хоупа.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affreux": [
+      "афрё́",
+      "ужасно"
+    ],
+    "ai": [
+      "э́",
+      "имею"
+    ],
+    "aller": [
+      "але́",
+      "идти; s’en aller — уйти"
+    ],
+    "ambassadeur": [
+      "а̃басадё́р",
+      "посол"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "annonçait": [
+      "ано̃сэ́",
+      "объявлял"
+    ],
+    "au": [
+      "о́",
+      "à + le; от имени; au nom de — от имени"
+    ],
+    "autorisé": [
+      "оторизе́",
+      "разрешено"
+    ],
+    "avant": [
+      "ава́̃",
+      "раньше"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "basse": [
+      "ба́с",
+      "низкая; la tête basse — опустив голову"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем; cependant que — в то время как"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "в, о"
+    ],
+    "coups": [
+      "ку́",
+      "удары"
+    ],
+    "courage": [
+      "кура́ж",
+      "мужество"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "через, в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de nouveau — снова"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; из"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du courage — мужество"
+    ],
+    "dégagea": [
+      "дегажа́",
+      "высвободил"
+    ],
+    "en": [
+      "а́̃",
+      "отсюда; vous en aller — уйти"
+    ],
+    "enfermant": [
+      "а̃фэрма́̃",
+      "оставив запертым; запирая"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "firent": [
+      "фи́р",
+      "сделали; se firent entendre — послышались"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "formes": [
+      "фо́рм",
+      "формальности"
+    ],
+    "frapper": [
+      "фрапе́",
+      "стучать"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "garrick-tom": [
+      "гари́к-том",
+      "Гаррик-Том"
+    ],
+    "geôlier": [
+      "жеоле́",
+      "тюремщик"
+    ],
+    "grincements": [
+      "грэ̃сма́̃",
+      "скрип, скрежет"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; у меня его"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид"
+    ],
+    "l'aumônier": [
+      "ломонье́",
+      "l’ + aumônier; тюремный священник"
+    ],
+    "l'escabeau": [
+      "лэскабо́",
+      "l’ + escabeau; табурет"
+    ],
+    "l'usage": [
+      "люза́ж",
+      "l’ + usage; обычай"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissait": [
+      "лесэ́",
+      "позволял"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lit": [
+      "ли́",
+      "кровать"
+    ],
+    "lui-même": [
+      "люи-мэ́м",
+      "сам"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный, бедняга"
+    ],
+    "membres": [
+      "ма́̃бр",
+      "члены"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "прошептал"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; quand même — всё равно; lui-même — сам"
+    ],
+    "n'auriez": [
+      "норье́",
+      "ne + auriez; вам останется лишь; n’auriez qu’à — достаточно"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя; au nom de — от имени"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый; de nouveau — снова"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "проводить"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд, боль; à peine — едва"
+    ],
+    "perdons": [
+      "пэрдо́̃",
+      "давайте терять; ne perdons pas — не будем терять"
+    ],
+    "poignée": [
+      "пуанье́",
+      "рукопожатие; poignée de main — рукопожатие"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "забрать"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "profondément": [
+      "профо̃дема́̃",
+      "глубоко"
+    ],
+    "précieuses": [
+      "пресьё́з",
+      "драгоценные"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; n’auriez qu’à — вам достаточно"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда; quand même — всё равно"
+    ],
+    "que": [
+      "кё́",
+      "что; à peine… que — едва… как"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрое"
+    ],
+    "repoussa": [
+      "рёпуса́",
+      "оттеснил"
+    ],
+    "respectant": [
+      "респекта́̃",
+      "соблюдая"
+    ],
+    "retira": [
+      "рётира́",
+      "ушёл"
+    ],
+    "revendre": [
+      "рёва́̃др",
+      "продавать; à revendre — с избытком"
+    ],
+    "reviendrai": [
+      "рёвье̃дрэ́",
+      "вернусь"
+    ],
+    "riposta": [
+      "рипоста́",
+      "ответил"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'entrebâilla": [
+      "са̃трёбая́",
+      "приоткрылась"
+    ],
+    "s'installait": [
+      "са̃сталэ́",
+      "устраивался"
+    ],
+    "se": [
+      "сё́",
+      "себя; se firent entendre — послышались; se retira — ушёл; se dégagea — высвободился; s’installait"
+    ],
+    "seconde": [
+      "сёго́̃д",
+      "второй"
+    ],
+    "serrure": [
+      "сэрю́р",
+      "замок"
+    ],
+    "seuls": [
+      "сё́ль",
+      "одни"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "suivant": [
+      "сюива́̃",
+      "согласно"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tendues": [
+      "та̃дю́",
+      "протянутые"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "tremblante": [
+      "тра̃бла́̃т",
+      "дрожащая"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова; en tête à tête — наедине"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; одна"
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vouliez": [
+      "вулье́",
+      "захотели бы"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "к, в; à peine — едва; à revendre — с избытком"
+    ],
+    "échangeaient": [
+      "ешанжэ́",
+      "обменивались"
+    ],
+    "ému": [
+      "эмю́",
+      "взволнованный"
+    ],
+    "étaient-ils": [
+      "этэти́ль",
+      "были ли они; здесь: едва они были"
+    ],
+    "éternisait": [
+      "етернизэ́",
+      "затягивал"
+    ],
+    "étreinte": [
+      "этрэ́̃т",
+      "объятие"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "grincements",
+      "pronunciation": "грэ̃сма́̃",
+      "translation": "скрип",
+      "reversePrompt": "Скрип, скрежет; существительное мужского рода, множественное число.",
+      "reverseAnswer": "grincements"
+    },
+    {
+      "original": "geôlier",
+      "pronunciation": "жеоле́",
+      "translation": "тюремщик",
+      "reversePrompt": "Тюремщик, надзиратель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "geôlier"
+    },
+    {
+      "original": "respectant",
+      "pronunciation": "респекта́̃",
+      "translation": "соблюдая",
+      "reversePrompt": "Соблюдая, уважая; причастие настоящего времени.",
+      "reverseAnswer": "respectant"
+    },
+    {
+      "original": "étreinte",
+      "pronunciation": "этрэ́̃т",
+      "translation": "объятие",
+      "reversePrompt": "Объятие; существительное женского рода, единственное число.",
+      "reverseAnswer": "étreinte"
+    },
+    {
+      "original": "tendues",
+      "pronunciation": "та̃дю́",
+      "translation": "протянутые",
+      "reversePrompt": "Протянутые; причастие прошедшего времени, женский род, множественное число.",
+      "reverseAnswer": "tendues"
+    },
+    {
+      "original": "murmura",
+      "pronunciation": "мюрмюра́",
+      "translation": "прошептал",
+      "reversePrompt": "Прошептал, пробормотал; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "murmura"
+    },
+    {
+      "original": "éternisait",
+      "pronunciation": "етернизэ́",
+      "translation": "затягивал",
+      "reversePrompt": "Затягивал, растягивал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "éternisait"
+    },
+    {
+      "original": "repoussa",
+      "pronunciation": "рёпуса́",
+      "translation": "оттеснил",
+      "reversePrompt": "Оттеснил, оттолкнул; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "repoussa"
+    },
+    {
+      "original": "malheureux",
+      "pronunciation": "малёрё́",
+      "translation": "несчастный",
+      "reversePrompt": "Несчастный, бедняга; существительное мужского рода, единственное число.",
+      "reverseAnswer": "malheureux"
+    },
+    {
+      "original": "tremblante",
+      "pronunciation": "тра̃бла́̃т",
+      "translation": "дрожащая",
+      "reversePrompt": "Дрожащая; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "tremblante"
+    }
+  ],
+  "editorialExceptions": []
+}
