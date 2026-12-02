@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 1228,
+    "end": 2377
+  },
+  "connectionNotes": [
+    "Soudain, le condamné s’arrêta.",
+    "Se trompait-il ? Était-il victime d’une de ces hallucinations",
+    "Garrick entendait son pas s’éloigner puis se rapprocher.",
+    "Les grincements de serrure se firent de nouveau entendre, la porte s’entrebâilla une seconde fois, le geôlier, respectant les formes, annonçait suivant l’usage :",
+    "Гаррик слышит шаги надзирателя и узнаёт, что к нему пришёл священник. Он понимает, что это Уильям Хоуп, коллега и почти друг, и радуется возможности поговорить откровенно. Часть заканчивается посреди абзаца: надзиратель запирает дверь и уходит, а продолжение той же фразы про звук замка откроет следующую часть."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Se trompait-il ? Était-il victime d’une de ces hallucinations",
+      "pronunciation": "сё́ тро̃пэти́ль ? этэти́ль викти́м дю́н дё́ сэ́ алюсинасьо́̃",
+      "translation": "Ошибся ли он? Не жертва ли он одной из тех галлюцинаций,",
+      "explanation": "Se trompait-il ? — вопрос с инверсией: «ошибался ли он?»; victime d’une de ces hallucinations — «жертва одной из этих галлюцинаций».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "comme en ont les condamnés, précisément ?",
+      "pronunciation": "ко́м а́̃ о́̃ лэ́ ко̃дане́, пресизема́̃ ?",
+      "translation": "какие бывают у осуждённых, как раз в его положении?",
+      "explanation": "Comme en ont les condamnés — «как те, что бывают у осуждённых» (en заменяет hallucinations); précisément — «как раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais non, il avait reconnu le pas du gardien.",
+      "pronunciation": "мэ́ но́̃, и́ль авэ́ рёкону́ лё́ па́ дю́ гардье́̃.",
+      "translation": "Но нет, он узнал шаги надзирателя.",
+      "explanation": "Il avait reconnu — plus-que-parfait: «он узнал (уже)»; le pas du gardien — «шаги надзирателя» (pas в единственном числе — поступь).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "La clef grinçait déjà dans la serrure…",
+      "pronunciation": "ля́ кле́ грэ̃сэ́ дежа́ да́̃ ля́ сэрю́р…",
+      "translation": "Ключ уже скрежетал в замке…",
+      "explanation": "Grinçait — imparfait: действие в процессе; déjà — «уже»; dans la serrure — «в замке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "La porte s’ouvrait : — Garrick, visite de l’aumônier.",
+      "pronunciation": "ля́ по́рт сувре́ : — гари́к, визи́т дё́ ломонье́.",
+      "translation": "Дверь открывалась: — Гаррик, к вам священник.",
+      "explanation": "S’ouvrait — imparfait от s’ouvrir; visite de l’aumônier — «к вам пришёл священник» (формула надзирателя, глагола нет).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— C’est vrai, j’avais oublié, se dit Garrick. Faisons bonne figure.",
+      "pronunciation": "— сэ́ вре́, жавэ́ убльиэ́, сё́ ди́ гари́к. фёзо́̃ бо́н фигю́р.",
+      "translation": "— Правда, я забыл, — сказал себе Гаррик. — Сохраним бодрый вид.",
+      "explanation": "J’avais oublié — plus-que-parfait; se dit — passé simple от se dire: «сказал себе»; faisons bonne figure — «будем держаться молодцом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Et à voix haute et calme :",
+      "pronunciation": "э́ а́ вуа́ о́т э́ ка́льм :",
+      "translation": "И вслух, спокойным голосом:",
+      "explanation": "À voix haute — «вслух, громко»; et calme — «и спокойно»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Vraiment ? demanda-t-il, l’aumônier de la prison, ou un autre ?",
+      "pronunciation": "— врема́̃ ? дёма̃дати́ль, ломонье́ дё́ ля́ призо́̃, у́ э́̃ о́тр ?",
+      "translation": "— Правда? — спросил он. — Тюремный священник или другой?",
+      "explanation": "Vraiment — «неужели, правда»; demanda-t-il — вставка автора с инверсией; ou un autre — «или другой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "« Ah ! le Révérend William Hope !… Dieu soit loué ! qu’il entre !",
+      "pronunciation": "« а́ ! лё́ ревера́̃ уи́льям хо́уп !… дьё́ суа́ луэ́ ! ки́ль а́̃тр !",
+      "translation": "«Ах, преподобный Уильям Хоуп!.. Слава Богу! Пусть войдёт!",
+      "explanation": "Dieu soit loué — «слава Богу» (subjonctif в устойчивом выражении); qu’il entre — «пусть войдёт» (subjonctif в приказе). Открывающая кавычка « в оригинале не закрыта; сохранена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Soudain la figure de Garrick s’était éclairée.",
+      "pronunciation": "суде́̃ ля́ фигю́р дё́ гари́к сэтэ́ эклэре́.",
+      "translation": "Лицо Гаррика вдруг просветлело.",
+      "explanation": "S’était éclairée — plus-que-parfait: «просветлело»; la figure — здесь «лицо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "L’ombre d’un sourire avait même distendu ses traits",
+      "pronunciation": "ло́̃бр дэ́̃ сури́р авэ́ мэ́м диста̃дю́ сэ́ трэ́",
+      "translation": "Тень улыбки даже растянула его черты,",
+      "explanation": "L’ombre d’un sourire — «тень улыбки»; avait distendu — plus-que-parfait: «растянула, исказила»; ses traits — «черты лица».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "tandis qu’il demandait qu’on fasse venir le Révérend.",
+      "pronunciation": "та̃ди́ ки́ль дёма̃дэ́ ко́̃ фа́с вёни́р лё́ ревера́̃.",
+      "translation": "когда он просил позвать преподобного.",
+      "explanation": "Tandis que — «в то время как»; demandait qu’on fasse — subjonctif после demander: «просил, чтобы позвали»; venir — «прийти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’est que pour Garrick, pour Garrick qui était Tom Bob,",
+      "pronunciation": "сэ́ кё́ пу́р гари́к, пу́р гари́к ки́ этэ́ то́м бо́б,",
+      "translation": "Ведь для Гаррика, для Гаррика, который был Томом Бобом,",
+      "explanation": "C’est que — «дело в том, что»; Garrick qui était Tom Bob — Гаррик скрывается под этим именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "même si le bas personnel de la prison l’ignorait,",
+      "pronunciation": "мэ́м си́ лё́ ба́ пэрсонэ́ль дё́ ля́ призо́̃ линьорэ́,",
+      "translation": "хотя низший тюремный персонал этого не знал,",
+      "explanation": "Même si — «даже если»; le bas personnel — «низший персонал»; l’ignorait — «не знал этого» (l’ — это).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le Révérend William Hope n’était pas seulement un aumônier quelconque…",
+      "pronunciation": "лё́ ревера́̃ уи́льям хо́уп нэтэ́ па́ сёльма́̃ э́̃ омонье́ кэлько́̃к…",
+      "translation": "преподобный Уильям Хоуп был не просто каким-нибудь священником…",
+      "explanation": "N’était pas seulement — «был не только»; un aumônier quelconque — «какой-нибудь священник»; многоточие — пауза.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "c’était surtout un collègue, un camarade, un ami presque.",
+      "pronunciation": "сэтэ́ сюрту́ э́̃ коле́г, э́̃ камара́д, э́̃ ами́ пре́ск.",
+      "translation": "это был прежде всего коллега, товарищ, почти друг.",
+      "explanation": "C’était surtout — «это был прежде всего»; un collègue, un camarade, un ami presque — «коллега, товарищ, почти друг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Garrick allait avoir cette dernière consolation de pouvoir causer à cœur ouvert,",
+      "pronunciation": "гари́к алэ́ авуа́р сэ́т дернье́р ко̃солясьо́̃ дё́ пувуа́р козе́ а́ кё́р увэ́р,",
+      "translation": "Гаррику предстояло получить последнее утешение — побеседовать начистоту,",
+      "explanation": "Allait avoir — «ему предстояло получить» (aller + инфинитив); causer à cœur ouvert — «беседовать начистоту».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "une fois encore, avant d’aller tendre le cou",
+      "pronunciation": "ю́н фуа́ а̃ко́р, ава́̃ дале́ та́̃др лё́ ку́",
+      "translation": "ещё раз, прежде чем идти протягивать шею",
+      "explanation": "Une fois encore — «ещё раз»; avant d’aller + инфинитив — «прежде чем пойти»; tendre le cou — «подставить шею».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à la corde de la potence.",
+      "pronunciation": "а́ ля́ ко́рд дё́ ля́ пота́̃с.",
+      "translation": "к верёвке виселицы.",
+      "explanation": "À la corde de la potence — «к верёвке виселицы»; фраза продолжает предыдущую.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Le gardien, toutefois, s’était retiré.",
+      "pronunciation": "лё́ гардье́̃, тутфуа́, сэтэ́ рётире́.",
+      "translation": "Надзиратель, однако, ушёл.",
+      "explanation": "Toutefois — «однако»; s’était retiré — plus-que-parfait: «ушёл, удалился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il avait soigneusement verrouillé la porte,",
+      "pronunciation": "и́ль авэ́ суаньёзма́̃ вэруйе́ ля́ по́рт,",
+      "translation": "Он тщательно запер дверь на засов,",
+      "explanation": "Il avait… verrouillé — plus-que-parfait: «запер на засов»; soigneusement — «тщательно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Garrick entendait son pas s’éloigner puis se rapprocher.",
+      "pronunciation": "гари́к а̃та̃дэ́ со́̃ па́ елуанье́ пюи́ сё́ рапроше́.",
+      "translation": "Гаррик слышал, как его шаги удалялись, затем приближались.",
+      "explanation": "Entendait — imparfait; son pas s’éloigner puis se rapprocher — «слышал, как удаляются и приближаются шаги». Предложение заканчивает часть; следующая часть продолжает тот же абзац.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался; здесь: ему предстояло"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "aumônier": [
+      "омонье́",
+      "священник"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; il avait reconnu — он узнал"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде чем; avant d’aller — прежде чем пойти"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "bas": [
+      "ба́",
+      "низший"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bonne": [
+      "бо́н",
+      "хороший"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это было"
+    ],
+    "calme": [
+      "ка́льм",
+      "спокойный"
+    ],
+    "camarade": [
+      "камара́д",
+      "товарищ"
+    ],
+    "causer": [
+      "козе́",
+      "беседовать"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "clef": [
+      "кле́",
+      "ключ"
+    ],
+    "collègue": [
+      "коле́г",
+      "коллега"
+    ],
+    "comme": [
+      "ко́м",
+      "как, такие как"
+    ],
+    "condamnés": [
+      "ко̃дане́",
+      "осуждённые"
+    ],
+    "consolation": [
+      "ко̃солясьо́̃",
+      "утешение"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "cou": [
+      "ку́",
+      "шея"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце; à cœur ouvert — откровенно"
+    ],
+    "d'aller": [
+      "дале́",
+      "de + aller; пойти"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de ces — из этих"
+    ],
+    "demanda-t-il": [
+      "дёма̃дати́ль",
+      "спросил он"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "просил, требовал"
+    ],
+    "dernière": [
+      "дернье́р",
+      "последняя"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "distendu": [
+      "диста̃дю́",
+      "растянул"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "из них; en ont — бывают у"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendait": [
+      "а̃та̃дэ́",
+      "слышал"
+    ],
+    "entre": [
+      "а́̃тр",
+      "входит"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisons": [
+      "фёзо́̃",
+      "давайте сделаем"
+    ],
+    "fasse": [
+      "фа́с",
+      "сделали бы; fasse venir — позвали бы"
+    ],
+    "figure": [
+      "фигю́р",
+      "лицо, вид; faisons bonne figure — сохраним бодрый вид"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; une fois encore — ещё раз"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grinçait": [
+      "грэ̃сэ́",
+      "скрипел, скрежетал"
+    ],
+    "hallucinations": [
+      "алюсинасьо́̃",
+      "галлюцинации"
+    ],
+    "haute": [
+      "о́т",
+      "высокий"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'avais": [
+      "жавэ́",
+      "je + avais; я…"
+    ],
+    "l'aumônier": [
+      "ломонье́",
+      "l’ + aumônier; тюремный священник"
+    ],
+    "l'ignorait": [
+      "линьорэ́",
+      "l’ + ignorait; не знал этого"
+    ],
+    "l'ombre": [
+      "ло́̃бр",
+      "l’ + ombre; тень"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "loué": [
+      "луэ́",
+      "хвалимый"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "ne + était"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "ont": [
+      "о́̃",
+      "имеют"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "oublié": [
+      "убльиэ́",
+      "забыл"
+    ],
+    "ouvert": [
+      "увэ́р",
+      "открытый"
+    ],
+    "pas": [
+      "па́",
+      "шаг, поступь"
+    ],
+    "personnel": [
+      "пэрсонэ́ль",
+      "персонал"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "potence": [
+      "пота́̃с",
+      "виселица"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь, возможность"
+    ],
+    "presque": [
+      "пре́ск",
+      "почти"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно, как раз"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; пусть он; что он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; чтобы"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "quelconque": [
+      "кэлько́̃к",
+      "какой-нибудь, обычный"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rapprocher": [
+      "рапроше́",
+      "приближаться"
+    ],
+    "reconnu": [
+      "рёкону́",
+      "узнал"
+    ],
+    "retiré": [
+      "рётире́",
+      "ушёл"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'ouvrait": [
+      "сувре́",
+      "открывалась"
+    ],
+    "s'éloigner": [
+      "елуанье́",
+      "удаляться"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "était + se; стало"
+    ],
+    "se": [
+      "сё́",
+      "себя; se trompait — ошибался; se dit — сказал себе; se rapprocher — приближаться"
+    ],
+    "serrure": [
+      "сэрю́р",
+      "замок"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "si": [
+      "си́",
+      "если, пусть даже"
+    ],
+    "soigneusement": [
+      "суаньёзма́̃",
+      "тщательно"
+    ],
+    "soit": [
+      "суа́",
+      "да будет"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка"
+    ],
+    "surtout": [
+      "сюрту́",
+      "прежде всего"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "в то время как"
+    ],
+    "tendre": [
+      "та́̃др",
+      "протянуть"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "traits": [
+      "трэ́",
+      "черты лица"
+    ],
+    "trompait-il": [
+      "тро̃пэти́ль",
+      "ошибался ли он"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; одна"
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "verrouillé": [
+      "вэруйе́",
+      "запер на засов"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "visite": [
+      "визи́т",
+      "посещение"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vrai": [
+      "вре́",
+      "правда"
+    ],
+    "vraiment": [
+      "врема́̃",
+      "неужели, правда"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "в, с; à voix haute — вслух; à cœur ouvert — откровенно; à la corde — к верёвке"
+    ],
+    "éclairée": [
+      "эклэре́",
+      "просветлела"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "était-il": [
+      "этэти́ль",
+      "был ли он"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "hallucinations",
+      "pronunciation": "алюсинасьо́̃",
+      "translation": "галлюцинации",
+      "reversePrompt": "Галлюцинации; существительное женского рода, множественное число.",
+      "reverseAnswer": "hallucinations"
+    },
+    {
+      "original": "grinçait",
+      "pronunciation": "грэ̃сэ́",
+      "translation": "скрежетал",
+      "reversePrompt": "Скрипел, скрежетал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "grinçait"
+    },
+    {
+      "original": "serrure",
+      "pronunciation": "сэрю́р",
+      "translation": "замок",
+      "reversePrompt": "Замок (в двери); существительное женского рода, единственное число.",
+      "reverseAnswer": "serrure"
+    },
+    {
+      "original": "distendu",
+      "pronunciation": "диста̃дю́",
+      "translation": "растянул",
+      "reversePrompt": "Растянул, исказил; причастие прошедшего времени.",
+      "reverseAnswer": "distendu"
+    },
+    {
+      "original": "quelconque",
+      "pronunciation": "кэлько́̃к",
+      "translation": "какой-нибудь",
+      "reversePrompt": "Какой-нибудь, обычный; прилагательное.",
+      "reverseAnswer": "quelconque"
+    },
+    {
+      "original": "consolation",
+      "pronunciation": "ко̃солясьо́̃",
+      "translation": "утешение",
+      "reversePrompt": "Утешение; существительное женского рода, единственное число.",
+      "reverseAnswer": "consolation"
+    },
+    {
+      "original": "potence",
+      "pronunciation": "пота́̃с",
+      "translation": "виселица",
+      "reversePrompt": "Виселица; существительное женского рода, единственное число.",
+      "reverseAnswer": "potence"
+    },
+    {
+      "original": "soigneusement",
+      "pronunciation": "суаньёзма́̃",
+      "translation": "тщательно",
+      "reversePrompt": "Тщательно; наречие.",
+      "reverseAnswer": "soigneusement"
+    },
+    {
+      "original": "verrouillé",
+      "pronunciation": "вэруйе́",
+      "translation": "запер",
+      "reversePrompt": "Запер на засов; причастие прошедшего времени.",
+      "reverseAnswer": "verrouillé"
+    },
+    {
+      "original": "camarade",
+      "pronunciation": "камара́д",
+      "translation": "товарищ",
+      "reversePrompt": "Товарищ; существительное мужского или женского рода, единственное число.",
+      "reverseAnswer": "camarade"
+    }
+  ],
+  "editorialExceptions": []
+}
