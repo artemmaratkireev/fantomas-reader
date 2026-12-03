@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 8015,
+    "end": 9278
+  },
+  "connectionNotes": [
+    "parce que je n’ai pas tué ma femme.",
+    "— De grâce, dit Hope, Tom Bob, parlons utilement,",
+    "quelle qu’elle soit ?… même si elle doit signifier que je suis irrémédiablement perdu ?…",
+    "— Je vous dirai toute la vérité, Tom Bob… parlez ?",
+    "Хоуп торопит Тома Боба: невиновность никто не оспаривает, но как бежать из Пентонвиля, неизвестно. Том Боб улыбается и отвечает, что из этой камеры выходят только на виселицу. Хоуп настаивает: «король сыщиков» должен найти выход. Том Боб встаёт, ходит по камере и требует, чтобы Хоуп сказал ему всю правду, какой бы она ни была."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— De grâce, dit Hope, Tom Bob, parlons utilement,",
+      "pronunciation": "— дё́ гра́с, ди́ хо́уп, то́м бо́б, парло́̃ ютилма́̃,",
+      "translation": "— Прошу вас, — сказал Хоуп, — Том Боб, давайте говорить по делу,",
+      "explanation": "De grâce — «прошу вас»; dit Hope — вводит реплику; parlons utilement — «будем говорить с пользой, по делу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "je n’ai peut-être plus que quelques minutes à rester avec vous…",
+      "pronunciation": "жё́ нэ́ пёте́тр плю́ кё́ ке́лк мину́т а́ рэсте́ авэ́к ву́…",
+      "translation": "у меня, быть может, осталось лишь несколько минут побыть с вами…",
+      "explanation": "Je n’ai peut-être plus que — «у меня, возможно, осталось лишь»; quelques minutes à rester avec vous — «несколько минут, чтобы побыть с вами».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Votre innocence, personne n’en doute. Hélas, nous savons moins comment vous faire échapper d’ici…",
+      "pronunciation": "во́тр иноса́̃с, пэрсо́н на́̃ ду́т. эла́с, ну́ саво́̃ муэ́̃ кома́̃ ву́ фэ́р эшапэ́ диси́…",
+      "translation": "В вашей невиновности никто не сомневается. Увы, мы хуже представляем, как вам бежать отсюда…",
+      "explanation": "Personne n’en doute — «никто не сомневается» (en — «в этом»); nous savons moins comment — «мы меньше знаем, как»; faire échapper — «помочь бежать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "si l’on s’échappe d’une prison comme Pentonville.",
+      "pronunciation": "си́ ло́̃ сэша́п дю́н призо́̃ ко́м пантонви́ль.",
+      "translation": "если из такой тюрьмы, как Пентонвиль, вообще бегут.",
+      "explanation": "Si l’on s’échappe — «если вообще бегут» (l’on — «кто-либо»); d’une prison comme Pentonville — «из тюрьмы вроде Пентонвиля».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mais cette fois, Tom Bob sourit.",
+      "pronunciation": "мэ́ сэ́т фуа́, то́м бо́б сури́.",
+      "translation": "Но на этот раз Том Боб улыбнулся.",
+      "explanation": "Cette fois — «на этот раз»; sourit — passé simple: «улыбнулся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Mon cher ami, vous n’y songez pas. On ne sort pas de cette prison.",
+      "pronunciation": "— мо́̃ шэ́р ами́, ву́ ни́ со̃же́ па́. о́̃ нё́ со́р па́ дё́ сэ́т призо́̃.",
+      "translation": "— Мой дорогой друг, вы и не думаете об этом. Из этой тюрьмы не выходят.",
+      "explanation": "Vous n’y songez pas — «вы об этом и не думаете»; on ne sort pas de — «не выходят из» (on — неопределённое лицо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "On ne quitte cette cellule que pour aller à la potence…",
+      "pronunciation": "о́̃ нё́ ки́т сэ́т сэлю́ль кё́ пу́р але́ а́ ля́ пота́̃с…",
+      "translation": "Эту камеру покидают лишь для того, чтобы идти на виселицу…",
+      "explanation": "On ne quitte cette cellule que pour — «покидают эту камеру только затем, чтобы» (ne … que — «только»); aller à la potence — «идти на виселицу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Tom Bob, il n’est pourtant pas possible que nous vous laissions tuer,",
+      "pronunciation": "— то́м бо́б, и́ль нэ́ пурта́̃ па́ поси́бль кё́ ну́ ву́ лэсьо́̃ тюэ́,",
+      "translation": "— Том Боб, всё же невозможно, чтобы мы позволили вас убить,",
+      "explanation": "Il n’est pas possible que + subjonctif — «невозможно, чтобы»; nous vous laissions tuer — «мы позволили вас убить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "vous que nous savons innocent ?… il n’est pas possible, surtout, que vous,",
+      "pronunciation": "ву́ кё́ ну́ саво́̃ иноса́̃ ?… и́ль нэ́ па́ поси́бль, сюрту́, кё́ ву́,",
+      "translation": "вас, кого мы знаем невиновным?.. невозможно, особенно, чтобы вы,",
+      "explanation": "Vous que nous savons innocent — «вас, кого мы знаем невиновным»; surtout — «особенно»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "vous le roi des policiers, vous qui avez donné tant de preuves d’extraordinaire habileté,",
+      "pronunciation": "ву́ лё́ руа́ дэ́ полисье́, ву́ ки́ аве́ доне́ та́̃ дё́ прё́в дэкстраордине́р абилте́,",
+      "translation": "вы, король сыщиков, вы, кто дал столько доказательств необыкновенной ловкости,",
+      "explanation": "Le roi des policiers — «король сыщиков»; vous qui avez donné — «вы, кто дали» (обращение на «вы»); tant de preuves de — «столько доказательств».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "vous, enfin, Tom Bob vous ne trouviez pas moyen,",
+      "pronunciation": "ву́, афэ́̃, то́м бо́б ву́ нё́ труве́ па́ муаие́̃,",
+      "translation": "вы, наконец, Том Боб, не нашли способа,",
+      "explanation": "Que vous ne trouviez pas moyen de — «чтобы вы не нашли способа» (subjonctif); enfin — «наконец».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "avec notre aide, de sauver votre tête.",
+      "pronunciation": "авэ́к но́тр э́д, дё́ сове́ во́тр тэ́т.",
+      "translation": "с нашей помощью, спасти свою голову.",
+      "explanation": "Avec notre aide — «с нашей помощью»; sauver votre tête — «спасти свою голову».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— C’est pourtant difficile, Hope…",
+      "pronunciation": "— сэ́ пурта́̃ дифиси́ль, хо́уп…",
+      "translation": "— Но это трудно, Хоуп…",
+      "explanation": "C’est pourtant difficile — «однако это трудно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Ah ! ne parlez pas ainsi ! Vous désespérez…",
+      "pronunciation": "— а́ ! нё́ парле́ па́ э̃си́ ! ву́ дезэспере́…",
+      "translation": "— Ах! не говорите так! Вы отчаиваетесь…",
+      "explanation": "Ne parlez pas ainsi — «не говорите так»; vous désespérez — «вы теряете надежду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Je n’ai pas dit ça.",
+      "pronunciation": "— жё́ нэ́ па́ ди́ са́.",
+      "translation": "— Я не говорил этого.",
+      "explanation": "Je n’ai pas dit ça — passé composé: «я этого не говорил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Tom Bob, vous avez donc trouvé le moyen ?",
+      "pronunciation": "— то́м бо́б, ву́ аве́ до́̃к труве́ лё́ муаие́̃ ?",
+      "translation": "— Том Боб, так вы нашли способ?",
+      "explanation": "Vous avez donc trouvé — «значит, вы нашли»; le moyen — «способ».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Tom Bob se levait, marchait quelques secondes dans sa cellule… Soudain, il interrogea :",
+      "pronunciation": "то́м бо́б сё́ лёвэ́, маршэ́ ке́лк сёго́̃д да́̃ са́ сэлю́ль… судэ́̃, и́ль э̃терожа́ :",
+      "translation": "Том Боб встал и несколько секунд ходил по камере… Вдруг он спросил:",
+      "explanation": "Se levait, marchait — imparfait: «вставал, ходил»; soudain — «вдруг»; interrogea — passé simple: «спросил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Hope, vous me répondrez franchement, n’est-ce pas ?",
+      "pronunciation": "— хо́уп, ву́ мё́ репо̃дрэ́ фра̃шма́̃, нэ́с па́ ?",
+      "translation": "— Хоуп, вы ответите мне откровенно, не так ли?",
+      "explanation": "Vous me répondrez franchement — futur: «вы ответите мне откровенно»; n’est-ce pas — «не так ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Certes… mais que voulez-vous dire ?",
+      "pronunciation": "— сэ́рт… мэ́ кё́ вулэ-ву́ ди́р ?",
+      "translation": "— Конечно… но что вы хотите сказать?",
+      "explanation": "Certes — «конечно»; que voulez-vous dire — «что вы хотите сказать» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Vous n’essayerez pas de m’abuser d’un espoir trompeur ?…",
+      "pronunciation": "— ву́ нэсейре́ па́ дё́ мабюзе́ дэ́̃ эспуа́р тро̃пё́р ?…",
+      "translation": "— Вы не станете обманывать меня обманчивой надеждой?..",
+      "explanation": "Vous n’essayerez pas de m’abuser — «вы не попытаетесь меня обмануть»; d’un espoir trompeur — «обманчивой надеждой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "vous me direz la vérité ? toute la vérité ?…",
+      "pronunciation": "ву́ мё́ дире́ ля́ верите́ ? ту́т ля́ верите́ ?…",
+      "translation": "вы скажете мне правду? всю правду?..",
+      "explanation": "Vous me direz la vérité — futur: «вы скажете мне правду»; toute la vérité — «всю правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "quelle qu’elle soit ?… même si elle doit signifier que je suis irrémédiablement perdu ?…",
+      "pronunciation": "кэ́ль кэ́ль суа́ ?… мэ́м си́ э́ль дуа́ синьифье́ кё́ жё́ сюи́ ирремедьяблёма́̃ пэрдю́ ?…",
+      "translation": "какой бы она ни была?.. даже если она означает, что я безвозвратно погиб?..",
+      "explanation": "Quelle qu’elle soit — «какой бы она ни была» (subjonctif); même si elle doit signifier que — «даже если она должна означать, что». Реплика заканчивается; Хоуп отвечает в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "aide": [
+      "э́д",
+      "помощь"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "aller": [
+      "але́",
+      "идти"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; vous avez donné — вы дали"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта; cette fois — на этот раз"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "comme": [
+      "ко́м",
+      "как, вроде"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "d'extraordinaire": [
+      "дэкстраордине́р",
+      "de + extraordinaire; необыкновенной"
+    ],
+    "d'ici": [
+      "диси́",
+      "отсюда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; сулить"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; из"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de grâce — прошу вас"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудно"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "direz": [
+      "дире́",
+      "скажете"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "doit": [
+      "дуа́",
+      "должна"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "donné": [
+      "доне́",
+      "дали"
+    ],
+    "doute": [
+      "ду́т",
+      "сомневается"
+    ],
+    "désespérez": [
+      "дезэспере́",
+      "отчаиваетесь"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "enfin": [
+      "афэ́̃",
+      "наконец"
+    ],
+    "espoir": [
+      "эспуа́р",
+      "надежда"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить, сделать"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "franchement": [
+      "фра̃шма́̃",
+      "откровенно"
+    ],
+    "grâce": [
+      "гра́с",
+      "милость; de grâce — прошу вас"
+    ],
+    "habileté": [
+      "абилте́",
+      "ловкость"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il n’est pas possible — невозможно"
+    ],
+    "innocence": [
+      "иноса́̃с",
+      "невиновность"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросил"
+    ],
+    "irrémédiablement": [
+      "ирремедьяблёма́̃",
+      "безвозвратно"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-либо"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissions": [
+      "лэсьо́̃",
+      "позволили бы"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "levait": [
+      "лёвэ́",
+      "поднимался"
+    ],
+    "m'abuser": [
+      "мабюзе́",
+      "me + abuser; обмануть меня"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marchait": [
+      "маршэ́",
+      "ходил"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … об этом"
+    ],
+    "n'essayerez": [
+      "нэсейре́",
+      "ne + essayerez; не попытаетесь"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "n’est-ce pas — не так ли"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не … об этом"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, люди"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "parlons": [
+      "парло́̃",
+      "будем говорить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pentonville": [
+      "пантонви́ль",
+      "Пентонвиль"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "погиб"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никто"
+    ],
+    "peut-être": [
+      "пёте́тр",
+      "возможно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; n’ai plus que — остаётся лишь"
+    ],
+    "policiers": [
+      "полисье́",
+      "полицейские"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно"
+    ],
+    "potence": [
+      "пота́̃с",
+      "виселица"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "preuves": [
+      "прё́в",
+      "доказательства"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; какой бы"
+    ],
+    "que": [
+      "кё́",
+      "что; лишь (ne … que)"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какой; quelle qu’elle soit — какой бы ни была"
+    ],
+    "quelques": [
+      "ке́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quitte": [
+      "ки́т",
+      "покидает"
+    ],
+    "rester": [
+      "рэсте́",
+      "оставаться"
+    ],
+    "roi": [
+      "руа́",
+      "король"
+    ],
+    "répondrez": [
+      "репо̃дрэ́",
+      "ответите"
+    ],
+    "s'échappe": [
+      "сэша́п",
+      "бежит; si l’on s’échappe — если вообще бегут"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savons": [
+      "саво́̃",
+      "знаем"
+    ],
+    "se": [
+      "сё́",
+      "себя; se levait — вставал"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signifier": [
+      "синьифье́",
+      "означать"
+    ],
+    "soit": [
+      "суа́",
+      "была бы"
+    ],
+    "songez": [
+      "со̃же́",
+      "думаете; vous n’y songez pas — вы и не думаете об этом"
+    ],
+    "sort": [
+      "со́р",
+      "выходит"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "sourit": [
+      "сури́",
+      "улыбнулся"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "tant": [
+      "та́̃",
+      "столько"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "toute": [
+      "ту́т",
+      "вся"
+    ],
+    "trompeur": [
+      "тро̃пё́р",
+      "обманчивый"
+    ],
+    "trouviez": [
+      "труве́",
+      "нашли бы"
+    ],
+    "trouvé": [
+      "труве́",
+      "нашли"
+    ],
+    "tuer": [
+      "тюэ́",
+      "убить"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "utilement": [
+      "ютилма́̃",
+      "с пользой"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez-vous": [
+      "вулэ-ву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в; à rester — оставаться"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "échapper": [
+      "эшапэ́",
+      "бежать"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "utilement",
+      "pronunciation": "ютилма́̃",
+      "translation": "с пользой",
+      "reversePrompt": "С пользой, по делу; наречие.",
+      "reverseAnswer": "utilement"
+    },
+    {
+      "original": "échapper",
+      "pronunciation": "эшапэ́",
+      "translation": "бежать",
+      "reversePrompt": "Бежать, ускользнуть; инфинитив.",
+      "reverseAnswer": "échapper"
+    },
+    {
+      "original": "potence",
+      "pronunciation": "пота́̃с",
+      "translation": "виселица",
+      "reversePrompt": "Виселица; существительное женского рода, единственное число.",
+      "reverseAnswer": "potence"
+    },
+    {
+      "original": "habileté",
+      "pronunciation": "абилте́",
+      "translation": "ловкость",
+      "reversePrompt": "Ловкость, мастерство; существительное женского рода, единственное число.",
+      "reverseAnswer": "habileté"
+    },
+    {
+      "original": "désespérez",
+      "pronunciation": "дезэспере́",
+      "translation": "отчаиваетесь",
+      "reversePrompt": "Отчаиваетесь, теряете надежду; présent, 2-е лицо мн. числа.",
+      "reverseAnswer": "désespérez"
+    },
+    {
+      "original": "franchement",
+      "pronunciation": "фра̃шма́̃",
+      "translation": "откровенно",
+      "reversePrompt": "Откровенно, честно; наречие.",
+      "reverseAnswer": "franchement"
+    },
+    {
+      "original": "trompeur",
+      "pronunciation": "тро̃пё́р",
+      "translation": "обманчивый",
+      "reversePrompt": "Обманчивый, лживый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "trompeur"
+    },
+    {
+      "original": "signifier",
+      "pronunciation": "синьифье́",
+      "translation": "означать",
+      "reversePrompt": "Означать, значить; инфинитив.",
+      "reverseAnswer": "signifier"
+    },
+    {
+      "original": "irrémédiablement",
+      "pronunciation": "ирремедьяблёма́̃",
+      "translation": "безвозвратно",
+      "reversePrompt": "Безвозвратно, непоправимо; наречие.",
+      "reverseAnswer": "irrémédiablement"
+    },
+    {
+      "original": "innocence",
+      "pronunciation": "иноса́̃с",
+      "translation": "невиновность",
+      "reversePrompt": "Невиновность; существительное женского рода, единственное число.",
+      "reverseAnswer": "innocence"
+    }
+  ],
+  "editorialExceptions": []
+}
