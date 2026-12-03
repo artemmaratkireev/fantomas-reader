@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 5813,
+    "end": 6885
+  },
+  "connectionNotes": [
+    "que nous ne voulions pas que vous mouriez…",
+    "nous nous sommes, hélas, avoué, aussi,",
+    "Tom Bob se sentait les yeux humides.",
+    "Mais il fallait garder son sang-froid. C’était le moment ou jamais.",
+    "Хоуп признаёт, что Совет не знал, как предотвратить казнь, и передаёт слова миссис Дэвис: придумать побег способен только сам Том Боб. Он готов исполнить любой приказ. Гаррик потрясён: он знал о привязанности коллег, но не ждал, что они решатся восстать против закона ради него. Часть заканчивается тем, что у него влажнеют глаза."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "nous nous sommes, hélas, avoué, aussi,",
+      "pronunciation": "ну́ ну́ со́м, эла́с, авуэ́, оси́,",
+      "translation": "мы, увы, признались себе также,",
+      "explanation": "Nous nous sommes avoué — passé composé: «мы признались себе»; hélas — «увы»; aussi — «также».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que nous ne savions pas comment empêcher votre mort…",
+      "pronunciation": "кё́ ну́ нё́ савьо́̃ па́ кома́̃ апэше́ во́тр мо́р…",
+      "translation": "что не знали, как предотвратить вашу смерть…",
+      "explanation": "Que nous ne savions pas — «что мы не знали»; comment empêcher — «как предотвратить»; votre mort — «вашу смерть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Si je suis ici, Tom, c’est que Mistress Davis,",
+      "pronunciation": "си́ жё́ сюи́ иси́, то́м, сэ́ кё́ ми́стрис дэ́вис,",
+      "translation": "Если я здесь, Том, то потому, что миссис Дэвис,",
+      "explanation": "Si je suis ici — «если я здесь»; c’est que — «это потому, что»; фраза продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "oui, Mistress Davis, c’est à elle que revient l’honneur de cette idée,",
+      "pronunciation": "уи́, ми́стрис дэ́вис, сэ́ а́ э́ль кё́ рёвье́̃ лонё́р дё́ сэ́т иде́,",
+      "translation": "да, миссис Дэвис, — ей принадлежит честь этой идеи,",
+      "explanation": "C’est à elle que revient l’honneur de — «именно ей принадлежит честь» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mistress Davis nous a dit :",
+      "pronunciation": "ми́стрис дэ́вис ну́ а́ ди́ :",
+      "translation": "миссис Дэвис сказала нам:",
+      "explanation": "Nous a dit — passé composé: «сказала нам»; двоеточие вводит цитату.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "« Il n’est qu’un homme assez habile",
+      "pronunciation": "« и́ль нэ́ кэ́̃ о́м асе́ аби́ль",
+      "translation": "«Есть лишь один человек, достаточно искусный,",
+      "explanation": "Il n’est qu’un homme — «есть лишь один человек»; assez habile — «достаточно искусный». Открывающая кавычка закрывается во фрагменте 8.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "pour pouvoir trouver un moyen de faire évader Tom Bob,",
+      "pronunciation": "пу́р пувуа́р труве́ э́̃ муаие́̃ дё́ фэ́р эваде́ то́м бо́б,",
+      "translation": "чтобы найти способ устроить побег Тому Бобу,",
+      "explanation": "Pour pouvoir trouver un moyen de — «чтобы суметь найти способ»; faire évader — «устроить побег, освободить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et cet homme, c’est Tom Bob lui-même… »",
+      "pronunciation": "э́ сэ́т о́м, сэ́ то́м бо́б люи-мэ́м… »",
+      "translation": "и этот человек — сам Том Боб…»",
+      "explanation": "Et cet homme, c’est Tom Bob lui-même — «и этот человек — сам Том Боб»; закрывающая кавычка завершает цитату.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "C’est pourquoi Tom, je suis ici…",
+      "pronunciation": "сэ́ пуркуа́ то́м, жё́ сюи́ иси́…",
+      "translation": "Вот почему, Том, я здесь…",
+      "explanation": "C’est pourquoi — «вот почему»; je suis ici — «я здесь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Ce que vous déciderez, nous le ferons.",
+      "pronunciation": "сё́ кё́ ву́ десидрэ́, ну́ лё́ фёро́̃.",
+      "translation": "Что вы решите, то мы и сделаем.",
+      "explanation": "Ce que vous déciderez — futur simple: «что вы решите»; nous le ferons — «мы это сделаем» (le — это).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Ce que vous demanderez, encore une fois, nous l’exécuterons.",
+      "pronunciation": "сё́ кё́ ву́ дёма̃дрэ́, а̃ко́р ю́н фуа́, ну́ лэгзекютро́̃.",
+      "translation": "Чего вы потребуете, ещё раз, то мы и выполним.",
+      "explanation": "Ce que vous demanderez — «о чём вы попросите»; encore une fois — «ещё раз»; nous l’exécuterons — «мы это выполним».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Nous voulons vous sauver la vie, mais vous seul pouvez nous guider…",
+      "pronunciation": "ну́ вуло́̃ ву́ сове́ ля́ ви́, мэ́ ву́ сё́ль пуве́ ну́ гиде́…",
+      "translation": "Мы хотим спасти вам жизнь, но направить нас можете только вы…",
+      "explanation": "Sauver la vie — «спасти жизнь»; vous seul pouvez — «только вы можете»; nous guider — «направлять нас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "parlez, Tom Bob, ce sont vos ordres que je viens prendre ?…",
+      "pronunciation": "парле́, то́м бо́б, сё́ со́̃ во́ о́рдр кё́ жё́ вье́̃ пра́̃др ?…",
+      "translation": "говорите, Том Боб, я пришёл принять ваши приказы?..",
+      "explanation": "Parlez — императив; je viens prendre vos ordres — «я пришёл принять ваши приказы» (venir + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Garrick était bouleversé.",
+      "pronunciation": "гари́к этэ́ булверсе́.",
+      "translation": "Гаррик был потрясён.",
+      "explanation": "Était bouleversé — «был потрясён» (причастие как прилагательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Il n’ignorait pas que ses collègues du Conseil des Cinq",
+      "pronunciation": "и́ль ниньорэ́ па́ кё́ сэ́ коле́г дю́ ко̃сэ́й дэ́ сэ́̃к",
+      "translation": "Он знал, что его коллеги по Совету пятерых",
+      "explanation": "Il n’ignorait pas que — «он не не знал, что» (литота: «он знал, что»); ses collègues du Conseil des Cinq — «его коллеги по Совету пятерых».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "lui vouaient une admiration profonde et une affection vraie. Mais…",
+      "pronunciation": "люи́ вуэ́ ю́н адмирасьо́̃ профо́̃д э́ ю́н афэксьо́̃ вре́. мэ́…",
+      "translation": "питали к нему глубокое восхищение и искреннюю привязанность. Но…",
+      "explanation": "Lui vouaient — imparfait от vouer: «питали к нему»; une admiration profonde et une affection vraie — «глубокое восхищение и искренняя привязанность»; Mais… — пауза в конце абзаца.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Certes. Mais de là à croire que ce sentiment résisterait",
+      "pronunciation": "сэ́рт. мэ́ дё́ ля́ а́ круа́р кё́ сё́ са̃тима́̃ резистерэ́",
+      "translation": "Конечно. Но от этого до веры, что это чувство выдержит",
+      "explanation": "Certes. Mais de là à croire que — «конечно, но от этого до того, чтобы поверить, что»; résisterait — conditionnel: «выдержало бы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "aux épreuves et au doute le plus légitime !…",
+      "pronunciation": "о́ епрё́в э́ о́ ду́т лё́ плю́ лежити́м !…",
+      "translation": "испытания и самое законное сомнение!..",
+      "explanation": "Aux épreuves et au doute le plus légitime — «перед испытаниями и самым законным сомнением» (превосходная степень).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Eh bien oui, ces défenseurs de l’Ordre, voilà que pour le sauver,",
+      "pronunciation": "э́ бье́̃ уи́, сэ́ дефа̃сё́р дё́ ло́рдр, вуаля́ кё́ пу́р лё́ сове́,",
+      "translation": "Ну да, эти защитники Порядка, чтобы спасти его,",
+      "explanation": "Eh bien oui — «ну да»; ces défenseurs de l’Ordre — «эти защитники Порядка»; voilà que — «вот, оказывается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ils n’hésitaient pas à se révolter contre la Loi…",
+      "pronunciation": "и́ль незитэ́ па́ а́ сё́ револте́ ко́̃тр ля́ луа́…",
+      "translation": "не колебались восстать против Закона…",
+      "explanation": "N’hésitaient pas à + инфинитив — «не колебались»; se révolter contre la Loi — «восстать против Закона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Et, à mesure que William Hope parlait,",
+      "pronunciation": "э́, а́ мёзю́р кё́ уи́льям хо́уп парлэ́,",
+      "translation": "И по мере того как Уильям Хоуп говорил,",
+      "explanation": "À mesure que — «по мере того как»; parlait — imparfait: «говорил»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Tom Bob se sentait les yeux humides.",
+      "pronunciation": "то́м бо́б сё́ са̃тэ́ лэ́ йё́ юми́д.",
+      "translation": "Том Боб чувствовал, как у него влажнеют глаза.",
+      "explanation": "Se sentait les yeux humides — «чувствовал, что глаза влажны»; следующая часть продолжает тот же абзац.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; nous a dit — нам сказала"
+    ],
+    "admiration": [
+      "адмирасьо́̃",
+      "восхищение"
+    ],
+    "affection": [
+      "афэксьо́̃",
+      "привязанность"
+    ],
+    "assez": [
+      "асе́",
+      "достаточно"
+    ],
+    "au": [
+      "о́",
+      "à + le; перед"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже, также"
+    ],
+    "aux": [
+      "о́",
+      "à + les; перед"
+    ],
+    "avoué": [
+      "авуэ́",
+      "признались"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; eh bien oui — ну да"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bouleversé": [
+      "булверсе́",
+      "потрясён"
+    ],
+    "c'est": [
+      "сэ́",
+      "это; c’est à elle que revient — именно ей принадлежит"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce que — то, что"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "collègues": [
+      "коле́г",
+      "коллеги"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de là à — отсюда до"
+    ],
+    "demanderez": [
+      "дёма̃дрэ́",
+      "попросите"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déciderez": [
+      "десидрэ́",
+      "решите"
+    ],
+    "défenseurs": [
+      "дефа̃сё́р",
+      "защитники"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empêcher": [
+      "апэше́",
+      "предотвратить"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; encore une fois — ещё раз"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать; faire évader — устроить побег"
+    ],
+    "ferons": [
+      "фёро́̃",
+      "сделаем"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "guider": [
+      "гиде́",
+      "направлять"
+    ],
+    "habile": [
+      "аби́ль",
+      "искусный"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "humides": [
+      "юми́д",
+      "влажные"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "idée": [
+      "иде́",
+      "идея"
+    ],
+    "il": [
+      "и́ль",
+      "он; il n’est qu’un homme — есть лишь один человек"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'exécuterons": [
+      "лэгзекютро́̃",
+      "l’ + exécuterons; выполним это"
+    ],
+    "l'honneur": [
+      "лонё́р",
+      "l’ + honneur; честь"
+    ],
+    "l'ordre": [
+      "ло́рдр",
+      "l’ + Ordre; порядок"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; его, это"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "loi": [
+      "луа́",
+      "закон"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "lui-même": [
+      "люи-мэ́м",
+      "сам"
+    ],
+    "là": [
+      "ля́",
+      "там; de là à croire — от этого до веры"
+    ],
+    "légitime": [
+      "лежити́м",
+      "законное"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mesure": [
+      "мёзю́р",
+      "мера; à mesure que — по мере того как"
+    ],
+    "mistress": [
+      "ми́стрис",
+      "миссис"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'hésitaient": [
+      "незитэ́",
+      "ne + hésitaient; не колебались"
+    ],
+    "n'ignorait": [
+      "ниньорэ́",
+      "ne + ignorait; не не знал"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "ordres": [
+      "о́рдр",
+      "приказы"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "более; le plus légitime — самое законное"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему; c’est pourquoi — вот почему"
+    ],
+    "pouvez": [
+      "пуве́",
+      "можете"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "принять, взять"
+    ],
+    "profonde": [
+      "профо́̃д",
+      "глубокое"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; лишь один"
+    ],
+    "que": [
+      "кё́",
+      "что; который; ce que — то, что"
+    ],
+    "revient": [
+      "рёвье́̃",
+      "возвращается; revenir à — принадлежать"
+    ],
+    "résisterait": [
+      "резистерэ́",
+      "выдержало бы"
+    ],
+    "révolter": [
+      "ревoлте́",
+      "восстать"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savions": [
+      "савьо́̃",
+      "знали"
+    ],
+    "se": [
+      "сё́",
+      "себя; se révolter — восстать"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовал; se sentait — чувствовал"
+    ],
+    "sentiment": [
+      "са̃тима́̃",
+      "чувство"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "seul": [
+      "сё́ль",
+      "один, единственный"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся; nous nous sommes avoué — мы признались себе"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "suis": [
+      "сюи́",
+      "нахожусь"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "trouver": [
+      "труве́",
+      "найти"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; одна"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу; je viens prendre — я пришёл принять"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vouaient": [
+      "вуэ́",
+      "питали"
+    ],
+    "voulons": [
+      "вуло́̃",
+      "хотим"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "vraie": [
+      "вре́",
+      "искренняя"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в; à elle — ей; à mesure que — по мере того как"
+    ],
+    "épreuves": [
+      "епрё́в",
+      "испытания"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "évader": [
+      "эваде́",
+      "бежать; faire évader — освободить"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "avoué",
+      "pronunciation": "авуэ́",
+      "translation": "признались",
+      "reversePrompt": "Признались, сознались; причастие прошедшего времени.",
+      "reverseAnswer": "avoué"
+    },
+    {
+      "original": "empêcher",
+      "pronunciation": "апэше́",
+      "translation": "предотвратить",
+      "reversePrompt": "Предотвратить, помешать; инфинитив.",
+      "reverseAnswer": "empêcher"
+    },
+    {
+      "original": "habile",
+      "pronunciation": "аби́ль",
+      "translation": "искусный",
+      "reversePrompt": "Искусный, ловкий; прилагательное, мужской и женский род.",
+      "reverseAnswer": "habile"
+    },
+    {
+      "original": "évader",
+      "pronunciation": "эваде́",
+      "translation": "освободить",
+      "reversePrompt": "Освободить из-под стражи, устроить побег; инфинитив.",
+      "reverseAnswer": "évader"
+    },
+    {
+      "original": "l’exécuterons",
+      "pronunciation": "лэгзекютро́̃",
+      "translation": "выполним",
+      "reversePrompt": "Выполним это; futur simple, 1-е лицо мн. числа, с местоимением l’.",
+      "reverseAnswer": "l’exécuterons"
+    },
+    {
+      "original": "guider",
+      "pronunciation": "гиде́",
+      "translation": "направлять",
+      "reversePrompt": "Направлять, вести; инфинитив.",
+      "reverseAnswer": "guider"
+    },
+    {
+      "original": "bouleversé",
+      "pronunciation": "булверсе́",
+      "translation": "потрясённый",
+      "reversePrompt": "Потрясённый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "bouleversé"
+    },
+    {
+      "original": "résisterait",
+      "pronunciation": "резистерэ́",
+      "translation": "выдержало бы",
+      "reversePrompt": "Выдержало бы, устояло бы; conditionnel présent, 3-е лицо ед. числа.",
+      "reverseAnswer": "résisterait"
+    },
+    {
+      "original": "épreuves",
+      "pronunciation": "епрё́в",
+      "translation": "испытания",
+      "reversePrompt": "Испытания; существительное женского рода, множественное число.",
+      "reverseAnswer": "épreuves"
+    },
+    {
+      "original": "défenseurs",
+      "pronunciation": "дефа̃сё́р",
+      "translation": "защитники",
+      "reversePrompt": "Защитники; существительное мужского рода, множественное число.",
+      "reverseAnswer": "défenseurs"
+    }
+  ],
+  "editorialExceptions": []
+}
