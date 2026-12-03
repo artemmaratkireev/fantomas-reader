@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 11345,
+    "end": 12473
+  },
+  "connectionNotes": [
+    "Oui, il riait cet homme qui, à l’aube devait marcher à la potence…",
+    "— Je suis en pleine possession de mon sang froid,",
+    "que j’aie les reins brisés, il suffit tout bonnement",
+    "et c’est un jeu pour des policiers comme vous, que le bourreau ne s’aperçoive pas qu’on a remplacé la corde choisie par lui, par une corde plus longue.",
+    "Том Боб спокойно говорит, что смирился с повешением, но не хочет умереть от него. Он объясняет, как проходит казнь: падение ломает позвоночник, а затем тело оставляют висеть час, так что смерти нужно избежать дважды. Хоуп просит продолжать, а Том Боб начинает излагать первую часть плана."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Je suis en pleine possession de mon sang froid,",
+      "pronunciation": "— жё́ сюи́ а́̃ плэ́н посесьо́̃ дё́ мо́̃ са́̃ фруа́,",
+      "translation": "— Я полностью владею своим хладнокровием,",
+      "explanation": "Je suis en pleine possession de — «я в полном обладании»; mon sang froid — «моё хладнокровие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "déclara Tom Bob, qui lisait dans la pensée du Révérend",
+      "pronunciation": "деклара́ то́м бо́б, ки́ лизэ́ да́̃ ля́ пасе́ дю́ ревера́̃",
+      "translation": "— заявил Том Боб, читая мысли преподобного, —",
+      "explanation": "Déclara Tom Bob — «заявил Том Боб»; qui lisait dans la pensée — «который читал в мыслях» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et je ne dis rien de déraisonnable…",
+      "pronunciation": "э́ жё́ нё́ ди́ рье́̃ дё́ дерэзона́бль…",
+      "translation": "и я не говорю ничего неразумного…",
+      "explanation": "Je ne dis rien de déraisonnable — «я не говорю ничего неразумного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "donc, je me résigne, Hope, à être pendu,",
+      "pronunciation": "до́̃к, жё́ мё́ рези́нь, хо́уп, а́ э́тр па̃дю́,",
+      "translation": "итак, я смиряюсь, Хоуп, с тем, что меня повесят,",
+      "explanation": "Je me résigne à être pendu — «я смиряюсь с тем, что меня повесят» (à + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "mais je ne veux pas mourir de cette pendaison.",
+      "pronunciation": "мэ́ жё́ нё́ вё́ па́ мури́р дё́ сэ́т па̃дэзо́̃.",
+      "translation": "но не хочу умереть от этой казни через повешение.",
+      "explanation": "Je ne veux pas mourir de — «я не хочу умереть от»; cette pendaison — «этого повешения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Mais comment empêcher…",
+      "pronunciation": "— мэ́ кома́̃ апэше́…",
+      "translation": "— Но как предотвратить…",
+      "explanation": "Mais comment empêcher — «но как предотвратить»; фраза остаётся оборванной.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— C’est infiniment simple. Voyons, mon cher Révérend,",
+      "pronunciation": "— сэ́ э̃финима́̃ сэ́̃пль. вуайо́̃, мо́̃ шэ́р ревера́̃,",
+      "translation": "— Это бесконечно просто. Посмотрите, мой дорогой преподобный,",
+      "explanation": "C’est infiniment simple — «это бесконечно просто»; voyons — «посмотрим, послушайте» (междометие-обращение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "vous savez comment les choses se passent, n’est-ce pas ?…",
+      "pronunciation": "ву́ саве́ кома́̃ лэ́ шо́з сё́ па́с, нэ́с па́ ?…",
+      "translation": "вы знаете, как всё происходит, не так ли?..",
+      "explanation": "Vous savez comment les choses se passent — «вы знаете, как всё происходит»; n’est-ce pas — «не так ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le bourreau vient me chercher… on m’emmène jusqu’à la potence,",
+      "pronunciation": "лё́ буро́ вье́̃ мё́ шерше́… о́̃ ма̃мэ́н жюска́ ля́ пота́̃с,",
+      "translation": "палач приходит за мной… меня ведут к виселице,",
+      "explanation": "Le bourreau vient me chercher — «палач приходит за мной»; on m’emmène jusqu’à — «меня ведут до»; on — неопределённое лицо.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "on me passe le nœud autour du cou, la trappe bascule,",
+      "pronunciation": "о́̃ мё́ па́с лё́ нё́ оту́р дю́ ку́, ля́ тра́п баскю́ль,",
+      "translation": "мне накидывают петлю на шею, люк опрокидывается,",
+      "explanation": "On me passe le nœud autour du cou — «мне надевают петлю на шею»; la trappe bascule — «люк откидывается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "je roule dans le vide… comme je tombe de très haut",
+      "pronunciation": "жё́ ру́ль да́̃ лё́ ви́д… ко́м жё́ то́̃б дё́ трэ́ о́",
+      "translation": "я лечу в пустоту… поскольку падаю с большой высоты",
+      "explanation": "Je roule dans le vide — «я проваливаюсь в пустоту»; comme je tombe de très haut — «поскольку я падаю с большой высоты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et que la corde m’arrête dans ma chute, je me brise l’échine…",
+      "pronunciation": "э́ кё́ ля́ ко́рд марэ́т да́̃ ма́ шю́т, жё́ мё́ бри́з леши́н…",
+      "translation": "и верёвка останавливает меня при падении, я ломаю себе хребет…",
+      "explanation": "Que la corde m’arrête dans ma chute — «и верёвка останавливает меня в падении»; je me brise l’échine — «я ломаю себе хребет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mort immédiate… bien !… une fois que je me suis brisé l’échine,",
+      "pronunciation": "мо́р имедья́т… бье́̃ !… ю́н фуа́ кё́ жё́ мё́ сюи́ бризе́ леши́н,",
+      "translation": "Мгновенная смерть… хорошо!.. как только я сломал себе хребет,",
+      "explanation": "Mort immédiate — «мгновенная смерть»; une fois que + passé composé — «как только»; je me suis brisé l’échine — «я сломал себе хребет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "le bourreau remonte sa corde et l’on me laisse ainsi pendu",
+      "pronunciation": "лё́ буро́ рёмо́̃т са́ ко́рд э́ ло́̃ мё́ лэ́с э̃си́ па̃дю́",
+      "translation": "палач подтягивает верёвку, и меня оставляют так висеть",
+      "explanation": "Le bourreau remonte sa corde — «палач подтягивает верёвку»; l’on me laisse ainsi pendu — «меня оставляют так повешенным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "selon les prescriptions légales, pendant une bonne heure,",
+      "pronunciation": "сёло́̃ лэ́ прескрипсьо́̃ лега́ль, па̃да́̃ ю́н бо́н ё́р,",
+      "translation": "согласно законным предписаниям, в течение доброго часа,",
+      "explanation": "Selon les prescriptions légales — «согласно законным предписаниям»; pendant une bonne heure — «в течение доброго часа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "ce qui fait que si par hasard je ne m’étais pas brisé les reins,",
+      "pronunciation": "сё́ ки́ фэ́ кё́ си́ па́р аза́р жё́ нё́ мэтэ́ па́ бризе́ лэ́ рэ́̃,",
+      "translation": "так что, если случайно я не сломал бы себе поясницу,",
+      "explanation": "Ce qui fait que — «из чего следует, что»; si par hasard — «если случайно»; je ne m’étais pas brisé les reins — «я не сломал себе спину» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "je serais étranglé… mon Dieu Hope, cela signifie tout simplement,",
+      "pronunciation": "жё́ сёрэ́ этра̃гле́… мо́̃ дьё́ хо́уп, сёла́ синьифи́ ту́ се̃пльма́̃,",
+      "translation": "я был бы задушен… Боже мой, Хоуп, это попросту означает,",
+      "explanation": "Je serais étranglé — conditionnel: «я был бы задушен»; mon Dieu — «Боже мой»; cela signifie tout simplement — «это попросту означает».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "en somme, que j’ai deux fois à éviter la mort.",
+      "pronunciation": "а́̃ со́м, кё́ жэ́ дё́ фуа́ а́ эвите́ ля́ мо́р.",
+      "translation": "в общем, что мне дважды нужно избежать смерти.",
+      "explanation": "En somme — «в общем»; j’ai deux fois à éviter la mort — «мне дважды нужно избежать смерти» (avoir à + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Parlez… parlez, dit Hope,",
+      "pronunciation": "— парле́… парле́, ди́ хо́уп,",
+      "translation": "— Говорите… говорите, — сказал Хоуп, —",
+      "explanation": "Parlez — императив; dit Hope — «сказал Хоуп».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il me semble que je vis un cauchemar…",
+      "pronunciation": "и́ль мё́ са́̃бль кё́ жё́ ви́ э́̃ кошма́р…",
+      "translation": "мне кажется, что я вижу кошмар…",
+      "explanation": "Il me semble que — «мне кажется, что»; je vis un cauchemar — «я переживаю кошмар».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mon cher Hope, pour éviter ce qui paraît inévitable,",
+      "pronunciation": "— мо́̃ шэ́р хо́уп, пу́р эвите́ сё́ ки́ парэ́ инэвита́бль,",
+      "translation": "— Мой дорогой Хоуп, чтобы избежать того, что кажется неизбежным,",
+      "explanation": "Pour éviter ce qui paraît inévitable — «чтобы избежать того, что кажется неизбежным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que j’aie les reins brisés, il suffit tout bonnement",
+      "pronunciation": "кё́ жэ́ лэ́ рэ́̃ бризе́, и́ль сюфи́ ту́ бонма́̃",
+      "translation": "чтобы у меня оказалась сломана поясница, достаточно попросту",
+      "explanation": "Que j’aie les reins brisés — subjonctif: «чтобы у меня была сломана спина»; il suffit tout bonnement — «достаточно попросту». Часть заканчивается на середине фразы; продолжение — в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг"
+    ],
+    "bascule": [
+      "баскю́ль",
+      "опрокидывается"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bonne": [
+      "бо́н",
+      "добрый, хороший"
+    ],
+    "bonnement": [
+      "бонма́̃",
+      "просто; tout bonnement — попросту"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "brise": [
+      "бри́з",
+      "ломаю"
+    ],
+    "brisé": [
+      "бризе́",
+      "сломан"
+    ],
+    "brisés": [
+      "бризе́",
+      "сломанные"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cauchemar": [
+      "кошма́р",
+      "кошмар"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce qui fait que — из чего следует, что"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "chercher": [
+      "шерше́",
+      "искать, забрать"
+    ],
+    "choses": [
+      "шо́з",
+      "дела, вещи"
+    ],
+    "chute": [
+      "шю́т",
+      "падение"
+    ],
+    "comme": [
+      "ко́м",
+      "как; поскольку"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "cou": [
+      "ку́",
+      "шея"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил"
+    ],
+    "déraisonnable": [
+      "дерэзона́бль",
+      "неразумное"
+    ],
+    "empêcher": [
+      "апэше́",
+      "предотвратить"
+    ],
+    "en": [
+      "а́̃",
+      "в; en pleine possession de — в полном обладании"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "делает; ce qui fait que — из-за чего"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; une fois que — как только"
+    ],
+    "froid": [
+      "фруа́",
+      "холодный; sang froid — хладнокровие"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай"
+    ],
+    "haut": [
+      "о́",
+      "высоко"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il me semble — мне кажется"
+    ],
+    "immédiate": [
+      "имедья́т",
+      "мгновенная"
+    ],
+    "infiniment": [
+      "э̃финима́̃",
+      "бесконечно"
+    ],
+    "inévitable": [
+      "инэвита́бль",
+      "неизбежным"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'aie": [
+      "жэ́",
+      "je + aie; чтобы у меня были"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-либо"
+    ],
+    "l'échine": [
+      "леши́н",
+      "l’ + échine; хребет"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laisse": [
+      "лэ́с",
+      "оставляет"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lisait": [
+      "лизэ́",
+      "читал"
+    ],
+    "légales": [
+      "лега́ль",
+      "законные"
+    ],
+    "m'arrête": [
+      "марэ́т",
+      "me + arrête; останавливает меня"
+    ],
+    "m'emmène": [
+      "ма̃мэ́н",
+      "me + emmène; уводит меня"
+    ],
+    "m'étais": [
+      "мэтэ́",
+      "me + étais; я себе"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "себя; me résigne — смиряюсь"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "n’est-ce pas — не так ли"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nœud": [
+      "нё́",
+      "узел, петля"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, люди"
+    ],
+    "par": [
+      "па́р",
+      "по; par hasard — случайно"
+    ],
+    "paraît": [
+      "парэ́",
+      "кажется"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passe": [
+      "па́с",
+      "надевает"
+    ],
+    "passent": [
+      "па́с",
+      "происходят; se passer — происходить"
+    ],
+    "pendaison": [
+      "па̃дэзо́̃",
+      "повешение"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "в течение"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешенным"
+    ],
+    "pensée": [
+      "пасе́",
+      "мысль"
+    ],
+    "pleine": [
+      "плэ́н",
+      "полная"
+    ],
+    "possession": [
+      "посесьо́̃",
+      "обладание"
+    ],
+    "potence": [
+      "пота́̃с",
+      "виселица"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "prescriptions": [
+      "прескрипсьо́̃",
+      "предписания"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "reins": [
+      "рэ́̃",
+      "поясница, спина"
+    ],
+    "remonte": [
+      "рёмо́̃т",
+      "поднимает снова"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "roule": [
+      "ру́ль",
+      "качусь"
+    ],
+    "résigne": [
+      "рези́нь",
+      "смиряюсь"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sang": [
+      "са́̃",
+      "кровь"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "selon": [
+      "сёло́̃",
+      "согласно"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется"
+    ],
+    "serais": [
+      "сёрэ́",
+      "был бы"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signifie": [
+      "синьифи́",
+      "означает"
+    ],
+    "simple": [
+      "сэ́̃пль",
+      "просто"
+    ],
+    "simplement": [
+      "сэ̃пльма́̃",
+      "просто"
+    ],
+    "somme": [
+      "со́м",
+      "сумма; en somme — в общем"
+    ],
+    "suffit": [
+      "сюфи́",
+      "достаточно"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь; je me suis brisé — я сломал себе"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tombe": [
+      "то́̃б",
+      "падаю"
+    ],
+    "tout": [
+      "ту́",
+      "весь, совсем; tout simplement — просто"
+    ],
+    "trappe": [
+      "тра́п",
+      "люк"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vide": [
+      "ви́д",
+      "пустота"
+    ],
+    "vient": [
+      "вье́̃",
+      "приходит"
+    ],
+    "vis": [
+      "ви́",
+      "живу, переживаю"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyons": [
+      "вуайо́̃",
+      "посмотрим"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étranglé": [
+      "этра̃гле́",
+      "задушен"
+    ],
+    "éviter": [
+      "эвите́",
+      "избегать"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "déraisonnable",
+      "pronunciation": "дерэзона́бль",
+      "translation": "неразумное",
+      "reversePrompt": "Неразумное, безрассудное; прилагательное мужского и женского рода.",
+      "reverseAnswer": "déraisonnable"
+    },
+    {
+      "original": "résigne",
+      "pronunciation": "рези́нь",
+      "translation": "смиряюсь",
+      "reversePrompt": "Смиряюсь; présent, 1-е лицо ед. числа (se résigner).",
+      "reverseAnswer": "résigne"
+    },
+    {
+      "original": "pendaison",
+      "pronunciation": "па̃дэзо́̃",
+      "translation": "повешение",
+      "reversePrompt": "Повешение; существительное женского рода, единственное число.",
+      "reverseAnswer": "pendaison"
+    },
+    {
+      "original": "infiniment",
+      "pronunciation": "э̃финима́̃",
+      "translation": "бесконечно",
+      "reversePrompt": "Бесконечно, безмерно; наречие.",
+      "reverseAnswer": "infiniment"
+    },
+    {
+      "original": "bascule",
+      "pronunciation": "баскю́ль",
+      "translation": "опрокидывается",
+      "reversePrompt": "Опрокидывается, откидывается; présent, 3-е лицо ед. числа.",
+      "reverseAnswer": "bascule"
+    },
+    {
+      "original": "l’échine",
+      "pronunciation": "леши́н",
+      "translation": "хребет",
+      "reversePrompt": "Хребет, позвоночник; существительное женского рода, единственное число.",
+      "reverseAnswer": "l’échine"
+    },
+    {
+      "original": "prescriptions",
+      "pronunciation": "прескрипсьо́̃",
+      "translation": "предписания",
+      "reversePrompt": "Предписания; существительное женского рода, множественное число.",
+      "reverseAnswer": "prescriptions"
+    },
+    {
+      "original": "étranglé",
+      "pronunciation": "этра̃гле́",
+      "translation": "задушен",
+      "reversePrompt": "Задушен; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "étranglé"
+    },
+    {
+      "original": "cauchemar",
+      "pronunciation": "кошма́р",
+      "translation": "кошмар",
+      "reversePrompt": "Кошмар; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cauchemar"
+    },
+    {
+      "original": "bonnement",
+      "pronunciation": "бонма́̃",
+      "translation": "просто",
+      "reversePrompt": "Попросту, без затей; наречие.",
+      "reverseAnswer": "bonnement"
+    }
+  ],
+  "editorialExceptions": []
+}
