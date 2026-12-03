@@ -49,13 +49,13 @@ Que le bourreau ne s’aperçoive pas — subjonctif: «чтобы палач н
 #### Scene Break Before This Fragment
 No
 #### Original
-qu’on a remplaçé la corde choisie par lui, par une corde plus longue.
+qu’on a remplacé la corde choisie par lui, par une corde plus longue.
 #### Pronunciation
 ко́̃ а́ ра̃плясе́ ля́ ко́рд шуази́ па́р люи́, па́р ю́н ко́рд плю́ ло́̃г.
 #### Translation
 что выбранную им верёвку заменили другой, более длинной.
 #### Explanation
-Qu’on a remplaçé la corde choisie par lui — «что заменили верёвку, выбранную им»; par une corde plus longue — «более длинной верёвкой».
+Qu’on a remplacé la corde choisie par lui — «что заменили верёвку, выбранную им»; par une corde plus longue — «более длинной верёвкой».
 ### Fragment 4
 #### Scene Break Before This Fragment
 No
@@ -104,13 +104,13 @@ No
 #### Scene Break Before This Fragment
 No
 #### Original
-mais enfin je ne me romprai pas la colonne vértébrale…
+mais enfin je ne me romprai pas la colonne vertébrale…
 #### Pronunciation
 мэ́ а̃фэ́̃ жё́ нё́ мё́ ро̃прэ́ па́ ля́ коло́н вертебра́ль…
 #### Translation
 но всё же я не сломаю позвоночник…
 #### Explanation
-Mais enfin — «но всё же»; je ne me romprai pas la colonne vértébrale — futur: «я не сломаю себе позвоночник».
+Mais enfin — «но всё же»; je ne me romprai pas la colonne vertébrale — futur: «я не сломаю себе позвоночник».
 ### Fragment 9
 #### Scene Break Before This Fragment
 No
@@ -385,10 +385,10 @@ a
 #### Pronunciation
 а́
 #### Contextual Meaning
-имеет; qu’on a remplaçé — что заменили
+имеет; qu’on a remplacé — что заменили
 ### Hint 18
 #### Source Form
-remplaçé
+remplacé
 #### Pronunciation
 ра̃плясе́
 #### Contextual Meaning
@@ -693,10 +693,10 @@ colonne
 #### Pronunciation
 коло́н
 #### Contextual Meaning
-колонна; colonne vértébrale — позвоночник
+колонна; colonne vertébrale — позвоночник
 ### Hint 62
 #### Source Form
-vértébrale
+vertébrale
 #### Pronunciation
 вертебра́ль
 #### Contextual Meaning
@@ -1136,7 +1136,7 @@ policiers
 policiers
 ### Exam Word 2
 #### French Form
-remplaçé
+remplacé
 #### Pronunciation
 ра̃плясе́
 #### Forward Exam Translation
@@ -1144,7 +1144,7 @@ remplaçé
 #### Reverse Exam Prompt
 Заменили; причастие прошедшего времени.
 #### Reverse Exam Answer
-remplaçé
+remplacé
 ### Exam Word 3
 #### French Form
 brutalement
@@ -1180,7 +1180,7 @@ colonne
 colonne
 ### Exam Word 6
 #### French Form
-vértébrale
+vertébrale
 #### Pronunciation
 вертебра́ль
 #### Forward Exam Translation
@@ -1188,7 +1188,7 @@ vértébrale
 #### Reverse Exam Prompt
 Позвоночная; прилагательное женского рода, единственное число.
 #### Reverse Exam Answer
-vértébrale
+vertébrale
 ### Exam Word 7
 #### French Form
 longueur
