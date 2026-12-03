@@ -16,7 +16,7 @@ parce que je n’ai pas tué ma femme.
 ### Start of This Part
 — De grâce, dit Hope, Tom Bob, parlons utilement,
 ### End of This Part
-même si elle doit signifier que je suis irrémédiablement perdu ?…
+quelle qu’elle soit ?… même si elle doit signifier que je suis irrémédiablement perdu ?…
 ### Start of the Next Part
 — Je vous dirai toute la vérité, Tom Bob… parlez ?
 ### Narrative Connection
@@ -49,24 +49,24 @@ Je n’ai peut-être plus que — «у меня, возможно, остало�
 #### Scene Break Before This Fragment
 No
 #### Original
-Votre innocence, personne n’en doute.
+Votre innocence, personne n’en doute. Hélas, nous savons moins comment vous faire échapper d’ici…
 #### Pronunciation
-во́тр иноса́̃с, пэрсо́н на́̃ ду́т.
+во́тр иноса́̃с, пэрсо́н на́̃ ду́т. эла́с, ну́ саво́̃ муэ́̃ кома́̃ ву́ фэ́р эшапэ́ диси́…
 #### Translation
-В вашей невиновности никто не сомневается.
+В вашей невиновности никто не сомневается. Увы, мы хуже представляем, как вам бежать отсюда…
 #### Explanation
-Personne n’en doute — «никто не сомневается» (en — «в этом»).
+Personne n’en doute — «никто не сомневается» (en — «в этом»); nous savons moins comment — «мы меньше знаем, как»; faire échapper — «помочь бежать».
 ### Fragment 4
 #### Scene Break Before This Fragment
 No
 #### Original
-Hélas, nous savons moins comment vous faire échapper d’ici… si l’on s’échappe d’une prison comme Pentonville.
+si l’on s’échappe d’une prison comme Pentonville.
 #### Pronunciation
-эла́с, ну́ саво́̃ муэ́̃ кома́̃ ву́ фэ́р эшапэ́ диси́… си́ ло́̃ сэша́п дю́н призо́̃ ко́м пантонви́ль.
+си́ ло́̃ сэша́п дю́н призо́̃ ко́м пантонви́ль.
 #### Translation
-Увы, мы хуже представляем, как вам бежать отсюда… если из такой тюрьмы, как Пентонвиль, вообще бегут.
+если из такой тюрьмы, как Пентонвиль, вообще бегут.
 #### Explanation
-Nous savons moins comment — «мы меньше знаем, как»; faire échapper — «помочь бежать»; si l’on s’échappe — «если вообще бегут».
+Si l’on s’échappe — «если вообще бегут» (l’on — «кто-либо»); d’une prison comme Pentonville — «из тюрьмы вроде Пентонвиля».
 ### Fragment 5
 #### Scene Break Before This Fragment
 No
@@ -132,19 +132,30 @@ vous le roi des policiers, vous qui avez donné tant de preuves d’extraordinai
 #### Translation
 вы, король сыщиков, вы, кто дал столько доказательств необыкновенной ловкости,
 #### Explanation
-Le roi des policiers — «король сыщиков»; vous qui avez donné — «вы, кто дали»; tant de preuves de — «столько доказательств».
+Le roi des policiers — «король сыщиков»; vous qui avez donné — «вы, кто дали» (обращение на «вы»); tant de preuves de — «столько доказательств».
 ### Fragment 11
 #### Scene Break Before This Fragment
 No
 #### Original
-vous, enfin, Tom Bob vous ne trouviez pas moyen, avec notre aide, de sauver votre tête.
+vous, enfin, Tom Bob vous ne trouviez pas moyen,
 #### Pronunciation
-ву́, афэ́̃, то́м бо́б ву́ нё́ труве́ па́ муаие́̃, авэ́к но́тр э́д, дё́ сове́ во́тр тэ́т.
+ву́, афэ́̃, то́м бо́б ву́ нё́ труве́ па́ муаие́̃,
 #### Translation
-вы, наконец, Том Боб, не нашли способа, с нашей помощью, спасти свою голову.
+вы, наконец, Том Боб, не нашли способа,
 #### Explanation
-Que vous ne trouviez pas moyen de — «чтобы вы не нашли способа» (subjonctif); sauver votre tête — «спасти свою голову».
+Que vous ne trouviez pas moyen de — «чтобы вы не нашли способа» (subjonctif); enfin — «наконец».
 ### Fragment 12
+#### Scene Break Before This Fragment
+No
+#### Original
+avec notre aide, de sauver votre tête.
+#### Pronunciation
+авэ́к но́тр э́д, дё́ сове́ во́тр тэ́т.
+#### Translation
+с нашей помощью, спасти свою голову.
+#### Explanation
+Avec notre aide — «с нашей помощью»; sauver votre tête — «спасти свою голову».
+### Fragment 13
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -155,7 +166,7 @@ No
 — Но это трудно, Хоуп…
 #### Explanation
 C’est pourtant difficile — «однако это трудно».
-### Fragment 13
+### Fragment 14
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -166,7 +177,7 @@ No
 — Ах! не говорите так! Вы отчаиваетесь…
 #### Explanation
 Ne parlez pas ainsi — «не говорите так»; vous désespérez — «вы теряете надежду».
-### Fragment 14
+### Fragment 15
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -177,7 +188,7 @@ No
 — Я не говорил этого.
 #### Explanation
 Je n’ai pas dit ça — passé composé: «я этого не говорил».
-### Fragment 15
+### Fragment 16
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -188,7 +199,7 @@ No
 — Том Боб, так вы нашли способ?
 #### Explanation
 Vous avez donc trouvé — «значит, вы нашли»; le moyen — «способ».
-### Fragment 16
+### Fragment 17
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -199,7 +210,7 @@ Tom Bob se levait, marchait quelques secondes dans sa cellule… Soudain, il int
 Том Боб встал и несколько секунд ходил по камере… Вдруг он спросил:
 #### Explanation
 Se levait, marchait — imparfait: «вставал, ходил»; soudain — «вдруг»; interrogea — passé simple: «спросил».
-### Fragment 17
+### Fragment 18
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -210,7 +221,7 @@ No
 — Хоуп, вы ответите мне откровенно, не так ли?
 #### Explanation
 Vous me répondrez franchement — futur: «вы ответите мне откровенно»; n’est-ce pas — «не так ли».
-### Fragment 18
+### Fragment 19
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -221,7 +232,7 @@ No
 — Конечно… но что вы хотите сказать?
 #### Explanation
 Certes — «конечно»; que voulez-vous dire — «что вы хотите сказать» (инверсия).
-### Fragment 19
+### Fragment 20
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -232,7 +243,7 @@ No
 — Вы не станете обманывать меня обманчивой надеждой?..
 #### Explanation
 Vous n’essayerez pas de m’abuser — «вы не попытаетесь меня обмануть»; d’un espoir trompeur — «обманчивой надеждой».
-### Fragment 20
+### Fragment 21
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -243,28 +254,17 @@ vous me direz la vérité ? toute la vérité ?…
 вы скажете мне правду? всю правду?..
 #### Explanation
 Vous me direz la vérité — futur: «вы скажете мне правду»; toute la vérité — «всю правду».
-### Fragment 21
-#### Scene Break Before This Fragment
-No
-#### Original
-quelle qu’elle soit ?…
-#### Pronunciation
-кэ́ль кэ́ль суа́ ?…
-#### Translation
-какой бы она ни была?..
-#### Explanation
-Quelle qu’elle soit — «какой бы она ни была» (subjonctif).
 ### Fragment 22
 #### Scene Break Before This Fragment
 No
 #### Original
-même si elle doit signifier que je suis irrémédiablement perdu ?…
+quelle qu’elle soit ?… même si elle doit signifier que je suis irrémédiablement perdu ?…
 #### Pronunciation
-мэ́м си́ э́ль дуа́ синьифье́ кё́ жё́ сюи́ ирремедьяблёма́̃ пэрдю́ ?…
+кэ́ль кэ́ль суа́ ?… мэ́м си́ э́ль дуа́ синьифье́ кё́ жё́ сюи́ ирремедьяблёма́̃ пэрдю́ ?…
 #### Translation
-даже если она означает, что я безвозвратно погиб?..
+какой бы она ни была?.. даже если она означает, что я безвозвратно погиб?..
 #### Explanation
-Même si elle doit signifier que — «даже если она должна означать, что»; irrémédiablement perdu — «безвозвратно погиб». Реплика заканчивается; Хоуп отвечает в следующей части.
+Quelle qu’elle soit — «какой бы она ни была» (subjonctif); même si elle doit signifier que — «даже если она должна означать, что». Реплика заканчивается; Хоуп отвечает в следующей части.
 
 ## Complete Hint Glossary
 ### Hint 1
