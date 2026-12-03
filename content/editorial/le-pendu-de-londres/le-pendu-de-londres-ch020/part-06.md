@@ -1034,7 +1034,7 @@ se
 #### Source Form
 révolter
 #### Pronunciation
-ревоnте́
+ревoлте́
 #### Contextual Meaning
 восстать
 ### Hint 111
