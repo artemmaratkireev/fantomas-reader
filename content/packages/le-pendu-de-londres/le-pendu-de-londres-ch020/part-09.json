@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 9279,
+    "end": 10259
+  },
+  "connectionNotes": [
+    "même si elle doit signifier que je suis irrémédiablement perdu ?…",
+    "— Je vous dirai toute la vérité, Tom Bob… parlez ?",
+    "— Non, il faut que l’on m’exécute… Tenez, Hope,",
+    "si vainement vous avez cherché, au Conseil des Cinq, le moyen de me sauver c’est que vous n’avez pas admis cette vérité première, cette vérité évidente, cependant : on ne sort d’un cachot comme celui-ci que pour aller à la potence…",
+    "Хоуп обещает сказать всю правду. Том Боб спрашивает, может ли он рассчитывать только на Хоупа, миссис Дэвис и Шепарда, и узнаёт, что лорд главный судья помощи не окажет. Он соглашается рассчитывать на троих и говорит, что план у него есть. Затем он спрашивает, кто будет присутствовать при казни, и заявляет, что казнь должна состояться."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Je vous dirai toute la vérité, Tom Bob… parlez ?",
+      "pronunciation": "— жё́ ву́ дире́ ту́т ля́ верите́, то́м бо́б… парле́ ?",
+      "translation": "— Я скажу вам всю правду, Том Боб… говорите?",
+      "explanation": "Je vous dirai — futur: «я вам скажу»; toute la vérité — «всю правду»; parlez — императив.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Alors, avant tout Hope, dois-je ne compter que sur vous,",
+      "pronunciation": "— ало́р, ава́̃ ту́ хо́уп, дуа-жё́ нё́ ко̃те́ кё́ сю́р ву́,",
+      "translation": "— Тогда, прежде всего, Хоуп, должен ли я рассчитывать только на вас,",
+      "explanation": "Avant tout — «прежде всего»; dois-je ne compter que sur vous — «должен ли я рассчитывать только на вас» (ne … que — «только»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "sur mistress Davis et sur Shepard ?",
+      "pronunciation": "сю́р ми́стрис дэ́вис э́ сю́р ше́пар ?",
+      "translation": "на миссис Дэвис и на Шепарда?",
+      "explanation": "Sur mistress Davis et sur Shepard — «на миссис Дэвис и на Шепарда»; продолжение вопроса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je ne vous comprends pas ?",
+      "pronunciation": "— жё́ нё́ ву́ ко̃пра́̃ па́ ?",
+      "translation": "— Я вас не понимаю?",
+      "explanation": "Je ne vous comprends pas — «я вас не понимаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Que pense le lord Chief-justice ?",
+      "pronunciation": "— кё́ па́̃с лё́ ло́р чиф-жюсти́с ?",
+      "translation": "— Что думает лорд главный судья?",
+      "explanation": "Que pense le lord Chief-justice — «что думает лорд главный судья».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Il pense… il pense… Mon pauvre Tom Bob,",
+      "pronunciation": "— и́ль па́̃с… и́ль па́̃с… мо́̃ по́вр то́м бо́б,",
+      "translation": "— Он думает… он думает… Мой бедный Том Боб,",
+      "explanation": "Il pense… il pense… — запинка перед неприятным ответом; Mon pauvre Tom Bob — «мой бедный Том Боб».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il ne faut pas attendre un secours de ce côté…",
+      "pronunciation": "и́ль нё́ фо́ па́ ата́̃др э́̃ сёку́р дё́ сё́ коте́…",
+      "translation": "не следует ждать помощи с этой стороны…",
+      "explanation": "Il ne faut pas attendre — «не следует ждать»; un secours de ce côté — «помощь с этой стороны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Tom Bob baissa la tête, accablé…",
+      "pronunciation": "то́м бо́б бэса́ ля́ тэ́т, акабле́…",
+      "translation": "Том Боб опустил голову, подавленный…",
+      "explanation": "Baissa la tête — passé simple: «опустил голову»; accablé — «подавленный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Il avait presque espéré que le haut magistrat",
+      "pronunciation": "и́ль авэ́ прэ́ск эспере́ кё́ лё́ о́ мажистра́",
+      "translation": "Он почти надеялся, что высокопоставленный судья",
+      "explanation": "Il avait presque espéré que — plus-que-parfait: «он почти надеялся, что»; le haut magistrat — «высокопоставленный судья».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "était au courant du projet d’évasion,",
+      "pronunciation": "этэ́ о́ кура́̃ дю́ проже́ дэвазьо́̃,",
+      "translation": "в курсе плана побега,",
+      "explanation": "Était au courant de — «был в курсе»; le projet d’évasion — «план побега».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’il l’autorisait, l’inspirait peut-être, fermait les yeux, de toute manière.",
+      "pronunciation": "ки́ль лоторизэ́, лэ̃спирэ́ пётэ́тр, фэрмэ́ лэ́ йё́, дё́ ту́т маньэ́р.",
+      "translation": "что он это разрешает, может быть, вдохновляет, во всяком случае закрывает глаза.",
+      "explanation": "Qu’il l’autorisait, l’inspirait — «что он это разрешал, вдохновлял»; fermait les yeux — «закрывал глаза»; de toute manière — «во всяком случае».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Bien ! fit le condamné.",
+      "pronunciation": "— бье́̃ ! фи́ лё́ ко̃дане́.",
+      "translation": "— Хорошо! — сказал осуждённый.",
+      "explanation": "Bien — «хорошо»; fit le condamné — «сказал осуждённый» (faire вводит реплику).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Je ne compte donc que sur vous trois…",
+      "pronunciation": "жё́ нё́ ко́̃т до́̃к кё́ сю́р ву́ труа́…",
+      "translation": "Значит, я рассчитываю только на вас троих…",
+      "explanation": "Je ne compte donc que sur vous trois — «значит, я рассчитываю только на вас троих».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Oui, sur nous trois, mais sur nous trois",
+      "pronunciation": "— уи́, сю́р ну́ труа́, мэ́ сю́р ну́ труа́",
+      "translation": "— Да, на нас троих, но на нас троих,",
+      "explanation": "Oui, sur nous trois — «да, на нас троих»; mais sur nous trois — «но на нас троих».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qui vous sommes dévoués jusqu’à la mort.",
+      "pronunciation": "ки́ ву́ со́м девуе́ жюска́ ля́ мо́р.",
+      "translation": "кто предан вам до самой смерти.",
+      "explanation": "Qui vous sommes dévoués — «кто вам предан» (qui согласуется с nous); jusqu’à la mort — «до смерти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— C’est bien à elle que vous allez m’arracher,",
+      "pronunciation": "— сэ́ бье́̃ а́ э́ль кё́ ву́ але́ мараше́,",
+      "translation": "— Именно у неё вы собираетесь меня вырвать,",
+      "explanation": "C’est bien à elle que — выделительный оборот: «именно у неё»; vous allez m’arracher — «вы собираетесь меня вырвать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et j’espère qu’il n’en résultera rien de fâcheux pour vous…",
+      "pronunciation": "э́ жэспэ́р ки́ль на́̃ резюльтёра́ рье́̃ дё́ фашё́ пу́р ву́…",
+      "translation": "и я надеюсь, что для вас из этого не выйдет ничего неприятного…",
+      "explanation": "J’espère qu’il n’en résultera rien de fâcheux — «надеюсь, что из этого не выйдет ничего неприятного»; pour vous — «для вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Vous avez donc un plan ? — Oui…",
+      "pronunciation": "— ву́ аве́ до́̃к э́̃ пла́̃ ? — уи́…",
+      "translation": "— Значит, у вас есть план? — Да…",
+      "explanation": "Vous avez donc un plan — «значит, у вас есть план»; Oui — «да». Фрагмент объединяет вопрос Хоупа и ответ Тома Боба.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Réalisable, Tom ?",
+      "pronunciation": "— реализа́бль, то́м ?",
+      "translation": "— Осуществимый, Том?",
+      "explanation": "Réalisable — «осуществимый»; вопрос без глагола.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Réalisable… Mais commençons par le commencement. Qui assistera à mon exécution ?",
+      "pronunciation": "— реализа́бль… мэ́ кома̃со́̃ па́р лё́ кома̃сма́̃. ки́ асистёра́ а́ мо́̃ эгзекюсьо́̃ ?",
+      "translation": "— Осуществимый… Но начнём с начала. Кто будет присутствовать при моей казни?",
+      "explanation": "Commençons par le commencement — «начнём с начала»; qui assistera à mon exécution — «кто будет присутствовать при моей казни» (futur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mais il ne faut pas que l’on vous exécute…",
+      "pronunciation": "— мэ́ и́ль нё́ фо́ па́ кё́ ло́̃ ву́ эгзекю́т…",
+      "translation": "— Но не нужно, чтобы вас казнили…",
+      "explanation": "Il ne faut pas que + subjonctif — «не нужно, чтобы»; l’on vous exécute — «вас казнили» (on — неопределённое лицо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Non, il faut que l’on m’exécute… Tenez, Hope,",
+      "pronunciation": "— но́̃, и́ль фо́ кё́ ло́̃ мэгзекю́т… тёне́, хо́уп,",
+      "translation": "— Нет, нужно, чтобы меня казнили… Послушайте, Хоуп,",
+      "explanation": "Il faut que l’on m’exécute — «нужно, чтобы меня казнили»; tenez — «послушайте». Часть заканчивается на запятой; фраза продолжается.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accablé": [
+      "акабле́",
+      "подавленный"
+    ],
+    "allez": [
+      "але́",
+      "вы собираетесь"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "assistera": [
+      "асистёра́",
+      "будет присутствовать"
+    ],
+    "attendre": [
+      "ата́̃др",
+      "ждать"
+    ],
+    "au": [
+      "о́",
+      "à + le; в; au courant — в курсе"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait espéré — надеялся"
+    ],
+    "avant": [
+      "ава́̃",
+      "прижде; avant tout — прежде всего"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "baissa": [
+      "бэса́",
+      "опустил"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "chief-justice": [
+      "чиф-жюсти́с",
+      "главный судья"
+    ],
+    "commencement": [
+      "кома̃сма́̃",
+      "начало"
+    ],
+    "commençons": [
+      "кома̃со́̃",
+      "начнём"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю"
+    ],
+    "compte": [
+      "ко́̃т",
+      "рассчитываю"
+    ],
+    "compter": [
+      "ко̃те́",
+      "рассчитывать"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "courant": [
+      "кура́̃",
+      "ход, течение; au courant — в курсе"
+    ],
+    "côté": [
+      "коте́",
+      "сторона; de ce côté — с этой стороны"
+    ],
+    "d'évasion": [
+      "дэвазьо́̃",
+      "de + évasion; побега"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dirai": [
+      "дире́",
+      "скажу"
+    ],
+    "dois-je": [
+      "дуа-жё́",
+      "должен ли я"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dévoués": [
+      "девуе́",
+      "преданные"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "espéré": [
+      "эспере́",
+      "надеялся"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécute": [
+      "эгзекю́т",
+      "казнит"
+    ],
+    "exécution": [
+      "эгзекюсьо́̃",
+      "казнь"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fermait": [
+      "фэрмэ́",
+      "закрывал"
+    ],
+    "fit": [
+      "фи́",
+      "сказал"
+    ],
+    "fâcheux": [
+      "фашё́",
+      "неприятное"
+    ],
+    "haut": [
+      "о́",
+      "высокий"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; il ne faut pas — не следует"
+    ],
+    "j'espère": [
+      "жэспэ́р",
+      "je + espère; я надеюсь"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'autorisait": [
+      "лоторизэ́",
+      "l’ + autorisait; разрешал это"
+    ],
+    "l'inspirait": [
+      "лэ̃спирэ́",
+      "l’ + inspirait; вдохновлял на это"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-либо"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "m'arracher": [
+      "мараше́",
+      "вырвать меня"
+    ],
+    "m'exécute": [
+      "мэгзекю́т",
+      "me + exécute; казнит меня"
+    ],
+    "magistrat": [
+      "мажистра́",
+      "судья, магистрат"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manière": [
+      "маньэ́р",
+      "способ; de toute manière — во всяком случае"
+    ],
+    "mistress": [
+      "ми́стрис",
+      "миссис"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … из этого"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "с; commencer par — начать с"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный"
+    ],
+    "pense": [
+      "па́̃с",
+      "думает"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "plan": [
+      "пла́̃",
+      "план"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "projet": [
+      "проже́",
+      "план"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; лишь (ne … que)"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réalisable": [
+      "реализа́бль",
+      "осуществимый"
+    ],
+    "résultera": [
+      "резюльтёра́",
+      "получится"
+    ],
+    "secours": [
+      "сёку́р",
+      "помощь"
+    ],
+    "shepard": [
+      "ше́пар",
+      "Шепард"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tenez": [
+      "тёне́",
+      "послушайте"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "всё; avant tout — прежде всего"
+    ],
+    "toute": [
+      "ту́т",
+      "вся"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был; était au courant — был в курсе"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "accablé",
+      "pronunciation": "акабле́",
+      "translation": "подавленный",
+      "reversePrompt": "Подавленный, убитый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "accablé"
+    },
+    {
+      "original": "espéré",
+      "pronunciation": "эспере́",
+      "translation": "надеялся",
+      "reversePrompt": "Надеялся; причастие прошедшего времени.",
+      "reverseAnswer": "espéré"
+    },
+    {
+      "original": "magistrat",
+      "pronunciation": "мажистра́",
+      "translation": "судья",
+      "reversePrompt": "Судья, магистрат; существительное мужского рода, единственное число.",
+      "reverseAnswer": "magistrat"
+    },
+    {
+      "original": "projet",
+      "pronunciation": "проже́",
+      "translation": "план",
+      "reversePrompt": "План, замысел; существительное мужского рода, единственное число.",
+      "reverseAnswer": "projet"
+    },
+    {
+      "original": "dévoués",
+      "pronunciation": "девуе́",
+      "translation": "преданные",
+      "reversePrompt": "Преданные; причастие-прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "dévoués"
+    },
+    {
+      "original": "secours",
+      "pronunciation": "сёку́р",
+      "translation": "помощь",
+      "reversePrompt": "Помощь, подмога; существительное мужского рода, единственное число.",
+      "reverseAnswer": "secours"
+    },
+    {
+      "original": "fâcheux",
+      "pronunciation": "фашё́",
+      "translation": "неприятное",
+      "reversePrompt": "Неприятное, досадное; прилагательное мужского рода.",
+      "reverseAnswer": "fâcheux"
+    },
+    {
+      "original": "assistera",
+      "pronunciation": "асистёра́",
+      "translation": "будет присутствовать",
+      "reversePrompt": "Будет присутствовать; futur simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "assistera"
+    },
+    {
+      "original": "commencement",
+      "pronunciation": "кома̃сма́̃",
+      "translation": "начало",
+      "reversePrompt": "Начало; существительное мужского рода, единственное число.",
+      "reverseAnswer": "commencement"
+    },
+    {
+      "original": "exécution",
+      "pronunciation": "эгзекюсьо́̃",
+      "translation": "казнь",
+      "reversePrompt": "Казнь; существительное женского рода, единственное число.",
+      "reverseAnswer": "exécution"
+    }
+  ],
+  "editorialExceptions": []
+}
