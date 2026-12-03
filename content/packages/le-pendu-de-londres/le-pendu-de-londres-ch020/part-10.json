@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 10260,
+    "end": 11344
+  },
+  "connectionNotes": [
+    "— Non, il faut que l’on m’exécute… Tenez, Hope,",
+    "si vainement vous avez cherché, au Conseil des Cinq,",
+    "Oui, il riait cet homme qui, à l’aube devait marcher à la potence…",
+    "— Je suis en pleine possession de mon sang froid, déclara Tom Bob, qui lisait dans la pensée du Révérend et je ne dis rien de déraisonnable…",
+    "Том Боб объясняет, что Совет не нашёл выхода, потому что не признал очевидного: из такой темницы выходят только на виселицу. Хоуп считает, что тогда слишком поздно, и опасается силового захвата или хитрости. Том Боб отвечает, что не рассчитывает ни на силу, ни на палача: его повесят, но он не хочет умереть от повешения. Хоуп не понимает, а Том Боб вдруг смеётся."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "si vainement vous avez cherché, au Conseil des Cinq,",
+      "pronunciation": "си́ вэнма́̃ ву́ аве́ шерше́, о́ ко̃сэ́й дэ́ сэ́̃к,",
+      "translation": "если вы напрасно искали в Совете пятерых",
+      "explanation": "Si… c’est que — конструкция продолжается: «если… то потому, что»; vous avez cherché — «вы искали»; vainement — «напрасно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "le moyen de me sauver c’est que vous n’avez pas admis",
+      "pronunciation": "лё́ муаие́̃ дё́ мё́ сове́ сэ́ кё́ ву́ наве́ па́ адми́",
+      "translation": "способ меня спасти, то потому, что вы не признали",
+      "explanation": "Le moyen de me sauver — «способ меня спасти»; vous n’avez pas admis — «вы не признали» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "cette vérité première, cette vérité évidente, cependant :",
+      "pronunciation": "сэ́т верите́ премье́р, сэ́т верите́ эвида́̃т, сёпа̃да́̃ :",
+      "translation": "эту первую истину, очевидную, однако:",
+      "explanation": "Cette vérité première, cette vérité évidente — «эту первую, очевидную истину»; cependant — «однако».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "on ne sort d’un cachot comme celui-ci que pour aller à la potence…",
+      "pronunciation": "о́̃ нё́ со́р дэ́̃ кашо́ ко́м сёлюи-си́ кё́ пу́р але́ а́ ля́ пота́̃с…",
+      "translation": "из такой темницы выходят лишь для того, чтобы идти на виселицу…",
+      "explanation": "On ne sort d’un cachot que pour — «из темницы выходят только затем, чтобы»; aller à la potence — «идти на виселицу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Mais alors… alors, fit-il, il est trop tard…",
+      "pronunciation": "— мэ́ ало́р… ало́р, фи-ти́ль, и́ль э́ тро́ та́р…",
+      "translation": "— Но тогда… тогда, — сказал он, — слишком поздно…",
+      "explanation": "Mais alors — «но тогда»; fit-il — «сказал он»; il est trop tard — «слишком поздно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "beaucoup trop tard pour rien tenter ?…",
+      "pronunciation": "боку́ тро́ та́р пу́р рье́̃ та̃те́ ?…",
+      "translation": "совсем слишком поздно, чтобы что-нибудь пытаться?..",
+      "explanation": "Beaucoup trop tard — «гораздо слишком поздно»; pour rien tenter — «чтобы пытаться что-либо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Vous vous trompez Hope…",
+      "pronunciation": "— ву́ ву́ тро̃пе́ хо́уп…",
+      "translation": "— Вы ошибаетесь, Хоуп…",
+      "explanation": "Vous vous trompez — «вы ошибаетесь» (se tromper).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Tom… vous ne supposez pas qu’un coup de force…",
+      "pronunciation": "— то́м… ву́ нё́ сюпозе́ па́ кэ́̃ ку́ дё́ фо́рс…",
+      "translation": "— Том… вы же не думаете о силовом захвате…",
+      "explanation": "Vous ne supposez pas que — «вы же не предполагаете, что»; un coup de force — «силовая акция».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Ce serait impossible.",
+      "pronunciation": "сё́ сёрэ́ э̃поси́бль.",
+      "translation": "Это было бы невозможно.",
+      "explanation": "Ce serait impossible — conditionnel: «это было бы невозможно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Je ne vous propose pas un coup de force…",
+      "pronunciation": "— жё́ нё́ ву́ пропо́з па́ э́̃ ку́ дё́ фо́рс…",
+      "translation": "— Я не предлагаю вам силовой акции…",
+      "explanation": "Je ne vous propose pas — «я вам не предлагаю»; un coup de force — «силовую акцию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— De la ruse alors ? ah ! Tom ! vous me faites peur.",
+      "pronunciation": "— дё́ ля́ рю́з ало́р ? а́ ! то́м ! ву́ мё́ фэ́т пё́р.",
+      "translation": "— Значит, хитрость? Ах! Том! вы меня пугаете.",
+      "explanation": "De la ruse alors — «значит, хитрость»; vous me faites peur — «вы меня пугаете» (faire peur à).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Je vous l’ai dit, il n’y a que nous trois à comploter…",
+      "pronunciation": "жё́ ву́ лэ́ ди́, и́ль ни́ а́ кё́ ну́ труа́ а́ ко̃плоте́…",
+      "translation": "Я вам говорил: заговорщиков только мы трое…",
+      "explanation": "Je vous l’ai dit — «я вам это говорил»; il n’y a que nous trois à comploter — «заговор плетём только мы трое».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Ne comptez pas sur le bourreau, même,",
+      "pronunciation": "нё́ ко̃те́ па́ сю́р лё́ буро́, мэ́м,",
+      "translation": "Не рассчитывайте даже на палача,",
+      "explanation": "Ne comptez pas sur — «не рассчитывайте на»; le bourreau — «палач»; même — «даже».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "nous ne sommes pas certains de le gagner…",
+      "pronunciation": "ну́ нё́ со́м па́ сэртэ́̃ дё́ лё́ ганье́…",
+      "translation": "мы не уверены, что сумеем его склонить на нашу сторону…",
+      "explanation": "Nous ne sommes pas certains de le gagner — «мы не уверены, что сумеем его переманить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Je ne compte pas sur le bourreau… — Expliquez-vous.",
+      "pronunciation": "— жё́ нё́ ко́̃т па́ сю́р лё́ буро́… — эксплике-ву́.",
+      "translation": "— Я не рассчитываю на палача… — Объяснитесь.",
+      "explanation": "Je ne compte pas sur — «я не рассчитываю на»; expliquez-vous — «объяснитесь». Фрагмент объединяет реплику Тома Боба и просьбу Хоупа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Hope, un prochain matin on viendra me chercher pour me pendre,",
+      "pronunciation": "— хо́уп, э́̃ прошэ́̃ матэ́̃ о́̃ вьёндра́ мё́ шерше́ пу́р мё́ па́̃др,",
+      "translation": "— Хоуп, в одно из ближайших утр за мной придут, чтобы меня повесить,",
+      "explanation": "Un prochain matin — «в одно из ближайших утр»; on viendra me chercher pour me pendre — «за мной придут, чтобы повесить» (futur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "c’est inévitable, on me pendra… Mais cela, je m’en moque.",
+      "pronunciation": "сэ́ инэвита́бль, о́̃ мё́ па̃дра́… мэ́ сёла́, жё́ ма́̃ мо́к.",
+      "translation": "это неизбежно, меня повесят… Но мне это всё равно.",
+      "explanation": "C’est inévitable — «это неизбежно»; je m’en moque — «мне всё равно» (se moquer de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Ce que je ne veux pas, c’est mourir d’être pendu…",
+      "pronunciation": "сё́ кё́ жё́ нё́ вё́ па́, сэ́ мури́р дэ́тр па̃дю́…",
+      "translation": "Чего я не хочу — так это умереть от того, что меня повесили…",
+      "explanation": "Ce que je ne veux pas — «чего я не хочу»; mourir d’être pendu — «умереть от повешения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Je ne vous comprends pas.",
+      "pronunciation": "— жё́ нё́ ву́ ко̃пра́̃ па́.",
+      "translation": "— Я вас не понимаю.",
+      "explanation": "Je ne vous comprends pas — «я вас не понимаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Et une étrange terreur avait pris soudain le Révérend",
+      "pronunciation": "э́ ю́н этра́̃ж тэрё́р авэ́ при́ судэ́̃ лё́ ревера́̃",
+      "translation": "И странный ужас вдруг охватил преподобного:",
+      "explanation": "Une étrange terreur avait pris — plus-que-parfait: «странный ужас охватил»; soudain — «вдруг»; le Révérend — «преподобного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "que Tom Bob eût perdu la raison, car maintenant Tom Bob riait…",
+      "pronunciation": "кё́ то́м бо́б ю́ пэрдю́ ля́ рэзо́̃, ка́р мэ̃тёна́̃ то́м бо́б рие́…",
+      "translation": "не потерял ли Том Боб рассудок, ведь теперь Том Боб смеялся…",
+      "explanation": "Que Tom Bob eût perdu la raison — subjonctif plus-que-parfait: «что Том Боб потерял рассудок»; riait — imparfait: «смеялся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Oui, il riait cet homme qui, à l’aube devait marcher à la potence…",
+      "pronunciation": "уи́, и́ль рие́ сэ́т о́м ки́, а́ ло́б дёвэ́ марше́ а́ ля́ пота́̃с…",
+      "translation": "Да, смеялся этот человек, которому на заре предстояло идти на виселицу…",
+      "explanation": "Qui à l’aube devait marcher à la potence — «которому на заре предстояло идти на виселицу»; devait — «должен был». Часть заканчивается; следующая начинается репликой Тома Боба.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il n’y a que — есть только"
+    ],
+    "admis": [
+      "адми́",
+      "признали"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "aller": [
+      "але́",
+      "идти"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "au": [
+      "о́",
+      "à + le; в"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait pris — охватил"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; vous avez cherché — вы искали"
+    ],
+    "beaucoup": [
+      "боку́",
+      "много, гораздо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cachot": [
+      "кашо́",
+      "карцер, темница"
+    ],
+    "car": [
+      "ка́р",
+      "потому что"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celui-ci": [
+      "сёлюи-си́",
+      "этот"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "certains": [
+      "сэртэ́̃",
+      "уверены"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chercher": [
+      "шерше́",
+      "искать, забрать"
+    ],
+    "cherché": [
+      "шерше́",
+      "искали"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comploter": [
+      "ко̃плоте́",
+      "составлять заговор"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю"
+    ],
+    "compte": [
+      "ко́̃т",
+      "рассчитываю"
+    ],
+    "comptez": [
+      "ко̃те́",
+      "рассчитывайте"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup de force — силовой захват"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; от того, что"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expliquez-vous": [
+      "эксплике-ву́",
+      "объяснитесь"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы; que… eût perdu — что он потерял"
+    ],
+    "faites": [
+      "фэ́т",
+      "делаете; vous me faites peur — вы меня пугаете"
+    ],
+    "fit-il": [
+      "фи-ти́ль",
+      "сказал он"
+    ],
+    "force": [
+      "фо́рс",
+      "сила"
+    ],
+    "gagner": [
+      "ганье́",
+      "склонить на свою сторону"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il est trop tard — слишком поздно"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "inévitable": [
+      "инэвита́бль",
+      "неизбежно"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'ai": [
+      "лэ́",
+      "le + ai; я вам это"
+    ],
+    "l'aube": [
+      "ло́б",
+      "l’ + aube; заря"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне об этом"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marcher": [
+      "марше́",
+      "идти"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "moque": [
+      "мо́к",
+      "насмехаюсь; je m’en moque — мне всё равно"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "moyen": [
+      "муаие́̃",
+      "способ"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avez": [
+      "наве́",
+      "ne + avez; вы не"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не … там"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, люди"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pendra": [
+      "па̃дра́",
+      "повесят"
+    ],
+    "pendre": [
+      "па́̃др",
+      "повесить"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешенным"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерял"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "potence": [
+      "пота́̃с",
+      "виселица"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "première": [
+      "премье́р",
+      "первая"
+    ],
+    "pris": [
+      "при́",
+      "взял"
+    ],
+    "prochain": [
+      "прошэ́̃",
+      "ближайший"
+    ],
+    "propose": [
+      "пропо́з",
+      "предлагаю"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un"
+    ],
+    "que": [
+      "кё́",
+      "что; лишь (ne … que)"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "разум"
+    ],
+    "riait": [
+      "рие́",
+      "смеялся"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "ruse": [
+      "рю́з",
+      "хитрость"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "serait": [
+      "сёрэ́",
+      "было бы"
+    ],
+    "si": [
+      "си́",
+      "если; si… c’est que — если… то потому, что"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся"
+    ],
+    "sort": [
+      "со́р",
+      "выходит"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "supposez": [
+      "сюпозе́",
+      "предполагаете"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tard": [
+      "та́р",
+      "поздно"
+    ],
+    "tenter": [
+      "та̃те́",
+      "пытаться"
+    ],
+    "terreur": [
+      "тэрё́р",
+      "ужас"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trompez": [
+      "тро̃пе́",
+      "ошибаетесь"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vainement": [
+      "вэнма́̃",
+      "напрасно"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "viendra": [
+      "вьёндра́",
+      "придёт"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "vérité": [
+      "верите́",
+      "истина"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étrange": [
+      "этра́̃ж",
+      "странный"
+    ],
+    "évidente": [
+      "эвида́̃т",
+      "очевидная"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "vainement",
+      "pronunciation": "вэнма́̃",
+      "translation": "напрасно",
+      "reversePrompt": "Напрасно, тщетно; наречие.",
+      "reverseAnswer": "vainement"
+    },
+    {
+      "original": "évidente",
+      "pronunciation": "эвида́̃т",
+      "translation": "очевидная",
+      "reversePrompt": "Очевидная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "évidente"
+    },
+    {
+      "original": "cachot",
+      "pronunciation": "кашо́",
+      "translation": "темница",
+      "reversePrompt": "Темница, карцер; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cachot"
+    },
+    {
+      "original": "comploter",
+      "pronunciation": "ко̃плоте́",
+      "translation": "составлять заговор",
+      "reversePrompt": "Составлять заговор; инфинитив.",
+      "reverseAnswer": "comploter"
+    },
+    {
+      "original": "certains",
+      "pronunciation": "сэртэ́̃",
+      "translation": "уверены",
+      "reversePrompt": "Уверены, убеждены; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "certains"
+    },
+    {
+      "original": "inévitable",
+      "pronunciation": "инэвита́бль",
+      "translation": "неизбежно",
+      "reversePrompt": "Неизбежно, неминуемо; прилагательное мужского и женского рода.",
+      "reverseAnswer": "inévitable"
+    },
+    {
+      "original": "moque",
+      "pronunciation": "мо́к",
+      "translation": "насмехаюсь",
+      "reversePrompt": "Насмехаюсь; présent, 1-е и 3-е лицо ед. числа (se moquer).",
+      "reverseAnswer": "moque"
+    },
+    {
+      "original": "étrange",
+      "pronunciation": "этра́̃ж",
+      "translation": "странный",
+      "reversePrompt": "Странный; прилагательное мужского и женского рода.",
+      "reverseAnswer": "étrange"
+    },
+    {
+      "original": "terreur",
+      "pronunciation": "тэрё́р",
+      "translation": "ужас",
+      "reversePrompt": "Ужас, страх; существительное женского рода, единственное число.",
+      "reverseAnswer": "terreur"
+    },
+    {
+      "original": "raison",
+      "pronunciation": "рэзо́̃",
+      "translation": "разум",
+      "reversePrompt": "Разум, рассудок; существительное женского рода, единственное число.",
+      "reverseAnswer": "raison"
+    }
+  ],
+  "editorialExceptions": []
+}
