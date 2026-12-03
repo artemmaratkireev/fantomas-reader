@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 12474,
+    "end": 13550
+  },
+  "connectionNotes": [
+    "que j’aie les reins brisés, il suffit tout bonnement",
+    "et c’est un jeu pour des policiers comme vous,",
+    "une heure durant ?",
+    "— C’est, en effet, le plus difficile… non pas que la difficulté soit d’éviter la strangulation… cela c’est enfantin… Mais il faut qu’on ne s’aperçoive pas de la supercherie… en d’autres termes, là il faut une complicité…",
+    "Том Боб заканчивает первую часть плана: полицейские могут незаметно заменить верёвку на более длинную, и тогда он упадёт на ноги, рискуя лишь сломать их. Хоуп подтверждает, что палач придёт мерить верёвку и подмена возможна, но спрашивает, как не дать Тому Бобу задохнуться, когда палач снова подтянет верёвку и оставит тело висеть час."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et c’est un jeu pour des policiers comme vous,",
+      "pronunciation": "э́ сэ́ э́̃ жё́ пу́р дэ́ полисье́ ко́м ву́,",
+      "translation": "и это игра для таких полицейских, как вы,",
+      "explanation": "Et c’est un jeu pour des policiers comme vous — «и это игра для таких полицейских, как вы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que le bourreau ne s’aperçoive pas",
+      "pronunciation": "кё́ лё́ буро́ нё́ сапэрсуа́в па́",
+      "translation": "чтобы палач не заметил,",
+      "explanation": "Que le bourreau ne s’aperçoive pas — subjonctif: «чтобы палач не заметил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qu’on a remplacé la corde choisie par lui, par une corde plus longue.",
+      "pronunciation": "ко́̃ а́ ра̃плясе́ ля́ ко́рд шуази́ па́р люи́, па́р ю́н ко́рд плю́ ло́̃г.",
+      "translation": "что выбранную им верёвку заменили другой, более длинной.",
+      "explanation": "Qu’on a remplacé la corde choisie par lui — «что заменили верёвку, выбранную им»; par une corde plus longue — «более длинной верёвкой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "De la sorte quand on basculera mon corps dans le vide,",
+      "pronunciation": "дё́ ля́ со́рт ка́̃ о́̃ баскюлёра́ мо́̃ ко́р да́̃ лё́ ви́д,",
+      "translation": "Таким образом, когда мне опрокинут тело в пустоту,",
+      "explanation": "De la sorte — «таким образом»; quand on basculera mon corps — futur: «когда опрокинут моё тело».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "au lieu de rester suspendu brutalement dans le vide,",
+      "pronunciation": "о́ льё́ дё́ рэсте́ сюспа̃дю́ брютальма́̃ да́̃ лё́ ви́д,",
+      "translation": "вместо того чтобы резко повиснуть в пустоте,",
+      "explanation": "Au lieu de + инфинитив — «вместо того чтобы»; rester suspendu brutalement — «резко повиснуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je tomberai sur mes pieds… et certes il y a un grand risque,",
+      "pronunciation": "жё́ то̃бёрэ́ сю́р мэ́ пье́… э́ сэ́рт и́ль и́ а́ э́̃ гра́̃ ри́ск,",
+      "translation": "я упаду на ноги… и, конечно, есть большой риск,",
+      "explanation": "Je tomberai sur mes pieds — futur: «я упаду на ноги»; il y a un grand risque — «есть большой риск».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "à ce moment, que je me casse les jambes,",
+      "pronunciation": "а́ сё́ мома́̃, кё́ жё́ мё́ ка́с лэ́ жа́̃б,",
+      "translation": "что в этот момент я сломаю себе ноги,",
+      "explanation": "À ce moment — «в этот момент»; que je me casse les jambes — subjonctif: «что я сломаю ноги».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "mais enfin je ne me romprai pas la colonne vertébrale…",
+      "pronunciation": "мэ́ а̃фэ́̃ жё́ нё́ мё́ ро̃прэ́ па́ ля́ коло́н вертебра́ль…",
+      "translation": "но всё же я не сломаю позвоночник…",
+      "explanation": "Mais enfin — «но всё же»; je ne me romprai pas la colonne vertébrale — futur: «я не сломаю себе позвоночник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "C’est toujours ça de pris.",
+      "pronunciation": "сэ́ тужу́р са́ дё́ при́.",
+      "translation": "И то уже кое-что.",
+      "explanation": "C’est toujours ça de pris — разговорное: «и то хлеб».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Vous me suivez ?",
+      "pronunciation": "ву́ мё́ сюиве́ ?",
+      "translation": "Вы следите за мной?",
+      "explanation": "Vous me suivez — «вы следите за моей мыслью?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Très bien ! affirmait William Hope…",
+      "pronunciation": "— трэ́ бье́̃ ! афирмэ́ уи́льям хо́уп…",
+      "translation": "— Очень хорошо! — подтвердил Уильям Хоуп…",
+      "explanation": "Très bien — «очень хорошо»; affirmait — imparfait: «подтверждал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "je sais que tout à l’heure le bourreau va venir",
+      "pronunciation": "жё́ сэ́ кё́ ту́ а́ лё́р лё́ буро́ ва́ вёни́р",
+      "translation": "я знаю, что скоро палач придёт",
+      "explanation": "Je sais que — «я знаю, что»; tout à l’heure — «скоро»; va venir — «придёт» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "précisément pour vous voir et calculer la longueur de la corde qu’il doit employer…",
+      "pronunciation": "пресизема́̃ пу́р ву́ вуа́р э́ калькюле́ ля́ ло̃гё́р дё́ ля́ ко́рд ки́ль дуа́ а̃плуайе́…",
+      "translation": "именно затем, чтобы вас увидеть и вычислить длину верёвки, которую он должен использовать…",
+      "explanation": "Précisément pour vous voir et calculer — «именно чтобы вас увидеть и вычислить»; la longueur de la corde qu’il doit employer — «длину верёвки, которую он должен использовать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Il est facile, en effet, de changer cette corde, d’en mettre une plus longue…",
+      "pronunciation": "и́ль э́ фаси́ль, а́̃ эфэ́, дё́ ша̃же́ сэ́т ко́рд, да́̃ мэ́тр ю́н плю́ ло́̃г…",
+      "translation": "Действительно, легко заменить эту верёвку, положить более длинную…",
+      "explanation": "Il est facile, en effet, de + инфинитив — «действительно, легко»; changer cette corde — «заменить эту верёвку»; d’en mettre une plus longue — «положить более длинную».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "malheureusement, comment empêcher, lorsque vous aurez ainsi une première fois échappé à la mort,",
+      "pronunciation": "малёрёзма́̃, кома́̃ апэше́, ло́рск ву́ оре́ э̃си́ ю́н премье́р фуа́ эшапе́ а́ ля́ мо́р,",
+      "translation": "к сожалению, как предотвратить, когда вы уже в первый раз избежите смерти,",
+      "explanation": "Malheureusement — «к сожалению»; lorsque vous aurez échappé — futur antérieur: «когда вы избежите»; une première fois — «в первый раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mon cher Tom Bob, que vous ne soyez étranglé, après,",
+      "pronunciation": "мо́̃ шэ́р то́м бо́б, кё́ ву́ нё́ суае́ этра̃гле́, апрэ́,",
+      "translation": "мой дорогой Том Боб, чтобы вас потом не задушили,",
+      "explanation": "Que vous ne soyez étranglé — subjonctif: «чтобы вас не задушили»; après — «потом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "lorsque le bourreau, même s’il ne s’aperçoit pas",
+      "pronunciation": "ло́рск лё́ буро́, мэ́м си́ль нё́ сапэрсуа́ па́",
+      "translation": "когда палач, даже если не заметит,",
+      "explanation": "Lorsque le bourreau — «когда палач»; même s’il ne s’aperçoit pas — «даже если он не заметит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que vous êtes tombé sur le sol",
+      "pronunciation": "кё́ ву́ э́т то̃бе́ сю́р лё́ со́ль",
+      "translation": "что вы упали на землю,",
+      "explanation": "Que vous êtes tombé sur le sol — «что вы упали на землю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "au lieu de rester suspendu dans le vide,",
+      "pronunciation": "о́ льё́ дё́ рэсте́ сюспа̃дю́ да́̃ лё́ ви́д,",
+      "translation": "вместо того чтобы висеть в пустоте,",
+      "explanation": "Au lieu de rester suspendu dans le vide — «вместо того чтобы висеть в пустоте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "tirera à nouveau sur sa corde",
+      "pronunciation": "тирёра́ а́ нуво́ сю́р са́ ко́рд",
+      "translation": "снова потянет свою верёвку",
+      "explanation": "Tirera à nouveau sur sa corde — futur: «снова потянет свою верёвку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et remontera votre corps pour le laisser pendu,",
+      "pronunciation": "э́ рёмо̃тёра́ во́тр ко́р пу́р лё́ лэсе́ па̃дю́,",
+      "translation": "и поднимет ваше тело, чтобы оставить его висеть,",
+      "explanation": "Remontera votre corps — «поднимет ваше тело»; pour le laisser pendu — «чтобы оставить его повешенным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "une heure durant ?",
+      "pronunciation": "ю́н ё́р дюра́̃ ?",
+      "translation": "целый час?",
+      "explanation": "Une heure durant — «в течение часа». Реплика заканчивается; Том Боб отвечает в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; qu’on a remplacé — что заменили"
+    ],
+    "affirmait": [
+      "афирмэ́",
+      "утверждал"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le; au lieu de — вместо того чтобы"
+    ],
+    "aurez": [
+      "оре́",
+      "будете иметь"
+    ],
+    "basculera": [
+      "баскюлёра́",
+      "опрокинут"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "brutalement": [
+      "брютальма́̃",
+      "резко"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "calculer": [
+      "калькюле́",
+      "вычислить"
+    ],
+    "casse": [
+      "ка́с",
+      "ломаю"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "changer": [
+      "ша̃же́",
+      "менять"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "choisie": [
+      "шуази́",
+      "выбранная"
+    ],
+    "colonne": [
+      "коло́н",
+      "колонна; colonne vertébrale — позвоночник"
+    ],
+    "comme": [
+      "ко́м",
+      "как, вроде"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "d'en": [
+      "да́̃",
+      "de + en; из них"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "doit": [
+      "дуа́",
+      "должен"
+    ],
+    "durant": [
+      "дюра́̃",
+      "в течение"
+    ],
+    "effet": [
+      "эфэ́",
+      "эффект; en effet — действительно"
+    ],
+    "employer": [
+      "а̃плуайе́",
+      "использовать"
+    ],
+    "empêcher": [
+      "апэше́",
+      "предотвратить"
+    ],
+    "en": [
+      "а́̃",
+      "в; en effet — действительно"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "в конце концов"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "facile": [
+      "фаси́ль",
+      "легко"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; une première fois — в первый раз"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; il y a — есть"
+    ],
+    "jambes": [
+      "жа́̃б",
+      "ноги"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeu": [
+      "жё́",
+      "игра"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "оставлять"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lieu": [
+      "льё́",
+      "место"
+    ],
+    "longue": [
+      "ло́̃г",
+      "длинная"
+    ],
+    "longueur": [
+      "ло̃гё́р",
+      "длина"
+    ],
+    "lorsque": [
+      "ло́рск",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "им"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureusement": [
+      "малёрёзма́̃",
+      "к сожалению"
+    ],
+    "me": [
+      "мё́",
+      "себе"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "положить"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый; à nouveau — снова"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, люди"
+    ],
+    "par": [
+      "па́р",
+      "по; кем"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешенным"
+    ],
+    "pieds": [
+      "пье́",
+      "ноги"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "policiers": [
+      "полисье́",
+      "полицейские"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "première": [
+      "премье́р",
+      "первый"
+    ],
+    "pris": [
+      "при́",
+      "взято"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которую он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что кто-то"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что; чтобы"
+    ],
+    "remontera": [
+      "рёмо̃тёра́",
+      "поднимет"
+    ],
+    "remplacé": [
+      "ра̃плясе́",
+      "заменили"
+    ],
+    "rester": [
+      "рэсте́",
+      "оставаться"
+    ],
+    "risque": [
+      "ри́ск",
+      "риск"
+    ],
+    "romprai": [
+      "ро̃прэ́",
+      "сломаю"
+    ],
+    "s'aperçoit": [
+      "сапэрсуа́",
+      "замечает"
+    ],
+    "s'aperçoive": [
+      "сапэрсуа́в",
+      "заметил; que… ne s’aperçoive pas — чтобы не заметил"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sol": [
+      "со́ль",
+      "пол, земля"
+    ],
+    "sorte": [
+      "со́рт",
+      "род, способ; de la sorte — таким образом"
+    ],
+    "soyez": [
+      "суае́",
+      "были бы"
+    ],
+    "suivez": [
+      "сюиве́",
+      "следите"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "suspendu": [
+      "сюспа̃дю́",
+      "подвешенным"
+    ],
+    "tirera": [
+      "тирёра́",
+      "потянет"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tomberai": [
+      "то̃бёрэ́",
+      "упаду"
+    ],
+    "tombé": [
+      "то̃бе́",
+      "упали"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда; c’est toujours ça de pris — и то хорошо"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout à l’heure — скоро"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; одна"
+    ],
+    "va": [
+      "ва́",
+      "собирается"
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "vertébrale": [
+      "вертебра́ль",
+      "позвоночная"
+    ],
+    "vide": [
+      "ви́д",
+      "пустота"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вас"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — есть"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "échappé": [
+      "эшапе́",
+      "ускользнули"
+    ],
+    "étranglé": [
+      "этра̃гле́",
+      "задушены"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "policiers",
+      "pronunciation": "полисье́",
+      "translation": "полицейские",
+      "reversePrompt": "Полицейские; существительное мужского рода, множественное число.",
+      "reverseAnswer": "policiers"
+    },
+    {
+      "original": "remplacé",
+      "pronunciation": "ра̃плясе́",
+      "translation": "заменили",
+      "reversePrompt": "Заменили; причастие прошедшего времени.",
+      "reverseAnswer": "remplacé"
+    },
+    {
+      "original": "brutalement",
+      "pronunciation": "брютальма́̃",
+      "translation": "резко",
+      "reversePrompt": "Резко, грубо; наречие.",
+      "reverseAnswer": "brutalement"
+    },
+    {
+      "original": "tomberai",
+      "pronunciation": "то̃бёрэ́",
+      "translation": "упаду",
+      "reversePrompt": "Упаду; futur simple, 1-е лицо ед. числа.",
+      "reverseAnswer": "tomberai"
+    },
+    {
+      "original": "colonne",
+      "pronunciation": "коло́н",
+      "translation": "колонна",
+      "reversePrompt": "Колонна, столб; существительное женского рода, единственное число.",
+      "reverseAnswer": "colonne"
+    },
+    {
+      "original": "vertébrale",
+      "pronunciation": "вертебра́ль",
+      "translation": "позвоночная",
+      "reversePrompt": "Позвоночная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "vertébrale"
+    },
+    {
+      "original": "longueur",
+      "pronunciation": "ло̃гё́р",
+      "translation": "длина",
+      "reversePrompt": "Длина; существительное женского рода, единственное число.",
+      "reverseAnswer": "longueur"
+    },
+    {
+      "original": "malheureusement",
+      "pronunciation": "малёрёзма́̃",
+      "translation": "к сожалению",
+      "reversePrompt": "К сожалению; наречие.",
+      "reverseAnswer": "malheureusement"
+    },
+    {
+      "original": "tombé",
+      "pronunciation": "то̃бе́",
+      "translation": "упали",
+      "reversePrompt": "Упали, упавший; причастие прошедшего времени.",
+      "reverseAnswer": "tombé"
+    },
+    {
+      "original": "remontera",
+      "pronunciation": "рёмо̃тёра́",
+      "translation": "поднимет",
+      "reversePrompt": "Поднимет снова; futur simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "remontera"
+    }
+  ],
+  "editorialExceptions": []
+}
