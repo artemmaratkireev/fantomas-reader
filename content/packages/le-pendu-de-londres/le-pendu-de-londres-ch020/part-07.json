@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 6886,
+    "end": 8014
+  },
+  "connectionNotes": [
+    "Tom Bob se sentait les yeux humides.",
+    "Mais il fallait garder son sang-froid. C’était le moment ou jamais.",
+    "parce que je n’ai pas tué ma femme.",
+    "— De grâce, dit Hope, Tom Bob, parlons utilement, je n’ai peut-être plus que quelques minutes à rester avec vous…",
+    "Гаррик берёт себя в руки: минуты на счету. Он благодарит Хоупа и его товарищей, а тот просит забыть, что он осуждённый Гаррик, и вспомнить, что он сыщик Том Боб. Гаррик отвечает, что принимает помощь не как коллега, а потому что невиновен: он не убивал жену."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais il fallait garder son sang-froid. C’était le moment ou jamais.",
+      "pronunciation": "мэ́ и́ль фалэ́ гарде́ со́̃ са̃фруа́. сэтэ́ лё́ мома́̃ у́ жамэ́.",
+      "translation": "Но нужно было сохранять хладнокровие. Сейчас или никогда.",
+      "explanation": "Il fallait + инфинитив — «нужно было»; garder son sang-froid — «сохранять хладнокровие»; le moment ou jamais — «сейчас или никогда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "William Hope avait raison : les minutes étaient précieuses…",
+      "pronunciation": "уи́льям хо́уп авэ́ рэзо́̃ : лэ́ мину́т этэ́ пресьё́з…",
+      "translation": "Уильям Хоуп был прав: минуты драгоценны…",
+      "explanation": "Avait raison — «был прав» (avoir raison); les minutes étaient précieuses — «минуты были драгоценны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "elles étaient comptées maintenant, il ne fallait pas les gaspiller…",
+      "pronunciation": "э́ль этэ́ ко̃те́ мэ̃тёна́̃, и́ль нё́ фалэ́ па́ лэ́ гаспийе́…",
+      "translation": "теперь они сочтены, нельзя было тратить их впустую…",
+      "explanation": "Étaient comptées — «были сочтены»; il ne fallait pas les gaspiller — «не следовало их тратить впустую».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Révérend ! mon cher Révérend ! faisait simplement Tom Bob,",
+      "pronunciation": "— ревера́̃ ! мо́̃ шэ́р ревера́̃ ! фёзэ́ се̃пльма́̃ то́м бо́б,",
+      "translation": "— Преподобный! Мой дорогой преподобный! — просто сказал Том Боб,",
+      "explanation": "Faisait simplement Tom Bob — вводит реплику: «просто говорил Том Боб»; mon cher Révérend — «мой дорогой преподобный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je ne sais pas s’il est un mot au monde,",
+      "pronunciation": "жё́ нё́ сэ́ па́ си́ль э́ э́̃ мо́ о́ мо́̃д,",
+      "translation": "я не знаю, есть ли слово на свете,",
+      "explanation": "Je ne sais pas s’il est un mot — «я не знаю, есть ли слово»; au monde — «на свете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "dans n’importe quel langage que ce soit,",
+      "pronunciation": "да́̃ нэ̃по́рт кэ́ль ла̃га́ж кё́ сё́ суа́,",
+      "translation": "на каком бы то ни было языке,",
+      "explanation": "N’importe quel langage que ce soit — «какой бы то ни было язык» (que ce soit — «какой бы ни был»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "pour dire merci à vous à Shepard et à Davis…",
+      "pronunciation": "пу́р ди́р мэрси́ а́ ву́ а́ ше́пар э́ а́ дэ́вис…",
+      "translation": "чтобы сказать спасибо вам, Шепарду и Дэвис…",
+      "explanation": "Pour dire merci à — «чтобы сказать спасибо (кому-то)»; à vous, à Shepard et à Davis — «вам, Шепарду и Дэвис».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Laissons cela, ce que nous ferons, ce que nous devons faire,",
+      "pronunciation": "— лесо́̃ сёла́, сё́ кё́ ну́ фёро́̃, сё́ кё́ ну́ дёво́̃ фэ́р,",
+      "translation": "— Оставим это: то, что мы сделаем, то, что мы должны сделать,",
+      "explanation": "Laissons cela — «оставим это»; ce que nous ferons, ce que nous devons faire — «то, что мы сделаем, то, что мы должны сделать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "nous le faisons parce que c’est notre devoir.",
+      "pronunciation": "ну́ лё́ фёзо́̃ па́рс кё́ сэ́ но́тр дёвуа́р.",
+      "translation": "мы делаем потому, что это наш долг.",
+      "explanation": "Nous le faisons parce que c’est notre devoir — «мы делаем это, потому что это наш долг» (le — это).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Vous n’avez pas à nous en remercier, Tom Bob… dites-nous seulement…",
+      "pronunciation": "ву́ наве́ па́ а́ ну́ а́̃ рёмэрсье́, то́м бо́б… дит-ну́ сёльма́̃…",
+      "translation": "Вам не нужно нас благодарить, Том Боб… скажите нам только…",
+      "explanation": "Vous n’avez pas à nous en remercier — «вам не нужно нас за это благодарить»; dites-nous seulement — «скажите нам только».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Et William Hope ajouta en souriant : — Oubliez que vous êtes le condamné Garrick,",
+      "pronunciation": "э́ уи́льям хо́уп ажута́ а́̃ суриа́̃ : — убльие́ кё́ ву́ э́т лё́ ко̃дане́ гари́к,",
+      "translation": "И Уильям Хоуп добавил с улыбкой: — Забудьте, что вы осуждённый Гаррик,",
+      "explanation": "Ajouta en souriant — «добавил, улыбаясь» (герундий); Oubliez que — «забудьте, что». Фрагмент из 13 слов: вводные слова и начало реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "souvenez-vous que vous êtes le détective Tom Bob…",
+      "pronunciation": "сувне-ву́ кё́ ву́ э́т лё́ детэкти́в то́м бо́б…",
+      "translation": "помните, что вы сыщик Том Боб…",
+      "explanation": "Souvenez-vous que — «помните, что»; le détective Tom Bob — «сыщик Том Боб».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Or, le Révérend William Hope, parlant ainsi,",
+      "pronunciation": "о́р, лё́ ревера́̃ уи́льям хо́уп, парла́̃ э̃си́,",
+      "translation": "Итак, преподобный Уильям Хоуп, говоря так,",
+      "explanation": "Or — здесь «итак, между тем»; parlant ainsi — «говоря так» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "employait précisément les mots qui pouvaient",
+      "pronunciation": "а̃плуайе́ пресизема́̃ лэ́ мо́ ки́ пувэ́",
+      "translation": "употреблял именно те слова, которые могли",
+      "explanation": "Employait précisément les mots — «употреблял именно те слова»; qui pouvaient — «которые могли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le mieux rappeler au sang-froid le condamné…",
+      "pronunciation": "лё́ мьё́ раплэ́ о́ са̃фруа́ лё́ ко̃дане́…",
+      "translation": "лучше всего вернуть осуждённому хладнокровие…",
+      "explanation": "Le mieux — «лучше всего»; rappeler au sang-froid le condamné — «вернуть осуждённому хладнокровие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Vous avez raison, Hope. Toutefois, encore un mot.",
+      "pronunciation": "— ву́ аве́ рэзо́̃, хо́уп. тутфуа́, а̃ко́р э́̃ мо́.",
+      "translation": "— Вы правы, Хоуп. Однако ещё одно слово.",
+      "explanation": "Vous avez raison — «вы правы»; toutefois — «однако»; encore un mot — «ещё одно слово».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Avant même que j’accepte de discuter avec vous quoi que ce soit,",
+      "pronunciation": "ава́̃ мэ́м кё́ жаксэ́пт дё́ дискюте́ авэ́к ву́ куа́ кё́ сё́ суа́,",
+      "translation": "Прежде чем я соглашусь обсуждать с вами что бы то ни было,",
+      "explanation": "Avant même que + subjonctif — «ещё до того, как»; quoi que ce soit — «что бы то ни было».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je tiens à vous dire que si je me décide",
+      "pronunciation": "жё́ тье́̃ а́ ву́ ди́р кё́ си́ жё́ мё́ деси́д",
+      "translation": "я хочу сказать вам, что если я решаюсь",
+      "explanation": "Je tiens à vous dire que — «мне важно вам сказать, что»; si je me décide à — «если я решаюсь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à user de votre concours,",
+      "pronunciation": "а́ юзе́ дё́ во́тр ко̃ку́р,",
+      "translation": "воспользоваться вашим содействием,",
+      "explanation": "User de votre concours — «воспользоваться вашей помощью»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ce n’est pas parce que vous êtes mes collègues,",
+      "pronunciation": "сё́ нэ́ па́ па́рс кё́ ву́ э́т мэ́ коле́г,",
+      "translation": "то не потому, что вы мои коллеги,",
+      "explanation": "Ce n’est pas parce que — «не потому, что»; vous êtes mes collègues — «вы мои коллеги».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "mais parce que je suis innocent,",
+      "pronunciation": "мэ́ па́рс кё́ жё́ сюи́ иноса́̃,",
+      "translation": "а потому, что я невиновен,",
+      "explanation": "Mais parce que je suis innocent — «а потому, что я невиновен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "parce que je n’ai pas tué ma femme.",
+      "pronunciation": "па́рс кё́ жё́ нэ́ па́ тюэ́ ма́ фа́м.",
+      "translation": "потому, что я не убивал свою жену.",
+      "explanation": "Je n’ai pas tué ma femme — passé composé: «я не убивал мою жену». Часть заканчивается; следующая начинается с реплики Хоупа.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "ajouta": [
+      "ажута́",
+      "добавил"
+    ],
+    "au": [
+      "о́",
+      "à + le; в"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait raison — был прав"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде; avant même que — ещё до того, как"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; vous avez raison — вы правы"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это был"
+    ],
+    "ce": [
+      "сё́",
+      "это; ce que — то, что"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "collègues": [
+      "коле́г",
+      "коллеги"
+    ],
+    "comptées": [
+      "ко̃те́",
+      "сочтённые"
+    ],
+    "concours": [
+      "ко̃ку́р",
+      "содействие"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дэ́вис",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "devoir": [
+      "дёвуа́р",
+      "долг"
+    ],
+    "devons": [
+      "дёво́̃",
+      "должны"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "discuter": [
+      "дискюте́",
+      "обсуждать"
+    ],
+    "dites-nous": [
+      "дит-ну́",
+      "скажите нам"
+    ],
+    "décide": [
+      "деси́д",
+      "решаюсь"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "elles": [
+      "э́ль",
+      "они (жен. р.)"
+    ],
+    "employait": [
+      "а̃плуайе́",
+      "употреблял"
+    ],
+    "en": [
+      "а́̃",
+      "нас/этого; vous n’avez pas à nous en remercier — вам не нужно нас за это благодарить"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "говорил; faisait simplement — просто говорил"
+    ],
+    "faisons": [
+      "фёзо́̃",
+      "делаем"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было; il ne fallait pas — не следовало"
+    ],
+    "femme": [
+      "фа́м",
+      "жена"
+    ],
+    "ferons": [
+      "фёро́̃",
+      "сделаем"
+    ],
+    "garder": [
+      "гарде́",
+      "сохранять"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "gaspiller": [
+      "гаспийе́",
+      "тратить впустую"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il fallait — нужно было"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновен"
+    ],
+    "j'accepte": [
+      "жаксэ́пт",
+      "je + accepte; я соглашусь"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "laissons": [
+      "лесо́̃",
+      "оставим"
+    ],
+    "langage": [
+      "ла̃га́ж",
+      "язык"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "себя; me décide — решаюсь"
+    ],
+    "merci": [
+      "мэрси́",
+      "спасибо"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше; le mieux — лучше всего"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'avez": [
+      "наве́",
+      "ne + avez; у вас нет"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'importe": [
+      "нэ̃по́рт",
+      "любой; n’importe quel — какой угодно"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nous": [
+      "ну́",
+      "мы, нас"
+    ],
+    "or": [
+      "о́р",
+      "итак"
+    ],
+    "ou": [
+      "у́",
+      "или; ou jamais — или никогда"
+    ],
+    "oubliez": [
+      "убльие́",
+      "забудьте"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "parlant": [
+      "парла́̃",
+      "говоря"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "pouvaient": [
+      "пувэ́",
+      "могли"
+    ],
+    "précieuses": [
+      "пресьё́з",
+      "драгоценные"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно"
+    ],
+    "que": [
+      "кё́",
+      "что, который"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "quoi": [
+      "куа́",
+      "что; quoi que ce soit — что бы то ни было"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "правота"
+    ],
+    "rappeler": [
+      "раплэ́",
+      "напомнить"
+    ],
+    "remercier": [
+      "рёмэрсье́",
+      "благодарить"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; есть ли"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sang-froid": [
+      "са̃фруа́",
+      "хладнокровие"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "shepard": [
+      "ше́пар",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "simplement": [
+      "се̃пльма́̃",
+      "просто"
+    ],
+    "soit": [
+      "суа́",
+      "будь; que ce soit — какой бы ни был"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souriant": [
+      "суриа́̃",
+      "улыбаясь"
+    ],
+    "souvenez-vous": [
+      "сувне-ву́",
+      "вспомните"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "tiens": [
+      "тье́̃",
+      "держу; je tiens à — мне важно"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "tué": [
+      "тюэ́",
+      "убил"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "user": [
+      "юзе́",
+      "воспользоваться"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "к, в; dire merci à — поблагодарить; à nous en remercier — нас благодарить"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "précieuses",
+      "pronunciation": "пресьё́з",
+      "translation": "драгоценные",
+      "reversePrompt": "Драгоценные, ценные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "précieuses"
+    },
+    {
+      "original": "comptées",
+      "pronunciation": "ко̃те́",
+      "translation": "сочтённые",
+      "reversePrompt": "Сочтённые; причастие прошедшего времени, женский род, множественное число.",
+      "reverseAnswer": "comptées"
+    },
+    {
+      "original": "gaspiller",
+      "pronunciation": "гаспийе́",
+      "translation": "расточать",
+      "reversePrompt": "Тратить впустую, расточать; инфинитив.",
+      "reverseAnswer": "gaspiller"
+    },
+    {
+      "original": "remercier",
+      "pronunciation": "рёмэрсье́",
+      "translation": "благодарить",
+      "reversePrompt": "Благодарить; инфинитив.",
+      "reverseAnswer": "remercier"
+    },
+    {
+      "original": "devoir",
+      "pronunciation": "дёвуа́р",
+      "translation": "долг",
+      "reversePrompt": "Долг, обязанность; существительное мужского рода, единственное число.",
+      "reverseAnswer": "devoir"
+    },
+    {
+      "original": "souriant",
+      "pronunciation": "суриа́̃",
+      "translation": "улыбаясь",
+      "reversePrompt": "Улыбаясь; причастие настоящего времени.",
+      "reverseAnswer": "souriant"
+    },
+    {
+      "original": "détective",
+      "pronunciation": "детэкти́в",
+      "translation": "сыщик",
+      "reversePrompt": "Сыщик, детектив; существительное мужского рода, единственное число.",
+      "reverseAnswer": "détective"
+    },
+    {
+      "original": "concours",
+      "pronunciation": "ко̃ку́р",
+      "translation": "содействие",
+      "reversePrompt": "Содействие, помощь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "concours"
+    },
+    {
+      "original": "innocent",
+      "pronunciation": "иноса́̃",
+      "translation": "невиновный",
+      "reversePrompt": "Невиновный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "innocent"
+    },
+    {
+      "original": "employait",
+      "pronunciation": "а̃плуайе́",
+      "translation": "употреблял",
+      "reversePrompt": "Употреблял, использовал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "employait"
+    }
+  ],
+  "editorialExceptions": []
+}
