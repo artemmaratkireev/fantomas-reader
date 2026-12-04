@@ -308,6 +308,10 @@
     {
       "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch021/part-05.json",
       "sha256": "fce56fd473fca6b5abf92ec45634cb1eb41576657927717e2255733dea289582"
+    },
+    {
+      "path": "packages/le-pendu-de-londres/le-pendu-de-londres-ch021/part-06.json",
+      "sha256": "068febe24f356b62029ae7b7ada633697caf3b27f448237034c03a3d4e9811d0"
     }
   ]
 }

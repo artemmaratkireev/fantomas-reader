@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 5761,
+    "end": 6811
+  },
+  "connectionNotes": [
+    "et voilà ce que Juve ne lui dirait certainement pas.",
+    "Le bandit, sentant les chances inégales,",
+    "Je m’y emploierai par tous les moyens.",
+    "— J’en suis convaincu, interrompit Fantômas, je sais d’ailleurs qu’il vous est formellement interdit de toucher un seul des cheveux de ma tête.",
+    "Фантомас чувствует, что шансы неравны, и решает быть хитрым и мягким. Он признаёт, что в руках Жюва, и иронично замечает, как странно, что инспектор Сюрте играет с ним в карты, ставя фасоль. Жюв молчит, а Фантомас предполагает, что тот мечтает о мести; Жюв отвечает, что у него есть лишь обязанности и что он добьётся торжества правосудия любыми средствами."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le bandit, sentant les chances inégales,",
+      "pronunciation": "лё́ ба̃ди́, са̃та́̃ лэ́ ша́̃с инега́ль,",
+      "translation": "Бандит, чувствуя неравенство шансов,",
+      "explanation": "Le bandit — «бандит»; sentant les chances inégales — «чувствуя, что шансы неравны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "se rendait compte qu’il fallait jouer de finesse,",
+      "pronunciation": "сё́ ра̃дэ́ ко́̃т ки́ль фалэ́ жуэ́ дё́ финэ́с,",
+      "translation": "понимал, что нужно действовать тонко,",
+      "explanation": "Se rendait compte que — «осознавал, что»; il fallait jouer de finesse — «нужно было действовать хитро».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et, pour une fois, faire patte de velours.",
+      "pronunciation": "э́, пу́р ю́н фуа́, фэ́р па́т дё́ вёлу́р.",
+      "translation": "и на этот раз убрать когти.",
+      "explanation": "Pour une fois — «на этот раз»; faire patte de velours — «убрать когти, смягчиться» (букв. «сделать бархатную лапу»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je ne vous échapperai pas, répéta-t-il,",
+      "pronunciation": "— жё́ нё́ ву́ эшапрэ́ па́, репета-ти́ль,",
+      "translation": "— Я от вас не ускользну, — повторил он,",
+      "explanation": "Je ne vous échapperai pas — futur: «я от вас не ускользну»; répéta-t-il — «повторил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "c’est vrai, Juve, je suis à votre merci…",
+      "pronunciation": "сэ́ врэ́, жю́в, жё́ сюи́ а́ во́тр мэрси́…",
+      "translation": "это правда, Жюв, я в вашей власти…",
+      "explanation": "C’est vrai — «это правда»; je suis à votre merci — «я в вашей власти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Garrick est prisonnier, Garrick est en cellule",
+      "pronunciation": "га́рик э́ призонье́, га́рик э́ а́̃ сэлю́ль",
+      "translation": "Гаррик — узник, Гаррик в камере,",
+      "explanation": "Garrick est prisonnier — «Гаррик — заключённый»; est en cellule — «находится в камере».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et le policeman chargé de le surveiller,",
+      "pronunciation": "э́ лё́ полисма́н шарже́ дё́ лё́ сюрвэйе́,",
+      "translation": "а полисмен, которому поручено за ним следить,",
+      "explanation": "Le policeman chargé de le surveiller — «полисмен, которому поручено за ним наблюдать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "le policeman 416, n’est autre que l’inspecteur de la Sûreté française,",
+      "pronunciation": "лё́ полисма́н ка́тр са́̃ сэ́з, нэ́ о́тр кё́ лэ̃спэктё́р дё́ ля́ сюртэ́ фра̃сэ́з,",
+      "translation": "полисмен 416 — не кто иной, как инспектор французской Сюрте,",
+      "explanation": "N’est autre que — «не кто иной, как»; l’inspecteur de la Sûreté française — «инспектор французской Сюрте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le célèbre Juve, l’adversaire de Fantômas. Qui croirait ça ?",
+      "pronunciation": "лё́ сэлэ́бр жю́в, ладвэрсэ́р дё́ фа̃тома́. ки́ круарэ́ са́ ?",
+      "translation": "знаменитый Жюв, противник Фантомаса. Кто бы поверил?",
+      "explanation": "Le célèbre Juve — «знаменитый Жюв»; l’adversaire de Fantômas — «противник Фантомаса»; qui croirait ça — «кто бы этому поверил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— En effet. Mais Fantômas poursuivait :",
+      "pronunciation": "— а́̃ эфэ́. мэ́ фа̃тома́ пурсюивэ́ :",
+      "translation": "— Действительно. Но Фантомас продолжал:",
+      "explanation": "En effet — «действительно»; poursuivait — imparfait: «продолжал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Il est curieux, n’est-il pas vrai,",
+      "pronunciation": "— и́ль э́ кюрьё́, нэ-ти́ль па́ врэ́,",
+      "translation": "— Любопытно, не правда ли,",
+      "explanation": "Il est curieux — «любопытно»; n’est-il pas vrai — «не правда ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qu’un homme « comme vous »,",
+      "pronunciation": "кэ́̃ о́м « ко́м ву́ »,",
+      "translation": "что человек «вроде вас»,",
+      "explanation": "Un homme « comme vous » — «человек вроде вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "lorsqu’il se trouve en présence d’un homme « comme moi »",
+      "pronunciation": "лорски́ль сё́ тру́в а́̃ преза́̃с дэ́̃ о́м « ко́м муа́ »",
+      "translation": "оказавшись лицом к лицу с человеком «вроде меня»,",
+      "explanation": "Lorsqu’il se trouve en présence de — «когда он оказывается лицом к лицу с»; « comme moi » — «вроде меня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "en soit réduit à lui proposer une partie de cartes.",
+      "pronunciation": "а́̃ суа́ редюи́ а́ люи́ пропозе́ ю́н парти́ дё́ ка́рт.",
+      "translation": "вынужден предлагать ему партию в карты.",
+      "explanation": "En soit réduit à + инфинитив — «доведён до того, что»; subjonctif после il est curieux que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Avec pour enjeu… mon Dieu, des haricots, sans doute. Juve ne répondit pas.",
+      "pronunciation": "авэ́к пу́р а̃жё́… мо́̃ дьё́, дэ́ ари́ко, са́̃ ду́т. жю́в нё́ репо̃ди́ па́.",
+      "translation": "Ставкой — боже мой, фасоль, надо полагать. Жюв не ответил.",
+      "explanation": "Avec pour enjeu — «ставкой служит»; des haricots, sans doute — «фасоль, вероятно»; Juve ne répondit pas — passé simple: «не ответил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "« Certes, nous préférerions l’un et l’autre,",
+      "pronunciation": "« сэ́рт, ну́ преферэрьо́̃ лэ́̃ э́ ло́тр,",
+      "translation": "«Конечно, мы оба предпочли бы",
+      "explanation": "Certes — «конечно»; nous préférerions l’un et l’autre — conditionnel: «мы оба предпочли бы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "nous rencontrer face à face les armes à la main…,",
+      "pronunciation": "ну́ ра̃ко̃тре́ фа́с а́ фа́с лэ́ а́рм а́ ля́ ме́̃…,",
+      "translation": "встретиться лицом к лицу с оружием в руках…,",
+      "explanation": "Nous rencontrer face à face — «встретиться лицом к лицу»; les armes à la main — «с оружием в руке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "car vous devez rêver, Juve, d’assouvir une terrible vengeance ?",
+      "pronunciation": "ка́р ву́ дёве́ рэве́, жю́в, дасуви́р ю́н тэри́бль ва̃жа́̃с ?",
+      "translation": "ведь вы, должно быть, мечтаете, Жюв, утолить страшную месть?",
+      "explanation": "Car vous devez rêver — «ведь вы, должно быть, мечтаете»; d’assouvir une terrible vengeance — «утолить страшную месть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Je n’ai pas de vengeance à assouvir.",
+      "pronunciation": "— жё́ нэ́ па́ дё́ ва̃жа́̃с а́ асуви́р.",
+      "translation": "— Мне нечего мстить.",
+      "explanation": "Je n’ai pas de vengeance à assouvir — «мне нечего утолять (мстить)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "J’ai des devoirs à remplir,",
+      "pronunciation": "же́ дэ́ дёвуа́р а́ ра̃пли́р,",
+      "translation": "У меня есть обязанности,",
+      "explanation": "J’ai des devoirs à remplir — «у меня есть обязанности, которые надо выполнить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "j’ai à faire triompher la justice, le bon droit, la vérité.",
+      "pronunciation": "же́ а́ фэ́р трио̃фе́ ля́ жюсти́с, лё́ бо́̃ друа́, ля́ верите́.",
+      "translation": "я должен добиться торжества правосудия, права, истины.",
+      "explanation": "J’ai à faire triompher — «мне нужно добиться торжества»; la justice, le bon droit, la vérité — «справедливости, правоты, истины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Je m’y emploierai par tous les moyens.",
+      "pronunciation": "жё́ ми́ а̃плуарэ́ па́р ту́с лэ́ муайе́̃.",
+      "translation": "Я буду добиваться этого всеми средствами.",
+      "explanation": "Je m’y emploierai — futur: «я приложу к этому силы»; par tous les moyens — «всеми средствами».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "armes": [
+      "а́рм",
+      "оружие"
+    ],
+    "assouvir": [
+      "асуви́р",
+      "утолить"
+    ],
+    "autre": [
+      "о́тр",
+      "другой; n’est autre que — не кто иной, как"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый; bon droit — правота"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "chances": [
+      "ша́̃с",
+      "шансы"
+    ],
+    "chargé": [
+      "шарже́",
+      "которому поручено"
+    ],
+    "comme": [
+      "ко́м",
+      "как; такой как"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт; se rendre compte — осознавать"
+    ],
+    "croirait": [
+      "круарэ́",
+      "поверил бы"
+    ],
+    "curieux": [
+      "кюрьё́",
+      "любопытно"
+    ],
+    "célèbre": [
+      "сэлэ́бр",
+      "знаменитый"
+    ],
+    "d'assouvir": [
+      "дасуви́р",
+      "de + assouvir; утолить"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devez": [
+      "дёве́",
+      "должны, вы, должно быть"
+    ],
+    "devoirs": [
+      "дёвуа́р",
+      "обязанности"
+    ],
+    "dieu": [
+      "дьё́",
+      "бог"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — действительно"
+    ],
+    "emploierai": [
+      "а̃плуарэ́",
+      "употреблю силы"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enjeu": [
+      "а̃жё́",
+      "ставка"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "лицо; face à face — лицом к лицу"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire patte de velours — убрать когти"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "finesse": [
+      "финэ́с",
+      "тонкость, хитрость"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "французская"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "haricots": [
+      "ари́ко",
+      "фасоль"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inégales": [
+      "инега́ль",
+      "неравные"
+    ],
+    "j'ai": [
+      "же́",
+      "j’ + ai; я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jouer": [
+      "жуэ́",
+      "играть"
+    ],
+    "justice": [
+      "жюсти́с",
+      "справедливость"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'adversaire": [
+      "ладвэрсэ́р",
+      "l’ + adversaire; противник"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'inspecteur": [
+      "лэ̃спэктё́р",
+      "l’ + inspecteur; инспектор"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsqu'il": [
+      "лорски́ль",
+      "когда он"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'y": [
+      "ми́",
+      "me + y; для этого"
+    ],
+    "main": [
+      "ме́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "merci": [
+      "мэрси́",
+      "милость; à votre merci — в вашей власти"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "moyens": [
+      "муайе́̃",
+      "средства"
+    ],
+    "n'ai": [
+      "нэ́",
+      "n’ + ai; не имею"
+    ],
+    "n'est": [
+      "нэ́",
+      "n’ + est; не есть"
+    ],
+    "n'est-il": [
+      "нэ-ти́ль",
+      "n’est-il pas vrai — не правда ли"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "partie": [
+      "парти́",
+      "партия"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "patte": [
+      "па́т",
+      "лапа"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour une fois — на этот раз"
+    ],
+    "poursuivait": [
+      "пурсюивэ́",
+      "продолжал"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "заключённый"
+    ],
+    "proposer": [
+      "пропозе́",
+      "предложить"
+    ],
+    "préférerions": [
+      "преферэрьо́̃",
+      "предпочли бы"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие; en présence de — лицом к лицу с"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; что один"
+    ],
+    "que": [
+      "кё́",
+      "что; кроме"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "remplir": [
+      "ра̃пли́р",
+      "выполнить"
+    ],
+    "rencontrer": [
+      "ра̃ко̃тре́",
+      "встретиться"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавал; se rendait compte — осознавал"
+    ],
+    "réduit": [
+      "редюи́",
+      "сведённый, вынужденный"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "répéta-t-il": [
+      "репета-ти́ль",
+      "повторил он"
+    ],
+    "rêver": [
+      "рэве́",
+      "мечтать"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans doute — вероятно"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sentant": [
+      "са̃та́̃",
+      "чувствуя"
+    ],
+    "soit": [
+      "суа́",
+      "будь; en soit réduit — доведён до того"
+    ],
+    "suis": [
+      "сюи́",
+      "есть (я)"
+    ],
+    "surveiller": [
+      "сюрвэйе́",
+      "следить"
+    ],
+    "sûreté": [
+      "сюртэ́",
+      "Сюрте (сыскная полиция)"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшная"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "triompher": [
+      "трио̃фе́",
+      "торжествовать"
+    ],
+    "trouve": [
+      "тру́в",
+      "находится"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "velours": [
+      "вёлу́р",
+      "бархат"
+    ],
+    "vengeance": [
+      "ва̃жа́̃с",
+      "месть"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "vérité": [
+      "верите́",
+      "истина"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "échapperai": [
+      "эшапрэ́",
+      "ускользну"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bandit",
+      "pronunciation": "ба̃ди́",
+      "translation": "бандит",
+      "reversePrompt": "Бандит, разбойник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "bandit"
+    },
+    {
+      "original": "inégales",
+      "pronunciation": "инега́ль",
+      "translation": "неравные",
+      "reversePrompt": "Неравные, неодинаковые; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "inégales"
+    },
+    {
+      "original": "finesse",
+      "pronunciation": "финэ́с",
+      "translation": "хитрость",
+      "reversePrompt": "Тонкость, хитрость; существительное женского рода, единственное число.",
+      "reverseAnswer": "finesse"
+    },
+    {
+      "original": "velours",
+      "pronunciation": "вёлу́р",
+      "translation": "бархат",
+      "reversePrompt": "Бархат; существительное мужского рода, единственное число.",
+      "reverseAnswer": "velours"
+    },
+    {
+      "original": "haricots",
+      "pronunciation": "ари́ко",
+      "translation": "фасоль",
+      "reversePrompt": "Фасоль (бобы); существительное мужского рода, множественное число.",
+      "reverseAnswer": "haricots"
+    },
+    {
+      "original": "enjeu",
+      "pronunciation": "а̃жё́",
+      "translation": "ставка",
+      "reversePrompt": "Ставка (в игре); существительное мужского рода, единственное число.",
+      "reverseAnswer": "enjeu"
+    },
+    {
+      "original": "vengeance",
+      "pronunciation": "ва̃жа́̃с",
+      "translation": "месть",
+      "reversePrompt": "Месть; существительное женского рода, единственное число.",
+      "reverseAnswer": "vengeance"
+    },
+    {
+      "original": "assouvir",
+      "pronunciation": "асуви́р",
+      "translation": "утолить",
+      "reversePrompt": "Утолить, удовлетворить; инфинитив.",
+      "reverseAnswer": "assouvir"
+    },
+    {
+      "original": "triompher",
+      "pronunciation": "трио̃фе́",
+      "translation": "торжествовать",
+      "reversePrompt": "Торжествовать, победить; инфинитив.",
+      "reverseAnswer": "triompher"
+    },
+    {
+      "original": "devoirs",
+      "pronunciation": "дёвуа́р",
+      "translation": "обязанности",
+      "reversePrompt": "Обязанности, долги; существительное мужского рода, множественное число.",
+      "reverseAnswer": "devoirs"
+    }
+  ],
+  "editorialExceptions": []
+}
