@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 4692,
+    "end": 5760
+  },
+  "connectionNotes": [
+    "et que vous ne m’échapperez pas.",
+    "D’un regard mauvais, Fantômas considéra l’inspecteur de la Sûreté.",
+    "et voilà ce que Juve ne lui dirait certainement pas.",
+    "Le bandit, sentant les chances inégales, se rendait compte qu’il fallait jouer de finesse, et, pour une fois, faire patte de velours.",
+    "Фантомас окидывает Жюва злым взглядом и размышляет: что у того на уме — раскаяние, страх или новая хитрость для побега? Силой бежать невозможно: Гаррик слишком важный и охраняемый узник, а английские тюрьмы — настоящие могилы. Фантомаса озадачивает, как Жюв сумел попасть в камеру — по ордеру или хитростью, и этого Жюв ему не скажет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "D’un regard mauvais, Fantômas considéra l’inspecteur de la Sûreté.",
+      "pronunciation": "дэ́̃ рёга́р мовэ́, фа̃тома́ ко̃сидера́ лэ̃спэктё́р дё́ ля́ сюртэ́.",
+      "translation": "Злым взглядом Фантомас окинул инспектора Сюрте.",
+      "explanation": "D’un regard mauvais — «злым взглядом»; considéra l’inspecteur de la Sûreté — passé simple: «оглядел инспектора Сюрте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Y avait-il, chez cet homme, du remords ou de la crainte ? Juve lui faisait-il peur ?",
+      "pronunciation": "и́ авэ-ти́ль, ше́ сэ́т о́м, дю́ рёмо́р у́ дё́ ля́ крэ́̃т ? жю́в люи́ фёзэ-ти́ль пё́р ?",
+      "translation": "Было ли в этом человеке раскаяние или страх? Внушал ли ему Жюв боязнь?",
+      "explanation": "Y avait-il… du remords ou de la crainte — «было ли… раскаяние или страх»; Juve lui faisait-il peur — «внушал ли ему Жюв страх» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ou Fantômas méditait-il encore quelque atroce machination",
+      "pronunciation": "у́ фа̃тома́ медитэ-ти́ль а̃ко́р кэ́лк атро́с машинасьо́̃",
+      "translation": "Или Фантомас замышлял ещё какую-нибудь ужасную махинацию,",
+      "explanation": "Méditait-il — «замышлял ли он»; quelque atroce machination — «какую-нибудь ужасную махинацию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "pour s’échapper des mains de son redoutable adversaire ?",
+      "pronunciation": "пу́р сешапе́ дэ́ ме́̃ дё́ со́̃ рёдута́бль адвэрсэ́р ?",
+      "translation": "чтобы вырваться из рук своего грозного противника?",
+      "explanation": "Pour s’échapper des mains de — «чтобы вырваться из рук»; son redoutable adversaire — «его грозный противник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Hélas ! toute tentative brutale devait être irréalisable,",
+      "pronunciation": "ела́с ! ту́т та̃тати́в брюта́ль дёвэ́ э́тр ирреализа́бль,",
+      "translation": "Увы! Любая силовая попытка была бы невыполнима,",
+      "explanation": "Hélas — «увы»; toute tentative brutale devait être irréalisable — «любая грубая попытка была обречена на неудачу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Juve, évidemment, se tenait sur ses gardes,",
+      "pronunciation": "жю́в, эвидама́̃, сё́ тёнэ́ сю́р сэ́ га́рд,",
+      "translation": "Жюв, очевидно, держался настороже,",
+      "explanation": "Se tenait sur ses gardes — «был начеку, держался настороже»; évidemment — «очевидно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et Garrick, condamné notable, personnage important,",
+      "pronunciation": "э́ га́рик, ко̃дане́ нота́бль, пэрсона́ж э̃порта́̃,",
+      "translation": "а Гаррик, видный осуждённый, важная персона,",
+      "explanation": "Et Garrick, condamné notable, personnage important — «а Гаррик, видный осуждённый, важная персона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "était bien trop surveillé, épié dans la prison,",
+      "pronunciation": "этэ́ бье́̃ тро́ сюрвэйе́, эпье́ да́̃ ля́ призо́̃,",
+      "translation": "был слишком хорошо охраняем, за ним следили в тюрьме,",
+      "explanation": "Était bien trop surveillé, épié — «был слишком строго охраняем, за ним следили»; dans la prison — «в тюрьме».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et en évidence pour qu’il pût songer un instant",
+      "pronunciation": "э́ а́̃ эвида́̃с пу́р ки́ль пю́ со̃же́ э́̃ э̃ста́̃",
+      "translation": "и он слишком на виду, чтобы хоть на миг подумать",
+      "explanation": "En évidence — «на виду»; pour qu’il pût songer un instant — subjonctif imparfait: «чтобы он мог хоть на миг подумать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "à s’en évader par un coup de force.",
+      "pronunciation": "а́ са́̃ эвадэ́ па́р э́̃ ку́ дё́ фо́рс.",
+      "translation": "о побеге отсюда силой.",
+      "explanation": "À s’en évader par un coup de force — «сбежать отсюда силовым приёмом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il l’avait reconnu lui-même, la veille,",
+      "pronunciation": "и́ль лавэ́ рёконю́ люи-мэ́м, ля́ вэ́й,",
+      "translation": "Он сам признал это накануне,",
+      "explanation": "Il l’avait reconnu lui-même — plus-que-parfait: «он сам признал это»; la veille — «накануне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "en causant avec William Hope,",
+      "pronunciation": "а́̃ козо́̃ авэ́к вилья́м о́п,",
+      "translation": "беседуя с Уильямом Хоупом:",
+      "explanation": "En causant avec William Hope — «беседуя с Уильямом Хоупом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "les prisons anglaises sont de véritables tombeaux.",
+      "pronunciation": "лэ́ призо́̃ а̃глэ́з со́̃ дё́ верита́бль то̃бо́.",
+      "translation": "английские тюрьмы — настоящие могилы.",
+      "explanation": "Les prisons anglaises sont de véritables tombeaux — «английские тюрьмы — настоящие могилы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Il est impossible de s’en échapper…",
+      "pronunciation": "и́ль э́ э̃поси́бль дё́ са́̃ эшапе́…",
+      "translation": "Из них невозможно сбежать…",
+      "explanation": "Il est impossible de s’en échapper — «невозможно из них ускользнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "De plus, Fantômas était perplexe.",
+      "pronunciation": "дё́ плю́, фа̃тома́ этэ́ пэрплэ́кс.",
+      "translation": "К тому же Фантомас был озадачен.",
+      "explanation": "De plus — «к тому же»; Fantômas était perplexe — «Фантомас был озадачен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Que venait faire Juve ?",
+      "pronunciation": "кё́ вёнэ́ фэ́р жю́в ?",
+      "translation": "Зачем пришёл Жюв?",
+      "explanation": "Que venait faire Juve — «зачем пришёл Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Par suite de quelles hautes influences",
+      "pronunciation": "па́р сюи́т дё́ кэ́ль о́т э̃флюа́̃с",
+      "translation": "Благодаря каким высоким покровителям",
+      "explanation": "Par suite de — «вследствие, благодаря»; quelles hautes influences — «каким высоким влияниям».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "ou par suite de quelle adroite combinaison,",
+      "pronunciation": "у́ па́р сюи́т дё́ кэ́ль адруа́т ко̃бинэзо́̃,",
+      "translation": "или какой ловкой комбинации он смог проникнуть",
+      "explanation": "Ou par suite de quelle adroite combinaison — «или благодаря какой ловкой комбинации».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "avait-il pu pénétrer jusqu’à la cellule de son ennemi irréductible ?",
+      "pronunciation": "авэ-ти́ль пю́ пенетре́ жюска́ ля́ сэлю́ль дё́ со́̃ энми́ иредюкти́бль ?",
+      "translation": "в камеру своего непримиримого врага?",
+      "explanation": "Avait-il pu pénétrer jusqu’à la cellule — «смог ли он проникнуть до камеры»; son ennemi irréductible — «его непримиримый враг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Était-il là en vertu d’un mandat ou par subterfuge ?",
+      "pronunciation": "этэ-ти́ль ла́ а́̃ вэртю́ дэ́̃ ма̃да́ у́ па́р сюбтэрфю́ж ?",
+      "translation": "Был ли он там по ордеру или хитростью?",
+      "explanation": "Était-il là en vertu d’un mandat — «был ли он там на основании ордера»; par subterfuge — «посредством уловки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Voilà ce que Fantômas aurait voulu savoir,",
+      "pronunciation": "вуала́ сё́ кё́ фа̃тома́ оре́ вулю́ савуа́р,",
+      "translation": "Вот что Фантомас хотел бы знать,",
+      "explanation": "Voilà ce que Fantômas aurait voulu savoir — «вот что Фантомас хотел бы знать» (conditionnel passé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et voilà ce que Juve ne lui dirait certainement pas.",
+      "pronunciation": "э́ вуала́ сё́ кё́ жю́в нё́ люи́ дирэ́ сэртэнма́̃ па́.",
+      "translation": "и вот чего Жюв ему наверняка не скажет.",
+      "explanation": "Ce que Juve ne lui dirait certainement pas — «чего Жюв ему несомненно не скажет» (conditionnel présent).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adroite": [
+      "адруа́т",
+      "ловкая"
+    ],
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "anglaises": [
+      "а̃глэ́з",
+      "английские"
+    ],
+    "atroce": [
+      "атро́с",
+      "ужасный"
+    ],
+    "aurait": [
+      "оре́",
+      "имел бы; aurait voulu — хотел бы"
+    ],
+    "avait-il": [
+      "авэ-ти́ль",
+      "было ли у него"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "очень"
+    ],
+    "brutale": [
+      "брюта́ль",
+      "грубая, силовая"
+    ],
+    "causant": [
+      "козо́̃",
+      "беседуя"
+    ],
+    "ce": [
+      "сё́",
+      "это, то"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "несомненно"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chez": [
+      "ше́",
+      "у, в душе у"
+    ],
+    "combinaison": [
+      "ко̃бинэзо́̃",
+      "комбинация"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "considéra": [
+      "ко̃сидера́",
+      "посмотрел, оценил"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup de force — силовой приём"
+    ],
+    "crainte": [
+      "крэ́̃т",
+      "страх"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; с"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; из"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "dirait": [
+      "дирэ́",
+      "сказал бы"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "ennemi": [
+      "энми́",
+      "враг"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisait-il": [
+      "фёзэ-ти́ль",
+      "внушал ли"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "force": [
+      "фо́рс",
+      "сила"
+    ],
+    "gardes": [
+      "га́рд",
+      "охрана; se tenir sur ses gardes — быть начеку"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "hautes": [
+      "о́т",
+      "высокие"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hope": [
+      "о́п",
+      "Хоуп"
+    ],
+    "hélas": [
+      "ела́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "important": [
+      "э̃порта́̃",
+      "важный"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "influences": [
+      "э̃флюа́̃с",
+      "влияния"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "irréalisable": [
+      "ирреализа́бль",
+      "невыполнимая"
+    ],
+    "irréductible": [
+      "иредюкти́бль",
+      "непримиримый"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "вплоть до"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "l’ + avait; имел его"
+    ],
+    "l'inspecteur": [
+      "лэ̃спэктё́р",
+      "l’ + inspecteur; инспектор"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "lui-même": [
+      "люи-мэ́м",
+      "сам"
+    ],
+    "là": [
+      "ла́",
+      "там"
+    ],
+    "machination": [
+      "машинасьо́̃",
+      "заговор, козни"
+    ],
+    "mains": [
+      "ме́̃",
+      "руки"
+    ],
+    "mandat": [
+      "ма̃да́",
+      "ордер"
+    ],
+    "mauvais": [
+      "мовэ́",
+      "злой"
+    ],
+    "méditait-il": [
+      "медитэ-ти́ль",
+      "замышлял ли он"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "notable": [
+      "нота́бль",
+      "видный"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "путём, через"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perplexe": [
+      "пэрплэ́кс",
+      "озадачен"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персона"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus — к тому же"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisons": [
+      "призо́̃",
+      "тюрьмы"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "pénétrer": [
+      "пенетре́",
+      "проникнуть"
+    ],
+    "pût": [
+      "пю́",
+      "мог"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; чтобы он"
+    ],
+    "que": [
+      "кё́",
+      "что; что (вопрос)"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "quelles": [
+      "кэ́ль",
+      "какие"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-нибудь"
+    ],
+    "reconnu": [
+      "рёконю́",
+      "признал"
+    ],
+    "redoutable": [
+      "рёдута́бль",
+      "грозный"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "remords": [
+      "рёмо́р",
+      "угрызения совести"
+    ],
+    "s'en": [
+      "са́̃",
+      "s’ + en; из этого"
+    ],
+    "s'échapper": [
+      "сешапе́",
+      "s’ + échapper; ускользнуть"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "songer": [
+      "со̃же́",
+      "помыслить"
+    ],
+    "sont": [
+      "со́̃",
+      "есть (они)"
+    ],
+    "subterfuge": [
+      "сюбтэрфю́ж",
+      "уловка"
+    ],
+    "suite": [
+      "сюи́т",
+      "следствие; par suite de — вследствие"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surveillé": [
+      "сюрвэйе́",
+      "под надзором"
+    ],
+    "sûreté": [
+      "сюртэ́",
+      "Сюрте (сыскная полиция)"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "держался"
+    ],
+    "tentative": [
+      "та̃тати́в",
+      "попытка"
+    ],
+    "tombeaux": [
+      "то̃бо́",
+      "могилы"
+    ],
+    "toute": [
+      "ту́т",
+      "всякая"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "veille": [
+      "вэ́й",
+      "накануне"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait faire — зачем пришёл"
+    ],
+    "vertu": [
+      "вэртю́",
+      "достоинство; en vertu de — на основании"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот"
+    ],
+    "voulu": [
+      "вулю́",
+      "хотел"
+    ],
+    "véritables": [
+      "верита́бль",
+      "настоящие"
+    ],
+    "william": [
+      "вилья́м",
+      "Уильям"
+    ],
+    "y": [
+      "и́",
+      "там; y avoir — быть, иметься"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échapper": [
+      "эшапе́",
+      "ускользнуть"
+    ],
+    "épié": [
+      "эпье́",
+      "выслеживаемый"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "était-il": [
+      "этэ-ти́ль",
+      "был ли он"
+    ],
+    "évader": [
+      "эвадэ́",
+      "бежать"
+    ],
+    "évidemment": [
+      "эвидама́̃",
+      "очевидно"
+    ],
+    "évidence": [
+      "эвида́̃с",
+      "на виду; en évidence — на виду"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "remords",
+      "pronunciation": "рёмо́р",
+      "translation": "раскаяние",
+      "reversePrompt": "Угрызения совести, раскаяние; существительное мужского рода, единственное число.",
+      "reverseAnswer": "remords"
+    },
+    {
+      "original": "atroce",
+      "pronunciation": "атро́с",
+      "translation": "ужасный",
+      "reversePrompt": "Ужасный, жестокий; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "atroce"
+    },
+    {
+      "original": "redoutable",
+      "pronunciation": "рёдута́бль",
+      "translation": "грозный",
+      "reversePrompt": "Грозный, опасный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "redoutable"
+    },
+    {
+      "original": "irréalisable",
+      "pronunciation": "ирреализа́бль",
+      "translation": "невыполнимая",
+      "reversePrompt": "Невыполнимая, неосуществимая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "irréalisable"
+    },
+    {
+      "original": "surveillé",
+      "pronunciation": "сюрвэйе́",
+      "translation": "охраняем",
+      "reversePrompt": "Находящийся под надзором; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "surveillé"
+    },
+    {
+      "original": "épié",
+      "pronunciation": "эпье́",
+      "translation": "выслеживаемый",
+      "reversePrompt": "Выслеживаемый, за которым следят; причастие мужского рода, единственное число.",
+      "reverseAnswer": "épié"
+    },
+    {
+      "original": "tombeaux",
+      "pronunciation": "то̃бо́",
+      "translation": "могилы",
+      "reversePrompt": "Могилы, гробницы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "tombeaux"
+    },
+    {
+      "original": "perplexe",
+      "pronunciation": "пэрплэ́кс",
+      "translation": "озадаченный",
+      "reversePrompt": "Озадаченный, растерянный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "perplexe"
+    },
+    {
+      "original": "irréductible",
+      "pronunciation": "иредюкти́бль",
+      "translation": "непримиримый",
+      "reversePrompt": "Непримиримый, упорный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "irréductible"
+    },
+    {
+      "original": "subterfuge",
+      "pronunciation": "сюбтэрфю́ж",
+      "translation": "уловка",
+      "reversePrompt": "Уловка, хитрость; существительное мужского рода, единственное число.",
+      "reverseAnswer": "subterfuge"
+    }
+  ],
+  "editorialExceptions": []
+}
