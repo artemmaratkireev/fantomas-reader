@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 12329,
+    "end": 13169
+  },
+  "connectionNotes": [
+    "il était parfaitement innocent.",
+    "Juve voulait aussi que la confusion du bandit fût plus grande",
+    "d’avouer cette défaite à son adversaire ?",
+    "Fantômas d’autre part savait que s’il pouvait espérer quelque chose de Juve",
+    "Жюв хотел, чтобы Фантомас был наказан не как Гаррик за выдуманное преступление, а как Фантомас — за бесчисленные настоящие убийства; к тому же следовало узнать, кто он такой. Но замысел провалился: сыщик Френч исчез по пути в Англию, а леди Белтэм воспользовалась этим и не явилась в суд. Придётся ли Жюву признать поражение перед противником?"
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve voulait aussi que la confusion du bandit fût plus grande",
+      "pronunciation": "жю́в вулэ́ оси́ кё́ ля́ ко̃фюзьо́̃ дю́ ба̃ди́ фю́ плю́ гра́̃д",
+      "translation": "Жюв хотел также, чтобы позор бандита был ещё больше",
+      "explanation": "Juve voulait aussi que — «Жюв хотел также, чтобы»; la confusion du bandit fût plus grande — subjonctif imparfait: «замешательство (позор) бандита было больше».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et que Fantômas fût châtié,",
+      "pronunciation": "э́ кё́ фа̃тома́ фю́ шатье́,",
+      "translation": "и чтобы Фантомас был наказан,",
+      "explanation": "Et que Fantômas fût châtié — «и чтобы Фантомас был наказан».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "non pas sous un nom supposé",
+      "pronunciation": "но́̃ па́ су́ э́̃ но́̃ сюпозе́",
+      "translation": "не под вымышленным именем",
+      "explanation": "Non pas sous un nom supposé — «не под вымышленным именем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et pour un crime inexistant,",
+      "pronunciation": "э́ пу́р э́̃ кри́м инэгзиста́̃,",
+      "translation": "и не за несуществующее преступление,",
+      "explanation": "Et pour un crime inexistant — «и за несуществующее преступление».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "mais bien eu égard à sa sinistre qualité de Fantômas,",
+      "pronunciation": "мэ́ бье́̃ ю́ эга́р а́ са́ сини́стр калите́ дё́ фа̃тома́,",
+      "translation": "а именно ввиду своего зловещего звания Фантомаса,",
+      "explanation": "Mais bien eu égard à — «а именно ввиду»; sa sinistre qualité de Fantômas — «своего зловещего звания Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "pour les innombrables meurtres,",
+      "pronunciation": "пу́р лэ́ инно̃бра́бль мё́ртр,",
+      "translation": "за бесчисленные убийства,",
+      "explanation": "Pour les innombrables meurtres — «за бесчисленные убийства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "les inqualifiables assassinats,",
+      "pronunciation": "лэ́ э̃калифья́бль асасина́,",
+      "translation": "неописуемые злодеяния,",
+      "explanation": "Les inqualifiables assassinats — «неописуемые убийства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "les formidables crimes qu’il avait commis",
+      "pronunciation": "лэ́ формида́бль кри́м ки́ль авэ́ коми́",
+      "translation": "чудовищные преступления, совершённые им",
+      "explanation": "Les formidables crimes qu’il avait commis — «чудовищные преступления, которые он совершил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "sous cette célèbre signature.",
+      "pronunciation": "су́ сэ́т сэлэ́бр синьатю́р.",
+      "translation": "под этой знаменитой подписью.",
+      "explanation": "Sous cette célèbre signature — «под этой знаменитой подписью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Et puis enfin, pour que le bon droit triomphât,",
+      "pronunciation": "э́ пюи́ а̃фэ́̃, пу́р кё́ лё́ бо́̃ друа́ трио̃фа́,",
+      "translation": "И наконец, чтобы восторжествовала правота,",
+      "explanation": "Et puis enfin — «и наконец»; pour que le bon droit triomphât — subjonctif imparfait: «чтобы восторжествовало право».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "ne convenait-il pas de savoir",
+      "pronunciation": "нё́ ко̃вёнэ-ти́ль па́ дё́ савуа́р",
+      "translation": "разве не следовало узнать",
+      "explanation": "Ne convenait-il pas de savoir — «разве не следовало узнать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "avant toute chose « qui était » Fantômas ?…",
+      "pronunciation": "ава́̃ ту́т шо́з « ки́ этэ́ » фа̃тома́ ?…",
+      "translation": "прежде всего, «кто был» Фантомас?…",
+      "explanation": "Avant toute chose — «прежде всего»; qui était Fantômas — «кто был Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Malheureusement, le projet de Juve avait échoué",
+      "pronunciation": "малёрёзма́̃, лё́ прожэ́ дё́ жю́в авэ́ эшуэ́",
+      "translation": "К несчастью, замысел Жюва провалился",
+      "explanation": "Malheureusement — «к несчастью»; le projet de Juve avait échoué — «замысел Жюва провалился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "d’une façon à la fois mystérieuse et tragique.",
+      "pronunciation": "дю́н фасо́̃ а́ ля́ фуа́ мистерьё́з э́ тражи́к.",
+      "translation": "загадочным и трагическим образом.",
+      "explanation": "D’une façon à la fois mystérieuse et tragique — «одновременно загадочным и трагическим образом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Le détective French avait disparu",
+      "pronunciation": "лё́ детэкти́в фрэ́нш авэ́ диспарю́",
+      "translation": "Сыщик Френч исчез",
+      "explanation": "Le détective French avait disparu — «сыщик Френч исчез».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pendant son retour vers l’Angleterre,",
+      "pronunciation": "па̃да́̃ со́̃ рёту́р вэ́р ла̃глётэ́р,",
+      "translation": "во время возвращения в Англию,",
+      "explanation": "Pendant son retour vers l’Angleterre — «во время возвращения в Англию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et lady Beltham, profitant de cette circonstance",
+      "pronunciation": "э́ лэ́ди бэльта́м, профита́̃ дё́ сэ́т сирко̃ста́̃с",
+      "translation": "а леди Белтэм, воспользовавшись обстоятельством,",
+      "explanation": "Et lady Beltham, profitant de cette circonstance — «а леди Белтэм, воспользовавшись этим обстоятельством».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qui lui rendait la liberté,",
+      "pronunciation": "ки́ люи́ ра̃дэ́ ля́ либэрте́,",
+      "translation": "которое вернуло ей свободу,",
+      "explanation": "Qui lui rendait la liberté — «которое возвращало ей свободу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "avait négligé de se présenter devant la Cour,",
+      "pronunciation": "авэ́ неглиже́ дё́ сё́ прэза̃те́ дёва́̃ ля́ ку́р,",
+      "translation": "не явилась в суд",
+      "explanation": "Avait négligé de se présenter devant la Cour — «пренебрегла явкой в суд».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "demeurait introuvable.",
+      "pronunciation": "дёмёрэ́ э̃труа́бль.",
+      "translation": "и оставалась неуловимой.",
+      "explanation": "Demeurait introuvable — «оставалась неразыскиваемой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Juve allait-il être obligé",
+      "pronunciation": "жю́в алэ-ти́ль э́тр оближе́",
+      "translation": "Должен ли был Жюв",
+      "explanation": "Juve allait-il être obligé — «предстояло ли Жюву быть вынужденным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "d’avouer cette défaite à son adversaire ?",
+      "pronunciation": "давуэ́ сэ́т дефэ́т а́ со́̃ адвэрсэ́р ?",
+      "translation": "признать это поражение своему противнику?",
+      "explanation": "D’avouer cette défaite à son adversaire — «признать это поражение противнику».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "allait-il": [
+      "алэ-ти́ль",
+      "предстояло ли ему"
+    ],
+    "assassinats": [
+      "асасина́",
+      "убийства"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "перед; avant toute chose — прежде всего"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "bien": [
+      "бье́̃",
+      "именно"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый; bon droit — правота"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "châtié": [
+      "шатье́",
+      "наказан"
+    ],
+    "circonstance": [
+      "сирко̃ста́̃с",
+      "обстоятельство"
+    ],
+    "commis": [
+      "коми́",
+      "совершил"
+    ],
+    "confusion": [
+      "ко̃фюзьо́̃",
+      "замешательство, позор"
+    ],
+    "convenait-il": [
+      "ко̃вёнэ-ти́ль",
+      "не следовало ли"
+    ],
+    "cour": [
+      "ку́р",
+      "суд"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "crimes": [
+      "кри́м",
+      "преступления"
+    ],
+    "célèbre": [
+      "сэлэ́бр",
+      "знаменитая"
+    ],
+    "d'avouer": [
+      "давуэ́",
+      "de + avouer; признать"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeurait": [
+      "дёмёрэ́",
+      "оставалась"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "disparu": [
+      "диспарю́",
+      "исчез"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "défaite": [
+      "дефэ́т",
+      "поражение"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел; eu égard à — ввиду"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; à la fois — одновременно"
+    ],
+    "formidables": [
+      "формида́бль",
+      "чудовищные"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "fût": [
+      "фю́",
+      "был бы; subjonctif imparfait от être"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "inexistant": [
+      "инэгзиста́̃",
+      "несуществующий"
+    ],
+    "innombrables": [
+      "инно̃бра́бль",
+      "бесчисленные"
+    ],
+    "inqualifiables": [
+      "э̃калифья́бль",
+      "не поддающиеся определению"
+    ],
+    "introuvable": [
+      "э̃труа́бль",
+      "неразыскиваемая"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'angleterre": [
+      "ла̃глётэ́р",
+      "l’ + Angleterre; Англия"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "liberté": [
+      "либэрте́",
+      "свобода"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureusement": [
+      "малёрёзма́̃",
+      "к несчастью"
+    ],
+    "meurtres": [
+      "мё́ртр",
+      "убийства"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "загадочная"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "négligé": [
+      "неглиже́",
+      "пренебрегла"
+    ],
+    "obligé": [
+      "оближе́",
+      "вынужден"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); non pas — не"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "во время"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pour": [
+      "пу́р",
+      "за; для"
+    ],
+    "profitant": [
+      "профита́̃",
+      "пользуясь"
+    ],
+    "projet": [
+      "прожэ́",
+      "замысел"
+    ],
+    "présenter": [
+      "прэза̃те́",
+      "явиться"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которые он"
+    ],
+    "qualité": [
+      "калите́",
+      "качество, звание"
+    ],
+    "que": [
+      "кё́",
+      "что; чтобы"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "возвращало"
+    ],
+    "retour": [
+      "рёту́р",
+      "возвращение"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "signature": [
+      "синьатю́р",
+      "подпись"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "supposé": [
+      "сюпозе́",
+      "вымышленный"
+    ],
+    "toute": [
+      "ту́т",
+      "всякая"
+    ],
+    "tragique": [
+      "тражи́к",
+      "трагическая"
+    ],
+    "triomphât": [
+      "трио̃фа́",
+      "восторжествовало бы; subjonctif imparfait"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échoué": [
+      "эшуэ́",
+      "провалился"
+    ],
+    "égard": [
+      "эга́р",
+      "внимание; eu égard à — принимая во внимание"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "châtié",
+      "pronunciation": "шатье́",
+      "translation": "наказан",
+      "reversePrompt": "Наказан; причастие мужского рода, единственное число.",
+      "reverseAnswer": "châtié"
+    },
+    {
+      "original": "supposé",
+      "pronunciation": "сюпозе́",
+      "translation": "вымышленный",
+      "reversePrompt": "Вымышленный, предполагаемый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "supposé"
+    },
+    {
+      "original": "innombrables",
+      "pronunciation": "инно̃бра́бль",
+      "translation": "бесчисленные",
+      "reversePrompt": "Бесчисленные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "innombrables"
+    },
+    {
+      "original": "inqualifiables",
+      "pronunciation": "э̃калифья́бль",
+      "translation": "неописуемые",
+      "reversePrompt": "Неописуемые, не поддающиеся определению; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "inqualifiables"
+    },
+    {
+      "original": "célèbre",
+      "pronunciation": "сэлэ́бр",
+      "translation": "знаменитая",
+      "reversePrompt": "Знаменитая, известная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "célèbre"
+    },
+    {
+      "original": "signature",
+      "pronunciation": "синьатю́р",
+      "translation": "подпись",
+      "reversePrompt": "Подпись; существительное женского рода, единственное число.",
+      "reverseAnswer": "signature"
+    },
+    {
+      "original": "triomphât",
+      "pronunciation": "трио̃фа́",
+      "translation": "восторжествовало бы",
+      "reversePrompt": "Восторжествовало бы; subjonctif imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "triomphât"
+    },
+    {
+      "original": "échoué",
+      "pronunciation": "эшуэ́",
+      "translation": "провалился",
+      "reversePrompt": "Потерпел неудачу, провалился; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "échoué"
+    },
+    {
+      "original": "introuvable",
+      "pronunciation": "э̃труа́бль",
+      "translation": "неразыскиваемая",
+      "reversePrompt": "Неуловимая, которую невозможно найти; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "introuvable"
+    },
+    {
+      "original": "défaite",
+      "pronunciation": "дефэ́т",
+      "translation": "поражение",
+      "reversePrompt": "Поражение; существительное женского рода, единственное число.",
+      "reverseAnswer": "défaite"
+    }
+  ],
+  "editorialExceptions": []
+}
