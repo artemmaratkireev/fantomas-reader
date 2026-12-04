@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 16166,
+    "end": 17362
+  },
+  "connectionNotes": [
+    "d’observer le condamné.",
+    "Tournant le dos à la porte, le révérend William Hope ne vit rien.",
+    "qu’il devait exécuter le lendemain…",
+    "Mais son compagnon, un simple policeman, n’avait rien d’effarant.",
+    "Хоуп, не заметив незнакомцев, уходит, а Гаррик, увидевший их, падает на кровать. После разделителя сцены проходит два часа: Гаррик всё ещё дрожит и повторяет, что узнал одного из двух. Он размышляет, что палач и полисмен вряд ли должны так его пугать, и пока не называет, кого именно узнал."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tournant le dos à la porte, le révérend William Hope ne vit rien.",
+      "pronunciation": "турна́̃ лё́ до́ а́ ля́ по́рт, лё́ ревера́̃ уи́льям хо́уп нё́ ви́ рье́̃.",
+      "translation": "Повернувшись спиной к двери, преподобный Уильям Хоуп ничего не увидел.",
+      "explanation": "Tournant le dos à la porte — «повернувшись спиной к двери» (причастие); ne vit rien — passé simple: «ничего не увидел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Adieu, mon fils ! dit-il. Et il s’éloigna…",
+      "pronunciation": "— адьё́, мо́̃ фи́с ! ди-ти́ль. э́ и́ль сэлуанья́…",
+      "translation": "— Прощай, сын мой! — сказал он. И удалился…",
+      "explanation": "Adieu — «прощай» (окончательное прощание); dit-il — «сказал он»; il s’éloigna — passé simple: «он удалился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais, hélas ! si William Hope n’avait pas vu, Garrick, lui, avait aperçu ces curieux…",
+      "pronunciation": "мэ́, эла́с ! си́ уи́льям хо́уп навэ́ па́ вю́, га́рик, люи́, авэ́ апэрсю́ сэ́ кюрьё́…",
+      "translation": "Но, увы! если Уильям Хоуп не видел, то Гаррик заметил этих любопытных…",
+      "explanation": "Si… n’avait pas vu, Garrick, lui, avait aperçu — «если Хоуп не видел, то Гаррик, напротив, заметил» (plus-que-parfait); lui — усиление подлежащего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Et, tandis que le geôlier, refermant la porte de la cellule, s’éloignait,",
+      "pronunciation": "э́, та̃ди́ кё́ лё́ жоолье́, рёфэрма́̃ ля́ по́рт дё́ ля́ сэлю́ль, сэлуаньэ́,",
+      "translation": "И пока тюремщик, снова закрывая дверь камеры, удалялся,",
+      "explanation": "Et, tandis que — «и пока»; refermant la porte — «снова закрывая дверь»; s’éloignait — imparfait: «удалялся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Garrick-Tom Bob, comme une masse, s’écroulait sur son lit…",
+      "pronunciation": "га́рик-том бо́б, ко́м ю́н ма́с, сэкрулэ́ сю́р со́̃ ли́…",
+      "translation": "Гаррик-Том Боб, словно мешок, рухнул на свою кровать…",
+      "explanation": "Garrick-Tom Bob — двойное имя героя; comme une masse — «как мешок, тяжело»; s’écroulait sur son lit — «рухнул на кровать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Cette fois, je suis perdu !",
+      "pronunciation": "— сэ́т фуа́, жё́ сюи́ пэрдю́ !",
+      "translation": "— На этот раз я погиб!",
+      "explanation": "Cette fois — «на этот раз»; je suis perdu — «я погиб, я пропал».",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 7,
+      "original": "… Il y avait bien deux heures que la visite de William Hope s’était terminée,",
+      "pronunciation": "… и́ль и́ авэ́ бье́̃ дё́ ё́р кё́ ля́ визи́т дё́ уи́льям хо́уп сэтэ́ тэрмине́,",
+      "translation": "… Прошло целых два часа с тех пор, как закончился визит Уильяма Хоупа,",
+      "explanation": "Il y avait bien deux heures que — «прошло целых два часа с тех пор, как»; s’était terminée — plus-que-parfait: «закончился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et Garrick se relevait seulement du lit",
+      "pronunciation": "э́ га́рик сё́ рёлёвэ́ сёльма́̃ дю́ ли́",
+      "translation": "и Гаррик только теперь поднимался с кровати,",
+      "explanation": "Se relevait seulement du lit — «только теперь поднимался с кровати»; imparfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "où il s’était laissé tomber,",
+      "pronunciation": "у́ и́ль сэтэ́ лэсе́ то̃бе́,",
+      "translation": "куда он бросился,",
+      "explanation": "Où il s’était laissé tomber — «куда он рухнул»; se laisser tomber — «позволить себе упасть, рухнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "au moment où, par l’entrebâillement de la porte,",
+      "pronunciation": "о́ мома́̃ у́, па́р латрэбайма́̃ дё́ ля́ по́рт,",
+      "translation": "в тот момент, когда сквозь щель приоткрытой двери",
+      "explanation": "Au moment où — «в тот момент, когда»; par l’entrebâillement de la porte — «через приоткрытую щель двери».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "il avait aperçu les deux inconnus qui le dévisageaient curieusement…",
+      "pronunciation": "и́ль авэ́ апэрсю́ лэ́ дё́ э̃кону́ ки́ лё́ девизажэ́ кюрьёзма́̃…",
+      "translation": "он увидел двух незнакомцев, с любопытством его разглядывавших…",
+      "explanation": "Il avait aperçu — plus-que-parfait: «он заметил»; qui le dévisageaient curieusement — «которые разглядывали его с любопытством».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Il y avait deux heures de cela et, pourtant, Garrick-Tom Bob-Fantômas,",
+      "pronunciation": "и́ль и́ авэ́ дё́ ё́р дё́ сёла́ э́, пурта́̃, га́рик-том бо́б-фа̃тома,",
+      "translation": "Прошло два часа, и всё же Гаррик-Том Боб-Фантомас,",
+      "explanation": "Il y avait deux heures de cela — «прошло два часа с тех пор»; pourtant — «и всё же»; Garrick-Tom Bob-Fantômas — три имени героя.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "cet homme qui avait donné tant de fois les preuves",
+      "pronunciation": "сэ́т о́м ки́ авэ́ доне́ та́̃ дё́ фуа́ лэ́ прё́в",
+      "translation": "человек, столько раз дававший доказательства",
+      "explanation": "Cet homme qui avait donné — plus-que-parfait: «человек, который дал»; tant de fois — «столько раз»; les preuves — «доказательства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de son effarant sang-froid, de sa superbe maîtrise sur lui-même,",
+      "pronunciation": "дё́ со́̃ эфара́̃ са̃-фруа́, дё́ са́ сюпэ́рб мэтри́з сю́р люи-мэ́м,",
+      "translation": "своего ошеломляющего хладнокровия и превосходного самообладания,",
+      "explanation": "Son effarant sang-froid — «его ошеломляющее хладнокровие»; sa superbe maîtrise sur lui-même — «его превосходное самообладание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "tremblait encore, remué, ému autant qu’on peut l’être.",
+      "pronunciation": "тра̃блэ́ а̃ко́р, рёмюэ́, эмю́ ота́̃ ко́̃ пё́ лэ́тр.",
+      "translation": "всё ещё дрожал, потрясённый, взволнованный, как только можно быть.",
+      "explanation": "Tremblait encore — «всё ещё дрожал»; remué, ému — «потрясённый, взволнованный»; autant qu’on peut l’être — «насколько это возможно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— C’est lui… c’est lui… répétait il, je l’ai reconnu ….",
+      "pronunciation": "— сэ́ люи́… сэ́ люи́… репетэ́ и́ль, жё́ лэ́ рёконю́ ….",
+      "translation": "— Это он… это он… повторял он. — Я его узнал….",
+      "explanation": "C’est lui — «это он»; répétait il — «повторял он» (imparfait); je l’ai reconnu — passé composé: «я его узнал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Qui avait-il donc reconnu ?…",
+      "pronunciation": "ки́ авэ-ти́ль до́̃к рёконю́ ?…",
+      "translation": "Кого же он узнал?..",
+      "explanation": "Qui avait-il donc reconnu — plus-que-parfait с инверсией: «кого же он узнал»; donc — усиление вопроса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Certes, des deux hommes que Garrick avait entrevus,",
+      "pronunciation": "сэ́рт, дэ́ дё́ о́м кё́ га́рик авэ́ а̃трёвю́,",
+      "translation": "Конечно, из двух мужчин, которых Гаррик мельком увидел,",
+      "explanation": "Certes — «конечно»; les deux hommes que Garrick avait entrevus — «двое мужчин, которых Гаррик мельком увидел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "l’un était au moins un sinistre personnage, le bourreau,",
+      "pronunciation": "лэ́̃ этэ́ о́ муэ́̃ э́̃ сини́стр пэрсона́ж, лё́ буро́,",
+      "translation": "один был по меньшей мере зловещей личностью, палачом,",
+      "explanation": "L’un — «один из них»; au moins — «по меньшей мере»; un sinistre personnage — «зловещая личность»; le bourreau — «палач».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "le bourreau qui, comme l’avait annoncé William Hope,",
+      "pronunciation": "лё́ буро́ ки́, ко́м лавэ́ ано̃се́ уи́льям хо́уп,",
+      "translation": "палачом, который, как и сообщил Уильям Хоуп,",
+      "explanation": "Le bourreau qui — «палач, который»; comme l’avait annoncé William Hope — «как объявил Уильям Хоуп» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "était venu dans la prison examiner l’homme",
+      "pronunciation": "этэ́ вёню́ да́̃ ля́ призо́̃ эгзамине́ ло́м",
+      "translation": "пришёл в тюрьму осмотреть человека,",
+      "explanation": "Était venu dans la prison — «пришёл в тюрьму»; examiner l’homme — «осмотреть человека».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qu’il devait exécuter le lendemain…",
+      "pronunciation": "ки́ль дёвэ́ эгзекюте́ лё́ ла̃дёмэ́̃…",
+      "translation": "которого ему предстояло казнить завтра…",
+      "explanation": "Qu’il devait exécuter — «которого он должен был казнить»; le lendemain — «на следующий день, завтра» (с точки зрения рассказа).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adieu": [
+      "адьё́",
+      "прощай"
+    ],
+    "annoncé": [
+      "ано̃се́",
+      "объявил"
+    ],
+    "aperçu": [
+      "апэрсю́",
+      "заметил"
+    ],
+    "au": [
+      "о́",
+      "à + le; au moins — по меньшей мере; au moment — в момент"
+    ],
+    "autant": [
+      "ота́̃",
+      "столько; autant que — насколько"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол"
+    ],
+    "avait-il": [
+      "авэ-ти́ль",
+      "имел ли он"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; il y avait bien deux heures — прошло целых два часа"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bob-fantômas": [
+      "бо́б-фа̃тома",
+      "Боб-Фантомас (двойное имя)"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "curieusement": [
+      "кюрьёзма́̃",
+      "с любопытством"
+    ],
+    "curieux": [
+      "кюрьё́",
+      "любопытные"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; из"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dit-il": [
+      "ди-ти́ль",
+      "сказал он"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, значит"
+    ],
+    "donné": [
+      "доне́",
+      "давший"
+    ],
+    "dos": [
+      "до́",
+      "спина"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dévisageaient": [
+      "девизажэ́",
+      "разглядывали"
+    ],
+    "effarant": [
+      "эфара́̃",
+      "ошеломляющий"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entrevus": [
+      "а̃трёвю́",
+      "мельком увиденные"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "examiner": [
+      "эгзамине́",
+      "осмотреть"
+    ],
+    "exécuter": [
+      "эгзекюте́",
+      "казнить"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; cette fois — на этот раз"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "garrick-tom": [
+      "га́рик-том",
+      "Гаррик-Том (двойное имя)"
+    ],
+    "geôlier": [
+      "жоолье́",
+      "тюремщик"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inconnus": [
+      "э̃кону́",
+      "незнакомцы"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'ai": [
+      "лэ́",
+      "l’ + ai; его (я) имею"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "l’ + avait; имел это"
+    ],
+    "l'entrebâillement": [
+      "латрэбайма́̃",
+      "l’ + entrebâillement; щель"
+    ],
+    "l'homme": [
+      "ло́м",
+      "l’ + homme; человек"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один (из них)"
+    ],
+    "l'être": [
+      "лэ́тр",
+      "l’ + être; быть (им)"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissé": [
+      "лэсе́",
+      "позволил, оставил"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lendemain": [
+      "ла̃дёмэ́̃",
+      "следующий день"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lit": [
+      "ли́",
+      "кровать"
+    ],
+    "lui": [
+      "люи́",
+      "он (ударное)"
+    ],
+    "lui-même": [
+      "люи-мэ́м",
+      "сам"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "masse": [
+      "ма́с",
+      "глыба, масса; comme une masse — как мешок, тяжело"
+    ],
+    "maîtrise": [
+      "мэтри́з",
+      "самообладание"
+    ],
+    "moins": [
+      "муэ́̃",
+      "менее; au moins — по меньшей мере"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "n'avait": [
+      "навэ́",
+      "n’ + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "погиб"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "preuves": [
+      "прё́в",
+      "доказательства"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которого он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; насколько кто-либо"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "reconnu": [
+      "рёконю́",
+      "узнал"
+    ],
+    "refermant": [
+      "рёфэрма́̃",
+      "закрывая снова"
+    ],
+    "relevait": [
+      "рёлёвэ́",
+      "поднимался"
+    ],
+    "remué": [
+      "рёмюэ́",
+      "потрясённый"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répétait": [
+      "репетэ́",
+      "повторял"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'écroulait": [
+      "сэкрулэ́",
+      "рушился"
+    ],
+    "s'éloigna": [
+      "сэлуанья́",
+      "удалился"
+    ],
+    "s'éloignait": [
+      "сэлуаньэ́",
+      "удалялся"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sang-froid": [
+      "са̃-фруа́",
+      "хладнокровие"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "superbe": [
+      "сюпэ́рб",
+      "превосходный"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "в то время как"
+    ],
+    "tant": [
+      "та́̃",
+      "так много; tant de fois — столько раз"
+    ],
+    "terminée": [
+      "тэрмине́",
+      "закончился"
+    ],
+    "tomber": [
+      "то̃бе́",
+      "упасть"
+    ],
+    "tournant": [
+      "турна́̃",
+      "повернувшись"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожал"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venu": [
+      "вёню́",
+      "пришёл"
+    ],
+    "visite": [
+      "визи́т",
+      "визит"
+    ],
+    "vit": [
+      "ви́",
+      "увидел"
+    ],
+    "vu": [
+      "вю́",
+      "увидел"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "y": [
+      "и́",
+      "там; il y avait — было"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ému": [
+      "эмю́",
+      "взволнованный"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "curieux",
+      "pronunciation": "кюрьё́",
+      "translation": "любопытные",
+      "reversePrompt": "Любопытные, зеваки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "curieux"
+    },
+    {
+      "original": "tandis",
+      "pronunciation": "та̃ди́",
+      "translation": "в то время как",
+      "reversePrompt": "В то время как; союз (tandis que).",
+      "reverseAnswer": "tandis"
+    },
+    {
+      "original": "s’écroulait",
+      "pronunciation": "сэкрулэ́",
+      "translation": "рушился",
+      "reversePrompt": "Рушился, падал; imparfait, 3-е лицо ед. числа (s’écrouler).",
+      "reverseAnswer": "s’écroulait"
+    },
+    {
+      "original": "l’entrebâillement",
+      "pronunciation": "латрэбайма́̃",
+      "translation": "щель",
+      "reversePrompt": "Приоткрытая щель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "l’entrebâillement"
+    },
+    {
+      "original": "dévisageaient",
+      "pronunciation": "девизажэ́",
+      "translation": "разглядывали",
+      "reversePrompt": "Разглядывали в упор; imparfait, 3-е лицо мн. числа.",
+      "reverseAnswer": "dévisageaient"
+    },
+    {
+      "original": "effarant",
+      "pronunciation": "эфара́̃",
+      "translation": "ошеломляющий",
+      "reversePrompt": "Ошеломляющий, пугающий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "effarant"
+    },
+    {
+      "original": "maîtrise",
+      "pronunciation": "мэтри́з",
+      "translation": "самообладание",
+      "reversePrompt": "Самообладание, власть над собой; существительное женского рода, единственное число.",
+      "reverseAnswer": "maîtrise"
+    },
+    {
+      "original": "remué",
+      "pronunciation": "рёмюэ́",
+      "translation": "потрясённый",
+      "reversePrompt": "Потрясённый, взволнованный; причастие-прилагательное мужского рода.",
+      "reverseAnswer": "remué"
+    },
+    {
+      "original": "sinistre",
+      "pronunciation": "сини́стр",
+      "translation": "зловещий",
+      "reversePrompt": "Зловещий; прилагательное мужского и женского рода.",
+      "reverseAnswer": "sinistre"
+    },
+    {
+      "original": "lendemain",
+      "pronunciation": "ла̃дёмэ́̃",
+      "translation": "следующий день",
+      "reversePrompt": "Следующий день, завтра; существительное мужского рода, единственное мужского рода.",
+      "reverseAnswer": "lendemain"
+    }
+  ],
+  "editorialExceptions": []
+}
