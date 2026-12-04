@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 17,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 15883,
+    "end": 16675
+  },
+  "connectionNotes": [
+    "allait certainement prononcer des paroles définitives, faire ses aveux.",
+    "Juve avait le pressentiment",
+    "— Où cela ?",
+    "Mais Fantômas s’interrompit brusquement, déjà il changeait d’attitude.",
+    "У Жюва есть предчувствие, что Фантомас скажет правду. Фантомас, справившись с собой, признаётся: он взял Фандора в заложники, но потерял его след и не знает, что с ним стало. Жюв кричит, правду ли он говорит, и Фантомас клянётся самым священным. На вопрос, что он сделал с Фандором, тот отвечает, что заковал его, и Жюв спрашивает, где."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve avait le pressentiment",
+      "pronunciation": "жю́в авэ́ лё́ прэса̃тима́̃",
+      "translation": "У Жюва было предчувствие,",
+      "explanation": "Juve avait le pressentiment — «у Жюва было предчувствие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que ce que Fantômas lui dirait,",
+      "pronunciation": "кё́ сё́ кё́ фа̃тома́ люи́ дирэ́,",
+      "translation": "что то, что скажет ему Фантомас,",
+      "explanation": "Que ce que Fantômas lui dirait — условное наклонение: «что то, что Фантомас ему скажет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ce serait la vérité.",
+      "pronunciation": "сё́ сёрэ́ ля́ верите́.",
+      "translation": "будет правдой.",
+      "explanation": "Ce serait la vérité — «это будет правда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Après un long silence, Fantômas,",
+      "pronunciation": "апрэ́ э́̃ ло́̃ сила́̃с, фа̃тома́,",
+      "translation": "После долгого молчания Фантомас,",
+      "explanation": "Après un long silence — «после долгого молчания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "dont le front pâle s’était couvert de sueur froide,",
+      "pronunciation": "до́̃ лё́ фро́̃ па́ль сэтэ́ куве́р дё́ сюё́р фруа́д,",
+      "translation": "чей бледный лоб покрылся холодным потом,",
+      "explanation": "Dont le front pâle s’était couvert de sueur froide — «чей бледный лоб покрылся холодным потом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "se ressaisissait peu à peu.",
+      "pronunciation": "сё́ рёсэзисэ́ пё́ а́ пё́.",
+      "translation": "понемногу овладевал собой.",
+      "explanation": "Se ressaisissait peu à peu — «понемногу брал себя в руки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Ah ! quelle belle énergie que celle de cet homme !",
+      "pronunciation": "а́ ! кэ́ль бэ́ль энержи́ кё́ сэ́ль дё́ сэ́т о́м !",
+      "translation": "Ах! какая прекрасная энергия у этого человека!",
+      "explanation": "Quelle belle énergie que celle de cet homme — «какая прекрасная энергия у этого человека».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Juve, murmura lentement le bandit,",
+      "pronunciation": "— жю́в, мюрмюра́ ла̃тма́̃ лё́ ба̃ди́,",
+      "translation": "— Жюв, — медленно пробормотал бандит, —",
+      "explanation": "Murmura lentement le bandit — passé simple: «медленно пробормотал бандит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "comme s’il sortait d’un long rêve,",
+      "pronunciation": "ко́м си́ль сортэ́ дэ́̃ ло́̃ рэ́в,",
+      "translation": "словно выходя из долгого сна,",
+      "explanation": "Comme s’il sortait d’un long rêve — «как будто выходил из долгого сна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Juve, si vous avez perdu la trace de lady Beltham,",
+      "pronunciation": "жю́в, си́ ву́ аве́ пэрдю́ ля́ тра́с дё́ лэ́ди бэльта́м,",
+      "translation": "Жюв, если вы потеряли след леди Белтэм,",
+      "explanation": "Si vous avez perdu la trace de lady Beltham — «если вы потеряли след леди Белтэм».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "je dois vous avouer,",
+      "pronunciation": "жё́ дуа́ ву́ авуэ́,",
+      "translation": "я должен вам признаться,",
+      "explanation": "Je dois vous avouer — «я должен вам признаться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qu’après m’être emparé de Fandor,",
+      "pronunciation": "капрэ́ мэ́тр а̃паре́ дё́ фа̃до́р,",
+      "translation": "что, завладев Фандором,",
+      "explanation": "Qu’après m’être emparé de Fandor — «что после того, как я завладел Фандором».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’après m’être promis de le conserver vivant",
+      "pronunciation": "капрэ́ мэ́тр прами́ дё́ лё́ ко̃сэрве́ вива́̃",
+      "translation": "пообещав себе сохранить его живым",
+      "explanation": "M’être promis de le conserver vivant — «пообещав себе сохранить его живым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "pour me servir d’otage vis-à-vis de vous,",
+      "pronunciation": "пу́р мё́ сэрви́р дота́ж ви-за-ви́ дё́ ву́,",
+      "translation": "в качестве заложника против вас,",
+      "explanation": "Pour me servir d’otage vis-à-vis de vous — «чтобы он служил мне заложником по отношению к вам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "j’ai perdu sa trace…",
+      "pronunciation": "жэ́ пэрдю́ са́ тра́с…",
+      "translation": "я потерял его след…",
+      "explanation": "J’ai perdu sa trace — «я потерял его след».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et je ne sais pas ce qu’il est devenu…",
+      "pronunciation": "э́ жё́ нё́ сэ́ па́ сё́ ки́ль э́ дёвню́…",
+      "translation": "и не знаю, что с ним стало…",
+      "explanation": "Je ne sais pas ce qu’il est devenu — «я не знаю, что с ним стало».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Fantômas, Fantômas, hurla Juve,",
+      "pronunciation": "— фа̃тома́, фа̃тома́, юрла́ жю́в,",
+      "translation": "— Фантомас, Фантомас, — завопил Жюв, —",
+      "explanation": "Hurla Juve — passé simple: «завопил Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "dites-vous la vérité ?",
+      "pronunciation": "дит-ву́ ля́ верите́ ?",
+      "translation": "говорите ли вы правду?",
+      "explanation": "Dites-vous la vérité — «говорите ли вы правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Sur ce que j’ai de plus sacré au monde,",
+      "pronunciation": "— сю́р сё́ кё́ жэ́ дё́ плю́ сакре́ о́ мо́̃д,",
+      "translation": "— Всем самым священным, что у меня есть на свете, —",
+      "explanation": "Sur ce que j’ai de plus sacré au monde — «клянусь самым священным, что у меня есть на свете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "s’écria le bandit, je vous jure que je dis la vérité.",
+      "pronunciation": "сэкрья́ лё́ ба̃ди́, жё́ ву́ жю́р кё́ жё́ ди́ ля́ верите́.",
+      "translation": "воскликнул бандит, — клянусь, что говорю правду.",
+      "explanation": "S’écria le bandit — «воскликнул бандит»; je vous jure que je dis la vérité — «клянусь вам, что говорю правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Qu’aviez-vous fait de Fandor ?… — Je l’avais enchaîné…",
+      "pronunciation": "— кавье-ву́ фэ́ дё́ фа̃до́р ?… — жё́ лавэ́ а̃шэне́…",
+      "translation": "— Что вы сделали с Фандором?… — Я заковал его…",
+      "explanation": "Qu’aviez-vous fait de Fandor — «что вы сделали с Фандором»; je l’avais enchaîné — «я его заковал» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Où cela ?",
+      "pronunciation": "— у́ сёла́ ?",
+      "translation": "— Где же?",
+      "explanation": "Où cela — «где именно».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "в, на"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "avouer": [
+      "авуэ́",
+      "признаться"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "belle": [
+      "бэ́ль",
+      "прекрасная"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "conserver": [
+      "ко̃сэрве́",
+      "сохранить"
+    ],
+    "couvert": [
+      "куве́р",
+      "покрылся"
+    ],
+    "d'otage": [
+      "дота́ж",
+      "de + otage; в качестве заложника"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "devenu": [
+      "дёвню́",
+      "стал"
+    ],
+    "dirait": [
+      "дирэ́",
+      "скажет"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "dites-vous": [
+      "дит-ву́",
+      "скажите ли вы"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "dont": [
+      "до́̃",
+      "чей"
+    ],
+    "emparé": [
+      "а̃паре́",
+      "завладел"
+    ],
+    "enchaîné": [
+      "а̃шэне́",
+      "заковал"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделали"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "froide": [
+      "фруа́д",
+      "холодный"
+    ],
+    "front": [
+      "фро́̃",
+      "лоб"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hurla": [
+      "юрла́",
+      "завопил"
+    ],
+    "j'ai": [
+      "жэ́",
+      "j’ + ai; я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jure": [
+      "жю́р",
+      "клянусь"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'avais": [
+      "лавэ́",
+      "l’ + avais; его (имел)"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "long": [
+      "ло́̃",
+      "долгий"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'être": [
+      "мэ́тр",
+      "me + être; себя быть"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "пробормотал"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потеряли"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus sacré — самое священное"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pressentiment": [
+      "прэса̃тима́̃",
+      "предчувствие"
+    ],
+    "promis": [
+      "прами́",
+      "пообещал"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qu'après": [
+      "капрэ́",
+      "que + après; что после"
+    ],
+    "qu'aviez-vous": [
+      "кавье-ву́",
+      "что вы"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "ressaisissait": [
+      "рёсэзисэ́",
+      "овладевал собой"
+    ],
+    "rêve": [
+      "рэ́в",
+      "сон"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; как если бы он"
+    ],
+    "s'écria": [
+      "сэкрья́",
+      "s’ + écria; воскликнул"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sacré": [
+      "сакре́",
+      "священный"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "serait": [
+      "сёрэ́",
+      "было бы"
+    ],
+    "servir": [
+      "сэрви́р",
+      "служить"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silence": [
+      "сила́̃с",
+      "молчание"
+    ],
+    "sortait": [
+      "сортэ́",
+      "выходил"
+    ],
+    "sueur": [
+      "сюё́р",
+      "пот"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "trace": [
+      "тра́с",
+      "след"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vis-à-vis": [
+      "ви-за-ви́",
+      "по отношению к"
+    ],
+    "vivant": [
+      "вива́̃",
+      "живым"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "énergie": [
+      "энержи́",
+      "энергия"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "pressentiment",
+      "pronunciation": "прэса̃тима́̃",
+      "translation": "предчувствие",
+      "reversePrompt": "Предчувствие; существительное мужского рода, единственное число.",
+      "reverseAnswer": "pressentiment"
+    },
+    {
+      "original": "couvert",
+      "pronunciation": "куве́р",
+      "translation": "покрылся",
+      "reversePrompt": "Покрыт, покрылся; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "couvert"
+    },
+    {
+      "original": "sueur",
+      "pronunciation": "сюё́р",
+      "translation": "пот",
+      "reversePrompt": "Пот; существительное женского рода, единственное число.",
+      "reverseAnswer": "sueur"
+    },
+    {
+      "original": "ressaisissait",
+      "pronunciation": "рёсэзисэ́",
+      "translation": "овладевал собой",
+      "reversePrompt": "Брал себя в руки; imparfait, 3-е лицо ед. числа (se ressaisir).",
+      "reverseAnswer": "ressaisissait"
+    },
+    {
+      "original": "énergie",
+      "pronunciation": "энержи́",
+      "translation": "энергия",
+      "reversePrompt": "Энергия; существительное женского рода, единственное число.",
+      "reverseAnswer": "énergie"
+    },
+    {
+      "original": "lentement",
+      "pronunciation": "ла̃тма́̃",
+      "translation": "медленно",
+      "reversePrompt": "Медленно; наречие.",
+      "reverseAnswer": "lentement"
+    },
+    {
+      "original": "avouer",
+      "pronunciation": "авуэ́",
+      "translation": "признаться",
+      "reversePrompt": "Признаться, сознаться; инфинитив.",
+      "reverseAnswer": "avouer"
+    },
+    {
+      "original": "promis",
+      "pronunciation": "прами́",
+      "translation": "пообещал",
+      "reversePrompt": "Пообещал; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "promis"
+    },
+    {
+      "original": "vivant",
+      "pronunciation": "вива́̃",
+      "translation": "живой",
+      "reversePrompt": "Живой; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "vivant"
+    },
+    {
+      "original": "enchaîné",
+      "pronunciation": "а̃шэне́",
+      "translation": "заковал",
+      "reversePrompt": "Заковал, закован; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "enchaîné"
+    }
+  ],
+  "editorialExceptions": []
+}
