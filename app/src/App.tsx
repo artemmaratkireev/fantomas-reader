@@ -7,6 +7,7 @@ import SpeedReader from './components/SpeedReader'
 const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch018': 'chapter18',
   'le-pendu-de-londres-ch019': 'chapter19',
+  'le-pendu-de-londres-ch020': 'chapter20',
 }
 
 type Route =
