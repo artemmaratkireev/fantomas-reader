@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 6812,
+    "end": 7786
+  },
+  "connectionNotes": [
+    "Je m’y emploierai par tous les moyens.",
+    "— J’en suis convaincu, interrompit Fantômas,",
+    "que Garrick, incarné par moi, soit Fantômas.",
+    "Je vous en prie, Juve, ne soyez pas entêté…",
+    "Фантомас говорит, что знает: Жюву строго запрещено его трогать, а он сам — заключённый под его ответственностью. Он предлагает Жюву жить в согласии, как положено стражникам и приговорённым к смерти. Жюв предлагает играть в открытую: полисмен 416 — это он, а Гаррик — это Фантомас. Фантомас в ответ отрицает, что доктор Гаррик может быть Фантомасом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— J’en suis convaincu, interrompit Fantômas,",
+      "pronunciation": "— жа́̃ сюи́ ко̃вэ̃ки́, э̃терро̃пи́ фа̃тома́,",
+      "translation": "— Я в этом убеждён, — перебил Фантомас, —",
+      "explanation": "J’en suis convaincu — «я в этом убеждён»; interrompit — passé simple: «перебил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "je sais d’ailleurs qu’il vous est formellement interdit",
+      "pronunciation": "жё́ сэ́ дайё́р ки́ль ву́ э́ форма̃лма́̃ э̃терди́",
+      "translation": "впрочем, я знаю, что вам строго запрещено",
+      "explanation": "Je sais d’ailleurs — «я, впрочем, знаю»; il vous est formellement interdit — «вам строго запрещено».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de toucher un seul des cheveux de ma tête.",
+      "pronunciation": "дё́ туше́ э́̃ сё́ль дэ́ шёвё́ дё́ ма́ тэ́т.",
+      "translation": "тронуть хоть один волос на моей голове.",
+      "explanation": "De toucher un seul des cheveux de ma tête — «коснуться хотя бы одного волоса с моей головы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Je suis prisonnier, vous êtes mon gardien,",
+      "pronunciation": "жё́ сюи́ призонье́, ву́ э́т мо́̃ гардье́̃,",
+      "translation": "Я заключённый, вы мой страж,",
+      "explanation": "Je suis prisonnier — «я заключённый»; vous êtes mon gardien — «вы мой страж».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "vous êtes responsable de ma personne…,",
+      "pronunciation": "ву́ э́т рэспо̃са́бль дё́ ма́ пэрсо́н…,",
+      "translation": "вы отвечаете за мою особу…,",
+      "explanation": "Vous êtes responsable de ma personne — «вы отвечаете за мою персону».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "vous l’oubliez, Juve ?… — Je ne l’oublie pas…",
+      "pronunciation": "ву́ лубле́, жю́в ?… — жё́ нё́ лубли́ па́…",
+      "translation": "вы об этом забыли, Жюв?… — Я не забываю…",
+      "explanation": "Vous l’oubliez — «вы это забываете»; je ne l’oublie pas — «я этого не забываю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Il est d’usage que les gardiens ou les agents",
+      "pronunciation": "— и́ль э́ дюза́ж кё́ лэ́ гардье́̃ у́ лэ́ ажа́̃",
+      "translation": "— Принято, чтобы стражники или агенты,",
+      "explanation": "Il est d’usage que — «принято, чтобы»; les gardiens ou les agents — «стражники или агенты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "auxquels on confie l’honneur et la charge",
+      "pronunciation": "око́ль о́̃ ко̃фи́ лонё́р э́ ля́ ша́рж",
+      "translation": "которым поручают честь и обязанность",
+      "explanation": "Auxquels on confie — «которым поручают»; l’honneur et la charge — «честь и бремя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "de distraire les condamnés à mort,",
+      "pronunciation": "дё́ дистрэ́р лэ́ ко̃дане́ а́ мо́р,",
+      "translation": "развлекать приговорённых к смерти,",
+      "explanation": "Distraire les condamnés à mort — «развлекать приговорённых к смерти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "jusqu’à l’heure suprême de leur exécution,",
+      "pronunciation": "жюска́ лё́р сюпрэ́м дё́ лё́р эгзекюсьо́̃,",
+      "translation": "вплоть до последнего часа их казни,",
+      "explanation": "Jusqu’à l’heure suprême de leur exécution — «до последнего часа их казни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "se fassent un peu les camarades…",
+      "pronunciation": "сё́ фа́с э́̃ пё́ лэ́ камара́д…",
+      "translation": "становились немного товарищами…",
+      "explanation": "Se fassent un peu les camarades — subjonctif: «становились бы немного товарищами».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "je n’ose pas dire les amis…",
+      "pronunciation": "жё́ но́з па́ ди́р лэ́ ами́…",
+      "translation": "я не смею сказать — друзьями…",
+      "explanation": "Je n’ose pas dire les amis — «не осмеливаюсь сказать: друзьями».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de ceux dont ils égaient les derniers moments…",
+      "pronunciation": "дё́ сё́ до́̃ и́ль эгэ́ лэ́ дэрнье́ мома́̃…",
+      "translation": "тех, чьи последние мгновения они скрашивают…",
+      "explanation": "Ceux dont ils égaient les derniers moments — «те, чьи последние минуты они скрашивают».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Voulez-vous que nous vivions en bonne intelligence ?",
+      "pronunciation": "вулэ-ву́ кё́ ну́ вивьо́̃ а́̃ бо́н э̃тэлижа́̃с ?",
+      "translation": "Хотите ли, чтобы мы жили в добром согласии?",
+      "explanation": "Voulez-vous que nous vivions — subjonctif: «хотите, чтобы мы жили»; en bonne intelligence — «в добром согласии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Ah ! ce Fantômas ! il était extraordinaire.",
+      "pronunciation": "а́ ! сё́ фа̃тома́ ! и́ль этэ́ экстраордине́р.",
+      "translation": "Ах, этот Фантомас! Он был необыкновенен.",
+      "explanation": "Il était extraordinaire — imparfait: «он был необыкновенен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Soit, dit Juve… Jouons donc cartes sur table…",
+      "pronunciation": "— суа́, ди́ жю́в… жуо́̃ до́̃к ка́рт сю́р та́бль…",
+      "translation": "— Ладно, — сказал Жюв… — Сыграем же в открытую…",
+      "explanation": "Soit — «ладно»; jouons donc cartes sur table — «сыграем же в открытую».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "le policeman 416, c’est moi, Juve…",
+      "pronunciation": "лё́ полисма́н ка́тр са́̃ сэ́з, сэ́ муа́, жю́в…",
+      "translation": "полисмен 416 — это я, Жюв…",
+      "explanation": "Le policeman 416, c’est moi — «полисмен 416 — это я».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "le condamné Garrick, c’est Fantômas… nous sommes bien d’accord ?",
+      "pronunciation": "лё́ ко̃дане́ га́рик, сэ́ фа̃тома́… ну́ со́м бье́̃ дако́р ?",
+      "translation": "осуждённый Гаррик — это Фантомас… мы вполне согласны?",
+      "explanation": "Le condamné Garrick, c’est Fantômas — «осуждённый Гаррик — это Фантомас»; nous sommes bien d’accord — «мы вполне согласны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Hélas ! Juve,. murmura-t-il,",
+      "pronunciation": "— ела́с ! жю́в,. мюрмюра-ти́ль,",
+      "translation": "— Увы! Жюв, — прошептал он,",
+      "explanation": "Hélas — «увы»; murmura-t-il — «прошептал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "voilà que vous insistez encore… vous savez bien",
+      "pronunciation": "вуала́ кё́ ву́ э̃систе́ а̃ко́р… ву́ саве́ бье́̃",
+      "translation": "вы опять настаиваете… вы же отлично знаете,",
+      "explanation": "Voilà que vous insistez encore — «вот вы опять настаиваете»; vous savez bien — «вы же хорошо знаете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’il est impossible que le docteur Garrick, ici présent,",
+      "pronunciation": "ки́ль э́ э̃поси́бль кё́ лё́ доктё́р га́рик, иси́ преза́̃,",
+      "translation": "что невозможно, чтобы доктор Гаррик, здесь присутствующий,",
+      "explanation": "Il est impossible que — «невозможно, чтобы» (+ subjonctif); le docteur Garrick, ici présent — «доктор Гаррик, здесь присутствующий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que Garrick, incarné par moi, soit Fantômas.",
+      "pronunciation": "кё́ га́рик, э̃карне́ па́р муа́, суа́ фа̃тома́.",
+      "translation": "Гаррик, воплощённый мной, был Фантомасом.",
+      "explanation": "Que Garrick, incarné par moi, soit Fantômas — «чтобы Гаррик, воплощённый мной, был Фантомасом»; soit — subjonctif.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "agents": [
+      "ажа́̃",
+      "агенты"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "amis": [
+      "ами́",
+      "друзья"
+    ],
+    "auxquels": [
+      "око́ль",
+      "которым"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "camarades": [
+      "камара́д",
+      "товарищи"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "ceux": [
+      "сё́",
+      "те, кто"
+    ],
+    "charge": [
+      "ша́рж",
+      "бремя, обязанность"
+    ],
+    "cheveux": [
+      "шёвё́",
+      "волосы"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "condamnés": [
+      "ко̃дане́",
+      "осуждённые"
+    ],
+    "confie": [
+      "ко̃фи́",
+      "поручает"
+    ],
+    "convaincu": [
+      "ко̃вэ̃ки́",
+      "убеждённый"
+    ],
+    "d'accord": [
+      "дако́р",
+      "согласны"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'usage": [
+      "дюза́ж",
+      "de + usage; принято"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "derniers": [
+      "дэрнье́",
+      "последние"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; из"
+    ],
+    "dire": [
+      "ди́р",
+      "говорить"
+    ],
+    "distraire": [
+      "дистрэ́р",
+      "развлекать"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "donc": [
+      "до́̃к",
+      "итак"
+    ],
+    "dont": [
+      "до́̃",
+      "которых"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraordinaire": [
+      "экстраордине́р",
+      "необыкновенный"
+    ],
+    "exécution": [
+      "эгзекюсьо́̃",
+      "казнь"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fassent": [
+      "фа́с",
+      "делали бы; subjonctif от faire"
+    ],
+    "formellement": [
+      "форма̃лма́̃",
+      "строго"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "gardiens": [
+      "гардье́̃",
+      "стражники"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "hélas": [
+      "ела́с",
+      "увы"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он; il est d’usage — принято"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "incarné": [
+      "э̃карне́",
+      "воплощённый"
+    ],
+    "insistez": [
+      "э̃систе́",
+      "настаиваете"
+    ],
+    "intelligence": [
+      "э̃тэлижа́̃с",
+      "согласие"
+    ],
+    "interdit": [
+      "э̃терди́",
+      "запрещено"
+    ],
+    "interrompit": [
+      "э̃терро̃пи́",
+      "перебил"
+    ],
+    "j'en": [
+      "жа́̃",
+      "j’ + en; об этом"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jouons": [
+      "жуо́̃",
+      "сыграем"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "вплоть до"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'honneur": [
+      "лонё́р",
+      "l’ + honneur; честь"
+    ],
+    "l'oublie": [
+      "лубли́",
+      "l’ + oublie; забываю"
+    ],
+    "l'oubliez": [
+      "лубле́",
+      "l’ + oubliez; забываете"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "moi": [
+      "муа́",
+      "я"
+    ],
+    "moments": [
+      "мома́̃",
+      "мгновения"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "murmura-t-il": [
+      "мюрмюра-ти́ль",
+      "прошептал он"
+    ],
+    "n'ose": [
+      "но́з",
+      "n’ + ose; не осмеливаюсь"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "мы, они (неопр.)"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "мной; par moi — мной"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "персона, особа"
+    ],
+    "peu": [
+      "пё́",
+      "немного"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "заключённый"
+    ],
+    "présent": [
+      "преза́̃",
+      "присутствующий"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "responsable": [
+      "рэспо̃са́бль",
+      "ответственный"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "seul": [
+      "сё́ль",
+      "единственный"
+    ],
+    "soit": [
+      "суа́",
+      "ладно"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся"
+    ],
+    "suis": [
+      "сюи́",
+      "есть (я); je suis convaincu — я убеждён"
+    ],
+    "suprême": [
+      "сюпрэ́м",
+      "последний, высший"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "table": [
+      "та́бль",
+      "стол; cartes sur table — открыто"
+    ],
+    "toucher": [
+      "туше́",
+      "коснуться"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "vivions": [
+      "вивьо́̃",
+      "жили бы"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот"
+    ],
+    "voulez-vous": [
+      "вулэ-ву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "égaient": [
+      "эгэ́",
+      "развлекают"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "interdit",
+      "pronunciation": "э̃терди́",
+      "translation": "запрещено",
+      "reversePrompt": "Запрещено; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "interdit"
+    },
+    {
+      "original": "cheveux",
+      "pronunciation": "шёвё́",
+      "translation": "волосы",
+      "reversePrompt": "Волосы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "cheveux"
+    },
+    {
+      "original": "responsable",
+      "pronunciation": "рэспо̃са́бль",
+      "translation": "ответственный",
+      "reversePrompt": "Ответственный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "responsable"
+    },
+    {
+      "original": "condamnés",
+      "pronunciation": "ко̃дане́",
+      "translation": "осуждённые",
+      "reversePrompt": "Осуждённые, приговорённые; существительное мужского рода, множественное число.",
+      "reverseAnswer": "condamnés"
+    },
+    {
+      "original": "suprême",
+      "pronunciation": "сюпрэ́м",
+      "translation": "последний",
+      "reversePrompt": "Высший, последний; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "suprême"
+    },
+    {
+      "original": "exécution",
+      "pronunciation": "эгзекюсьо́̃",
+      "translation": "казнь",
+      "reversePrompt": "Казнь, исполнение; существительное женского рода, единственное число.",
+      "reverseAnswer": "exécution"
+    },
+    {
+      "original": "camarades",
+      "pronunciation": "камара́д",
+      "translation": "товарищи",
+      "reversePrompt": "Товарищи; существительное мужского и женского рода, множественное число.",
+      "reverseAnswer": "camarades"
+    },
+    {
+      "original": "égaient",
+      "pronunciation": "эгэ́",
+      "translation": "развлекают",
+      "reversePrompt": "Развлекают, скрашивают; présent, 3-е лицо мн. числа.",
+      "reverseAnswer": "égaient"
+    },
+    {
+      "original": "intelligence",
+      "pronunciation": "э̃тэлижа́̃с",
+      "translation": "согласие",
+      "reversePrompt": "Согласие, взаимопонимание; существительное женского рода, единственное число.",
+      "reverseAnswer": "intelligence"
+    },
+    {
+      "original": "incarné",
+      "pronunciation": "э̃карне́",
+      "translation": "воплощённый",
+      "reversePrompt": "Воплощённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "incarné"
+    }
+  ],
+  "editorialExceptions": []
+}
