@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 15037,
+    "end": 15882
+  },
+  "connectionNotes": [
+    "pas douter des paroles de Juve.",
+    "Le cœur de lady Beltham",
+    "allait certainement prononcer des paroles définitives, faire ses aveux.",
+    "Juve avait le pressentiment que ce que Fantômas lui dirait, ce serait la vérité.",
+    "Фантомас не хочет верить, что сердце леди Белтэм закрыто для него навсегда, но Жюв не лжёт. Остаётся единственная надежда: вернуть леди Белтэм, освободиться благодаря ей, а помочь в этом может лишь Жюв, которому он взамен вернёт Фандора. Фантомас снова бледнеет, Жюв гадает о борьбе в душе чудовища и молчит, чувствуя, что тот вот-вот сделает признания."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le cœur de lady Beltham",
+      "pronunciation": "лё́ кё́р дё́ лэ́ди бэльта́м",
+      "translation": "Сердце леди Белтэм",
+      "explanation": "Le cœur de lady Beltham — «сердце леди Белтэм».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "lui était-il fermé à tout jamais ?",
+      "pronunciation": "люи́ этэ-ти́ль фэрме́ а́ ту́ жамэ́ ?",
+      "translation": "закрыто ли для него навсегда?",
+      "explanation": "Lui était-il fermé — «было ли оно ему закрыто»; à tout jamais — «навсегда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Fantômas ne pouvait, ne voulait pas le croire,",
+      "pronunciation": "фа̃тома́ нё́ пувэ́, нё́ вулэ́ па́ лё́ круа́р,",
+      "translation": "Фантомас не мог и не хотел этому верить,",
+      "explanation": "Ne pouvait, ne voulait pas le croire — «не мог, не хотел в это верить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "tant il estimait puissante la fascination",
+      "pronunciation": "та́̃ и́ль эстимэ́ пюиса́̃т ля́ фасинасьо́̃",
+      "translation": "настолько могущественным он считал очарование,",
+      "explanation": "Tant il estimait puissante la fascination — «так сильно считал он могущественным очарование».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "que jusqu’alors il avait exercée",
+      "pronunciation": "кё́ жюскало́р и́ль авэ́ эгзэрсе́",
+      "translation": "которое до тех пор оказывал",
+      "explanation": "Que jusqu’alors il avait exercée — plus-que-parfait: «которое он до тех пор оказывал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "sur l’esprit de l’infortunée grande dame.",
+      "pronunciation": "сю́р лэспри́ дё́ лэ̃фортюне́ гра́̃д да́м.",
+      "translation": "на разум несчастной великой дамы.",
+      "explanation": "Sur l’esprit de l’infortunée grande dame — «на разум несчастной знатной дамы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Et pourtant cela devait être. Juve ne mentait pas.",
+      "pronunciation": "э́ пурта́̃ сёла́ дёвэ́ э́тр. жю́в нё́ ма̃тэ́ па́.",
+      "translation": "И всё же так и должно было быть. Жюв не лгал.",
+      "explanation": "Et pourtant cela devait être — «и всё же так должно было быть»; Juve ne mentait pas — «Жюв не лгал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Oh, coûte que coûte,",
+      "pronunciation": "о́, ку́т кё́ ку́т,",
+      "translation": "О, во что бы то ни стало, —",
+      "explanation": "Oh, coûte que coûte — «о, во что бы то ни стало».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "– il ne lui restait plus qu’un seul espoir,",
+      "pronunciation": "– и́ль нё́ люи́ рэстэ́ плю́ кэ́̃ сё́ль эспуа́р,",
+      "translation": "оставалась лишь одна надежда, —",
+      "explanation": "Il ne lui restait plus qu’un seul espoir — «ему оставалась лишь одна надежда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "– il fallait reprendre lady Beltham, la retrouver,",
+      "pronunciation": "– и́ль фалэ́ рёпра́̃др лэ́ди бэльта́м, ля́ рётруве́,",
+      "translation": "нужно было вернуть леди Белтэм, найти её,",
+      "explanation": "Il fallait reprendre lady Beltham, la retrouver — «нужно было вернуть и найти леди Белтэм».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "se faire libérer grâce à elle",
+      "pronunciation": "сё́ фэ́р либере́ гра́с а́ э́ль",
+      "translation": "освободиться благодаря ей",
+      "explanation": "Se faire libérer grâce à elle — «добиться освобождения благодаря ей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et pour cela, un seul homme pouvait l’aider…",
+      "pronunciation": "э́ пу́р сёла́, э́̃ сё́ль о́м пувэ́ ледэ́…",
+      "translation": "и для этого мог помочь лишь один человек…",
+      "explanation": "Et pour cela, un seul homme pouvait l’aider — «и для этого только один человек мог ему помочь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "c’était Juve, Juve auquel, en échange,",
+      "pronunciation": "сэтэ́ жю́в, жю́в окэ́ль, а́̃ эша́̃ж,",
+      "translation": "это был Жюв, Жюв, которому взамен",
+      "explanation": "C’était Juve, Juve auquel — «это был Жюв, Жюв, которому»; en échange — «взамен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il allait rendre Fandor…",
+      "pronunciation": "и́ль алэ́ ра́̃др фа̃до́р…",
+      "translation": "он собирался вернуть Фандора…",
+      "explanation": "Il allait rendre Fandor — «он собирался вернуть Фандора».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Fantômas redevint livide.",
+      "pronunciation": "фа̃тома́ рёдёвэ́̃ ливи́д.",
+      "translation": "Фантомас снова стал мертвенно-бледным.",
+      "explanation": "Redevint livide — passé simple: «снова стал мертвенно-бледным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve s’en était aperçu,",
+      "pronunciation": "жю́в са́̃ этэ́ апэрсю́,",
+      "translation": "Жюв это заметил,",
+      "explanation": "Juve s’en était aperçu — plus-que-parfait: «Жюв это заметил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et le policier se demandait avec angoisse",
+      "pronunciation": "э́ лё́ полисье́ сё́ дёма̃дэ́ авэ́к а̃гуа́с",
+      "translation": "и полицейский с тревогой спрашивал себя,",
+      "explanation": "Le policier se demandait avec angoisse — «полицейский с тревогой спрашивал себя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "quel était l’extraordinaire combat",
+      "pronunciation": "кэ́ль этэ́ лэкстраордине́р ко̃ба́",
+      "translation": "какая необычайная борьба",
+      "explanation": "Quel était l’extraordinaire combat — «какая была необычайная борьба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qui se livrait dans l’âme du monstre…",
+      "pronunciation": "ки́ сё́ ливрэ́ да́̃ ла́м дю́ мо́̃стр…",
+      "translation": "идёт в душе чудовища…",
+      "explanation": "Qui se livrait dans l’âme du monstre — «которая велась в душе чудовища».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Le policier, toutefois, ne souffla mot.",
+      "pronunciation": "лё́ полисье́, тутфуа́, нё́ суфла́ мо́.",
+      "translation": "Полицейский, однако, не вымолвил ни слова.",
+      "explanation": "Ne souffla mot — «не проронил ни слова»; toutefois — «однако».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il sentait que Fantômas, poussé à bout,",
+      "pronunciation": "и́ль са̃тэ́ кё́ фа̃тома́, пусе́ а́ бу́,",
+      "translation": "Он чувствовал, что Фантомас, доведённый до предела,",
+      "explanation": "Il sentait que — «он чувствовал, что»; poussé à bout — «доведённый до предела».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "allait certainement prononcer des paroles définitives, faire ses aveux.",
+      "pronunciation": "алэ́ сэртэнма́̃ проно̃се́ дэ́ паро́ль дефинити́в, фэ́р сэ́ аву́.",
+      "translation": "непременно произнесёт окончательные слова, сделает признания.",
+      "explanation": "Allait certainement prononcer des paroles définitives — «непременно произнесёт окончательные слова»; faire ses aveux — «сделает свои признания».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "angoisse": [
+      "а̃гуа́с",
+      "тревога"
+    ],
+    "aperçu": [
+      "апэрсю́",
+      "заметил"
+    ],
+    "auquel": [
+      "окэ́ль",
+      "которому"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aveux": [
+      "аву́",
+      "признания"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "bout": [
+      "бу́",
+      "предел; à bout — до предела"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это был"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "наверняка"
+    ],
+    "combat": [
+      "ко̃ба́",
+      "борьба"
+    ],
+    "coûte": [
+      "ку́т",
+      "стоит; coûte que coûte — во что бы то ни стало"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "спрашивал себя"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devait": [
+      "дёвэ́",
+      "должно было"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "définitives": [
+      "дефинити́в",
+      "окончательные"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en échange — взамен"
+    ],
+    "espoir": [
+      "эспуа́р",
+      "надежда"
+    ],
+    "estimait": [
+      "эстимэ́",
+      "считал"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exercée": [
+      "эгзэрсе́",
+      "оказывала"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fascination": [
+      "фасинасьо́̃",
+      "очарование"
+    ],
+    "fermé": [
+      "фэрме́",
+      "закрыто"
+    ],
+    "grande": [
+      "гра́̃д",
+      "великая"
+    ],
+    "grâce": [
+      "гра́с",
+      "благодаря; grâce à — благодаря"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "jusqu'alors": [
+      "жюскало́р",
+      "до тех пор"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'aider": [
+      "ледэ́",
+      "l’ + aider; помочь ему"
+    ],
+    "l'esprit": [
+      "лэспри́",
+      "l’ + esprit; разум"
+    ],
+    "l'extraordinaire": [
+      "лэкстраордине́р",
+      "l’ + extraordinaire; необычайный"
+    ],
+    "l'infortunée": [
+      "лэ̃фортюне́",
+      "l’ + infortunée; несчастная"
+    ],
+    "l'âme": [
+      "ла́м",
+      "l’ + âme; душа"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "libérer": [
+      "либере́",
+      "освободить"
+    ],
+    "livide": [
+      "ливи́д",
+      "мертвенно-бледный"
+    ],
+    "livrait": [
+      "ливрэ́",
+      "велась"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "mentait": [
+      "ма̃тэ́",
+      "лгал"
+    ],
+    "monstre": [
+      "мо́̃стр",
+      "чудовище"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "oh": [
+      "о́",
+      "о"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "для; чтобы"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "poussé": [
+      "пусе́",
+      "доведённый"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "prononcer": [
+      "проно̃се́",
+      "произнести"
+    ],
+    "puissante": [
+      "пюиса́̃т",
+      "могущественная"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "ne… que + un; только один"
+    ],
+    "que": [
+      "кё́",
+      "что; которое"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "redevint": [
+      "рёдёвэ́̃",
+      "снова стал"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "вернуть"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "вернуть себе"
+    ],
+    "restait": [
+      "рэстэ́",
+      "оставалось"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; об этом"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовал"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "seul": [
+      "сё́ль",
+      "единственный"
+    ],
+    "souffla": [
+      "суфла́",
+      "вымолвил"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tant": [
+      "та́̃",
+      "так сильно"
+    ],
+    "tout": [
+      "ту́",
+      "весь; à tout jamais — навсегда"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échange": [
+      "эша́̃ж",
+      "обмен"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "était-il": [
+      "этэ-ти́ль",
+      "был ли он"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "fermé",
+      "pronunciation": "фэрме́",
+      "translation": "закрытый",
+      "reversePrompt": "Закрытый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "fermé"
+    },
+    {
+      "original": "estimait",
+      "pronunciation": "эстимэ́",
+      "translation": "считал",
+      "reversePrompt": "Считал, ценил; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "estimait"
+    },
+    {
+      "original": "puissante",
+      "pronunciation": "пюиса́̃т",
+      "translation": "могущественная",
+      "reversePrompt": "Могущественная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "puissante"
+    },
+    {
+      "original": "fascination",
+      "pronunciation": "фасинасьо́̃",
+      "translation": "очарование",
+      "reversePrompt": "Очарование, власть; существительное женского рода, единственное число.",
+      "reverseAnswer": "fascination"
+    },
+    {
+      "original": "exercée",
+      "pronunciation": "эгзэрсе́",
+      "translation": "оказываемая",
+      "reversePrompt": "Оказываемая, осуществляемая; participe passé, женский род, единственное число.",
+      "reverseAnswer": "exercée"
+    },
+    {
+      "original": "espoir",
+      "pronunciation": "эспуа́р",
+      "translation": "надежда",
+      "reversePrompt": "Надежда; существительное мужского рода, единственное число.",
+      "reverseAnswer": "espoir"
+    },
+    {
+      "original": "libérer",
+      "pronunciation": "либере́",
+      "translation": "освободить",
+      "reversePrompt": "Освободить; инфинитив.",
+      "reverseAnswer": "libérer"
+    },
+    {
+      "original": "angoisse",
+      "pronunciation": "а̃гуа́с",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, мука; существительное женского рода, единственное число.",
+      "reverseAnswer": "angoisse"
+    },
+    {
+      "original": "souffla",
+      "pronunciation": "суфла́",
+      "translation": "вымолвил",
+      "reversePrompt": "Вымолвил, выдохнул; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "souffla"
+    },
+    {
+      "original": "définitives",
+      "pronunciation": "дефинити́в",
+      "translation": "окончательные",
+      "reversePrompt": "Окончательные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "définitives"
+    }
+  ],
+  "editorialExceptions": []
+}
