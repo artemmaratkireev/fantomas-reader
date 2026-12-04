@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 9721,
+    "end": 10627
+  },
+  "connectionNotes": [
+    "Mme Garrick a disparu volontairement, par jalousie.",
+    "Tom Bob, par suite, est innocent",
+    "l’amant de Françoise Lemercier, n’était pas l’assassin de sa femme.",
+    "Il était réellement innocent du crime qu’on lui reprochait",
+    "Фантомас уверяет, что Том Боб невиновен в убийстве жены и что в тюрьме сидит жертва судебной ошибки. Жюв молча слушает и в глубине души признаёт, что на этот раз бандит в известной мере прав. Два года назад Фантомас получил личность Тома Боба ценой гнусного убийства, но в остальном всё сказанное верно: он был английским сыщиком, членом Совета пяти, и не убивал жену."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tom Bob, par suite, est innocent",
+      "pronunciation": "то́м бо́б, па́р сюи́т, э́ иноса́̃",
+      "translation": "Том Боб, следовательно, невиновен",
+      "explanation": "Tom Bob, par suite, est innocent — «Том Боб, следовательно, невиновен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "du meurtre inexistant de sa femme…",
+      "pronunciation": "дю́ мё́ртр инэгзиста́̃ дё́ са́ фа́м…",
+      "translation": "в несуществующем убийстве своей жены…",
+      "explanation": "Du meurtre inexistant de sa femme — «в несуществующем убийстве жены».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Juve, croyez-moi, la version des détectives est la bonne…",
+      "pronunciation": "жю́в, круайе-муа́, ля́ вэрсьо́̃ дэ́ детэкти́в э́ ля́ бо́н…",
+      "translation": "Жюв, поверьте мне, версия сыщиков верна…",
+      "explanation": "Croyez-moi — «поверьте мне»; la version des détectives est la bonne — «версия сыщиков верная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "C’est Tom Bob qui est en prison.",
+      "pronunciation": "сэ́ то́м бо́б ки́ э́ а́̃ призо́̃.",
+      "translation": "В тюрьме сидит Том Боб.",
+      "explanation": "C’est Tom Bob qui est en prison — «это Том Боб сидит в тюрьме».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Tom Bob que vous avez connu,",
+      "pronunciation": "то́м бо́б кё́ ву́ аве́ кону́,",
+      "translation": "Том Боб, которого вы знали,",
+      "explanation": "Tom Bob que vous avez connu — «Том Боб, которого вы знали».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Tom Bob que vous retrouvez,",
+      "pronunciation": "то́м бо́б кё́ ву́ рётруве́,",
+      "translation": "Том Боб, которого вы находите вновь,",
+      "explanation": "Tom Bob que vous retrouvez — «Том Боб, которого вы вновь находите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "victime d’une erreur judiciaire…",
+      "pronunciation": "викти́м дю́н эрё́р жюдисье́р…",
+      "translation": "жертва судебной ошибки…",
+      "explanation": "Victime d’une erreur judiciaire — «жертва судебной ошибки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Tandis que Fantômas parlait, Juve l’écoutait, sans mot dire,",
+      "pronunciation": "та̃ди́ кё́ фа̃тома́ парлэ́, жю́в лекутэ́, са́̃ мо́ ди́р,",
+      "translation": "Пока Фантомас говорил, Жюв слушал его, не говоря ни слова,",
+      "explanation": "Tandis que — «пока»; l’écoutait — imparfait: «слушал его»; sans mot dire — «не говоря ни слова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et au fond de lui-même,",
+      "pronunciation": "э́ о́ фо́̃ дё́ люи-мэ́м,",
+      "translation": "и в глубине души",
+      "explanation": "Au fond de lui-même — «в глубине души».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "il était obligé de s’avouer",
+      "pronunciation": "и́ль этэ́ оближе́ дё́ савуэ́",
+      "translation": "он был вынужден признаться себе,",
+      "explanation": "Il était obligé de s’avouer que — «он был вынужден признать, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "que pour une fois, pour la première peut-être,",
+      "pronunciation": "кё́ пу́р ю́н фуа́, пу́р ля́ прёмье́р пёт-э́тр,",
+      "translation": "что на этот раз, пожалуй, впервые,",
+      "explanation": "Pour une fois — «на этот раз»; pour la première peut-être — «пожалуй, впервые».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et dans une certaine mesure,",
+      "pronunciation": "э́ да́̃ ю́н сэртэ́н мёзю́р,",
+      "translation": "и в известной мере",
+      "explanation": "Dans une certaine mesure — «в известной мере».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "le sinistre bandit avait raison.",
+      "pronunciation": "лё́ сини́стр ба̃ди́ авэ́ рэзо́̃.",
+      "translation": "зловещий бандит был прав.",
+      "explanation": "Avait raison — «был прав»; le sinistre bandit — «зловещий бандит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Certes, deux ans auparavant,",
+      "pronunciation": "сэ́рт, дё́ а́̃ опарава́̃,",
+      "translation": "Конечно, два года назад",
+      "explanation": "Certes — «конечно»; deux ans auparavant — «два года назад».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Fantômas n’avait dû sa personnalité de Tom Bob",
+      "pronunciation": "фа̃тома́ навэ́ дю́ са́ пэрсоналите́ дё́ то́м бо́б",
+      "translation": "Фантомас был обязан своей личностью Тома Боба",
+      "explanation": "N’avait dû … qu’à — «был обязан только»; sa personnalité de Tom Bob — «своей личностью Тома Боба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qu’à un meurtre infâme,",
+      "pronunciation": "ка́ э́̃ мё́ртр э̃фа́м,",
+      "translation": "лишь гнусному убийству,",
+      "explanation": "Un meurtre infâme — «гнусное убийство».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "un de plus dans sa longue carrière d’assassin,",
+      "pronunciation": "э́̃ дё́ плю́ да́̃ са́ ло́̃г кариэ́р дасасэ́̃,",
+      "translation": "ещё одному в его долгой карьере убийцы,",
+      "explanation": "Un de plus dans sa longue carrière d’assassin — «одно из многих в долгой карьере убийцы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "mais à part cela, tout ce qu’il disait était rigoureusement exact.",
+      "pronunciation": "мэ́ а́ па́р сёла́, ту́ сё́ ки́ль дизэ́ этэ́ ригурёзма́̃ эгза́.",
+      "translation": "но кроме этого всё, что он говорил, было совершенно точно.",
+      "explanation": "À part cela — «кроме этого»; tout ce qu’il disait était rigoureusement exact — «всё, что он говорил, было совершенно верно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Fantômas, sous l’étiquette de Tom Bob,",
+      "pronunciation": "фа̃тома́, су́ летике́т дё́ то́м бо́б,",
+      "translation": "Фантомас под ярлыком Тома Боба",
+      "explanation": "Sous l’étiquette de Tom Bob — «под личиной Тома Боба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "était depuis deux ans détective anglais, membre du Conseil des Cinq.",
+      "pronunciation": "этэ́ дёпюи́ дё́ а́̃ детэкти́в а̃глэ́, ма́̃бр дю́ ко̃сэ́й дэ́ се́̃к.",
+      "translation": "уже два года был английским сыщиком, членом Совета пяти.",
+      "explanation": "Était depuis deux ans détective anglais — «был уже два года английским сыщиком»; membre du Conseil des Cinq — «членом Совета пяти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Fantômas, qui était aussi le docteur Garrick,",
+      "pronunciation": "фа̃тома́, ки́ этэ́ оси́ лё́ доктё́р га́рик,",
+      "translation": "Фантомас, который был также доктором Гарриком,",
+      "explanation": "Qui était aussi le docteur Garrick — «который был также доктором Гарриком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’amant de Françoise Lemercier, n’était pas l’assassin de sa femme.",
+      "pronunciation": "лама́̃ дё́ фра̃суа́з лёмэрсье́, нэтэ́ па́ ласасэ́̃ дё́ са́ фа́м.",
+      "translation": "любовником Франсуазы Лемерсье, не был убийцей своей жены.",
+      "explanation": "L’amant de Françoise Lemercier — «любовник Франсуазы Лемерсье»; n’était pas l’assassin de sa femme — «не был убийцей своей жены».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "anglais": [
+      "а̃глэ́",
+      "английский"
+    ],
+    "ans": [
+      "а́̃",
+      "года"
+    ],
+    "au": [
+      "о́",
+      "в, на; au fond — в глубине"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "раньше"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait raison — был прав"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bonne": [
+      "бо́н",
+      "верная"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "carrière": [
+      "кариэ́р",
+      "карьера"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "некоторая"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cinq": [
+      "се́̃к",
+      "пять"
+    ],
+    "connu": [
+      "кону́",
+      "знали"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "croyez-moi": [
+      "круайе-муа́",
+      "поверьте мне"
+    ],
+    "d'assassin": [
+      "дасасэ́̃",
+      "de + assassin; убийцы"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч.; de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "détectives": [
+      "детэкти́в",
+      "сыщики"
+    ],
+    "dû": [
+      "дю́",
+      "был обязан"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "erreur": [
+      "эрё́р",
+      "ошибка"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exact": [
+      "эгза́",
+      "верно"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "femme": [
+      "фа́м",
+      "жена"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "fond": [
+      "фо́̃",
+      "глубина"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inexistant": [
+      "инэгзиста́̃",
+      "несуществующий"
+    ],
+    "infâme": [
+      "э̃фа́м",
+      "гнусный"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "judiciaire": [
+      "жюдисье́р",
+      "судебная"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'amant": [
+      "лама́̃",
+      "l’ + amant; любовник"
+    ],
+    "l'assassin": [
+      "ласасэ́̃",
+      "l’ + assassin; убийца"
+    ],
+    "l'écoutait": [
+      "лекутэ́",
+      "l’ + écoutait; слушал его"
+    ],
+    "l'étiquette": [
+      "летике́т",
+      "l’ + étiquette; ярлык, личина"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "longue": [
+      "ло́̃г",
+      "долгая"
+    ],
+    "lui-même": [
+      "люи-мэ́м",
+      "сам"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "membre": [
+      "ма́̃бр",
+      "член"
+    ],
+    "mesure": [
+      "мёзю́р",
+      "мера; dans une certaine mesure — в некоторой степени"
+    ],
+    "meurtre": [
+      "мё́ртр",
+      "убийство"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "n'avait": [
+      "навэ́",
+      "n’ + avait; не имел"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "n’ + était; не был"
+    ],
+    "obligé": [
+      "оближе́",
+      "вынужден"
+    ],
+    "par": [
+      "па́р",
+      "через; par suite — вследствие, стало быть"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "part": [
+      "па́р",
+      "часть; à part cela — кроме этого"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "personnalité": [
+      "пэрсоналите́",
+      "личность"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; un de plus — ещё один"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pour une fois — на этот раз"
+    ],
+    "première": [
+      "прёмье́р",
+      "первый"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'à": [
+      "ка́",
+      "ne… que + à; только по"
+    ],
+    "que": [
+      "кё́",
+      "которого"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "правота"
+    ],
+    "retrouvez": [
+      "рётруве́",
+      "вновь находите"
+    ],
+    "rigoureusement": [
+      "ригурёзма́̃",
+      "совершенно, строго"
+    ],
+    "s'avouer": [
+      "савуэ́",
+      "s’ + avouer; признаться себе"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suite": [
+      "сюи́т",
+      "следствие; par suite — следовательно"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "в то время; tandis que — пока"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "version": [
+      "вэрсьо́̃",
+      "версия"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "meurtre",
+      "pronunciation": "мё́ртр",
+      "translation": "убийство",
+      "reversePrompt": "Убийство; существительное мужского рода, единственное число.",
+      "reverseAnswer": "meurtre"
+    },
+    {
+      "original": "inexistant",
+      "pronunciation": "инэгзиста́̃",
+      "translation": "несуществующий",
+      "reversePrompt": "Несуществующий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "inexistant"
+    },
+    {
+      "original": "erreur",
+      "pronunciation": "эрё́р",
+      "translation": "ошибка",
+      "reversePrompt": "Ошибка; существительное женского рода, единственное число.",
+      "reverseAnswer": "erreur"
+    },
+    {
+      "original": "judiciaire",
+      "pronunciation": "жюдисье́р",
+      "translation": "судебная",
+      "reversePrompt": "Судебная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "judiciaire"
+    },
+    {
+      "original": "obligé",
+      "pronunciation": "оближе́",
+      "translation": "вынужден",
+      "reversePrompt": "Вынужден, обязан; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "obligé"
+    },
+    {
+      "original": "sinistre",
+      "pronunciation": "сини́стр",
+      "translation": "зловещий",
+      "reversePrompt": "Зловещий, мрачный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sinistre"
+    },
+    {
+      "original": "infâme",
+      "pronunciation": "э̃фа́м",
+      "translation": "гнусный",
+      "reversePrompt": "Гнусный, подлый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "infâme"
+    },
+    {
+      "original": "carrière",
+      "pronunciation": "кариэ́р",
+      "translation": "карьера",
+      "reversePrompt": "Карьера; существительное женского рода, единственное число.",
+      "reverseAnswer": "carrière"
+    },
+    {
+      "original": "rigoureusement",
+      "pronunciation": "ригурёзма́̃",
+      "translation": "совершенно",
+      "reversePrompt": "Строго, совершенно; наречие.",
+      "reverseAnswer": "rigoureusement"
+    },
+    {
+      "original": "anglais",
+      "pronunciation": "а̃глэ́",
+      "translation": "английский",
+      "reversePrompt": "Английский; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "anglais"
+    }
+  ],
+  "editorialExceptions": []
+}
