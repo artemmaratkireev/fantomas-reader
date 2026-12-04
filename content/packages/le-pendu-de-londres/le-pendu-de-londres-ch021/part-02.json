@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 1276,
+    "end": 2400
+  },
+  "connectionNotes": [
+    "l’un devant l’autre, se mesurant du regard.",
+    "Fantômas rompit l’entretien :",
+    "il étala le jeu de cartes devant son partenaire.",
+    "Les deux hommes en silence coupèrent pour savoir qui donnerait.",
+    "Фантомас нарушает молчание и называет себя Гарриком, а полисмен отвечает, что его имя — номер 416 на воротнике. Фантомас снова принимает надменный вид, стражник приносит карты и уходит. Оставшись наедине, оба бледны; Гаррик по-хозяйски предлагает табурет, а Фантомас предлагает сыграть и раскладывает карты."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Fantômas rompit l’entretien : — Je suis Garrick, déclara-t-il,",
+      "pronunciation": "фа̃тома́ ро̃пи́ ла̃трётье́̃ : — жё́ сюи́ га́рик, деклара-ти́ль,",
+      "translation": "Фантомас нарушил молчание: — Я Гаррик, — заявил он,",
+      "explanation": "Rompit l’entretien — «прервал разговор, нарушил молчание» (passé simple); déclara-t-il — «заявил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et vous policeman, quel est votre nom ?",
+      "pronunciation": "э́ ву́ полисма́н, кэ́ль э́ во́тр но́̃ ?",
+      "translation": "а вы, полисмен, как ваше имя?",
+      "explanation": "Et vous policeman — «а вы, полисмен»; quel est votre nom ? — «каково ваше имя?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Un léger sourire erra sur les lèvres du nouveau venu :",
+      "pronunciation": "э́̃ леже́ сури́р эра́ сю́р лэ́ лэ́вр дю́ нуво́ вёню́ :",
+      "translation": "Лёгкая улыбка скользнула по губам вновь прибывшего:",
+      "explanation": "Un léger sourire erra — «лёгкая улыбка блуждала (скользнула)»; le nouveau venu — «вновь прибывший».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Mon nom, articula-t-il lentement est inscrit sur le col de mon vêtement,",
+      "pronunciation": "— мо́̃ но́̃, артикюла-ти́ль ла̃тма́̃ э́ э̃скри́ сю́р лё́ ко́ль дё́ мо́̃ вэтма́̃,",
+      "translation": "— Моё имя, — медленно произнёс он, написано на воротнике моей одежды,",
+      "explanation": "Articula-t-il lentement — «медленно произнёс он»; est inscrit sur le col — «написано на воротнике».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je suis le policeman 416…",
+      "pronunciation": "жё́ сюи́ лё́ полисма́н ка́тр са́̃ сэ́з…",
+      "translation": "я полисмен 416…",
+      "explanation": "Je suis le policeman 416 — «я полисмен номер 416»; число читается «quatre cent seize».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Au tour de Fantômas de sourire.",
+      "pronunciation": "о́ ту́р дё́ фа̃тома́ дё́ сури́р.",
+      "translation": "Теперь настал черёд Фантомаса улыбнуться.",
+      "explanation": "Au tour de Fantômas de sourire — «теперь очередь Фантомаса улыбнуться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mais soudain, il rendit à sa physionomie son air d’impassibilité hautaine :",
+      "pronunciation": "мэ́ суде́̃, и́ль ра̃ди́ а́ са́ физьономи́ со́̃ э́р дэ̃пасибилите́ отэ́н :",
+      "translation": "Но вдруг он вернул своему лицу выражение надменной невозмутимости:",
+      "explanation": "Mais soudain — «но вдруг»; il rendit à sa physionomie son air d’impassibilité hautaine — «вернул лицу вид надменной невозмутимости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Le gardien rentra dans la cellule,",
+      "pronunciation": "лё́ гардье́̃ ра̃тра́ да́̃ ля́ сэлю́ль,",
+      "translation": "Стражник вернулся в камеру,",
+      "explanation": "Rentra dans la cellule — passé simple: «вернулся в камеру».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "il apporta un jeu de cartes, puis il se retira :",
+      "pronunciation": "и́ль апорта́ э́̃ жё́ дё́ ка́рт, пюи́ и́ль сё́ рётира́ :",
+      "translation": "принёс колоду карт и затем удалился:",
+      "explanation": "Il apporta un jeu de cartes — «принёс колоду карт»; puis il se retira — «затем удалился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "De nouveau, les deux hommes étaient seuls.",
+      "pronunciation": "дё́ нуво́, лэ́ дё́ о́м этэ́ сё́ль.",
+      "translation": "Снова двое мужчин остались одни.",
+      "explanation": "De nouveau — «снова»; les deux hommes étaient seuls — «двое мужчин были одни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Quelques instants ils se regardèrent encore en silence :",
+      "pronunciation": "кэ́лк э̃ста́̃ и́ль сё́ рёгардэ́р а̃ко́р а́̃ сила́̃с :",
+      "translation": "Несколько мгновений они ещё молча смотрели друг на друга:",
+      "explanation": "Quelques instants — «несколько мгновений»; se regardèrent encore en silence — «ещё молча посмотрели друг на друга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "ils étaient l’un et l’autre affreusement pâles.",
+      "pronunciation": "и́ль этэ́ лэ́̃ э́ ло́тр афрёзма́̃ па́л.",
+      "translation": "оба были ужасно бледны.",
+      "explanation": "L’un et l’autre — «и тот и другой, оба»; affreusement pâles — «ужасно бледные».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Garrick cependant, surmontant son émotion,",
+      "pronunciation": "га́рик сёпа̃да́̃, сюрмо̃та́̃ со́̃ эмосьо́̃,",
+      "translation": "Гаррик между тем, преодолевая волнение,",
+      "explanation": "Garrick cependant — «Гаррик между тем»; surmontant son émotion — «преодолевая своё волнение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "se disposait à faire les honneurs de sa cellule.",
+      "pronunciation": "сё́ диспозэ́ а́ фэ́р лэ́ оне́р дё́ са́ сэлю́ль.",
+      "translation": "собирался исполнить обязанности хозяина камеры.",
+      "explanation": "Se disposait à — «собирался»; faire les honneurs de sa cellule — «принять гостя как хозяин камеры».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Avant de s’installer sur le bord de son hamac,",
+      "pronunciation": "ава́̃ дё́ сэ̃стале́ сю́р лё́ бо́р дё́ со́̃ ама́к,",
+      "translation": "Прежде чем усесться на край своего гамака,",
+      "explanation": "Avant de + инфинитив — «прежде чем»; s’installer sur le bord de son hamac — «усесться на край гамака».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "il plaça l’escabeau, le montra au policeman.",
+      "pronunciation": "и́ль пласа́ лэскабо́, лё́ мо̃тра́ о́ полисма́н.",
+      "translation": "он поставил табурет и показал его полисмену.",
+      "explanation": "Il plaça l’escabeau — «он поставил табурет»; le montra au policeman — «показал его полисмену».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Asseyez-vous, dit-il, je vous en prie…",
+      "pronunciation": "— асейе-ву́, ди-ти́ль, жё́ ву́ а́̃ при́…",
+      "translation": "— Садитесь, — сказал он, — прошу вас…",
+      "explanation": "Asseyez-vous — повелительное наклонение: «садитесь»; je vous en prie — «прошу вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Sans mot dire le 416, posa à terre son casque en cuir bouilli,",
+      "pronunciation": "са́̃ мо́ ди́р лё́ ка́тр са́̃ сэ́з, поза́ а́ тэ́р со́̃ ка́ск а́̃ кюи́р буйи́,",
+      "translation": "Молча 416-й положил на пол свой шлем из вываренной кожи,",
+      "explanation": "Sans mot dire — «не говоря ни слова»; posa à terre son casque en cuir bouilli — «положил на пол шлем из вываренной кожи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "lâcha un cran de son ceinturon, et accepta l’offre du prisonnier…",
+      "pronunciation": "лаша́ э́̃ кра́̃ дё́ со́̃ сэ̃тюро́̃, э́ аксэпта́ ло́фр дю́ призонье́…",
+      "translation": "ослабил ремень на одну дырку и принял предложение узника…",
+      "explanation": "Lâcha un cran de son ceinturon — «ослабил ремень на одну дырку»; accepta l’offre du prisonnier — «принял предложение заключённого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Fantômas reprit : — Nous n’avons rien à nous dire, n’est-ce pas ?",
+      "pronunciation": "фа̃тома́ рёпри́ : — ну́ наво́̃ рье́̃ а́ ну́ ди́р, нэ́с па́ ?",
+      "translation": "Фантомас продолжил: — Нам нечего сказать друг другу, не так ли?",
+      "explanation": "Reprit — passé simple: «продолжил»; Nous n’avons rien à nous dire — «нам нечего друг другу сказать»; n’est-ce pas ? — «не так ли?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Par conséquent, jouons… D’une main qui ne tremblait pas,",
+      "pronunciation": "па́р ко̃сека́̃, жуо́̃… дю́н ме́̃ ки́ нё́ тра̃блэ́ па́,",
+      "translation": "Следовательно, будем играть… Не дрогнувшей рукой",
+      "explanation": "Par conséquent, jouons — «следовательно, играем (давайте играть)»; d’une main qui ne tremblait pas — «рукой, которая не дрожала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "il étala le jeu de cartes devant son partenaire.",
+      "pronunciation": "и́ль этала́ лё́ жё́ дё́ ка́рт дёва́̃ со́̃ партёнэ́р.",
+      "translation": "он разложил колоду карт перед своим партнёром.",
+      "explanation": "Il étala le jeu de cartes — «разложил колоду карт»; devant son partenaire — «перед партнёром».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "accepta": [
+      "аксэпта́",
+      "принял"
+    ],
+    "affreusement": [
+      "афрёзма́̃",
+      "ужасно"
+    ],
+    "air": [
+      "э́р",
+      "вид, выражение"
+    ],
+    "apporta": [
+      "апорта́",
+      "принёс"
+    ],
+    "articula-t-il": [
+      "артикюла-ти́ль",
+      "произнёс он"
+    ],
+    "asseyez-vous": [
+      "асейе-ву́",
+      "садитесь"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде; avant de — прежде чем"
+    ],
+    "bord": [
+      "бо́р",
+      "край"
+    ],
+    "bouilli": [
+      "буйи́",
+      "вываренный"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "casque": [
+      "ка́ск",
+      "шлем"
+    ],
+    "ceinturon": [
+      "сэ̃тюро́̃",
+      "поясной ремень"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "col": [
+      "ко́ль",
+      "воротник"
+    ],
+    "conséquent": [
+      "ко̃сека́̃",
+      "следовательно; par conséquent — следовательно"
+    ],
+    "cran": [
+      "кра́̃",
+      "зубец, дырка (на ремне)"
+    ],
+    "cuir": [
+      "кюи́р",
+      "кожа"
+    ],
+    "d'impassibilité": [
+      "дэ̃пасибилите́",
+      "de + impassibilité; невозмутимость"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; с"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dire": [
+      "ди́р",
+      "говорить"
+    ],
+    "disposait": [
+      "диспозэ́",
+      "собирался"
+    ],
+    "dit-il": [
+      "ди-ти́ль",
+      "сказал он"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara-t-il": [
+      "деклара-ти́ль",
+      "заявил он"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "erra": [
+      "эра́",
+      "блуждала"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "hamac": [
+      "ама́к",
+      "гамак"
+    ],
+    "hautaine": [
+      "отэ́н",
+      "надменный"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "honneurs": [
+      "оне́р",
+      "почести; faire les honneurs — встречать как хозяин"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "inscrit": [
+      "э̃скри́",
+      "написано"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeu": [
+      "жё́",
+      "игра; jeu de cartes — колода карт"
+    ],
+    "jouons": [
+      "жуо́̃",
+      "играем"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'entretien": [
+      "ла̃трётье́̃",
+      "l’ + entretien; разговор"
+    ],
+    "l'escabeau": [
+      "лэскабо́",
+      "l’ + escabeau; табурет"
+    ],
+    "l'offre": [
+      "ло́фр",
+      "l’ + offre; предложение"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lâcha": [
+      "лаша́",
+      "ослабил"
+    ],
+    "lèvres": [
+      "лэ́вр",
+      "губы"
+    ],
+    "léger": [
+      "леже́",
+      "лёгкий"
+    ],
+    "main": [
+      "ме́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "montra": [
+      "мо̃тра́",
+      "показал"
+    ],
+    "mot": [
+      "мо́",
+      "слово; sans mot dire — молча"
+    ],
+    "n'avons": [
+      "наво́̃",
+      "n’ + avons; не имеем"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "n’est-ce pas — не так ли"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый; nouveau venu — вновь прибывший"
+    ],
+    "par": [
+      "па́р",
+      "по"
+    ],
+    "partenaire": [
+      "партёнэ́р",
+      "партнёр"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "physionomie": [
+      "физьономи́",
+      "выражение лица"
+    ],
+    "plaça": [
+      "пласа́",
+      "поставил"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "posa": [
+      "поза́",
+      "положил"
+    ],
+    "prie": [
+      "при́",
+      "прошу; je vous en prie — прошу вас"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "заключённый"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pâles": [
+      "па́л",
+      "бледные"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "regardèrent": [
+      "рёгардэ́р",
+      "посмотрели"
+    ],
+    "rendit": [
+      "ра̃ди́",
+      "вернул"
+    ],
+    "rentra": [
+      "ра̃тра́",
+      "вернулся"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "retira": [
+      "рётира́",
+      "удалился"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "rompit": [
+      "ро̃пи́",
+      "нарушил, прервал"
+    ],
+    "s'installer": [
+      "сэ̃стале́",
+      "s’ + installer; усесться"
+    ],
+    "sa": [
+      "са́",
+      "его (жен. р.)"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "seuls": [
+      "сё́ль",
+      "одни"
+    ],
+    "silence": [
+      "сила́̃с",
+      "молчание"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка; улыбнуться"
+    ],
+    "suis": [
+      "сюи́",
+      "есть (я)"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surmontant": [
+      "сюрмо̃та́̃",
+      "преодолевая"
+    ],
+    "terre": [
+      "тэ́р",
+      "земля; à terre — на пол"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; au tour de — теперь очередь"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожала"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "venu": [
+      "вёню́",
+      "пришедший"
+    ],
+    "votre": [
+      "во́тр",
+      "ваше"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vêtement": [
+      "вэтма́̃",
+      "одежда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "étala": [
+      "этала́",
+      "разложил"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "soudain",
+      "pronunciation": "суде́̃",
+      "translation": "вдруг",
+      "reversePrompt": "Вдруг, внезапно; наречие.",
+      "reverseAnswer": "soudain"
+    },
+    {
+      "original": "hautaine",
+      "pronunciation": "отэ́н",
+      "translation": "надменный",
+      "reversePrompt": "Надменная, высокомерная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "hautaine"
+    },
+    {
+      "original": "physionomie",
+      "pronunciation": "физьономи́",
+      "translation": "выражение лица",
+      "reversePrompt": "Выражение лица, облик; существительное женского рода, единственное число.",
+      "reverseAnswer": "physionomie"
+    },
+    {
+      "original": "affreusement",
+      "pronunciation": "афрёзма́̃",
+      "translation": "ужасно",
+      "reversePrompt": "Ужасно, страшно; наречие.",
+      "reverseAnswer": "affreusement"
+    },
+    {
+      "original": "surmontant",
+      "pronunciation": "сюрмо̃та́̃",
+      "translation": "преодолевая",
+      "reversePrompt": "Преодолевая, превозмогая; participe présent.",
+      "reverseAnswer": "surmontant"
+    },
+    {
+      "original": "hamac",
+      "pronunciation": "ама́к",
+      "translation": "гамак",
+      "reversePrompt": "Гамак, подвесная койка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "hamac"
+    },
+    {
+      "original": "casque",
+      "pronunciation": "ка́ск",
+      "translation": "шлем",
+      "reversePrompt": "Шлем, каска; существительное мужского рода, единственное число.",
+      "reverseAnswer": "casque"
+    },
+    {
+      "original": "bouilli",
+      "pronunciation": "буйи́",
+      "translation": "вываренный",
+      "reversePrompt": "Вываренная, проваренная (о коже); причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "bouilli"
+    },
+    {
+      "original": "ceinturon",
+      "pronunciation": "сэ̃тюро́̃",
+      "translation": "поясной ремень",
+      "reversePrompt": "Широкий поясной ремень; существительное мужского рода, единственное число.",
+      "reverseAnswer": "ceinturon"
+    },
+    {
+      "original": "tremblait",
+      "pronunciation": "тра̃блэ́",
+      "translation": "дрожала",
+      "reversePrompt": "Дрожала; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "tremblait"
+    }
+  ],
+  "editorialExceptions": []
+}
