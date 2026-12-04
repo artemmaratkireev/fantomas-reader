@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 8802,
+    "end": 9720
+  },
+  "connectionNotes": [
+    "c’est son regard, ce sont ses yeux… je les reconnaîtrais entre mille…",
+    "et c’est pourquoi je ne crois pas en Garrick,",
+    "Mme Garrick a disparu volontairement, par jalousie.",
+    "Tom Bob, par suite, est innocent du meurtre inexistant de sa femme…",
+    "Жюв заявляет, что не верит в Гаррика, потому что у него взгляд Фантомаса. Бандит машинально опускает глаза и просит выслушать: о нём ходят две версии. По первой, судебной, заключённый — доктор Гаррик, убивший жену ради любовницы Франсуазы Лемерсье. По второй, версии полиции, Гаррик — сыщик Том Боб, а его жена исчезла добровольно из ревности."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et c’est pourquoi je ne crois pas en Garrick,",
+      "pronunciation": "э́ сэ́ пуркуа́ жё́ нё́ кру́а па́ а́̃ га́рик,",
+      "translation": "и вот почему я не верю в Гаррика,",
+      "explanation": "Et c’est pourquoi — «и вот почему»; je ne crois pas en Garrick — «я не верю в Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pas plus que je n’ai cru à tant d’autres personnages,",
+      "pronunciation": "па́ плю́ кё́ жё́ нэ́ крю́ а́ та́̃ до́тр пэрсона́ж,",
+      "translation": "так же как не верил во множество других персонажей,",
+      "explanation": "Pas plus que je n’ai cru à tant d’autres personnages — «не больше, чем я верил во стольких других персонажей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "sitôt que je me suis rendu compte",
+      "pronunciation": "сито́ кё́ жё́ мё́ сюи́ ра̃дю́ ко́̃т",
+      "translation": "как только я осознал,",
+      "explanation": "Sitôt que — «как только»; je me suis rendu compte — «я отдал себе отчёт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que ces autres personnages – comme d’ailleurs Garrick –",
+      "pronunciation": "кё́ сэ́ о́тр пэрсона́ж – ко́м дайё́р га́рик –",
+      "translation": "что эти другие персонажи — как, впрочем, и Гаррик —",
+      "explanation": "Ces autres personnages — «эти другие персонажи»; comme d’ailleurs Garrick — «как, впрочем, и Гаррик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "avaient le regard de Fantômas…",
+      "pronunciation": "авэ́ лё́ рёга́р дё́ фа̃тома́…",
+      "translation": "имели взгляд Фантомаса…",
+      "explanation": "Avaient le regard de Fantômas — imparfait: «имели взгляд Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Machinalement le bandit baissa les yeux.",
+      "pronunciation": "машина́льма̃ лё́ ба̃ди́ бэса́ лэ́ йё́.",
+      "translation": "Бандит машинально опустил глаза.",
+      "explanation": "Machinalement — «машинально»; baissa les yeux — passé simple: «опустил глаза».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Juve, supplia-t-il, laissez mon regard…",
+      "pronunciation": "— жю́в, сюплиа-ти́ль, лэсе́ мо́̃ рёга́р…",
+      "translation": "— Жюв, — взмолился он, — оставьте мой взгляд…",
+      "explanation": "Supplia-t-il — passé simple: «взмолился он»; laissez mon regard — «оставьте мой взгляд».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "ne vous en préoccupez pas et tenez…",
+      "pronunciation": "нё́ ву́ а́̃ прэокюпе́ па́ э́ тёне́…",
+      "translation": "не беспокойтесь о нём и послушайте…",
+      "explanation": "Ne vous en préoccupez pas — «не беспокойтесь об этом»; tenez — «послушайте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "écoutez plutôt ceci :",
+      "pronunciation": "экуте́ плюто́ сёси́ :",
+      "translation": "выслушайте лучше вот что:",
+      "explanation": "Écoutez plutôt ceci — «слушайте лучше вот это».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Deux versions opposées se sont accréditées à mon sujet",
+      "pronunciation": "дё́ вэрсьо́̃ опозе́ сё́ со́̃ акредите́ а́ мо́̃ сюже́",
+      "translation": "Две противоположные версии обо мне распространились,",
+      "explanation": "Deux versions opposées se sont accréditées — «две противоположные версии получили хождение»; à mon sujet — «обо мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "depuis que je végète dans cette prison,",
+      "pronunciation": "дёпюи́ кё́ жё́ веже́т да́̃ сэ́т призо́̃,",
+      "translation": "с тех пор как я прозябаю в этой тюрьме,",
+      "explanation": "Depuis que je végète dans cette prison — «с тех пор как я прозябаю в этой тюрьме».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et que j’y végète innocent…",
+      "pronunciation": "э́ кё́ жи́ веже́т иноса́̃…",
+      "translation": "и прозябаю невиновным…",
+      "explanation": "Et que j’y végète innocent — «и что я прозябаю здесь невиновным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "La première, celle de la magistrature et du public,",
+      "pronunciation": "ля́ прёмье́р, сэ́ль дё́ ля́ мажистрату́р э́ дю́ пюбли́к,",
+      "translation": "Первая — мнение магистратуры и публики,",
+      "explanation": "La première, celle de la magistrature et du public — «первая — версия судебной власти и публики».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "à savoir que le personnage enfermé dans cette cellule",
+      "pronunciation": "а́ савуа́р кё́ лё́ пэрсона́ж а̃фэрме́ да́̃ сэ́т сэлю́ль",
+      "translation": "а именно, что человек, запертый в этой камере,",
+      "explanation": "À savoir que — «а именно, что»; le personnage enfermé dans cette cellule — «лицо, запертое в этой камере».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "est purement et simplement le docteur Garrick,",
+      "pronunciation": "э́ пюрма́̃ э́ сэ̃плёма́̃ лё́ доктё́р га́рик,",
+      "translation": "— просто-напросто доктор Гаррик,",
+      "explanation": "Est purement et simplement le docteur Garrick — «просто-напросто доктор Гаррик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "coupable d’avoir assassiné sa femme",
+      "pronunciation": "купа́бль давуа́р асасине́ са́ фа́м",
+      "translation": "виновный в убийстве своей жены",
+      "explanation": "Coupable d’avoir assassiné sa femme — «виновный в том, что убил жену».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "pour s’enfuir avec sa maîtresse, Françoise Lemercier…",
+      "pronunciation": "пу́р са̃фюи́р авэ́к са́ мэтрэ́с, фра̃суа́з лёмэрсье́…",
+      "translation": "ради бегства с любовницей, Франсуазой Лемерсье…",
+      "explanation": "Pour s’enfuir avec sa maîtresse — «чтобы бежать с любовницей»; Françoise Lemercier — «Франсуаза Лемерсье».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "L’autre opinion, celle de la police,",
+      "pronunciation": "ло́тр опиньо́̃, сэ́ль дё́ ля́ поли́с,",
+      "translation": "Другое мнение — полиции,",
+      "explanation": "L’autre opinion, celle de la police — «другое мнение — мнение полиции».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "des détectives, membres du Conseil des Cinq,",
+      "pronunciation": "дэ́ детэкти́в, ма́̃бр дю́ ко̃сэ́й дэ́ се́̃к,",
+      "translation": "сыщиков, членов Совета пяти, —",
+      "explanation": "Des détectives, membres du Conseil des Cinq — «сыщиков, членов Совета пяти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "la voici : le docteur Garrick",
+      "pronunciation": "ля́ вуаси́ : лё́ доктё́р га́рик",
+      "translation": "вот оно: доктор Гаррик",
+      "explanation": "La voici — «вот оно»; le docteur Garrick — «доктор Гаррик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "est le détective Tom Bob ;",
+      "pronunciation": "э́ лё́ детэкти́в то́м бо́б ;",
+      "translation": "— это сыщик Том Боб;",
+      "explanation": "Est le détective Tom Bob — «есть сыщик Том Боб».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Mme Garrick a disparu volontairement, par jalousie.",
+      "pronunciation": "ма́дам га́рик а́ диспарю́ волонтэрма́̃, па́р жалузи́.",
+      "translation": "мадам Гаррик исчезла добровольно, из ревности.",
+      "explanation": "Mme (madame) Garrick a disparu volontairement — «госпожа Гаррик исчезла добровольно»; par jalousie — «из ревности».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет, у неё"
+    ],
+    "accréditées": [
+      "акредите́",
+      "распространились"
+    ],
+    "assassiné": [
+      "асасине́",
+      "убил"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "baissa": [
+      "бэса́",
+      "опустил"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ceci": [
+      "сёси́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та, которая"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cinq": [
+      "се́̃к",
+      "пять"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт; se rendre compte — осознавать"
+    ],
+    "conseil": [
+      "ко̃сэ́й",
+      "совет"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновный"
+    ],
+    "crois": [
+      "кру́а",
+      "верю"
+    ],
+    "cru": [
+      "крю́",
+      "поверил"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'autres": [
+      "до́тр",
+      "de + autres; других"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; в том, что"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "disparu": [
+      "диспарю́",
+      "исчезла"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "détectives": [
+      "детэкти́в",
+      "сыщики"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfermé": [
+      "а̃фэрме́",
+      "запертый"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "femme": [
+      "фа́м",
+      "жена"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "j'y": [
+      "жи́",
+      "je + y; там"
+    ],
+    "jalousie": [
+      "жалузи́",
+      "ревность"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissez": [
+      "лэсе́",
+      "оставьте"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "machinalement": [
+      "машина́льма̃",
+      "машинально"
+    ],
+    "magistrature": [
+      "мажистрату́р",
+      "судебная власть"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "me": [
+      "мё́",
+      "себе, меня"
+    ],
+    "membres": [
+      "ма́̃бр",
+      "члены"
+    ],
+    "mme": [
+      "ма́дам",
+      "мадам"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "n'ai": [
+      "нэ́",
+      "n’ + ai; не имею"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "opinion": [
+      "опиньо́̃",
+      "мнение"
+    ],
+    "opposées": [
+      "опозе́",
+      "противоположные"
+    ],
+    "par": [
+      "па́р",
+      "из-за"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas plus que — не больше, чем"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж"
+    ],
+    "personnages": [
+      "пэрсона́ж",
+      "персонажи"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "plutôt": [
+      "плюто́",
+      "лучше"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему; c’est pourquoi — вот почему"
+    ],
+    "première": [
+      "прёмье́р",
+      "первая"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "préoccupez": [
+      "прэокюпе́",
+      "заботьтесь"
+    ],
+    "public": [
+      "пюбли́к",
+      "публика"
+    ],
+    "purement": [
+      "пюрма́̃",
+      "чисто"
+    ],
+    "que": [
+      "кё́",
+      "что; чем"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "rendu": [
+      "ра̃дю́",
+      "отдал; rendu compte — осознал"
+    ],
+    "s'enfuir": [
+      "са̃фюи́р",
+      "s’ + enfuir; бежать"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать; à savoir — а именно"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "simplement": [
+      "сэ̃плёма́̃",
+      "просто"
+    ],
+    "sitôt": [
+      "сито́",
+      "как только"
+    ],
+    "sont": [
+      "со́̃",
+      "есть (они)"
+    ],
+    "suis": [
+      "сюи́",
+      "есть (я)"
+    ],
+    "sujet": [
+      "сюже́",
+      "предмет; à mon sujet — обо мне"
+    ],
+    "supplia-t-il": [
+      "сюплиа-ти́ль",
+      "взмолился он"
+    ],
+    "tant": [
+      "та́̃",
+      "столько"
+    ],
+    "tenez": [
+      "тёне́",
+      "послушайте, держите"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "versions": [
+      "вэрсьо́̃",
+      "версии"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "volontairement": [
+      "волонтэрма́̃",
+      "добровольно"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "végète": [
+      "веже́т",
+      "прозябаю"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écoutez": [
+      "экуте́",
+      "слушайте"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "baissa",
+      "pronunciation": "бэса́",
+      "translation": "опустил",
+      "reversePrompt": "Опустил, понизил; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "baissa"
+    },
+    {
+      "original": "préoccupez",
+      "pronunciation": "прэокюпе́",
+      "translation": "беспокойтесь",
+      "reversePrompt": "Беспокойтесь, заботьтесь; impératif, 2-е лицо мн. числа (se préoccuper).",
+      "reverseAnswer": "préoccupez"
+    },
+    {
+      "original": "opposées",
+      "pronunciation": "опозе́",
+      "translation": "противоположные",
+      "reversePrompt": "Противоположные; причастие-прилагательное женского рода, множественное число.",
+      "reverseAnswer": "opposées"
+    },
+    {
+      "original": "accréditées",
+      "pronunciation": "акредите́",
+      "translation": "распространились",
+      "reversePrompt": "Получили хождение, закрепились; participe passé, женский род, множественное число.",
+      "reverseAnswer": "accréditées"
+    },
+    {
+      "original": "végète",
+      "pronunciation": "веже́т",
+      "translation": "прозябаю",
+      "reversePrompt": "Прозябаю, влачу существование; présent, 1-е лицо ед. числа.",
+      "reverseAnswer": "végète"
+    },
+    {
+      "original": "magistrature",
+      "pronunciation": "мажистрату́р",
+      "translation": "магистратура",
+      "reversePrompt": "Судебная власть, магистратура; существительное женского рода, единственное число.",
+      "reverseAnswer": "magistrature"
+    },
+    {
+      "original": "enfermé",
+      "pronunciation": "а̃фэрме́",
+      "translation": "запертый",
+      "reversePrompt": "Запертый, заключённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "enfermé"
+    },
+    {
+      "original": "coupable",
+      "pronunciation": "купа́бль",
+      "translation": "виновный",
+      "reversePrompt": "Виновный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "coupable"
+    },
+    {
+      "original": "maîtresse",
+      "pronunciation": "мэтрэ́с",
+      "translation": "любовница",
+      "reversePrompt": "Любовница; существительное женского рода, единственное число.",
+      "reverseAnswer": "maîtresse"
+    },
+    {
+      "original": "jalousie",
+      "pronunciation": "жалузи́",
+      "translation": "ревность",
+      "reversePrompt": "Ревность; существительное женского рода, единственное число.",
+      "reverseAnswer": "jalousie"
+    }
+  ],
+  "editorialExceptions": []
+}
