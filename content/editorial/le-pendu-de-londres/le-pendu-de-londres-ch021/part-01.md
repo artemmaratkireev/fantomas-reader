@@ -121,7 +121,7 @@ l’autorité supérieure vient d’ordonner qu’il passera plusieurs heures av
 #### Translation
 высшее начальство только что приказало, чтобы он провёл с вами несколько часов.
 #### Explanation
-L’autorité supérieure — «высшая власть»; vient d’ordonner — «только что приказала» (venir de + инфинитив); passera — futur: «провёдет».
+L’autorité supérieure — «высшая власть»; vient d’ordonner — «только что приказала» (venir de + инфинитив); passera — futur: «проведёт».
 ### Fragment 10
 #### Scene Break Before This Fragment
 No
@@ -170,13 +170,13 @@ Le petit jour — «рассвет, первый свет»; qui perçait à tra
 #### Scene Break Before This Fragment
 No
 #### Original
-— Salut, murmura Garrick d’une voix qu’il s’eforçait de rendre forte,
+— Salut, murmura Garrick d’une voix qu’il s’efforçait de rendre forte,
 #### Pronunciation
 — салю́, мюрмюра́ га́рик дю́н вуа́ ки́ль сэфорсэ́ дё́ ра́̃др фо́рт,
 #### Translation
 — Привет, — пробормотал Гаррик голосом, который он старался сделать громким,
 #### Explanation
-Murmura Garrick — «пробормотал Гаррик»; d’une voix qu’il s’eforçait de rendre forte — «голосом, который он старался сделать сильным».
+Murmura Garrick — «пробормотал Гаррик»; d’une voix qu’il s’efforçait de rendre forte — «голосом, который он старался сделать сильным».
 ### Fragment 15
 #### Scene Break Before This Fragment
 No
@@ -602,7 +602,7 @@ passera
 #### Pronunciation
 пасёра́
 #### Contextual Meaning
-провёдет
+проведёт
 ### Hint 49
 #### Source Form
 plusieurs
@@ -857,7 +857,7 @@ voix
 голос
 ### Hint 85
 #### Source Form
-s’eforçait
+s’efforçait
 #### Pronunciation
 сэфорсэ́
 #### Contextual Meaning
