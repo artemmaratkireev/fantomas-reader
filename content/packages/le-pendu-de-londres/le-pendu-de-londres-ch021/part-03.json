@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 2401,
+    "end": 3542
+  },
+  "connectionNotes": [
+    "il étala le jeu de cartes devant son partenaire.",
+    "Les deux hommes en silence coupèrent pour savoir qui donnerait.",
+    "— Nous sommes quittes, s’écria Fantômas…",
+    "— Nous ne faisons que commencer, la lutte s’engage, il est difficile de prévoir quelle en sera l’issue…",
+    "Жребий выпадает полисмену, он сдаёт и переворачивает короля пик; Гаррик не удерживается от возгласа удивления. Играют первую партию: полисмен берёт две взятки, затем заключённый берёт три. Фантомас объявляет, что они квиты."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les deux hommes en silence coupèrent pour savoir qui donnerait. Le sort désigna le policeman.",
+      "pronunciation": "лэ́ дё́ о́м а́̃ сила́̃с купэ́р пу́р савуа́р ки́ донрэ́. лё́ со́р дезиньа́ лё́ полисма́н.",
+      "translation": "Двое мужчин молча разрезали колоду, чтобы узнать, кто будет сдавать. Жребий указал на полисмена.",
+      "explanation": "Coupèrent pour savoir qui donnerait — «разрезали, чтобы узнать, кто будет сдавать»; le sort désigna — passé simple: «жребий указал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "D’une main qui ne tremblait pas non plus,",
+      "pronunciation": "дю́н ме́̃ ки́ нё́ тра̃блэ́ па́ но́̃ плю́,",
+      "translation": "Не дрожавшей и на этот раз рукой",
+      "explanation": "D’une main qui ne tremblait pas non plus — «рукой, которая тоже не дрожала»; non plus — «тоже не».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "celui-ci distribua les cartes. Il retourna le roi.",
+      "pronunciation": "сёлюи-си́ дистрибюа́ лэ́ ка́рт. и́ль рётурна́ лё́ руа́.",
+      "translation": "тот раздал карты. Он перевернул короля.",
+      "explanation": "Celui-ci — «этот последний (полисмен)»; distribua les cartes — «раздал карты»; il retourna le roi — «перевернул короля» (козырь).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Garrick ne put s’empêcher de pousser une exclamation de surprise :",
+      "pronunciation": "га́рик нё́ пю́ са̃пеше́ дё́ пусе́ ю́н экскламасьо́̃ дё́ сюрпри́з :",
+      "translation": "Гаррик не удержался от возгласа удивления:",
+      "explanation": "Ne put s’empêcher de + инфинитив — «не смог удержаться, чтобы»; pousser une exclamation de surprise — «издать возглас удивления».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Mes compliments fit-il, vous avez de la chance,",
+      "pronunciation": "— мэ́ ко̃плима́̃ фи-ти́ль, ву́ аве́ дё́ ля́ ша́̃с,",
+      "translation": "— Мои поздравления, — сказал он, — вам везёт,",
+      "explanation": "Mes compliments — «мои поздравления»; fit-il — «сказал он»; vous avez de la chance — «вам везёт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "le roi et le roi de pique… mes compliments vous dis-je…",
+      "pronunciation": "лё́ руа́ э́ лё́ руа́ дё́ пи́к… мэ́ ко̃плима́̃ ву́ ди́-ж…",
+      "translation": "король и король пик… мои поздравления, говорю вам…",
+      "explanation": "Le roi et le roi de pique — «король и король пик»; vous dis-je — «говорю вам» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le policeman considéra son jeu sans rien dire.",
+      "pronunciation": "лё́ полисма́н ко̃сидера́ со́̃ жё́ са́̃ рье́̃ ди́р.",
+      "translation": "Полисмен рассмотрел свои карты, ничего не сказав.",
+      "explanation": "Considéra son jeu — «рассмотрел свои карты»; sans rien dire — «ничего не говоря».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "C’était à Garrick de commencer.",
+      "pronunciation": "сэтэ́ а́ га́рик дё́ комса́̃.",
+      "translation": "Гаррику предстояло начинать.",
+      "explanation": "C’était à Garrick de commencer — «начинать предстояло Гаррику».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "À ses attaques, le « 416 » répondit",
+      "pronunciation": "а́ сэ́ ата́к, лё́ « ка́тр са́̃ сэ́з » репо̃ди́",
+      "translation": "На его атаки «416-й» ответил,",
+      "explanation": "À ses attaques — «на его атаки (ходы)»; répondit — passé simple: «ответил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "en faisant les deux levées avec la dame et le valet d’atout.",
+      "pronunciation": "а́̃ фёза́̃ лэ́ дё́ лёве́ авэ́к ля́ да́м э́ лё́ вале́ дату́.",
+      "translation": "взяв две взятки дамой и козырным валетом.",
+      "explanation": "En faisant les deux levées — «беря две взятки»; la dame et le valet d’atout — «дамой и козырным валетом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Garrick, hochant la tête, grommelait de brefs monosyllabes :",
+      "pronunciation": "га́рик, оша́̃ ля́ тэ́т, громлэ́ дё́ брэ́ф моносила́б :",
+      "translation": "Гаррик, кивая головой, бормотал короткие односложные слова:",
+      "explanation": "Hochant la tête — «кивая головой»; grommelait de brefs monosyllabes — «ворчал короткие односложные слова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Bon… bien, pas mal… vous allez peut-être faire le point…",
+      "pronunciation": "— бо́̃… бье́̃, па́ ма́ль… ву́ але́ пёт-э́тр фэ́р лё́ пуэ́̃…",
+      "translation": "— Хорошо… ладно, неплохо… вы, пожалуй, подведёте итог…",
+      "explanation": "Pas mal — «неплохо»; vous allez peut-être faire le point — «вы, может быть, подведёте итог».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "vous avez sans doute encore beaucoup d’atouts, policeman ?…",
+      "pronunciation": "ву́ аве́ са́̃ ду́т а̃ко́р боку́ дату́, полисма́н ?…",
+      "translation": "у вас, вероятно, ещё много козырей, полисмен?…",
+      "explanation": "Sans doute — «вероятно»; encore beaucoup d’atouts — «ещё много козырей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Mais à l’invite du « 416 » qui jetait une dame de cœur,",
+      "pronunciation": "мэ́ а́ лэ̃ви́т дю́ « ка́тр са́̃ сэ́з » ки́ жётэ́ ю́н да́м дё́ кё́р,",
+      "translation": "Но на заход «416-го», бросившего даму червей,",
+      "explanation": "Mais à l’invite du « 416 » — «на заход «416-го»»; qui jetait une dame de cœur — «который бросал даму червей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "le prisonnier répondait en prenant avec le huit de pique,",
+      "pronunciation": "лё́ призонье́ репо̃дэ́ а́̃ прёна́̃ авэ́к лё́ юи́т дё́ пи́к,",
+      "translation": "узник отвечал, беря восьмёркой пик,",
+      "explanation": "Le prisonnier répondait — imparfait: «отвечал»; en prenant avec le huit de pique — «беря восьмёркой пик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "puis, coup sur coup,",
+      "pronunciation": "пюи́, ку́ сю́р ку́,",
+      "translation": "затем, раз за разом,",
+      "explanation": "Puis, coup sur coup — «затем, подряд, один за другим».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "possédant encore le neuf d’atout et le dix,",
+      "pronunciation": "поседа́̃ а̃ко́р лё́ нё́ф дату́ э́ лё́ ди́с,",
+      "translation": "имея ещё девятку козырей и десятку,",
+      "explanation": "Possédant encore le neuf d’atout et le dix — «имея ещё козырную девятку и десятку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "il s’assura les deux dernières levées.",
+      "pronunciation": "и́ль сасюра́ лэ́ дё́ дэрнье́р лёве́.",
+      "translation": "он обеспечил себе две последние взятки.",
+      "explanation": "Il s’assura — passé simple: «обеспечил себе»; les deux dernières levées — «две последние взятки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Cela lui en faisait trois en tout.",
+      "pronunciation": "сёла́ люи́ а́̃ фёзэ́ труа́ а́̃ ту́.",
+      "translation": "Это дало ему всего три взятки.",
+      "explanation": "Cela lui en faisait trois en tout — «это давало ему всего три (взятки)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Si le policeman marquait un point pour avoir retourné le roi,",
+      "pronunciation": "си́ лё́ полисма́н маркэ́ э́̃ пуэ́̃ пу́р авуа́р рётурне́ лё́ руа́,",
+      "translation": "Если полисмен набрал очко за то, что перевернул короля,",
+      "explanation": "Si le policeman marquait un point — «если полисмен набирал очко»; pour avoir retourné le roi — «за то, что перевернул короля».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "le condamné en marquait un autre pour avoir gagné la première manche.",
+      "pronunciation": "лё́ ко̃дане́ а́̃ маркэ́ э́̃ о́тр пу́р авуа́р ганье́ ля́ прёмье́р ма́̃ш.",
+      "translation": "то осуждённый набрал другое за выигранную первую партию.",
+      "explanation": "Le condamné en marquait un autre — «осуждённый набирал другое»; pour avoir gagné la première manche — «за выигранную первую партию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Nous sommes quittes, s’écria Fantômas…",
+      "pronunciation": "— ну́ со́м ки́т, сэкрья́ фа̃тома́…",
+      "translation": "— Мы квиты, — воскликнул Фантомас…",
+      "explanation": "Nous sommes quittes — «мы квиты»; s’écria — passé simple: «воскликнул».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "allez": [
+      "але́",
+      "вы собираетесь"
+    ],
+    "attaques": [
+      "ата́к",
+      "ходы (атаки)"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; pour avoir — за то, что"
+    ],
+    "beaucoup": [
+      "боку́",
+      "много"
+    ],
+    "bien": [
+      "бье́̃",
+      "ладно"
+    ],
+    "bon": [
+      "бо́̃",
+      "хорошо"
+    ],
+    "brefs": [
+      "брэ́ф",
+      "короткие"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celui-ci": [
+      "сёлюи-си́",
+      "этот (последний)"
+    ],
+    "chance": [
+      "ша́̃с",
+      "удача"
+    ],
+    "commencer": [
+      "комса́̃",
+      "начинать"
+    ],
+    "compliments": [
+      "ко̃плима́̃",
+      "поздравления"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "considéra": [
+      "ко̃сидера́",
+      "рассмотрел"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup sur coup — подряд"
+    ],
+    "coupèrent": [
+      "купэ́р",
+      "разрезали (колоду)"
+    ],
+    "cœur": [
+      "кё́р",
+      "червы (масть); сердце"
+    ],
+    "d'atout": [
+      "дату́",
+      "de + atout; козырной"
+    ],
+    "d'atouts": [
+      "дату́",
+      "de + atouts; козырей"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; с"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernières": [
+      "дэрнье́р",
+      "последние"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "говорить"
+    ],
+    "dis-je": [
+      "ди́-ж",
+      "говорю я"
+    ],
+    "distribua": [
+      "дистрибюа́",
+      "раздал"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "donnerait": [
+      "донрэ́",
+      "будет сдавать"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désigna": [
+      "дезиньа́",
+      "указал, назначил"
+    ],
+    "en": [
+      "а́̃",
+      "в; en faisant — делая; en tout — всего"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exclamation": [
+      "экскламасьо́̃",
+      "возглас"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire le point — подвести итог"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делало"
+    ],
+    "faisant": [
+      "фёза́̃",
+      "делая"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fit-il": [
+      "фи-ти́ль",
+      "сказал он"
+    ],
+    "gagné": [
+      "ганье́",
+      "выиграл"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "grommelait": [
+      "громлэ́",
+      "ворчал"
+    ],
+    "hochant": [
+      "оша́̃",
+      "кивая"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "jetait": [
+      "жётэ́",
+      "бросал"
+    ],
+    "jeu": [
+      "жё́",
+      "игра; карты на руках"
+    ],
+    "l'invite": [
+      "лэ̃ви́т",
+      "l’ + invite; приглашение, заход"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "levées": [
+      "лёве́",
+      "взятки"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "main": [
+      "ме́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "manche": [
+      "ма́̃ш",
+      "партия, раунд"
+    ],
+    "marquait": [
+      "маркэ́",
+      "набирал (очко)"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "monosyllabes": [
+      "моносила́б",
+      "односложные слова"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "neuf": [
+      "нё́ф",
+      "девять"
+    ],
+    "non": [
+      "но́̃",
+      "не; non plus — тоже не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas mal — неплохо"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "может быть"
+    ],
+    "pique": [
+      "пи́к",
+      "пики (масть)"
+    ],
+    "plus": [
+      "плю́",
+      "больше; non plus — тоже не"
+    ],
+    "point": [
+      "пуэ́̃",
+      "очко; итог"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "possédant": [
+      "поседа́̃",
+      "имея"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для; pour avoir — за то, что"
+    ],
+    "pousser": [
+      "пусе́",
+      "издать"
+    ],
+    "première": [
+      "прёмье́р",
+      "первая"
+    ],
+    "prenant": [
+      "прёна́̃",
+      "беря"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "заключённый"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "put": [
+      "пю́",
+      "смог; ne put s’empêcher de — не удержался"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "quittes": [
+      "ки́т",
+      "квиты"
+    ],
+    "retourna": [
+      "рётурна́",
+      "перевернул"
+    ],
+    "retourné": [
+      "рётурне́",
+      "перевернул"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "roi": [
+      "руа́",
+      "король"
+    ],
+    "répondait": [
+      "репо̃дэ́",
+      "отвечал"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "s'assura": [
+      "сасюра́",
+      "s’ + assura; обеспечил себе"
+    ],
+    "s'empêcher": [
+      "са̃пеше́",
+      "s’ + empêcher; удержаться"
+    ],
+    "s'écria": [
+      "сэкрья́",
+      "s’ + écria; воскликнул"
+    ],
+    "sans": [
+      "са́̃",
+      "без; sans doute — вероятно"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silence": [
+      "сила́̃с",
+      "молчание"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sort": [
+      "со́р",
+      "жребий"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surprise": [
+      "сюрпри́з",
+      "удивление"
+    ],
+    "tout": [
+      "ту́",
+      "всё; en tout — всего"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожала"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "valet": [
+      "вале́",
+      "валет"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "désigna",
+      "pronunciation": "дезиньа́",
+      "translation": "указал",
+      "reversePrompt": "Указал, назначил; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "désigna"
+    },
+    {
+      "original": "exclamation",
+      "pronunciation": "экскламасьо́̃",
+      "translation": "возглас",
+      "reversePrompt": "Возглас, восклицание; существительное женского рода, единственное число.",
+      "reverseAnswer": "exclamation"
+    },
+    {
+      "original": "hochant",
+      "pronunciation": "оша́̃",
+      "translation": "кивая",
+      "reversePrompt": "Кивая (головой); participe présent.",
+      "reverseAnswer": "hochant"
+    },
+    {
+      "original": "grommelait",
+      "pronunciation": "громлэ́",
+      "translation": "ворчал",
+      "reversePrompt": "Ворчал, бормотал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "grommelait"
+    },
+    {
+      "original": "monosyllabes",
+      "pronunciation": "моносила́б",
+      "translation": "односложные слова",
+      "reversePrompt": "Односложные слова; существительное мужского рода, множественное число.",
+      "reverseAnswer": "monosyllabes"
+    },
+    {
+      "original": "levées",
+      "pronunciation": "лёве́",
+      "translation": "взятки",
+      "reversePrompt": "Взятки (в картах); существительное женского рода, множественное число.",
+      "reverseAnswer": "levées"
+    },
+    {
+      "original": "valet",
+      "pronunciation": "вале́",
+      "translation": "валет",
+      "reversePrompt": "Валет (карта); существительное мужского рода, единственное число.",
+      "reverseAnswer": "valet"
+    },
+    {
+      "original": "manche",
+      "pronunciation": "ма́̃ш",
+      "translation": "партия",
+      "reversePrompt": "Партия, раунд игры; существительное женского рода, единственное число.",
+      "reverseAnswer": "manche"
+    },
+    {
+      "original": "quittes",
+      "pronunciation": "ки́т",
+      "translation": "квиты",
+      "reversePrompt": "Квиты; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "quittes"
+    },
+    {
+      "original": "pique",
+      "pronunciation": "пи́к",
+      "translation": "пики",
+      "reversePrompt": "Пики (масть); существительное мужского рода, единственное число.",
+      "reverseAnswer": "pique"
+    }
+  ],
+  "editorialExceptions": []
+}
