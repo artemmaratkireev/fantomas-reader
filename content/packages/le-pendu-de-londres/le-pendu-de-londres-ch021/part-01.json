@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 0,
+    "end": 1275
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "C’était le lendemain matin, dix heures sonnaient…",
+    "l’un devant l’autre, se mesurant du regard.",
+    "Fantômas rompit l’entretien :",
+    "Наутро тюремщик приводит к Фантомасу, живущему в камере под именем Гаррика, полисмена, чтобы тот его развлекал и играл с ним в карты. Фантомас вздрагивает при виде крепкого полисмена, но молчит. Стражник уходит за колодой карт, и осуждённый с полисменом остаются лицом к лицу."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "C’était le lendemain matin, dix heures sonnaient…",
+      "pronunciation": "сэтэ́ лё́ ла̃дёмэ́̃ матэ́̃, ди́с ё́р сонэ́…",
+      "translation": "Было утро следующего дня, пробило десять часов…",
+      "explanation": "C’était le lendemain matin — «это было на следующее утро»; dix heures sonnaient — imparfait: «били десять часов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Garrick, annonça le gardien, en ouvrant la porte de la cellule",
+      "pronunciation": "— га́рик, ано̃са́ лё́ гардье́̃, а́̃ увра́̃ ля́ по́рт дё́ ля́ сэлю́ль",
+      "translation": "— Гаррик, — объявил стражник, открывая дверь камеры,",
+      "explanation": "Annonça le gardien — «объявил стражник» (passé simple); en ouvrant la porte — «открывая дверь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "dans laquelle vivait Fantômas depuis de longues semaines déjà,",
+      "pronunciation": "да́̃ лякэ́ль вивэ́ фа̃тома́ дёпюи́ дё́ ло́̃г сёмэ́н деже́,",
+      "translation": "в которой Фантомас жил уже много недель,",
+      "explanation": "Dans laquelle vivait Fantômas — «в которой жил Фантомас»; depuis de longues semaines déjà — «уже много недель».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Garrick, je vous amène un compagnon pour vous distraire…",
+      "pronunciation": "га́рик, жё́ ву́ амэ́н э́̃ ко̃панье́̃ пу́р ву́ дистрэ́р…",
+      "translation": "Гаррик, я привожу вам товарища, чтобы вас развлечь…",
+      "explanation": "Je vous amène un compagnon — «я привожу вам спутника»; pour vous distraire — «чтобы вас развлечь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Fantômas eut un sursaut.",
+      "pronunciation": "фа̃тома́ ю́ э́̃ сюрсо́.",
+      "translation": "Фантомас вздрогнул.",
+      "explanation": "Eut un sursaut — passé simple: «вздрогнул».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Derrière le gardien apparaissait la silhouette robuste et majestueuse d’un policeman…",
+      "pronunciation": "дерье́р лё́ гардье́̃ апарэсэ́ ля́ силуэ́т робю́ст э́ мажестюё́з дэ́̃ полисма́н…",
+      "translation": "Позади стражника появился крепкий и величественный силуэт полисмена…",
+      "explanation": "Derrière le gardien apparaissait — imparfait: «позади стражника появлялся»; la silhouette robuste et majestueuse — «крепкий и величественный силуэт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le gardien poursuivit :",
+      "pronunciation": "лё́ гардье́̃ пурсюиви́ :",
+      "translation": "Стражник продолжил:",
+      "explanation": "Poursuivit — passé simple: «продолжил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Un compagnon pour vous distraire, Garrick,",
+      "pronunciation": "— э́̃ ко̃панье́̃ пу́р ву́ дистрэ́р, га́рик,",
+      "translation": "— Товарищ, чтобы вас развлечь, Гаррик,",
+      "explanation": "Un compagnon pour vous distraire — повтор слов стражника: «товарищ, чтобы вас развлечь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "l’autorité supérieure vient d’ordonner qu’il passera plusieurs heures avec vous.",
+      "pronunciation": "лоторите́ сюперьё́р вье́̃ дордонне́ ки́ль пасёра́ плюзьё́р ё́р авэ́к ву́.",
+      "translation": "высшее начальство только что приказало, чтобы он провёл с вами несколько часов.",
+      "explanation": "L’autorité supérieure — «высшая власть»; vient d’ordonner — «только что приказала» (venir de + инфинитив); passera — futur: «проведёт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Vous êtes autorisé à jouer aux cartes, le policeman est d’ailleurs grand amateur…",
+      "pronunciation": "ву́ э́т оторизе́ а́ жуэ́ о́ ка́рт, лё́ полисма́н э́ дайё́р гра́̃ аматё́р…",
+      "translation": "Вам разрешено играть в карты, полисмен, впрочем, большой любитель…",
+      "explanation": "Vous êtes autorisé à jouer — «вам разрешено играть»; d’ailleurs — «впрочем»; grand amateur — «большой любитель».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Fantômas ne bronchait toujours pas.",
+      "pronunciation": "фа̃тома́ нё́ бро̃шэ́ тужу́р па́.",
+      "translation": "Фантомас всё ещё не шевелился.",
+      "explanation": "Ne bronchait toujours pas — imparfait: «всё ещё не шевелился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le policeman pendant le discours du gardien s’était lentement introduit dans la cellule.",
+      "pronunciation": "лё́ полисма́н па̃да́̃ лё́ диску́р дю́ гардье́̃ сэтэ́ ла̃тма́̃ э̃тродюи́ да́̃ ля́ сэлю́ль.",
+      "translation": "Пока стражник говорил, полисмен медленно вошёл в камеру.",
+      "explanation": "Pendant le discours du gardien — «во время речи стражника»; s’était lentement introduit — plus-que-parfait: «медленно вошёл».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Le petit jour qui perçait à travers le vitrail dépoli, l’éclairait en plein visage.",
+      "pronunciation": "лё́ пёти́ жу́р ки́ пэрсэ́ а́ травэ́р лё́ витра́й деполи́, лэклэрэ́ а́̃ пле́̃ виза́ж.",
+      "translation": "Рассветный свет, пробивавшийся сквозь матовый витраж, освещал его прямо в лицо.",
+      "explanation": "Le petit jour — «рассвет, первый свет»; qui perçait à travers — «пробивавшийся сквозь»; l’éclairait en plein visage — «освещал прямо в лицо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Salut, murmura Garrick d’une voix qu’il s’efforçait de rendre forte,",
+      "pronunciation": "— салю́, мюрмюра́ га́рик дю́н вуа́ ки́ль сэфорсэ́ дё́ ра́̃др фо́рт,",
+      "translation": "— Привет, — пробормотал Гаррик голосом, который он старался сделать громким,",
+      "explanation": "Murmura Garrick — «пробормотал Гаррик»; d’une voix qu’il s’efforçait de rendre forte — «голосом, который он старался сделать сильным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "afin de dissimuler son émotion…",
+      "pronunciation": "афэ́̃ дё́ дисимюле́ со́̃ эмосьо́̃…",
+      "translation": "чтобы скрыть своё волнение…",
+      "explanation": "Afin de + инфинитив — «чтобы»; dissimuler son émotion — «скрыть своё волнение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Salut, répondit le policeman…",
+      "pronunciation": "— салю́, репо̃ди́ лё́ полисма́н…",
+      "translation": "— Привет, — ответил полисмен…",
+      "explanation": "Répondit — passé simple: «ответил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Le gardien cependant avait fait mine de sortir :",
+      "pronunciation": "лё́ гардье́̃ сёпа̃да́̃ авэ́ фэ́ ми́н дё́ сорти́р :",
+      "translation": "Стражник между тем сделал вид, что уходит:",
+      "explanation": "Avait fait mine de sortir — plus-que-parfait: «сделал вид, что выходит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Je n’ai plus qu’à vous laisser, déclara-t-il… Puis il ajouta :",
+      "pronunciation": "— жё́ нэ́ плю́ ка́ ву́ лэсе́, деклара-ти́ль… пюи́ и́ль ажута́ :",
+      "translation": "— Мне остаётся только оставить вас, — заявил он… Затем добавил:",
+      "explanation": "Je n’ai plus qu’à vous laisser — «мне остаётся лишь вас оставить»; déclara-t-il — «заявил он»; puis il ajouta — «затем добавил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Ah ! j’allais oublier le plus important… le jeu de cartes…",
+      "pronunciation": "— а́ ! жалэ́ убли́е лё́ плю́ э̃порта́̃… лё́ жё́ дё́ ка́рт…",
+      "translation": "— Ах! Я чуть не забыл самое важное… колоду карт…",
+      "explanation": "J’allais oublier — «я чуть не забыл» (aller + инфинитив в imparfait); le plus important — «самое важное»; le jeu de cartes — «колода карт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "excusez-moi je reviens dans une seconde… Le brave homme sortit.",
+      "pronunciation": "экскюзе-муа́ жё́ рёвье́̃ да́̃ ю́н сёго́̃д… лё́ бра́в о́м сорти́.",
+      "translation": "простите, я вернусь через секунду… Славный человек вышел.",
+      "explanation": "Excusez-moi — «простите»; je reviens dans une seconde — «я вернусь через секунду»; sortit — passé simple: «вышел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Le condamné et le policeman demeuraient en présence immobiles, debout,",
+      "pronunciation": "лё́ ко̃дане́ э́ лё́ полисма́н дёмёрэ́ а́̃ преза́̃с имоби́ль, дёбу́,",
+      "translation": "Осуждённый и полисмен оставались лицом к лицу, неподвижные, стоя,",
+      "explanation": "Demeuraient en présence — «оставались лицом к лицу»; immobiles, debout — «неподвижные, стоя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’un devant l’autre, se mesurant du regard.",
+      "pronunciation": "лэ́̃ дёва́̃ ло́тр, сё́ мёзюра́̃ дю́ рёга́р.",
+      "translation": "друг против друга, меряясь взглядом.",
+      "explanation": "L’un devant l’autre — «друг перед другом»; se mesurant du regard — «меряя друг друга взглядом».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "afin": [
+      "афэ́̃",
+      "чтобы; afin de — чтобы"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ajouta": [
+      "ажута́",
+      "добавил"
+    ],
+    "amateur": [
+      "аматё́р",
+      "любитель"
+    ],
+    "amène": [
+      "амэ́н",
+      "привожу"
+    ],
+    "annonça": [
+      "ано̃са́",
+      "объявил"
+    ],
+    "apparaissait": [
+      "апарэсэ́",
+      "появлялся"
+    ],
+    "autorisé": [
+      "оторизе́",
+      "разрешено"
+    ],
+    "aux": [
+      "о́",
+      "à + les; в"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "brave": [
+      "бра́в",
+      "славный"
+    ],
+    "bronchait": [
+      "бро̃шэ́",
+      "шевелился"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это было"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "спутник"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'ordonner": [
+      "дордонне́",
+      "de + ordonner; приказать"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одного"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; с"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "debout": [
+      "дёбу́",
+      "стоя"
+    ],
+    "demeuraient": [
+      "дёмёрэ́",
+      "оставались"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже"
+    ],
+    "derrière": [
+      "дерье́р",
+      "позади"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "discours": [
+      "диску́р",
+      "речь"
+    ],
+    "dissimuler": [
+      "дисимюле́",
+      "скрыть"
+    ],
+    "distraire": [
+      "дистрэ́р",
+      "развлечь"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara-t-il": [
+      "деклара-ти́ль",
+      "заявил он"
+    ],
+    "déjà": [
+      "деже́",
+      "уже"
+    ],
+    "dépoli": [
+      "деполи́",
+      "матовый"
+    ],
+    "en": [
+      "а́̃",
+      "в; en ouvrant — открывая"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел; eut un sursaut — вздрогнул"
+    ],
+    "excusez-moi": [
+      "экскюзе-муа́",
+      "простите"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; faire mine de — сделать вид"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "forte": [
+      "фо́рт",
+      "сильным"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "immobiles": [
+      "имоби́ль",
+      "неподвижные"
+    ],
+    "important": [
+      "э̃порта́̃",
+      "важный"
+    ],
+    "introduit": [
+      "э̃тродюи́",
+      "вошёл"
+    ],
+    "j'allais": [
+      "жалэ́",
+      "я собирался"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeu": [
+      "жё́",
+      "игра; jeu de cartes — колода карт"
+    ],
+    "jouer": [
+      "жуэ́",
+      "играть"
+    ],
+    "jour": [
+      "жу́р",
+      "день; petit jour — рассвет"
+    ],
+    "l'autorité": [
+      "лоторите́",
+      "l’ + autorité; власть"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "l'éclairait": [
+      "лэклэрэ́",
+      "l’ + éclairait; освещал его"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "оставить"
+    ],
+    "laquelle": [
+      "лякэ́ль",
+      "в которой"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lendemain": [
+      "ла̃дёмэ́̃",
+      "следующий день"
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "longues": [
+      "ло́̃г",
+      "долгие"
+    ],
+    "majestueuse": [
+      "мажестюё́з",
+      "величественный"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "mesurant": [
+      "мёзюра́̃",
+      "меряя"
+    ],
+    "mine": [
+      "ми́н",
+      "вид; faire mine de — сделать вид, что"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "пробормотал"
+    ],
+    "n'ai": [
+      "нэ́",
+      "n’ + ai; не имею"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "oublier": [
+      "убли́е",
+      "забыть"
+    ],
+    "ouvrant": [
+      "увра́̃",
+      "открывая"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passera": [
+      "пасёра́",
+      "проведёт"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "во время"
+    ],
+    "perçait": [
+      "пэрсэ́",
+      "пробивался"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький; petit jour — рассвет"
+    ],
+    "plein": [
+      "пле́̃",
+      "полный; en plein visage — прямо в лицо"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne… plus que — только"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие; en présence — лицом к лицу"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; только"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "сделать"
+    ],
+    "reviens": [
+      "рёвье́̃",
+      "возвращаюсь"
+    ],
+    "robuste": [
+      "робю́ст",
+      "крепкий"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "s'efforçait": [
+      "сэфорсэ́",
+      "старался"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "salut": [
+      "салю́",
+      "привет"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "seconde": [
+      "сёго́̃д",
+      "секунда"
+    ],
+    "semaines": [
+      "сёмэ́н",
+      "недели"
+    ],
+    "silhouette": [
+      "силуэ́т",
+      "силуэт"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sonnaient": [
+      "сонэ́",
+      "били"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "sortit": [
+      "сорти́",
+      "вышел"
+    ],
+    "supérieure": [
+      "сюперьё́р",
+      "высшая"
+    ],
+    "sursaut": [
+      "сюрсо́",
+      "вздрагивание"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всё ещё"
+    ],
+    "travers": [
+      "травэ́р",
+      "поперёк; à travers — сквозь"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vient": [
+      "вье́̃",
+      "приходит; vient de — только что"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "vitrail": [
+      "витра́й",
+      "витраж"
+    ],
+    "vivait": [
+      "вивэ́",
+      "жил"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "lendemain",
+      "pronunciation": "ла̃дёмэ́̃",
+      "translation": "следующий день",
+      "reversePrompt": "Следующий день; существительное мужского рода, единственное число.",
+      "reverseAnswer": "lendemain"
+    },
+    {
+      "original": "sonnaient",
+      "pronunciation": "сонэ́",
+      "translation": "били",
+      "reversePrompt": "Били (о часах); imparfait, 3-е лицо мн. числа.",
+      "reverseAnswer": "sonnaient"
+    },
+    {
+      "original": "sursaut",
+      "pronunciation": "сюрсо́",
+      "translation": "вздрагивание",
+      "reversePrompt": "Вздрагивание, внезапный толчок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "sursaut"
+    },
+    {
+      "original": "majestueuse",
+      "pronunciation": "мажестюё́з",
+      "translation": "величественный",
+      "reversePrompt": "Величественный; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "majestueuse"
+    },
+    {
+      "original": "l’autorité",
+      "pronunciation": "лоторите́",
+      "translation": "власть",
+      "reversePrompt": "Власть, начальство; существительное женского рода, единственное число.",
+      "reverseAnswer": "l’autorité"
+    },
+    {
+      "original": "bronchait",
+      "pronunciation": "бро̃шэ́",
+      "translation": "шевелился",
+      "reversePrompt": "Шевелился, роптал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "bronchait"
+    },
+    {
+      "original": "vitrail",
+      "pronunciation": "витра́й",
+      "translation": "витраж",
+      "reversePrompt": "Витраж, цветное окно; существительное мужского рода, единственное число.",
+      "reverseAnswer": "vitrail"
+    },
+    {
+      "original": "dissimuler",
+      "pronunciation": "дисимюле́",
+      "translation": "скрыть",
+      "reversePrompt": "Скрыть, утаить; инфинитив.",
+      "reverseAnswer": "dissimuler"
+    },
+    {
+      "original": "immobiles",
+      "pronunciation": "имоби́ль",
+      "translation": "неподвижные",
+      "reversePrompt": "Неподвижные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "immobiles"
+    },
+    {
+      "original": "mesurant",
+      "pronunciation": "мёзюра́̃",
+      "translation": "меряя",
+      "reversePrompt": "Меряя, измеряя; participe présent.",
+      "reverseAnswer": "mesurant"
+    }
+  ],
+  "editorialExceptions": []
+}
