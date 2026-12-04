@@ -75,10 +75,35 @@ export const chapter19ReverseWords = [
   { original: 'illégalité', translation: 'беззаконие', partNumber: 20 },
 ] as const
 
+// Exact exam words from parts 4-16 of chapter 20 (single-letter-only answers, 20 distinct prompts).
+export const chapter20ReverseWords = [
+  { original: 'eussent', translation: 'имели бы', partNumber: 4 },
+  { original: 'résolu', translation: 'решили', partNumber: 5 },
+  { original: 'devoir', translation: 'долг', partNumber: 7 },
+  { original: 'dévoués', translation: 'преданные', partNumber: 9 },
+  { original: 'certains', translation: 'уверены', partNumber: 10 },
+  { original: 'pendaison', translation: 'повешение', partNumber: 11 },
+  { original: 'prescriptions', translation: 'предписания', partNumber: 11 },
+  { original: 'policiers', translation: 'полицейские', partNumber: 12 },
+  { original: 'longueur', translation: 'длина', partNumber: 12 },
+  { original: 'strangulation', translation: 'удушение', partNumber: 13 },
+  { original: 'supercherie', translation: 'подлог', partNumber: 13 },
+  { original: 'complicité', translation: 'соучастие', partNumber: 13 },
+  { original: 'geôlier', translation: 'тюремщик', partNumber: 14 },
+  { original: 'miséricorde', translation: 'милосердие', partNumber: 14 },
+  { original: 'curieux', translation: 'любопытные', partNumber: 15 },
+  { original: 'effarant', translation: 'ошеломляющий', partNumber: 15 },
+  { original: 'judas', translation: 'глазок', partNumber: 16 },
+  { original: 'machinalement', translation: 'машинально', partNumber: 16 },
+  { original: 'endurci', translation: 'ожесточил', partNumber: 16 },
+  { original: 'caoutchouc', translation: 'каучук', partNumber: 13 },
+] as const
+
 const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
   ['le-pendu-de-londres-ch017', chapter17ReverseWords],
   ['le-pendu-de-londres-ch018', chapter18ReverseWords],
   ['le-pendu-de-londres-ch019', chapter19ReverseWords],
+  ['le-pendu-de-londres-ch020', chapter20ReverseWords],
 ])
 
 export function chapterReverseVocabulary(target: PartVocabulary, parts: readonly PartVocabulary[]): readonly ReverseWord[] {
