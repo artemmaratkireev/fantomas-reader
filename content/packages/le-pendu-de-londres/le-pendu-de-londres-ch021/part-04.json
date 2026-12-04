@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 3543,
+    "end": 4691
+  },
+  "connectionNotes": [
+    "— Nous sommes quittes, s’écria Fantômas…",
+    "— Nous ne faisons que commencer, la lutte s’engage,",
+    "et que vous ne m’échapperez pas.",
+    "D’un regard mauvais, Fantômas considéra l’inspecteur de la Sûreté.",
+    "Фантомас замечает, что они только начинают борьбу, но полисмен перестаёт тасовать карты. Убедившись через глазок, что стражник ушёл, Фантомас отодвигает карты и называет полисмена Жювом. Тот в ответ произносит имя Фантомаса, и Фантомас просит звать его Гарриком. Он иронично хвалит Жюва, и Жюв, выведенный из себя, отвечает, что у него в руках Фантомас."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Nous ne faisons que commencer, la lutte s’engage,",
+      "pronunciation": "— ну́ нё́ фёзо́̃ кё́ комса́̃, ля́ лю́т са̃га́ж,",
+      "translation": "— Мы только начинаем, борьба завязывается,",
+      "explanation": "Nous ne faisons que commencer — «мы только начинаем» (ne… que — «только»); la lutte s’engage — «борьба завязывается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "il est difficile de prévoir quelle en sera l’issue…",
+      "pronunciation": "и́ль э́ дифиси́ль дё́ прэвуа́р кэ́ль а́̃ сёра́ лисю́…",
+      "translation": "трудно предвидеть, каков будет её исход…",
+      "explanation": "Il est difficile de + инфинитив — «трудно (что-то делать)»; quelle en sera l’issue — «каков будет её исход».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Le policeman, toutefois s’arrêtait de mêler les cartes.",
+      "pronunciation": "лё́ полисма́н, тутфуа́ сарэтэ́ дё́ мэле́ лэ́ ка́рт.",
+      "translation": "Полисмен, однако, перестал тасовать карты.",
+      "explanation": "Toutefois — «однако»; s’arrêtait de mêler les cartes — «переставал тасовать карты» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Qu’allait donner son adversaire ?…",
+      "pronunciation": "калэ́ доне́ со́̃ адвэрсэ́р ?…",
+      "translation": "Что собирался разыграть его противник?…",
+      "explanation": "Qu’allait donner son adversaire — «что собирался дать (сыграть) его противник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Celui-ci d’un rapide coup d’œil venait de s’assurer",
+      "pronunciation": "сёлюи-си́ дэ́̃ рапи́д ку́ дё́й вёнэ́ дё́ сасюре́",
+      "translation": "Тот быстрым взглядом только что убедился,",
+      "explanation": "Celui-ci — «этот последний (Фантомас)»; d’un rapide coup d’œil — «быстрым взглядом»; venait de s’assurer — «только что убедился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "par le judas ménagé dans la porte de la cellule",
+      "pronunciation": "па́р лё́ жюда́ менаже́ да́̃ ля́ по́рт дё́ ля́ сэлю́ль",
+      "translation": "через глазок, устроенный в двери камеры,",
+      "explanation": "Par le judas ménagé dans la porte — «через глазок, устроенный в двери».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que le gardien s’était éloigné :",
+      "pronunciation": "кё́ лё́ гардье́̃ сэтэ́ элуанье́ :",
+      "translation": "что стражник ушёл:",
+      "explanation": "Que le gardien s’était éloigné — plus-que-parfait: «что стражник удалился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Fantômas revint vers son partenaire :",
+      "pronunciation": "фа̃тома́ рёвэ́̃ вэ́р со́̃ партёнэ́р :",
+      "translation": "Фантомас повернулся к партнёру:",
+      "explanation": "Revint vers son partenaire — passé simple: «вернулся (повернулся) к партнёру».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Laissons cela, Juve, dit-il,",
+      "pronunciation": "— лэсо́̃ сёла́, жю́в, ди-ти́ль,",
+      "translation": "— Оставим это, Жюв, — сказал он,",
+      "explanation": "Laissons cela — «оставим это»; dit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "en repoussant les cartes d’un geste brusque…",
+      "pronunciation": "а́̃ рёпуса́̃ лэ́ ка́рт дэ́̃ жэ́ст брю́ск…",
+      "translation": "резким жестом отодвигая карты…",
+      "explanation": "En repoussant les cartes d’un geste brusque — «отодвигая карты резким жестом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Le policeman ne cilla pas, il se contenta de prononcer un nom :",
+      "pronunciation": "лё́ полисма́н нё́ сийа́ па́, и́ль сё́ ко̃та̃та́ дё́ проно̃се́ э́̃ но́̃ :",
+      "translation": "Полисмен не моргнул, он лишь произнёс имя:",
+      "explanation": "Ne cilla pas — «не моргнул»; il se contenta de prononcer un nom — «он ограничился тем, что произнёс имя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Fantômas ! — Appelez-moi Garrick, dit l’autre, c’est mon droit, en Angleterre.",
+      "pronunciation": "— фа̃тома́ ! — аплэ-муа́ га́рик, ди́ ло́тр, сэ́ мо́̃ друа́, а́̃ а̃глётэ́р.",
+      "translation": "— Фантомас! — Называйте меня Гарриком, — сказал другой, — это моё право в Англии.",
+      "explanation": "Appelez-moi Garrick — «называйте меня Гарриком»; dit l’autre — «сказал другой»; c’est mon droit — «это моё право».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "D’ailleurs, ici tout le monde me connaît sous ce nom,",
+      "pronunciation": "дайё́р, иси́ ту́ лё́ мо́̃д мё́ конэ́ су́ сё́ но́̃,",
+      "translation": "Впрочем, здесь все знают меня под этим именем,",
+      "explanation": "D’ailleurs — «впрочем»; tout le monde me connaît sous ce nom — «все знают меня под этим именем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il est inutile de m’en donner un autre…",
+      "pronunciation": "и́ль э́ инюти́ль дё́ ма́̃ доне́ э́̃ о́тр…",
+      "translation": "незачем давать мне другое…",
+      "explanation": "Il est inutile de m’en donner un autre — «бесполезно давать мне другое (имя)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Les yeux de Juve flambèrent, puis s’éteignirent. — Soit, dit-il, continuons…",
+      "pronunciation": "лэ́ йё́ дё́ жю́в фла̃бэ́р, пюи́ сэтэньи́р. — суа́, ди-ти́ль, ко̃тинюо́̃…",
+      "translation": "Глаза Жюва вспыхнули и погасли. — Ладно, — сказал он, — продолжим…",
+      "explanation": "Les yeux de Juve flambèrent, puis s’éteignirent — «глаза Жюва вспыхнули, затем погасли»; soit — «ладно»; continuons — «продолжим».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Mais Fantômas s’efforçait d’être aimable : — Juve, déclara-t-il, tous mes compliments.",
+      "pronunciation": "мэ́ фа̃тома́ сэфорсэ́ дэ́тр эма́бль : — жю́в, деклара-ти́ль, ту́с мэ́ ко̃плима́̃.",
+      "translation": "Но Фантомас старался быть любезным: — Жюв, — заявил он, — мои комплименты.",
+      "explanation": "Mais Fantômas s’efforçait d’être aimable — «но Фантомас старался быть любезным»; tous mes compliments — «все мои комплименты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Ce n’est pas mal travaillé du tout. Votre visite m’enchante.",
+      "pronunciation": "сё́ нэ́ па́ ма́ль траваье́ дю́ ту́. во́тр визи́т ма̃ша́̃т.",
+      "translation": "Работа выполнена неплохо. Ваш визит меня радует.",
+      "explanation": "Ce n’est pas mal travaillé du tout — «сработано совсем неплохо»; Votre visite m’enchante — «ваш визит меня восхищает».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Et encore une fois, mes compliments…",
+      "pronunciation": "э́ а̃ко́р ю́н фуа́, мэ́ ко̃плима́̃…",
+      "translation": "И ещё раз мои комплименты…",
+      "explanation": "Et encore une fois — «и ещё раз»; mes compliments — «мои комплименты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Juve, que ce persiflage exaspérait, ne pouvait plus tenir, il éclata :",
+      "pronunciation": "жю́в, кё́ сё́ пэрсифла́ж эгзаспэрэ́, нё́ пувэ́ плю́ тёни́р, и́ль эклата́ :",
+      "translation": "Жюва, которого эта насмешка выводила из себя, терпение покинуло, и он взорвался:",
+      "explanation": "Que ce persiflage exaspérait — «которого эта насмешка раздражала»; ne pouvait plus tenir — «не мог больше терпеть»; il éclata — «он взорвался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Que voulez-vous que je fasse de vos compliments ?",
+      "pronunciation": "— кё́ вулэ-ву́ кё́ жё́ фа́с дё́ во́ ко̃плима́̃ ?",
+      "translation": "— Зачем мне ваши комплименты?",
+      "explanation": "Que voulez-vous que je fasse de vos compliments — «что вы хотите, чтобы я делал с вашими комплиментами»; subjonctif после voulez-vous que.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Je ne sais qu’une chose, c’est que je vous tiens,",
+      "pronunciation": "жё́ нё́ сэ́ кю́н шо́з, сэ́ кё́ жё́ ву́ тье́̃,",
+      "translation": "Я знаю лишь одно: что вы у меня в руках,",
+      "explanation": "Je ne sais qu’une chose — «я знаю лишь одно»; c’est que je vous tiens — «что я вас держу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et que vous ne m’échapperez pas.",
+      "pronunciation": "э́ кё́ ву́ нё́ мешапрэ́ па́.",
+      "translation": "и что вы от меня не ускользнёте.",
+      "explanation": "Et que vous ne m’échapperez pas — futur: «и что вы не ускользнёте от меня»; m’ = me.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "aimable": [
+      "эма́бль",
+      "любезный"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "appelez-moi": [
+      "аплэ-муа́",
+      "называйте меня"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "brusque": [
+      "брю́ск",
+      "резкий"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "celui-ci": [
+      "сёлюи-си́",
+      "этот (последний)"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "cilla": [
+      "сийа́",
+      "моргнул"
+    ],
+    "commencer": [
+      "комса́̃",
+      "начинать"
+    ],
+    "compliments": [
+      "ко̃плима́̃",
+      "поздравления, комплименты"
+    ],
+    "connaît": [
+      "конэ́",
+      "знает"
+    ],
+    "contenta": [
+      "ко̃та̃та́",
+      "ограничился"
+    ],
+    "continuons": [
+      "ко̃тинюо́̃",
+      "продолжим"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup d’œil — взгляд"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; с"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "d'œil": [
+      "дё́й",
+      "de + œil; взгляда"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудно"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dit-il": [
+      "ди-ти́ль",
+      "сказал он"
+    ],
+    "donner": [
+      "доне́",
+      "дать"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du tout — совсем"
+    ],
+    "déclara-t-il": [
+      "деклара-ти́ль",
+      "заявил он"
+    ],
+    "en": [
+      "а́̃",
+      "в; об этом"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exaspérait": [
+      "эгзаспэрэ́",
+      "выводил из себя"
+    ],
+    "faisons": [
+      "фёзо́̃",
+      "делаем"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fasse": [
+      "фа́с",
+      "сделаю"
+    ],
+    "flambèrent": [
+      "фла̃бэ́р",
+      "вспыхнули"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он; il est — есть, это"
+    ],
+    "inutile": [
+      "инюти́ль",
+      "бесполезно"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "judas": [
+      "жюда́",
+      "глазок"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'issue": [
+      "лисю́",
+      "l’ + issue; исход"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laissons": [
+      "лэсо́̃",
+      "оставим"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lutte": [
+      "лю́т",
+      "борьба"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне этого"
+    ],
+    "m'enchante": [
+      "ма̃ша́̃т",
+      "меня восхищает"
+    ],
+    "m'échapperez": [
+      "мешапрэ́",
+      "ускользнёте от меня"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо; pas mal — неплохо"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; tout le monde — все"
+    ],
+    "ménagé": [
+      "менаже́",
+      "устроенный"
+    ],
+    "mêler": [
+      "мэле́",
+      "тасовать"
+    ],
+    "n'est": [
+      "нэ́",
+      "n’ + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "partenaire": [
+      "партёнэ́р",
+      "партнёр"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "persiflage": [
+      "пэрсифла́ж",
+      "насмешка"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne… plus — уже не"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "prononcer": [
+      "проно̃се́",
+      "произнести"
+    ],
+    "prévoir": [
+      "прэвуа́р",
+      "предвидеть"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'allait": [
+      "калэ́",
+      "que + allait; что собирался"
+    ],
+    "qu'une": [
+      "кю́н",
+      "que + une; только одно"
+    ],
+    "que": [
+      "кё́",
+      "что; ne… que — только"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какой"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "repoussant": [
+      "рёпуса́̃",
+      "отодвигая"
+    ],
+    "revint": [
+      "рёвэ́̃",
+      "вернулся"
+    ],
+    "s'arrêtait": [
+      "сарэтэ́",
+      "s’ + arrêtait; остановился"
+    ],
+    "s'assurer": [
+      "сасюре́",
+      "s’ + assurer; убедиться"
+    ],
+    "s'efforçait": [
+      "сэфорсэ́",
+      "старался"
+    ],
+    "s'engage": [
+      "са̃га́ж",
+      "s’ + engage; завязывается"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "s'éteignirent": [
+      "сэтэньи́р",
+      "s’ + éteignirent; погасли"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "soit": [
+      "суа́",
+      "будь так, ладно"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "tenir": [
+      "тёни́р",
+      "терпеть"
+    ],
+    "tiens": [
+      "тье́̃",
+      "держу"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "travaillé": [
+      "траваье́",
+      "сработано"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что; venait de — только что"
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "visite": [
+      "визи́т",
+      "визит"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez-vous": [
+      "вулэ-ву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "éclata": [
+      "эклата́",
+      "взорвался"
+    ],
+    "éloigné": [
+      "элуанье́",
+      "удалился"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "toutefois",
+      "pronunciation": "тутфуа́",
+      "translation": "однако",
+      "reversePrompt": "Однако, тем не менее; наречие.",
+      "reverseAnswer": "toutefois"
+    },
+    {
+      "original": "mêler",
+      "pronunciation": "мэле́",
+      "translation": "тасовать",
+      "reversePrompt": "Тасовать, смешивать; инфинитив.",
+      "reverseAnswer": "mêler"
+    },
+    {
+      "original": "judas",
+      "pronunciation": "жюда́",
+      "translation": "глазок",
+      "reversePrompt": "Глазок в двери; существительное мужского рода, единственное число.",
+      "reverseAnswer": "judas"
+    },
+    {
+      "original": "brusque",
+      "pronunciation": "брю́ск",
+      "translation": "резкий",
+      "reversePrompt": "Резкий, внезапный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "brusque"
+    },
+    {
+      "original": "cilla",
+      "pronunciation": "сийа́",
+      "translation": "моргнул",
+      "reversePrompt": "Моргнул; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "cilla"
+    },
+    {
+      "original": "flambèrent",
+      "pronunciation": "фла̃бэ́р",
+      "translation": "вспыхнули",
+      "reversePrompt": "Вспыхнули, загорелись; passé simple, 3-е лицо мн. числа.",
+      "reverseAnswer": "flambèrent"
+    },
+    {
+      "original": "aimable",
+      "pronunciation": "эма́бль",
+      "translation": "любезный",
+      "reversePrompt": "Любезный, приветливый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "aimable"
+    },
+    {
+      "original": "persiflage",
+      "pronunciation": "пэрсифла́ж",
+      "translation": "насмешка",
+      "reversePrompt": "Насмешка, издёвка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "persiflage"
+    },
+    {
+      "original": "exaspérait",
+      "pronunciation": "эгзаспэрэ́",
+      "translation": "выводил из себя",
+      "reversePrompt": "Раздражал, выводил из себя; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "exaspérait"
+    },
+    {
+      "original": "éclata",
+      "pronunciation": "эклата́",
+      "translation": "взорвался",
+      "reversePrompt": "Взорвался, вспылил; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "éclata"
+    }
+  ],
+  "editorialExceptions": []
+}
