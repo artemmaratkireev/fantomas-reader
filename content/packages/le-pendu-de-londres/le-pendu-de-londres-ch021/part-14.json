@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 13170,
+    "end": 14167
+  },
+  "connectionNotes": [
+    "d’avouer cette défaite à son adversaire ?",
+    "Fantômas d’autre part savait",
+    "avait été pris dans un enchevêtrement d’aventures tel qu’il n’avait pu s’en dégager jusqu’ici.",
+    "Le hasard, quelquefois, fait mal les choses,",
+    "Фантомас понимает, что может рассчитывать на отсрочку от Жюва, лишь предоставив точные сведения о Жероме Фандоре. Судьба журналиста тревожит и самого Фантомаса: он схватил Фандора и держал связанным как заложника, но из-за неожиданного отъезда Франсуазы Лемерсье и случайной задержки на «Виктории» запутался в приключениях и до сих пор не смог вернуться к пленнику."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Fantômas d’autre part savait",
+      "pronunciation": "фа̃тома́ до́тр па́р савэ́",
+      "translation": "Фантомас, с другой стороны, знал,",
+      "explanation": "D’autre part — «с другой стороны»; savait — imparfait: «знал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que s’il pouvait espérer quelque chose de Juve,",
+      "pronunciation": "кё́ си́ль пувэ́ эспере́ кэ́лк шо́з дё́ жю́в,",
+      "translation": "что если он и мог ждать чего-то от Жюва,",
+      "explanation": "S’il pouvait espérer quelque chose de Juve — «если он мог надеяться на что-то от Жюва».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "un délai, un atermoiement quelconque,",
+      "pronunciation": "э́̃ делэ́, э́̃ атэрмуама́̃ кэлко́̃к,",
+      "translation": "отсрочки, какой-нибудь проволочки,",
+      "explanation": "Un délai, un atermoiement quelconque — «отсрочку, любую проволочку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "il ne l’obtiendrait,",
+      "pronunciation": "и́ль нё́ лобтье̃дрэ́,",
+      "translation": "то получил бы её лишь",
+      "explanation": "Il ne l’obtiendrait — conditionnel: «он не получил бы это»; ne… que — ниже.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et ne gagnerait l’indulgence du policier,",
+      "pronunciation": "э́ нё́ ганьрэ́ лэ̃дюльжа́̃с дю́ полисье́,",
+      "translation": "и заслужил бы снисхождение полицейского,",
+      "explanation": "Et ne gagnerait l’indulgence du policier — «и не заслужил бы снисхождения полицейского».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qu’à condition de lui fournir des renseignements précis",
+      "pronunciation": "ка́ ко̃дисьо́̃ дё́ люи́ фурни́р дэ́ раньсэньма́̃ прэси́",
+      "translation": "при условии, что предоставит ему точные сведения",
+      "explanation": "Qu’à condition de lui fournir — «только при условии предоставить ему»; des renseignements précis — «точные сведения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "sur ce qu’était devenu Jérôme Fandor.",
+      "pronunciation": "сю́р сё́ кетэ́ дёвню́ жеро́м фа̃до́р.",
+      "translation": "о том, что стало с Жеромом Фандором.",
+      "explanation": "Sur ce qu’était devenu Jérôme Fandor — «о том, что стало с Жеромом Фандором».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Or le sort du journaliste",
+      "pronunciation": "о́р лё́ со́р дю́ жюрнали́ст",
+      "translation": "Между тем судьба журналиста",
+      "explanation": "Or — «между тем»; le sort du journaliste — «судьба журналиста».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "constituait l’une des plus graves préoccupations",
+      "pronunciation": "ко̃ститюэ́ лю́н дэ́ плю́ гра́в прэокюпасьо́̃",
+      "translation": "была одной из самых серьёзных забот",
+      "explanation": "Constituait l’une des plus graves préoccupations — «составляла одну из самых серьёзных забот».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "du formidable Fantômas…",
+      "pronunciation": "дю́ формида́бль фа̃тома́…",
+      "translation": "грозного Фантомаса…",
+      "explanation": "Du formidable Fantômas — «грозного Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Lui non plus n’avait pas réussi",
+      "pronunciation": "люи́ но́̃ плю́ навэ́ па́ реюси́",
+      "translation": "Ему тоже не удалось",
+      "explanation": "Lui non plus n’avait pas réussi — «ему тоже не удалось» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "à mener à bien le projet qu’il avait médité.",
+      "pronunciation": "а́ мёне́ а́ бье́̃ лё́ прожэ́ ки́ль авэ́ медите́.",
+      "translation": "довести до конца замысел, который он обдумал.",
+      "explanation": "Mener à bien le projet qu’il avait médité — «довести до конца замысел, который он обдумал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Certes il s’était emparé de Jérôme Fandor,",
+      "pronunciation": "сэ́рт и́ль сэтэ́ а̃паре́ дё́ жеро́м фа̃до́р,",
+      "translation": "Конечно, он завладел Жеромом Фандором,",
+      "explanation": "Certes il s’était emparé de — «конечно, он завладел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il l’avait enfermé, ligoté dans un endroit mystérieux.",
+      "pronunciation": "и́ль лавэ́ а̃фэрме́, лиготе́ да́̃ э́̃ а̃друа́ мистерьё́.",
+      "translation": "запер его, связанного, в таинственном месте.",
+      "explanation": "Il l’avait enfermé, ligoté — «запер его связанным»; dans un endroit mystérieux — «в таинственном месте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Fantômas avait annoncé au journaliste",
+      "pronunciation": "фа̃тома́ авэ́ ано̃се́ о́ жюрнали́ст",
+      "translation": "Фантомас объявил журналисту,",
+      "explanation": "Fantômas avait annoncé au journaliste — «Фантомас объявил журналисту».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qu’il le conservait désormais comme otage,",
+      "pronunciation": "ки́ль лё́ ко̃сэрвэ́ дезормэ́ ко́м ота́ж,",
+      "translation": "что отныне держит его как заложника",
+      "explanation": "Qu’il le conservait désormais comme otage — «что отныне держит его как заложника».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et le conserverait jusqu’au jour",
+      "pronunciation": "э́ лё́ ко̃сэрврэ́ жюско́ жу́р",
+      "translation": "и будет держать вплоть до того дня,",
+      "explanation": "Et le conserverait jusqu’au jour — conditionnel: «и будет держать до того дня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "où il n’aurait plus besoin de lui.",
+      "pronunciation": "у́ и́ль норэ́ плю́ бёзуэ́̃ дё́ люи́.",
+      "translation": "когда он ему больше не понадобится.",
+      "explanation": "Où il n’aurait plus besoin de lui — «когда он больше не будет нуждаться в нём».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Mais voici que, par suite du départ inopiné de Françoise Lemercier,",
+      "pronunciation": "мэ́ вуаси́ кё́, па́р сюи́т дю́ депа́р инопине́ дё́ фра̃суа́з лёмэрсье́,",
+      "translation": "Но вот из-за неожиданного отъезда Франсуазы Лемерсье,",
+      "explanation": "Mais voici que — «но вот»; par suite du départ inopiné — «вследствие неожиданного отъезда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "trompée par la découverte de ce maudit journal canadien,",
+      "pronunciation": "тро̃пе́ па́р ля́ декуве́рт дё́ сё́ моди́ жюрна́ль канадье́̃,",
+      "translation": "обманутой находкой этой проклятой канадской газеты,",
+      "explanation": "Trompée par la découverte — «введённой в заблуждение находкой»; ce maudit journal canadien — «эта проклятая канадская газета».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Fantômas parti à sa recherche et fortuitement obligé de rester à bord du Victoria,",
+      "pronunciation": "фа̃тома́ парти́ а́ са́ рёшэ́рш э́ фортюитма́̃ оближе́ дё́ рэсте́ а́ бо́р дю́ викториа́,",
+      "translation": "Фантомас, отправившийся на её поиски и случайно вынужденный остаться на борту «Виктории»,",
+      "explanation": "Parti à sa recherche — «уехавший на её поиски»; fortuitement obligé de rester à bord du Victoria — «случайно вынужденный остаться на борту «Виктории»».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "avait été pris dans un enchevêtrement d’aventures tel qu’il n’avait pu s’en dégager jusqu’ici.",
+      "pronunciation": "авэ́ этэ́ при́ да́̃ э́̃ а̃шёвэтрёма́̃ дава̃тю́р тэ́ль ки́ль навэ́ пю́ са́̃ дегаже́ жюски́си.",
+      "translation": "запутался в таком клубке приключений, что до сих пор не смог выбраться.",
+      "explanation": "Avait été pris dans un enchevêtrement d’aventures — «попал в путаницу приключений»; tel qu’il n’avait pu s’en dégager — «такую, что не смог выбраться».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "annoncé": [
+      "ано̃се́",
+      "объявил"
+    ],
+    "atermoiement": [
+      "атэрмуама́̃",
+      "проволочка"
+    ],
+    "au": [
+      "о́",
+      "к, в"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; mener à bien — довести до конца"
+    ],
+    "bord": [
+      "бо́р",
+      "борт"
+    ],
+    "canadien": [
+      "канадье́̃",
+      "канадская"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "condition": [
+      "ко̃дисьо́̃",
+      "условие"
+    ],
+    "conservait": [
+      "ко̃сэрвэ́",
+      "держал бы"
+    ],
+    "conserverait": [
+      "ко̃сэрврэ́",
+      "будет держать"
+    ],
+    "constituait": [
+      "ко̃ститюэ́",
+      "составляла"
+    ],
+    "d'autre": [
+      "до́тр",
+      "d’ + autre; d’autre part — с другой стороны"
+    ],
+    "d'aventures": [
+      "дава̃тю́р",
+      "de + aventures; приключений"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devenu": [
+      "дёвню́",
+      "стало (с ним)"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "découverte": [
+      "декуве́рт",
+      "открытие"
+    ],
+    "dégager": [
+      "дегаже́",
+      "выбраться"
+    ],
+    "délai": [
+      "делэ́",
+      "отсрочка"
+    ],
+    "départ": [
+      "депа́р",
+      "отъезд"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "emparé": [
+      "а̃паре́",
+      "завладел"
+    ],
+    "enchevêtrement": [
+      "а̃шёвэтрёма́̃",
+      "путаница"
+    ],
+    "endroit": [
+      "а̃друа́",
+      "место"
+    ],
+    "enfermé": [
+      "а̃фэрме́",
+      "запер"
+    ],
+    "espérer": [
+      "эспере́",
+      "надеяться"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "formidable": [
+      "формида́бль",
+      "грозный"
+    ],
+    "fortuitement": [
+      "фортюитма́̃",
+      "случайно"
+    ],
+    "fournir": [
+      "фурни́р",
+      "предоставить"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gagnerait": [
+      "ганьрэ́",
+      "заслужил бы"
+    ],
+    "graves": [
+      "гра́в",
+      "серьёзные"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inopiné": [
+      "инопине́",
+      "неожиданный"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "journal": [
+      "жюрна́ль",
+      "газета"
+    ],
+    "journaliste": [
+      "жюрнали́ст",
+      "журналист"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "вплоть до"
+    ],
+    "jusqu'ici": [
+      "жюски́си",
+      "до сих пор"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "l’ + avait; его (имел)"
+    ],
+    "l'indulgence": [
+      "лэ̃дюльжа́̃с",
+      "l’ + indulgence; снисхождение"
+    ],
+    "l'obtiendrait": [
+      "лобтье̃дрэ́",
+      "l’ + obtiendrait; получил бы это"
+    ],
+    "l'une": [
+      "лю́н",
+      "l’ + une; одна"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "ligoté": [
+      "лиготе́",
+      "связал"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maudit": [
+      "моди́",
+      "проклятый"
+    ],
+    "mener": [
+      "мёне́",
+      "вести"
+    ],
+    "mystérieux": [
+      "мистерьё́",
+      "таинственный"
+    ],
+    "médité": [
+      "медите́",
+      "обдумал"
+    ],
+    "n'aurait": [
+      "норэ́",
+      "n’ + aurait; не имел бы"
+    ],
+    "n'avait": [
+      "навэ́",
+      "n’ + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "obligé": [
+      "оближе́",
+      "вынужден"
+    ],
+    "or": [
+      "о́р",
+      "итак"
+    ],
+    "otage": [
+      "ота́ж",
+      "заложник"
+    ],
+    "où": [
+      "у́",
+      "когда; где"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "part": [
+      "па́р",
+      "часть"
+    ],
+    "parti": [
+      "парти́",
+      "уехавший"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "больше; plus graves — самых серьёзных"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "pris": [
+      "при́",
+      "захвачен"
+    ],
+    "projet": [
+      "прожэ́",
+      "замысел"
+    ],
+    "précis": [
+      "прэси́",
+      "точные"
+    ],
+    "préoccupations": [
+      "прэокюпасьо́̃",
+      "заботы"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "qu'à": [
+      "ка́",
+      "ne… que + à; только при"
+    ],
+    "qu'était": [
+      "кетэ́",
+      "que + était; что стало"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelconque": [
+      "кэлко́̃к",
+      "какой-нибудь"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-то"
+    ],
+    "recherche": [
+      "рёшэ́рш",
+      "поиск"
+    ],
+    "renseignements": [
+      "раньсэньма́̃",
+      "сведения"
+    ],
+    "rester": [
+      "рэсте́",
+      "остаться"
+    ],
+    "réussi": [
+      "реюси́",
+      "удалось"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; из этого"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "sort": [
+      "со́р",
+      "судьба"
+    ],
+    "suite": [
+      "сюи́т",
+      "следствие; par suite de — вследствие"
+    ],
+    "sur": [
+      "сю́р",
+      "о, на"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такой"
+    ],
+    "trompée": [
+      "тро̃пе́",
+      "обманутая"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "victoria": [
+      "викториа́",
+      "«Виктория»"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "été": [
+      "этэ́",
+      "был (прич.)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "atermoiement",
+      "pronunciation": "атэрмуама́̃",
+      "translation": "проволочка",
+      "reversePrompt": "Проволочка, отсрочка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "atermoiement"
+    },
+    {
+      "original": "renseignements",
+      "pronunciation": "раньсэньма́̃",
+      "translation": "сведения",
+      "reversePrompt": "Сведения, справки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "renseignements"
+    },
+    {
+      "original": "médité",
+      "pronunciation": "медите́",
+      "translation": "обдумал",
+      "reversePrompt": "Обдумал, замыслил; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "médité"
+    },
+    {
+      "original": "emparé",
+      "pronunciation": "а̃паре́",
+      "translation": "завладел",
+      "reversePrompt": "Завладел; participe passé, мужской род, единственное число (s’emparer).",
+      "reverseAnswer": "emparé"
+    },
+    {
+      "original": "ligoté",
+      "pronunciation": "лиготе́",
+      "translation": "связанный",
+      "reversePrompt": "Связанный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "ligoté"
+    },
+    {
+      "original": "otage",
+      "pronunciation": "ота́ж",
+      "translation": "заложник",
+      "reversePrompt": "Заложник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "otage"
+    },
+    {
+      "original": "inopiné",
+      "pronunciation": "инопине́",
+      "translation": "неожиданный",
+      "reversePrompt": "Неожиданный, внезапный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "inopiné"
+    },
+    {
+      "original": "maudit",
+      "pronunciation": "моди́",
+      "translation": "проклятый",
+      "reversePrompt": "Проклятый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "maudit"
+    },
+    {
+      "original": "fortuitement",
+      "pronunciation": "фортюитма́̃",
+      "translation": "случайно",
+      "reversePrompt": "Случайно; наречие.",
+      "reverseAnswer": "fortuitement"
+    },
+    {
+      "original": "enchevêtrement",
+      "pronunciation": "а̃шёвэтрёма́̃",
+      "translation": "путаница",
+      "reversePrompt": "Путаница, клубок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "enchevêtrement"
+    }
+  ],
+  "editorialExceptions": []
+}
