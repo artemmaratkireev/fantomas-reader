@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 16676,
+    "end": 17656
+  },
+  "connectionNotes": [
+    "— Où cela ?",
+    "Mais Fantômas s’interrompit brusquement, déjà il changeait d’attitude.",
+    "vous retrouverez Jérôme Fandor si je revois lady Beltham.",
+    "— Foi d’honnête homme, Fantômas, vous la reverrez…",
+    "Фантомас резко прерывает признание и меняет позу: возможно, он решил, что сказал достаточно. Жюв, задыхаясь, готов на любые уступки ради признаний. Фантомас добавляет, что каждый час усиливает муки Фандора, а Жюв сжимает кулаки в бессилии и умоляет назвать место. Фантомас предлагает обмен: Фандор в обмен на леди Белтэм."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais Fantômas s’interrompit brusquement, déjà il changeait d’attitude.",
+      "pronunciation": "мэ́ фа̃тома́ сэ̃тэро̃пи́ брюскёма́̃, дежа́ и́ль ша̃жэ́ датитю́д.",
+      "translation": "Но Фантомас внезапно прервался, он уже менял позу.",
+      "explanation": "S’interrompit brusquement — passé simple: «резко прервался»; déjà il changeait d’attitude — «он уже менял позу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Peut-être estimait-il qu’il en avait déjà trop dit…",
+      "pronunciation": "пёт-э́тр эстимэ-ти́ль ки́ль а́̃ авэ́ дежа́ тро́ ди́…",
+      "translation": "Возможно, он счёл, что уже сказал слишком много…",
+      "explanation": "Peut-être estimait-il qu’il en avait déjà trop dit — «возможно, он считал, что уже сказал слишком много».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Trop ? non pas, mais suffisamment, à coup sûr…",
+      "pronunciation": "тро́ ? но́̃ па́, мэ́ сюфизама́̃, а́ ку́ сю́р…",
+      "translation": "Слишком? вовсе нет, но достаточно, это наверняка…",
+      "explanation": "Non pas — «вовсе нет»; suffisamment — «достаточно»; à coup sûr — «наверняка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Juve, en effet, était haletant, suspendu aux lèvres du brigand,",
+      "pronunciation": "жю́в, а́̃ эфэ́, этэ́ алта́̃, сюспа̃дю́ о́ лэ́вр дю́ брига́̃,",
+      "translation": "Жюв, в самом деле, задыхался, прильнув к губам разбойника,",
+      "explanation": "Juve, en effet, était haletant — «Жюв, в самом деле, задыхался»; suspendu aux lèvres du brigand — «повис на губах разбойника».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "buvant littéralement ses paroles.",
+      "pronunciation": "бюва́̃ литералёма́̃ сэ́ паро́ль.",
+      "translation": "буквально впитывая его слова.",
+      "explanation": "Buvant littéralement ses paroles — «буквально пил его слова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le policier, – cela était certain, –",
+      "pronunciation": "лё́ полисье́, – сёла́ этэ́ сэртэ́̃, –",
+      "translation": "Полицейский — это было несомненно —",
+      "explanation": "Le policier, cela était certain — «полицейский, это было точно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "consentirait désormais à toutes les concessions",
+      "pronunciation": "ко̃са̃тирэ́ дезормэ́ а́ ту́т лэ́ ко̃сэсьо́̃",
+      "translation": "отныне согласился бы на любые уступки,",
+      "explanation": "Consentirait désormais à toutes les concessions — «отныне согласился бы на все уступки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "pour obtenir de Fantômas les aveux",
+      "pronunciation": "пу́р обтёни́р дё́ фа̃тома́ лэ́ аву́",
+      "translation": "чтобы получить от Фантомаса признания,",
+      "explanation": "Pour obtenir de Fantômas les aveux — «чтобы получить от Фантомаса признания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "qui lui permettraient de retrouver son malheureux ami.",
+      "pronunciation": "ки́ люи́ пэрмэтрэ́ дё́ рётруве́ со́̃ малёрё́ ами́.",
+      "translation": "которые позволили бы найти его несчастного друга.",
+      "explanation": "Qui lui permettraient de retrouver son malheureux ami — «которые позволили бы ему найти несчастного друга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le bandit ajouta :",
+      "pronunciation": "лё́ ба̃ди́ ажута́ :",
+      "translation": "Бандит добавил:",
+      "explanation": "Le bandit ajouta — passé simple: «бандит добавил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Chaque jour, chaque heure qui s’écoule",
+      "pronunciation": "— ша́к жу́р, ша́к ё́р ки́ сэку́ль",
+      "translation": "— Каждый день, каждый час, что истекает,",
+      "explanation": "Chaque jour, chaque heure qui s’écoule — «каждый день, каждый час, что проходит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "augmente les tortures de Jérôme Fandor…",
+      "pronunciation": "огма́̃т лэ́ торты́р дё́ жеро́м фа̃до́р…",
+      "translation": "усиливает муки Жерома Фандора…",
+      "explanation": "Augmente les tortures de Jérôme Fandor — «увеличивает муки Жерома Фандора».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Et Juve, en entendant ces mots,",
+      "pronunciation": "э́ жю́в, а́̃ а̃та̃да́̃ сэ́ мо́,",
+      "translation": "А Жюв, услышав эти слова,",
+      "explanation": "Et Juve, en entendant ces mots — «а Жюв, слыша эти слова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "certain que Fantômas disait vrai,",
+      "pronunciation": "сэртэ́̃ кё́ фа̃тома́ дизэ́ врэ́,",
+      "translation": "уверенный, что Фантомас говорит правду,",
+      "explanation": "Certain que Fantômas disait vrai — «уверенный, что Фантомас говорил правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "crispait les poings, écumait de rage,",
+      "pronunciation": "криспэ́ лэ́ пуэ́̃, экюмэ́ дё́ ра́ж,",
+      "translation": "сжимал кулаки, кипел от ярости,",
+      "explanation": "Crispait les poings, écumait de rage — «сжимал кулаки, пенился от ярости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et cependant ne pouvait rien faire.",
+      "pronunciation": "э́ сёпа̃да́̃ нё́ пувэ́ рье́̃ фэ́р.",
+      "translation": "и всё же ничего не мог сделать.",
+      "explanation": "Et cependant ne pouvait rien faire — «и однако ничего не мог сделать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Fantômas, supplia Juve, – car désormais le policier suppliait, – dites-moi où est Fandor, de grâce…",
+      "pronunciation": "— фа̃тома́, сюплия́ жю́в, – ка́р дезормэ́ лё́ полисье́ сюплие́, – дит-муа́ у́ э́ фа̃до́р, дё́ гра́с…",
+      "translation": "— Фантомас, — умолял Жюв, — ведь теперь полицейский умолял, — скажите мне, где Фандор, умоляю…",
+      "explanation": "Supplia Juve — «умолял Жюв»; car désormais le policier suppliait — «ибо отныне полицейский умолял»; de grâce — «умоляю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Fantômas l’interrompit :",
+      "pronunciation": "фа̃тома́ лэ̃тэро̃пи́ :",
+      "translation": "Фантомас прервал его:",
+      "explanation": "L’interrompit — passé simple: «прервал его».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Pas de générosité entre nous, déclara-t-il,",
+      "pronunciation": "— па́ дё́ женерозите́ а́̃тр ну́, деклара-ти́ль,",
+      "translation": "— Никакого великодушия между нами, — заявил он,",
+      "explanation": "Pas de générosité entre nous — «никакого великодушия между нами»; déclara-t-il — «заявил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "nous faisons des échanges, donnant donnant,",
+      "pronunciation": "ну́ фёзо́̃ дэ́ эша́̃ж, дона́̃ дона́̃,",
+      "translation": "мы совершаем обмены, баш на баш,",
+      "explanation": "Nous faisons des échanges, donnant donnant — «мы делаем обмены, баш на баш».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "c’est ma devise, Juve,",
+      "pronunciation": "сэ́ ма́ дёви́з, жю́в,",
+      "translation": "таков мой девиз, Жюв,",
+      "explanation": "C’est ma devise — «таков мой девиз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "vous retrouverez Jérôme Fandor si je revois lady Beltham.",
+      "pronunciation": "ву́ рётрувэрэ́ жеро́м фа̃до́р си́ жё́ рёвуа́ лэ́ди бэльта́м.",
+      "translation": "вы найдёте Жерома Фандора, если я снова увижу леди Белтэм.",
+      "explanation": "Vous retrouverez Jérôme Fandor si je revois lady Beltham — «вы найдёте Жерома Фандора, если я снова увижу леди Белтэм».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ajouta": [
+      "ажута́",
+      "добавил"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "augmente": [
+      "огма́̃т",
+      "увеличивает"
+    ],
+    "aux": [
+      "о́",
+      "к (мн. ч.)"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "aveux": [
+      "аву́",
+      "признания"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "brigand": [
+      "брига́̃",
+      "разбойник"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "резко"
+    ],
+    "buvant": [
+      "бюва́̃",
+      "пьющий"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "несомненный"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "changeait": [
+      "ша̃жэ́",
+      "менял"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "concessions": [
+      "ко̃сэсьо́̃",
+      "уступки"
+    ],
+    "consentirait": [
+      "ко̃са̃тирэ́",
+      "согласился бы"
+    ],
+    "coup": [
+      "ку́",
+      "удар"
+    ],
+    "crispait": [
+      "криспэ́",
+      "сжимал"
+    ],
+    "d'attitude": [
+      "датитю́д",
+      "de + attitude; позу"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devise": [
+      "дёви́з",
+      "девиз"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dites-moi": [
+      "дит-муа́",
+      "скажите мне"
+    ],
+    "donnant": [
+      "дона́̃",
+      "даяние; donnant donnant — баш на баш"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara-t-il": [
+      "деклара-ти́ль",
+      "заявил он"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "об этом"
+    ],
+    "entendant": [
+      "а̃та̃да́̃",
+      "слыша"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "est": [
+      "э́",
+      "находится"
+    ],
+    "estimait-il": [
+      "эстимэ-ти́ль",
+      "считал ли он"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "faisons": [
+      "фёзо́̃",
+      "делаем"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "grâce": [
+      "гра́с",
+      "милость; de grâce — умоляю"
+    ],
+    "générosité": [
+      "женерозите́",
+      "великодушие"
+    ],
+    "haletant": [
+      "алта́̃",
+      "задыхающийся"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'interrompit": [
+      "лэ̃тэро̃пи́",
+      "l’ + interrompit; прервал его"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "littéralement": [
+      "литералёма́̃",
+      "буквально"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "lèvres": [
+      "лэ́вр",
+      "губы"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "нами"
+    ],
+    "obtenir": [
+      "обтёни́р",
+      "получить"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); non pas — вовсе нет"
+    ],
+    "permettraient": [
+      "пэрмэтрэ́",
+      "позволили бы"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "poings": [
+      "пуэ́̃",
+      "кулаки"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rage": [
+      "ра́ж",
+      "ярость"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "retrouverez": [
+      "рётрувэрэ́",
+      "найдёте"
+    ],
+    "revois": [
+      "рёвуа́",
+      "увижу снова"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "s'interrompit": [
+      "сэ̃тэро̃пи́",
+      "s’ + interrompit; прервался"
+    ],
+    "s'écoule": [
+      "сэку́ль",
+      "s’ + écoule; протекает"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "suffisamment": [
+      "сюфизама́̃",
+      "достаточно"
+    ],
+    "supplia": [
+      "сюплия́",
+      "умолял"
+    ],
+    "suppliait": [
+      "сюплие́",
+      "умолял"
+    ],
+    "suspendu": [
+      "сюспа̃дю́",
+      "прильнувший"
+    ],
+    "sûr": [
+      "сю́р",
+      "верный"
+    ],
+    "tortures": [
+      "торты́р",
+      "пытки"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vrai": [
+      "врэ́",
+      "правду"
+    ],
+    "à": [
+      "а́",
+      "к, в; à coup sûr — наверняка"
+    ],
+    "échanges": [
+      "эша́̃ж",
+      "обмены"
+    ],
+    "écumait": [
+      "экюмэ́",
+      "пенился"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "brusquement",
+      "pronunciation": "брюскёма́̃",
+      "translation": "резко",
+      "reversePrompt": "Резко, внезапно; наречие.",
+      "reverseAnswer": "brusquement"
+    },
+    {
+      "original": "suffisamment",
+      "pronunciation": "сюфизама́̃",
+      "translation": "достаточно",
+      "reversePrompt": "Достаточно; наречие.",
+      "reverseAnswer": "suffisamment"
+    },
+    {
+      "original": "haletant",
+      "pronunciation": "алта́̃",
+      "translation": "задыхающийся",
+      "reversePrompt": "Задыхающийся; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "haletant"
+    },
+    {
+      "original": "suspendu",
+      "pronunciation": "сюспа̃дю́",
+      "translation": "повисший",
+      "reversePrompt": "Повисший, прильнувший; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "suspendu"
+    },
+    {
+      "original": "littéralement",
+      "pronunciation": "литералёма́̃",
+      "translation": "буквально",
+      "reversePrompt": "Буквально; наречие.",
+      "reverseAnswer": "littéralement"
+    },
+    {
+      "original": "concessions",
+      "pronunciation": "ко̃сэсьо́̃",
+      "translation": "уступки",
+      "reversePrompt": "Уступки; существительное женского рода, множественное число.",
+      "reverseAnswer": "concessions"
+    },
+    {
+      "original": "tortures",
+      "pronunciation": "торты́р",
+      "translation": "муки",
+      "reversePrompt": "Пытки, муки; существительное женского рода, множественное число.",
+      "reverseAnswer": "tortures"
+    },
+    {
+      "original": "crispait",
+      "pronunciation": "криспэ́",
+      "translation": "сжимал",
+      "reversePrompt": "Сжимал, стискивал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "crispait"
+    },
+    {
+      "original": "écumait",
+      "pronunciation": "экюмэ́",
+      "translation": "пенился",
+      "reversePrompt": "Пенился, кипел; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "écumait"
+    },
+    {
+      "original": "générosité",
+      "pronunciation": "женерозите́",
+      "translation": "великодушие",
+      "reversePrompt": "Великодушие; существительное женского рода, единственное число.",
+      "reverseAnswer": "générosité"
+    }
+  ],
+  "editorialExceptions": []
+}
