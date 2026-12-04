@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 17363,
+    "end": 18540
+  },
+  "connectionNotes": [
+    "qu’il devait exécuter le lendemain…",
+    "Mais son compagnon, un simple policeman, n’avait rien d’effarant.",
+    "que vingt ans de métier avaient endurci.",
+    "End of chapter",
+    "Гаррик пытается понять, чем его так напугал увиденный: палач ожидаем, а второй, полисмен, вроде бы и есть друг Шепарда. Он не может успокоиться, повторяет, что погиб, бросается к двери и требует срочно вызвать Хоупа. Стражник отказывает, и глава заканчивается на его холодных словах."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais son compagnon, un simple policeman, n’avait rien d’effarant.",
+      "pronunciation": "мэ́ со́̃ ко̃панье́̃, э́̃ сэ́̃пль полисма́н, навэ́ рье́̃ дэфара́̃.",
+      "translation": "Но его спутник, простой полисмен, не был ничем ошеломляющим.",
+      "explanation": "N’avait rien d’effarant — «не имел ничего ошеломляющего»; rien de + прилагательное — «ничего (какого-то)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Un policeman ? qu’était-ce qu’un policeman de si terrible ?",
+      "pronunciation": "э́̃ полисма́н ? кетэ́-с кэ́̃ полисма́н дё́ си́ тэри́бль ?",
+      "translation": "Полисмен? Что же в полисмене такого страшного?",
+      "explanation": "Qu’était-ce qu’un policeman — «что такое полисмен, что в нём»; de si terrible — «такого страшного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "William Hope n’avait-il pas dit que c’était précisément un ami de Shepard,",
+      "pronunciation": "уи́льям хо́уп навэ́-ти́ль па́ ди́ кё́ сэтэ́ пресизема́̃ э́̃ ами́ дё́ ше́пар,",
+      "translation": "Разве Уильям Хоуп не говорил, что это именно друг Шепарда,",
+      "explanation": "William Hope n’avait-il pas dit que — plus-que-parfait с инверсией: «разве Хоуп не говорил, что»; un ami de Shepard — «друг Шепарда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qui aiderait le bourreau ? Ce devait être ce policeman…",
+      "pronunciation": "ки́ эдрэ́ лё́ буро́ ? сё́ дёвэ́ э́тр сё́ полисма́н…",
+      "translation": "который будет помогать палачу? Это, должно быть, и был тот полисмен…",
+      "explanation": "Qui aiderait le bourreau — conditionnel (будущее в прошедшем): «который помогал бы палачу»; ce devait être — «это, должно быть, был».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Et le bourreau ? Sa seule vue devait-elle à ce point émouvoir Garrick,",
+      "pronunciation": "э́ лё́ буро́ ? са́ сё́ль вю́ дёвэ-тэ́ль а́ сё́ пуэ́̃ эмуву́ар га́рик,",
+      "translation": "А палач? Неужели один его вид так сильно взволновал Гаррика,",
+      "explanation": "Sa seule vue devait-elle… émouvoir — «неужели один его вид должен был взволновать»; à ce point — «до такой степени».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "puisque Garrick, quelques instants avant, avait combiné tout un plan d’évasion ?",
+      "pronunciation": "пюи́ск га́рик, кэ́лк э̃ста́̃ ава́̃, авэ́ ко̃бине́ ту́ э́̃ пла́̃ девазьо́̃ ?",
+      "translation": "ведь Гаррик, за несколько мгновений до того, придумал целый план побега?",
+      "explanation": "Puisque — «поскольку, ведь»; avait combiné — plus-que-parfait: «придумал, составил»; un plan d’évasion — «план побега».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le condamné pourtant ne se remettait pas de son émoi…",
+      "pronunciation": "лё́ ко̃дане́ пурта́̃ нё́ сё́ рёмэтэ́ па́ дё́ со́̃ эмуа́…",
+      "translation": "Осуждённый, однако, не мог прийти в себя от волнения…",
+      "explanation": "Ne se remettait pas — imparfait: «не приходил в себя»; de son émoi — «от своего волнения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Il répétait, toujours presque machinalement :",
+      "pronunciation": "и́ль репетэ́, тужу́р прэ́ск машинальма́̃ :",
+      "translation": "Он повторял, почти машинально:",
+      "explanation": "Il répétait — imparfait: «он повторял»; toujours presque machinalement — «по-прежнему почти машинально».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Je suis perdu… maintenant, je suis perdu…",
+      "pronunciation": "— жё́ сюи́ пэрдю́… мэ̃тна́̃, жё́ сюи́ пэрдю́…",
+      "translation": "— Я погиб… теперь я погиб…",
+      "explanation": "Je suis perdu — «я погиб»; maintenant — «теперь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mais soudain, il se leva, il sauta d’un bond",
+      "pronunciation": "мэ́ судэ́̃, и́ль сё́ лёва́, и́ль сота́ дэ́̃ бо́̃",
+      "translation": "Но вдруг он вскочил, одним прыжком бросился",
+      "explanation": "Soudain — «вдруг»; il se leva — passé simple: «он встал»; il sauta d’un bond — «он прыгнул одним прыжком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "à la porte de sa cellule qu’il heurta violemment…",
+      "pronunciation": "а́ ля́ по́рт дё́ са́ сэлю́ль ки́ль ёрта́ виолама́̃…",
+      "translation": "к двери своей камеры и сильно ударился о неё…",
+      "explanation": "À la porte de sa cellule — «к двери своей камеры»; qu’il heurta violemment — «о которую он сильно ударился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Un gardien accourait, le judas s’entrouvrait :",
+      "pronunciation": "э́̃ гардье́̃ акурэ́, лё́ жюда́ са̃труврэ́ :",
+      "translation": "Подбежал стражник, приоткрылся глазок:",
+      "explanation": "Accourait — imparfait: «подбегал»; le judas s’entrouvrait — «глазок приоткрывался» (judas — смотровое окошко в двери).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Qu’y a-t-il ? Garrick implora :",
+      "pronunciation": "— ки́ а-ти́ль ? га́рик э̃плора́ :",
+      "translation": "— Что случилось? — Гаррик взмолился:",
+      "explanation": "Qu’y a-t-il — «что там такое, что случилось»; implora — passé simple: «взмолился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Faites prévenir d’urgence le révérend William Hope que j’ai besoin de lui parler !",
+      "pronunciation": "— фэ́т превни́р дюржа́̃с лё́ ревера́̃ уи́льям хо́уп кё́ жэ́ бёзуэ́̃ дё́ люи́ парле́ !",
+      "translation": "— Срочно предупредите преподобного Уильяма Хоупа, что мне нужно с ним поговорить!",
+      "explanation": "Faites prévenir — «прикажите предупредить»; d’urgence — «срочно»; j’ai besoin de lui parler — «мне нужно с ним поговорить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Le gardien secouait la tête :",
+      "pronunciation": "лё́ гардье́̃ сёкуэ́ ля́ тэ́т :",
+      "translation": "Стражник покачал головой:",
+      "explanation": "Secouait la tête — imparfait: «качал головой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— C’est impossible ! disait-il. Et d’ailleurs, vous venez de le voir ?…",
+      "pronunciation": "— сэ́ э̃посси́бль ! дизэ-ти́ль. э́ дайё́р, ву́ вёне́ дё́ лё́ вуа́р ?…",
+      "translation": "— Это невозможно! — сказал он. — Да и вы же только что его видели?..",
+      "explanation": "C’est impossible — «это невозможно»; d’ailleurs — «впрочем, к тому же»; vous venez de le voir — «вы только что его видели» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Garrick insistait encore :",
+      "pronunciation": "га́рик э̃систэ́ а̃ко́р :",
+      "translation": "Гаррик настаивал:",
+      "explanation": "Insistait encore — imparfait: «настаивал ещё».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— J’ai une commission, une commission urgente à lui donner…",
+      "pronunciation": "— жэ́ ю́н комисьо́̃, ю́н комисьо́̃ юржа́̃т а́ люи́ доне́…",
+      "translation": "— У меня есть поручение, срочное поручение для него…",
+      "explanation": "J’ai une commission — «у меня есть поручение»; urgente à lui donner — «срочное, чтобы ему передать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "ah ! par pitié ! on peut bien le prévenir ?…",
+      "pronunciation": "а́ ! па́р питье́ ! о́̃ пё́ бье́̃ лё́ превни́р ?…",
+      "translation": "ах, ради жалости! разве нельзя его предупредить?..",
+      "explanation": "Par pitié — «ради жалости, умоляю»; on peut bien le prévenir — «ведь можно его предупредить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "c’est ma dernière volonté… Je veux le voir, je veux le voir.",
+      "pronunciation": "сэ́ ма́ дэрнье́р волонте́… жё́ вё́ лё́ вуа́р, жё́ вё́ лё́ вуа́р.",
+      "translation": "это моя последняя воля… Я хочу его видеть, я хочу его видеть.",
+      "explanation": "Ma dernière volonté — «моя последняя воля»; je veux le voir — «я хочу его видеть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Tant pis, dit le gardien,",
+      "pronunciation": "— та́̃ пи́, ди́ лё́ гардье́̃,",
+      "translation": "— Тем хуже, — сказал стражник,",
+      "explanation": "Tant pis — «тем хуже»; dit le gardien — «сказал стражник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que vingt ans de métier avaient endurci.",
+      "pronunciation": "кё́ вэ́̃ а́̃ дё́ метье́ авэ́ а̃дюрси́.",
+      "translation": "которого двадцать лет службы сделали чёрствым.",
+      "explanation": "Que vingt ans de métier avaient endurci — plus-que-parfait: «которого двадцать лет службы ожесточили»; endurci — «очерствевший».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a-t-il": [
+      "а-ти́ль",
+      "есть ли"
+    ],
+    "accourait": [
+      "акурэ́",
+      "подбегал"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "aiderait": [
+      "эдрэ́",
+      "помогал бы"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "ans": [
+      "а́̃",
+      "годы"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели; вспомогательный глагол"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол"
+    ],
+    "avant": [
+      "ава́̃",
+      "до, прежде"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; j’ai besoin de — мне нужно"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; on peut bien — ведь можно"
+    ],
+    "bond": [
+      "бо́̃",
+      "прыжок"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "это был"
+    ],
+    "ce": [
+      "сё́",
+      "это; этот"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "combiné": [
+      "ко̃бине́",
+      "придумал"
+    ],
+    "commission": [
+      "комисьо́̃",
+      "поручение"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "спутник"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'effarant": [
+      "дэфара́̃",
+      "de + effarant; ошеломляющего"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одним"
+    ],
+    "d'urgence": [
+      "дюржа́̃с",
+      "срочно"
+    ],
+    "d'évasion": [
+      "девазьо́̃",
+      "de + évasion; побега"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последняя"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "devait-elle": [
+      "дёвэ-тэ́ль",
+      "должен ли был"
+    ],
+    "disait-il": [
+      "дизэ-ти́ль",
+      "говорил он"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donner": [
+      "доне́",
+      "дать"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "endurci": [
+      "а̃дюрси́",
+      "ожесточил"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faites": [
+      "фэ́т",
+      "сделайте"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "heurta": [
+      "ёрта́",
+      "ударил"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "implora": [
+      "э̃плора́",
+      "взмолился"
+    ],
+    "impossible": [
+      "э̃посси́бль",
+      "невозможно"
+    ],
+    "insistait": [
+      "э̃систэ́",
+      "настаивал"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "judas": [
+      "жюда́",
+      "глазок"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "leva": [
+      "лёва́",
+      "поднялся"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "machinalement": [
+      "машинальма́̃",
+      "машинально"
+    ],
+    "maintenant": [
+      "мэ̃тна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "métier": [
+      "метье́",
+      "ремесло, служба"
+    ],
+    "n'avait": [
+      "навэ́",
+      "n’ + avait; не имел"
+    ],
+    "n'avait-il": [
+      "навэ-ти́ль",
+      "разве не имел он"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то, люди"
+    ],
+    "par": [
+      "па́р",
+      "по, через; par pitié — ради жалости"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "погиб"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "pis": [
+      "пи́",
+      "хуже"
+    ],
+    "pitié": [
+      "питье́",
+      "жалость"
+    ],
+    "plan": [
+      "пла́̃",
+      "план"
+    ],
+    "point": [
+      "пуэ́̃",
+      "точка; à ce point — до такой степени"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно"
+    ],
+    "prévenir": [
+      "превни́р",
+      "предупредить"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которую он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; чем один"
+    ],
+    "qu'y": [
+      "ки́",
+      "que + y; что там"
+    ],
+    "qu'était-ce": [
+      "кетэ́-с",
+      "что такое"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "remettait": [
+      "рёмэтэ́",
+      "приходил в себя"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répétait": [
+      "репетэ́",
+      "повторял"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'entrouvrait": [
+      "са̃труврэ́",
+      "приоткрывался"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sauta": [
+      "сота́",
+      "прыгнул"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "secouait": [
+      "сёкуэ́",
+      "качал"
+    ],
+    "seule": [
+      "сё́ль",
+      "единственная"
+    ],
+    "shepard": [
+      "ше́пар",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "так; если"
+    ],
+    "simple": [
+      "сэ́̃пль",
+      "простой"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "tant": [
+      "та́̃",
+      "так много; tant pis — тем хуже"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда, по-прежнему"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "urgente": [
+      "юржа́̃т",
+      "срочное"
+    ],
+    "venez": [
+      "вёне́",
+      "приходите; vous venez de le voir — вы только что его видели"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vingt": [
+      "вэ́̃",
+      "двадцать"
+    ],
+    "violemment": [
+      "виолама́̃",
+      "сильно"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "volonté": [
+      "волонте́",
+      "воля"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vue": [
+      "вю́",
+      "вид"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "émoi": [
+      "эмуа́",
+      "волнение"
+    ],
+    "émouvoir": [
+      "эмуву́ар",
+      "взволновать"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "simple",
+      "pronunciation": "сэ́̃пль",
+      "translation": "простой",
+      "reversePrompt": "Простой; прилагательное мужского и женского рода.",
+      "reverseAnswer": "simple"
+    },
+    {
+      "original": "terrible",
+      "pronunciation": "тэри́бль",
+      "translation": "страшный",
+      "reversePrompt": "Страшный, ужасный; прилагательное мужского и женского рода.",
+      "reverseAnswer": "terrible"
+    },
+    {
+      "original": "aiderait",
+      "pronunciation": "эдрэ́",
+      "translation": "помогал бы",
+      "reversePrompt": "Помогал бы; conditionnel présent, 3-е лицо ед. числа.",
+      "reverseAnswer": "aiderait"
+    },
+    {
+      "original": "émouvoir",
+      "pronunciation": "эмуву́ар",
+      "translation": "взволновать",
+      "reversePrompt": "Взволновать, растрогать; инфинитив.",
+      "reverseAnswer": "émouvoir"
+    },
+    {
+      "original": "combiné",
+      "pronunciation": "ко̃бине́",
+      "translation": "придумал",
+      "reversePrompt": "Придумал, составил; причастие прошедшего времени.",
+      "reverseAnswer": "combiné"
+    },
+    {
+      "original": "machinalement",
+      "pronunciation": "машинальма́̃",
+      "translation": "машинально",
+      "reversePrompt": "Машинально; наречие.",
+      "reverseAnswer": "machinalement"
+    },
+    {
+      "original": "violemment",
+      "pronunciation": "виолама́̃",
+      "translation": "сильно",
+      "reversePrompt": "Сильно, яростно; наречие.",
+      "reverseAnswer": "violemment"
+    },
+    {
+      "original": "judas",
+      "pronunciation": "жюда́",
+      "translation": "глазок",
+      "reversePrompt": "Глазок, смотровое окошко в двери; существительное мужского рода, единственное число.",
+      "reverseAnswer": "judas"
+    },
+    {
+      "original": "implora",
+      "pronunciation": "э̃плора́",
+      "translation": "взмолился",
+      "reversePrompt": "Взмолился, стал умолять; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "implora"
+    },
+    {
+      "original": "endurci",
+      "pronunciation": "а̃дюрси́",
+      "translation": "ожесточил",
+      "reversePrompt": "Ожесточил, очерствил; причастие прошедшего времени.",
+      "reverseAnswer": "endurci"
+    }
+  ],
+  "editorialExceptions": []
+}
