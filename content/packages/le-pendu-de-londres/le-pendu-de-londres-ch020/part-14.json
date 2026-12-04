@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch020",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/20-tous-pour-un-un-pour-tous.fr.md",
+    "sha256": "549ea1d4bd4305274123f72ebe97941276ac30682fa7bdddeca3fa3882e3e993",
+    "start": 14820,
+    "end": 16165
+  },
+  "connectionNotes": [
+    "veut bien ne pas entendre ma respiration, probablement haletante…",
+    "Tom Bob allait encore parler, donner des détails et des explications peut-être nécessaires,",
+    "d’observer le condamné.",
+    "Tournant le dos à la porte, le révérend William Hope ne vit rien.",
+    "Тюремщик возвращается за Хоупом раньше, чем Том Боб закончил объяснять план. Хоуп успевает шепнуть, что всё будет сделано и верёвку подстроят, а затем играет роль утешающего священника, чтобы не вызвать подозрений. В этот момент тюремщик отступает от двери, давая двум неизвестным заглянуть в камеру."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Tom Bob allait encore parler, donner des détails et des explications peut-être nécessaires,",
+      "pronunciation": "то́м бо́б алэ́ а̃ко́р парле́, доне́ дэ́ дета́й э́ дэ́ экспликасьо́̃ пёте́тр нэсэсэ́р,",
+      "translation": "Том Боб собирался ещё говорить, давать подробности и объяснения, возможно, необходимые,",
+      "explanation": "Allait encore parler — «собирался ещё говорить» (aller в imparfait + инфинитив); peut-être nécessaires — «возможно, необходимые».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "lorsque la porte de sa cellule s’ouvrit : l’heure accordée à l’aumônier",
+      "pronunciation": "ло́рск ля́ по́рт дё́ са́ сэлю́ль су́ври : лё́р акорде́ а́ ломонье́",
+      "translation": "когда открылась дверь камеры: час, предоставленный капеллану,",
+      "explanation": "Lorsque la porte de sa cellule s’ouvrit — passé simple: «когда открылась дверь его камеры»; l’heure accordée à l’aumônier — «час, предоставленный капеллану».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "pour s’entretenir avec le condamné à mort était écoulée, le geôlier venait chercher le révérend…",
+      "pronunciation": "пу́р са̃трётни́р авэ́к лё́ ко̃дане́ а́ мо́р этэ́ экуле́, лё́ жоолье́ вёнэ́ шерше́ лё́ ревера́̃…",
+      "translation": "для беседы с приговорённым к смерти, истёк, тюремщик пришёл за преподобным…",
+      "explanation": "Pour s’entretenir avec — «чтобы побеседовать с»; le condamné à mort — «приговорённый к смерти»; était écoulée — «истёк» (plus-que-parfait/пассив состояния).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "C’est à peine si William Hope eut le temps de souffler à Tom Bob :",
+      "pronunciation": "сэ́ а́ пэ́н си́ уи́льям хо́уп ю́ лё́ та́̃ дё́ суфле́ а́ то́м бо́б :",
+      "translation": "Уильям Хоуп едва успел шепнуть Тому Бобу:",
+      "explanation": "C’est à peine si… eut le temps de + инфинитив — «едва успел»; souffler à — «шепнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Bien… bien… j’ai compris… Soyez sans crainte… il sera fait comme vous voulez,",
+      "pronunciation": "— бье́̃… бье́̃… жэ́ ко̃при́… суае́ са́̃ кра́̃т… и́ль сёра́ фэ́ ко́м ву́ вуле́,",
+      "translation": "— Хорошо… хорошо… я понял… Не бойтесь… всё будет сделано, как вы хотите,",
+      "explanation": "J’ai compris — passé composé: «я понял»; soyez sans crainte — «не бойтесь» (императив); il sera fait — futur пассив: «будет сделано».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "la corde sera truquée, je vous jure que l’on vous pendra avec elle…",
+      "pronunciation": "ля́ ко́рд сёра́ трюке́, жё́ ву́ жю́р кё́ ло́̃ ву́ па̃дра́ авэ́к э́ль…",
+      "translation": "верёвка будет подстроена, клянусь, что вас повесят именно на ней…",
+      "explanation": "La corde sera truquée — «верёвка будет подстроена»; je vous jure que l’on vous pendra — «клянусь вам, что вас повесят» (futur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nous vous sauverons… Déjà le geôlier entrait…",
+      "pronunciation": "ну́ ву́ совро́̃… деже́ лё́ жоолье́ а̃трэ́…",
+      "translation": "Мы вас спасём… Тюремщик уже входил…",
+      "explanation": "Nous vous sauverons — futur: «мы вас спасём»; déjà — «уже»; entrait — imparfait: «входил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Il convenait avant tout de ne point éveiller la défiance de cet homme…",
+      "pronunciation": "и́ль ко̃внэ́ ава́̃ ту́ дё́ нё́ пуэ́̃ эвейе́ ля́ дефья́̃с дё́ сэ́т о́м…",
+      "translation": "Прежде всего следовало не вызвать недоверия этого человека…",
+      "explanation": "Il convenait de + инфинитив — «следовало»; avant tout — «прежде всего»; ne point éveiller — «совсем не вызвать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "William Hope n’eut garde de laisser voir son émotion.",
+      "pronunciation": "уи́льям хо́уп ню́ га́рд дё́ лэсе́ вуа́р со́̃ эмосьо́̃.",
+      "translation": "Уильям Хоуп остерёгся показать своё волнение.",
+      "explanation": "N’eut garde de + инфинитив — «остерёгся, не преминул не»; laisser voir — «показать»; son émotion — «своё волнение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Debout devant celui qui redevenait Garrick pour le gardien,",
+      "pronunciation": "дёбу́ дёва́̃ сёлюи́ ки́ рёдёвёнэ́ га́рик пу́р лё́ гардье́̃,",
+      "translation": "Стоя перед тем, кто для стража вновь становился Гарриком,",
+      "explanation": "Debout devant celui qui — «стоя перед тем, кто»; redevenait Garrick — imparfait: «снова становился Гарриком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "William Hope leva une main dans la direction du ciel",
+      "pronunciation": "уи́льям хо́уп лёва́ ю́н мэ́̃ да́̃ ля́ дирэксьо́̃ дю́ сьэ́ль",
+      "translation": "Уильям Хоуп поднял руку к небу",
+      "explanation": "William Hope leva une main — passé simple: «поднял руку»; dans la direction du ciel — «в направлении неба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et l’air inspiré, la face grave :",
+      "pronunciation": "э́ лэ́р э̃спире́, ля́ фа́с гра́в :",
+      "translation": "и с вдохновенным видом, с серьёзным лицом:",
+      "explanation": "L’air inspiré — «вдохновенный вид»; la face grave — «серьёзное лицо» (абсолютная конструкция).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— La miséricorde du Seigneur est infinie, dit-il,",
+      "pronunciation": "— ля́ мизерико́рд дю́ сэнье́р э́ э̃фини́, ди-ти́ль,",
+      "translation": "— Милосердие Господне бесконечно, — сказал он,",
+      "explanation": "La miséricorde du Seigneur est infinie — «милосердие Господа бесконечно»; dit-il — «сказал он» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "repentez-vous de vos fautes, et espérez, mon fils.",
+      "pronunciation": "рёпа̃те-ву́ дё́ во́ фо́т, э́ эспере́, мо́̃ фи́с.",
+      "translation": "раскайтесь в своих грехах и надейтесь, сын мой.",
+      "explanation": "Repentez-vous — императив возвратного глагола: «раскайтесь»; espérez — «надейтесь»; mon fils — «сын мой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Donnant la réplique à merveille, Garrick répondit d’une voix grave :",
+      "pronunciation": "дона́̃ ля́ репли́к а́ мэрвэ́й, га́рик репо̃ди́ дю́н вуа́ гра́в :",
+      "translation": "Мастерски подыгрывая, Гаррик ответил серьёзным голосом:",
+      "explanation": "Donnant la réplique à merveille — «превосходно подавая реплику»; répondit d’une voix grave — «ответил серьёзным голосом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Oui, j’espère… j’espère la miséricorde du Seigneur…",
+      "pronunciation": "— ви́, жэспэ́р… жэспэ́р ля́ мизерико́рд дю́ сэнье́р…",
+      "translation": "— Да, я надеюсь… я надеюсь на милосердие Господне…",
+      "explanation": "J’espère — «я надеюсь»; la miséricorde du Seigneur — «милосердие Господне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Mais à ce moment il se produisit un incident surprenant.",
+      "pronunciation": "мэ́ а́ сё́ мома́̃ и́ль сё́ продюизи́ э́̃ э̃сида́̃ сюрпрёна́̃.",
+      "translation": "Но в этот момент произошёл поразительный случай.",
+      "explanation": "À ce moment — «в этот момент»; il se produisit — passé simple: «произошло»; un incident surprenant — «поразительный случай».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Tandis que le révérend échangeait avec le condamné un ultime adieu,",
+      "pronunciation": "та̃ди́ кё́ лё́ ревера́̃ эша̃жэ́ авэ́к лё́ ко̃дане́ э́̃ юльти́м адьё́,",
+      "translation": "Пока преподобный обменивался с осуждённым последним прощанием,",
+      "explanation": "Tandis que — «пока, в то время как»; échangeait… un ultime adieu — «обменивался последним прощанием».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "le geôlier qui s’était arrêté sur le seuil de la cellule s’effaça,",
+      "pronunciation": "лё́ жоолье́ ки́ сэтэ́ арэте́ сю́р лё́ сё́й дё́ ля́ сэлю́ль сэфаса́,",
+      "translation": "тюремщик, остановившийся на пороге камеры, посторонился,",
+      "explanation": "Le geôlier qui s’était arrêté — plus-que-parfait: «который остановился»; sur le seuil — «на пороге»; s’effaça — «посторонился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "se recula visiblement pour permettre à deux inconnus,",
+      "pronunciation": "сё́ рёкюла́ визибльма́̃ пу́р пэрмэ́тр а́ дё́ э̃кону́,",
+      "translation": "заметно отступил, чтобы позволить двум незнакомцам,",
+      "explanation": "Se recula visiblement — «заметно отступил»; pour permettre à — «чтобы позволить»; deux inconnus — «двум незнакомцам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui se trouvaient dans le couloir communiquant au cachot,",
+      "pronunciation": "ки́ сё́ труве́ да́̃ лё́ кулуа́р комюника́̃ о́ кашо́,",
+      "translation": "находившимся в коридоре, ведущем к камере,",
+      "explanation": "Qui se trouvaient — imparfait: «которые находились»; le couloir communiquant au cachot — «коридор, сообщающийся с камерой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "d’observer le condamné.",
+      "pronunciation": "добсерве́ лё́ ко̃дане́.",
+      "translation": "понаблюдать за осуждённым.",
+      "explanation": "D’observer le condamné — «понаблюдать за осуждённым»; предложение заканчивается, следующее начинается с «Tournant le dos à la porte».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accordée": [
+      "акорде́",
+      "предоставленный"
+    ],
+    "adieu": [
+      "адьё́",
+      "прощание"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "arrêté": [
+      "арэте́",
+      "остановился (причастие)"
+    ],
+    "au": [
+      "о́",
+      "à + le; в"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде; avant tout — прежде всего"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'est": [
+      "сэ́",
+      "это"
+    ],
+    "cachot": [
+      "кашо́",
+      "карцер, камера"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chercher": [
+      "шерше́",
+      "искать, забрать"
+    ],
+    "ciel": [
+      "сьэ́ль",
+      "небо"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "communiquant": [
+      "комюника́̃",
+      "сообщающийся"
+    ],
+    "compris": [
+      "ко̃при́",
+      "понял"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "convenait": [
+      "ко̃внэ́",
+      "следовало"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "couloir": [
+      "кулуа́р",
+      "коридор"
+    ],
+    "crainte": [
+      "кра́̃т",
+      "страх"
+    ],
+    "d'observer": [
+      "добсерве́",
+      "de + observer; наблюдать"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; с"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "debout": [
+      "дёбу́",
+      "стоя"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "direction": [
+      "дирэксьо́̃",
+      "направление"
+    ],
+    "dit-il": [
+      "ди-ти́ль",
+      "сказал он"
+    ],
+    "donnant": [
+      "дона́̃",
+      "давая"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "défiance": [
+      "дефья́̃с",
+      "недоверие"
+    ],
+    "déjà": [
+      "деже́",
+      "уже"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entrait": [
+      "а̃трэ́",
+      "входил"
+    ],
+    "espérez": [
+      "эспере́",
+      "надейтесь"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел; eut le temps — успел"
+    ],
+    "explications": [
+      "экспликасьо́̃",
+      "объяснения"
+    ],
+    "face": [
+      "фа́с",
+      "лицо"
+    ],
+    "fait": [
+      "фэ́",
+      "сделано; il sera fait — будет сделано"
+    ],
+    "fautes": [
+      "фо́т",
+      "грехи"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "garde": [
+      "га́рд",
+      "осторожность; n’eut garde de — остерёгся"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "страж"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "geôlier": [
+      "жоолье́",
+      "тюремщик"
+    ],
+    "grave": [
+      "гра́в",
+      "серьёзный"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hope": [
+      "хо́уп",
+      "Хоуп"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное: il sera fait — будет сделано"
+    ],
+    "incident": [
+      "э̃сида́̃",
+      "происшествие"
+    ],
+    "inconnus": [
+      "э̃кону́",
+      "незнакомцы"
+    ],
+    "infinie": [
+      "э̃фини́",
+      "бесконечна"
+    ],
+    "inspiré": [
+      "э̃спире́",
+      "вдохновенный"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'espère": [
+      "жэспэ́р",
+      "надеюсь"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jure": [
+      "жю́р",
+      "клянусь"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид"
+    ],
+    "l'aumônier": [
+      "ломонье́",
+      "l’ + aumônier; капеллан"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-либо"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "позволять"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "leva": [
+      "лёва́",
+      "поднял"
+    ],
+    "lorsque": [
+      "ло́рск",
+      "когда"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "merveille": [
+      "мэрвэ́й",
+      "чудо; à merveille — превосходно"
+    ],
+    "miséricorde": [
+      "мизерико́рд",
+      "милосердие"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "n'eut": [
+      "ню́",
+      "n’ + eut; n’eut garde de — остерёгся"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nécessaires": [
+      "нэсэсэ́р",
+      "необходимые"
+    ],
+    "oui": [
+      "ви́",
+      "да"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "pendra": [
+      "па̃дра́",
+      "повесит"
+    ],
+    "permettre": [
+      "пэрмэ́тр",
+      "позволить"
+    ],
+    "peut-être": [
+      "пёте́тр",
+      "возможно"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе; ne point — совсем не"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "produisit": [
+      "продюизи́",
+      "произошёл"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "recula": [
+      "рёкюла́",
+      "отступил"
+    ],
+    "redevenait": [
+      "рёдёвёнэ́",
+      "снова становился"
+    ],
+    "repentez-vous": [
+      "рёпа̃те-ву́",
+      "раскайтесь"
+    ],
+    "réplique": [
+      "репли́к",
+      "реплика"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'effaça": [
+      "сэфаса́",
+      "посторонился"
+    ],
+    "s'entretenir": [
+      "са̃трётни́р",
+      "побеседовать"
+    ],
+    "s'ouvrit": [
+      "су́ври",
+      "открылась"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauverons": [
+      "совро́̃",
+      "спасём"
+    ],
+    "se": [
+      "сё́",
+      "себя; se produisit — произошёл"
+    ],
+    "seigneur": [
+      "сэнье́р",
+      "Господь"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "seuil": [
+      "сё́й",
+      "порог"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souffler": [
+      "суфле́",
+      "прошептать"
+    ],
+    "soyez": [
+      "суае́",
+      "будьте"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surprenant": [
+      "сюрпрёна́̃",
+      "удивительный"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "в то время как"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "всё; avant tout — прежде всего"
+    ],
+    "trouvaient": [
+      "труве́",
+      "находились"
+    ],
+    "truquée": [
+      "трюке́",
+      "подстроена"
+    ],
+    "ultime": [
+      "юльти́м",
+      "последний"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил"
+    ],
+    "visiblement": [
+      "визибльма́̃",
+      "заметно"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "voulez": [
+      "вуле́",
+      "хотите"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "william": [
+      "уи́льям",
+      "Уильям"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échangeait": [
+      "эша̃жэ́",
+      "обменивался"
+    ],
+    "écoulée": [
+      "экуле́",
+      "истёк"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "éveiller": [
+      "эвейе́",
+      "будить"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "détails",
+      "pronunciation": "дета́й",
+      "translation": "подробности",
+      "reversePrompt": "Подробности, детали; существительное мужского рода, множественное число.",
+      "reverseAnswer": "détails"
+    },
+    {
+      "original": "l’aumônier",
+      "pronunciation": "ломонье́",
+      "translation": "капеллан",
+      "reversePrompt": "Капеллан, тюремный священник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "l’aumônier"
+    },
+    {
+      "original": "geôlier",
+      "pronunciation": "жоолье́",
+      "translation": "тюремщик",
+      "reversePrompt": "Тюремщик; существительное мужского рода, единственное число.",
+      "reverseAnswer": "geôlier"
+    },
+    {
+      "original": "truquée",
+      "pronunciation": "трюке́",
+      "translation": "подстроена",
+      "reversePrompt": "Подстроена, подделана; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "truquée"
+    },
+    {
+      "original": "défiance",
+      "pronunciation": "дефья́̃с",
+      "translation": "недоверие",
+      "reversePrompt": "Недоверие, подозрительность; существительное женского рода, единственное число.",
+      "reverseAnswer": "défiance"
+    },
+    {
+      "original": "miséricorde",
+      "pronunciation": "мизерико́рд",
+      "translation": "милосердие",
+      "reversePrompt": "Милосердие; существительное женского рода, единственное число.",
+      "reverseAnswer": "miséricorde"
+    },
+    {
+      "original": "inspiré",
+      "pronunciation": "э̃спире́",
+      "translation": "вдохновенный",
+      "reversePrompt": "Вдохновлённый, вдохновенный; причастие-прилагательное мужского рода.",
+      "reverseAnswer": "inspiré"
+    },
+    {
+      "original": "surprenant",
+      "pronunciation": "сюрпрёна́̃",
+      "translation": "поразительный",
+      "reversePrompt": "Поразительный, удивительный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "surprenant"
+    },
+    {
+      "original": "couloir",
+      "pronunciation": "кулуа́р",
+      "translation": "коридор",
+      "reversePrompt": "Коридор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "couloir"
+    },
+    {
+      "original": "visiblement",
+      "pronunciation": "визибльма́̃",
+      "translation": "заметно",
+      "reversePrompt": "Заметно, явно; наречие.",
+      "reverseAnswer": "visiblement"
+    }
+  ],
+  "editorialExceptions": []
+}
