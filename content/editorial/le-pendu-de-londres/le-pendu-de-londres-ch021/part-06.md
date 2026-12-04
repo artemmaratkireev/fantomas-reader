@@ -14,7 +14,7 @@ Template version: 1
 ### End of the Previous Part
 et voilà ce que Juve ne lui dirait certainement pas.
 ### Start of This Part
-Le bandit, sentant les chances inégales, se rendait compte qu’il fallait jouer de finesse, et, pour une fois, faire patte de velours.
+Le bandit, sentant les chances inégales,
 ### End of This Part
 Je m’y emploierai par tous les moyens.
 ### Start of the Next Part
