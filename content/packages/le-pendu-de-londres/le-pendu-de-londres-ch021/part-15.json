@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 14168,
+    "end": 15036
+  },
+  "connectionNotes": [
+    "avait été pris dans un enchevêtrement d’aventures tel qu’il n’avait pu s’en dégager jusqu’ici.",
+    "Le hasard, quelquefois, fait mal les choses,",
+    "pas douter des paroles de Juve.",
+    "Le cœur de lady Beltham lui était-il fermé à tout jamais ?",
+    "Фантомас так же тревожится о судьбе Фандора, как о своей, и гадает, что слепой рок уготовил журналисту, пока сам он им не занимался. Он не знает, что ответить Жюву и надолго ли обман сработает. Жюв прямо признаётся: леди Белтэм он нашёл и снова потерял, она отказалась спасти мужа. Фантомас бледнеет: он видит, что слова Жюва — правда."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le hasard, quelquefois, fait mal les choses,",
+      "pronunciation": "лё́ аза́р, кэлкёфуа́, фэ́ ма́ль лэ́ шо́з,",
+      "translation": "Случай порой делает дела плохо,",
+      "explanation": "Le hasard, quelquefois, fait mal les choses — «случай порой плохо устраивает дела».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et si Fantômas était anxieux sur son propre sort,",
+      "pronunciation": "э́ си́ фа̃тома́ этэ́ а̃ксье́ сю́р со́̃ про́пр со́р,",
+      "translation": "и если Фантомас тревожился за собственную судьбу,",
+      "explanation": "Et si Fantômas était anxieux sur son propre sort — «и если Фантомас был встревожен своей собственной судьбой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il l’était tout autant sur celui de Jérôme Fandor,",
+      "pronunciation": "и́ль летэ́ ту́ ота́̃ сю́р сёлюи́ дё́ жеро́м фа̃до́р,",
+      "translation": "то не меньше тревожился и за судьбу Жерома Фандора,",
+      "explanation": "Il l’était tout autant sur celui de Jérôme Fandor — «он был так же (встревожен) за судьбу Жерома Фандора»; celui = sort.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "car il n’avait pas prévu ce qui lui était arrivé",
+      "pronunciation": "ка́р и́ль навэ́ па́ прэвю́ сё́ ки́ люи́ этэ́ ариве́",
+      "translation": "ибо не предвидел того, что с ним случилось,",
+      "explanation": "Car il n’avait pas prévu ce qui lui était arrivé — «ибо он не предвидел того, что с ним случилось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et se demandait ce qu’un destin aveugle",
+      "pronunciation": "э́ сё́ дёма̃дэ́ сё́ кэ́̃ дэсте́̃ авё́гль",
+      "translation": "и спрашивал себя, что слепой рок",
+      "explanation": "Se demandait — «спрашивал себя»; un destin aveugle — «слепой рок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "avait réservé au journaliste",
+      "pronunciation": "авэ́ рэзэрве́ о́ жюрнали́ст",
+      "translation": "уготовил журналисту",
+      "explanation": "Avait réservé au journaliste — «уготовил журналисту».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "depuis le jour où Fantômas,",
+      "pronunciation": "дёпюи́ лё́ жу́р у́ фа̃тома́,",
+      "translation": "с того дня, когда Фантомас,",
+      "explanation": "Depuis le jour où — «с того дня, когда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "contrairement à ses intentions,",
+      "pronunciation": "ко̃трэрма́̃ а́ сэ́ э̃та̃сьо́̃,",
+      "translation": "вопреки своим намерениям,",
+      "explanation": "Contrairement à ses intentions — «вопреки своим намерениям».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "avait cessé de s’occuper de lui…",
+      "pronunciation": "авэ́ сэсе́ дё́ сокюпе́ дё́ люи́…",
+      "translation": "перестал им заниматься…",
+      "explanation": "Avait cessé de s’occuper de lui — «перестал заниматься им».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Qu’allait-il pouvoir répondre à Juve ?",
+      "pronunciation": "калэ-ти́ль пувуа́р репо́̃др а́ жю́в ?",
+      "translation": "Что он мог ответить Жюву?",
+      "explanation": "Qu’allait-il pouvoir répondre à Juve — «что он сможет ответить Жюву».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et s’il le bernait d’un mensonge,",
+      "pronunciation": "э́ си́ль лё́ бэрнэ́ дэ́̃ ма̃со́̃ж,",
+      "translation": "а если он обманет его ложью,",
+      "explanation": "Et s’il le bernait d’un mensonge — «а если он обманет его ложью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "le policier se laisserait-il longtemps piper aux apparences ?",
+      "pronunciation": "лё́ полисье́ сё́ лэсрэ-ти́ль ло̃та́̃ пипе́ о́ апара́̃с ?",
+      "translation": "долго ли полицейский позволит дурачить себя видимостью?",
+      "explanation": "Le policier se laisserait-il longtemps piper aux apparences — «долго ли полицейский даст морочить себя видимостью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Juve, catégorique et franc comme à son ordinaire,",
+      "pronunciation": "жю́в, категори́к э́ фра́̃ ко́м а́ со́̃ ордине́р,",
+      "translation": "Жюв, категоричный и откровенный, как всегда,",
+      "explanation": "Catégorique et franc comme à son ordinaire — «категоричный и прямой, как обычно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "avoua nettement à Fantômas :",
+      "pronunciation": "авуа́ нэтма́̃ а́ фа̃тома́ :",
+      "translation": "прямо признался Фантомасу:",
+      "explanation": "Avoua nettement à Fantômas — passé simple: «прямо признался Фантомасу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Lady Beltham, je l’ai retrouvée et je l’ai reperdue.",
+      "pronunciation": "— лэ́ди бэльта́м, жё́ лэ́ рётруве́ э́ жё́ лэ́ рёпэрдю́.",
+      "translation": "— Леди Белтэм я нашёл и снова потерял.",
+      "explanation": "Je l’ai retrouvée et je l’ai reperdue — passé composé: «я нашёл её и снова потерял».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Elle n’avait qu’un geste à faire pour vous sauver…",
+      "pronunciation": "э́ль навэ́ кэ́̃ жэ́ст а́ фэ́р пу́р ву́ сове́…",
+      "translation": "Ей оставалось лишь сделать один жест, чтобы спасти вас…",
+      "explanation": "Elle n’avait qu’un geste à faire pour vous sauver — «ей нужно было лишь один жест сделать, чтобы вас спасти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Je l’ai engagée à le faire,",
+      "pronunciation": "жё́ лэ́ а̃гаже́ а́ лё́ фэ́р,",
+      "translation": "Я убеждал её это сделать,",
+      "explanation": "Je l’ai engagée à le faire — «я убедил её сделать это».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "elle s’y est refusée.",
+      "pronunciation": "э́ль си́ э́ рёфюзе́.",
+      "translation": "она отказалась.",
+      "explanation": "Elle s’y est refusée — «она от этого отказалась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Quelle conclusion faut-il en tirer ?",
+      "pronunciation": "кэ́ль ко̃клюзьо́̃ фо-ти́ль а́̃ тире́ ?",
+      "translation": "Какой отсюда вывод?",
+      "explanation": "Quelle conclusion faut-il en tirer — «какой вывод следует из этого извлечь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Fantômas devint horriblement pâle.",
+      "pronunciation": "фа̃тома́ дёвэ́̃ ориблёма́̃ па́ль.",
+      "translation": "Фантомас стал ужасно бледен.",
+      "explanation": "Devint horriblement pâle — passé simple: «стал ужасно бледным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Il se rendait compte qu’il ne pouvait",
+      "pronunciation": "и́ль сё́ ра̃дэ́ ко́̃т ки́ль нё́ пувэ́",
+      "translation": "Он понимал, что не мог",
+      "explanation": "Il se rendait compte que — «он отдавал себе отчёт, что»; ne pouvait pas — «не мог».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "pas douter des paroles de Juve.",
+      "pronunciation": "па́ дуте́ дэ́ паро́ль дё́ жю́в.",
+      "translation": "сомневаться в словах Жюва.",
+      "explanation": "Douter des paroles de Juve — «сомневаться в словах Жюва».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "anxieux": [
+      "а̃ксье́",
+      "встревоженный"
+    ],
+    "apparences": [
+      "апара́̃с",
+      "видимость"
+    ],
+    "arrivé": [
+      "ариве́",
+      "случилось"
+    ],
+    "au": [
+      "о́",
+      "к, в"
+    ],
+    "autant": [
+      "ота́̃",
+      "столько же"
+    ],
+    "aux": [
+      "о́",
+      "к, в (мн. ч.)"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "aveugle": [
+      "авё́гль",
+      "слепой"
+    ],
+    "avoua": [
+      "авуа́",
+      "признался"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "bernait": [
+      "бэрнэ́",
+      "морочил бы"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "catégorique": [
+      "категори́к",
+      "категоричный"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот"
+    ],
+    "cessé": [
+      "сэсе́",
+      "перестал"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт; se rendre compte — понимать"
+    ],
+    "conclusion": [
+      "ко̃клюзьо́̃",
+      "вывод"
+    ],
+    "contrairement": [
+      "ко̃трэрма́̃",
+      "вопреки"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "спрашивал себя"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "destin": [
+      "дэсте́̃",
+      "рок"
+    ],
+    "devint": [
+      "дёвэ́̃",
+      "стал"
+    ],
+    "douter": [
+      "дуте́",
+      "сомневаться"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "из этого"
+    ],
+    "engagée": [
+      "а̃гаже́",
+      "убедил"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fait": [
+      "фэ́",
+      "делает"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut-il": [
+      "фо-ти́ль",
+      "нужно ли"
+    ],
+    "franc": [
+      "фра́̃",
+      "откровенный"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай"
+    ],
+    "horriblement": [
+      "ориблёма́̃",
+      "ужасно"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "intentions": [
+      "э̃та̃сьо́̃",
+      "намерения"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "journaliste": [
+      "жюрнали́ст",
+      "журналист"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'ai": [
+      "лэ́",
+      "l’ + ai; я её"
+    ],
+    "l'était": [
+      "летэ́",
+      "l’ + était; был (таким)"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "laisserait-il": [
+      "лэсрэ-ти́ль",
+      "позволил бы ли он себе"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "mensonge": [
+      "ма̃со́̃ж",
+      "ложь"
+    ],
+    "n'avait": [
+      "навэ́",
+      "n’ + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nettement": [
+      "нэтма́̃",
+      "ясно"
+    ],
+    "ordinaire": [
+      "ордине́р",
+      "обычай"
+    ],
+    "où": [
+      "у́",
+      "когда"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "piper": [
+      "пипе́",
+      "обманывать"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "propre": [
+      "про́пр",
+      "собственный"
+    ],
+    "prévu": [
+      "прэвю́",
+      "предвидел"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qu'allait-il": [
+      "калэ-ти́ль",
+      "что собирался он"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; что"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelquefois": [
+      "кэлкёфуа́",
+      "иногда"
+    ],
+    "qui": [
+      "ки́",
+      "что"
+    ],
+    "refusée": [
+      "рёфюзе́",
+      "отказалась"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавал"
+    ],
+    "reperdue": [
+      "рёпэрдю́",
+      "потерял снова"
+    ],
+    "retrouvée": [
+      "рётруве́",
+      "нашёл"
+    ],
+    "répondre": [
+      "репо́̃др",
+      "ответить"
+    ],
+    "réservé": [
+      "рэзэрве́",
+      "приготовил"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он"
+    ],
+    "s'occuper": [
+      "сокюпе́",
+      "заниматься"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; к этому"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если; и если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sort": [
+      "со́р",
+      "судьба"
+    ],
+    "sur": [
+      "сю́р",
+      "о, на"
+    ],
+    "tirer": [
+      "тире́",
+      "извлечь"
+    ],
+    "tout": [
+      "ту́",
+      "совсем"
+    ],
+    "vous": [
+      "ву́",
+      "вас"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "hasard",
+      "pronunciation": "аза́р",
+      "translation": "случай",
+      "reversePrompt": "Случай, судьба; существительное мужского рода, единственное число.",
+      "reverseAnswer": "hasard"
+    },
+    {
+      "original": "anxieux",
+      "pronunciation": "а̃ксье́",
+      "translation": "встревоженный",
+      "reversePrompt": "Встревоженный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "anxieux"
+    },
+    {
+      "original": "destin",
+      "pronunciation": "дэсте́̃",
+      "translation": "рок",
+      "reversePrompt": "Рок, судьба; существительное мужского рода, единственное число.",
+      "reverseAnswer": "destin"
+    },
+    {
+      "original": "aveugle",
+      "pronunciation": "авё́гль",
+      "translation": "слепой",
+      "reversePrompt": "Слепой; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "aveugle"
+    },
+    {
+      "original": "réservé",
+      "pronunciation": "рэзэрве́",
+      "translation": "уготовил",
+      "reversePrompt": "Уготовил, приберёг; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "réservé"
+    },
+    {
+      "original": "contrairement",
+      "pronunciation": "ко̃трэрма́̃",
+      "translation": "вопреки",
+      "reversePrompt": "Вопреки, в отличие; наречие.",
+      "reverseAnswer": "contrairement"
+    },
+    {
+      "original": "mensonge",
+      "pronunciation": "ма̃со́̃ж",
+      "translation": "ложь",
+      "reversePrompt": "Ложь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "mensonge"
+    },
+    {
+      "original": "catégorique",
+      "pronunciation": "категори́к",
+      "translation": "категоричный",
+      "reversePrompt": "Категоричный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "catégorique"
+    },
+    {
+      "original": "nettement",
+      "pronunciation": "нэтма́̃",
+      "translation": "прямо",
+      "reversePrompt": "Ясно, прямо; наречие.",
+      "reverseAnswer": "nettement"
+    },
+    {
+      "original": "horriblement",
+      "pronunciation": "ориблёма́̃",
+      "translation": "ужасно",
+      "reversePrompt": "Ужасно; наречие.",
+      "reverseAnswer": "horriblement"
+    }
+  ],
+  "editorialExceptions": []
+}
