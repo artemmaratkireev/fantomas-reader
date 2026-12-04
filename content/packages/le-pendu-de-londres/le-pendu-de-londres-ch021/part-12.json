@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 11513,
+    "end": 12328
+  },
+  "connectionNotes": [
+    "et regarda son adversaire, qui lui aussi s’était dressé debout en face de lui.",
+    "— À mon tour d’interroger, reprit Juve,",
+    "il était parfaitement innocent.",
+    "Juve voulait aussi que la confusion du bandit fût plus grande",
+    "Жюв спрашивает Фантомаса, что тот сделал с Жеромом Фандором. Наступает глубокое молчание: оба дошли до главного пункта беседы, оба нуждаются в правде и готовы её сказать, но что им ответить? Автор поясняет, что Жюв благородно побудил через Френча леди Белтэм вернуться в Лондон и объявить невиновность мужа: он не хотел, чтобы Фантомас был осуждён как Гаррик, будучи в этом образе совершенно невиновен."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— À mon tour d’interroger, reprit Juve,",
+      "pronunciation": "— а́ мо́̃ ту́р дэ̃тэроже́, рёпри́ жю́в,",
+      "translation": "— Теперь моя очередь спрашивать, — продолжил Жюв,",
+      "explanation": "À mon tour d’interroger — «теперь моя очередь спрашивать»; reprit Juve — passé simple: «продолжил Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "avant de vous répondre.",
+      "pronunciation": "ава́̃ дё́ ву́ репо́̃др.",
+      "translation": "прежде чем вам ответить.",
+      "explanation": "Avant de vous répondre — «прежде чем вам ответить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Dites-moi, Fantômas,",
+      "pronunciation": "дит-муа́, фа̃тома́,",
+      "translation": "Скажите мне, Фантомас,",
+      "explanation": "Dites-moi — императив: «скажите мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qu’avez-vous fait de Jérôme Fandor ?",
+      "pronunciation": "кавэ-ву́ фэ́ дё́ жеро́м фа̃до́р ?",
+      "translation": "что вы сделали с Жеромом Фандором?",
+      "explanation": "Qu’avez-vous fait de Jérôme Fandor — «что вы сделали с Жеромом Фандором».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Un profond silence suivit.",
+      "pronunciation": "э́̃ профо́̃ сила́̃с сюиви́.",
+      "translation": "Наступило глубокое молчание.",
+      "explanation": "Un profond silence suivit — passé simple: «последовало глубокое молчание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Les deux hommes en étaient arrivés",
+      "pronunciation": "лэ́ дё́ о́м а́̃ этэ́ ариве́",
+      "translation": "Двое мужчин дошли",
+      "explanation": "Les deux hommes en étaient arrivés — plus-que-parfait: «двое мужчин дошли (до)».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "au point capital de leur entretien.",
+      "pronunciation": "о́ пуэ́̃ капита́ль дё́ лё́р а̃трётье́̃.",
+      "translation": "до главного пункта своей беседы.",
+      "explanation": "Au point capital de leur entretien — «до главного пункта их беседы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "L’un et l’autre avaient le plus grand besoin de savoir.",
+      "pronunciation": "лэ́̃ э́ ло́тр авэ́ лё́ плю́ гра́̃ бёзуэ́̃ дё́ савуа́р.",
+      "translation": "Оба остро нуждались в том, чтобы знать.",
+      "explanation": "L’un et l’autre — «и тот и другой»; avaient le plus grand besoin de savoir — «имели величайшую нужду знать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Tous deux voulaient connaître la vérité,",
+      "pronunciation": "ту́с дё́ вулэ́ конэ́тр ля́ верите́,",
+      "translation": "Оба хотели узнать правду,",
+      "explanation": "Tous deux voulaient connaître la vérité — «оба хотели узнать правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et tous deux, d’ailleurs, se sentaient prêts à la dire.",
+      "pronunciation": "э́ ту́с дё́, дайё́р, сё́ са̃тэ́ прэ́ а́ ля́ ди́р.",
+      "translation": "и оба, впрочем, были готовы её сказать.",
+      "explanation": "Tous deux, d’ailleurs — «оба, впрочем»; se sentaient prêts à la dire — «чувствовали себя готовыми её сказать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Mais hélas que pouvaient-ils répondre ?",
+      "pronunciation": "мэ́ ела́с кё́ пувэ-ти́ль репо́̃др ?",
+      "translation": "Но, увы, что они могли ответить?",
+      "explanation": "Mais hélas — «но, увы»; que pouvaient-ils répondre — «что могли они ответить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Juve avait eu le beau geste,",
+      "pronunciation": "жю́в авэ́ ю́ лё́ бо́ жэ́ст,",
+      "translation": "Жюв проявил благородство,",
+      "explanation": "Juve avait eu le beau geste — «Жюв совершил красивый поступок» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "lorsqu’il avait incité, par l’intermédiaire de French,",
+      "pronunciation": "лорски́ль авэ́ э̃сите́, па́р лэ̃тэрмедье́р дё́ фрэ́нш,",
+      "translation": "когда через Френча побудил",
+      "explanation": "Lorsqu’il avait incité, par l’intermédiaire de French — «когда он через посредство Френча побудил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "lady Beltham à revenir à Londres",
+      "pronunciation": "лэ́ди бэльта́м а́ рёвни́р а́ ло́̃др",
+      "translation": "леди Белтэм вернуться в Лондон,",
+      "explanation": "Lady Beltham à revenir à Londres — «леди Белтэм вернуться в Лондон».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pour proclamer l’innocence de son mari.",
+      "pronunciation": "пу́р прокламе́ линоса́̃с дё́ со́̃ мари́.",
+      "translation": "чтобы объявить о невиновности её мужа.",
+      "explanation": "Pour proclamer l’innocence de son mari — «чтобы провозгласить невиновность её мужа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve ne voulait pas, en effet,",
+      "pronunciation": "жю́в нё́ вулэ́ па́, а́̃ эфэ́,",
+      "translation": "Жюв, в самом деле, не хотел —",
+      "explanation": "Juve ne voulait pas, en effet — «Жюв, в самом деле, не хотел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "– il avait une conscience trop droite pour cela,",
+      "pronunciation": "– и́ль авэ́ ю́н ко̃сья́̃с тро́ друа́т пу́р сёла́,",
+      "translation": "у него была слишком прямая совесть для этого —",
+      "explanation": "Il avait une conscience trop droite pour cela — «у него была слишком прямая совесть для этого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et une trop saine conception de l’équité –",
+      "pronunciation": "э́ ю́н тро́ сэ́н ко̃сэпсьо́̃ дё́ леките́ –",
+      "translation": "и слишком здравое понимание справедливости —",
+      "explanation": "Une trop saine conception de l’équité — «слишком здравое понимание справедливости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "permettre que Fantômas fût condamné",
+      "pronunciation": "пэрмэ́тр кё́ фа̃тома́ фю́ ко̃дане́",
+      "translation": "допустить, чтобы Фантомас был осуждён",
+      "explanation": "Permettre que Fantômas fût condamné — subjonctif imparfait: «допустить, чтобы Фантомас был осуждён».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "sous le nom de Garrick,",
+      "pronunciation": "су́ лё́ но́̃ дё́ га́рик,",
+      "translation": "под именем Гаррика,",
+      "explanation": "Sous le nom de Garrick — «под именем Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "alors, qu’en tant que Garrick,",
+      "pronunciation": "ало́р, ка́̃ та́̃ кё́ га́рик,",
+      "translation": "тогда как в качестве Гаррика",
+      "explanation": "Alors qu’en tant que Garrick — «тогда как в качестве Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "il était parfaitement innocent.",
+      "pronunciation": "и́ль этэ́ парфэтма́̃ иноса́̃.",
+      "translation": "он был совершенно невиновен.",
+      "explanation": "Il était parfaitement innocent — «он был совершенно невиновен».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "arrivés": [
+      "ариве́",
+      "дошли"
+    ],
+    "au": [
+      "о́",
+      "к, в"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде; avant de — прежде чем"
+    ],
+    "beau": [
+      "бо́",
+      "красивый; beau geste — благородный поступок"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "capital": [
+      "капита́ль",
+      "главный"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "conception": [
+      "ко̃сэпсьо́̃",
+      "понимание"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждён"
+    ],
+    "connaître": [
+      "конэ́тр",
+      "узнать"
+    ],
+    "conscience": [
+      "ко̃сья́̃с",
+      "совесть"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'interroger": [
+      "дэ̃тэроже́",
+      "de + interroger; спрашивать"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dites-moi": [
+      "дит-муа́",
+      "скажите мне"
+    ],
+    "droite": [
+      "друа́т",
+      "прямая"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entretien": [
+      "а̃трётье́̃",
+      "беседа"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел (прич.)"
+    ],
+    "fait": [
+      "фэ́",
+      "сделали"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "fût": [
+      "фю́",
+      "был бы; subjonctif imparfait от être"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест, поступок"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "hélas": [
+      "ела́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "incité": [
+      "э̃сите́",
+      "побудил"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'innocence": [
+      "линоса́̃с",
+      "l’ + innocence; невиновность"
+    ],
+    "l'intermédiaire": [
+      "лэ̃тэрмедье́р",
+      "l’ + intermédiaire; посредничество"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "l'équité": [
+      "леките́",
+      "l’ + équité; справедливость"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lorsqu'il": [
+      "лорски́ль",
+      "когда он"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mari": [
+      "мари́",
+      "муж"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "parfaitement": [
+      "парфэтма́̃",
+      "совершенно"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "permettre": [
+      "пэрмэ́тр",
+      "позволить"
+    ],
+    "plus": [
+      "плю́",
+      "больше; le plus grand — величайший"
+    ],
+    "point": [
+      "пуэ́̃",
+      "точка, пункт"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvaient-ils": [
+      "пувэ-ти́ль",
+      "могли ли они"
+    ],
+    "proclamer": [
+      "прокламе́",
+      "провозгласить"
+    ],
+    "profond": [
+      "профо́̃",
+      "глубокий"
+    ],
+    "prêts": [
+      "прэ́",
+      "готовы"
+    ],
+    "qu'avez-vous": [
+      "кавэ-ву́",
+      "что вы"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что в"
+    ],
+    "que": [
+      "кё́",
+      "что; чтобы"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "revenir": [
+      "рёвни́р",
+      "вернуться"
+    ],
+    "répondre": [
+      "репо́̃др",
+      "ответить"
+    ],
+    "saine": [
+      "сэ́н",
+      "здравая"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sentaient": [
+      "са̃тэ́",
+      "чувствовали"
+    ],
+    "silence": [
+      "сила́̃с",
+      "молчание"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suivit": [
+      "сюиви́",
+      "последовало"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; en tant que — в качестве"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à mon tour — теперь я"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voulaient": [
+      "вулэ́",
+      "хотели"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "profond",
+      "pronunciation": "профо́̃",
+      "translation": "глубокий",
+      "reversePrompt": "Глубокий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "profond"
+    },
+    {
+      "original": "capital",
+      "pronunciation": "капита́ль",
+      "translation": "главный",
+      "reversePrompt": "Главный, капитальный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "capital"
+    },
+    {
+      "original": "entretien",
+      "pronunciation": "а̃трётье́̃",
+      "translation": "беседа",
+      "reversePrompt": "Беседа, разговор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "entretien"
+    },
+    {
+      "original": "incité",
+      "pronunciation": "э̃сите́",
+      "translation": "побудил",
+      "reversePrompt": "Побудил, подтолкнул; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "incité"
+    },
+    {
+      "original": "proclamer",
+      "pronunciation": "прокламе́",
+      "translation": "провозгласить",
+      "reversePrompt": "Провозгласить, объявить; инфинитив.",
+      "reverseAnswer": "proclamer"
+    },
+    {
+      "original": "conscience",
+      "pronunciation": "ко̃сья́̃с",
+      "translation": "совесть",
+      "reversePrompt": "Совесть, сознание; существительное женского рода, единственное число.",
+      "reverseAnswer": "conscience"
+    },
+    {
+      "original": "droite",
+      "pronunciation": "друа́т",
+      "translation": "прямая",
+      "reversePrompt": "Прямая, честная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "droite"
+    },
+    {
+      "original": "saine",
+      "pronunciation": "сэ́н",
+      "translation": "здравая",
+      "reversePrompt": "Здравая, здоровая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "saine"
+    },
+    {
+      "original": "permettre",
+      "pronunciation": "пэрмэ́тр",
+      "translation": "позволить",
+      "reversePrompt": "Позволить, разрешить; инфинитив.",
+      "reverseAnswer": "permettre"
+    },
+    {
+      "original": "parfaitement",
+      "pronunciation": "парфэтма́̃",
+      "translation": "совершенно",
+      "reversePrompt": "Совершенно, вполне; наречие.",
+      "reverseAnswer": "parfaitement"
+    }
+  ],
+  "editorialExceptions": []
+}
