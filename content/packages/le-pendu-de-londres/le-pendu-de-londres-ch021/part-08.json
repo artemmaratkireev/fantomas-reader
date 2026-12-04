@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 7787,
+    "end": 8801
+  },
+  "connectionNotes": [
+    "que Garrick, incarné par moi, soit Fantômas.",
+    "Je vous en prie, Juve, ne soyez pas entêté…",
+    "c’est son regard, ce sont ses yeux… je les reconnaîtrais entre mille…",
+    "et c’est pourquoi je ne crois pas en Garrick, pas plus que je n’ai cru à tant d’autres personnages,",
+    "Фантомас просит Жюва не упрямиться и доказывает, что он многоликое существо: кто знает, будет ли вчерашний Фантомас тем же, что сегодняшний или завтрашний. Разъярённый тем, что с ним обращаются как с мальчишкой, Жюв бьёт кулаком по столу. Он говорит, что хорошо знает, как Фантомас умеет менять облик, но есть то, чего тот изменить не может, — его взгляд."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Je vous en prie, Juve, ne soyez pas entêté…",
+      "pronunciation": "жё́ ву́ а́̃ при́, жю́в, нё́ суайе́ па́ а̃тете́…",
+      "translation": "Прошу вас, Жюв, не упрямьтесь…",
+      "explanation": "Je vous en prie — «прошу вас»; ne soyez pas entêté — императив: «не будьте упрямы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’est-ce que Fantômas ?",
+      "pronunciation": "кэ́с кё́ фа̃тома́ ?",
+      "translation": "что такое Фантомас?",
+      "explanation": "Qu’est-ce que Fantômas — «что такое Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "un être multiple composé de personnalités diverses…",
+      "pronunciation": "э́̃ э́тр мюльти́пль ко̃позе́ дё́ пэрсоналите́ дивэ́рс…",
+      "translation": "многоликое существо, составленное из разных личностей…",
+      "explanation": "Un être multiple composé de personnalités diverses — «существо многоликое, составленное из разных личностей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "un être sans personnalité précise,",
+      "pronunciation": "э́̃ э́тр са́̃ пэрсоналите́ прэси́з,",
+      "translation": "существо без определённой личности,",
+      "explanation": "Un être sans personnalité précise — «существо без определённой личности».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "sans caractère déterminé ?…",
+      "pronunciation": "са́̃ каракте́р детэрмине́ ?…",
+      "translation": "без установленного характера?…",
+      "explanation": "Sans caractère déterminé — «без определённого характера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Qui nous prouve que le Fantômas d’hier",
+      "pronunciation": "ки́ ну́ пру́в кё́ лё́ фа̃тома́ дье́р",
+      "translation": "Кто нам докажет, что вчерашний Фантомас",
+      "explanation": "Qui nous prouve que — «кто нам докажет, что»; le Fantômas d’hier — «вчерашний Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "sera le même que le Fantômas de demain ?",
+      "pronunciation": "сёра́ лё́ мэ́м кё́ лё́ фа̃тома́ дё́ дёме́̃ ?",
+      "translation": "будет тем же, что и завтрашний Фантомас?",
+      "explanation": "Sera le même que — «будет тем же, что»; le Fantômas de demain — «завтрашний Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et que le Fantômas d’aujourd’hui n’est pas un autre Fantômas ?…",
+      "pronunciation": "э́ кё́ лё́ фа̃тома́ дожурдюи́ нэ́ па́ э́̃ о́тр фа̃тома́ ?…",
+      "translation": "и что сегодняшний Фантомас — не другой Фантомас?…",
+      "explanation": "Le Fantômas d’aujourd’hui n’est pas un autre Fantômas — «сегодняшний Фантомас не другой Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Ce sont là des choses mystérieuses",
+      "pronunciation": "сё́ со́̃ ла́ дэ́ шо́з мистерьё́з",
+      "translation": "Всё это — загадочные вещи,",
+      "explanation": "Ce sont là des choses mystérieuses — «это загадочные вещи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui rendent toute précision impossible.",
+      "pronunciation": "ки́ ра́̃д ту́т прэсизьо́̃ э̃поси́бль.",
+      "translation": "которые делают любую точность невозможной.",
+      "explanation": "Qui rendent toute précision impossible — «которые делают всякую точность невозможной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Furieux de voir que Fantômas le traitait comme un gamin,",
+      "pronunciation": "фюрьё́ дё́ вуа́р кё́ фа̃тома́ лё́ трэтэ́ ко́м э́̃ гаме́̃,",
+      "translation": "Взбешённый тем, что Фантомас обращается с ним как с мальчишкой,",
+      "explanation": "Furieux de voir que — «разъярённый, видя, что»; le traitait comme un gamin — «обращался с ним как с мальчишкой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Juve donna un grand coup de poing sur la table…",
+      "pronunciation": "жю́в дона́ э́̃ гра́̃ ку́ дё́ пуэ́̃ сю́р ля́ та́бль…",
+      "translation": "Жюв грохнул кулаком по столу…",
+      "explanation": "Juve donna un grand coup de poing sur la table — passé simple: «Жюв сильно ударил кулаком по столу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Suffit, s’écria-t-il,",
+      "pronunciation": "— сюфи́, сэкрья-ти́ль,",
+      "translation": "— Довольно, — воскликнул он, —",
+      "explanation": "Suffit — «довольно»; s’écria-t-il — «воскликнул он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "je sais mieux que personne quelle est l’habileté de Fantômas",
+      "pronunciation": "жё́ сэ́ мьё́ кё́ пэрсо́н кэ́ль э́ лабилтэ́ дё́ фа̃тома́",
+      "translation": "я знаю лучше всех, какова ловкость Фантомаса",
+      "explanation": "Je sais mieux que personne — «я знаю лучше всех»; quelle est l’habileté de Fantômas — «какова ловкость Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "à travestir son corps comme il déguise sa pensée.",
+      "pronunciation": "а́ травести́р со́̃ ко́р ко́м и́ль деги́з са́ па̃се́.",
+      "translation": "в переодевании тела, как он маскирует свои мысли.",
+      "explanation": "À travestir son corps — «переодевать своё тело»; comme il déguise sa pensée — «как он маскирует мысль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Je sais que, merveilleux acteur,",
+      "pronunciation": "жё́ сэ́ кё́, мэрвэйё́ актё́р,",
+      "translation": "Я знаю, что он, удивительный актёр,",
+      "explanation": "Je sais que — «я знаю, что»; merveilleux acteur — «удивительный актёр».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il excelle à affecter la silhouette des êtres les plus différents",
+      "pronunciation": "и́ль эксэ́ль а́ афекте́ ля́ сильюэ́т дэ́ э́тр лэ́ плю́ дифера́̃",
+      "translation": "превосходно принимает облик самых разных существ",
+      "explanation": "Il excelle à affecter — «он превосходно принимает (вид)»; la silhouette des êtres les plus différents — «облик самых разных существ».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et, que de cette faculté extraordinaire,",
+      "pronunciation": "э́, кё́ дё́ сэ́т факюльте́ экстраордине́р,",
+      "translation": "и что эту необыкновенную способность",
+      "explanation": "Que de cette faculté extraordinaire — «что эту необыкновенную способность» (с вынесением вперёд).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il en a merveilleusement tiré parti dans maintes circonstances…",
+      "pronunciation": "и́ль а́̃ а́ мэрвэйёзма́̃ тире́ парти́ да́̃ мэ́̃т сирко̃ста́̃с…",
+      "translation": "он удивительно использовал во многих обстоятельствах…",
+      "explanation": "Il en a merveilleusement tiré parti — «он удивительно ею воспользовался»; dans maintes circonstances — «во многих обстоятельствах».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais il est une chose que Fantômas ne saurait modifier,",
+      "pronunciation": "мэ́ и́ль э́ ю́н шо́з кё́ фа̃тома́ нё́ сорэ́ модифье́,",
+      "translation": "Но есть одно, чего Фантомас не сумел бы изменить,",
+      "explanation": "Il est une chose que — «есть одна вещь, которую»; ne saurait modifier — «не сумел бы изменить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui fera que toujours je le reconnaîtrai,",
+      "pronunciation": "ки́ фёра́ кё́ тужу́р жё́ лё́ рёконэтрэ́,",
+      "translation": "из-за чего я всегда его узнаю:",
+      "explanation": "Qui fera que toujours je le reconnaîtrai — futur: «из-за чего я всегда его узнаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "c’est son regard, ce sont ses yeux… je les reconnaîtrais entre mille…",
+      "pronunciation": "сэ́ со́̃ рёга́р, сё́ со́̃ сэ́ йё́… жё́ лэ́ рёконэтрэ́ а́̃тр ми́ль…",
+      "translation": "это его взгляд, это его глаза… я узнал бы их среди тысячи…",
+      "explanation": "C’est son regard, ce sont ses yeux — «это его взгляд, его глаза»; je les reconnaîtrais entre mille — conditionnel: «я узнал бы их среди тысячи».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет (он)"
+    ],
+    "acteur": [
+      "актё́р",
+      "актёр"
+    ],
+    "affecter": [
+      "афекте́",
+      "принимать (вид)"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "caractère": [
+      "каракте́р",
+      "характер"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи"
+    ],
+    "circonstances": [
+      "сирко̃ста́̃с",
+      "обстоятельства"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "composé": [
+      "ко̃позе́",
+      "составленный"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "coup": [
+      "ку́",
+      "удар"
+    ],
+    "d'aujourd'hui": [
+      "дожурдюи́",
+      "de + aujourd’hui; сегодняшний"
+    ],
+    "d'hier": [
+      "дье́р",
+      "de + hier; вчерашний"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёме́̃",
+      "завтра"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "différents": [
+      "дифера́̃",
+      "разных"
+    ],
+    "diverses": [
+      "дивэ́рс",
+      "разные"
+    ],
+    "donna": [
+      "дона́",
+      "дал"
+    ],
+    "déguise": [
+      "деги́з",
+      "маскирует"
+    ],
+    "déterminé": [
+      "детэрмине́",
+      "определённый"
+    ],
+    "en": [
+      "а́̃",
+      "в; il en a tiré parti — извлёк из этого пользу"
+    ],
+    "entre": [
+      "а́̃тр",
+      "среди"
+    ],
+    "entêté": [
+      "а̃тете́",
+      "упрямый"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "excelle": [
+      "эксэ́ль",
+      "превосходит"
+    ],
+    "extraordinaire": [
+      "экстраордине́р",
+      "необыкновенная"
+    ],
+    "faculté": [
+      "факюльте́",
+      "способность"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fera": [
+      "фёра́",
+      "сделает"
+    ],
+    "furieux": [
+      "фюрьё́",
+      "разъярённый"
+    ],
+    "gamin": [
+      "гаме́̃",
+      "мальчишка"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможной"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'habileté": [
+      "лабилтэ́",
+      "l’ + habileté; ловкость"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "là": [
+      "ла́",
+      "там; ce sont là — это"
+    ],
+    "maintes": [
+      "мэ́̃т",
+      "многие"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "merveilleusement": [
+      "мэрвэйёзма́̃",
+      "удивительно"
+    ],
+    "merveilleux": [
+      "мэрвэйё́",
+      "удивительный"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "mille": [
+      "ми́ль",
+      "тысяча"
+    ],
+    "modifier": [
+      "модифье́",
+      "изменить"
+    ],
+    "multiple": [
+      "мюльти́пль",
+      "многоликий"
+    ],
+    "mystérieuses": [
+      "мистерьё́з",
+      "загадочные"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же"
+    ],
+    "n'est": [
+      "нэ́",
+      "n’ + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "нам, мы"
+    ],
+    "parti": [
+      "парти́",
+      "польза; tirer parti — извлечь пользу"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensée": [
+      "па̃се́",
+      "мысль"
+    ],
+    "personnalité": [
+      "пэрсоналите́",
+      "личность"
+    ],
+    "personnalités": [
+      "пэрсоналите́",
+      "личности"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никто; mieux que personne — лучше всех"
+    ],
+    "plus": [
+      "плю́",
+      "больше; les plus différents — самых разных"
+    ],
+    "poing": [
+      "пуэ́̃",
+      "кулак; coup de poing — удар кулаком"
+    ],
+    "prie": [
+      "при́",
+      "прошу; je vous en prie — прошу вас"
+    ],
+    "prouve": [
+      "пру́в",
+      "доказывает"
+    ],
+    "précise": [
+      "прэси́з",
+      "определённая"
+    ],
+    "précision": [
+      "прэсизьо́̃",
+      "точность"
+    ],
+    "qu'est-ce": [
+      "кэ́с",
+      "что это такое"
+    ],
+    "que": [
+      "кё́",
+      "что; чем"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какова"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "reconnaîtrai": [
+      "рёконэтрэ́",
+      "узнаю"
+    ],
+    "reconnaîtrais": [
+      "рёконэтрэ́",
+      "узнал бы"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "rendent": [
+      "ра́̃д",
+      "делают"
+    ],
+    "s'écria-t-il": [
+      "сэкрья-ти́ль",
+      "воскликнул он"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "saurait": [
+      "сорэ́",
+      "мог бы"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "ses": [
+      "сэ́",
+      "его (мн. ч.)"
+    ],
+    "silhouette": [
+      "сильюэ́т",
+      "силуэт"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sont": [
+      "со́̃",
+      "есть (они)"
+    ],
+    "soyez": [
+      "суайе́",
+      "будьте"
+    ],
+    "suffit": [
+      "сюфи́",
+      "довольно"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "table": [
+      "та́бль",
+      "стол"
+    ],
+    "tiré": [
+      "тире́",
+      "извлёк"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "toute": [
+      "ту́т",
+      "всякую"
+    ],
+    "traitait": [
+      "трэтэ́",
+      "обращался"
+    ],
+    "travestir": [
+      "травести́р",
+      "переодевать"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р.; один"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "être": [
+      "э́тр",
+      "существо; быть"
+    ],
+    "êtres": [
+      "э́тр",
+      "существа"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "entêté",
+      "pronunciation": "а̃тете́",
+      "translation": "упрямый",
+      "reversePrompt": "Упрямый; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "entêté"
+    },
+    {
+      "original": "multiple",
+      "pronunciation": "мюльти́пль",
+      "translation": "многоликий",
+      "reversePrompt": "Многоликий, многообразный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "multiple"
+    },
+    {
+      "original": "déterminé",
+      "pronunciation": "детэрмине́",
+      "translation": "определённый",
+      "reversePrompt": "Определённый, установленный; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "déterminé"
+    },
+    {
+      "original": "mystérieuses",
+      "pronunciation": "мистерьё́з",
+      "translation": "загадочные",
+      "reversePrompt": "Загадочные, таинственные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "mystérieuses"
+    },
+    {
+      "original": "gamin",
+      "pronunciation": "гаме́̃",
+      "translation": "мальчишка",
+      "reversePrompt": "Мальчишка, мальчуган; существительное мужского рода, единственное число.",
+      "reverseAnswer": "gamin"
+    },
+    {
+      "original": "travestir",
+      "pronunciation": "травести́р",
+      "translation": "переодевать",
+      "reversePrompt": "Переодевать, изменять облик; инфинитив.",
+      "reverseAnswer": "travestir"
+    },
+    {
+      "original": "déguise",
+      "pronunciation": "деги́з",
+      "translation": "маскирует",
+      "reversePrompt": "Маскирует, переодевает; présent, 3-е лицо ед. числа.",
+      "reverseAnswer": "déguise"
+    },
+    {
+      "original": "merveilleux",
+      "pronunciation": "мэрвэйё́",
+      "translation": "удивительный",
+      "reversePrompt": "Удивительный, чудесный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "merveilleux"
+    },
+    {
+      "original": "silhouette",
+      "pronunciation": "сильюэ́т",
+      "translation": "силуэт",
+      "reversePrompt": "Силуэт, облик; существительное женского рода, единственное число.",
+      "reverseAnswer": "silhouette"
+    },
+    {
+      "original": "circonstances",
+      "pronunciation": "сирко̃ста́̃с",
+      "translation": "обстоятельства",
+      "reversePrompt": "Обстоятельства; существительное женского рода, множественное число.",
+      "reverseAnswer": "circonstances"
+    }
+  ],
+  "editorialExceptions": []
+}
