@@ -1265,15 +1265,15 @@ l’ + enfant; ребёнок
 ## Exam Vocabulary
 ### Exam Word 1
 #### French Form
-avidement
+visiblement
 #### Pronunciation
-авидёма́̃
+визибльма́̃
 #### Forward Exam Translation
-жадно
+явно
 #### Reverse Exam Prompt
-Жадно, с жадностью; наречие.
+Явно, очевидно; наречие.
 #### Reverse Exam Answer
-avidement
+visiblement
 ### Exam Word 2
 #### French Form
 emparée
@@ -1375,7 +1375,7 @@ mensonge
 mensonge
 
 ## Editorial Exceptions
-Fragment 1 contains 13 words (within the 15-word maximum): the clause "— Tenez, disait-elle enfin, tendant à son amie une lettre qu’elle venait de recevoir," is a single syntactic unit and begins the part exactly as specified.
+None
 
 ## Questions for Approval
 None
