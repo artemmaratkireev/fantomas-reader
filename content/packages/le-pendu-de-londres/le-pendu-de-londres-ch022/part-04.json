@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 4072,
+    "end": 5396
+  },
+  "connectionNotes": [
+    "de labeur acharné, de privations supportées avec courage, avec ardeur.",
+    "Nini en faisait même tant et si bien",
+    "de venir habiter sous son toit.",
+    "— Du diable, avait songé Nini, si je me doute qui a pu me voler mon gosse…",
+    "Нини становится лучшей подругой Франсуазы, и та предлагает ей поселиться вместе: дом слишком велик, она одинока. Нини, которой не хочется ни терять свободу, ни играть комедию с утра до вечера, отказывается, но оставляет надежду. Проходит время; когда у самой Нини таинственно исчезает маленький Даниэль, ставший для лорда Дункана Джеком, она сама предлагает Франсуазе поселиться у неё."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Nini en faisait même tant et si bien",
+      "pronunciation": "нини́ а́̃ фёзэ́ мэ́м та́̃ э́ си́ бье́̃",
+      "translation": "Нини даже делала так много и так удачно,",
+      "explanation": "Nini en faisait même tant et si bien — «Нини даже делала так много и так удачно»; tant et si bien que — «так что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’elle arriva de la sorte à devenir la meilleure amie de Françoise.",
+      "pronunciation": "кэ́ль ариве́ дё́ ля́ со́рт а́ дёвни́р ля́ мейё́р ами́ дё́ фра̃суа́з.",
+      "translation": "что таким образом стала лучшей подругой Франсуазы.",
+      "explanation": "Qu’elle arriva de la sorte à devenir — «что она таким образом добилась того, что стала»; la meilleure amie — «лучшая подруга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Jusqu’au jour où, tout à fait prise d’amitié pour elle, Françoise lui avait proposé :",
+      "pronunciation": "жюско́ жу́р у́, ту́ а́ фэ́ при́з дамитье́ пу́р э́ль, фра̃суа́з люи́ авэ́ пропозе́ :",
+      "translation": "Пока в один день Франсуаза, совсем проникшись к ней дружбой, не предложила ей:",
+      "explanation": "Jusqu’au jour où — «до того дня, когда»; tout à fait prise d’amitié pour elle — «совершенно охваченная дружбой к ней»; lui avait proposé — plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Pourquoi ne viendriez-vous pas habiter avec moi ?",
+      "pronunciation": "— пуркуа́ нё́ вьедрие-ву́ па́ абите́ авэ́к муа́ ?",
+      "translation": "— Почему бы вам не поселиться у меня?",
+      "explanation": "Pourquoi ne viendriez-vous pas habiter avec moi — «почему бы вам не прийти жить со мной» (conditionnel, инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Ma maison est bien trop grande pour moi seule, je suis triste et seule,",
+      "pronunciation": "ма́ мэзо́̃ э́ бье́̃ тро́ гра́̃д пу́р муа́ сё́ль, жё́ сюи́ три́ст э́ сё́ль,",
+      "translation": "Мой дом слишком велик для меня одной, я грустна и одинока,",
+      "explanation": "Ma maison est bien trop grande pour moi seule — «мой дом слишком велик для меня одной»; je suis triste et seule — «я грустна и одинока».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je serais heureuse de vivre près de vous et bien entendu",
+      "pronunciation": "жё́ сёрэ́ ёрё́з дё́ ви́вр прэ́ дё́ ву́ э́ бье́̃ а̃та̃дю́",
+      "translation": "я была бы счастлива жить рядом с вами, и, разумеется,",
+      "explanation": "Je serais heureuse de vivre près de vous — «я была бы счастлива жить рядом с вами»; bien entendu — «разумеется».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "vous seriez libre de continuer à vous rendre à votre travail ?",
+      "pronunciation": "ву́ сёрие́ ли́бр дё́ ко̃тинюэ́ а́ ву́ ра́̃др а́ во́тр трава́й ?",
+      "translation": "вы были бы свободны продолжать ходить на вашу работу?",
+      "explanation": "Vous seriez libre de continuer à vous rendre à votre travail — «вы были бы свободны продолжать ходить на работу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "La proposition de Françoise Lemercier pouvait avoir des avantages,",
+      "pronunciation": "ля́ пропозисьо́̃ дё́ фра̃суа́з лёмэрсье́ пувэ́ авуа́р дэ́ ава̃та́ж,",
+      "translation": "Предложение Франсуазы Лемерсье могло иметь преимущества,",
+      "explanation": "La proposition de Françoise Lemercier pouvait avoir des avantages — «предложение… могло иметь преимущества».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "mais comportait aussi des inconvénients,",
+      "pronunciation": "мэ́ ко̃портэ́ оси́ дэ́ э̃ко̃венье́̃,",
+      "translation": "но влекло и неудобства,",
+      "explanation": "Mais comportait aussi des inconvénients — «но влекло и неудобства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et une fille semblable à Nini ne devait guère être flattée d’aliéner ainsi sa liberté,",
+      "pronunciation": "э́ ю́н фи́й са̃бла́бль а́ нини́ нё́ дёвэ́ гэ́р э́тр флате́ далиене́ э̃си́ са́ либерте́,",
+      "translation": "и такой девушке, как Нини, вряд ли льстило так отчуждать свою свободу,",
+      "explanation": "Une fille semblable à Nini — «девушка, подобная Нини»; ne devait guère être flattée — «вряд ли должна была быть польщена».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de s’astreindre à jouer du matin au soir une comédie",
+      "pronunciation": "дё́ састрэ́̃др а́ жуэ́ дю́ матэ́̃ о́ суа́р ю́н комеди́",
+      "translation": "принуждать себя с утра до вечера играть комедию,",
+      "explanation": "S’astreindre à jouer — «принуждать себя играть»; du matin au soir — «с утра до вечера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qu’elle n’avait jusqu’alors jouée que de temps en temps, quand elle voyait Françoise.",
+      "pronunciation": "кэ́ль нава́ жюскало́р жуэ́ кё́ дё́ та́̃ а́̃ та́̃, ка́̃ э́ль вуайэ́ фра̃суа́з.",
+      "translation": "которую до сих пор она играла лишь время от времени, когда виделась с Франсуазой.",
+      "explanation": "Qu’elle n’avait jusqu’alors jouée que de temps en temps — «которую до тех пор играла лишь время от времени» (согласование jouée с comédie).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Aussi, Nini, toujours mêlée au monde de la pègre,",
+      "pronunciation": "оси́, нини́, тужу́р мэле́ о́ мо́̃д дё́ ля́ пэ́гр,",
+      "translation": "Поэтому Нини, всё ещё вращавшаяся в воровском мире,",
+      "explanation": "Aussi — «поэтому»; toujours mêlée au monde de la pègre — «всё ещё вовлечённая в мир воров».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "passionnément éprise de son existence de débauches crapuleuses, refusa-t-elle,",
+      "pronunciation": "пасьонема́̃ эпри́з дё́ со́̃ эгзиста́̃с дё́ дебо́ш крапюлё́з, рёфюза-тэ́ль,",
+      "translation": "страстно влюблённая в свою жизнь грязного разврата, отказалась,",
+      "explanation": "Passionnément éprise de — «страстно влюблённая в»; refusa-t-elle — инверсия: «отказалась она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "sans toutefois enlever à Françoise Lemercier l’espérance",
+      "pronunciation": "са́̃ тутфуа́ а̃лёве́ а́ фра̃суа́з лёмэрсье́ лэспера́̃с",
+      "translation": "однако не лишив Франсуазу Лемерсье надежды,",
+      "explanation": "Sans toutefois enlever… l’espérance — «не отняв, однако, надежды».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qu’elle consentirait, un jour au l’autre à accepter son offre.",
+      "pronunciation": "кэ́ль ко̃са̃тирэ́, э́̃ жу́р о́ ло́тр а́ аксэпте́ со́̃ о́фр.",
+      "translation": "что когда-нибудь согласится принять её предложение.",
+      "explanation": "Qu’elle consentirait — conditionnel в прошедшем: «что она согласится»; un jour au l’autre — опечатка источника, сохранена как есть (по смыслу «un jour ou l’autre» — «когда-нибудь»); accepter son offre — «принять предложение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Depuis, le temps avait passé, Françoise aimait de plus en plus sa compatriote.",
+      "pronunciation": "дёпюи́, лё́ та́̃ авэ́ пасе́, фра̃суа́з эмэ́ дё́ плю́ а́̃ плю́ са́ ко̃патрио́т.",
+      "translation": "С тех пор время шло, Франсуаза всё больше любила свою землячку.",
+      "explanation": "Depuis — «с тех пор»; de plus en plus — «всё больше»; sa compatriote — «её землячка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Un beau jour – c’était quelque temps après que Nini eût été",
+      "pronunciation": "э́̃ бо́ жу́р – сэтэ́ кэ́лк та́̃ апрэ́ кё́ нини́ ю́ этэ́",
+      "translation": "В один прекрасный день — это было вскоре после того, как Нини",
+      "explanation": "Un beau jour — «в один прекрасный день»; c’était quelque temps après que Nini eût été — «это было через некоторое время после того, как Нини была» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à son tour mystérieusement privée du petit Daniel,",
+      "pronunciation": "а́ со́̃ ту́р мистерьёзма́̃ приве́ дю́ пёти́ данье́ль,",
+      "translation": "в свою очередь таинственным образом лишилась маленького Даниэля,",
+      "explanation": "À son tour — «в свою очередь»; mystérieusement privée du petit Daniel — «таинственно лишённая маленького Даниэля».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "devenu le petit Jack aux yeux de lord Duncan –",
+      "pronunciation": "дёвню́ лё́ пёти́ жа́к о́ йё́ дё́ ло́р да̃ка́̃ –",
+      "translation": "ставшего маленьким Джеком в глазах лорда Дункана, —",
+      "explanation": "Devenu le petit Jack aux yeux de lord Duncan — «ставшего маленьким Джеком в глазах лорда Дункана».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Nini elle-même proposait à Françoise",
+      "pronunciation": "нини́ эльмэ́м пропозэ́ а́ фра̃суа́з",
+      "translation": "сама Нини предложила Франсуазе",
+      "explanation": "Nini elle-même proposait à Françoise — «сама Нини предлагала Франсуазе».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de venir habiter sous son toit.",
+      "pronunciation": "дё́ вёни́р абите́ су́ со́̃ туа́.",
+      "translation": "поселиться под её крышей.",
+      "explanation": "De venir habiter sous son toit — «прийти жить под её крышей».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accepter": [
+      "аксэпте́",
+      "принять"
+    ],
+    "aimait": [
+      "эмэ́",
+      "любила"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "таким образом"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "arriva": [
+      "ариве́",
+      "добилась"
+    ],
+    "au": [
+      "о́",
+      "к; du matin au soir — с утра до вечера"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "aux": [
+      "о́",
+      "à + les; в глазах"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avantages": [
+      "ава̃та́ж",
+      "преимущества"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beau": [
+      "бо́",
+      "прекрасный; un beau jour — в один прекрасный день"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; si bien que — так что"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это было"
+    ],
+    "compatriote": [
+      "ко̃патрио́т",
+      "землячка"
+    ],
+    "comportait": [
+      "ко̃портэ́",
+      "влекло за собой"
+    ],
+    "comédie": [
+      "комеди́",
+      "комедия"
+    ],
+    "consentirait": [
+      "ко̃са̃тирэ́",
+      "согласилась бы"
+    ],
+    "continuer": [
+      "ко̃тинюэ́",
+      "продолжать"
+    ],
+    "crapuleuses": [
+      "крапюлё́з",
+      "грязные"
+    ],
+    "d'aliéner": [
+      "далиене́",
+      "de + aliéner; отчуждать"
+    ],
+    "d'amitié": [
+      "дамитье́",
+      "de + amitié; дружбой"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "devenir": [
+      "дёвни́р",
+      "стать"
+    ],
+    "devenu": [
+      "дёвню́",
+      "ставший"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "duncan": [
+      "да̃ка́̃",
+      "Дункан"
+    ],
+    "débauches": [
+      "дебо́ш",
+      "разврат"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "эльмэ́м",
+      "она сама"
+    ],
+    "en": [
+      "а́̃",
+      "в; en faisait — делала"
+    ],
+    "enlever": [
+      "а̃лёве́",
+      "отнимать"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "понятно; bien entendu — разумеется"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "existence": [
+      "эгзиста́̃с",
+      "существование"
+    ],
+    "eût": [
+      "ю́",
+      "была бы"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; tout à fait — совершенно"
+    ],
+    "fille": [
+      "фи́й",
+      "девушка"
+    ],
+    "flattée": [
+      "флате́",
+      "польщена"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большой"
+    ],
+    "guère": [
+      "гэ́р",
+      "едва ли; ne… guère — почти не"
+    ],
+    "habiter": [
+      "абите́",
+      "жить"
+    ],
+    "heureuse": [
+      "ёрё́з",
+      "счастливая"
+    ],
+    "inconvénients": [
+      "э̃ко̃венье́̃",
+      "недостатки"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jouer": [
+      "жуэ́",
+      "играть"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "jouée": [
+      "жуэ́",
+      "сыгранную"
+    ],
+    "jusqu'alors": [
+      "жюскало́р",
+      "до тех пор"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "jusque + au; вплоть до"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'espérance": [
+      "лэспера́̃с",
+      "l’ + espérance; надежда"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "liberté": [
+      "либерте́",
+      "свобода"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободной"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "meilleure": [
+      "мейё́р",
+      "лучшая"
+    ],
+    "moi": [
+      "муа́",
+      "мной"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир"
+    ],
+    "mystérieusement": [
+      "мистерьёзма́̃",
+      "таинственно"
+    ],
+    "mêlée": [
+      "мэле́",
+      "вовлечённая"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avait": [
+      "нава́",
+      "n’ + avait; не имела"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "offre": [
+      "о́фр",
+      "предложение"
+    ],
+    "où": [
+      "у́",
+      "когда; где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passionnément": [
+      "пасьонема́̃",
+      "страстно"
+    ],
+    "passé": [
+      "пасе́",
+      "прошло"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pour": [
+      "пу́р",
+      "к; для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "могло"
+    ],
+    "prise": [
+      "при́з",
+      "охваченная"
+    ],
+    "privée": [
+      "приве́",
+      "лишённая"
+    ],
+    "proposait": [
+      "пропозэ́",
+      "предлагала"
+    ],
+    "proposition": [
+      "пропозисьо́̃",
+      "предложение"
+    ],
+    "proposé": [
+      "пропозе́",
+      "предложила"
+    ],
+    "près": [
+      "прэ́",
+      "рядом; près de — рядом с"
+    ],
+    "pègre": [
+      "пэ́гр",
+      "воровской мир"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что; только"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "некоторое"
+    ],
+    "refusa-t-elle": [
+      "рёфюза-тэ́ль",
+      "отказалась она"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "отправляться; se rendre à — идти на"
+    ],
+    "s'astreindre": [
+      "састрэ́̃др",
+      "заставлять себя"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "semblable": [
+      "са̃бла́бль",
+      "подобная"
+    ],
+    "serais": [
+      "сёрэ́",
+      "была бы"
+    ],
+    "seriez": [
+      "сёрие́",
+      "были бы вы"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "sorte": [
+      "со́рт",
+      "способ; de la sorte — таким образом"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suis": [
+      "сюи́",
+      "есть (я)"
+    ],
+    "tant": [
+      "та́̃",
+      "так много; tant et si bien — так что"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "toit": [
+      "туа́",
+      "крыша"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; tout à fait — совершенно"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "triste": [
+      "три́ст",
+      "грустная"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "viendriez-vous": [
+      "вьедрие-ву́",
+      "не пришли бы вы"
+    ],
+    "vivre": [
+      "ви́вр",
+      "жить"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyait": [
+      "вуайэ́",
+      "видела"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "éprise": [
+      "эпри́з",
+      "влюблённая"
+    ],
+    "été": [
+      "этэ́",
+      "была"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "flattée",
+      "pronunciation": "флате́",
+      "translation": "польщена",
+      "reversePrompt": "Польщена; причастие женского рода, единственное число.",
+      "reverseAnswer": "flattée"
+    },
+    {
+      "original": "semblable",
+      "pronunciation": "са̃бла́бль",
+      "translation": "подобная",
+      "reversePrompt": "Подобная, похожая; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "semblable"
+    },
+    {
+      "original": "inconvénients",
+      "pronunciation": "э̃ко̃венье́̃",
+      "translation": "неудобства",
+      "reversePrompt": "Неудобства, недостатки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "inconvénients"
+    },
+    {
+      "original": "pègre",
+      "pronunciation": "пэ́гр",
+      "translation": "преступный мир",
+      "reversePrompt": "Воровской мир, преступная среда; существительное женского рода, единственное число.",
+      "reverseAnswer": "pègre"
+    },
+    {
+      "original": "éprise",
+      "pronunciation": "эпри́з",
+      "translation": "влюблённая",
+      "reversePrompt": "Влюблённая, увлечённая; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "éprise"
+    },
+    {
+      "original": "débauches",
+      "pronunciation": "дебо́ш",
+      "translation": "разврат",
+      "reversePrompt": "Разврат, кутежи; существительное женского рода, множественное число.",
+      "reverseAnswer": "débauches"
+    },
+    {
+      "original": "crapuleuses",
+      "pronunciation": "крапюлё́з",
+      "translation": "грязные",
+      "reversePrompt": "Грязные, подлые; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "crapuleuses"
+    },
+    {
+      "original": "consentirait",
+      "pronunciation": "ко̃са̃тирэ́",
+      "translation": "согласилась бы",
+      "reversePrompt": "Согласилась бы; conditionnel présent, 3-е лицо ед. числа.",
+      "reverseAnswer": "consentirait"
+    },
+    {
+      "original": "mystérieusement",
+      "pronunciation": "мистерьёзма́̃",
+      "translation": "таинственно",
+      "reversePrompt": "Таинственно; наречие.",
+      "reverseAnswer": "mystérieusement"
+    },
+    {
+      "original": "privée",
+      "pronunciation": "приве́",
+      "translation": "лишённая",
+      "reversePrompt": "Лишённая; причастие женского рода, единственное число.",
+      "reverseAnswer": "privée"
+    }
+  ],
+  "editorialExceptions": []
+}
