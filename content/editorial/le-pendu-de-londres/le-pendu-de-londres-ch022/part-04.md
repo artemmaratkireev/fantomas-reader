@@ -198,7 +198,7 @@ qu’elle consentirait, un jour au l’autre à accepter son offre.
 #### Translation
 что когда-нибудь согласится принять её предложение.
 #### Explanation
-Qu’elle consentirait — conditionnel в прошедшем: «что она согласится»; un jour au l’autre — так в источнике (вместо «un jour ou l’autre»); accepter son offre — «принять предложение».
+Qu’elle consentirait — conditionnel в прошедшем: «что она согласится»; un jour au l’autre — опечатка источника, сохранена как есть (по смыслу «un jour ou l’autre» — «когда-нибудь»); accepter son offre — «принять предложение».
 ### Fragment 17
 #### Scene Break Before This Fragment
 No
@@ -1365,7 +1365,7 @@ privée
 #### Reverse Exam Prompt
 Лишённая; причастие женского рода, единственное число.
 #### Reverse Exam Answer
-privée
+mystérieusement
 
 ## Editorial Exceptions
 None
