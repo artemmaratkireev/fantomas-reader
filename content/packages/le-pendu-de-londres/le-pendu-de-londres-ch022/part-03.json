@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 2710,
+    "end": 4071
+  },
+  "connectionNotes": [
+    "ne tardait pas à entrer dans la voie des confidences.",
+    "Elle déclarait être Française, s’appeler Nini,",
+    "de labeur acharné, de privations supportées avec courage, avec ardeur.",
+    "Nini en faisait même tant et si bien qu’elle arriva de la sorte à devenir la meilleure amie de Françoise.",
+    "Незнакомка называет себя француженкой по имени Нини, работницей, потерявшей ребёнка от любовника. Растроганная Франсуаза признаётся, что тоже оплакивает маленького сына. Женщины договариваются о новой встрече: Нини радуется, что завоевала доверие матери Даниэля, а Франсуаза — что нашла такую сочувствующую подругу. Постепенно они сближаются, и Нини, превосходно играя роль, выведывает у Франсуазы больше, чем рассказывает сама."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Elle déclarait être Française, s’appeler Nini,",
+      "pronunciation": "э́ль деклярэ́ э́тр фра̃сэ́з, сапле́ нини́,",
+      "translation": "Она заявляла, что она француженка, что её зовут Нини,",
+      "explanation": "Elle déclarait être Française — «заявляла, что она француженка»; s’appeler Nini — «зваться Нини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "elle prétendait être ouvrière, avoir eu un enfant d’un amant, l’avoir perdu…",
+      "pronunciation": "э́ль претада́̃ э́тр уврие́р, авуа́р ю́ э́̃ а̃фа́̃ дэ́̃ ама́̃, лавуа́р пэрдю́…",
+      "translation": "утверждала, что работница, что у неё был ребёнок от любовника и она его потеряла…",
+      "explanation": "Elle prétendait être ouvrière — «утверждала, что работница»; avoir eu un enfant d’un amant, l’avoir perdu — «иметь ребёнка от любовника, потерять его».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "C’était une histoire triste, banale, de pauvre femme trompée",
+      "pronunciation": "сэтэ́ ю́н исту́ар три́ст, бана́ль, дё́ по́вр фа́м тро̃пе́",
+      "translation": "Это была печальная, банальная история бедной женщины, обманутой",
+      "explanation": "C’était une histoire triste, banale — «это была печальная, банальная история»; de pauvre femme trompée — «бедной обманутой женщины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "dans son amour, déçue dans ses espoirs maternels…",
+      "pronunciation": "да́̃ со́̃ аму́р, десю́ да́̃ сэ́ эспуа́р матэрнэ́ль…",
+      "translation": "в своей любви, разочарованной в материнских надеждах…",
+      "explanation": "Dans son amour — «в своей любви»; déçue dans ses espoirs maternels — «обманутой в материнских надеждах».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Françoise Lemercier, émue par les sentiments qu’invoquait cette compatriote,",
+      "pronunciation": "фра̃суа́з лёмэрсье́, эмю́ па́р лэ́ са̃тима́̃ ка̃вокэ́ сэ́т ко̃патрио́т,",
+      "translation": "Франсуаза Лемерсье, растроганная чувствами, на которые ссылалась землячка,",
+      "explanation": "Françoise Lemercier, émue par les sentiments qu’invoquait cette compatriote — «растроганная чувствами, на которые ссылалась эта землячка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "avait alors elle-même confessé qu’elle pleurait un petit garçon,",
+      "pronunciation": "авэ́ ало́р эльмэ́м ко̃фесе́ кэ́ль плёрэ́ э́̃ пёти́ гарсо́̃,",
+      "translation": "тогда сама призналась, что оплакивает маленького мальчика,",
+      "explanation": "Avait… confessé qu’elle pleurait un petit garçon — «призналась, что оплакивает маленького мальчика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et Nini s’était apitoyée, si bien que lorsque",
+      "pronunciation": "э́ нини́ сэтэ́ апитуайе́, си́ бье́̃ кё́ ло́рск",
+      "translation": "и Нини прониклась жалостью, так что когда",
+      "explanation": "Nini s’était apitoyée — «Нини прониклась жалостью»; si bien que — «так что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "après une causerie de près d’une heure,",
+      "pronunciation": "апрэ́ ю́н козри́ дё́ прэ́ дю́н ё́р,",
+      "translation": "после беседы почти в час",
+      "explanation": "Après une causerie de près d’une heure — «после беседы почти в час».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "les deux jeunes femmes se quittaient, elles avaient échangé une promesse de se revoir,",
+      "pronunciation": "лэ́ дё́ жё́н фа́м сё́ китэ́, э́ль авэ́ эша̃же́ ю́н промэ́с дё́ сё́ рёвуа́р,",
+      "translation": "обе молодые женщины расстались, обменявшись обещанием снова увидеться,",
+      "explanation": "Les deux jeunes femmes se quittaient — «обе молодые женщины расставались»; elles avaient échangé une promesse de se revoir — «обменялись обещанием увидеться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et que si l’infâme Nini se félicitait",
+      "pronunciation": "э́ кё́ си́ лэ̃фа́м нини́ сё́ фелиситэ́",
+      "translation": "и что если подлая Нини поздравляла себя",
+      "explanation": "Et que si l’infâme Nini se félicitait — «и что если подлая Нини поздравляла себя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "d’avoir capté la confiance de la mère du petit Daniel,",
+      "pronunciation": "давуа́р капте́ ля́ ко̃фья́̃с дё́ ля́ мэ́р дю́ пёти́ данье́ль,",
+      "translation": "с тем, что завоевала доверие матери маленького Даниэля,",
+      "explanation": "D’avoir capté la confiance — «с тем что завоевала доверие»; la mère du petit Daniel — «мать маленького Даниэля».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "candidement Françoise Lemercier s’applaudissait que le hasard lui eût permis",
+      "pronunciation": "ка̃дидма́̃ фра̃суа́з лёмэрсье́ сапло́дисэ кё́ лё́ аза́р люи́ ю́ пэрми́",
+      "translation": "то простодушная Франсуаза Лемерсье радовалась, что случай позволил ей",
+      "explanation": "Candidement… s’applaudissait que… lui eût permis — «простодушно радовалась, что случай позволил ей» (subjonctif imparfait, литературный).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de rencontrer une personne qui sympathisât si profondément avec elle.",
+      "pronunciation": "дё́ ра̃ко̃тре́ ю́н пэрсо́н ки́ се̃патиза́ си́ профо̃де́ма̃ авэ́к э́ль.",
+      "translation": "встретить человека, который так глубоко ей сочувствует.",
+      "explanation": "Une personne qui sympathisât si profondément avec elle — «человека, который сочувствовал бы ей так глубоко» (subjonctif imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Des relations, d’abord espacées, bientôt suivies, vite intimes,",
+      "pronunciation": "дэ́ рёласьо́̃, дабо́р эспасе́, бье̃то́ сюиви́, ви́т э̃ти́м,",
+      "translation": "Отношения, сначала редкие, вскоре регулярные, быстро ставшие близкими,",
+      "explanation": "Des relations, d’abord espacées, bientôt suivies, vite intimes — «отношения, сначала редкие, вскоре регулярные, быстро близкие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "s’étaient de la sorte établies entre Françoise et Nini.",
+      "pronunciation": "сэтэ́ дё́ ля́ со́рт этаблие́ а́̃тр фра̃суа́з э́ нини́.",
+      "translation": "таким образом установились между Франсуазой и Нини.",
+      "explanation": "S’étaient établies — «установились»; de la sorte — «таким образом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Toutefois, Nini, qui, en excellente comédienne,",
+      "pronunciation": "тутфуа́, нини́, ки́, а́̃ эксэла́̃т комедье́н,",
+      "translation": "Однако Нини, которая как превосходная актриса",
+      "explanation": "Toutefois — «однако»; en excellente comédienne — «как превосходная актриса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "jouait à merveille son rôle d’héroïne touchante,",
+      "pronunciation": "жуэ́ а́ мэрвэ́й со́̃ ро́ль дероии́н туша́̃т,",
+      "translation": "превосходно играла роль трогательной героини,",
+      "explanation": "Jouait à merveille son rôle d’héroïne touchante — «превосходно играла роль трогательной героини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "obtenait beaucoup plus de Françoise des confidences qu’elle ne lui en faisait elle-même.",
+      "pronunciation": "оптёнэ́ боку́ плю́ дё́ фра̃суа́з дэ́ ко̃фида́̃с кэ́ль нё́ люи́ а́̃ фёзэ́ эльмэ́м.",
+      "translation": "получала от Франсуазы гораздо больше признаний, чем делала их сама.",
+      "explanation": "Obtenait beaucoup plus de Françoise des confidences qu’elle ne lui en faisait elle-même — «получала от Франсуазы больше признаний, чем сама делала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Nini mentait avec une rare effronterie à la malheureuse mère de l’enfant volé.",
+      "pronunciation": "нини́ ма̃тэ́ авэ́к ю́н ра́р эфро̃тёри́ а́ ля́ малёрё́з мэ́р дё́ лафа́̃ воле́.",
+      "translation": "Нини с редкой наглостью лгала несчастной матери похищенного ребёнка.",
+      "explanation": "Mentait avec une rare effronterie — «лгала с редкой наглостью»; l’enfant volé — «похищенный ребёнок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Elle donnait des détails sur l’atelier qu’elle avait fréquenté,",
+      "pronunciation": "э́ль донэ́ дэ́ дета́й сю́р латёлье́ кэ́ль авэ́ фрекюа̃те́,",
+      "translation": "Она давала подробности о мастерской, которую посещала,",
+      "explanation": "Elle donnait des détails sur l’atelier — «давала подробности о мастерской»; qu’elle avait fréquenté — «которую посещала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "elle contait de mirifiques histoires de dévouement,",
+      "pronunciation": "э́ль ко̃тэ́ дё́ мирифи́к исту́ар дё́ девума́̃,",
+      "translation": "рассказывала чудесные истории о самоотверженности,",
+      "explanation": "Elle contait de mirifiques histoires de dévouement — «рассказывала чудесные истории о самоотверженности».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de labeur acharné, de privations supportées avec courage, avec ardeur.",
+      "pronunciation": "дё́ лабё́р ашарне́, дё́ привасьо́̃ сюпорте́ авэ́к кура́ж, авэ́к ардё́р.",
+      "translation": "об упорном труде, о лишениях, перенесённых с мужеством и пылом.",
+      "explanation": "De labeur acharné — «об упорном труде»; de privations supportées avec courage, avec ardeur — «о лишениях, перенесённых с мужеством, с пылом».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acharné": [
+      "ашарне́",
+      "упорный"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "amant": [
+      "ама́̃",
+      "возлюбленный"
+    ],
+    "amour": [
+      "аму́р",
+      "любовь"
+    ],
+    "apitoyée": [
+      "апитуайе́",
+      "прониклась жалостью"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "ardeur": [
+      "ардё́р",
+      "пыл"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "banale": [
+      "бана́ль",
+      "банальная"
+    ],
+    "beaucoup": [
+      "боку́",
+      "гораздо"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; si bien que — так что"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "вскоре"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это была"
+    ],
+    "candidement": [
+      "ка̃дидма́̃",
+      "простодушно"
+    ],
+    "capté": [
+      "капте́",
+      "завоевала"
+    ],
+    "causerie": [
+      "козри́",
+      "беседа"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "compatriote": [
+      "ко̃патрио́т",
+      "землячка"
+    ],
+    "comédienne": [
+      "комедье́н",
+      "актриса"
+    ],
+    "confessé": [
+      "ко̃фесе́",
+      "призналась"
+    ],
+    "confiance": [
+      "ко̃фья́̃с",
+      "доверие"
+    ],
+    "confidences": [
+      "ко̃фида́̃с",
+      "признания"
+    ],
+    "contait": [
+      "ко̃тэ́",
+      "рассказывала"
+    ],
+    "courage": [
+      "кура́ж",
+      "мужество"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; с тем что"
+    ],
+    "d'héroïne": [
+      "дероии́н",
+      "de + héroïne; героини"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "donnait": [
+      "донэ́",
+      "давала"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclarait": [
+      "деклярэ́",
+      "заявляла"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "dévouement": [
+      "девума́̃",
+      "самоотверженность"
+    ],
+    "déçue": [
+      "десю́",
+      "разочарованная"
+    ],
+    "effronterie": [
+      "эфро̃тёри́",
+      "наглость"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "эльмэ́м",
+      "она сама"
+    ],
+    "elles": [
+      "э́ль",
+      "они (жен.)"
+    ],
+    "en": [
+      "а́̃",
+      "в, как"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "espacées": [
+      "эспасе́",
+      "редкие"
+    ],
+    "espoirs": [
+      "эспуа́р",
+      "надежды"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имела"
+    ],
+    "excellente": [
+      "эксэла́̃т",
+      "превосходная"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "француженка"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "fréquenté": [
+      "фрекюа̃те́",
+      "посещала"
+    ],
+    "félicitait": [
+      "фелиситэ́",
+      "поздравляла себя"
+    ],
+    "garçon": [
+      "гарсо́̃",
+      "мальчик"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "histoire": [
+      "исту́ар",
+      "история"
+    ],
+    "histoires": [
+      "исту́ар",
+      "истории"
+    ],
+    "intimes": [
+      "э̃ти́м",
+      "близкие"
+    ],
+    "jeunes": [
+      "жё́н",
+      "молодые"
+    ],
+    "jouait": [
+      "жуэ́",
+      "играла"
+    ],
+    "l'atelier": [
+      "латёлье́",
+      "l’ + atelier; мастерская"
+    ],
+    "l'avoir": [
+      "лавуа́р",
+      "l’ + avoir; потерять его"
+    ],
+    "l'enfant": [
+      "лафа́̃",
+      "l’ + enfant; ребёнка"
+    ],
+    "l'infâme": [
+      "лэ̃фа́м",
+      "l’ + infâme; подлая"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "labeur": [
+      "лабё́р",
+      "труд"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsque": [
+      "ло́рск",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "maternels": [
+      "матэрнэ́ль",
+      "материнские"
+    ],
+    "mentait": [
+      "ма̃тэ́",
+      "лгала"
+    ],
+    "merveille": [
+      "мэрвэ́й",
+      "чудесно; à merveille — превосходно"
+    ],
+    "mirifiques": [
+      "мирифи́к",
+      "чудесные"
+    ],
+    "mère": [
+      "мэ́р",
+      "мать"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "obtenait": [
+      "оптёнэ́",
+      "получала"
+    ],
+    "ouvrière": [
+      "уврие́р",
+      "работница"
+    ],
+    "par": [
+      "па́р",
+      "от, через"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедная"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерянный"
+    ],
+    "permis": [
+      "пэрми́",
+      "позволил"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человека"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "pleurait": [
+      "плёрэ́",
+      "оплакивала"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "privations": [
+      "привасьо́̃",
+      "лишения"
+    ],
+    "profondément": [
+      "профо̃де́ма̃",
+      "глубоко"
+    ],
+    "promesse": [
+      "промэ́с",
+      "обещание"
+    ],
+    "près": [
+      "прэ́",
+      "около"
+    ],
+    "prétendait": [
+      "претада́̃",
+      "утверждала"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'invoquait": [
+      "ка̃вокэ́",
+      "que + invoquait; на которые ссылалась"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "quittaient": [
+      "китэ́",
+      "расставались"
+    ],
+    "rare": [
+      "ра́р",
+      "редкая"
+    ],
+    "relations": [
+      "рёласьо́̃",
+      "отношения"
+    ],
+    "rencontrer": [
+      "ра̃ко̃тре́",
+      "встретить"
+    ],
+    "revoir": [
+      "рёвуа́р",
+      "увидеться снова"
+    ],
+    "rôle": [
+      "ро́ль",
+      "роль"
+    ],
+    "s'appeler": [
+      "сапле́",
+      "зваться"
+    ],
+    "s'applaudissait": [
+      "сапло́дисэ",
+      "s’ + applaudissait; радовалась"
+    ],
+    "s'étaient": [
+      "сэтэ́",
+      "s’ + étaient; вспомогательный глагол"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "se": [
+      "сё́",
+      "друг друга"
+    ],
+    "sentiments": [
+      "са̃тима́̃",
+      "чувства"
+    ],
+    "ses": [
+      "сэ́",
+      "её (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "sorte": [
+      "со́рт",
+      "род, способ; de la sorte — таким образом"
+    ],
+    "suivies": [
+      "сюиви́",
+      "регулярные"
+    ],
+    "supportées": [
+      "сюпорте́",
+      "перенесённые"
+    ],
+    "sur": [
+      "сю́р",
+      "о, на"
+    ],
+    "sympathisât": [
+      "се̃патиза́",
+      "сочувствовала бы"
+    ],
+    "touchante": [
+      "туша́̃т",
+      "трогательной"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "triste": [
+      "три́ст",
+      "печальная"
+    ],
+    "trompée": [
+      "тро̃пе́",
+      "обманутая"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "volé": [
+      "воле́",
+      "украденного"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échangé": [
+      "эша̃же́",
+      "обменялись"
+    ],
+    "émue": [
+      "эмю́",
+      "растроганная"
+    ],
+    "établies": [
+      "этаблие́",
+      "установились"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "prétendait",
+      "pronunciation": "претада́̃",
+      "translation": "утверждала",
+      "reversePrompt": "Утверждала, притворялась; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "prétendait"
+    },
+    {
+      "original": "ouvrière",
+      "pronunciation": "уврие́р",
+      "translation": "работница",
+      "reversePrompt": "Работница; существительное женского рода, единственное число.",
+      "reverseAnswer": "ouvrière"
+    },
+    {
+      "original": "trompée",
+      "pronunciation": "тро̃пе́",
+      "translation": "обманутая",
+      "reversePrompt": "Обманутая; причастие женского рода, единственное число.",
+      "reverseAnswer": "trompée"
+    },
+    {
+      "original": "déçue",
+      "pronunciation": "десю́",
+      "translation": "разочарованная",
+      "reversePrompt": "Разочарованная; причастие женского рода, единственное число.",
+      "reverseAnswer": "déçue"
+    },
+    {
+      "original": "apitoyée",
+      "pronunciation": "апитуайе́",
+      "translation": "прониклась",
+      "reversePrompt": "Прониклась жалостью; participe passé, женский род, единственное число (s’apitoyer).",
+      "reverseAnswer": "apitoyée"
+    },
+    {
+      "original": "candidement",
+      "pronunciation": "ка̃дидма́̃",
+      "translation": "простодушно",
+      "reversePrompt": "Простодушно, наивно; наречие.",
+      "reverseAnswer": "candidement"
+    },
+    {
+      "original": "sympathisât",
+      "pronunciation": "се̃патиза́",
+      "translation": "сочувствовала",
+      "reversePrompt": "Сочувствовала бы; subjonctif imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "sympathisât"
+    },
+    {
+      "original": "effronterie",
+      "pronunciation": "эфро̃тёри́",
+      "translation": "наглость",
+      "reversePrompt": "Наглость, бесстыдство; существительное женского рода, единственное число.",
+      "reverseAnswer": "effronterie"
+    },
+    {
+      "original": "mirifiques",
+      "pronunciation": "мирифи́к",
+      "translation": "чудесные",
+      "reversePrompt": "Чудесные, баснословные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "mirifiques"
+    },
+    {
+      "original": "privations",
+      "pronunciation": "привасьо́̃",
+      "translation": "лишения",
+      "reversePrompt": "Лишения; существительное женского рода, множественное число.",
+      "reverseAnswer": "privations"
+    }
+  ],
+  "editorialExceptions": []
+}
