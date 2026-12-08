@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 1296,
+    "end": 2709
+  },
+  "connectionNotes": [
+    "tant auprès de ses camarades de théâtre qu’auprès de la colonie française de Londres.",
+    "C’était même un véritable événement, dans le quartier où Françoise,",
+    "ne tardait pas à entrer dans la voie des confidences.",
+    "Elle déclarait être Française, s’appeler Nini,",
+    "Затворническая жизнь Франсуазы почти не нарушалась: гостей в её доме было так мало, что визит становился событием. У неё всё же была близкая подруга — но недостойная доверия. Рассказчик замечает, что симпатия редко бывает расчётливой, и рассказывает, как вскоре после освобождения Франсуаза случайно встретила в Гайд-парке плачущую молодую женщину, с которой они разговорились."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "C’était même un véritable événement, dans le quartier où Françoise,",
+      "pronunciation": "сэтэ́ мэ́м э́̃ верита́бль эвэнма́̃, да́̃ лё́ картье́ у́ фра̃суа́з,",
+      "translation": "Это было даже настоящим событием в квартале, где Франсуаза,",
+      "explanation": "C’était même un véritable événement — «это было даже настоящим событием»; dans le quartier où — «в квартале, где».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "avec ses longs voiles de deuil, son air pâle et fatigué",
+      "pronunciation": "авэ́к сэ́ ло́̃ вуа́ль дё́ дё́й, со́̃ э́р па́ль э́ фатиге́",
+      "translation": "со своими длинными траурными вуалями, бледным и усталым видом",
+      "explanation": "Ses longs voiles de deuil — «длинные траурные вуали»; son air pâle et fatigué — «бледный и усталый вид».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de femme chagrine, ne comptait que des sympathies,",
+      "pronunciation": "дё́ фа́м шагри́н, нё́ ко̃тэ́ кё́ дэ́ се̃пати́,",
+      "translation": "печальной женщины, вызывала только симпатии,",
+      "explanation": "De femme chagrine — «печальной женщины»; ne comptait que des sympathies — «насчитывала лишь симпатии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "lorsque quelqu’un était admis à l’intérieur de la petite villa.",
+      "pronunciation": "ло́рск кэлкэ́̃ этэ́ адми́ а́ лэ̃терьё́р дё́ ля́ пёти́т вила́.",
+      "translation": "когда кого-нибудь допускали внутрь маленькой виллы.",
+      "explanation": "Lorsque quelqu’un était admis — «когда кого-то допускали»; à l’intérieur de la petite villa — «внутрь маленькой виллы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "La jeune femme avait pourtant une amie, une amie intime,",
+      "pronunciation": "ля́ жё́н фа́м авэ́ пурта́̃ ю́н ами́, ю́н ами́ э̃ти́м,",
+      "translation": "У молодой женщины была, однако, подруга, близкая подруга,",
+      "explanation": "La jeune femme avait pourtant une amie — «у молодой женщины была, однако, подруга»; une amie intime — «близкая подруга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui, certes n’était point qualifiée cependant pour mériter sa confiance…",
+      "pronunciation": "ки́, сэ́рт нэтэ́ пуэ́̃ калифие́ сёпа̃да́̃ пу́р мерите́ са́ ко̃фья́̃с…",
+      "translation": "которая, правда, вовсе не годилась, чтобы заслужить её доверие…",
+      "explanation": "Qui n’était point qualifiée pour — «которая отнюдь не была подходящей, чтобы»; mériter sa confiance — «заслужить её доверие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mais la sympathie a-t-elle jamais été autre chose",
+      "pronunciation": "мэ́ ля́ се̃пати́ а-тэ́ль жамэ́ этэ́ о́тр шо́з",
+      "translation": "Но разве симпатия когда-либо была чем-то иным,",
+      "explanation": "La sympathie a-t-elle jamais été autre chose — «разве симпатия когда-либо была чем-то иным»; инверсия вопроса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "que le résultat d’un sentiment spontané,",
+      "pronunciation": "кё́ лё́ резюльта́ дэ́̃ са̃тима́̃ спо̃тане́,",
+      "translation": "чем результатом спонтанного чувства,",
+      "explanation": "Le résultat d’un sentiment spontané — «результат спонтанного чувства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "est-elle jamais née d’un calcul, a-t-elle jamais procédé d’un raisonnement ?",
+      "pronunciation": "этэ́ль жамэ́ не́ дэ́̃ калкю́ль, а-тэ́ль жамэ́ проседе́ дэ́̃ рэзонма́̃ ?",
+      "translation": "разве она рождалась из расчёта, разве вытекала из рассуждения?",
+      "explanation": "Est-elle jamais née d’un calcul — «разве она когда-либо рождалась из расчёта»; a-t-elle procédé d’un raisonnement — «разве исходила из рассуждения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Peu de temps après son retour en Angleterre,",
+      "pronunciation": "пё́ дё́ та́̃ апрэ́ со́̃ рёту́р а́̃ а̃глётэ́р,",
+      "translation": "Вскоре после возвращения в Англию,",
+      "explanation": "Peu de temps après son retour en Angleterre — «вскоре после её возвращения в Англию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "quelques jours après sa libération – car Françoise avait été ramenée",
+      "pronunciation": "кэ́лк жу́р апрэ́ са́ либерасьо́̃ – ка́р фра̃суа́з авэ́ этэ́ рамёне́",
+      "translation": "через несколько дней после освобождения — ведь Франсуаза была возвращена",
+      "explanation": "Quelques jours après sa libération — «через несколько дней после освобождения»; ramenée — «возвращена, доставлена обратно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "en tant que prisonnière, par Shepard – elle avait rencontré",
+      "pronunciation": "а́̃ та́̃ кё́ призонье́р, па́р шепа́р – э́ль авэ́ ра̃ко̃тре́",
+      "translation": "как пленница, под конвоем Шепарда, — она встретила",
+      "explanation": "En tant que prisonnière — «в качестве пленницы»; par Shepard — «Шепардом»; elle avait rencontré — plus-que-parfait.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dans une allée de Hyde Park, et tout à fait par hasard,",
+      "pronunciation": "да́̃ ю́н але́ дё́ а́йд па́рк, э́ ту́ а́ фэ́ па́р аза́р,",
+      "translation": "в одной из аллей Гайд-парка, совершенно случайно,",
+      "explanation": "Dans une allée de Hyde Park — «в аллее Гайд-парка»; tout à fait par hasard — «совершенно случайно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "croyait-elle, une jeune femme d’allure modeste, de mise sobre,",
+      "pronunciation": "круайэтэ́ль, ю́н жё́н фа́м далю́р модэ́ст, дё́ ми́з со́бр,",
+      "translation": "как она полагала, молодую женщину скромного вида, строго одетую,",
+      "explanation": "Croyait-elle — инверсия: «полагала она»; d’allure modeste, de mise sobre — «скромного вида, строго одетую».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qui soudain, en regardant un petit enfant qui passait s’était mise à sangloter…",
+      "pronunciation": "ки́ суде́̃, а́̃ рёгарда́̃ э́̃ пёти́ а̃фа́̃ ки́ пасэ́ сэтэ́ ми́з а́ са̃глоте́…",
+      "translation": "которая вдруг, глядя на проходившего малыша, принялась рыдать…",
+      "explanation": "S’était mise à sangloter — «принялась рыдать»; en regardant un petit enfant qui passait — «глядя на проходившего маленького ребёнка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Le spectacle d’un bébé attristait alors terriblement Françoise elle-même,",
+      "pronunciation": "лё́ спэкта́кль дэ́̃ бебе́ атристэ́ ало́р тэрибльма́̃ фра̃суа́з эльмэ́м,",
+      "translation": "Вид младенца тогда ужасно печалил и саму Франсуазу,",
+      "explanation": "Le spectacle d’un bébé attristait — «вид младенца печалил»; Françoise elle-même — «и саму Франсуазу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et naturellement, la malheureuse maîtresse de Garrick n’avait pu s’empêcher de regarder",
+      "pronunciation": "э́ натюрэльма́̃, ля́ малёрё́з мэтрэ́с дё́ га́рик нава́ пю́ са̃пэше́ дё́ рёгарде́",
+      "translation": "и, естественно, несчастная возлюбленная Гаррика не смогла удержаться, чтобы не посмотреть",
+      "explanation": "N’avait pu s’empêcher de regarder — «не смогла удержаться от того, чтобы посмотреть»; la malheureuse maîtresse de Garrick — «несчастная возлюбленная Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "avec sympathie l’inconnue qui sans doute, comme elle, pleurait la perte d’un enfant…",
+      "pronunciation": "авэ́к се̃пати́ лэ̃конню́ ки́ са́̃ ду́т, ко́м э́ль, плёрэ́ ля́ пэ́рт дэ́̃ а̃фа́̃…",
+      "translation": "с сочувствием на незнакомку, которая, вероятно, как и она, оплакивала потерю ребёнка…",
+      "explanation": "Avec sympathie — «с сочувствием»; sans doute — «вероятно»; pleurait la perte d’un enfant — «оплакивала потерю ребёнка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Les deux femmes attirées, eût-on cru, par une communauté de souffrances,",
+      "pronunciation": "лэ́ дё́ фа́м атире́, юто́̃ крю́, па́р ю́н комюното́ дё́ суфра́̃с,",
+      "translation": "Обе женщины, словно притянутые, казалось, общностью страданий,",
+      "explanation": "Attirées, eût-on cru — «притянутые, можно было бы подумать» (литературное eût-on cru); une communauté de souffrances — «общность страданий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "s’étaient prises à causer, causerie banale d’abord, bientôt plus intime,",
+      "pronunciation": "сэтэ́ при́з а́ козе́, козри́ бана́ль дабо́р, бье̃то́ плю́ э̃ти́м,",
+      "translation": "разговорились — сначала банально, потом всё откровеннее,",
+      "explanation": "S’étaient prises à causer — «принялись беседовать»; causerie banale d’abord, bientôt plus intime — «беседа сначала банальная, вскоре более доверительная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "car la jeune femme qui avait été remarquée par Françoise",
+      "pronunciation": "ка́р ля́ жё́н фа́м ки́ авэ́ этэ́ рёмарке́ па́р фра̃суа́з",
+      "translation": "ибо молодая женщина, замеченная Франсуазой,",
+      "explanation": "Car la jeune femme qui avait été remarquée par Françoise — «ибо молодая женщина, которую заметила Франсуаза».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ne tardait pas à entrer dans la voie des confidences.",
+      "pronunciation": "нё́ тардэ́ па́ а́ а̃тре́ да́̃ ля́ вуа́ дэ́ ко̃фида́̃с.",
+      "translation": "вскоре вступила на путь признаний.",
+      "explanation": "Ne tardait pas à entrer — «не замедлила вступить»; dans la voie des confidences — «на путь признаний».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a-t-elle": [
+      "а-тэ́ль",
+      "разве она (есть)"
+    ],
+    "admis": [
+      "адми́",
+      "допущен"
+    ],
+    "air": [
+      "э́р",
+      "вид"
+    ],
+    "allée": [
+      "але́",
+      "аллея"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "attirées": [
+      "атире́",
+      "притянутые"
+    ],
+    "attristait": [
+      "атристэ́",
+      "печалило"
+    ],
+    "autre": [
+      "о́тр",
+      "другая"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "banale": [
+      "бана́ль",
+      "банальная"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "вскоре"
+    ],
+    "bébé": [
+      "бебе́",
+      "младенец"
+    ],
+    "c'était": [
+      "сэтэ́",
+      "c’ + était; это было"
+    ],
+    "calcul": [
+      "калкю́ль",
+      "расчёт"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "causer": [
+      "козе́",
+      "беседовать"
+    ],
+    "causerie": [
+      "козри́",
+      "беседа"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "тем не менее"
+    ],
+    "certes": [
+      "сэ́рт",
+      "правда"
+    ],
+    "chagrine": [
+      "шагри́н",
+      "печальная"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "communauté": [
+      "комюното́",
+      "общность"
+    ],
+    "comptait": [
+      "ко̃тэ́",
+      "насчитывала"
+    ],
+    "confiance": [
+      "ко̃фья́̃с",
+      "доверие"
+    ],
+    "confidences": [
+      "ко̃фида́̃с",
+      "признания"
+    ],
+    "croyait-elle": [
+      "круайэтэ́ль",
+      "полагала она"
+    ],
+    "cru": [
+      "крю́",
+      "подумать"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'allure": [
+      "далю́р",
+      "de + allure; с видом"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deuil": [
+      "дё́й",
+      "траур"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "эльмэ́м",
+      "она сама"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "entrer": [
+      "а̃тре́",
+      "войти"
+    ],
+    "est-elle": [
+      "этэ́ль",
+      "разве она"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eût-on": [
+      "юто́̃",
+      "можно было бы подумать"
+    ],
+    "fait": [
+      "фэ́",
+      "факт; tout à fait — совершенно"
+    ],
+    "fatigué": [
+      "фатиге́",
+      "усталый"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай"
+    ],
+    "hyde": [
+      "а́йд",
+      "Гайд"
+    ],
+    "intime": [
+      "э̃ти́м",
+      "близкая"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодая"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'inconnue": [
+      "лэ̃конню́",
+      "l’ + inconnue; незнакомка"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ + intérieur; внутрь"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "libération": [
+      "либерасьо́̃",
+      "освобождение"
+    ],
+    "longs": [
+      "ло́̃",
+      "длинные"
+    ],
+    "lorsque": [
+      "ло́рск",
+      "когда"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "возлюбленная"
+    ],
+    "mise": [
+      "ми́з",
+      "наряд"
+    ],
+    "modeste": [
+      "модэ́ст",
+      "скромный"
+    ],
+    "mériter": [
+      "мерите́",
+      "заслужить"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; самый"
+    ],
+    "n'avait": [
+      "нава́",
+      "n’ + avait; не могла"
+    ],
+    "n'était": [
+      "нэтэ́",
+      "n’ + était; не была"
+    ],
+    "naturellement": [
+      "натюрэльма́̃",
+      "естественно"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "née": [
+      "не́",
+      "рождена"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "через; par Shepard — Шепардом"
+    ],
+    "park": [
+      "па́рк",
+      "парк"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passait": [
+      "пасэ́",
+      "проходил"
+    ],
+    "perte": [
+      "пэ́рт",
+      "потеря"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "pleurait": [
+      "плёрэ́",
+      "оплакивала"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "point": [
+      "пуэ́̃",
+      "отнюдь (не)"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "prises": [
+      "при́з",
+      "принялись"
+    ],
+    "prisonnière": [
+      "призонье́р",
+      "пленница"
+    ],
+    "procédé": [
+      "проседе́",
+      "происходила"
+    ],
+    "pu": [
+      "пю́",
+      "смогла"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qualifiée": [
+      "калифие́",
+      "подходящая"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал"
+    ],
+    "que": [
+      "кё́",
+      "только; что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "raisonnement": [
+      "рэзонма́̃",
+      "рассуждение"
+    ],
+    "ramenée": [
+      "рамёне́",
+      "возвращена"
+    ],
+    "regardant": [
+      "рёгарда́̃",
+      "глядя"
+    ],
+    "regarder": [
+      "рёгарде́",
+      "смотреть"
+    ],
+    "remarquée": [
+      "рёмарке́",
+      "замеченная"
+    ],
+    "rencontré": [
+      "ра̃ко̃тре́",
+      "встретила"
+    ],
+    "retour": [
+      "рёту́р",
+      "возвращение"
+    ],
+    "résultat": [
+      "резюльта́",
+      "результат"
+    ],
+    "s'empêcher": [
+      "са̃пэше́",
+      "удержаться"
+    ],
+    "s'étaient": [
+      "сэтэ́",
+      "s’ + étaient; вспомогательный глагол"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sangloter": [
+      "са̃глоте́",
+      "рыдать"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sentiment": [
+      "са̃тима́̃",
+      "чувство"
+    ],
+    "ses": [
+      "сэ́",
+      "её (мн. ч.)"
+    ],
+    "shepard": [
+      "шепа́р",
+      "Шепард"
+    ],
+    "sobre": [
+      "со́бр",
+      "строгий"
+    ],
+    "son": [
+      "со́̃",
+      "её; его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "souffrances": [
+      "суфра́̃с",
+      "страдания"
+    ],
+    "spectacle": [
+      "спэкта́кль",
+      "зрелище"
+    ],
+    "spontané": [
+      "спо̃тане́",
+      "спонтанное"
+    ],
+    "sympathie": [
+      "се̃пати́",
+      "симпатия"
+    ],
+    "sympathies": [
+      "се̃пати́",
+      "симпатии"
+    ],
+    "tant": [
+      "та́̃",
+      "так; en tant que — в качестве"
+    ],
+    "tardait": [
+      "тардэ́",
+      "медлила"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "terriblement": [
+      "тэрибльма́̃",
+      "ужасно"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; tout à fait — совершенно"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "villa": [
+      "вила́",
+      "вилла"
+    ],
+    "voie": [
+      "вуа́",
+      "путь"
+    ],
+    "voiles": [
+      "вуа́ль",
+      "вуали"
+    ],
+    "véritable": [
+      "верита́бль",
+      "настоящее"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "été": [
+      "этэ́",
+      "была"
+    ],
+    "événement": [
+      "эвэнма́̃",
+      "событие"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "véritable",
+      "pronunciation": "верита́бль",
+      "translation": "настоящее",
+      "reversePrompt": "Настоящее, подлинное; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "véritable"
+    },
+    {
+      "original": "événement",
+      "pronunciation": "эвэнма́̃",
+      "translation": "событие",
+      "reversePrompt": "Событие; существительное мужского рода, единственное число.",
+      "reverseAnswer": "événement"
+    },
+    {
+      "original": "chagrine",
+      "pronunciation": "шагри́н",
+      "translation": "печальной",
+      "reversePrompt": "Печальная, удручённая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "chagrine"
+    },
+    {
+      "original": "qualifiée",
+      "pronunciation": "калифие́",
+      "translation": "подходящая",
+      "reversePrompt": "Пригодная, компетентная; причастие-прилагательное женского рода, единственное число.",
+      "reverseAnswer": "qualifiée"
+    },
+    {
+      "original": "mériter",
+      "pronunciation": "мерите́",
+      "translation": "заслужить",
+      "reversePrompt": "Заслужить; инфинитив.",
+      "reverseAnswer": "mériter"
+    },
+    {
+      "original": "spontané",
+      "pronunciation": "спо̃тане́",
+      "translation": "спонтанное",
+      "reversePrompt": "Спонтанное, непроизвольное; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "spontané"
+    },
+    {
+      "original": "libération",
+      "pronunciation": "либерасьо́̃",
+      "translation": "освобождение",
+      "reversePrompt": "Освобождение; существительное женского рода, единственное число.",
+      "reverseAnswer": "libération"
+    },
+    {
+      "original": "prisonnière",
+      "pronunciation": "призонье́р",
+      "translation": "пленница",
+      "reversePrompt": "Пленница, заключённая; существительное женского рода, единственное число.",
+      "reverseAnswer": "prisonnière"
+    },
+    {
+      "original": "sangloter",
+      "pronunciation": "са̃глоте́",
+      "translation": "рыдать",
+      "reversePrompt": "Рыдать, всхлипывать; инфинитив.",
+      "reverseAnswer": "sangloter"
+    },
+    {
+      "original": "attristait",
+      "pronunciation": "атристэ́",
+      "translation": "печалило",
+      "reversePrompt": "Печалило, огорчало; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "attristait"
+    }
+  ],
+  "editorialExceptions": []
+}
