@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch021",
+  "partNumber": 19,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/21-louverture-au-roi.fr.md",
+    "sha256": "ba98a4f780c872178da07c39a74b4204d54af13b9c21947be8da2dbbcbdaccf9",
+    "start": 17657,
+    "end": 18865
+  },
+  "connectionNotes": [
+    "vous retrouverez Jérôme Fandor si je revois lady Beltham.",
+    "— Foi d’honnête homme, Fantômas, vous la reverrez…",
+    "après… nous verrons…",
+    "End of chapter",
+    "Жюв клянётся, что Фантомас снова увидит леди Белтэм, а тот ставит срок — пять дней, потому что Гаррика повесят. Крадущиеся шаги в коридоре прерывают разговор: стражник сообщает, что два часа истекли, и объясняет расписание свиданий на день. Шатаясь от волнения, Жюв выходит и повторяет про себя условия обмена: леди Белтэм за Фандора. «Посмотрим», — решает он."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Foi d’honnête homme, Fantômas, vous la reverrez…",
+      "pronunciation": "— фуа́ доне́т о́м, фа̃тома́, ву́ ля́ рёвэрэ́…",
+      "translation": "— Клянусь честью, Фантомас, вы её увидите…",
+      "explanation": "Foi d’honnête homme — «честное слово честного человека»; vous la reverrez — «вы её снова увидите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Vous avez pour cela cinq jours au plus… cinq jours, entendez-vous, Juve ?…",
+      "pronunciation": "— ву́ аве́ пу́р сёла́ се́̃к жу́р о́ плю́… се́̃к жу́р, а̃та̃дэ-ву́, жю́в ?…",
+      "translation": "— У вас на это пять дней, самое большее… пять дней, слышите, Жюв?…",
+      "explanation": "Vous avez pour cela cinq jours au plus — «у вас на это самое большее пять дней»; entendez-vous — «слышите ли вы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Cinq jours seulement ? interrogeait le policier… pourquoi ?",
+      "pronunciation": "— се́̃к жу́р сёльма́̃ ? э̃терожэ́ лё́ полисье́… пуркуа́ ?",
+      "translation": "— Всего пять дней? — спрашивал полицейский… — Почему?",
+      "explanation": "Cinq jours seulement ? interrogeait le policier — «только пять дней? спрашивал полицейский».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Fantômas eut un sourire amer, il ricana :",
+      "pronunciation": "фа̃тома́ ю́ э́̃ сури́р амэ́р, и́ль рикана́ :",
+      "translation": "Фантомас горько улыбнулся и усмехнулся:",
+      "explanation": "Eut un sourire amer — «горько улыбнулся»; ricana — passé simple: «усмехнулся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Juve, parce que dans cinq jours, Garrick sera pendu…",
+      "pronunciation": "— жю́в, па́рс кё́ да́̃ се́̃к жу́р, га́рик сёра́ па̃дю́…",
+      "translation": "— Жюв, потому что через пять дней Гаррика повесят…",
+      "explanation": "Parce que dans cinq jours — «потому что через пять дней»; Garrick sera pendu — «Гаррик будет повешен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Les deux hommes s’arrêtèrent brusquement. Un pas furtif se faisait entendre dans le couloir.",
+      "pronunciation": "лэ́ дё́ о́м сарэтэ́р брюскёма́̃. э́̃ па́ фюрти́ф сё́ фёзэ́ а̃та́̃др да́̃ лё́ кулуа́р.",
+      "translation": "Оба вдруг замолчали. В коридоре послышались крадущиеся шаги.",
+      "explanation": "Les deux hommes s’arrêtèrent brusquement — «двое резко остановились»; un pas furtif se faisait entendre — «слышался крадущийся шаг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Bientôt une clé glissait dans la serrure,",
+      "pronunciation": "бье̃то́ ю́н кле́ глисэ́ да́̃ ля́ сэрю́р,",
+      "translation": "Вскоре ключ заскользил в замке,",
+      "explanation": "Bientôt une clé glissait dans la serrure — «вскоре ключ скользил в замке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "la porte de la cellule s’ouvrit, le gardien parut :",
+      "pronunciation": "ля́ по́рт дё́ ля́ сэлю́ль су́вр, лё́ гардье́̃ парю́ :",
+      "translation": "дверь камеры открылась, появился стражник:",
+      "explanation": "La porte de la cellule s’ouvrit, le gardien parut — passé simple: «дверь открылась, стражник появился».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Les deux heures sont écoulées, annonça-t-il, monsieur le policeman,",
+      "pronunciation": "— лэ́ дё́ ё́р со́̃ экуле́, анонса-ти́ль, мёсьё́ лё́ полисма́н,",
+      "translation": "— Два часа истекли, — объявил он, — господин полисмен,",
+      "explanation": "Les deux heures sont écoulées — «два часа истекли»; annonça-t-il — «объявил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "votre service est terminé pour ce matin,",
+      "pronunciation": "во́тр сэрви́с э́ тэрмине́ пу́р сё́ матэ́̃,",
+      "translation": "ваша служба на это утро окончена,",
+      "explanation": "Votre service est terminé pour ce matin — «ваша служба на это утро окончена».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "moi, je m’en vais conduire Garrick au préau.",
+      "pronunciation": "муа́, жё́ ма́̃ вэ́ ко̃дюи́р га́рик о́ прео́.",
+      "translation": "я сейчас отведу Гаррика на прогулочный двор.",
+      "explanation": "Je m’en vais conduire Garrick au préau — «я иду отвести Гаррика на двор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Cet après-midi vous devrez lui tenir encore compagnie…",
+      "pronunciation": "сэ́т апрэми́ди ву́ дёвре́ люи́ тёни́р а̃ко́р ко̃пани́…",
+      "translation": "Днём вы должны снова составить ему компанию…",
+      "explanation": "Cet après-midi vous devrez lui tenir encore compagnie — «сегодня днём вы должны будете снова составить ему компанию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de deux à quatre, c’est le règlement,",
+      "pronunciation": "дё́ дё́ а́ ка́тр, сэ́ лё́ рэглёма́̃,",
+      "translation": "с двух до четырёх, таков устав,",
+      "explanation": "De deux à quatre, c’est le règlement — «с двух до четырёх, таков устав».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et puis vous serez encore avec lui ce soir, de huit heures à dix heures,",
+      "pronunciation": "э́ пюи́ ву́ сёре́ а̃ко́р авэ́к люи́ сё́ суа́р, дё́ юи́т ё́р а́ ди́с ё́р,",
+      "translation": "а потом вы снова будете с ним вечером, с восьми до десяти,",
+      "explanation": "Et puis vous serez encore avec lui ce soir, de huit heures à dix heures — «а потом вы снова будете с ним вечером, с восьми до десяти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "telles sont les instructions de M. le Directeur de la prison…",
+      "pronunciation": "тэ́ль со́̃ лэ́ э̃стрюксьо́̃ дё́ э́м. лё́ дирэктё́р дё́ ля́ призо́̃…",
+      "translation": "таковы указания господина директора тюрьмы…",
+      "explanation": "Telles sont les instructions de M. le Directeur de la prison — «таковы указания господина директора тюрьмы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Pendant que Fantômas se préparait à suivre le gardien",
+      "pronunciation": "па̃да́̃ кё́ фа̃тома́ сё́ прэпарэ́ а́ сюи́вр лё́ гардье́̃",
+      "translation": "Пока Фантомас готовился идти за стражником",
+      "explanation": "Pendant que Fantômas se préparait à suivre le gardien — «пока Фантомас готовился следовать за стражником».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "pour effectuer sa promenade quotidienne,",
+      "pronunciation": "пу́р эфэктюэ́ са́ промена́д котидье́н,",
+      "translation": "на ежедневную прогулку,",
+      "explanation": "Pour effectuer sa promenade quotidienne — «чтобы совершить свою ежедневную прогулку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Juve, que l’émotion faisait tituber,",
+      "pronunciation": "жю́в, кё́ лемосьо́̃ фёзэ́ титюбе́,",
+      "translation": "Жюв, которого от волнения шатало,",
+      "explanation": "Juve, que l’émotion faisait tituber — «Жюв, которого волнение заставляло шататься».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "gagna la porte extérieure de la prison, et il se répétait :",
+      "pronunciation": "ганья́ ля́ по́рт экстерьё́р дё́ ля́ призо́̃, э́ и́ль сё́ репетэ́ :",
+      "translation": "добрался до внешних дверей тюрьмы и повторял про себя:",
+      "explanation": "Gagna la porte extérieure de la prison — passé simple: «дошёл до внешней двери тюрьмы»; et il se répétait — «и повторял себе».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Donnant donnant… lady Beltham contre Fandor… Fandor en échange de lady Beltham…",
+      "pronunciation": "— дона́̃ дона́̃… лэ́ди бэльта́м ко́̃тр фа̃до́р… фа̃до́р а́̃ эша́̃ж дё́ лэ́ди бэльта́м…",
+      "translation": "— Баш на баш… леди Белтэм в обмен на Фандора… Фандор в обмен на леди Белтэм…",
+      "explanation": "Donnant donnant — «баш на баш»; en échange de — «в обмен на».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "voilà les conditions de Fantômas, soit, je les accepte…",
+      "pronunciation": "вуаля́ лэ́ ко̃дисьо́̃ дё́ фа̃тома́, суа́, жё́ лэ́ аксэ́пт…",
+      "translation": "вот условия Фантомаса, ладно, я их принимаю…",
+      "explanation": "Voilà les conditions de Fantômas — «вот условия Фантомаса»; soit — «ладно»; je les accepte — «я их принимаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "après… nous verrons…",
+      "pronunciation": "апрэ́… ну́ вэро́̃…",
+      "translation": "потом… посмотрим…",
+      "explanation": "Après… nous verrons — «потом… увидим».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accepte": [
+      "аксэ́пт",
+      "принимаю"
+    ],
+    "amer": [
+      "амэ́р",
+      "горький"
+    ],
+    "annonça-t-il": [
+      "анонса-ти́ль",
+      "объявил он"
+    ],
+    "après": [
+      "апрэ́",
+      "потом"
+    ],
+    "après-midi": [
+      "апрэми́ди",
+      "вторая половина дня"
+    ],
+    "au": [
+      "о́",
+      "в, на; au plus — самое большее"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтэм"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "вскоре"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "резко"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cinq": [
+      "се́̃к",
+      "пять"
+    ],
+    "clé": [
+      "кле́",
+      "ключ"
+    ],
+    "compagnie": [
+      "ко̃пани́",
+      "компания"
+    ],
+    "conditions": [
+      "ко̃дисьо́̃",
+      "условия"
+    ],
+    "conduire": [
+      "ко̃дюи́р",
+      "отвести"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "в обмен на"
+    ],
+    "couloir": [
+      "кулуа́р",
+      "коридор"
+    ],
+    "d'honnête": [
+      "доне́т",
+      "de + honnête; честного"
+    ],
+    "dans": [
+      "да́̃",
+      "через, в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devrez": [
+      "дёвре́",
+      "должны будете"
+    ],
+    "directeur": [
+      "дирэктё́р",
+      "директор"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "donnant": [
+      "дона́̃",
+      "даяние; donnant donnant — баш на баш"
+    ],
+    "effectuer": [
+      "эфэктюэ́",
+      "совершить"
+    ],
+    "en": [
+      "а́̃",
+      "в; en échange — взамен"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendez-vous": [
+      "а̃та̃дэ-ву́",
+      "слышите ли вы"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел; здесь: eut un sourire — у него появилась улыбка"
+    ],
+    "extérieure": [
+      "экстерьё́р",
+      "внешняя"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; se faisait entendre — был слышен"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "foi": [
+      "фуа́",
+      "вера, слово"
+    ],
+    "furtif": [
+      "фюрти́ф",
+      "крадущийся"
+    ],
+    "gagna": [
+      "ганья́",
+      "добрался до"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "стражник"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "glissait": [
+      "глисэ́",
+      "скользил"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instructions": [
+      "э̃стрюксьо́̃",
+      "указания"
+    ],
+    "interrogeait": [
+      "э̃терожэ́",
+      "спрашивал"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'émotion": [
+      "лемосьо́̃",
+      "l’ + émotion; волнение"
+    ],
+    "la": [
+      "ля́",
+      "её"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m": [
+      "э́м",
+      "сокращение от monsieur"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; vais — m’en vais: ухожу отсюда"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "moi": [
+      "муа́",
+      "я"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "parce": [
+      "па́рс",
+      "потому"
+    ],
+    "parut": [
+      "парю́",
+      "появился"
+    ],
+    "pas": [
+      "па́",
+      "шаг"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "пока"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешен"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "для; на"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "promenade": [
+      "промена́д",
+      "прогулка"
+    ],
+    "préau": [
+      "прео́",
+      "прогулочный двор"
+    ],
+    "préparait": [
+      "прэпарэ́",
+      "готовился"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "que": [
+      "кё́",
+      "что; parce que — потому что"
+    ],
+    "quotidienne": [
+      "котидье́н",
+      "ежедневная"
+    ],
+    "reverrez": [
+      "рёвэрэ́",
+      "увидите снова"
+    ],
+    "ricana": [
+      "рикана́",
+      "усмехнулся"
+    ],
+    "règlement": [
+      "рэглёма́̃",
+      "устав"
+    ],
+    "répétait": [
+      "репетэ́",
+      "повторял"
+    ],
+    "s'arrêtèrent": [
+      "сарэтэ́р",
+      "s’ + arrêtèrent; остановились"
+    ],
+    "s'ouvrit": [
+      "су́вр",
+      "s’ + ouvrit; открылась"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "se": [
+      "сё́",
+      "себя"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "serez": [
+      "сёре́",
+      "будете"
+    ],
+    "serrure": [
+      "сэрю́р",
+      "замок"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "soit": [
+      "суа́",
+      "ладно"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка"
+    ],
+    "suivre": [
+      "сюи́вр",
+      "следовать"
+    ],
+    "telles": [
+      "тэ́ль",
+      "таковы"
+    ],
+    "tenir": [
+      "тёни́р",
+      "держать"
+    ],
+    "terminé": [
+      "тэрмине́",
+      "окончен"
+    ],
+    "tituber": [
+      "титюбе́",
+      "шататься"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vais": [
+      "вэ́",
+      "иду"
+    ],
+    "verrons": [
+      "вэро́̃",
+      "увидим"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échange": [
+      "эша́̃ж",
+      "обмен"
+    ],
+    "écoulées": [
+      "экуле́",
+      "истекли"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "furtif",
+      "pronunciation": "фюрти́ф",
+      "translation": "крадущийся",
+      "reversePrompt": "Крадущийся, скрытный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "furtif"
+    },
+    {
+      "original": "serrure",
+      "pronunciation": "сэрю́р",
+      "translation": "замок",
+      "reversePrompt": "Замок (дверной); существительное женского рода, единственное число.",
+      "reverseAnswer": "serrure"
+    },
+    {
+      "original": "écoulées",
+      "pronunciation": "экуле́",
+      "translation": "истекли",
+      "reversePrompt": "Истекли, прошли; participe passé, женский род, множественное число.",
+      "reverseAnswer": "écoulées"
+    },
+    {
+      "original": "règlement",
+      "pronunciation": "рэглёма́̃",
+      "translation": "устав",
+      "reversePrompt": "Устав, правила; существительное мужского рода, единственное число.",
+      "reverseAnswer": "règlement"
+    },
+    {
+      "original": "quotidienne",
+      "pronunciation": "котидье́н",
+      "translation": "ежедневная",
+      "reversePrompt": "Ежедневная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "quotidienne"
+    },
+    {
+      "original": "tituber",
+      "pronunciation": "титюбе́",
+      "translation": "шататься",
+      "reversePrompt": "Шататься, пошатываться; инфинитив.",
+      "reverseAnswer": "tituber"
+    },
+    {
+      "original": "extérieure",
+      "pronunciation": "экстерьё́р",
+      "translation": "внешняя",
+      "reversePrompt": "Внешняя; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "extérieure"
+    },
+    {
+      "original": "ricana",
+      "pronunciation": "рикана́",
+      "translation": "усмехнулся",
+      "reversePrompt": "Усмехнулся, хихикнул; passé simple, 3-е лицо ед. числа.",
+      "reverseAnswer": "ricana"
+    },
+    {
+      "original": "interrogeait",
+      "pronunciation": "э̃терожэ́",
+      "translation": "спрашивал",
+      "reversePrompt": "Спрашивал, допрашивал; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "interrogeait"
+    },
+    {
+      "original": "amer",
+      "pronunciation": "амэ́р",
+      "translation": "горький",
+      "reversePrompt": "Горький; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "amer"
+    }
+  ],
+  "editorialExceptions": []
+}
