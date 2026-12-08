@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 10737,
+    "end": 12106
+  },
+  "connectionNotes": [
+    "car c’est pas pour dire, mais… Nini, en réponse, haussa encore les épaules, colère…",
+    "puis elle se fit doucereuse : — Beaumôme, commença-t-elle, je crois bien",
+    "— Ah ! c’est horrible ! mais qu’a-t-elle ?… — Le diagnostic est difficile à préciser,",
+    "mademoiselle, très difficile.",
+    "Нини становится ласковой и говорит Бомому, что ей понадобится ещё одна, последняя услуга; он думает, что речь снова о расправе. Через несколько дней в скромной гостиной Франсуазы трое врачей обсуждают её болезнь. Входит Нини с красными глазами и притворной скорбью и спрашивает, что с подругой; старший врач отвечает, что болезнь серьёзна, но диагноз поставить трудно."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "puis elle se fit doucereuse : — Beaumôme, commença-t-elle, je crois bien",
+      "pronunciation": "пюи́ э́ль сё́ фи́ дусрё́з : — бомо́м, кома̃сатэ́ль, жё́ круа́ бье́̃",
+      "translation": "затем она сделалась сладенькой: — Бомом, — начала она, — я, пожалуй,",
+      "explanation": "Se fit doucereuse — «сделалась сладенькой, ласковой»; commença-t-elle — «начала она» (инверсия); je crois bien que — «я, пожалуй, думаю, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que je vais avoir un nouveau service à te demander.",
+      "pronunciation": "кё́ жё́ вэ́ авуа́р э́̃ нуво́ сэрви́с а́ тё́ дёма̃де́.",
+      "translation": "что мне придётся попросить тебя о новой услуге.",
+      "explanation": "Je vais avoir un nouveau service à te demander — «мне предстоит просить тебя о новой услуге» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais là, tu sais, ça sera le dernier, après…",
+      "pronunciation": "мэ́ ла́, тю́ сэ́, са́ сёра́ лё́ дэрнье́, апрэ́…",
+      "translation": "Но уж тут, знаешь, она будет последней, а после…",
+      "explanation": "Mais là — «но уж тут»; ça sera le dernier — «это будет последняя (услуга)»; après… — «а после…» (недосказанность).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Ouais, pensait Beaumôme, j’parie qu’elle va encore me demander une petite exécution ?…",
+      "pronunciation": "— уэ́, па̃сэ́ бомо́м, жпари́ кэ́ль ва́ а̃ко́р мё́ дёма̃де́ ю́н пёти́т эгзекюсьо́̃ ?…",
+      "translation": "— Ага, — думал Бомом, — спорю, она опять попросит меня о какой-нибудь расправе?…",
+      "explanation": "J’parie — «спорю» (разг. j’parie = je parie); une petite exécution — «небольшая расправа» (эвфемизм убийства); Ouais — «ага» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Quelques jours après, dans le salon de Françoise Lemercier,",
+      "pronunciation": "кэ́лк жу́р апрэ́, да́̃ лё́ сало́̃ дё́ фра̃суа́з лёмэрсье́,",
+      "translation": "Через несколько дней, в гостиной Франсуазы Лемерсье,",
+      "explanation": "Quelques jours après — «спустя несколько дней»; dans le salon de Françoise Lemercier — «в гостиной Франсуазы Лемерсье». Часть содержит смену сцены (***).",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 6,
+      "original": "un très modeste salon, une sorte de parloir,",
+      "pronunciation": "э́̃ трэ́ модэ́ст сало́̃, ю́н со́рт дё́ парлуа́р,",
+      "translation": "очень скромной гостиной, чем-то вроде приёмной,",
+      "explanation": "Une sorte de parloir — «что-то вроде приёмной» (parloir — комната для посетителей).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "car la jeune femme n’était pas riche, des hommes graves discutaient.",
+      "pronunciation": "ка́р ла́ же́н фа́м нетэ́ па́ ри́ш, дэ́ о́м гра́в дискютэ́.",
+      "translation": "ведь молодая женщина была небогата, беседовали важные мужчины.",
+      "explanation": "Car la jeune femme n’était pas riche — «ведь молодая женщина была небогата»; des hommes graves — «важные, серьёзные мужчины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Ils étaient trois d’âge à peu près analogue,",
+      "pronunciation": "и́ль этэ́ труа́ да́ж а́ пё́ прэ́ анало́г,",
+      "translation": "Их было трое примерно одного возраста,",
+      "explanation": "Trois d’âge à peu près analogue — «трое примерно одного возраста».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "la cinquantaine passée et tous les trois, l’un après l’autre, parlaient :",
+      "pronunciation": "ла́ сэ̃ка̃тэ́н пасе́ э́ ту́ лэ́ труа́, лэ́̃ апрэ́ ло́тр, парлэ́ :",
+      "translation": "за пятьдесят, и все трое по очереди говорили:",
+      "explanation": "La cinquantaine passée — «за пятьдесят»; l’un après l’autre — «один за другим»; parlaient — «говорили».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Symptômes graves, disait un premier… — Processus morbide, affirmait un deuxième…",
+      "pronunciation": "— сэ̃пто́м гра́в, дизэ́ э́̃ прёмье́… — просэсю́с морби́д, афирмэ́ э́̃ дёзье́м…",
+      "translation": "— Тяжёлые симптомы, — говорил первый… — Болезненный процесс, — утверждал второй…",
+      "explanation": "Disait un premier… affirmait un deuxième — «говорил первый… утверждал второй» (инверсия после реплики); processus morbide — «болезненный процесс».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Le troisième se contentait de toussoter, les mains ouvertes en signe de résignation…",
+      "pronunciation": "лё́ труазье́м сё́ ко̃та̃тэ́ дё́ тусоте́, лэ́ мэ́̃ увэ́рт а́̃ си́нь дё́ резиньясьо́̃…",
+      "translation": "Третий довольствовался покашливанием, раскрыв ладони в знак смирения…",
+      "explanation": "Se contentait de toussoter — «довольствовался покашливанием»; en signe de résignation — «в знак смирения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Puis, les hommes graves se turent jusqu’à ce que l’un d’eux",
+      "pronunciation": "пюи́, лэ́ о́м гра́в сё́ тю́р жюска́ сё́ кё́ лэ́̃ дё́",
+      "translation": "Затем важные мужчины умолкли, пока один из них",
+      "explanation": "Jusqu’à ce que l’un d’eux se décidât — «пока один из них не решился» (subjonctif imparfait); фраза продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "se décidât à déclarer : — Il faut aviser. Ils en seraient restés là,",
+      "pronunciation": "сё́ десида́ а́ деклэре́ : — и́ль фо́ авизе́. и́ль а́̃ сёрэ́ рестэ́ ла́,",
+      "translation": "не решился заявить: — Надо действовать. Они бы так и остались там,",
+      "explanation": "Se décidât à déclarer — «решился заявить»; il faut aviser — «надо действовать, принимать меры»; ils en seraient restés là — «они бы на этом и остановились» (conditionnel passé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "sans doute, si la porte ne s’était ouverte, brusquement,",
+      "pronunciation": "са́̃ ду́т, си́ ла́ по́рт нё́ сетэ́ увэ́рт, брюскёма́̃,",
+      "translation": "вероятно, если бы дверь внезапно не распахнулась,",
+      "explanation": "Sans doute — «вероятно»; si la porte ne s’était ouverte — «если бы дверь не распахнулась» (plus-que-parfait); brusquement — «внезапно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pour livrer passage à Nini, qui, les yeux rouges,",
+      "pronunciation": "пу́р ливрэ́ паса́ж а́ нини́, ки́, лэ́ иё́ ру́ж,",
+      "translation": "пропуская Нини, у которой были красные глаза,",
+      "explanation": "Pour livrer passage à Nini — «чтобы пропустить Нини»; les yeux rouges — «с красными глазами».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "la figure gonflée comme si elle venait d’avoir",
+      "pronunciation": "ла́ фигю́р го̃фле́ ко́м си́ э́ль вёнэ́ давуа́р",
+      "translation": "лицо опухло, словно у неё только что был",
+      "explanation": "La figure gonflée — «опухшее лицо»; comme si elle venait d’avoir — «словно только что был у неё» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "une véritable crise de larmes, les mains jointes,",
+      "pronunciation": "ю́н верита́бль кри́з дё́ ла́рм, лэ́ мэ́̃ жуэ́̃т,",
+      "translation": "настоящий приступ слёз, руки сложены,",
+      "explanation": "Une véritable crise de larmes — «настоящий приступ слёз»; les mains jointes — «со сложенными руками».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "se précipita vers les trois hommes, interrogeant d’une voix haletante :",
+      "pronunciation": "сё́ пресипита́ вэ́р лэ́ труа́ о́м, э̃тэрожа́̃ дю́н вуа́ алёта́̃т :",
+      "translation": "она бросилась к трём мужчинам, спрашивая задыхающимся голосом:",
+      "explanation": "Se précipita vers les trois hommes — «бросилась к трём мужчинам»; interrogeant d’une voix haletante — «спрашивая задыхающимся голосом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Eh bien, docteurs ? Le plus âgé des trois",
+      "pronunciation": "— э́ бье́̃, доктё́р ? лё́ плю́ аже́ дэ́ труа́",
+      "translation": "— Ну что, доктора? Самый старший из троих",
+      "explanation": "Eh bien, docteurs — «ну что, доктора»; le plus âgé des trois — «самый старший из троих»; фраза продолжается дальше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "se décida à répondre à Nini : — Mon Dieu, mademoiselle,",
+      "pronunciation": "сё́ десида́ а́ репо́̃др а́ нини́ : — мо́̃ дьё́, мадмуазэ́ль,",
+      "translation": "решился ответить Нини: — Боже мой, мадемуазель,",
+      "explanation": "Se décida à répondre à Nini — «решился ответить Нини»; Mon Dieu, mademoiselle — «Боже мой, мадемуазель».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "il est certain que votre amie est malade… très malade.",
+      "pronunciation": "и́ль э́ сэртэ́̃ кё́ во́тр ами́ э́ мала́д… трэ́ мала́д.",
+      "translation": "ваша подруга безусловно больна… очень больна.",
+      "explanation": "Il est certain que — «несомненно, что»; malade… très malade — «больна… очень больна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Ah ! c’est horrible ! mais qu’a-t-elle ?… — Le diagnostic est difficile à préciser,",
+      "pronunciation": "— а́ ! сэ́ ори́бль ! мэ́ катэ́ль ?… — лё́ дьягности́к э́ дифиси́ль а́ пресизе́,",
+      "translation": "— Ах! это ужасно! но что с ней?… — Диагноз трудно поставить,",
+      "explanation": "Mais qu’a-t-elle — «но что с ней» (инверсия); le diagnostic est difficile à préciser — «диагноз трудно установить»; фраза продолжается в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affirmait": [
+      "афирмэ́",
+      "утверждал"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "analogue": [
+      "анало́г",
+      "сходный"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "aviser": [
+      "авизе́",
+      "принять меры"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне; пожалуй"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "внезапно"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "то; это"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "несомненный"
+    ],
+    "cinquantaine": [
+      "сэ̃ка̃тэ́н",
+      "около пятидесяти"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "commença-t-elle": [
+      "кома̃сатэ́ль",
+      "начала она"
+    ],
+    "contentait": [
+      "ко̃та̃тэ́",
+      "довольствовался"
+    ],
+    "crise": [
+      "кри́з",
+      "приступ"
+    ],
+    "crois": [
+      "круа́",
+      "думаю"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; иметь"
+    ],
+    "d'eux": [
+      "дё́",
+      "de + eux; из них"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'âge": [
+      "да́ж",
+      "de + âge; по возрасту"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deuxième": [
+      "дёзье́м",
+      "второй"
+    ],
+    "diagnostic": [
+      "дьягности́к",
+      "диагноз"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудный"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "discutaient": [
+      "дискютэ́",
+      "беседовали"
+    ],
+    "docteurs": [
+      "доктё́р",
+      "врачи"
+    ],
+    "doucereuse": [
+      "дусрё́з",
+      "слащавая, ласковая"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "décida": [
+      "десида́",
+      "решил"
+    ],
+    "décidât": [
+      "десида́",
+      "решился (subjonctif imparfait)"
+    ],
+    "déclarer": [
+      "деклэре́",
+      "заявить"
+    ],
+    "eh": [
+      "э́",
+      "эх; ну"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "снова"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécution": [
+      "эгзекюсьо́̃",
+      "расправа; казнь"
+    ],
+    "faut": [
+      "фо́",
+      "нужно; il faut — надо"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "figure": [
+      "фигю́р",
+      "лицо"
+    ],
+    "fit": [
+      "фи́",
+      "сделала; se fit — сделалась"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gonflée": [
+      "го̃фле́",
+      "опухшая"
+    ],
+    "graves": [
+      "гра́в",
+      "важные; тяжёлые"
+    ],
+    "haletante": [
+      "алёта́̃т",
+      "задыхающийся"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины"
+    ],
+    "horrible": [
+      "ори́бль",
+      "ужасный"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "interrogeant": [
+      "э̃тэрожа́̃",
+      "спрашивая"
+    ],
+    "j'parie": [
+      "жпари́",
+      "je parie; спорю (разг.)"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "jointes": [
+      "жуэ́̃т",
+      "сложенные"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "larmes": [
+      "ла́рм",
+      "слёзы"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "livrer": [
+      "ливрэ́",
+      "предоставить; livrer passage — пропустить"
+    ],
+    "là": [
+      "ла́",
+      "тут; там"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malade": [
+      "мала́д",
+      "больная"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "modeste": [
+      "модэ́ст",
+      "скромный"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "morbide": [
+      "морби́д",
+      "болезненный"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не была"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый"
+    ],
+    "ouais": [
+      "уэ́",
+      "ага (разг.)"
+    ],
+    "ouverte": [
+      "увэ́рт",
+      "открытая; раскрылась"
+    ],
+    "ouvertes": [
+      "увэ́рт",
+      "раскрытые"
+    ],
+    "parlaient": [
+      "парлэ́",
+      "говорили"
+    ],
+    "parloir": [
+      "парлуа́р",
+      "приёмная"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passage": [
+      "паса́ж",
+      "проход"
+    ],
+    "passée": [
+      "пасе́",
+      "прошедшая; за (пятьдесят)"
+    ],
+    "pensait": [
+      "па̃сэ́",
+      "думал"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "peu": [
+      "пё́",
+      "мало; à peu près — примерно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; le plus âgé — самый старший"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый"
+    ],
+    "processus": [
+      "просэсю́с",
+      "процесс"
+    ],
+    "près": [
+      "прэ́",
+      "близко; à peu près — примерно"
+    ],
+    "précipita": [
+      "пресипита́",
+      "бросила"
+    ],
+    "préciser": [
+      "пресизе́",
+      "уточнить; установить"
+    ],
+    "puis": [
+      "пюи́",
+      "потом"
+    ],
+    "qu'a-t-elle": [
+      "катэ́ль",
+      "que + a-t-elle; что у неё"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которая; кто"
+    ],
+    "restés": [
+      "рестэ́",
+      "остались"
+    ],
+    "riche": [
+      "ри́ш",
+      "богатая"
+    ],
+    "rouges": [
+      "ру́ж",
+      "красные"
+    ],
+    "répondre": [
+      "репо́̃др",
+      "ответить"
+    ],
+    "résignation": [
+      "резиньясьо́̃",
+      "смирение"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательный глагол"
+    ],
+    "sais": [
+      "сэ́",
+      "знаешь"
+    ],
+    "salon": [
+      "сало́̃",
+      "гостиная"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "seraient": [
+      "сёрэ́",
+      "были бы"
+    ],
+    "service": [
+      "сэрви́с",
+      "услуга"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signe": [
+      "си́нь",
+      "знак"
+    ],
+    "sorte": [
+      "со́рт",
+      "род, вид; une sorte de — что-то вроде"
+    ],
+    "symptômes": [
+      "сэ̃пто́м",
+      "симптомы"
+    ],
+    "te": [
+      "тё́",
+      "тебя; тебе"
+    ],
+    "tous": [
+      "ту́",
+      "все"
+    ],
+    "toussoter": [
+      "тусоте́",
+      "покашливать"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "troisième": [
+      "труазье́м",
+      "третий"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "turent": [
+      "тю́р",
+      "умолкли"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va": [
+      "ва́",
+      "идёт; va demander — попросит"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; aller + инф. — собираюсь"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходила; venir de + инф. — только что"
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "véritable": [
+      "верита́бль",
+      "настоящий"
+    ],
+    "yeux": [
+      "иё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "âgé": [
+      "аже́",
+      "старый"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "doucereuse",
+      "pronunciation": "дусрё́з",
+      "translation": "сладенькая",
+      "reversePrompt": "Сладенькая, слащаво-ласковая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "doucereuse"
+    },
+    {
+      "original": "exécution",
+      "pronunciation": "эгзекюсьо́̃",
+      "translation": "расправа",
+      "reversePrompt": "Расправа, казнь; существительное женского рода, единственное число.",
+      "reverseAnswer": "exécution"
+    },
+    {
+      "original": "modeste",
+      "pronunciation": "модэ́ст",
+      "translation": "скромный",
+      "reversePrompt": "Скромный, небогатый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "modeste"
+    },
+    {
+      "original": "parloir",
+      "pronunciation": "парлуа́р",
+      "translation": "приёмная",
+      "reversePrompt": "Приёмная, комната для посетителей; существительное мужского рода, единственное число.",
+      "reverseAnswer": "parloir"
+    },
+    {
+      "original": "analogue",
+      "pronunciation": "анало́г",
+      "translation": "сходный",
+      "reversePrompt": "Сходный, подобный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "analogue"
+    },
+    {
+      "original": "toussoter",
+      "pronunciation": "тусоте́",
+      "translation": "покашливать",
+      "reversePrompt": "Покашливать, откашливаться; инфинитив.",
+      "reverseAnswer": "toussoter"
+    },
+    {
+      "original": "résignation",
+      "pronunciation": "резиньясьо́̃",
+      "translation": "смирение",
+      "reversePrompt": "Смирение, покорность; существительное женского рода, единственное число.",
+      "reverseAnswer": "résignation"
+    },
+    {
+      "original": "brusquement",
+      "pronunciation": "брюскёма́̃",
+      "translation": "внезапно",
+      "reversePrompt": "Внезапно, резко; наречие.",
+      "reverseAnswer": "brusquement"
+    },
+    {
+      "original": "haletante",
+      "pronunciation": "алёта́̃т",
+      "translation": "задыхающийся",
+      "reversePrompt": "Задыхающаяся, прерывистая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "haletante"
+    },
+    {
+      "original": "diagnostic",
+      "pronunciation": "дьягности́к",
+      "translation": "диагноз",
+      "reversePrompt": "Диагноз, определение болезни; существительное мужского рода, единственное число.",
+      "reverseAnswer": "diagnostic"
+    }
+  ],
+  "editorialExceptions": []
+}
