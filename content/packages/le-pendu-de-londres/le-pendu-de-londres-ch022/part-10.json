@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 12107,
+    "end": 13468
+  },
+  "connectionNotes": [
+    "— Ah ! c’est horrible ! mais qu’a-t-elle ?… — Le diagnostic est difficile à préciser,",
+    "mademoiselle, très difficile. Mes collègues sont, je crois,",
+    "de voir baisser le pouls de la malade a fait sa déclaration,",
+    "cette bizarre déclaration que j’ai entre les mains",
+    "Старший врач продолжает: коллеги согласны, что диагноз трудно поставить, поэтому результат консультации задерживается. Он расспрашивает Нини, как началась болезнь. Нини, изображая тревогу, перечисляет внезапные боли, покалывание, головные боли, лихорадку и бред; врач уточняет, что она вызывала районного врача и по его совету наняла сиделку, которая и подала заявление в полицию."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "mademoiselle, très difficile. Mes collègues sont, je crois,",
+      "pronunciation": "мадмуазэ́ль, трэ́ дифиси́ль. мэ́ колэ́г со́̃, жё́ круа́,",
+      "translation": "мадемуазель, очень трудно. Мои коллеги, полагаю,",
+      "explanation": "Mes collègues sont, je crois — «мои коллеги, полагаю»; très difficile — «очень трудно» (продолжение реплики врача из части 9).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "du même avis que moi ? Les deux autres médecins s’inclinèrent gravement.",
+      "pronunciation": "дю́ мэ́м ави́ кё́ муа́ ? лэ́ дё́ о́тр мэдсэ́̃ сэ̃клинэ́р гравма́̃.",
+      "translation": "того же мнения, что и я? Двое других врачей торжественно поклонились.",
+      "explanation": "Du même avis que moi — «того же мнения, что и я»; s’inclinèrent gravement — «торжественно поклонились» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Et c’est pourquoi nous tardons à vous donner",
+      "pronunciation": "— э́ сэ́ пуркуа́ ну́ тардо́̃ а́ ву́ доне́",
+      "translation": "— И вот почему мы медлим сообщить вам",
+      "explanation": "Et c’est pourquoi — «и вот почему»; nous tardons à vous donner — «мы медлим, прежде чем дать вам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "le résultat de cette consultation, à laquelle nous avons été appelés",
+      "pronunciation": "лё́ резюльта́ дё́ сэ́т ко̃сюльтасьо́̃, а́ лакэ́ль ну́ аво́̃ этэ́ апле́",
+      "translation": "результат этой консультации, на которую мы были приглашены",
+      "explanation": "Cette consultation — «эта консультация»; à laquelle nous avons été appelés — «на которую нас пригласили» (страдательный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "sur l’avis de votre infirmière, d’ailleurs fort bien inspirée…",
+      "pronunciation": "сю́р лави́ дё́ во́тр э̃фирмье́р, дайё́р фо́р бье́̃ э̃спире́…",
+      "translation": "по совету вашей сиделки, которая, впрочем, весьма удачно догадалась…",
+      "explanation": "Sur l’avis de votre infirmière — «по совету вашей сиделки» (infirmière — «медсестра, сиделка»); d’ailleurs fort bien inspirée — «впрочем, весьма удачно подсказавшей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Le médecin fit une pause, puis, se décida à reprendre :",
+      "pronunciation": "лё́ мэдсэ́̃ фи́ ю́н по́з, пюи́, сё́ десида́ а́ рёпра́̃др :",
+      "translation": "Врач сделал паузу, затем решился продолжить:",
+      "explanation": "Fit une pause — «сделал паузу» (passé simple); se décida à reprendre — «решился продолжить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Nous voudrions tout d’abord savoir, mademoiselle comment cette indisposition s’est déclarée ?",
+      "pronunciation": "— ну́ вудрьо́̃ ту́ дабо́р савуа́р, мадмуазэ́ль кома́̃ сэ́т э̃диспозисьо́̃ сэ́ деклэре́ ?",
+      "translation": "— Прежде всего мы хотели бы знать, мадемуазель, как проявилось это недомогание?",
+      "explanation": "Nous voudrions tout d’abord savoir — «мы хотели бы прежде всего узнать» (conditionnel вежливости); s’est déclarée — «проявилась, началась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Nini qui s’était arrêtée au milieu de la pièce",
+      "pronunciation": "нини́ ки́ сетэ́ арэте́ о́ мильё́ дё́ ла́ пье́с",
+      "translation": "Нини, которая остановилась посреди комнаты",
+      "explanation": "S’était arrêtée au milieu de la pièce — «остановилась посреди комнаты» (plus-que-parfait); Nini qui… — подлежащее, сказуемое «répondit» — во фрагменте 10.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et qui avait examiné successivement la figure des trois médecins,",
+      "pronunciation": "э́ ки́ авэ́ эгзамине́ сюксэсивма́̃ ла́ фигю́р дэ́ труа́ мэдсэ́̃,",
+      "translation": "и по очереди рассмотрела лица трёх врачей,",
+      "explanation": "Avait examiné successivement — «по очереди осмотрела»; la figure des trois médecins — «лица трёх врачей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "comme si elle cherchait à deviner leur pensée, répondit :",
+      "pronunciation": "ко́м си́ э́ль шэршэ́ а́ дёвине́ лё́р па̃се́, репо̃ди́ :",
+      "translation": "словно пытаясь угадать их мысли, ответила:",
+      "explanation": "Comme si elle cherchait à deviner leur pensée — «словно пытаясь угадать их мысли»; répondit — «ответила» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Mais subitement, messieurs, subitement… Françoise allait très bien",
+      "pronunciation": "— мэ́ сюбитма́̃, мэсьё́, сюбитма́̃… фра̃суа́з алэ́ трэ́ бье́̃",
+      "translation": "— Но внезапно, господа, внезапно… Франсуаза чувствовала себя очень хорошо",
+      "explanation": "Mais subitement — «но внезапно»; allait très bien — «чувствовала себя очень хорошо» (aller bien).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "il y a une semaine encore, et puis tout d’un coup",
+      "pronunciation": "и́ль и́ а́ ю́н сёмэ́н а̃ко́р, э́ пюи́ ту́ дэ́̃ ку́",
+      "translation": "ещё неделю назад, а потом вдруг",
+      "explanation": "Il y a une semaine encore — «ещё неделю назад»; tout d’un coup — «вдруг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "elle s’est plainte de violentes douleurs à l’estomac,",
+      "pronunciation": "э́ль сэ́ плэ́̃т дё́ вьола́̃т дулё́р а́ лэстома́,",
+      "translation": "она стала жаловаться на сильные боли в желудке,",
+      "explanation": "Elle s’est plainte de — «она пожаловалась на» (se plaindre de); violentes douleurs à l’estomac — «сильные боли в желудке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de fourmillements dans les jambes, de maux de tête violents…",
+      "pronunciation": "дё́ фурмийма́̃ да́̃ лэ́ жа́̃б, дё́ мо́ дё́ тэ́т вьола́̃…",
+      "translation": "на покалывание в ногах, на сильные головные боли…",
+      "explanation": "Fourmillements dans les jambes — «покалывание, мурашки в ногах»; maux de tête violents — «сильные головные боли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "L’un des docteurs acheva : — Et la fièvre l’a prise ?",
+      "pronunciation": "лэ́̃ дэ́ доктё́р ашёва́ : — э́ ла́ фье́вр ла́ при́з ?",
+      "translation": "Один из докторов закончил: — И её схватила лихорадка?",
+      "explanation": "L’un des docteurs acheva — «один из докторов закончил»; la fièvre l’a prise — «её схватила лихорадка» (оборот с l’ — «её»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Oui, monsieur, et la fièvre l’a prise… — C’est alors, mademoiselle,",
+      "pronunciation": "— уи́, мёсьё́, э́ ла́ фье́вр ла́ при́з… — сэ́ ало́р, мадмуазэ́ль,",
+      "translation": "— Да, господин, и её схватила лихорадка… — Тогда, мадемуазель,",
+      "explanation": "Oui, monsieur — «да, господин»; C’est alors, mademoiselle, que — «тогда-то, мадемуазель, … » (выделительный оборот; продолжение дальше).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qu’effrayée de voir votre amie souffrante, vous avez fait venir",
+      "pronunciation": "кэфрэйе́ дё́ вуа́р во́тр ами́ суфра́̃т, ву́ аве́ фэ́ вёни́р",
+      "translation": "встревожившись, что подруге плохо, вы вызвали",
+      "explanation": "Qu’effrayée de voir votre amie souffrante — «встревожившись, видя вашу подругу страдающей»; fait venir — «вызвали» (faire venir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "le médecin du quartier ? — Oui docteur… — Puis la malade",
+      "pronunciation": "лё́ мэдсэ́̃ дю́ картье́ ? — уи́ доктё́р… — пюи́ ла́ мала́д",
+      "translation": "районного врача? — Да, доктор… — Затем больной",
+      "explanation": "Le médecin du quartier — «районный врач»; Puis la malade… — начало следующей реплики врача.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "a été moins bien, n’est-ce pas ?… Le délire s’est déclaré,",
+      "pronunciation": "а́ этэ́ муэ́̃ бье́̃, нэ́с па́ ?… лё́ дели́р сэ́ деклэре́,",
+      "translation": "стало хуже, не так ли?… Начался бред,",
+      "explanation": "A été moins bien — «стало хуже»; n’est-ce pas — «не так ли»; le délire s’est déclaré — «начался бред».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et votre propre médecin vous a conseillé de prendre une infirmière ?",
+      "pronunciation": "э́ во́тр про́пр мэдсэ́̃ ву́ а́ ко̃сэйе́ дё́ пра́̃др ю́н э̃фирмье́р ?",
+      "translation": "и ваш собственный врач посоветовал вам взять сиделку?",
+      "explanation": "Votre propre médecin — «ваш собственный врач»; vous a conseillé de prendre une infirmière — «посоветовал вам взять сиделку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Oui, docteur… — Laquelle infirmière, effrayée à son tour",
+      "pronunciation": "— уи́, доктё́р… — лакэ́ль э̃фирмье́р, эфрэйе́ а́ со́̃ ту́р",
+      "translation": "— Да, доктор… — Эта сиделка, в свою очередь встревоженная",
+      "explanation": "Laquelle infirmière — «эта самая сиделка»; effrayée à son tour — «в свою очередь встревоженная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de voir baisser le pouls de la malade a fait sa déclaration,",
+      "pronunciation": "дё́ вуа́р бэсе́ лё́ пу́ дё́ ла́ мала́д а́ фэ́ са́ деклярасьо́̃,",
+      "translation": "тем, что пульс больной слабеет, сделала своё заявление,",
+      "explanation": "Voir baisser le pouls — «видя, что пульс падает»; a fait sa déclaration — «сделала своё заявление»; фраза продолжается в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — назад"
+    ],
+    "acheva": [
+      "ашёва́",
+      "закончил"
+    ],
+    "allait": [
+      "алэ́",
+      "шла; aller bien — чувствовать себя хорошо"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "appelés": [
+      "апле́",
+      "приглашены"
+    ],
+    "arrêtée": [
+      "арэте́",
+      "остановилась"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; вспомогательный глагол"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; вспомогательный глагол"
+    ],
+    "avis": [
+      "ави́",
+      "мнение"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем; вспомогательный глагол"
+    ],
+    "baisser": [
+      "бэсе́",
+      "падать, понижаться"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cherchait": [
+      "шэршэ́",
+      "пыталась"
+    ],
+    "collègues": [
+      "колэ́г",
+      "коллеги"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "conseillé": [
+      "ко̃сэйе́",
+      "посоветовал"
+    ],
+    "consultation": [
+      "ко̃сюльтасьо́̃",
+      "консультация"
+    ],
+    "coup": [
+      "ку́",
+      "удар; tout d’un coup — вдруг"
+    ],
+    "crois": [
+      "круа́",
+      "думаю"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "de + abord; сначала"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "de + ailleurs; впрочем"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "deviner": [
+      "дёвине́",
+      "угадать"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудный"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "docteurs": [
+      "доктё́р",
+      "доктора"
+    ],
+    "donner": [
+      "доне́",
+      "дать"
+    ],
+    "douleurs": [
+      "дулё́р",
+      "боли"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décida": [
+      "десида́",
+      "решился"
+    ],
+    "déclaration": [
+      "деклярасьо́̃",
+      "заявление"
+    ],
+    "déclaré": [
+      "деклэре́",
+      "начался; объявлен"
+    ],
+    "déclarée": [
+      "деклэре́",
+      "проявилась"
+    ],
+    "délire": [
+      "дели́р",
+      "бред"
+    ],
+    "effrayée": [
+      "эфрэйе́",
+      "встревоженная"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "examiné": [
+      "эгзамине́",
+      "осмотрела"
+    ],
+    "fait": [
+      "фэ́",
+      "сделали; faire venir — вызвать"
+    ],
+    "figure": [
+      "фигю́р",
+      "лицо"
+    ],
+    "fit": [
+      "фи́",
+      "сделал"
+    ],
+    "fièvre": [
+      "фье́вр",
+      "лихорадка"
+    ],
+    "fort": [
+      "фо́р",
+      "весьма"
+    ],
+    "fourmillements": [
+      "фурмийма́̃",
+      "покалывание"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gravement": [
+      "гравма́̃",
+      "торжественно, серьёзно"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "indisposition": [
+      "э̃диспозисьо́̃",
+      "недомогание"
+    ],
+    "infirmière": [
+      "э̃фирмье́р",
+      "сиделка, медсестра"
+    ],
+    "inspirée": [
+      "э̃спире́",
+      "вдохновлённая; подсказавшая"
+    ],
+    "jambes": [
+      "жа́̃б",
+      "ноги"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'a": [
+      "ла́",
+      "le/la + a; её"
+    ],
+    "l'avis": [
+      "лави́",
+      "l’ + avis; мнение, совет"
+    ],
+    "l'estomac": [
+      "лэстома́",
+      "l’ + estomac; желудок"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laquelle": [
+      "лакэ́ль",
+      "которая"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malade": [
+      "мала́д",
+      "больная"
+    ],
+    "maux": [
+      "мо́",
+      "боли; maux de tête — головные боли"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "messieurs": [
+      "мэсьё́",
+      "господа"
+    ],
+    "milieu": [
+      "мильё́",
+      "середина"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "médecin": [
+      "мэдсэ́̃",
+      "врач"
+    ],
+    "médecins": [
+      "мэдсэ́̃",
+      "врачи"
+    ],
+    "même": [
+      "мэ́м",
+      "тот же; même avis — то же мнение"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "ne + est-ce; n’est-ce pas — не так ли"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pause": [
+      "по́з",
+      "пауза"
+    ],
+    "pensée": [
+      "па̃се́",
+      "мысль"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "plainte": [
+      "плэ́̃т",
+      "пожаловалась; se plaindre — жаловаться"
+    ],
+    "pouls": [
+      "пу́",
+      "пульс"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "взять"
+    ],
+    "prise": [
+      "при́з",
+      "схватила"
+    ],
+    "propre": [
+      "про́пр",
+      "собственный"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'effrayée": [
+      "кэфрэйе́",
+      "que + effrayée; встревожившись"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал, район"
+    ],
+    "que": [
+      "кё́",
+      "что; чем"
+    ],
+    "qui": [
+      "ки́",
+      "которая; кто"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "продолжить"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответила"
+    ],
+    "résultat": [
+      "резюльта́",
+      "результат"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est; вспомогательный глагол"
+    ],
+    "s'inclinèrent": [
+      "сэ̃клинэ́р",
+      "поклонились"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semaine": [
+      "сёмэ́н",
+      "неделя"
+    ],
+    "si": [
+      "си́",
+      "если; словно"
+    ],
+    "son": [
+      "со́̃",
+      "её; свой"
+    ],
+    "sont": [
+      "со́̃",
+      "суть, являются"
+    ],
+    "souffrante": [
+      "суфра́̃т",
+      "страдающая"
+    ],
+    "subitement": [
+      "сюбитма́̃",
+      "внезапно"
+    ],
+    "successivement": [
+      "сюксэсивма́̃",
+      "последовательно"
+    ],
+    "sur": [
+      "сю́р",
+      "на; по"
+    ],
+    "tardons": [
+      "тардо́̃",
+      "медлим"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout d’abord — прежде всего"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "violentes": [
+      "вьола́̃т",
+      "сильные"
+    ],
+    "violents": [
+      "вьола́̃",
+      "сильные"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voudrions": [
+      "вудрьо́̃",
+      "хотели бы"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вам"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — имеется, назад"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "été": [
+      "этэ́",
+      "был; причастие être"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "consultation",
+      "pronunciation": "ко̃сюльтасьо́̃",
+      "translation": "консультация",
+      "reversePrompt": "Консультация, врачебный осмотр; существительное женского рода, единственное число.",
+      "reverseAnswer": "consultation"
+    },
+    {
+      "original": "inspirée",
+      "pronunciation": "э̃спире́",
+      "translation": "подсказавшая",
+      "reversePrompt": "Подсказавшая, вдохновлённая; причастие женского рода, единственное число (inspirer).",
+      "reverseAnswer": "inspirée"
+    },
+    {
+      "original": "indisposition",
+      "pronunciation": "э̃диспозисьо́̃",
+      "translation": "недомогание",
+      "reversePrompt": "Недомогание, нездоровье; существительное женского рода, единственное число.",
+      "reverseAnswer": "indisposition"
+    },
+    {
+      "original": "successivement",
+      "pronunciation": "сюксэсивма́̃",
+      "translation": "последовательно",
+      "reversePrompt": "Последовательно, по очереди; наречие.",
+      "reverseAnswer": "successivement"
+    },
+    {
+      "original": "douleurs",
+      "pronunciation": "дулё́р",
+      "translation": "боли",
+      "reversePrompt": "Боли, страдания; существительное женского рода, множественное число.",
+      "reverseAnswer": "douleurs"
+    },
+    {
+      "original": "fourmillements",
+      "pronunciation": "фурмийма́̃",
+      "translation": "покалывание",
+      "reversePrompt": "Покалывание, мурашки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "fourmillements"
+    },
+    {
+      "original": "souffrante",
+      "pronunciation": "суфра́̃т",
+      "translation": "страдающая",
+      "reversePrompt": "Страдающая, больная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "souffrante"
+    },
+    {
+      "original": "délire",
+      "pronunciation": "дели́р",
+      "translation": "бред",
+      "reversePrompt": "Бред, горячечное возбуждение; существительное мужского рода, единственное число.",
+      "reverseAnswer": "délire"
+    },
+    {
+      "original": "infirmière",
+      "pronunciation": "э̃фирмье́р",
+      "translation": "сиделка",
+      "reversePrompt": "Сиделка, медсестра; существительное женского рода, единственное число.",
+      "reverseAnswer": "infirmière"
+    },
+    {
+      "original": "pouls",
+      "pronunciation": "пу́",
+      "translation": "пульс",
+      "reversePrompt": "Пульс; существительное мужского рода, единственное число.",
+      "reverseAnswer": "pouls"
+    }
+  ],
+  "editorialExceptions": []
+}
