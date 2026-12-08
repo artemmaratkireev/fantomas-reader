@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 6658,
+    "end": 7954
+  },
+  "connectionNotes": [
+    "Françoise qui étouffait mal des sanglots, paraissait en proie à la plus vive émotion :",
+    "— Tenez, disait-elle enfin, tendant à son amie une lettre qu’elle venait de recevoir,",
+    "Mais on savait donc où était l’enfant ? Qui le savait ?",
+    "quel était cet « on » mystérieux ?",
+    "Франсуаза протягивает Нини анонимное письмо: неизвестный предлагает вернуть ей маленького Даниэля, если она поклянётся никогда больше не видеться с Гарриком и не быть его возлюбленной; в знак согласия нужно повесить на окно красные занавески. Нини читает письмо в ужасе и спрашивает себя, кто мог знать, где находится ребёнок."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Tenez, disait-elle enfin, tendant à son amie une lettre qu’elle venait de recevoir,",
+      "pronunciation": "— тёнэ́, дизэтэ́ль а̃фэ́̃, та̃да́̃ а́ со́̃ ами́ ю́н лэ́тр кэ́ль вёнэ́ дё́ рёсёвуа́р,",
+      "translation": "— Вот, — сказала она наконец, протягивая подруге письмо, которое только что получила,",
+      "explanation": "Tenez — «возьмите, вот»; disait-elle — «говорила она» (инверсия, imparfait); venait de recevoir — «только что получила» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "lisez… lisez… Ah ! je ne sais plus si je pleure",
+      "pronunciation": "лизэ́… лизэ́… а́ ! жё́ нё́ сэ́ плю́ си́ жё́ плё́р",
+      "translation": "читайте… читайте… Ах! я уже не знаю, плачу ли",
+      "explanation": "Lisez — повелительное наклонение от lire; je ne sais plus si — «я уже не знаю, ли…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de joie ou de chagrin, si je deviens folle…",
+      "pronunciation": "дё́ жуа́ у́ дё́ шагрэ́̃, си́ жё́ дёвье́̃ фо́ль…",
+      "translation": "от радости или от горя, схожу ли я с ума…",
+      "explanation": "Si je deviens folle — «не схожу ли я с ума» (devenir folle — «сходить с ума»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Dans toutes ces aventures qui m’arrivent, ma raison se perd,",
+      "pronunciation": "да́̃ ту́т сэ́ ава̃тю́р ки́ мари́в, ма́ рэзо́̃ сё́ пэ́р,",
+      "translation": "Во всех этих приключениях, что со мной происходят, мой рассудок мутится,",
+      "explanation": "Qui m’arrivent — «которые со мной случаются» (arriver à qqn); ma raison se perd — «мой рассудок теряется».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je ne peux même plus comprendre ce que je veux…",
+      "pronunciation": "жё́ нё́ пё́ мэ́м плю́ ко̃пра́̃др сё́ кё́ жё́ вё́…",
+      "translation": "я даже больше не могу понять, чего хочу…",
+      "explanation": "Je ne peux même plus — «я даже больше не могу»; ce que je veux — «то, чего я хочу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Avidement, Nini s’était emparée du morceau de papier",
+      "pronunciation": "авидёма́̃, нини́ сетэ́ а̃паре́ дю́ морсо́ дё́ папье́",
+      "translation": "Жадно Нини схватила клочок бумаги,",
+      "explanation": "S’était emparée de — «завладела, схватила» (plus-que-parfait, s’emparer de); avidement — «жадно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que lui tendait Françoise. C’était une lettre manuscrite, écrite d’une écriture",
+      "pronunciation": "кё́ люи́ та̃дэ́ фра̃суа́з. сетэ́ ю́н лэ́тр мэнюскри́т, экри́т дю́н экритю́р",
+      "translation": "который протягивала ей Франсуаза. Это было рукописное письмо, написанное",
+      "explanation": "Que lui tendait Françoise — «который ей протягивала Франсуаза»; C’était — «это было»; фрагмент продолжается в следующем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "renversée, visiblement déguisée, méconnaissable, et pas de signature :",
+      "pronunciation": "ра̃вэрсе́, визибльма́̃, дегизе́, мэконэса́бль, э́ па́ дё́ синьатю́р :",
+      "translation": "почерком с обратным наклоном, явно изменённым, неузнаваемым, и без подписи:",
+      "explanation": "Écriture renversée — «почерк с обратным наклоном»; et pas de signature — «и без подписи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "« Mademoiselle, « Quelqu’un qui vous veut du bien vous offre",
+      "pronunciation": "« мадмуазэ́ль, « кэлкэ́̃ ки́ ву́ вё́ дю́ бье́̃ ву́ о́фр",
+      "translation": "«Мадемуазель, «Тот, кто желает вам добра, предлагает вам",
+      "explanation": "Начало письма. Quelqu’un qui vous veut du bien — «кто-то, кто желает вам добра» (vouloir du bien à qqn); vous offre — «предлагает вам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "ce compromis qui calmera au moins l’un de vos chagrins.",
+      "pronunciation": "сё́ ко̃проми́ ки́ калмёра́ о́ муэ́̃ лэ́̃ дё́ во́ шагрэ́̃.",
+      "translation": "этот компромисс, который хотя бы смягчит одну из ваших печалей.",
+      "explanation": "Ce compromis qui calmera au moins l’un de vos chagrins — «этот компромисс, который хотя бы смягчит одну из ваших печалей» (futur simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "« On vous sait honnête femme, incapable de mensonge…",
+      "pronunciation": "« о́̃ ву́ сэ́ онэ́т фа́м, э̃капа́бль дё́ ма̃со́̃ж…",
+      "translation": "«Вас знают как честную женщину, неспособную на ложь…",
+      "explanation": "On vous sait honnête femme — «вас знают как честную женщину»; incapable de mensonge — «неспособную на ложь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "« Donnez votre parole d’honneur que vous ne chercherez jamais",
+      "pronunciation": "« доне́ во́тр паро́ль доне́р кё́ ву́ нё́ шэршёрэ́ жамэ́",
+      "translation": "«Дайте честное слово, что вы никогда не станете искать",
+      "explanation": "Donnez votre parole d’honneur que — «дайте честное слово, что»; ne chercherez jamais à — «никогда не будете стремиться» (futur simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "à revoir votre amant le Dr Garrick, qu’en aucun cas",
+      "pronunciation": "а́ рёвуа́р во́тр ама́̃ лё́ доктё́р гари́к, ка́̃ окэ́̃ ка́",
+      "translation": "новой встречи с вашим возлюбленным, доктором Гарриком, что ни при каких обстоятельствах",
+      "explanation": "Revoir votre amant le Dr Garrick — «снова увидеть вашего возлюбленного, доктора Гаррика»; en aucun cas — «ни в коем случае».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "vous ne renouerez avec lui, que vous ne serez plus,",
+      "pronunciation": "ву́ нё́ рёнурэ́ авэ́к люи́, кё́ ву́ нё́ сёрэ́ плю́,",
+      "translation": "вы не возобновите с ним отношений, что вы больше не будете,",
+      "explanation": "Vous ne renouerez avec lui — «вы не возобновите с ним отношений» (renouer avec); que vous ne serez plus — «что вы больше не будете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "pour rien au monde, sa maîtresse, et l’on vous fait retrouver",
+      "pronunciation": "пу́р рье́̃ о́ мо́̃д, са́ мэтрэ́с, э́ ло́̃ ву́ фэ́ рётрувэ́",
+      "translation": "ни за что на свете, его любовницей, и вам помогут найти",
+      "explanation": "Pour rien au monde — «ни за что на свете»; l’on vous fait retrouver — «вам помогут найти» (faire + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "votre enfant, et l’on vous rend le petit Daniel…",
+      "pronunciation": "во́тр а̃фа́̃, э́ ло́̃ ву́ ра́̃ лё́ пёти́ данье́ль…",
+      "translation": "вашего ребёнка, и вам вернут маленького Даниэля…",
+      "explanation": "L’on vous rend le petit Daniel — «вам возвращают маленького Даниэля» (rendre — «вернуть»; l’on — книжное on).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "« Si vous acceptez ce que l’on vous propose,",
+      "pronunciation": "« си́ ву́ аксепте́ сё́ кё́ ло́̃ ву́ пропо́з,",
+      "translation": "«Если вы принимаете то, что вам предлагают,",
+      "explanation": "Si vous acceptez ce que l’on vous propose — «если вы принимаете то, что вам предлагают».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "mettez tout simplement des rideaux rouges à votre fenêtre.",
+      "pronunciation": "мэте́ ту́ сэ̃плёма́̃ дэ́ ридо́ ру́ж а́ во́тр фёнэ́тр.",
+      "translation": "просто повесьте красные занавески на ваше окно.",
+      "explanation": "Mettez tout simplement des rideaux rouges à votre fenêtre — «просто повесьте красные занавески на окно» (повелительное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "On comprendra ce signal, et l’on vous fixera un rendez-vous. »",
+      "pronunciation": "о́̃ ко̃пра̃дра́ сё́ синьа́ль, э́ ло́̃ ву́ фиксёра́ э́̃ ра̃деву́. »",
+      "translation": "Этот сигнал поймут и назначат вам встречу.»",
+      "explanation": "On comprendra ce signal — «этот сигнал поймут»; l’on vous fixera un rendez-vous — «вам назначат встречу» (futur simple). Конец письма.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Nini lisait et relisait, atterrée, bouleversée, morte d’effroi, cette lettre étrange.",
+      "pronunciation": "нини́ лизэ́ э́ рёлизэ́, атэре́, булвэрсе́, мо́рт дэфруа́, сэ́т лэ́тр этра́̃ж.",
+      "translation": "Нини читала и перечитывала, ошеломлённая, потрясённая, помертвев от ужаса, это странное письмо.",
+      "explanation": "Nini lisait et relisait — «Нини читала и перечитывала» (imparfait); atterrée, bouleversée, morte d’effroi — «ошеломлённая, потрясённая, помертвевшая от ужаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Ah ! on offrait à Françoise de lui rendre Daniel…",
+      "pronunciation": "а́ ! о́̃ офрэ́ а́ фра̃суа́з дё́ люи́ ра́̃др данье́ль…",
+      "translation": "Ах! значит, Франсуазе предлагали вернуть ей Даниэля…",
+      "explanation": "On offrait à Françoise de lui rendre Daniel — «Франсуазе предлагали вернуть ей Даниэля» (on — неопределённо-личное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Mais on savait donc où était l’enfant ? Qui le savait ?",
+      "pronunciation": "мэ́ о́̃ савэ́ до́̃к у́ этэ́ ла̃фа́̃ ? ки́ лё́ савэ́ ?",
+      "translation": "Но, значит, знали, где находится ребёнок? Кто это знал?",
+      "explanation": "Donc — «значит»; où était l’enfant — «где был ребёнок»; qui le savait — «кто это знал»: вопросы, которые задаёт себе Нини.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acceptez": [
+      "аксепте́",
+      "принимаете"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "amant": [
+      "ама́̃",
+      "возлюбленный"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "atterrée": [
+      "атэре́",
+      "ошеломлённая"
+    ],
+    "au": [
+      "о́",
+      "à + le; au moins — по крайней мере"
+    ],
+    "aucun": [
+      "окэ́̃",
+      "никакой"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aventures": [
+      "ава̃тю́р",
+      "приключения"
+    ],
+    "avidement": [
+      "авидёма́̃",
+      "жадно"
+    ],
+    "bien": [
+      "бье́̃",
+      "добро; du bien — добро"
+    ],
+    "bouleversée": [
+      "булвэрсе́",
+      "потрясённая"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "calmera": [
+      "калмёра́",
+      "смягчит; успокоит"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "ce": [
+      "сё́",
+      "то; это"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "chagrins": [
+      "шагрэ́̃",
+      "печали"
+    ],
+    "chercherez": [
+      "шэршёрэ́",
+      "будете искать"
+    ],
+    "comprendra": [
+      "ко̃пра̃дра́",
+      "поймёт"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "compromis": [
+      "ко̃проми́",
+      "компромисс"
+    ],
+    "d'effroi": [
+      "дэфруа́",
+      "de + effroi; от ужаса"
+    ],
+    "d'honneur": [
+      "доне́р",
+      "de + honneur; parole d’honneur — честное слово"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deviens": [
+      "дёвье́̃",
+      "становлюсь; devenir folle — сходить с ума"
+    ],
+    "disait-elle": [
+      "дизэтэ́ль",
+      "говорила она"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "donnez": [
+      "доне́",
+      "дайте"
+    ],
+    "dr": [
+      "доктё́р",
+      "сокр. docteur; доктор"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déguisée": [
+      "дегизе́",
+      "изменённая"
+    ],
+    "emparée": [
+      "а̃паре́",
+      "завладела; s’emparer de — завладеть"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "делает"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fenêtre": [
+      "фёнэ́тр",
+      "окно"
+    ],
+    "fixera": [
+      "фиксёра́",
+      "назначит"
+    ],
+    "folle": [
+      "фо́ль",
+      "безумная"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "honnête": [
+      "онэ́т",
+      "честная"
+    ],
+    "incapable": [
+      "э̃капа́бль",
+      "неспособная"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joie": [
+      "жуа́",
+      "радость"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; книжная форма on"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lettre": [
+      "лэ́тр",
+      "письмо"
+    ],
+    "lisait": [
+      "лизэ́",
+      "читала"
+    ],
+    "lisez": [
+      "лизэ́",
+      "читайте"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "m'arrivent": [
+      "мари́в",
+      "me + arrivent; со мной случаются"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manuscrite": [
+      "мэнюскри́т",
+      "рукописная"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "mensonge": [
+      "ма̃со́̃ж",
+      "ложь"
+    ],
+    "mettez": [
+      "мэте́",
+      "поместите; повесьте"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир"
+    ],
+    "morceau": [
+      "морсо́",
+      "кусок, клочок"
+    ],
+    "morte": [
+      "мо́рт",
+      "мёртвая; morte d’effroi — помертвевшая от ужаса"
+    ],
+    "méconnaissable": [
+      "мэконэса́бль",
+      "неузнаваемая"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "offrait": [
+      "офрэ́",
+      "предлагали"
+    ],
+    "offre": [
+      "о́фр",
+      "предлагает"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное; «вас знают»"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "papier": [
+      "папье́",
+      "бумага"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perd": [
+      "пэ́р",
+      "теряется"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peux": [
+      "пё́",
+      "могу"
+    ],
+    "pleure": [
+      "плё́р",
+      "плачу"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pour": [
+      "пу́р",
+      "ради; для"
+    ],
+    "propose": [
+      "пропо́з",
+      "предлагает"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она; которое она"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; qu’en aucun cas — ни в коем случае"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "рассудок; причина"
+    ],
+    "recevoir": [
+      "рёсёвуа́р",
+      "получить"
+    ],
+    "relisait": [
+      "рёлизэ́",
+      "перечитывала"
+    ],
+    "rend": [
+      "ра́̃",
+      "возвращает"
+    ],
+    "rendez-vous": [
+      "ра̃деву́",
+      "встреча"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "вернуть"
+    ],
+    "renouerez": [
+      "рёнурэ́",
+      "возобновите; renouer avec — возобновить отношения с"
+    ],
+    "renversée": [
+      "ра̃вэрсе́",
+      "перевёрнутая; écriture renversée — почерк с обратным наклоном"
+    ],
+    "retrouver": [
+      "рётрувэ́",
+      "снова найти"
+    ],
+    "revoir": [
+      "рёвуа́р",
+      "снова увидеть"
+    ],
+    "rideaux": [
+      "ридо́",
+      "занавески"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничто; pour rien au monde — ни за что на свете"
+    ],
+    "rouges": [
+      "ру́ж",
+      "красные"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "её; его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sait": [
+      "сэ́",
+      "знает"
+    ],
+    "savait": [
+      "савэ́",
+      "знали"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serez": [
+      "сёрэ́",
+      "будете"
+    ],
+    "si": [
+      "си́",
+      "ли; если"
+    ],
+    "signal": [
+      "синьа́ль",
+      "сигнал"
+    ],
+    "signature": [
+      "синьатю́р",
+      "подпись"
+    ],
+    "simplement": [
+      "сэ̃плёма́̃",
+      "просто"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "tendait": [
+      "та̃дэ́",
+      "протягивала"
+    ],
+    "tendant": [
+      "та̃да́̃",
+      "протягивая"
+    ],
+    "tenez": [
+      "тёнэ́",
+      "возьмите; вот"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; tout simplement — просто"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходила; venir de + инф. — только что"
+    ],
+    "veut": [
+      "вё́",
+      "хочет"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "visiblement": [
+      "визибльма́̃",
+      "явно"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вам"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écrite": [
+      "экри́т",
+      "написанная"
+    ],
+    "écriture": [
+      "экритю́р",
+      "почерк"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étrange": [
+      "этра́̃ж",
+      "странное"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "visiblement",
+      "pronunciation": "визибльма́̃",
+      "translation": "явно",
+      "reversePrompt": "Явно, очевидно; наречие.",
+      "reverseAnswer": "visiblement"
+    },
+    {
+      "original": "emparée",
+      "pronunciation": "а̃паре́",
+      "translation": "завладела",
+      "reversePrompt": "Завладела, схватила; причастие прошедшего времени, женский род, единственное число (s’emparer de).",
+      "reverseAnswer": "emparée"
+    },
+    {
+      "original": "méconnaissable",
+      "pronunciation": "мэконэса́бль",
+      "translation": "неузнаваемая",
+      "reversePrompt": "Неузнаваемая, неузнаваемый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "méconnaissable"
+    },
+    {
+      "original": "compromis",
+      "pronunciation": "ко̃проми́",
+      "translation": "компромисс",
+      "reversePrompt": "Компромисс, соглашение; существительное мужского рода, единственное число.",
+      "reverseAnswer": "compromis"
+    },
+    {
+      "original": "honnête",
+      "pronunciation": "онэ́т",
+      "translation": "честная",
+      "reversePrompt": "Честная, порядочная; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "honnête"
+    },
+    {
+      "original": "renouerez",
+      "pronunciation": "рёнурэ́",
+      "translation": "возобновите",
+      "reversePrompt": "Возобновите, восстановите связь; futur simple, 2-е лицо множественного числа (renouer).",
+      "reverseAnswer": "renouerez"
+    },
+    {
+      "original": "maîtresse",
+      "pronunciation": "мэтрэ́с",
+      "translation": "любовница",
+      "reversePrompt": "Любовница, возлюбленная; существительное женского рода, единственное число.",
+      "reverseAnswer": "maîtresse"
+    },
+    {
+      "original": "rideaux",
+      "pronunciation": "ридо́",
+      "translation": "занавески",
+      "reversePrompt": "Занавески, шторы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "rideaux"
+    },
+    {
+      "original": "atterrée",
+      "pronunciation": "атэре́",
+      "translation": "ошеломлённая",
+      "reversePrompt": "Ошеломлённая, сражённая; причастие женского рода, единственное число (atterrer).",
+      "reverseAnswer": "atterrée"
+    },
+    {
+      "original": "mensonge",
+      "pronunciation": "ма̃со́̃ж",
+      "translation": "ложь",
+      "reversePrompt": "Ложь, обман; существительное мужского рода, единственное число.",
+      "reverseAnswer": "mensonge"
+    }
+  ],
+  "editorialExceptions": []
+}
