@@ -22,9 +22,11 @@ test('Every available reverse exam shuffles on entry and restart without losing 
     Math.random = () => Number(sessionStorage.getItem('reverse-exam-test-rng') ?? '0.999999')
   })
   await page.goto('/#words')
-  await expect(page.getByRole('heading', { name: 'Слова', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Слова', exact: true }).first()).toBeVisible()
   const links = await page.getByRole('link', { name: 'Экзамен (обратный)', exact: true }).evaluateAll(nodes => nodes.map(node => node.getAttribute('href')!))
   expect(links.length).toBeGreaterThan(0)
+  // The test visits every part exam three times, so its duration grows with every published part.
+  test.setTimeout(Math.max(180_000, 60_000 + links.length * 10_000))
   for (const link of links) {
     await test.step(link, async () => {
       await page.goto('/#words')
