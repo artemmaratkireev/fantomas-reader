@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 5397,
+    "end": 6657
+  },
+  "connectionNotes": [
+    "de venir habiter sous son toit.",
+    "— Du diable, avait songé Nini, si je me doute",
+    "Françoise qui étouffait mal des sanglots, paraissait en proie à la plus vive émotion :",
+    "— Tenez, disait-elle enfin, tendant à son amie une lettre qu’elle venait de recevoir,",
+    "Нини размышляет о своих расчётах: если жить рядом с Франсуазой, она узнает, когда ребёнка вернут матери, и сама сможет завладеть мальчиком. Она по-прежнему дорожит им как залогом покровительства лорда Дункана, мужа, который содержит её и считает сына живым. Через некоторое время она возвращается домой и застаёт Франсуазу в сильном волнении."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Du diable, avait songé Nini, si je me doute",
+      "pronunciation": "— дю́ дья́бль, авэ́ со̃же́ нини́, си́ жё́ мё́ ду́т",
+      "translation": "— Чёрт возьми, подумала Нини, откуда мне знать,",
+      "explanation": "Du diable — «чёрт возьми»; avait songé — plus-que-parfait: «подумала»; si je me doute — «знаю ли я, догадываюсь ли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qui a pu me voler mon gosse…",
+      "pronunciation": "ки́ а́ пю́ мё́ воле́ мо́̃ го́с…",
+      "translation": "кто мог украсть моего мальчишку…",
+      "explanation": "Qui a pu me voler mon gosse — «кто мог украсть у меня моего мальчишку» (gosse — разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais enfin, une chose est certaine, c’est que si quelqu’un me l’a pris,",
+      "pronunciation": "мэ́ а̃фэ́̃, ю́н шо́з э́ сэртэ́н, сэ́ кё́ си́ кэлкэ́̃ мё́ ла́ при́,",
+      "translation": "Но ясно одно: если кто-то его взял,",
+      "explanation": "Mais enfin, une chose est certaine — «но, в конце концов, одно несомненно»; si quelqu’un me l’a pris — «если кто-то его у меня взял».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "ce doit être pour aller l’offrir à sa mère…",
+      "pronunciation": "сё́ дуа́ э́тр пу́р але́ лофри́р а́ са́ мэ́р…",
+      "translation": "то, должно быть, чтобы предложить его матери…",
+      "explanation": "Ce doit être pour aller l’offrir à sa mère — «это должно быть для того, чтобы отдать его матери».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Or, si je vis avec Françoise, j’arriverai bien à savoir",
+      "pronunciation": "о́р, си́ жё́ ви́ авэ́к фра̃суа́з, жариврэ́ бье́̃ а́ савуа́р",
+      "translation": "А если я живу с Франсуазой, я уж сумею узнать,",
+      "explanation": "Or, si je vis avec Françoise — «а если я живу с Франсуазой»; j’arriverai bien à savoir — «я вполне сумею узнать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "quand on le lui offrira, et sachant cela, ou je ne m’appellerai plus Nini,",
+      "pronunciation": "ка́̃ о́̃ лё́ люи́ офрира́, э́ саша́̃ сёла́, у́ жё́ нё́ мапёрэ́ плю́ нини́,",
+      "translation": "когда ей его вернут, и, зная это, или я не буду зваться Нини,",
+      "explanation": "Quand on le lui offrira — «когда ей его предложат»; ou je ne m’appellerai plus Nini — «или я больше не буду зваться Нини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ou c’est moi qui remettrai la main sur ce môme,",
+      "pronunciation": "у́ сэ́ муа́ ки́ рёмэтрэ́ ля́ мэ́̃ сю́р сё́ мо́м,",
+      "translation": "или это я наложу руку на этого мальца,",
+      "explanation": "Ou c’est moi qui remettrai la main sur ce môme — «или это я снова наложу руку на этого малыша» (môme — разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et non sa godiche de mère…",
+      "pronunciation": "э́ но́̃ са́ годи́ш дё́ мэ́р…",
+      "translation": "а не её дурочка-мать…",
+      "explanation": "Et non sa godiche de mère — «а не её простофиля-мать» (godiche — разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Car Nini, plus que jamais tenait au petit Daniel, devenu le petit Jack.",
+      "pronunciation": "ка́р нини́, плю́ кё́ жамэ́ тёнэ́ о́ пёти́ данье́ль, дёвню́ лё́ пёти́ жа́к.",
+      "translation": "Ведь Нини больше чем когда-либо дорожила маленьким Даниэлем, ставшим маленьким Джеком.",
+      "explanation": "Car Nini, plus que jamais tenait au petit Daniel — «ибо Нини больше чем когда-либо дорожила маленьким Даниэлем»; devenu le petit Jack — «ставшим маленьким Джеком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "N’était-elle pas exposée à avoir, d’un moment à l’autre,",
+      "pronunciation": "нэтэтэ́ль па́ экспозе́ а́ авуа́р, дэ́̃ мома́̃ а́ ло́тр,",
+      "translation": "Разве она не могла в любой момент оказаться в нужде",
+      "explanation": "N’était-elle pas exposée à avoir — «разве она не была подвержена тому, чтобы иметь»; d’un moment à l’autre — «с минуты на минуту».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "besoin de la haute protection de son mari ?",
+      "pronunciation": "бёзуэ́̃ дё́ ля́ о́т протэксьо́̃ дё́ со́̃ мари́ ?",
+      "translation": "в высокой защите своего мужа?",
+      "explanation": "Besoin de la haute protection de son mari — «нужда в высоком покровительстве мужа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "N’était-ce pas lui, en fin de compte qui lui assurait,",
+      "pronunciation": "нэтэ́с па́ люи́, а́̃ фэ́̃ дё́ ко́̃т ки́ люи́ асюрэ́,",
+      "translation": "Разве не он, в конце концов, обеспечивал ей",
+      "explanation": "N’était-ce pas lui — «разве не он»; en fin de compte — «в конечном счёте»; lui assurait — «обеспечивал ей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "parcimonieusement sans doute, car elle lui faisait horreur,",
+      "pronunciation": "парсимоньёзма́̃ са́̃ ду́т, ка́р э́ль люи́ фёзэ́ орё́р,",
+      "translation": "скупо, без сомнения, ведь она внушала ему отвращение,",
+      "explanation": "Parcimonieusement sans doute — «скупо, без сомнения»; car elle lui faisait horreur — «ибо она внушала ему отвращение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "mais effectivement, les ressources nécessaires à sa vie ?",
+      "pronunciation": "мэ́ эфэктивма́̃, лэ́ рёсу́рс нэсэсэ́р а́ са́ ви́ ?",
+      "translation": "но на деле средства, необходимые для её жизни?",
+      "explanation": "Mais effectivement — «но на деле»; les ressources nécessaires à sa vie — «средства, необходимые для её жизни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Et lord Duncan n’agirait-il pas ainsi, le cas échéant,",
+      "pronunciation": "э́ ло́р да̃ка́̃ нажирэти́ль па́ э̃си́, лё́ ка́ эшеа́̃,",
+      "translation": "И разве лорд Дункан не поступил бы так, при случае,",
+      "explanation": "Et lord Duncan n’agirait-il pas ainsi — «и разве лорд Дункан не поступил бы так» (conditionnel, инверсия); le cas échéant — «при случае».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pour la seule et unique raison qu’il croyait le petit Jack en vie,",
+      "pronunciation": "пу́р ля́ сё́ль э́ юни́к рэзо́̃ ки́ль круайэ́ лё́ пёти́ жа́к а́̃ ви́,",
+      "translation": "по единственной причине, что считал маленького Джека живым,",
+      "explanation": "Pour la seule et unique raison qu’il croyait le petit Jack en vie — «по единственной причине, что считал маленького Джека живым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et qu’il entendait ne rien entreprendre contre la mère de son enfant ?",
+      "pronunciation": "э́ ки́ль а̃та̃дэ́ нё́ рье́̃ а̃трёпра́̃др ко́̃тр ля́ мэ́р дё́ со́̃ а̃фа́̃ ?",
+      "translation": "и не собирался ничего предпринимать против матери своего ребёнка?",
+      "explanation": "Qu’il entendait ne rien entreprendre contre — «что намеревался ничего не предпринимать против»; la mère de son enfant — «матери его ребёнка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Nini avait raisonné juste…",
+      "pronunciation": "нини́ авэ́ рэзоне́ жю́ст…",
+      "translation": "Нини рассудила верно…",
+      "explanation": "Nini avait raisonné juste — «Нини рассудила верно» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Elle habitait déjà depuis quelque temps avec Françoise Lemercier quand, revenant d’une promenade en réalité,",
+      "pronunciation": "э́ль абитэ́ деже́ дёпюи́ кэ́лк та́̃ авэ́к фра̃суа́з лёмэрсье́ ка́̃, рёвёна́̃ дю́н промена́д а́̃ реалите́,",
+      "translation": "Она уже некоторое время жила с Франсуазой Лемерсье, когда, возвращаясь с прогулки на самом деле,",
+      "explanation": "Elle habitait déjà depuis quelque temps — «она уже некоторое время жила»; revenant d’une promenade en réalité — «возвращаясь, на самом деле, с прогулки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et soi disant de son travail, elle trouva son amie bouleversée :",
+      "pronunciation": "э́ суа́ диза́̃ дё́ со́̃ трава́й, э́ль трува́ со́̃ ами́ булвэрсе́ :",
+      "translation": "а будто бы с работы, она застала подругу потрясённой:",
+      "explanation": "Et soi disant de son travail — «а якобы с работы»; elle trouva son amie bouleversée — «застала подругу потрясённой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Ma chère Françoise, qu’avez-vous ?",
+      "pronunciation": "— ма́ шэ́р фра̃суа́з, кавэву́ ?",
+      "translation": "— Моя дорогая Франсуаза, что с вами?",
+      "explanation": "Ma chère Françoise, qu’avez-vous — «моя дорогая Франсуаза, что с вами».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Françoise qui étouffait mal des sanglots, paraissait en proie à la plus vive émotion :",
+      "pronunciation": "фра̃суа́з ки́ этуфэ́ ма́ль дэ́ са̃гло́, парэсэ́ а́̃ пруа́ а́ ля́ плю́ ви́в эмосьо́̃ :",
+      "translation": "Франсуаза, которая с трудом сдерживала рыдания, казалась во власти сильнейшего волнения:",
+      "explanation": "Qui étouffait mal des sanglots — «которая плохо сдерживала рыдания»; en proie à la plus vive émotion — «во власти сильнейшего волнения».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "таким образом"
+    ],
+    "aller": [
+      "але́",
+      "пойти"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "assurait": [
+      "асюрэ́",
+      "обеспечивал"
+    ],
+    "au": [
+      "о́",
+      "к"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bouleversée": [
+      "булвэрсе́",
+      "потрясённая"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "верная"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "chère": [
+      "шэ́р",
+      "дорогая"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против"
+    ],
+    "croyait": [
+      "круайэ́",
+      "считал"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "уже; с"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devenu": [
+      "дёвню́",
+      "ставший"
+    ],
+    "diable": [
+      "дья́бль",
+      "дьявол"
+    ],
+    "disant": [
+      "диза́̃",
+      "говорящий; soi-disant — якобы"
+    ],
+    "doit": [
+      "дуа́",
+      "должно"
+    ],
+    "doute": [
+      "ду́т",
+      "догадываюсь; je me doute — подозреваю"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du diable — чёрт возьми"
+    ],
+    "duncan": [
+      "да̃ка́̃",
+      "Дункан"
+    ],
+    "déjà": [
+      "деже́",
+      "уже"
+    ],
+    "effectivement": [
+      "эфэктивма́̃",
+      "на деле"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en fin de compte — в конечном счёте"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "в конце концов"
+    ],
+    "entendait": [
+      "а̃та̃дэ́",
+      "намеревался"
+    ],
+    "entreprendre": [
+      "а̃трёпра́̃др",
+      "предпринимать"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exposée": [
+      "экспозе́",
+      "подвергнута"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "вызывала; faire horreur — внушать отвращение"
+    ],
+    "fin": [
+      "фэ́̃",
+      "конец"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "godiche": [
+      "годи́ш",
+      "простофиля"
+    ],
+    "gosse": [
+      "го́с",
+      "ребёнок (разг.)"
+    ],
+    "habitait": [
+      "абитэ́",
+      "жила"
+    ],
+    "haute": [
+      "о́т",
+      "высокая"
+    ],
+    "horreur": [
+      "орё́р",
+      "ужас, отвращение"
+    ],
+    "j'arriverai": [
+      "жариврэ́",
+      "я сумею"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; plus que jamais — больше чем когда-либо"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juste": [
+      "жю́ст",
+      "верно"
+    ],
+    "l'a": [
+      "ла́",
+      "le + a; его"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'offrir": [
+      "лофри́р",
+      "l’ + offrir; предложить её"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "его"
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "m'appellerai": [
+      "мапёрэ́",
+      "me + appellerai; буду зваться"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука; remettre la main sur — снова наложить руку на"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "mari": [
+      "мари́",
+      "муж"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "moi": [
+      "муа́",
+      "я"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mère": [
+      "мэ́р",
+      "мать"
+    ],
+    "môme": [
+      "мо́м",
+      "малыш (разг.)"
+    ],
+    "n'agirait-il": [
+      "нажирэти́ль",
+      "n’ + agirait-il; разве он не поступил бы"
+    ],
+    "n'était-ce": [
+      "нэтэ́с",
+      "n’ + était-ce; разве не"
+    ],
+    "n'était-elle": [
+      "нэтэтэ́ль",
+      "n’ + était-elle; разве она не была"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nécessaires": [
+      "нэсэсэ́р",
+      "необходимые"
+    ],
+    "offrira": [
+      "офрира́",
+      "предложит"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то"
+    ],
+    "or": [
+      "о́р",
+      "ведь; теперь"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "paraissait": [
+      "парэсэ́",
+      "казалась"
+    ],
+    "parcimonieusement": [
+      "парсимоньёзма́̃",
+      "скупо"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pris": [
+      "при́",
+      "взял"
+    ],
+    "proie": [
+      "пруа́",
+      "добыча; en proie à — во власти"
+    ],
+    "promenade": [
+      "промена́д",
+      "прогулка"
+    ],
+    "protection": [
+      "протэксьо́̃",
+      "защита"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "qu'avez-vous": [
+      "кавэву́",
+      "что с вами"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "некоторое"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "причина"
+    ],
+    "raisonné": [
+      "рэзоне́",
+      "рассудила"
+    ],
+    "remettrai": [
+      "рёмэтрэ́",
+      "верну"
+    ],
+    "ressources": [
+      "рёсу́рс",
+      "средства"
+    ],
+    "revenant": [
+      "рёвёна́̃",
+      "возвращаясь"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réalité": [
+      "реалите́",
+      "действительность; en réalité — на самом деле"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sachant": [
+      "саша́̃",
+      "зная"
+    ],
+    "sanglots": [
+      "са̃гло́",
+      "рыдания"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "seule": [
+      "сё́ль",
+      "единственная"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soi": [
+      "суа́",
+      "себя"
+    ],
+    "son": [
+      "со́̃",
+      "её; его"
+    ],
+    "songé": [
+      "со̃же́",
+      "подумала"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "дорожила"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "trouva": [
+      "трува́",
+      "нашла"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "unique": [
+      "юни́к",
+      "единственная"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vis": [
+      "ви́",
+      "живу"
+    ],
+    "vive": [
+      "ви́в",
+      "сильное"
+    ],
+    "voler": [
+      "воле́",
+      "украсть"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échéant": [
+      "эшеа́̃",
+      "подвернувшийся; le cas échéant — при случае"
+    ],
+    "émotion": [
+      "эмосьо́̃",
+      "волнение"
+    ],
+    "étouffait": [
+      "этуфэ́",
+      "подавляла"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "diable",
+      "pronunciation": "дья́бль",
+      "translation": "дьявол",
+      "reversePrompt": "Дьявол, чёрт; существительное мужского рода, единственное число.",
+      "reverseAnswer": "diable"
+    },
+    {
+      "original": "songé",
+      "pronunciation": "со̃же́",
+      "translation": "подумала",
+      "reversePrompt": "Подумала, помыслила; participe passé, мужской род, единственное число (songer).",
+      "reverseAnswer": "songé"
+    },
+    {
+      "original": "godiche",
+      "pronunciation": "годи́ш",
+      "translation": "простофиля",
+      "reversePrompt": "Простофиля, дурочка (разг.); существительное, единственное число.",
+      "reverseAnswer": "godiche"
+    },
+    {
+      "original": "parcimonieusement",
+      "pronunciation": "парсимоньёзма́̃",
+      "translation": "скупо",
+      "reversePrompt": "Скупо, экономно; наречие.",
+      "reverseAnswer": "parcimonieusement"
+    },
+    {
+      "original": "horreur",
+      "pronunciation": "орё́р",
+      "translation": "отвращение",
+      "reversePrompt": "Ужас, отвращение; существительное женского рода, единственное число.",
+      "reverseAnswer": "horreur"
+    },
+    {
+      "original": "effectivement",
+      "pronunciation": "эфэктивма́̃",
+      "translation": "на деле",
+      "reversePrompt": "На деле, действительно; наречие.",
+      "reverseAnswer": "effectivement"
+    },
+    {
+      "original": "ressources",
+      "pronunciation": "рёсу́рс",
+      "translation": "средства",
+      "reversePrompt": "Средства, ресурсы; существительное женского рода, множественное число.",
+      "reverseAnswer": "ressources"
+    },
+    {
+      "original": "échéant",
+      "pronunciation": "эшеа́̃",
+      "translation": "подвернувшийся",
+      "reversePrompt": "Подвернувшийся, наступивший; причастие настоящего времени (le cas échéant — при случае).",
+      "reverseAnswer": "échéant"
+    },
+    {
+      "original": "entreprendre",
+      "pronunciation": "а̃трёпра́̃др",
+      "translation": "предпринимать",
+      "reversePrompt": "Предпринимать, затевать; инфинитив.",
+      "reverseAnswer": "entreprendre"
+    },
+    {
+      "original": "bouleversée",
+      "pronunciation": "булвэрсе́",
+      "translation": "потрясённая",
+      "reversePrompt": "Потрясённая, расстроенная; причастие женского рода, единственное число.",
+      "reverseAnswer": "bouleversée"
+    }
+  ],
+  "editorialExceptions": []
+}
