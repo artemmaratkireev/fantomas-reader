@@ -99,11 +99,36 @@ export const chapter20ReverseWords = [
   { original: 'caoutchouc', translation: 'каучук', partNumber: 13 },
 ] as const
 
+// Exact exam words from parts 1-2 and 6-19 of chapter 21 (20 distinct prompts).
+export const chapter21ReverseWords = [
+  { original: 'vitrail', translation: 'витраж', partNumber: 1 },
+  { original: 'sursaut', translation: 'вздрагивание', partNumber: 1 },
+  { original: 'hamac', translation: 'гамак', partNumber: 2 },
+  { original: 'casque', translation: 'шлем', partNumber: 2 },
+  { original: 'haricots', translation: 'фасоль', partNumber: 6 },
+  { original: 'suprême', translation: 'последний', partNumber: 7 },
+  { original: 'gamin', translation: 'мальчишка', partNumber: 8 },
+  { original: 'végète', translation: 'прозябаю', partNumber: 9 },
+  { original: 'meurtre', translation: 'убийство', partNumber: 10 },
+  { original: 'poitrine', translation: 'грудь', partNumber: 11 },
+  { original: 'conscience', translation: 'совесть', partNumber: 12 },
+  { original: 'signature', translation: 'подпись', partNumber: 13 },
+  { original: 'otage', translation: 'заложник', partNumber: 14 },
+  { original: 'enchevêtrement', translation: 'путаница', partNumber: 14 },
+  { original: 'mensonge', translation: 'ложь', partNumber: 15 },
+  { original: 'espoir', translation: 'надежда', partNumber: 16 },
+  { original: 'sueur', translation: 'пот', partNumber: 17 },
+  { original: 'énergie', translation: 'энергия', partNumber: 17 },
+  { original: 'tortures', translation: 'муки', partNumber: 18 },
+  { original: 'serrure', translation: 'замок', partNumber: 19 },
+] as const
+
 const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
   ['le-pendu-de-londres-ch017', chapter17ReverseWords],
   ['le-pendu-de-londres-ch018', chapter18ReverseWords],
   ['le-pendu-de-londres-ch019', chapter19ReverseWords],
   ['le-pendu-de-londres-ch020', chapter20ReverseWords],
+  ['le-pendu-de-londres-ch021', chapter21ReverseWords],
 ])
 
 export function chapterReverseVocabulary(target: PartVocabulary, parts: readonly PartVocabulary[]): readonly ReverseWord[] {
