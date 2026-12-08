@@ -1365,7 +1365,7 @@ privée
 #### Reverse Exam Prompt
 Лишённая; причастие женского рода, единственное число.
 #### Reverse Exam Answer
-mystérieusement
+privée
 
 ## Editorial Exceptions
 None
