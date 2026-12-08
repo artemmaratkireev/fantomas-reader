@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 9325,
+    "end": 10736
+  },
+  "connectionNotes": [
+    "— Vous acceptez donc ? — Oui, j’accepte, j’accepte pour Daniel.",
+    "Deux heures après cette scène où Nini avait si cruellement abusé Françoise,",
+    "car c’est pas pour dire, mais… Nini, en réponse, haussa encore les épaules, colère…",
+    "puis elle se fit doucereuse :",
+    "Через два часа после сцены Нини встречает в глухой улочке апаша Бомома. Он встревожен и спрашивает, что сказала Франсуаза. Нини зла: опасности множатся, и ей придётся играть осторожно и «освободить место». Она предлагает зайти к ней поговорить; Бомом радуется и намекает на «доказательства нежности», но Нини в ответ раздражённо пожимает плечами."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Deux heures après cette scène où Nini avait si cruellement abusé Françoise,",
+      "pronunciation": "дё́ ё́р апрэ́ сэ́т сэ́н у́ нини́ авэ́ си́ крюэльма́̃ абюзе́ фра̃суа́з,",
+      "translation": "Спустя два часа после той сцены, где Нини так жестоко обманула Франсуазу,",
+      "explanation": "Deux heures après — «два часа спустя»; cette scène où Nini avait si cruellement abusé Françoise — «та сцена, где Нини так жестоко обманула Франсуазу» (plus-que-parfait). Часть начинается после разделителя ***.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "s’était à ce point jouée de ses sentiments",
+      "pronunciation": "сетэ́ а́ сё́ пуэ́̃ жуэ́ дё́ сэ́ са̃тима́̃",
+      "translation": "так сыграв на её чувствах,",
+      "explanation": "S’était jouée de ses sentiments — «сыграла на её чувствах» (se jouer de — «играть кем-то»); à ce point — «до такой степени».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que la jeune femme demeurait persuadée que son amie l’aimait",
+      "pronunciation": "кё́ ла́ же́н фа́м дёмёрэ́ пэрсюаде́ кё́ со́̃ ами́ лэмэ́",
+      "translation": "что молодая женщина оставалась уверенной, что подруга любит её",
+      "explanation": "Demeurait persuadée que — «оставалась убеждённой, что»; la jeune femme — Франсуаза; son amie — Нини.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de toute son âme, Nini, dans une rue écartée retrouvait Beaumôme…",
+      "pronunciation": "дё́ ту́т со́̃ а́м, нини́, да́̃ ю́н рю́ экарте́ рётрувэ́ бомо́м…",
+      "translation": "всей душой, Нини в глухой улочке снова встретила Бомома…",
+      "explanation": "Nini… retrouvait Beaumôme — «Нини встречала Бомома» (imparfait); rue écartée — «глухая улочка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "L’apache avait l’air soucieux : — Et alors ? interrogea-t-il, quoi qui se passe ?",
+      "pronunciation": "лапа́ш авэ́ лэ́р сусье́ : — э́ ало́р ? э̃тэрожати́ль, куа́ ки́ сё́ па́с ?",
+      "translation": "Апаш выглядел озабоченным: — Ну что? — спросил он, — что там такое?",
+      "explanation": "L’apache — «апаш, парижский бандит» (Бомом); avait l’air soucieux — «выглядел озабоченным»; interrogea-t-il — «спросил он» (инверсия); quoi qui se passe — «что там происходит» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Tout ça, c’est des affaires, vois-tu, Nini, qui commencent",
+      "pronunciation": "ту́ са́, сэ́ дэ́ афэ́р, вуату́, нини́, ки́ кома́̃с",
+      "translation": "Все эти дела, понимаешь, Нини, начинают",
+      "explanation": "Tout ça, c’est des affaires — «все эти дела» (разг.); vois-tu — «видишь ли, понимаешь» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "à me cavaler salement… Qu’est-ce qu’elle t’a dit, ta gonzesse ?",
+      "pronunciation": "а́ мё́ кавале́ салма́̃… кэ́с кэ́ль та́ ди́, та́ го̃зэ́с ?",
+      "translation": "порядком мне надоедать… Что она тебе сказала, твоя бабёнка?",
+      "explanation": "Me cavaler — «досаждать мне» (argot); salement — «изрядно» (разг.); ta gonzesse — «твоя бабёнка» (argot, о Франсуазе).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Nini, elle aussi, avait repris un visage mauvais.",
+      "pronunciation": "нини́, э́ль оси́, авэ́ рёпри́ э́̃ виза́ж мовэ́.",
+      "translation": "У Нини, как и у него, лицо снова стало злым.",
+      "explanation": "Avait repris un visage mauvais — «снова приняла злое выражение лица»; elle aussi — «она тоже».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Certes, elle s’applaudissait d’avoir su jouer la comédie,",
+      "pronunciation": "сэ́рт, э́ль саплодисэ́ давуа́р сю́ жуэ́ ла́ комеди́,",
+      "translation": "Конечно, она радовалась, что сумела разыграть комедию,",
+      "explanation": "Certes — «конечно»; s’applaudissait d’avoir su jouer la comédie — «радовалась тому, что сумела разыграть комедию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "elle s’applaudissait d’avoir ainsi dupé Françoise, mais elle se rendait compte",
+      "pronunciation": "э́ль саплодисэ́ давуа́р э̃си́ дюпе́ фра̃суа́з, мэ́ э́ль сё́ ра̃дэ́ ко́̃т",
+      "translation": "радовалась, что так одурачила Франсуазу, но она понимала,",
+      "explanation": "Dupé — «одурачила»; se rendait compte que — «понимала, что» (se rendre compte).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’elle n’était pas près de sortir d’embarras… Les pires dangers s’accumulaient,",
+      "pronunciation": "кэ́ль нетэ́ па́ прэ́ дё́ сорти́р да̃бара́… лэ́ пи́р да̃же́ сакюмюлэ́,",
+      "translation": "что ей ещё далеко до того, чтобы выпутаться… Худшие опасности росли,",
+      "explanation": "N’était pas près de sortir d’embarras — «ей было ещё далеко до того, чтобы выпутаться»; les pires dangers s’accumulaient — «худшие опасности накапливались».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "les menaces s’amassaient à l’horizon. Et l’affreuse fille se disait en elle-même :",
+      "pronunciation": "лэ́ мёна́с самасэ́ а́ лоризо́̃. э́ лафрё́з фи́й сё́ дизэ́ а́̃ эльмэ́м :",
+      "translation": "угрозы сгущались на горизонте. И мерзавка говорила себе:",
+      "explanation": "Les menaces s’amassaient à l’horizon — «угрозы сгущались на горизонте»; l’affreuse fille — «отвратительная девица»; se disait en elle-même — «говорила себе про себя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Si je veux me tirer de tout ce guêpier,",
+      "pronunciation": "— си́ жё́ вё́ мё́ тире́ дё́ ту́ сё́ гепье́,",
+      "translation": "— Если я хочу выбраться из этой передряги,",
+      "explanation": "Se tirer de ce guêpier — «выпутаться из этой переделки» (guêpier — букв. «осиное гнездо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "va falloir que je joue serré, va falloir que je fasse",
+      "pronunciation": "ва́ фалуа́р кё́ жё́ жу́ сэре́, ва́ фалуа́р кё́ жё́ фа́с",
+      "translation": "придётся играть осторожно, придётся мне освободить",
+      "explanation": "Va falloir — «придётся» (= il va falloir, разг.); jouer serré — «играть осторожно, расчётливо»; фраза продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "de la place. Nini était donc de méchante humeur.",
+      "pronunciation": "дё́ ла́ пла́с. нини́ этэ́ до́̃к дё́ меша́̃т юмё́р.",
+      "translation": "место. Нини была в дурном настроении.",
+      "explanation": "Faire de la place — «освободить место», здесь зловеще: убрать помеху; de méchante humeur — «в дурном настроении».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Elle haussa les épaules : — Je ne dis pas la messe dehors, fit-elle,",
+      "pronunciation": "э́ль оса́ лэ́ эпо́ль : — жё́ нё́ ди́ па́ ла́ мэ́с дёо́р, фитэ́ль,",
+      "translation": "Она пожала плечами: — Я не собираюсь болтать об этом на улице,",
+      "explanation": "Haussa les épaules — «пожала плечами»; je ne dis pas la messe dehors — «я не стану обсуждать это на улице» (разг. выражение); fit-elle — «сказала она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "si tu veux causer, rentrons. Beaumôme crut voir le ciel s’ouvrir devant lui.",
+      "pronunciation": "си́ тю́ вё́ козе́, ра̃тро́̃. бомо́м крю́ вуа́р лё́ сье́ль суври́р дёва́̃ люи́.",
+      "translation": "сказала она, — хочешь поговорить, пойдём. Бомом решил, что небо перед ним раскрылось.",
+      "explanation": "Si tu veux causer — «если хочешь поговорить» (causer — разг.); crut voir le ciel s’ouvrir — «решил, что небо раскрылось» (радостное предвкушение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Tiens, s’écria-t-il, je ne demande pas mieux, moi,",
+      "pronunciation": "— тье́̃, секриати́ль, жё́ нё́ дёма́̃д па́ мьё́, муа́,",
+      "translation": "— Ну надо же, — воскликнул он, — я не прочь,",
+      "explanation": "Tiens — «ну надо же»; je ne demande pas mieux — «я только этого и хочу»; s’écria-t-il — «воскликнул он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "allons à ta turne, Nini… on causera d’affaires, si besoin en est,",
+      "pronunciation": "ало́̃ а́ та́ тю́рн, нини́… о́̃ козёра́ дафэ́р, си́ бёзуэ́̃ а́̃ э́,",
+      "translation": "пойдём к тебе, Нини… поговорим о делах, если нужно,",
+      "explanation": "Allons à ta turne — «пойдём к тебе» (turne — разг. «жильё, берлога»); si besoin en est — «если в этом есть нужда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et puis, après, dame… Je pense bien que tu songeras à donner,",
+      "pronunciation": "э́ пюи́, апрэ́, да́м… жё́ па́̃с бье́̃ кё́ тю́ со̃жёра́ а́ доне́,",
+      "translation": "а потом, после, ну… Я полагаю, ты не забудешь дать,",
+      "explanation": "Dame — «ну да» (разг. междометие); je pense bien que tu songeras à — «думаю, ты подумаешь о том, чтобы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "enfin, à ton homme, des preuves de ta tendresse ?",
+      "pronunciation": "а̃фэ́̃, а́ то́̃ о́м, дэ́ прё́в дё́ та́ та̃дрэ́с ?",
+      "translation": "наконец, своему мужчине доказательства своей нежности?",
+      "explanation": "Donner à ton homme des preuves de ta tendresse — «дать своему мужчине доказательства нежности»; enfin — «наконец-то».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "car c’est pas pour dire, mais… Nini, en réponse, haussa encore les épaules, colère…",
+      "pronunciation": "ка́р сэ́ па́ пу́р ди́р, мэ́… нини́, а́̃ репо́̃с, оса́ а̃ко́р лэ́ эпо́ль, колэ́р…",
+      "translation": "ведь, не хочу хвастаться, но… Нини в ответ снова пожала плечами, злясь…",
+      "explanation": "C’est pas pour dire, mais — «не хочу хвастаться, но» (разг., без ne); haussa encore les épaules — «снова пожала плечами»; colère — «в гневе»; фраза продолжается: elle se fit doucereuse.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "abusé": [
+      "абюзе́",
+      "обманула"
+    ],
+    "affaires": [
+      "афэ́р",
+      "дела"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "allons": [
+      "ало́̃",
+      "пойдём"
+    ],
+    "alors": [
+      "ало́р",
+      "ну; итак"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; вспомогательный глагол"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "causer": [
+      "козе́",
+      "разговаривать"
+    ],
+    "causera": [
+      "козёра́",
+      "поговорим"
+    ],
+    "cavaler": [
+      "кавале́",
+      "досаждать (разг.)"
+    ],
+    "ce": [
+      "сё́",
+      "этот; это"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "ciel": [
+      "сье́ль",
+      "небо"
+    ],
+    "colère": [
+      "колэ́р",
+      "гнев"
+    ],
+    "commencent": [
+      "кома́̃с",
+      "начинают"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт"
+    ],
+    "comédie": [
+      "комеди́",
+      "комедия"
+    ],
+    "cruellement": [
+      "крюэльма́̃",
+      "жестоко"
+    ],
+    "crut": [
+      "крю́",
+      "решил"
+    ],
+    "d'affaires": [
+      "дафэ́р",
+      "de + affaires; о делах"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; вспомогательный глагол"
+    ],
+    "d'embarras": [
+      "да̃бара́",
+      "de + embarras; из затруднения"
+    ],
+    "dame": [
+      "да́м",
+      "ну да (междометие)"
+    ],
+    "dangers": [
+      "да̃же́",
+      "опасности"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dehors": [
+      "дёо́р",
+      "снаружи"
+    ],
+    "demande": [
+      "дёма́̃д",
+      "прошу"
+    ],
+    "demeurait": [
+      "дёмёрэ́",
+      "оставалась"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорила"
+    ],
+    "dit": [
+      "ди́",
+      "сказала"
+    ],
+    "donc": [
+      "до́̃к",
+      "итак"
+    ],
+    "donner": [
+      "доне́",
+      "дать"
+    ],
+    "dupé": [
+      "дюпе́",
+      "одурачила"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "эльмэ́м",
+      "сама, про себя"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "снова"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "falloir": [
+      "фалуа́р",
+      "быть нужным"
+    ],
+    "fasse": [
+      "фа́с",
+      "сделаю (subjonctif)"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fille": [
+      "фи́й",
+      "девица"
+    ],
+    "fit-elle": [
+      "фитэ́ль",
+      "сказала она"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gonzesse": [
+      "го̃зэ́с",
+      "бабёнка (разг.)"
+    ],
+    "guêpier": [
+      "гепье́",
+      "осиное гнездо; переделка"
+    ],
+    "haussa": [
+      "оса́",
+      "подняла"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "мужчина"
+    ],
+    "humeur": [
+      "юмё́р",
+      "настроение"
+    ],
+    "interrogea-t-il": [
+      "э̃тэрожати́ль",
+      "спросил он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "joue": [
+      "жу́",
+      "играю"
+    ],
+    "jouer": [
+      "жуэ́",
+      "играть"
+    ],
+    "jouée": [
+      "жуэ́",
+      "сыграла; se jouer de — играть кем-то"
+    ],
+    "l'affreuse": [
+      "лафрё́з",
+      "l’ + affreuse; ужасная"
+    ],
+    "l'aimait": [
+      "лэмэ́",
+      "l’ + aimait; любила её"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид; avoir l’air — выглядеть"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, бандит"
+    ],
+    "l'horizon": [
+      "лоризо́̃",
+      "l’ + horizon; горизонт"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mauvais": [
+      "мовэ́",
+      "злой"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "menaces": [
+      "мёна́с",
+      "угрозы"
+    ],
+    "messe": [
+      "мэ́с",
+      "месса"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "méchante": [
+      "меша́̃т",
+      "злая"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не была"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное; «мы»"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passe": [
+      "па́с",
+      "происходит"
+    ],
+    "pense": [
+      "па́̃с",
+      "думаю"
+    ],
+    "persuadée": [
+      "пэрсюаде́",
+      "убеждённая"
+    ],
+    "pires": [
+      "пи́р",
+      "худшие"
+    ],
+    "place": [
+      "пла́с",
+      "место"
+    ],
+    "point": [
+      "пуэ́̃",
+      "точка; à ce point — до такой степени"
+    ],
+    "pour": [
+      "пу́р",
+      "для; pas pour dire — не хвастаясь"
+    ],
+    "preuves": [
+      "прё́в",
+      "доказательства"
+    ],
+    "près": [
+      "прэ́",
+      "близко; près de — близко к"
+    ],
+    "puis": [
+      "пюи́",
+      "потом"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'est-ce": [
+      "кэ́с",
+      "что (вопросительный оборот)"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавала; se rendre compte — понимать"
+    ],
+    "rentrons": [
+      "ра̃тро́̃",
+      "войдём; пойдём домой"
+    ],
+    "repris": [
+      "рёпри́",
+      "снова приняла"
+    ],
+    "retrouvait": [
+      "рётрувэ́",
+      "вновь встречал"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "réponse": [
+      "репо́̃с",
+      "ответ"
+    ],
+    "s'accumulaient": [
+      "сакюмюлэ́",
+      "накапливались"
+    ],
+    "s'amassaient": [
+      "самасэ́",
+      "скапливались"
+    ],
+    "s'applaudissait": [
+      "саплодисэ́",
+      "радовалась; s’applaudir de — поздравлять себя с"
+    ],
+    "s'ouvrir": [
+      "суври́р",
+      "раскрыться"
+    ],
+    "s'écria-t-il": [
+      "секриати́ль",
+      "воскликнул он"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательный глагол"
+    ],
+    "salement": [
+      "салма́̃",
+      "изрядно (разг.)"
+    ],
+    "scène": [
+      "сэ́н",
+      "сцена"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentiments": [
+      "са̃тима́̃",
+      "чувства"
+    ],
+    "serré": [
+      "сэре́",
+      "осторожно, расчётливо"
+    ],
+    "ses": [
+      "сэ́",
+      "её"
+    ],
+    "si": [
+      "си́",
+      "так; если"
+    ],
+    "son": [
+      "со́̃",
+      "её; свой"
+    ],
+    "songeras": [
+      "со̃жёра́",
+      "подумаешь"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "soucieux": [
+      "сусье́",
+      "озабоченный"
+    ],
+    "su": [
+      "сю́",
+      "сумела"
+    ],
+    "t'a": [
+      "та́",
+      "te + a; тебе (сказала)"
+    ],
+    "ta": [
+      "та́",
+      "твоя"
+    ],
+    "tendresse": [
+      "та̃дрэ́с",
+      "нежность"
+    ],
+    "tiens": [
+      "тье́̃",
+      "ну надо же"
+    ],
+    "tirer": [
+      "тире́",
+      "вытащить; se tirer de — выпутаться из"
+    ],
+    "ton": [
+      "то́̃",
+      "твой"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "toute": [
+      "ту́т",
+      "вся; всей"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "turne": [
+      "тю́рн",
+      "жильё, берлога (разг.)"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va": [
+      "ва́",
+      "идёт; va falloir — придётся"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vois-tu": [
+      "вуату́",
+      "видишь ли"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "âme": [
+      "а́м",
+      "душа"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "écartée": [
+      "экарте́",
+      "глухая, отдалённая"
+    ],
+    "épaules": [
+      "эпо́ль",
+      "плечи"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "cruellement",
+      "pronunciation": "крюэльма́̃",
+      "translation": "жестоко",
+      "reversePrompt": "Жестоко, безжалостно; наречие.",
+      "reverseAnswer": "cruellement"
+    },
+    {
+      "original": "persuadée",
+      "pronunciation": "пэрсюаде́",
+      "translation": "убеждённая",
+      "reversePrompt": "Убеждённая, уверенная; причастие женского рода, единственное число (persuader).",
+      "reverseAnswer": "persuadée"
+    },
+    {
+      "original": "écartée",
+      "pronunciation": "экарте́",
+      "translation": "глухая",
+      "reversePrompt": "Глухая, отдалённая; причастие женского рода, единственное число (écarter).",
+      "reverseAnswer": "écartée"
+    },
+    {
+      "original": "soucieux",
+      "pronunciation": "сусье́",
+      "translation": "озабоченный",
+      "reversePrompt": "Озабоченный, встревоженный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "soucieux"
+    },
+    {
+      "original": "cavaler",
+      "pronunciation": "кавале́",
+      "translation": "досаждать",
+      "reversePrompt": "Досаждать, надоедать (разг.); инфинитив.",
+      "reverseAnswer": "cavaler"
+    },
+    {
+      "original": "gonzesse",
+      "pronunciation": "го̃зэ́с",
+      "translation": "бабёнка",
+      "reversePrompt": "Бабёнка, девка (груб. разг.); существительное женского рода, единственное число.",
+      "reverseAnswer": "gonzesse"
+    },
+    {
+      "original": "dupé",
+      "pronunciation": "дюпе́",
+      "translation": "одурачила",
+      "reversePrompt": "Одурачила, обманула; причастие мужского рода, единственное число (duper).",
+      "reverseAnswer": "dupé"
+    },
+    {
+      "original": "guêpier",
+      "pronunciation": "гепье́",
+      "translation": "переделка",
+      "reversePrompt": "Переделка, опасная ловушка (букв. осиное гнездо); существительное мужского рода, единственное число.",
+      "reverseAnswer": "guêpier"
+    },
+    {
+      "original": "turne",
+      "pronunciation": "тю́рн",
+      "translation": "берлога",
+      "reversePrompt": "Берлога, жильё (разг.); существительное женского рода, единственное число.",
+      "reverseAnswer": "turne"
+    },
+    {
+      "original": "tendresse",
+      "pronunciation": "та̃дрэ́с",
+      "translation": "нежность",
+      "reversePrompt": "Нежность, ласка; существительное женского рода, единственное число.",
+      "reverseAnswer": "tendresse"
+    }
+  ],
+  "editorialExceptions": []
+}
