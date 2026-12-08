@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 0,
+    "end": 1295
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Une petite maison, toute modeste, du sud de Londres…",
+    "tant auprès de ses camarades de théâtre qu’auprès de la colonie française de Londres.",
+    "C’était même un véritable événement, dans le quartier où Françoise,",
+    "Франсуаза Лемерсье живёт уединённо в скромном домике на юге Лондона после трагических событий. Её мучают воспоминания о счастливых днях с Гарриком и тревога об исчезнувшем сыне Даниэле, которого, однако, считают живым. Она почти ни с кем не общается, порвав со знакомыми по театру и французской колонии."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Une petite maison, toute modeste, du sud de Londres…",
+      "pronunciation": "ю́н пёти́т мэзо́̃, ту́т модэ́ст, дю́ сю́д дё́ ло́̃др…",
+      "translation": "Маленький, совсем скромный дом на юге Лондона…",
+      "explanation": "Une petite maison, toute modeste — «маленький, совсем скромный дом»; du sud de Londres — «на юге Лондона».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "À la suite des terribles aventures qui avaient bouleversé",
+      "pronunciation": "а́ ля́ сюи́т дэ́ тэри́бль ава̃тю́р ки́ авэ́ булвэрсе́",
+      "translation": "После страшных приключений, которые перевернули",
+      "explanation": "À la suite de — «вслед за»; qui avaient bouleversé — plus-que-parfait: «которые перевернули».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "sa vie de si tragique façon, Françoise Lemercier,",
+      "pronunciation": "са́ ви́ дё́ си́ тражи́к фасо́̃, фра̃суа́з лёмэрсье́,",
+      "translation": "её жизнь столь трагическим образом, Франсуаза Лемерсье,",
+      "explanation": "De si tragique façon — «столь трагическим образом»; sa vie — «её жизнь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "victime de la destinée qui s’était acharnée",
+      "pronunciation": "викти́м дё́ ля́ дэстине́ ки́ сэтэ́ ашарне́",
+      "translation": "жертва судьбы, которая ожесточилась",
+      "explanation": "Victime de la destinée — «жертва судьбы»; qui s’était acharnée — «которая ожесточённо преследовала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "sur elle et sur son amant, s’était retirée là",
+      "pronunciation": "сю́р э́ль э́ сю́р со́̃ ама́̃, сэтэ́ рётире́ ля́",
+      "translation": "против неё и её возлюбленного, удалилась туда,",
+      "explanation": "Sur elle et sur son amant — «против неё и её возлюбленного»; s’était retirée — «удалилась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "pour y vivre en paix, d’une existence monotone,",
+      "pronunciation": "пу́р и́ ви́вр а́̃ пэ́, дю́н эгзиста́̃с моното́н,",
+      "translation": "чтобы жить там в покое, однообразной жизнью,",
+      "explanation": "Pour y vivre en paix — «чтобы жить там в покое»; d’une existence monotone — «однообразным существованием».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "torturée sans cesse par le souvenir des jours heureux passés,",
+      "pronunciation": "тортюре́ са́̃ сэ́с па́р лё́ сувни́р дэ́ жу́р ёрё́ пасе́,",
+      "translation": "беспрестанно мучимая воспоминанием о счастливых прошедших днях,",
+      "explanation": "Torturée sans cesse — «беспрестанно мучимая»; le souvenir des jours heureux passés — «воспоминание о прошедших счастливых днях».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "par l’inquiétude et le chagrin jamais apaisé",
+      "pronunciation": "па́р лэ̃кьетю́д э́ лё́ шагрэ́̃ жамэ́ апэзе́",
+      "translation": "тревогой и никогда не утихающим горем,",
+      "explanation": "L’inquiétude et le chagrin jamais apaisé — «тревога и никогда не утихшее горе».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que lui avait valu la mort de son enfant,",
+      "pronunciation": "кё́ люи́ авэ́ валю́ ля́ мо́р дё́ со́̃ а̃фа́̃,",
+      "translation": "которое принесла ей смерть её ребёнка,",
+      "explanation": "Que lui avait valu la mort de son enfant — «которое ей принесла смерть ребёнка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "sa disparition au moins, puisqu’il semblait prouvé que le petit Daniel vivait toujours…",
+      "pronunciation": "са́ диспаризьо́̃ о́ муа́̃, пюиски́ль са̃блэ́ прувэ́ кё́ лё́ пёти́ данье́ль вивэ́ тужу́р…",
+      "translation": "вернее, его исчезновение, раз уж казалось доказанным, что маленький Даниэль всё ещё жив…",
+      "explanation": "Sa disparition au moins — «по крайней мере, его исчезновение»; puisqu’il semblait prouvé que — «раз уж казалось доказанным, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Ah ! ils étaient loin les moments exquis",
+      "pronunciation": "а́ ! и́ль этэ́ луэ́̃ лэ́ мома́̃ экски́",
+      "translation": "Ах! как далеки были изысканные мгновения,",
+      "explanation": "Ils étaient loin les moments exquis — «далеки были изысканные мгновения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "où Françoise était encore la maîtresse adorée de Garrick,",
+      "pronunciation": "у́ фра̃суа́з этэ́ а̃ко́р ля́ мэтрэ́с адоре́ дё́ га́рик,",
+      "translation": "когда Франсуаза была ещё обожаемой возлюбленной Гаррика,",
+      "explanation": "Où Françoise était encore la maîtresse adorée de Garrick — «когда Франсуаза была ещё обожаемой возлюбленной Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "où elle partageait sa vie entre les joies d’une carrière où elle réussissait,",
+      "pronunciation": "у́ э́ль партажэ́ са́ ви́ а́̃тр лэ́ жуа́ дю́н кариэ́р у́ э́ль реюсисэ́,",
+      "translation": "когда она делила жизнь между радостями карьеры, где ей сопутствовал успех,",
+      "explanation": "Elle partageait sa vie entre les joies d’une carrière — «делила жизнь между радостями карьеры»; où elle réussissait — «где ей удавалось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et les joies de son foyer où elle retrouvait",
+      "pronunciation": "э́ лэ́ жуа́ дё́ со́̃ фуайе́ у́ э́ль рётрувэ́",
+      "translation": "и радостями своего домашнего очага, где она находила",
+      "explanation": "Les joies de son foyer — «радости домашнего очага»; où elle retrouvait — «где она вновь обретала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "à la fois un fils aimé et un amant chéri…",
+      "pronunciation": "а́ ля́ фуа́ э́̃ фи́с эме́ э́ э́̃ ама́̃ шери́…",
+      "translation": "одновременно любимого сына и дорогого возлюбленного…",
+      "explanation": "À la fois — «одновременно»; un fils aimé et un amant chéri — «любимого сына и дорогого возлюбленного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "La jeune femme, de caractère sérieux, avait, plus qu’une autre,",
+      "pronunciation": "ля́ жё́н фа́м, дё́ карактэ́р серьё́, авэ́, плю́ кю́н о́тр,",
+      "translation": "Молодая женщина серьёзного характера, больше других,",
+      "explanation": "La jeune femme, de caractère sérieux — «молодая женщина серьёзного характера»; plus qu’une autre — «больше, чем другая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "pâti des terribles incidents qui avaient endeuillé sa vie.",
+      "pronunciation": "пати́ дэ́ тэри́бль э̃сида́̃ ки́ авэ́ а̃дёйе́ са́ ви́.",
+      "translation": "пострадала от страшных происшествий, омрачивших её жизнь.",
+      "explanation": "Avait pâti — «пострадала»; avaient endeuillé sa vie — «омрачили её жизнь скорбью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Elle ne s’en était point remise, elle ne s’en remettait pas.",
+      "pronunciation": "э́ль нё́ са́̃ этэ́ пуэ́̃ рёми́з, э́ль нё́ са́̃ рёмэтэ́ па́.",
+      "translation": "Она так и не оправилась, она не оправлялась от этого.",
+      "explanation": "Elle ne s’en était point remise — «она отнюдь не оправилась от этого»; elle ne s’en remettait pas — «она не оправлялась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Continuellement, elle pleurait et son fils et son amant.",
+      "pronunciation": "ко̃тинюэльма́̃, э́ль плёрэ́ э́ со́̃ фи́с э́ со́̃ ама́̃.",
+      "translation": "Постоянно она оплакивала и сына, и возлюбленного.",
+      "explanation": "Continuellement, elle pleurait — «непрерывно она оплакивала»; et son fils et son amant — «и сына, и возлюбленного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Françoise Lemercier vivait, d’ailleurs, fort retirée ; ne recevant personne, n’ayant guère d’amis,",
+      "pronunciation": "фра̃суа́з лёмэрсье́ вивэ́, дайё́р, фо́р рётире́ ; нё́ рёсёва́̃ пэрсо́н, нэя́̃ гэ́р дами́,",
+      "translation": "Франсуаза Лемерсье жила, впрочем, очень уединённо: никого не принимала, почти не имела друзей,",
+      "explanation": "Fort retirée — «весьма уединённо»; ne recevant personne — «никого не принимая»; n’ayant guère d’amis — «почти не имея друзей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ayant rompu presque avec toutes les relations qu’elle avait pu faire,",
+      "pronunciation": "эя́̃ ро̃пю́ прэ́ск авэ́к ту́т лэ́ рёласьо́̃ кэ́ль авэ́ пю́ фэ́р,",
+      "translation": "порвав почти со всеми знакомствами, какие она успела завести,",
+      "explanation": "Ayant rompu presque avec — «почти порвав с»; toutes les relations qu’elle avait pu faire — «со всеми знакомствами, которые она смогла завести».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "tant auprès de ses camarades de théâtre qu’auprès de la colonie française de Londres.",
+      "pronunciation": "та́̃ опрэ́ дё́ сэ́ камара́д дё́ теа́тр копрэ́ дё́ ля́ колони́ фра̃сэ́з дё́ ло́̃др.",
+      "translation": "как среди театральных товарищей, так и среди французской колонии Лондона.",
+      "explanation": "Tant auprès de… qu’auprès de — «как среди… так и среди»; la colonie française de Londres — «французская колония Лондона».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acharnée": [
+      "ашарне́",
+      "ожесточившаяся"
+    ],
+    "adorée": [
+      "адоре́",
+      "обожаемая"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "aimé": [
+      "эме́",
+      "любимый"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "apaisé": [
+      "апэзе́",
+      "утихшее"
+    ],
+    "au": [
+      "о́",
+      "в, на; au moins — по крайней мере"
+    ],
+    "auprès": [
+      "опрэ́",
+      "среди"
+    ],
+    "autre": [
+      "о́тр",
+      "другая"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aventures": [
+      "ава̃тю́р",
+      "приключения"
+    ],
+    "ayant": [
+      "эя́̃",
+      "имея"
+    ],
+    "bouleversé": [
+      "булвэрсе́",
+      "перевернули"
+    ],
+    "camarades": [
+      "камара́д",
+      "товарищи"
+    ],
+    "caractère": [
+      "карактэ́р",
+      "характер"
+    ],
+    "carrière": [
+      "кариэ́р",
+      "карьера"
+    ],
+    "cesse": [
+      "сэ́с",
+      "перерыв; sans cesse — беспрестанно"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "chéri": [
+      "шери́",
+      "дорогой"
+    ],
+    "colonie": [
+      "колони́",
+      "колония"
+    ],
+    "continuellement": [
+      "ко̃тинюэльма́̃",
+      "непрерывно"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'amis": [
+      "дами́",
+      "de + amis; друзей"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч.; de + les"
+    ],
+    "destinée": [
+      "дэстине́",
+      "судьба"
+    ],
+    "disparition": [
+      "диспаризьо́̃",
+      "исчезновение"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "endeuillé": [
+      "а̃дёйе́",
+      "омрачили скорбью"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "existence": [
+      "эгзиста́̃с",
+      "существование"
+    ],
+    "exquis": [
+      "экски́",
+      "изысканные"
+    ],
+    "faire": [
+      "фэ́р",
+      "завести"
+    ],
+    "façon": [
+      "фасо́̃",
+      "образ, способ"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; à la fois — одновременно"
+    ],
+    "fort": [
+      "фо́р",
+      "весьма"
+    ],
+    "foyer": [
+      "фуайе́",
+      "домашний очаг"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "французская"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "га́рик",
+      "Гаррик"
+    ],
+    "guère": [
+      "гэ́р",
+      "едва ли; ne… guère — почти не"
+    ],
+    "heureux": [
+      "ёрё́",
+      "счастливые"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "incidents": [
+      "э̃сида́̃",
+      "происшествия"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодая"
+    ],
+    "joies": [
+      "жуа́",
+      "радости"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'inquiétude": [
+      "лэ̃кьетю́д",
+      "l’ + inquiétude; тревога"
+    ],
+    "la": [
+      "ля́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "loin": [
+      "луэ́̃",
+      "далеко"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "là": [
+      "ля́",
+      "туда"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "возлюбленная"
+    ],
+    "modeste": [
+      "модэ́ст",
+      "скромная"
+    ],
+    "moins": [
+      "муа́̃",
+      "меньше"
+    ],
+    "moments": [
+      "мома́̃",
+      "мгновения"
+    ],
+    "monotone": [
+      "моното́н",
+      "однообразный"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "n'ayant": [
+      "нэя́̃",
+      "n’ + ayant; не имея"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paix": [
+      "пэ́",
+      "мир, покой"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "partageait": [
+      "партажэ́",
+      "делила"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passés": [
+      "пасе́",
+      "прошедшие"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никого"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "pleurait": [
+      "плёрэ́",
+      "оплакивала"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "point": [
+      "пуэ́̃",
+      "отнюдь (не)"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "prouvé": [
+      "прувэ́",
+      "доказано"
+    ],
+    "pu": [
+      "пю́",
+      "смогла"
+    ],
+    "puisqu'il": [
+      "пюиски́ль",
+      "раз уж он"
+    ],
+    "pâti": [
+      "пати́",
+      "пострадала"
+    ],
+    "qu'auprès": [
+      "копрэ́",
+      "que + auprès; так и среди"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; которые она"
+    ],
+    "qu'une": [
+      "кю́н",
+      "que + une; чем другая"
+    ],
+    "que": [
+      "кё́",
+      "что; которое"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "recevant": [
+      "рёсёва́̃",
+      "принимая"
+    ],
+    "relations": [
+      "рёласьо́̃",
+      "знакомства"
+    ],
+    "remettait": [
+      "рёмэтэ́",
+      "оправлялась"
+    ],
+    "remise": [
+      "рёми́з",
+      "оправилась"
+    ],
+    "retirée": [
+      "рётире́",
+      "удалившаяся"
+    ],
+    "retrouvait": [
+      "рётрувэ́",
+      "вновь находила"
+    ],
+    "rompu": [
+      "ро̃пю́",
+      "порвав"
+    ],
+    "réussissait": [
+      "реюсисэ́",
+      "удавалась"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; от этого"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "s’ + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалось"
+    ],
+    "ses": [
+      "сэ́",
+      "её (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souvenir": [
+      "сувни́р",
+      "воспоминание"
+    ],
+    "sud": [
+      "сю́д",
+      "юг"
+    ],
+    "suite": [
+      "сюи́т",
+      "следствие; à la suite de — вслед за"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "sérieux": [
+      "серьё́",
+      "серьёзный"
+    ],
+    "tant": [
+      "та́̃",
+      "как"
+    ],
+    "terribles": [
+      "тэри́бль",
+      "ужасные"
+    ],
+    "théâtre": [
+      "теа́тр",
+      "театр"
+    ],
+    "torturée": [
+      "тортюре́",
+      "мучимая"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всё ещё"
+    ],
+    "toute": [
+      "ту́т",
+      "совсем; вся"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "tragique": [
+      "тражи́к",
+      "трагический"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "valu": [
+      "валю́",
+      "принесла"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vivait": [
+      "вивэ́",
+      "жил"
+    ],
+    "vivre": [
+      "ви́вр",
+      "жить"
+    ],
+    "y": [
+      "и́",
+      "там"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bouleversé",
+      "pronunciation": "булвэрсе́",
+      "translation": "перевернули",
+      "reversePrompt": "Перевернули, потрясли; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "bouleversé"
+    },
+    {
+      "original": "acharnée",
+      "pronunciation": "ашарне́",
+      "translation": "ожесточившаяся",
+      "reversePrompt": "Ожесточённо преследовавшая; participe passé, женский род, единственное число (s’acharner).",
+      "reverseAnswer": "acharnée"
+    },
+    {
+      "original": "torturée",
+      "pronunciation": "тортюре́",
+      "translation": "мучимая",
+      "reversePrompt": "Мучимая; причастие женского рода, единственное число.",
+      "reverseAnswer": "torturée"
+    },
+    {
+      "original": "apaisé",
+      "pronunciation": "апэзе́",
+      "translation": "утихшее",
+      "reversePrompt": "Утихшее, смягчённое; причастие мужского рода, единственное число.",
+      "reverseAnswer": "apaisé"
+    },
+    {
+      "original": "disparition",
+      "pronunciation": "диспаризьо́̃",
+      "translation": "исчезновение",
+      "reversePrompt": "Исчезновение; существительное женского рода, единственное число.",
+      "reverseAnswer": "disparition"
+    },
+    {
+      "original": "exquis",
+      "pronunciation": "экски́",
+      "translation": "изысканные",
+      "reversePrompt": "Изысканные, прелестные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "exquis"
+    },
+    {
+      "original": "adorée",
+      "pronunciation": "адоре́",
+      "translation": "обожаемая",
+      "reversePrompt": "Обожаемая; причастие женского рода, единственное число.",
+      "reverseAnswer": "adorée"
+    },
+    {
+      "original": "endeuillé",
+      "pronunciation": "а̃дёйе́",
+      "translation": "омрачили",
+      "reversePrompt": "Омрачили скорбью; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "endeuillé"
+    },
+    {
+      "original": "rompu",
+      "pronunciation": "ро̃пю́",
+      "translation": "порвав",
+      "reversePrompt": "Порвав, разорвав; participe passé, мужской род, единственное число.",
+      "reverseAnswer": "rompu"
+    },
+    {
+      "original": "pleurait",
+      "pronunciation": "плёрэ́",
+      "translation": "оплакивала",
+      "reversePrompt": "Оплакивала, плакала; imparfait, 3-е лицо ед. числа.",
+      "reverseAnswer": "pleurait"
+    }
+  ],
+  "editorialExceptions": []
+}
