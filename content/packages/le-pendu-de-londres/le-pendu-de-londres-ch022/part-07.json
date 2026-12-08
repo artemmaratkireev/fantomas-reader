@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 7955,
+    "end": 9324
+  },
+  "connectionNotes": [
+    "Mais on savait donc où était l’enfant ? Qui le savait ?",
+    "quel était cet « on » mystérieux ? Quel personnage énigmatique",
+    "— Vous acceptez donc ? — Oui, j’accepte, j’accepte pour Daniel.",
+    "Deux heures après cette scène où Nini avait si cruellement abusé Françoise,",
+    "Нини, потрясённая письмом, спрашивает себя, кто этот таинственный «кто-то», знающий, где ребёнок, и что значит условие не видеться с Гарриком. Вдруг она берёт себя в руки: ей кажется, что она понимает, кому выгодна разлука Франсуазы с Гарриком. Изобразив сочувствие, Нини спрашивает Франсуазу, что та ответила; Франсуаза говорит, что Гаррик обречён, и соглашается ради сына."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "quel était cet « on » mystérieux ? Quel personnage énigmatique",
+      "pronunciation": "кэ́ль этэ́ сэ́т « о́̃ » мистерьё́ ? кэ́ль пэрсона́ж энигмати́к",
+      "translation": "кто был этот таинственный «кто-то»? Что за загадочная личность",
+      "explanation": "Quel était cet « on » mystérieux — «кто был этот таинственный “кто-то”» (on — неопределённое «некто»); quel personnage énigmatique — «что за загадочная личность».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "avait pu voler à Nini le faux petit Jack,",
+      "pronunciation": "авэ́ пю́ воле́ а́ нини́ лё́ фо́ пёти́ жа́к,",
+      "translation": "могла похитить у Нини мнимого маленького Джека,",
+      "explanation": "Avait pu voler à Nini — «смогла украсть у Нини» (plus-que-parfait + pouvoir); le faux petit Jack — «мнимый маленький Джек».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et connaissant l’existence de Françoise, offrait de lui restituer l’enfant ?",
+      "pronunciation": "э́ конэса́̃ лэгзиста́̃с дё́ фра̃суа́з, офрэ́ дё́ люи́ рэститю́э ла̃фа́̃ ?",
+      "translation": "и, зная о существовании Франсуазы, предлагает вернуть ей ребёнка?",
+      "explanation": "Connaissant l’existence de Françoise — «зная о существовании Франсуазы»; offrait de lui restituer l’enfant — «предлагал вернуть ей ребёнка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Et puis, que voulait dire, même, la condition",
+      "pronunciation": "э́ пюи́, кё́ вулэ́ ди́р, мэ́м, ла́ ко̃дисьо́̃",
+      "translation": "И потом, что вообще означало условие",
+      "explanation": "Et puis — «и потом»; que voulait dire — «что означало»; même — «вообще, даже»; la condition — «условие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de cette restitution ? « Promettez de ne jamais revoir votre amant… »",
+      "pronunciation": "дё́ сэ́т рэститюсьо́̃ ? « промэте́ дё́ нё́ жамэ́ рёвуа́р во́тр ама́̃… »",
+      "translation": "этого возвращения? «Обещайте никогда не видеться с вашим возлюбленным…»",
+      "explanation": "Cette restitution — «это возвращение»; Promettez de ne jamais revoir — «обещайте никогда больше не видеть» (цитата из письма).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "La misérable Nini se sentait prise de vertige.",
+      "pronunciation": "ла́ мизера́бль нини́ сё́ са̃тэ́ при́з дё́ вэрти́ж.",
+      "translation": "Несчастная Нини почувствовала головокружение.",
+      "explanation": "La misérable Nini — «несчастная, жалкая Нини»; se sentait prise de vertige — «чувствовала себя охваченной головокружением».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Elle songeait au terrible danger que laissait présager pour elle",
+      "pronunciation": "э́ль со̃жэ́ о́ тэри́бль да̃же́ кё́ лэсэ́ презаже́ пу́р э́ль",
+      "translation": "Она думала о страшной опасности, которую предвещало для неё",
+      "explanation": "Elle songeait au terrible danger — «она думала о страшной опасности»; que laissait présager pour elle — «которую предвещало для неё»; фраза продолжается во фрагменте 8.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "cette lettre anonyme. Que faire ? Soudain Nini retrouva son sang-froid…",
+      "pronunciation": "сэ́т лэ́тр анони́м. кё́ фэ́р ? судэ́̃ нини́ рётрува́ со́̃ са̃фруа́…",
+      "translation": "это анонимное письмо. Что делать? Вдруг Нини вернула себе хладнокровие…",
+      "explanation": "Cette lettre anonyme — подлежащее фразы из фрагмента 7 (инверсия); Que faire — «что делать»; retrouva son sang-froid — «вновь обрела хладнокровие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Avec une subite présence d’esprit elle venait d’envisager,",
+      "pronunciation": "авэ́к ю́н сюби́т презса́̃с дэспри́ э́ль вёнэ́ да̃визаже́,",
+      "translation": "С внезапной находчивостью она только что обдумала,",
+      "explanation": "Avec une subite présence d’esprit — «с внезапной находчивостью»; venait d’envisager — «только что обдумала» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "en une seconde, tous les détails de l’aventure, et elle croyait comprendre.",
+      "pronunciation": "а́̃ ю́н сёго́̃д, ту́с лэ́ дета́й дё́ лава̃тю́р, э́ э́ль круайэ́ ко̃пра́̃др.",
+      "translation": "за секунду, все подробности дела, и ей казалось, что она понимает.",
+      "explanation": "En une seconde — «за секунду»; tous les détails de l’aventure — «все подробности этой истории»; elle croyait comprendre — «ей казалось, что она понимает».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Oui, elle comprenait qui pouvait avoir intérêt à ce que",
+      "pronunciation": "уи́, э́ль ко̃прёнэ́ ки́ пуавэ́ авуа́р э̃терэ́ а́ сё́ кё́",
+      "translation": "Да, она понимала, кому могло быть выгодно, чтобы",
+      "explanation": "Qui pouvait avoir intérêt à ce que — «кому могло быть выгодно, чтобы»; после à ce que следует subjonctif (revît).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Françoise ne revît jamais Garrick, qui pouvait connaître la jeune femme,",
+      "pronunciation": "фра̃суа́з нё́ рёви́ жамэ́ гари́к, ки́ пуавэ́ конэ́тр ла́ же́н фа́м,",
+      "translation": "Франсуаза никогда больше не видела Гаррика, кто мог знать молодую женщину,",
+      "explanation": "Ne revît jamais — subjonctif imparfait от revoir: «никогда больше не увидела бы»; qui pouvait connaître la jeune femme — «кто мог знать молодую женщину».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qui pouvait lui offrir de lui restituer le petit Daniel.",
+      "pronunciation": "ки́ пуавэ́ люи́ офри́р дё́ люи́ рэститю́э лё́ пёти́ данье́ль.",
+      "translation": "кто мог предложить ей вернуть маленького Даниэля.",
+      "explanation": "Lui offrir de lui restituer — «предложить ей вернуть»; le petit Daniel — «маленький Даниэль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Nini, traîtreusement, se composa une attitude de douloureuse sympathie.",
+      "pronunciation": "нини́, трэтрёзма́̃, сё́ ко̃поза́ ю́н атитю́д дё́ дулурё́з сэ̃пати́.",
+      "translation": "Нини коварно изобразила на лице горестное сочувствие.",
+      "explanation": "Se composa une attitude — «придала себе вид»; traîtreusement — «коварно»; douloureuse sympathie — «скорбное сочувствие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "C’est d’une voix douce, attendrie, compatissante, qu’elle demanda :",
+      "pronunciation": "сэ́ дю́н вуа́ ду́с, ата̃дри́, ко̃патиса́̃т, кэ́ль дёма̃да́ :",
+      "translation": "Мягким, растроганным, сострадательным голосом она спросила:",
+      "explanation": "C’est d’une voix douce… qu’elle demanda — «именно мягким… голосом она спросила» (выделительный оборот c’est… que); attendrie, compatissante — «растроганным, сострадательным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Et qu’avez-vous répondu, Françoise ?",
+      "pronunciation": "— э́ кавэву́ репо̃дю́ фра̃суа́з ?",
+      "translation": "— А что вы ответили, Франсуаза?",
+      "explanation": "Qu’avez-vous répondu — «что вы ответили» (инверсия). Короткая реплика.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Garrick est perdu. Jusqu’ici j’avais voulu espérer, mais cette fois",
+      "pronunciation": "— гари́к э́ пэрдю́. жюски́си жавэ́ вулю́ эспере́, мэ́ сэ́т фуа́",
+      "translation": "— Гаррик погиб. До сих пор я хотела надеяться, но на этот раз",
+      "explanation": "Garrick est perdu — «Гаррик погиб, обречён»; jusqu’ici j’avais voulu espérer — «до сих пор я хотела надеяться» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je ne peux plus. Même après sa condamnation,",
+      "pronunciation": "жё́ нё́ пё́ плю́. мэ́м апрэ́ са́ ко̃данасьо́̃,",
+      "translation": "я больше не могу. Даже после его приговора,",
+      "explanation": "Je ne peux plus — «я больше не могу»; sa condamnation — «его приговор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "je pensais que l’on retrouverait sa femme, et qu’il serait innocenté.",
+      "pronunciation": "жё́ па̃сэ́ кё́ ло́̃ рётруврэ́ са́ фа́м, э́ ки́ль сёрэ́ иноса̃те́.",
+      "translation": "я думала, что найдут его жену и что его оправдают.",
+      "explanation": "Je pensais que l’on retrouverait — «я думала, что найдут» (conditionnel — будущее в прошедшем); qu’il serait innocenté — «что его признают невиновным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais maintenant il est trop tard. Dans quelques jours il va mourir,",
+      "pronunciation": "мэ́ мэ̃тёна́̃ и́ль э́ тро́ та́р. да́̃ кэ́лк жу́р и́ль ва́ мури́р,",
+      "translation": "Но теперь слишком поздно. Через несколько дней он умрёт,",
+      "explanation": "Mais maintenant il est trop tard — «но теперь слишком поздно»; dans quelques jours — «через несколько дней»; il va mourir — «он умрёт» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je ne peux plus, rien pour lui. J’ai bien le droit de sauver mon fils…",
+      "pronunciation": "жё́ нё́ пё́ плю́, рье́̃ пу́р люи́. жэ́ бье́̃ лё́ друа́ дё́ сове́ мо́̃ фи́с…",
+      "translation": "я ничего больше не могу для него сделать. Я вправе спасти своего сына…",
+      "explanation": "Rien pour lui — «ничего для него»; j’ai bien le droit de sauver mon fils — «я вполне вправе спасти своего сына».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Vous acceptez donc ? — Oui, j’accepte, j’accepte pour Daniel.",
+      "pronunciation": "— ву́ аксепте́ до́̃к ? — уи́, жаксэ́пт, жаксэ́пт пу́р данье́ль.",
+      "translation": "— Значит, вы согласны? — Да, я согласна, я согласна ради Даниэля.",
+      "explanation": "Vous acceptez donc — «значит, вы принимаете (условие)»; j’accepte pour Daniel — «я принимаю ради Даниэля»; повтор j’accepte подчёркивает решимость.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acceptez": [
+      "аксепте́",
+      "принимаете"
+    ],
+    "amant": [
+      "ама́̃",
+      "возлюбленный"
+    ],
+    "anonyme": [
+      "анони́м",
+      "анонимное"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "attendrie": [
+      "ата̃дри́",
+      "растроганный"
+    ],
+    "attitude": [
+      "атитю́д",
+      "выражение, вид"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "то; это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "compatissante": [
+      "ко̃патиса́̃т",
+      "сострадательный"
+    ],
+    "composa": [
+      "ко̃поза́",
+      "придала себе (вид)"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимала"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "condamnation": [
+      "ко̃данасьо́̃",
+      "приговор"
+    ],
+    "condition": [
+      "ко̃дисьо́̃",
+      "условие"
+    ],
+    "connaissant": [
+      "конэса́̃",
+      "зная"
+    ],
+    "connaître": [
+      "конэ́тр",
+      "знать"
+    ],
+    "croyait": [
+      "круайэ́",
+      "полагала"
+    ],
+    "d'envisager": [
+      "да̃визаже́",
+      "de + envisager; обдумать"
+    ],
+    "d'esprit": [
+      "дэспри́",
+      "de + esprit; ума"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "danger": [
+      "да̃же́",
+      "опасность"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в; через (о сроке)"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda": [
+      "дёма̃да́",
+      "спросила"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "douce": [
+      "ду́с",
+      "мягкий"
+    ],
+    "douloureuse": [
+      "дулурё́з",
+      "скорбная"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; за"
+    ],
+    "espérer": [
+      "эспере́",
+      "надеяться"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faux": [
+      "фо́",
+      "мнимый, фальшивый"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "innocenté": [
+      "иноса̃те́",
+      "признанный невиновным"
+    ],
+    "intérêt": [
+      "э̃терэ́",
+      "выгода; интерес"
+    ],
+    "j'accepte": [
+      "жаксэ́пт",
+      "j’ + accepte; я принимаю"
+    ],
+    "j'ai": [
+      "жэ́",
+      "j’ + ai; я имею"
+    ],
+    "j'avais": [
+      "жавэ́",
+      "j’ + avais; я имела"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "jusqu'ici": [
+      "жюски́си",
+      "до сих пор"
+    ],
+    "l'aventure": [
+      "лава̃тю́р",
+      "l’ + aventure; история"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'existence": [
+      "лэгзиста́̃с",
+      "l’ + existence; существование"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; книжная форма on"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laissait": [
+      "лэсэ́",
+      "оставляло; laisser présager — предвещать"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lettre": [
+      "лэ́тр",
+      "письмо"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "несчастная"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "mystérieux": [
+      "мистерьё́",
+      "таинственный"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "offrait": [
+      "офрэ́",
+      "предлагал"
+    ],
+    "offrir": [
+      "офри́р",
+      "предложить"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное; «некто, кто-то»"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pensais": [
+      "па̃сэ́",
+      "думала"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "погиб"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж, личность"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peux": [
+      "пё́",
+      "могу"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pouvait": [
+      "пуавэ́",
+      "мог"
+    ],
+    "prise": [
+      "при́з",
+      "охваченная"
+    ],
+    "promettez": [
+      "промэте́",
+      "обещайте"
+    ],
+    "présager": [
+      "презаже́",
+      "предвещать"
+    ],
+    "présence": [
+      "презса́̃с",
+      "присутствие; présence d’esprit — находчивость"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "puis": [
+      "пюи́",
+      "потом"
+    ],
+    "qu'avez-vous": [
+      "кавэву́",
+      "que + avez-vous; что вы"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой; кто (вопросительное)"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который"
+    ],
+    "restituer": [
+      "рэститю́э",
+      "вернуть"
+    ],
+    "restitution": [
+      "рэститюсьо́̃",
+      "возвращение"
+    ],
+    "retrouva": [
+      "рётрува́",
+      "вновь обрела"
+    ],
+    "retrouverait": [
+      "рётруврэ́",
+      "нашли бы"
+    ],
+    "revoir": [
+      "рёвуа́р",
+      "снова увидеть"
+    ],
+    "revît": [
+      "рёви́",
+      "снова увидела бы (subjonctif imparfait)"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répondu": [
+      "репо̃дю́",
+      "ответили"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sang-froid": [
+      "са̃фруа́",
+      "хладнокровие"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "seconde": [
+      "сёго́̃д",
+      "секунда"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовала"
+    ],
+    "serait": [
+      "сёрэ́",
+      "был бы"
+    ],
+    "son": [
+      "со́̃",
+      "его; свой"
+    ],
+    "songeait": [
+      "со̃жэ́",
+      "думала"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "subite": [
+      "сюби́т",
+      "внезапная"
+    ],
+    "sympathie": [
+      "сэ̃пати́",
+      "сочувствие"
+    ],
+    "tard": [
+      "та́р",
+      "поздно"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "tous": [
+      "ту́с",
+      "все"
+    ],
+    "traîtreusement": [
+      "трэтрёзма́̃",
+      "коварно"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va": [
+      "ва́",
+      "идёт; il va mourir — он умрёт"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходила; venir de + инф. — только что"
+    ],
+    "vertige": [
+      "вэрти́ж",
+      "головокружение"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "voler": [
+      "воле́",
+      "украсть"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотело; que voulait dire — что означало"
+    ],
+    "voulu": [
+      "вулю́",
+      "хотела"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "énigmatique": [
+      "энигмати́к",
+      "загадочный"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "mystérieux",
+      "pronunciation": "мистерьё́",
+      "translation": "таинственный",
+      "reversePrompt": "Таинственный, загадочный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "mystérieux"
+    },
+    {
+      "original": "énigmatique",
+      "pronunciation": "энигмати́к",
+      "translation": "загадочный",
+      "reversePrompt": "Загадочный, непостижимый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "énigmatique"
+    },
+    {
+      "original": "restituer",
+      "pronunciation": "рэститю́э",
+      "translation": "вернуть",
+      "reversePrompt": "Вернуть, возвратить; инфинитив.",
+      "reverseAnswer": "restituer"
+    },
+    {
+      "original": "misérable",
+      "pronunciation": "мизера́бль",
+      "translation": "несчастная",
+      "reversePrompt": "Несчастная, жалкая; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "misérable"
+    },
+    {
+      "original": "traîtreusement",
+      "pronunciation": "трэтрёзма́̃",
+      "translation": "коварно",
+      "reversePrompt": "Коварно, предательски; наречие.",
+      "reverseAnswer": "traîtreusement"
+    },
+    {
+      "original": "compatissante",
+      "pronunciation": "ко̃патиса́̃т",
+      "translation": "сострадательный",
+      "reversePrompt": "Сострадательная, участливая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "compatissante"
+    },
+    {
+      "original": "attendrie",
+      "pronunciation": "ата̃дри́",
+      "translation": "растроганный",
+      "reversePrompt": "Растроганная, умилённая; причастие женского рода, единственное число (attendrir).",
+      "reverseAnswer": "attendrie"
+    },
+    {
+      "original": "condamnation",
+      "pronunciation": "ко̃данасьо́̃",
+      "translation": "приговор",
+      "reversePrompt": "Приговор, осуждение; существительное женского рода, единственное число.",
+      "reverseAnswer": "condamnation"
+    },
+    {
+      "original": "innocenté",
+      "pronunciation": "иноса̃те́",
+      "translation": "признанный невиновным",
+      "reversePrompt": "Признанный невиновным, оправданный; причастие мужского рода, единственное число (innocenter).",
+      "reverseAnswer": "innocenté"
+    },
+    {
+      "original": "retrouverait",
+      "pronunciation": "рётруврэ́",
+      "translation": "нашли бы",
+      "reversePrompt": "Нашли бы, обрели бы; conditionnel présent, 3-е лицо единственного числа (retrouver).",
+      "reverseAnswer": "retrouverait"
+    }
+  ],
+  "editorialExceptions": []
+}
