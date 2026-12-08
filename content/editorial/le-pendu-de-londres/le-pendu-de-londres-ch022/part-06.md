@@ -630,7 +630,7 @@ Françoise
 #### Pronunciation
 фра̃суа́з
 #### Contextual Meaning
-Франcуаза
+Франсуаза
 ### Hint 53
 #### Source Form
 C’était
