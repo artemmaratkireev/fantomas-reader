@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 17689,
+    "end": 19009
+  },
+  "connectionNotes": [
+    "proprette et complaisante, s’habilla rapidement, quitta la maison de Françoise Lemercier…",
+    "Garrick, dans sa cellule, se promenait de long en large,",
+    "douloureuse passa sur le visage du prisonnier. Mais Tom Bob n’était pas homme",
+    "à se laisser aller à l’accablement.",
+    "Сцена переносится в тюрьму: Гаррик в камере слышит, что к нему ведут посетителя. Это миссис Дэвис, для которой он Том Боб. Она озабочена и просит его не волноваться, а затем сообщает страшную новость: Франсуазу Лемерсье отравляют. Том Боб потрясён, но не из тех, кто поддаётся отчаянию."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Garrick, dans sa cellule, se promenait de long en large,",
+      "pronunciation": "гари́к, да́̃ са́ сэлю́ль, сё́ промнэ́ дё́ ло́̃ а́̃ ла́рж,",
+      "translation": "Гаррик в своей камере расхаживал взад и вперёд,",
+      "explanation": "Se promenait de long en large — «расхаживал взад и вперёд» (imparfait); Garrick — настоящее имя героя, для Дэвис он Том Боб. Часть начинается со смены сцены (***).",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "lorsque soudain il entendit, ne se trompant certes pas",
+      "pronunciation": "ло́рскё судэ́̃ и́ль а̃та̃ди́, нё́ сё́ тро̃па́̃ сэ́рт па́",
+      "translation": "когда вдруг услышал, безошибочно узнав",
+      "explanation": "Lorsque soudain il entendit — «когда вдруг услышал» (passé simple); ne se trompant certes pas — «безошибочно узнав» (se tromper — «ошибаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à ce bruit chaque jour épié, chaque jour désiré,",
+      "pronunciation": "а́ сё́ брюи́ ша́к жу́р эпье́, ша́к жу́р дезире́,",
+      "translation": "этот звук, который он каждый день подстерегал, каждый день желал:",
+      "explanation": "Ce bruit chaque jour épié, chaque jour désiré — «этот звук, который он каждый день подстерегал и ждал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que son gardien menait vers lui un visiteur…",
+      "pronunciation": "кё́ со́̃ гардье́̃ мёнэ́ вэ́р люи́ э́̃ визитё́р…",
+      "translation": "что надзиратель ведёт к нему посетителя…",
+      "explanation": "Que son gardien menait vers lui un visiteur — «что надзиратель ведёт к нему посетителя» (придаточное к entendit).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Les verrous grincèrent, la porte s’entrebâilla, joyeusement le condamné",
+      "pronunciation": "лэ́ веру́ грэ̃сэ́р, ла́ по́рт са̃трёбая́, жуаёзма́̃ лё́ ко̃дамне́",
+      "translation": "Лязгнули засовы, дверь приоткрылась, радостно осуждённый",
+      "explanation": "Les verrous grincèrent — «заскрипели засовы»; la porte s’entrebâilla — «дверь приоткрылась»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "serra la main de l’arrivante : — Vous, mistress Davis…",
+      "pronunciation": "сэра́ ла́ мэ́̃ дё́ ларива́̃т : — ву́, мистрэ́с дави́с…",
+      "translation": "пожал руку вошедшей: — Вы, миссис Дэвис…",
+      "explanation": "Serra la main de l’arrivante — «пожал руку вошедшей»; — Vous, mistress Davis — «вы, миссис Дэвис».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Quelle bonne fortune vous amène en ma cellule ?",
+      "pronunciation": "кэ́ль бо́н форту́н ву́ амэ́н а́̃ ма́ сэлю́ль ?",
+      "translation": "Какая счастливая удача привела вас в мою камеру?",
+      "explanation": "Quelle bonne fortune vous amène — «какая счастливая удача привела вас» (устойчивая вежливая фраза).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Mistress Davis, l’air préoccupé, serra distraitement la main",
+      "pronunciation": "мистрэ́с дави́с, лэ́р преокюпе́, сэра́ дистрэтма́̃ ла́ мэ́̃",
+      "translation": "Миссис Дэвис, озабоченная, рассеянно пожала руку,",
+      "explanation": "L’air préoccupé — «с озабоченным видом»; serra distraitement la main — «рассеянно пожала руку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que lui tendait celui qui était, pour elle, Tom Bob,",
+      "pronunciation": "кё́ люи́ та̃дэ́ сёлюи́ ки́ этэ́, пу́р э́ль, то́м бо́б,",
+      "translation": "которую протягивал ей тот, кто был для неё Томом Бобом,",
+      "explanation": "Celui qui était, pour elle, Tom Bob — «тот, кто был для неё Томом Бобом» (она не знает, что это Гаррик).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et, la voix changée, répondit : — Hélas, mon pauvre ami,",
+      "pronunciation": "э́, ла́ вуа́ ша̃же́, репо̃ди́ : — эла́с, мо́̃ по́вр ами́,",
+      "translation": "и изменившимся голосом ответила: — Увы, мой бедный друг,",
+      "explanation": "La voix changée — «изменившимся голосом»; hélas — «увы»; mon pauvre ami — «мой бедный друг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "ce n’est pas une bonne fortune, c’est une affaire grave…",
+      "pronunciation": "сё́ нэ́ па́ ю́н бо́н форту́н, сэ́ ю́н афэ́р гра́в…",
+      "translation": "это не счастливая удача, это серьёзное дело…",
+      "explanation": "Ce n’est pas une bonne fortune, c’est une affaire grave — «это не удача, это серьёзное дело».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Affaire de police, Davis ? — Affaire de police, Tom Bob,",
+      "pronunciation": "— афэ́р дё́ поли́с, дави́с ? — афэ́р дё́ поли́с, то́м бо́б,",
+      "translation": "— Полицейское дело, Дэвис? — Полицейское дело, Том Боб,",
+      "explanation": "Affaire de police — «полицейское дело»; повтор реплики Дэвис в ответе.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et c’est pourquoi je viens vous consulter. — Hélas ! ma chère Davis,",
+      "pronunciation": "э́ сэ́ пуркуа́ жё́ вье́̃ ву́ ко̃сюльте́. — эла́с ! ма́ шэ́р дави́с,",
+      "translation": "и потому я пришла к вам за советом. — Увы! моя дорогая Дэвис,",
+      "explanation": "Je viens vous consulter — «я пришла посоветоваться с вами»; ma chère Davis — «моя дорогая Дэвис».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "répondait doucement le condamné, vous savez pourtant que,",
+      "pronunciation": "репо̃дэ́ дусма́̃ лё́ ко̃дамне́, ву́ саве́ пурта́̃ кё́,",
+      "translation": "мягко отвечал осуждённый, вы ведь знаете, что",
+      "explanation": "Répondait doucement le condamné — «мягко отвечал осуждённый» (инверсия); vous savez pourtant que — «вы ведь знаете, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dans la triste situation où je suis, je ne puis guère",
+      "pronunciation": "да́̃ ла́ три́ст ситюасьо́̃ у́ жё́ сюи́, жё́ нё́ пюи́ гэ́р",
+      "translation": "в том печальном положении, в каком я нахожусь, я едва ли",
+      "explanation": "Dans la triste situation où je suis — «в том печальном положении, где я нахожусь»; je ne puis guère — «я едва ли могу» (puis — книжная форма).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "vous être utile… — Si, par vos conseils… — En ce cas, parlez.",
+      "pronunciation": "ву́ э́тр юти́ль… — си́, па́р во́ ко̃сэ́й… — а́̃ сё́ ка́, парле́.",
+      "translation": "могу быть вам полезен… — Если вашими советами… — В таком случае говорите.",
+      "explanation": "Vous être utile — «быть вам полезным»; en ce cas — «в таком случае»; parlez — «говорите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Si vous me jurez, Tom Bob, de ne pas vous énerver.",
+      "pronunciation": "— си́ ву́ мё́ жюре́, то́м бо́б, дё́ нё́ па́ ву́ энерве́.",
+      "translation": "— Если вы поклянётесь, Том Боб, не волноваться.",
+      "explanation": "Si vous me jurez… de ne pas vous énerver — «если вы поклянётесь не волноваться» (фраза-условие без главной части).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— M’énerver ? Que voulez-vous dire, Davis ? — D’une personne que vous aimez… d’une femme.",
+      "pronunciation": "— мэнерве́ ? кё́ вулэву́ ди́р, дави́с ? — дю́н пэрсо́н кё́ ву́ эме́… дю́н фа́м.",
+      "translation": "— Волноваться? Что вы хотите сказать, Дэвис? — О человеке, которого вы любите… о женщине.",
+      "explanation": "M’énerver ? — «мне волноваться?»; que voulez-vous dire — «что вы хотите сказать»; d’une personne que vous aimez — «о человеке, которого вы любите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Mon Dieu !… Mon Dieu !… souffla Tom Bob… Françoise ?",
+      "pronunciation": "— мо́̃ дьё́ !… мо́̃ дьё́ !… суфла́ то́м бо́б… фра̃суа́з ?",
+      "translation": "— Боже мой!… Боже мой!… — выдохнул Том Боб… — Франсуаза?",
+      "explanation": "Mon Dieu — «Боже мой»; souffla Tom Bob — «выдохнул Том Боб» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Oui… de Françoise Lemercier… Soyez fort, Tom Bob :",
+      "pronunciation": "— уи́… дё́ фра̃суа́з лёмэрсье́… суайе́ фо́р, то́м бо́б :",
+      "translation": "— Да… о Франсуазе Лемерсье… Будьте сильны, Том Боб:",
+      "explanation": "Soyez fort — «будьте сильны» (повелительное наклонение); de Françoise Lemercier — «о Франсуазе Лемерсье».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "on empoisonne Françoise Lemercier. À l’épouvantable nouvelle, une crispation",
+      "pronunciation": "о́̃ а̃пуазо́н фра̃суа́з лёмэрсье́. а́ лэпува̃та́бль нувэ́ль, ю́н криспасьо́̃",
+      "translation": "Франсуазу Лемерсье отравляют. При ужасной вести болезненная судорога",
+      "explanation": "On empoisonne Françoise — «Франсуазу отравляют» (on — «кто-то»); à l’épouvantable nouvelle — «при ужасной вести»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "douloureuse passa sur le visage du prisonnier. Mais Tom Bob n’était pas homme",
+      "pronunciation": "дулурё́з паса́ сю́р лё́ виза́ж дю́ призонье́. мэ́ то́м бо́б нетэ́ па́ о́м",
+      "translation": "прошла по лицу узника. Но Том Боб не был человеком,",
+      "explanation": "Passa sur le visage du prisonnier — «прошла по лицу узника»; n’était pas homme à — «не был человеком, способным на…» (продолжение дальше).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "aimez": [
+      "эме́",
+      "любите"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "amène": [
+      "амэ́н",
+      "приводит"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bonne": [
+      "бо́н",
+      "добрая; хорошая"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум, звук"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cas": [
+      "ка́",
+      "случай; en ce cas — в таком случае"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "changée": [
+      "ша̃же́",
+      "изменившаяся"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "chère": [
+      "шэ́р",
+      "дорогая"
+    ],
+    "condamné": [
+      "ко̃дамне́",
+      "осуждённый"
+    ],
+    "conseils": [
+      "ко̃сэ́й",
+      "советы"
+    ],
+    "consulter": [
+      "ко̃сюльте́",
+      "советоваться"
+    ],
+    "crispation": [
+      "криспасьо́̃",
+      "судорога"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; о"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "distraitement": [
+      "дистрэтма́̃",
+      "рассеянно"
+    ],
+    "doucement": [
+      "дусма́̃",
+      "мягко"
+    ],
+    "douloureuse": [
+      "дулурё́з",
+      "болезненная"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désiré": [
+      "дезире́",
+      "желанный"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonne": [
+      "а̃пуазо́н",
+      "отравляет"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entendit": [
+      "а̃та̃ди́",
+      "услышал"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fort": [
+      "фо́р",
+      "сильный"
+    ],
+    "fortune": [
+      "форту́н",
+      "удача"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grave": [
+      "гра́в",
+      "серьёзный"
+    ],
+    "grincèrent": [
+      "грэ̃сэ́р",
+      "заскрипели"
+    ],
+    "guère": [
+      "гэ́р",
+      "едва ли; ne … guère — вряд ли"
+    ],
+    "homme": [
+      "о́м",
+      "человек, мужчина"
+    ],
+    "hélas": [
+      "эла́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "joyeusement": [
+      "жуаёзма́̃",
+      "радостно"
+    ],
+    "jurez": [
+      "жюре́",
+      "клянётесь"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид"
+    ],
+    "l'arrivante": [
+      "ларива́̃т",
+      "l’ + arrivante; вошедшая"
+    ],
+    "l'épouvantable": [
+      "лэпува̃та́бль",
+      "l’ + épouvantable; ужасная"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "large": [
+      "ла́рж",
+      "широкий"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "long": [
+      "ло́̃",
+      "длинный; de long en large — взад и вперёд"
+    ],
+    "lorsque": [
+      "ло́рскё",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'énerver": [
+      "мэнерве́",
+      "me + énerver; мне волноваться"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "main": [
+      "мэ́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "menait": [
+      "мёнэ́",
+      "вёл"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nouvelle": [
+      "нувэ́ль",
+      "весть"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; люди"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "по; через"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passa": [
+      "паса́",
+      "прошла"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедный"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человек"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "promenait": [
+      "промнэ́",
+      "прогуливался"
+    ],
+    "préoccupé": [
+      "преокюпе́",
+      "озабоченный"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (книжн.); je ne puis — я не могу"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "répondait": [
+      "репо̃дэ́",
+      "отвечал"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответила"
+    ],
+    "s'entrebâilla": [
+      "са̃трёбая́",
+      "приоткрылась"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serra": [
+      "сэра́",
+      "пожал"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "situation": [
+      "ситюасьо́̃",
+      "положение"
+    ],
+    "son": [
+      "со́̃",
+      "его; свой"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "souffla": [
+      "суфла́",
+      "выдохнул"
+    ],
+    "soyez": [
+      "суайе́",
+      "будьте"
+    ],
+    "suis": [
+      "сюи́",
+      "есть; я нахожусь"
+    ],
+    "sur": [
+      "сю́р",
+      "по; на"
+    ],
+    "tendait": [
+      "та̃дэ́",
+      "протягивал"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "triste": [
+      "три́ст",
+      "печальный"
+    ],
+    "trompant": [
+      "тро̃па́̃",
+      "ошибаясь; se tromper — ошибаться"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "utile": [
+      "юти́ль",
+      "полезный"
+    ],
+    "verrous": [
+      "веру́",
+      "засовы"
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "visiteur": [
+      "визитё́р",
+      "посетитель"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "voulez-vous": [
+      "вулэву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "énerver": [
+      "энерве́",
+      "волноваться; раздражать"
+    ],
+    "épié": [
+      "эпье́",
+      "подстерегаемый"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "grincèrent",
+      "pronunciation": "грэ̃сэ́р",
+      "translation": "заскрипели",
+      "reversePrompt": "Заскрипели, лязгнули; глагол grincer, третье лицо множественного числа, passé simple.",
+      "reverseAnswer": "grincèrent"
+    },
+    {
+      "original": "verrous",
+      "pronunciation": "веру́",
+      "translation": "засовы",
+      "reversePrompt": "Засовы, запоры; существительное мужского рода, множественное число.",
+      "reverseAnswer": "verrous"
+    },
+    {
+      "original": "condamné",
+      "pronunciation": "ко̃дамне́",
+      "translation": "осуждённый",
+      "reversePrompt": "Осуждённый, приговорённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "condamné"
+    },
+    {
+      "original": "préoccupé",
+      "pronunciation": "преокюпе́",
+      "translation": "озабоченный",
+      "reversePrompt": "Озабоченный, встревоженный; причастие мужского рода, единственное число (préoccuper).",
+      "reverseAnswer": "préoccupé"
+    },
+    {
+      "original": "distraitement",
+      "pronunciation": "дистрэтма́̃",
+      "translation": "рассеянно",
+      "reversePrompt": "Рассеянно, невнимательно; наречие.",
+      "reverseAnswer": "distraitement"
+    },
+    {
+      "original": "visiteur",
+      "pronunciation": "визитё́р",
+      "translation": "посетитель",
+      "reversePrompt": "Посетитель, гость; существительное мужского рода, единственное число.",
+      "reverseAnswer": "visiteur"
+    },
+    {
+      "original": "énerver",
+      "pronunciation": "энерве́",
+      "translation": "волноваться",
+      "reversePrompt": "Раздражать, волновать; инфинитив.",
+      "reverseAnswer": "énerver"
+    },
+    {
+      "original": "crispation",
+      "pronunciation": "криспасьо́̃",
+      "translation": "судорога",
+      "reversePrompt": "Судорога, напряжение; существительное женского рода, единственное число.",
+      "reverseAnswer": "crispation"
+    },
+    {
+      "original": "douloureuse",
+      "pronunciation": "дулурё́з",
+      "translation": "болезненная",
+      "reversePrompt": "Болезненная, мучительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "douloureuse"
+    },
+    {
+      "original": "prisonnier",
+      "pronunciation": "призонье́",
+      "translation": "узник",
+      "reversePrompt": "Узник, заключённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "prisonnier"
+    }
+  ],
+  "editorialExceptions": []
+}
