@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 20416,
+    "end": 21723
+  },
+  "connectionNotes": [
+    "— Alors, Tom Bob, c’est affolant. À peine suis-je chez Françoise,",
+    "aux côtés de Nini, près de la malade, que ma conviction est faite…",
+    "qui viennent parfois lui rendre visite, ni même Nini,",
+    "nous ne souffrons d’aucun malaise.",
+    "Миссис Дэвис объясняет Тому Бобу, что три врача подтвердили отравление Франсуазы, но причина неизвестна. Пища исключена: больная пьёт только молоко из запломбированных бутылок, которые открывает сама Дэвис. Вредный газ тоже исключён: Дэвис всё время рядом с больной и сама не страдает."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "aux côtés de Nini, près de la malade, que ma conviction est faite…",
+      "pronunciation": "о́ коте́ дё́ нини́, прэ́ дё́ ла́ мала́д, кё́ ма́ ко̃виксьо́̃ э́ фэ́т…",
+      "translation": "рядом с Нини, у постели больной, моё убеждение сложилось…",
+      "explanation": "Aux côtés de Nini, près de la malade — «рядом с Нини, у постели больной»; que ma conviction est faite — «что моё убеждение сложилось». Фрагмент продолжает конец части 15.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Oui, le diagnostic du premier médecin est fondé :",
+      "pronunciation": "уи́, лё́ дьягности́к дю́ прёмье́ мэдсэ́̃ э́ фо̃де́ :",
+      "translation": "Да, диагноз первого врача обоснован:",
+      "explanation": "Le diagnostic du premier médecin est fondé — «диагноз первого врача обоснован» (premier médecin — районный врач).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Françoise Lemercier meurt, et meurt empoisonnée. Mais par qui ?",
+      "pronunciation": "фра̃суа́з лёмэрсье́ мё́р, э́ мё́р а̃пуазоне́. мэ́ па́р ки́ ?",
+      "translation": "Франсуаза Лемерсье умирает, и умирает отравленной. Но кем?",
+      "explanation": "Meurt empoisonnée — «умирает отравленной»; par qui — «кем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "comment ? Tom Bob, j’ai provoqué, aujourd’hui même, la réunion",
+      "pronunciation": "кома́̃ ? то́м бо́б, жэ́ провоке́, ожурдюи́ мэ́м, ла́ реюньо́̃",
+      "translation": "как? Том Боб, я сегодня же организовала собрание",
+      "explanation": "J’ai provoqué la réunion — «я организовала собрание, созвала»; aujourd’hui même — «сегодня же».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de trois grands médecins. Ils sont tombés d’accord",
+      "pronunciation": "дё́ труа́ гра́̃ мэдсэ́̃. и́ль со́̃ то̃бе́ дако́р",
+      "translation": "трёх выдающихся врачей. Они сошлись на том,",
+      "explanation": "Trois grands médecins — «трое выдающихся врачей»; ils sont tombés d’accord — «они пришли к согласию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qu’en effet il y avait bien empoisonnement. Cela, c’est la certitude",
+      "pronunciation": "ка́̃ эфэ́ и́ль и́ авэ́ бье́̃ а̃пуазонма́̃. сёла́, сэ́ ла́ сэртитю́д",
+      "translation": "что отравление действительно было. Это — уверенность,",
+      "explanation": "Il y avait bien empoisonnement — «отравление действительно было»; en effet — «действительно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "indiscutable. Mais cette certitude, je ne sais comment l’expliquer.",
+      "pronunciation": "э̃дискюта́бль. мэ́ сэ́т сэртитю́д, жё́ нё́ сэ́ кома́̃ лэксплике́.",
+      "translation": "бесспорная. Но объяснить эту уверенность я не могу.",
+      "explanation": "Certitude indiscutable — «бесспорная уверенность»; je ne sais comment l’expliquer — «не знаю, как это объяснить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Je vous dis que Françoise est empoisonnée et qu’elle",
+      "pronunciation": "жё́ ву́ ди́ кё́ фра̃суа́з э́ а̃пуазоне́ э́ кэ́ль",
+      "translation": "Говорю вам: Франсуаза отравлена, и она",
+      "explanation": "Je vous dis que — «говорю вам, что»; фраза продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ne prend pas de poison. — Vous êtes sûre des aliments ?",
+      "pronunciation": "нё́ пра́̃ па́ дё́ пуазо́̃. — ву́ э́т сю́р дэ́ алима́̃ ?",
+      "translation": "не принимает яда. — Вы уверены насчёт пищи?",
+      "explanation": "Elle ne prend pas de poison — «она не принимает яда»; vous êtes sûre — «вы уверены» (начало реплики Тома Боба).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "de la boisson ? — Sûre. Oui. En ma qualité d’infirmière,",
+      "pronunciation": "дё́ ла́ буасо́̃ ? — сю́р. уи́. а́̃ ма́ калите́ дэ̃фирмье́р,",
+      "translation": "насчёт питья? — Уверена. Да. Как сиделка,",
+      "explanation": "En ma qualité d’infirmière — «в качестве сиделки»; sûre. Oui — «уверена. Да».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "j’ai décidé qu’elle ne serait nourrie que de lait,",
+      "pronunciation": "жэ́ десиде́ кэ́ль нё́ сёрэ́ нури́ кё́ дё́ лэ́,",
+      "translation": "я решила, что её будут кормить только молоком,",
+      "explanation": "J’ai décidé qu’elle ne serait nourrie que de lait — «я решила, что её будут кормить только молоком» (ne… que — «только»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "du lait, Tom Bob, qui m’est envoyé directement",
+      "pronunciation": "дю́ лэ́, то́м бо́б, ки́ мэ́ а̃вуайе́ дирэктма́̃",
+      "translation": "молоком, Том Боб, которое мне присылают прямо",
+      "explanation": "Qui m’est envoyé directement — «которое мне присылают прямо» (страдательный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "par une compagnie fermière, sous bouteilles plombées. Ces bouteilles plombées,",
+      "pronunciation": "па́р ю́н ко̃паньи́ фэрмье́р, су́ бутэ́й пло̃бе́. сэ́ бутэ́й пло̃бе́,",
+      "translation": "от фермерской компании, в запломбированных бутылках. Эти запломбированные бутылки,",
+      "explanation": "Compagnie fermière — «фермерская компания»; bouteilles plombées — «опломбированные бутылки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "c’est moi qui les ouvre. Personne d’autre. Ce lait, j’en ai bu.",
+      "pronunciation": "сэ́ муа́ ки́ лэ́ у́вр. пэрсо́н до́тр. сё́ лэ́, жа́̃ э́ бю́.",
+      "translation": "открываю я. Никто другой. Это молоко я пила.",
+      "explanation": "C’est moi qui les ouvre — «это я их открываю»; personne d’autre — «никто другой»; j’en ai bu — «я его пила».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Il ne m’a fait aucun mal. Ce n’est donc pas lui",
+      "pronunciation": "и́ль нё́ ма́ фэ́ окэ́̃ ма́ль. сё́ нэ́ до́̃к па́ люи́",
+      "translation": "Мне оно не повредило. Значит, не оно",
+      "explanation": "Il ne m’a fait aucun mal — «оно мне не повредило»; ce n’est donc pas lui qui — «значит, не оно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qui empoisonne Françoise. Et, pourtant, chaque jour elle dépérit.",
+      "pronunciation": "ки́ а̃пуазо́н фра̃суа́з. э́, пурта́̃, ша́к жу́р э́ль депери́.",
+      "translation": "отравляет Франсуазу. И всё же она день ото дня чахнет.",
+      "explanation": "Chaque jour elle dépérit — «с каждым днём она чахнет»; et, pourtant — «и всё же».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "C’est inimaginable, c’est incompréhensible. — Un gaz malsain ? — Non,",
+      "pronunciation": "сэ́ инимажина́бль, сэ́ э̃ко̃преа̃си́бль. — э́̃ га́з мальсэ́̃ ? — но́̃,",
+      "translation": "Это невообразимо, непостижимо. — Вредный газ? — Нет,",
+      "explanation": "Un gaz malsain — «вредный газ»; Non — начало ответа Дэвис; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "j’y ai pensé, mais c’est impossible. Je ne quitte pas le lit",
+      "pronunciation": "жи́ э́ па̃се́, мэ́ сэ́ э̃поси́бль. жё́ нё́ ки́т па́ лё́ ли́",
+      "translation": "я об этом думала, но это невозможно. Я не отхожу от постели",
+      "explanation": "J’y ai pensé — «я об этом думала»; je ne quitte pas le lit — «я не отхожу от постели».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "de Françoise, je suis tout le temps à côté d’elle.",
+      "pronunciation": "дё́ фра̃суа́з, жё́ сюи́ ту́ лё́ та́̃ а́ коте́ дэ́ль.",
+      "translation": "Франсуазы, я всё время рядом с ней.",
+      "explanation": "Je suis tout le temps à côté d’elle — «я всё время рядом с ней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Si c’était par l’air qu’elle respire qu’on l’empoisonne,",
+      "pronunciation": "си́ сетэ́ па́р лэ́р кэ́ль респи́р ко́̃ ла̃пуазо́н,",
+      "translation": "Если бы её отравляли воздухом, которым она дышит,",
+      "explanation": "Si c’était par l’air qu’elle respire qu’on l’empoisonne — «если бы её отравляли воздухом, которым она дышит» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je serais empoisonnée comme elle, or, ni moi, ni les voisines",
+      "pronunciation": "жё́ сёрэ́ а̃пуазоне́ ко́м э́ль, о́р, ни́ муа́, ни́ лэ́ вуази́н",
+      "translation": "я была бы отравлена, как она, а ни я, ни соседки,",
+      "explanation": "Je serais empoisonnée comme elle — «я была бы отравлена, как и она» (conditionnel); or — «а между тем»; ni moi, ni… — «ни я, ни…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qui viennent parfois lui rendre visite, ni même Nini,",
+      "pronunciation": "ки́ вье́н парфуа́ люи́ ра́̃др визи́т, ни́ мэ́м нини́,",
+      "translation": "которые порой навещают её, ни даже Нини,",
+      "explanation": "Les voisines qui viennent parfois lui rendre visite — «соседки, которые порой её навещают»; фраза продолжается в части 17.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "aliments": [
+      "алима́̃",
+      "продукты питания"
+    ],
+    "aucun": [
+      "окэ́̃",
+      "никакой"
+    ],
+    "aujourd'hui": [
+      "ожурдюи́",
+      "сегодня"
+    ],
+    "aux": [
+      "о́",
+      "à + les; к"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; il y avait — было"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "boisson": [
+      "буасо́̃",
+      "напиток"
+    ],
+    "bouteilles": [
+      "бутэ́й",
+      "бутылки"
+    ],
+    "bu": [
+      "бю́",
+      "пила"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certitude": [
+      "сэртитю́д",
+      "уверенность"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "compagnie": [
+      "ко̃паньи́",
+      "компания"
+    ],
+    "conviction": [
+      "ко̃виксьо́̃",
+      "убеждение"
+    ],
+    "côté": [
+      "коте́",
+      "бок; à côté de — рядом с"
+    ],
+    "côtés": [
+      "коте́",
+      "бока; aux côtés de — рядом с"
+    ],
+    "d'accord": [
+      "дако́р",
+      "согласны"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; другой"
+    ],
+    "d'elle": [
+      "дэ́ль",
+      "de + elle; неё"
+    ],
+    "d'infirmière": [
+      "дэ̃фирмье́р",
+      "de + infirmière; сиделки"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "diagnostic": [
+      "дьягности́к",
+      "диагноз"
+    ],
+    "directement": [
+      "дирэктма́̃",
+      "прямо"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décidé": [
+      "десиде́",
+      "решила"
+    ],
+    "dépérit": [
+      "депери́",
+      "чахнет"
+    ],
+    "effet": [
+      "эфэ́",
+      "следствие; en effet — действительно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonne": [
+      "а̃пуазо́н",
+      "отравляет"
+    ],
+    "empoisonnement": [
+      "а̃пуазонма́̃",
+      "отравление"
+    ],
+    "empoisonnée": [
+      "а̃пуазоне́",
+      "отравленная"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "envoyé": [
+      "а̃вуайе́",
+      "присылаемое"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "faite": [
+      "фэ́т",
+      "сделанная; la conviction est faite — убеждение сложилось"
+    ],
+    "fermière": [
+      "фэрмье́р",
+      "фермерская"
+    ],
+    "fondé": [
+      "фо̃де́",
+      "обоснованный"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gaz": [
+      "га́з",
+      "газ"
+    ],
+    "grands": [
+      "гра́̃",
+      "большие, известные"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "incompréhensible": [
+      "э̃ко̃преа̃си́бль",
+      "непостижимо"
+    ],
+    "indiscutable": [
+      "э̃дискюта́бль",
+      "бесспорная"
+    ],
+    "inimaginable": [
+      "инимажина́бль",
+      "невообразимо"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я оттуда"
+    ],
+    "j'y": [
+      "жи́",
+      "je + y; я об этом"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; воздух"
+    ],
+    "l'empoisonne": [
+      "ла̃пуазо́н",
+      "l’ + empoisonne; отравляет её"
+    ],
+    "l'expliquer": [
+      "лэксплике́",
+      "l’ + expliquer; объяснить её"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lait": [
+      "лэ́",
+      "молоко"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "их; артикль мн. ч."
+    ],
+    "lit": [
+      "ли́",
+      "кровать"
+    ],
+    "lui": [
+      "люи́",
+      "ему; него"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "m'est": [
+      "мэ́",
+      "me + est; мне"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "зло, вред"
+    ],
+    "malade": [
+      "мала́д",
+      "больная"
+    ],
+    "malsain": [
+      "мальсэ́̃",
+      "вредный"
+    ],
+    "meurt": [
+      "мё́р",
+      "умирает"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "médecin": [
+      "мэдсэ́̃",
+      "врач"
+    ],
+    "médecins": [
+      "мэдсэ́̃",
+      "врачи"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; aujourd’hui même — сегодня же"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "ni": [
+      "ни́",
+      "ни"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nourrie": [
+      "нури́",
+      "накормленная"
+    ],
+    "or": [
+      "о́р",
+      "однако"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "ouvre": [
+      "у́вр",
+      "открываю"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "parfois": [
+      "парфуа́",
+      "иногда"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensé": [
+      "па̃се́",
+      "думала"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никто; personne d’autre — никто другой"
+    ],
+    "plombées": [
+      "пло̃бе́",
+      "опломбированные"
+    ],
+    "poison": [
+      "пуазо́̃",
+      "яд"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый"
+    ],
+    "prend": [
+      "пра́̃",
+      "принимает"
+    ],
+    "provoqué": [
+      "провоке́",
+      "вызвала, организовала"
+    ],
+    "près": [
+      "прэ́",
+      "близко; près de — около"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что в"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что кто-то"
+    ],
+    "qualité": [
+      "калите́",
+      "качество; en ma qualité de — в качестве"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который"
+    ],
+    "quitte": [
+      "ки́т",
+      "покидаю"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "отдавать; rendre visite — навещать"
+    ],
+    "respire": [
+      "респи́р",
+      "дышит"
+    ],
+    "réunion": [
+      "реюньо́̃",
+      "собрание"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "serais": [
+      "сёрэ́",
+      "была бы"
+    ],
+    "serait": [
+      "сёрэ́",
+      "была бы"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sont": [
+      "со́̃",
+      "суть, являются"
+    ],
+    "sous": [
+      "су́",
+      "под; в"
+    ],
+    "suis": [
+      "сюи́",
+      "есть; я"
+    ],
+    "sûre": [
+      "сю́р",
+      "уверенная"
+    ],
+    "temps": [
+      "та́̃",
+      "время; tout le temps — всё время"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tombés": [
+      "то̃бе́",
+      "упавшие; tomber d’accord — прийти к согласию"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "viennent": [
+      "вье́н",
+      "приходят"
+    ],
+    "visite": [
+      "визи́т",
+      "визит"
+    ],
+    "voisines": [
+      "вуази́н",
+      "соседки"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "y": [
+      "и́",
+      "там; il y avait — было"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "conviction",
+      "pronunciation": "ко̃виксьо́̃",
+      "translation": "убеждение",
+      "reversePrompt": "Убеждение, уверенность; существительное женского рода, единственное число.",
+      "reverseAnswer": "conviction"
+    },
+    {
+      "original": "provoqué",
+      "pronunciation": "провоке́",
+      "translation": "организовала",
+      "reversePrompt": "Вызвала, организовала; причастие мужского рода, единственное число (provoquer).",
+      "reverseAnswer": "provoqué"
+    },
+    {
+      "original": "réunion",
+      "pronunciation": "реюньо́̃",
+      "translation": "собрание",
+      "reversePrompt": "Собрание, встреча; существительное женского рода, единственное число.",
+      "reverseAnswer": "réunion"
+    },
+    {
+      "original": "indiscutable",
+      "pronunciation": "э̃дискюта́бль",
+      "translation": "бесспорная",
+      "reversePrompt": "Бесспорная, неоспоримая; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "indiscutable"
+    },
+    {
+      "original": "certitude",
+      "pronunciation": "сэртитю́д",
+      "translation": "уверенность",
+      "reversePrompt": "Уверенность, несомненность; существительное женского рода, единственное число.",
+      "reverseAnswer": "certitude"
+    },
+    {
+      "original": "fermière",
+      "pronunciation": "фэрмье́р",
+      "translation": "фермерская",
+      "reversePrompt": "Фермерская, сельская; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "fermière"
+    },
+    {
+      "original": "plombées",
+      "pronunciation": "пло̃бе́",
+      "translation": "опломбированные",
+      "reversePrompt": "Опломбированные, запечатанные; причастие женского рода, множественное число (plomber).",
+      "reverseAnswer": "plombées"
+    },
+    {
+      "original": "inimaginable",
+      "pronunciation": "инимажина́бль",
+      "translation": "невообразимо",
+      "reversePrompt": "Невообразимо, немыслимо; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "inimaginable"
+    },
+    {
+      "original": "incompréhensible",
+      "pronunciation": "э̃ко̃преа̃си́бль",
+      "translation": "непостижимо",
+      "reversePrompt": "Непостижимо, непонятно; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "incompréhensible"
+    },
+    {
+      "original": "malsain",
+      "pronunciation": "мальсэ́̃",
+      "translation": "вредный",
+      "reversePrompt": "Вредный, нездоровый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "malsain"
+    }
+  ],
+  "editorialExceptions": []
+}
