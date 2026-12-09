@@ -1,0 +1,876 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 13469,
+    "end": 14819
+  },
+  "connectionNotes": [
+    "de voir baisser le pouls de la malade a fait sa déclaration,",
+    "cette bizarre déclaration que j’ai entre les mains",
+    "— Ah ! c’est horrible ! c’est épouvantable s’écria-t-elle… nous sommes trop malheureuses.",
+    "Françoise empoisonnée… non, je n’y puis croire.",
+    "Врач поясняет, что сиделка подала странное заявление в полицию, и по поручению полиции трое врачей осмотрели Франсуазу. Нини тревожится; рассказчик замечает, что она не поддаётся на вкрадчивые слова знаменитого врача, который много говорит и ничего не говорит. Врач признаёт противоречивые симптомы и называет возможную причину — отравление, происхождение которого они не понимают. Нини в испуганном жесте восклицает, что это ужасно."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "cette bizarre déclaration que j’ai entre les mains",
+      "pronunciation": "сэ́т биза́р деклярасьо́̃ кё́ жэ́ а́̃тр лэ́ мэ́̃",
+      "translation": "это странное заявление, которое у меня в руках",
+      "explanation": "Cette bizarre déclaration que j’ai entre les mains — «это странное заявление, которое у меня в руках»; фраза продолжает конец части 10.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "– et le docteur agitait une feuille de papier – au poste de police",
+      "pronunciation": "– э́ лё́ доктё́р ажитэ́ ю́н фё́й дё́ папье́ – о́ по́ст дё́ поли́с",
+      "translation": "— и доктор помахал листом бумаги — в полицейский участок,",
+      "explanation": "Et le docteur agitait une feuille de papier — вставка: «и доктор помахивал листом бумаги»; au poste de police — «в полицейский участок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qui nous a commis tous les trois pour examiner",
+      "pronunciation": "ки́ ну́ а́ коми́ ту́ лэ́ труа́ пу́р эгзамине́",
+      "translation": "который назначил нас всех троих,",
+      "explanation": "Qui nous a commis — «который назначил нас» (commettre — «поручать, назначать»); tous les trois — «всех троих».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Mme Françoise Lemercier, rechercher l’exacte nature de son indisposition,",
+      "pronunciation": "мада́м фра̃суа́з лёмэрсье́, рёшэрше́ лэгза́кт нату́р дё́ со́̃ э̃диспозисьо́̃,",
+      "translation": "чтобы осмотреть госпожу Франсуазу Лемерсье, выяснить точную природу её недомогания,",
+      "explanation": "Mme — сокращение от madame; rechercher l’exacte nature de son indisposition — «выяснить точную природу её недомогания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "décider enfin quelle pouvait en être la cause…",
+      "pronunciation": "десиде́ а̃фэ́̃ кэ́ль пуавэ́ а́̃ э́тр ла́ ко́з…",
+      "translation": "наконец решить, какова могла быть его причина…",
+      "explanation": "Décider enfin quelle pouvait en être la cause — «наконец определить, какова могла быть его причина»; en — «его, этого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— C’est bien cela, messieurs, et vous ne trouvez rien ?",
+      "pronunciation": "— сэ́ бье́̃ сёла́, мэсьё́, э́ ву́ нё́ труве́ рье́̃ ?",
+      "translation": "— Именно так, господа, и вы ничего не находите?",
+      "explanation": "C’est bien cela — «именно так»; vous ne trouvez rien — «вы ничего не находите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "La voix de Nini s’était faite encore plus anxieuse.",
+      "pronunciation": "ла́ вуа́ дё́ нини́ сетэ́ фэ́т а̃ко́р плю́ а̃ксьё́з.",
+      "translation": "Голос Нини стал ещё тревожнее.",
+      "explanation": "S’était faite encore plus anxieuse — «стал ещё тревожнее» (se faire + прилагательное, plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Évidemment, la jeune femme n’était pas dupe des paroles onctueuses du médecin.",
+      "pronunciation": "эвидама́̃, ла́ же́н фа́м нетэ́ па́ дю́п дэ́ паро́ль о̃ктюё́з дю́ мэдсэ́̃.",
+      "translation": "Разумеется, молодая женщина не поддавалась на вкрадчивые слова врача.",
+      "explanation": "N’était pas dupe de — «не обманывалась»; paroles onctueuses — «вкрадчивые, елейные слова»; évidemment — «разумеется».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Elle se rendait parfaitement compte, que le célèbre médecin",
+      "pronunciation": "э́ль сё́ ра̃дэ́ парфэтма́̃ ко́̃т, кё́ лё́ селэ́бр мэдсэ́̃",
+      "translation": "Она прекрасно понимала, что знаменитый врач,",
+      "explanation": "Se rendait parfaitement compte — «прекрасно понимала»; le célèbre médecin — «знаменитый врач».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que la police avait envoyé parlait beaucoup pour ne rien dire,",
+      "pronunciation": "кё́ ла́ поли́с авэ́ а̃вуайе́ парлэ́ боку́ пу́р нё́ рье́̃ ди́р,",
+      "translation": "которого прислала полиция, много говорил, чтобы ничего не сказать,",
+      "explanation": "La police avait envoyé — «полиция прислала» (plus-que-parfait); parler beaucoup pour ne rien dire — «много говорить, ничего не сказав».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et noyait le poisson. — Nous trouvons, mademoiselle, reprit enfin",
+      "pronunciation": "э́ нуайэ́ лё́ пуасо́̃. — ну́ труво́̃, мадмуазэ́ль, рёпри́ а̃фэ́̃",
+      "translation": "и уводил разговор в сторону. — Мы находим, мадемуазель, — продолжил наконец",
+      "explanation": "Noyer le poisson — «уводить разговор в сторону, тянуть время» (устойчивое выражение); reprit — «продолжил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "l’homme de science, des symptômes extraordinaires et contradictoires.",
+      "pronunciation": "ло́м дё́ сья́̃с, дэ́ сэ̃пто́м экстраординэ́р э́ ко̃традиктуа́р.",
+      "translation": "человек науки, — странные и противоречивые симптомы.",
+      "explanation": "L’homme de science — «человек науки, учёный»; symptômes extraordinaires et contradictoires — «необычные и противоречивые симптомы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Votre infirmière, Mlle Kate, nous disait tout à l’heure,",
+      "pronunciation": "во́тр э̃фирмье́р, мадмуазэ́ль ка́т, ну́ дизэ́ ту́ а́ лё́р,",
+      "translation": "Ваша сиделка, мадемуазель Кейт, говорила нам только что,",
+      "explanation": "Mlle — сокращение от mademoiselle; nous disait tout à l’heure — «говорила нам только что» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "conformément d’ailleurs à ce qu’elle indiquait dans sa déclaration,",
+      "pronunciation": "ко̃формема́̃, дайё́р а́ сё́ кэ́ль э̃дикэ́ да́̃ са́ деклярасьо́̃,",
+      "translation": "в согласии, впрочем, с тем, что она указала в своём заявлении,",
+      "explanation": "Conformément à ce qu’elle indiquait — «в соответствии с тем, что она указывала»; d’ailleurs — «впрочем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qu’elle avait un instant supposé qu’il pouvait s’agir d’un empoisonnement…",
+      "pronunciation": "кэ́ль авэ́ э́̃ э̃ста́̃ сюпозе́ ки́ль пуавэ́ сажи́р дэ́̃ а̃пуазонма́̃…",
+      "translation": "что она на миг предположила, что речь может идти об отравлении…",
+      "explanation": "Avait un instant supposé que — «на миг предположила, что»; s’agir d’un empoisonnement — «речь идёт об отравлении» (il s’agit de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Après examen de la malade, je dois vous dire",
+      "pronunciation": "апрэ́ эгзамэ́̃ дё́ ла́ мала́д, жё́ дуа́ ву́ ди́р",
+      "translation": "После осмотра больной я должен сказать вам,",
+      "explanation": "Après examen de la malade — «после осмотра больной»; je dois vous dire — «я должен вам сказать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qu’il semble, à mes confrères, comme à moi,",
+      "pronunciation": "ки́ль са́̃бль, а́ мэ́ ко̃фрэ́р, ко́м а́ муа́,",
+      "translation": "что, по-видимому, моим коллегам, как и мне,",
+      "explanation": "Il semble… que ce soit — «кажется, что это» (после il semble que — subjonctif); mes confrères — «мои коллеги».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que ce soit bien là le cas en effet.",
+      "pronunciation": "кё́ сё́ суа́ бье́̃ ла́ лё́ ка́ а́̃ эфэ́.",
+      "translation": "кажется, что это действительно так.",
+      "explanation": "Que ce soit bien là le cas en effet — «что это действительно так и есть» (subjonctif); en effet — «действительно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Mais d’autre part, nous ne comprenons pas d’où pourrait provenir",
+      "pronunciation": "мэ́ до́тр па́р, ну́ нё́ ко̃прёно́̃ па́ ду́ пурэ́ провёни́р",
+      "translation": "Но, с другой стороны, мы не понимаем, откуда могло бы взяться",
+      "explanation": "D’autre part — «с другой стороны»; nous ne comprenons pas d’où pourrait provenir — «мы не понимаем, откуда могло бы происходить» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "cet empoisonnement, et, par conséquent, comment nous pourrions y remédier.",
+      "pronunciation": "сэ́т а̃пуазонма́̃, э́, па́р ко̃сека́̃, кома́̃ ну́ пурьо́̃ и́ рёмедье́.",
+      "translation": "это отравление, а следовательно, как нам с ним справиться.",
+      "explanation": "Par conséquent — «следовательно»; comment nous pourrions y remédier — «как мы могли бы с этим справиться» (y remédier — «исправить, помочь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Nini joignit les mains, encore une fois dans un geste affolé :",
+      "pronunciation": "нини́ жуаньи́ лэ́ мэ́̃, а̃ко́р ю́н фуа́ да́̃ э́̃ же́ст афоле́ :",
+      "translation": "Нини сложила руки, снова в испуганном жесте:",
+      "explanation": "Joignit les mains — «сложила руки» (passé simple); dans un geste affolé — «в испуганном жесте».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Ah ! c’est horrible ! c’est épouvantable s’écria-t-elle… nous sommes trop malheureuses.",
+      "pronunciation": "— а́ ! сэ́ ори́бль ! сэ́ эпува̃та́бль секриатэ́ль… ну́ со́м тро́ малёрё́з.",
+      "translation": "— Ах! это ужасно! это чудовищно, — воскликнула она… — мы так несчастны.",
+      "explanation": "C’est horrible ! c’est épouvantable — «это ужасно! это чудовищно»; s’écria-t-elle — «воскликнула она» (инверсия); trop malheureuses — «слишком несчастны».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "affolé": [
+      "афоле́",
+      "испуганный"
+    ],
+    "agitait": [
+      "ажитэ́",
+      "помахивал"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "anxieuse": [
+      "а̃ксьё́з",
+      "тревожная"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; вспомогательный глагол"
+    ],
+    "beaucoup": [
+      "боку́",
+      "много"
+    ],
+    "bien": [
+      "бье́̃",
+      "именно; вполне"
+    ],
+    "bizarre": [
+      "биза́р",
+      "странный"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "cause": [
+      "ко́з",
+      "причина"
+    ],
+    "ce": [
+      "сё́",
+      "то; это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "commis": [
+      "коми́",
+      "назначил, поручил"
+    ],
+    "comprenons": [
+      "ко̃прёно́̃",
+      "понимаем"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт"
+    ],
+    "conformément": [
+      "ко̃формема́̃",
+      "в соответствии"
+    ],
+    "confrères": [
+      "ко̃фрэ́р",
+      "коллеги"
+    ],
+    "conséquent": [
+      "ко̃сека́̃",
+      "следствие; par conséquent — следовательно"
+    ],
+    "contradictoires": [
+      "ко̃традиктуа́р",
+      "противоречивые"
+    ],
+    "célèbre": [
+      "селэ́бр",
+      "знаменитый"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "de + ailleurs; впрочем"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; другой"
+    ],
+    "d'où": [
+      "ду́",
+      "de + où; откуда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорила"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dupe": [
+      "дю́п",
+      "обманутая; не поддающаяся обману"
+    ],
+    "décider": [
+      "десиде́",
+      "решить; определить"
+    ],
+    "déclaration": [
+      "деклярасьо́̃",
+      "заявление"
+    ],
+    "effet": [
+      "эфэ́",
+      "следствие; en effet — действительно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonnement": [
+      "а̃пуазонма́̃",
+      "отравление"
+    ],
+    "en": [
+      "а́̃",
+      "его; в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между; в (руках)"
+    ],
+    "envoyé": [
+      "а̃вуайе́",
+      "прислала"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "examen": [
+      "эгзамэ́̃",
+      "осмотр"
+    ],
+    "examiner": [
+      "эгзамине́",
+      "осмотреть"
+    ],
+    "extraordinaires": [
+      "экстраординэ́р",
+      "необычные"
+    ],
+    "faite": [
+      "фэ́т",
+      "ставшая; se faire — становиться"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "feuille": [
+      "фё́й",
+      "лист"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "geste": [
+      "же́ст",
+      "жест"
+    ],
+    "horrible": [
+      "ори́бль",
+      "ужасный"
+    ],
+    "indiquait": [
+      "э̃дикэ́",
+      "указывала"
+    ],
+    "indisposition": [
+      "э̃диспозисьо́̃",
+      "недомогание"
+    ],
+    "infirmière": [
+      "э̃фирмье́р",
+      "сиделка"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "миг"
+    ],
+    "j'ai": [
+      "жэ́",
+      "j’ + ai; я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "joignit": [
+      "жуаньи́",
+      "сложила"
+    ],
+    "kate": [
+      "ка́т",
+      "Кейт"
+    ],
+    "l'exacte": [
+      "лэгза́кт",
+      "l’ + exacte; точная"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'homme": [
+      "ло́м",
+      "l’ + homme; человек"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "là": [
+      "ла́",
+      "тут; там"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malade": [
+      "мала́д",
+      "больная"
+    ],
+    "malheureuses": [
+      "малёрё́з",
+      "несчастные"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "messieurs": [
+      "мэсьё́",
+      "господа"
+    ],
+    "mlle": [
+      "мадмуазэ́ль",
+      "сокр. mademoiselle"
+    ],
+    "mme": [
+      "мада́м",
+      "сокр. madame; госпожа"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "médecin": [
+      "мэдсэ́̃",
+      "врач"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не была"
+    ],
+    "nature": [
+      "нату́р",
+      "природа"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nous": [
+      "ну́",
+      "нас; мы"
+    ],
+    "noyait": [
+      "нуайэ́",
+      "топил; noyer le poisson — уводить разговор"
+    ],
+    "onctueuses": [
+      "о̃ктюё́з",
+      "вкрадчивые"
+    ],
+    "papier": [
+      "папье́",
+      "бумага"
+    ],
+    "par": [
+      "па́р",
+      "по; через"
+    ],
+    "parfaitement": [
+      "парфэтма́̃",
+      "прекрасно"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "part": [
+      "па́р",
+      "часть; d’autre part — с другой стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "poisson": [
+      "пуасо́̃",
+      "рыба"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "poste": [
+      "по́ст",
+      "пост, участок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pourrait": [
+      "пурэ́",
+      "мог бы"
+    ],
+    "pourrions": [
+      "пурьо́̃",
+      "могли бы"
+    ],
+    "pouvait": [
+      "пуавэ́",
+      "могла"
+    ],
+    "provenir": [
+      "провёни́р",
+      "происходить"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; которое"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какая"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "rechercher": [
+      "рёшэрше́",
+      "выяснять"
+    ],
+    "remédier": [
+      "рёмедье́",
+      "исправить; справиться с"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавала; se rendre compte — понимать"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "s'agir": [
+      "сажи́р",
+      "se + agir; il s’agit de — речь идёт о"
+    ],
+    "s'écria-t-elle": [
+      "секриатэ́ль",
+      "воскликнула она"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательный глагол"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "science": [
+      "сья́̃с",
+      "наука"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется"
+    ],
+    "soit": [
+      "суа́",
+      "было бы (subjonctif)"
+    ],
+    "sommes": [
+      "со́м",
+      "являемся"
+    ],
+    "son": [
+      "со́̃",
+      "её; свой"
+    ],
+    "supposé": [
+      "сюпозе́",
+      "предположила"
+    ],
+    "symptômes": [
+      "сэ̃пто́м",
+      "симптомы"
+    ],
+    "tous": [
+      "ту́",
+      "все"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout à l’heure — только что"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "trouvez": [
+      "труве́",
+      "находите"
+    ],
+    "trouvons": [
+      "труво́̃",
+      "находим"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "y": [
+      "и́",
+      "к этому; здесь"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "épouvantable": [
+      "эпува̃та́бль",
+      "чудовищный"
+    ],
+    "évidemment": [
+      "эвидама́̃",
+      "разумеется"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bizarre",
+      "pronunciation": "биза́р",
+      "translation": "странный",
+      "reversePrompt": "Странный, причудливый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "bizarre"
+    },
+    {
+      "original": "onctueuses",
+      "pronunciation": "о̃ктюё́з",
+      "translation": "вкрадчивые",
+      "reversePrompt": "Вкрадчивые, елейные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "onctueuses"
+    },
+    {
+      "original": "célèbre",
+      "pronunciation": "селэ́бр",
+      "translation": "знаменитый",
+      "reversePrompt": "Знаменитый, известный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "célèbre"
+    },
+    {
+      "original": "contradictoires",
+      "pronunciation": "ко̃традиктуа́р",
+      "translation": "противоречивые",
+      "reversePrompt": "Противоречивые, несовместимые; прилагательное общего рода, множественное число.",
+      "reverseAnswer": "contradictoires"
+    },
+    {
+      "original": "conformément",
+      "pronunciation": "ко̃формема́̃",
+      "translation": "в соответствии",
+      "reversePrompt": "В соответствии, согласно; наречие (conformément à).",
+      "reverseAnswer": "conformément"
+    },
+    {
+      "original": "confrères",
+      "pronunciation": "ко̃фрэ́р",
+      "translation": "коллеги",
+      "reversePrompt": "Коллеги, собратья по профессии; существительное мужского рода, множественное число.",
+      "reverseAnswer": "confrères"
+    },
+    {
+      "original": "remédier",
+      "pronunciation": "рёмедье́",
+      "translation": "справиться",
+      "reversePrompt": "Исправить, помочь делу; инфинитив (remédier à).",
+      "reverseAnswer": "remédier"
+    },
+    {
+      "original": "affolé",
+      "pronunciation": "афоле́",
+      "translation": "испуганный",
+      "reversePrompt": "Испуганный, обезумевший; причастие мужского рода, единственное число (affoler).",
+      "reverseAnswer": "affolé"
+    },
+    {
+      "original": "épouvantable",
+      "pronunciation": "эпува̃та́бль",
+      "translation": "чудовищный",
+      "reversePrompt": "Чудовищный, ужасающий; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "épouvantable"
+    },
+    {
+      "original": "symptômes",
+      "pronunciation": "сэ̃пто́м",
+      "translation": "симптомы",
+      "reversePrompt": "Симптомы, признаки болезни; существительное мужского рода, множественное число.",
+      "reverseAnswer": "symptômes"
+    }
+  ],
+  "editorialExceptions": []
+}
