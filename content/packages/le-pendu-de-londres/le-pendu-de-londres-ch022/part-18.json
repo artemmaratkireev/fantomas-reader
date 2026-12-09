@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 22935,
+    "end": 24490
+  },
+  "connectionNotes": [
+    "et dire que je suis prisonnier, et qu’on me la tue,",
+    "et que je n’y puis rien. D’une voix, qui bouleversait mistress Davis",
+    "chargé de faire avec moi ma partie de cartes quotidienne…",
+    "End of chapter",
+    "Том Боб в отчаянии говорит, что спасти Франсуазу может только «он», и на вопрос Дэвис объясняет, что имеет в виду Бога, что её удивляет. Затем он овладевает собой, велит Дэвис срочно вернуться к больной и мешать убийцам, а на прощание просит прислать к нему полисмена, с которым он каждый день играет в карты. Глава на этом заканчивается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et que je n’y puis rien. D’une voix, qui bouleversait mistress Davis",
+      "pronunciation": "э́ кё́ жё́ ни́ пюи́ рье́̃. дю́н вуа́, ки́ булвэрсэ́ мистрэ́с дави́с",
+      "translation": "и что я ничего не могу сделать. Голосом, который потрясал миссис Дэвис",
+      "explanation": "Je n’y puis rien — «я ничего не могу с этим поделать» (puis — книжная форма pouvoir); qui bouleversait — «который потрясал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "jusqu’au fond de l’âme, le malheureux acheva : — Ah fatalité, fatalité,",
+      "pronunciation": "жюско́ фо́̃ дё́ ла́м, лё́ малёрё́ ашёва́ : — а́ фаталите́, фаталите́,",
+      "translation": "до глубины души, несчастный закончил: — Ах, рок, рок,",
+      "explanation": "Jusqu’au fond de l’âme — «до глубины души»; acheva — «закончил» (passé simple); fatalité — «рок, судьба».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "tout est donc contre moi ? Voilà donc l’heure",
+      "pronunciation": "ту́ э́ до́̃к ко́̃тр муа́ ? вуаля́ до́̃к лё́р",
+      "translation": "всё против меня? Вот и пришёл час,",
+      "explanation": "Tout est donc contre moi — «значит, всё против меня»; voilà donc l’heure — «вот и пришёл час».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "où moi qui n’avais jamais eu peur, je dois suer d’angoisse,",
+      "pronunciation": "у́ муа́ ки́ навэ́ жамэ́ ю́ пё́р, жё́ дуа́ сюе́ да̃гуа́с,",
+      "translation": "когда я, никогда не знавший страха, должен потеть от тревоги,",
+      "explanation": "Moi qui n’avais jamais eu peur — «я, никогда не знавший страха» (plus-que-parfait); suer d’angoisse — «обливаться потом от тревоги».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je dois crier miséricorde ? Fatalité ! il n’y a plus que lui,",
+      "pronunciation": "жё́ дуа́ крие́ мизерико́рд ? фаталите́ ! и́ль ни́ а́ плю́ кё́ люи́,",
+      "translation": "должен взывать о пощаде? Рок! остаётся только он,",
+      "explanation": "Crier miséricorde — «взывать о пощаде»; il n’y a plus que lui — «остаётся только он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que lui qui puisse la sauver… La douleur du condamné était horrible…",
+      "pronunciation": "кё́ люи́ ки́ пюи́с ла́ сове́… ла́ дулё́р дю́ ко̃дамне́ этэ́ ори́бль…",
+      "translation": "только он может её спасти… Горе осуждённого было ужасно…",
+      "explanation": "Qui puisse la sauver — «который мог бы её спасти» (subjonctif); la douleur du condamné — «горе осуждённого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il prononçait d’étranges paroles en vérité… Mistress Davis interrogea d’une voix sourde :",
+      "pronunciation": "и́ль проно̃сэ́ дэтра́̃ж паро́ль а́̃ верите́… мистрэ́с дави́с э̃тэрожа́ дю́н вуа́ су́рд :",
+      "translation": "он произносил поистине странные слова… Миссис Дэвис спросила глухим голосом:",
+      "explanation": "D’étranges paroles — «странные слова»; en vérité — «поистине»; d’une voix sourde — «глухим голосом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Il n’y a plus que « lui » qui puisse la sauver, dites-vous ?…",
+      "pronunciation": "— и́ль ни́ а́ плю́ кё́ « люи́ » ки́ пюи́с ла́ сове́, дитву́ ?…",
+      "translation": "— Остаётся только «он», кто может её спасти, говорите вы?…",
+      "explanation": "Il n’y a plus que « lui » — «остаётся только „он“»; dites-vous — «говорите вы» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Tom Bob, de qui parlez-vous ? À la question nette et précise de mistress Davis,",
+      "pronunciation": "то́м бо́б, дё́ ки́ парлэву́ ? а́ ла́ кэстьо́̃ нэ́т э́ преси́з дё́ мистрэ́с дави́с,",
+      "translation": "Том Боб, о ком вы говорите? Перед чётким и точным вопросом миссис Дэвис,",
+      "explanation": "De qui parlez-vous — «о ком вы говорите»; à la question nette et précise — «на чёткий и точный вопрос».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Tom Bob semblait hésiter : — Lui ? répétait-il, lui ? ah, vous devriez le comprendre,",
+      "pronunciation": "то́м бо́б са̃блэ́ езите́ : — люи́ ? репетэти́ль, люи́ ? а́, ву́ дёвриэ́ лё́ ко̃пра́̃др,",
+      "translation": "Том Боб, казалось, колебался: — Он? — повторял он, — он? ах, вы должны бы понять,",
+      "explanation": "Semblait hésiter — «казалось, колебался»; vous devriez le comprendre — «вы должны были бы это понять» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "je parle… de Dieu. Mistress Davis regardait, interloquée, Tom Bob…",
+      "pronunciation": "жё́ па́рл… дё́ дьё́. мистрэ́с дави́с рёгардэ́, э̃терлоке́, то́м бо́б…",
+      "translation": "я говорю… о Боге. Миссис Дэвис смотрела, ошеломлённая, на Тома Боба…",
+      "explanation": "Je parle… de Dieu — «я говорю… о Боге»; interloquée — «ошеломлённая»; regardait — «смотрела».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Tom Bob n’avait jamais manifesté une grande piété, cela avait même souvent",
+      "pronunciation": "то́м бо́б навэ́ жамэ́ манифесте́ ю́н гра́̃д пьете́, сёла́ авэ́ мэ́м сува́̃",
+      "translation": "Том Боб никогда не проявлял большой набожности, и это даже часто",
+      "explanation": "N’avait jamais manifesté — «никогда не проявлял» (plus-que-parfait); une grande piété — «большую набожность».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "attristé le révérend Hope, et voilà que maintenant il invoquait le Seigneur ?",
+      "pronunciation": "атристе́ лё́ ревера́̃ о́п, э́ вуаля́ кё́ мэ̃тёна́̃ и́ль э̃вокэ́ лё́ сэнье́р ?",
+      "translation": "огорчало преподобного Хоупа, а теперь вот он призывал Господа?",
+      "explanation": "Attristé le révérend Hope — «огорчало преподобного Хоупа»; invoquait le Seigneur — «призывал Господа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Que faire ?… que faire ? répéta la jeune femme… Tom Bob, d’un bond se redressa :",
+      "pronunciation": "— кё́ фэ́р ?… кё́ фэ́р ? репета́ ла́ же́н фа́м… то́м бо́б, дэ́̃ бо́̃ сё́ рёдреса́ :",
+      "translation": "— Что делать?… что делать? — повторила молодая женщина… Том Боб, рывком выпрямился:",
+      "explanation": "Que faire — «что делать»; répéta la jeune femme — «повторила молодая женщина»; d’un bond — «рывком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Avant tout, disait-il, retournez d’urgence près de Françoise. Votre surveillance,",
+      "pronunciation": "— ава́̃ ту́, дизэти́ль, рётурне́ дюржа́̃с прэ́ дё́ фра̃суа́з. во́тр сюрвэйя́̃с,",
+      "translation": "— Прежде всего, — говорил он, — возвращайтесь срочно к Франсуазе. Ваш надзор,",
+      "explanation": "Avant tout — «прежде всего»; retournez d’urgence — «срочно возвращайтесь»; votre surveillance — «ваш надзор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "si elle ne peut la sauver, doit au moins suffisamment gêner les assassins",
+      "pronunciation": "си́ э́ль нё́ пё́ ла́ сове́, дуа́ о́ муэ́̃ сюфизама́̃ жэне́ лэ́ асасэ́̃",
+      "translation": "если он и не может её спасти, должен по крайней мере достаточно помешать убийцам",
+      "explanation": "Si elle ne peut la sauver — «если она не может её спасти»; gêner les assassins — «мешать убийцам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "pour rendre plus difficile leur horrible besogne… allez… allez… moi je vais aviser…",
+      "pronunciation": "пу́р ра́̃др плю́ дифиси́ль лё́р ори́бль бёзо́нь… але́… але́… муа́ жё́ вэ́ авизе́…",
+      "translation": "сделать их ужасное дело труднее… идите… идите… я подумаю, что делать…",
+      "explanation": "Rendre plus difficile — «сделать труднее»; leur horrible besogne — «их ужасное дело»; je vais aviser — «я подумаю, что предпринять».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Et comme mistress Davis, très surprise de l’attitude du condamné,",
+      "pronunciation": "э́ ко́м мистрэ́с дави́с, трэ́ сюрпри́з дё́ латитю́д дю́ ко̃дамне́,",
+      "translation": "И когда миссис Дэвис, очень удивлённая поведением осуждённого,",
+      "explanation": "Très surprise de l’attitude du condamné — «очень удивлённая поведением осуждённого»; et comme — «и когда, поскольку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "s’apprêtait à partir sans autre remarque, Tom Bob la rappela :",
+      "pronunciation": "сапретэ́ а́ парти́р са́̃ о́тр рёма́рк, то́м бо́б ла́ рапёла́ :",
+      "translation": "собралась уйти без лишних замечаний, Том Боб окликнул её:",
+      "explanation": "S’apprêtait à partir — «собиралась уйти»; sans autre remarque — «без дальнейших замечаний»; rappela — «окликнул».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Dites, Davis, ordonnait-il d’une voix calme, en passant au poste",
+      "pronunciation": "— ди́т, дави́с, ордонэти́ль дю́н вуа́ ка́льм, а́̃ паса́̃ о́ по́ст",
+      "translation": "— Скажите, Дэвис, — приказал он спокойным голосом, — проходя мимо поста",
+      "explanation": "Ordonnait-il d’une voix calme — «приказывал он спокойным голосом»; en passant au poste — «проходя мимо поста».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "des gardiens, demandez donc que l’on m’envoie le policeman",
+      "pronunciation": "дэ́ гардье́̃, дёма̃де́ до́̃к кё́ ло́̃ ма̃вуа́ лё́ полисма́н",
+      "translation": "надзирателей, попросите, чтобы мне прислали полисмена,",
+      "explanation": "Des gardiens — «надзирателей»; demandez que l’on m’envoie — «попросите, чтобы мне прислали» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "chargé de faire avec moi ma partie de cartes quotidienne…",
+      "pronunciation": "шарже́ дё́ фэ́р авэ́к муа́ ма́ парти́ дё́ ка́рт котидьэ́н…",
+      "translation": "которому поручено играть со мной ежедневную партию в карты…",
+      "explanation": "Chargé de faire ma partie de cartes quotidienne — «которому поручено играть со мной ежедневную партию в карты»; конец главы.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il n’y a plus — больше нет"
+    ],
+    "acheva": [
+      "ашёва́",
+      "закончил"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "allez": [
+      "але́",
+      "идите"
+    ],
+    "assassins": [
+      "асасэ́̃",
+      "убийцы"
+    ],
+    "attristé": [
+      "атристе́",
+      "опечалил"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aviser": [
+      "авизе́",
+      "принять меры"
+    ],
+    "besogne": [
+      "бёзо́нь",
+      "работа, дело"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bond": [
+      "бо́̃",
+      "прыжок"
+    ],
+    "bouleversait": [
+      "булвэрсэ́",
+      "потрясал"
+    ],
+    "calme": [
+      "ка́льм",
+      "спокойный"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "chargé": [
+      "шарже́",
+      "которому поручено"
+    ],
+    "comme": [
+      "ко́м",
+      "как; поскольку"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "condamné": [
+      "ко̃дамне́",
+      "осуждённый"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против"
+    ],
+    "crier": [
+      "крие́",
+      "кричать"
+    ],
+    "d'angoisse": [
+      "да̃гуа́с",
+      "de + angoisse; от тревоги"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'urgence": [
+      "дюржа́̃с",
+      "de + urgence; срочно"
+    ],
+    "d'étranges": [
+      "дэтра́̃ж",
+      "de + étranges; странные"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandez": [
+      "дёма̃де́",
+      "попросите"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devriez": [
+      "дёвриэ́",
+      "должны были бы"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудный"
+    ],
+    "disait-il": [
+      "дизэти́ль",
+      "говорил он"
+    ],
+    "dites": [
+      "ди́т",
+      "скажите"
+    ],
+    "dites-vous": [
+      "дитву́",
+      "говорите вы"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "doit": [
+      "дуа́",
+      "должна"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит"
+    ],
+    "douleur": [
+      "дулё́р",
+      "боль, горе"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел; причастие avoir"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fatalité": [
+      "фаталите́",
+      "рок"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fond": [
+      "фо́̃",
+      "дно, глубина"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "gardiens": [
+      "гардье́̃",
+      "надзиратели"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "gêner": [
+      "жэне́",
+      "мешать"
+    ],
+    "hope": [
+      "о́п",
+      "Хоуп"
+    ],
+    "horrible": [
+      "ори́бль",
+      "ужасный"
+    ],
+    "hésiter": [
+      "езите́",
+      "колебаться"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "interloquée": [
+      "э̃терлоке́",
+      "ошеломлённая"
+    ],
+    "interrogea": [
+      "э̃тэрожа́",
+      "спросила"
+    ],
+    "invoquait": [
+      "э̃вокэ́",
+      "призывал"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "до"
+    ],
+    "l'attitude": [
+      "латитю́д",
+      "l’ + attitude; поведение"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "l'âme": [
+      "ла́м",
+      "l’ + âme; душа"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р.; её"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "lui": [
+      "люи́",
+      "он; ему"
+    ],
+    "m'envoie": [
+      "ма̃вуа́",
+      "me + envoie; пришлёт мне"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "manifesté": [
+      "манифесте́",
+      "проявил"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "miséricorde": [
+      "мизерико́рд",
+      "милосердие"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; au moins — по меньшей мере"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avais": [
+      "навэ́",
+      "ne + avais; не имел"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не … этому"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nette": [
+      "нэ́т",
+      "ясный"
+    ],
+    "ordonnait-il": [
+      "ордонэти́ль",
+      "приказывал он"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parle": [
+      "па́рл",
+      "говорю"
+    ],
+    "parlez-vous": [
+      "парлэву́",
+      "говорите ли вы"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "partie": [
+      "парти́",
+      "партия"
+    ],
+    "partir": [
+      "парти́р",
+      "уйти"
+    ],
+    "passant": [
+      "паса́̃",
+      "проходя"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "piété": [
+      "пьете́",
+      "набожность"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "poste": [
+      "по́ст",
+      "пост"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "prononçait": [
+      "проно̃сэ́",
+      "произносил"
+    ],
+    "près": [
+      "прэ́",
+      "близко; près de — около"
+    ],
+    "précise": [
+      "преси́з",
+      "точный"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (книжн.); je n’y puis rien — я ничего не могу"
+    ],
+    "puisse": [
+      "пюи́с",
+      "мог бы (subjonctif)"
+    ],
+    "que": [
+      "кё́",
+      "что; ne … que — только"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "который; кто"
+    ],
+    "quotidienne": [
+      "котидьэ́н",
+      "ежедневная"
+    ],
+    "rappela": [
+      "рапёла́",
+      "окликнул"
+    ],
+    "redressa": [
+      "рёдреса́",
+      "выпрямился"
+    ],
+    "regardait": [
+      "рёгардэ́",
+      "смотрела"
+    ],
+    "remarque": [
+      "рёма́рк",
+      "замечание"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "делать; сделать (каким-то)"
+    ],
+    "retournez": [
+      "рётурне́",
+      "вернитесь"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répéta": [
+      "репета́",
+      "повторила"
+    ],
+    "répétait-il": [
+      "репетэти́ль",
+      "повторял он"
+    ],
+    "révérend": [
+      "ревера́̃",
+      "преподобный"
+    ],
+    "s'apprêtait": [
+      "сапретэ́",
+      "собиралась"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "seigneur": [
+      "сэнье́р",
+      "Господь"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казался"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sourde": [
+      "су́рд",
+      "глухая"
+    ],
+    "souvent": [
+      "сува́̃",
+      "часто"
+    ],
+    "suer": [
+      "сюе́",
+      "потеть"
+    ],
+    "suffisamment": [
+      "сюфизама́̃",
+      "достаточно"
+    ],
+    "surprise": [
+      "сюрпри́з",
+      "удивлённая"
+    ],
+    "surveillance": [
+      "сюрвэйя́̃с",
+      "надзор"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vais": [
+      "вэ́",
+      "иду; aller + инф. — собираюсь"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда; en vérité — поистине"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bouleversait",
+      "pronunciation": "булвэрсэ́",
+      "translation": "потрясал",
+      "reversePrompt": "Потрясал, глубоко волновал; прошедшее незаконченное время, третье лицо единственного числа.",
+      "reverseAnswer": "bouleversait"
+    },
+    {
+      "original": "miséricorde",
+      "pronunciation": "мизерико́рд",
+      "translation": "пощада",
+      "reversePrompt": "Пощада, милосердие; существительное женского рода, единственное число.",
+      "reverseAnswer": "miséricorde"
+    },
+    {
+      "original": "interloquée",
+      "pronunciation": "э̃терлоке́",
+      "translation": "ошеломлённая",
+      "reversePrompt": "Ошеломлённая, растерянная; причастие женского рода, единственное число.",
+      "reverseAnswer": "interloquée"
+    },
+    {
+      "original": "piété",
+      "pronunciation": "пьете́",
+      "translation": "набожность",
+      "reversePrompt": "Набожность, благочестие; существительное женского рода, единственное число.",
+      "reverseAnswer": "piété"
+    },
+    {
+      "original": "attristé",
+      "pronunciation": "атристе́",
+      "translation": "опечалил",
+      "reversePrompt": "Огорчил, опечалил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "attristé"
+    },
+    {
+      "original": "surveillance",
+      "pronunciation": "сюрвэйя́̃с",
+      "translation": "надзор",
+      "reversePrompt": "Надзор, наблюдение; существительное женского рода, единственное число.",
+      "reverseAnswer": "surveillance"
+    },
+    {
+      "original": "assassins",
+      "pronunciation": "асасэ́̃",
+      "translation": "убийцы",
+      "reversePrompt": "Убийцы, душегубы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "assassins"
+    },
+    {
+      "original": "besogne",
+      "pronunciation": "бёзо́нь",
+      "translation": "дело",
+      "reversePrompt": "Дело, работа (презрительно); существительное женского рода, единственное число.",
+      "reverseAnswer": "besogne"
+    },
+    {
+      "original": "policeman",
+      "pronunciation": "полисма́н",
+      "translation": "полисмен",
+      "reversePrompt": "Английский полицейский; существительное мужского рода, единственное число.",
+      "reverseAnswer": "policeman"
+    },
+    {
+      "original": "quotidienne",
+      "pronunciation": "котидьэ́н",
+      "translation": "ежедневная",
+      "reversePrompt": "Ежедневная, повседневная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "quotidienne"
+    }
+  ],
+  "editorialExceptions": []
+}
