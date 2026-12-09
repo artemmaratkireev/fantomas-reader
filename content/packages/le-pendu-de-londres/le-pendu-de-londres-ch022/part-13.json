@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 16200,
+    "end": 17688
+  },
+  "connectionNotes": [
+    "et le scrupule à n’ouvrir ces bouteilles, vous et votre infirmière,",
+    "qu’en présence l’une de l’autre. Par conséquent… — Par conséquent ?",
+    "proprette et complaisante, s’habilla rapidement, quitta la maison de Françoise Lemercier…",
+    "Garrick, dans sa cellule, se promenait de long en large,",
+    "Врач заключает: поскольку причина отравления неясна, врачи составят новый рапорт для полиции, ведь открытие причины касается скорее полиции, чем науки. Нини умоляет спасти Франсуазу, но, когда врачи уходят, злорадно щёлкает пальцами. Затем сиделка Кейт просит отпустить её на два часа и уходит из дома."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "qu’en présence l’une de l’autre. Par conséquent… — Par conséquent ?",
+      "pronunciation": "ка́̃ преза́̃с лю́н дё́ ло́тр. па́р ко̃сека́̃… — па́р ко̃сека́̃ ?",
+      "translation": "что в присутствии друг друга. Следовательно… — Следовательно?",
+      "explanation": "Qu’en présence l’une de l’autre — «в присутствии друг друга»; par conséquent — «следовательно»; фраза продолжает конец части 12.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Par conséquent, mademoiselle, voici ce que mes collègues et moi,",
+      "pronunciation": "— па́р ко̃сека́̃, мадмуазэ́ль, вуаси́ сё́ кё́ мэ́ колэ́г э́ муа́,",
+      "translation": "— Следовательно, мадемуазель, вот что мы с коллегами",
+      "explanation": "Voici ce que mes collègues et moi — «вот что мы с коллегами»; сказуемое — в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "jugeons utile, nécessaire, indispensable. Nous allons faire un nouveau rapport",
+      "pronunciation": "жюжо́̃ юти́ль, несесэ́р, э̃диспа̃са́бль. ну́ ало́̃ фэ́р э́̃ нуво́ рапо́р",
+      "translation": "считаем полезным, необходимым, обязательным. Мы составим новый рапорт",
+      "explanation": "Jugeons utile, nécessaire, indispensable — «считаем полезным, необходимым, обязательным»; nous allons faire — «мы собираемся составить» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "à l’autorité policière, conclure qu’en effet il nous semble",
+      "pronunciation": "а́ лоторите́ полисье́р, ко̃клю́р ка́̃ эфэ́ и́ль ну́ са́̃бль",
+      "translation": "для полицейских властей, заключим, что, действительно, нам кажется,",
+      "explanation": "Autorité policière — «полицейские власти»; il nous semble — «нам кажется»; en effet — «действительно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "que Mme Françoise Lemercier dépérit, victime d’un empoisonnement,",
+      "pronunciation": "кё́ мада́м фра̃суа́з лёмэрсье́ депери́, викти́м дэ́̃ а̃пуазонма́̃,",
+      "translation": "что госпожа Франсуаза Лемерсье чахнет, жертва отравления,",
+      "explanation": "Dépérit, victime d’un empoisonnement — «чахнет, будучи жертвой отравления»; Mme — сокращение от madame.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que nous ne savons d’où provient cet empoisonnement,",
+      "pronunciation": "кё́ ну́ нё́ саво́̃ ду́ провье́̃ сэ́т а̃пуазонма́̃,",
+      "translation": "что мы не знаем, откуда идёт это отравление,",
+      "explanation": "Nous ne savons d’où provient — «мы не знаем, откуда происходит» (d’où — «откуда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et qu’il importe de prendre d’énergiques mesures pour arriver à trouver cette cause…",
+      "pronunciation": "э́ ки́ль э̃по́рт дё́ пра́̃др денэржи́к мёзю́р пу́р ариве́ а́ труве́ сэ́т ко́з…",
+      "translation": "и что важно принять энергичные меры, чтобы найти эту причину…",
+      "explanation": "Il importe de — «важно, чтобы»; d’énergiques mesures — «энергичные меры»; arriver à trouver — «суметь найти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "car, mademoiselle, cette découverte intéresse la police plutôt que la science.",
+      "pronunciation": "ка́р, мадмуазэ́ль, сэ́т декуве́рт э̃терэ́с ла́ поли́с плюто́ кё́ ла́ сья́̃с.",
+      "translation": "ведь, мадемуазель, это открытие касается скорее полиции, чем науки.",
+      "explanation": "Cette découverte intéresse la police plutôt que la science — «это открытие касается скорее полиции, чем науки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Quelques instants plus tard, les médecins quittaient la maison de Françoise.",
+      "pronunciation": "кэ́лк э̃ста́̃ плю́ та́р, лэ́ мэдсэ́̃ китэ́ ла́ мэзо́̃ дё́ фра̃суа́з.",
+      "translation": "Несколько мгновений спустя врачи покинули дом Франсуазы.",
+      "explanation": "Quelques instants plus tard — «несколько мгновений спустя»; quittaient la maison — «покидали дом» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Messieurs, supplia Nini qui les accompagnait jusqu’à la porte,",
+      "pronunciation": "— мэсьё́, сюпли́а нини́ ки́ лэ́ ако̃паньэ́ жюска́ ла́ по́рт,",
+      "translation": "— Господа, — взмолилась Нини, провожая их до двери,",
+      "explanation": "Supplia — «умоляла» (passé simple); l’accompagnait jusqu’à la porte — «провожала до двери».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "messieurs, je vous en prie, je vous en conjure,",
+      "pronunciation": "мэсьё́, жё́ ву́ а́̃ при́, жё́ ву́ а́̃ ко̃жю́р,",
+      "translation": "господа, прошу вас, умоляю вас,",
+      "explanation": "Je vous en prie, je vous en conjure — «прошу вас, умоляю вас» (en — «об этом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "dites que l’on fasse tout au monde pour sauver Françoise.",
+      "pronunciation": "ди́т кё́ ло́̃ фа́с ту́ о́ мо́̃д пу́р сове́ фра̃суа́з.",
+      "translation": "прикажите сделать всё на свете, чтобы спасти Франсуазу.",
+      "explanation": "Dites que l’on fasse — «прикажите, чтобы сделали» (subjonctif); tout au monde — «всё на свете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mais les médecins partis, la porte refermée, soudain,",
+      "pronunciation": "мэ́ лэ́ мэдсэ́̃ парти́, ла́ по́рт рёфэрме́, судэ́̃,",
+      "translation": "Но когда врачи ушли, дверь закрылась, вдруг",
+      "explanation": "Mais les médecins partis, la porte refermée — «но когда врачи ушли, а дверь закрылась» (причастный оборот); soudain — «вдруг».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Nini perdit son air attristé. Un sourire mauvais au coin des lèvres,",
+      "pronunciation": "нини́ пэрди́ со́̃ э́р атристе́. э́̃ сури́р мове́ о́ куэ́̃ дэ́ лэ́вр,",
+      "translation": "Нини потеряла печальный вид. Злая улыбка в уголках губ,",
+      "explanation": "Perdit son air attristé — «потеряла печальный вид»; un sourire mauvais au coin des lèvres — «злая улыбка в уголках губ».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "elle fit claquer ses doigts joyeusement, murmurant : — Et allez donc…",
+      "pronunciation": "э́ль фи́ клаке́ сэ́ дуа́ жуаёзма́̃, мюрмюра́̃ : — э́ але́ до́̃к…",
+      "translation": "она радостно щёлкнула пальцами, пробормотав: — Ну и ну…",
+      "explanation": "Fit claquer ses doigts — «щёлкнула пальцами» (faire + инфинитив); et allez donc — «ну и ну» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "tous des imbéciles. Elle devait reprendre aussitôt son maintien grave :",
+      "pronunciation": "ту́ дэ́ э̃беси́л. э́ль дёвэ́ рёпра́̃др осито́ со́̃ мэ̃тье́̃ гра́в :",
+      "translation": "все они болваны. Она тут же снова приняла серьёзный вид:",
+      "explanation": "Tous des imbéciles — «все болваны»; elle devait reprendre son maintien grave — «ей пришлось вновь принять серьёзный вид».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "une jeune femme, descendant de la chambre où Françoise agonisait,",
+      "pronunciation": "ю́н же́н фа́м, десада́̃ дё́ ла́ ша́̃бр у́ фра̃суа́з агонизэ́,",
+      "translation": "молодая женщина, спускаясь из комнаты, где Франсуаза умирала,",
+      "explanation": "Descendant de la chambre — «спускаясь из комнаты»; où Françoise agonisait — «где умирала Франсуаза».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "l’appelait : — Mademoiselle Nini ? — Que voulez-vous, ma bonne Kate ?",
+      "pronunciation": "лапёлэ́ : — мадмуазэ́ль нини́ ? — кё́ вулэву́, ма́ бо́н ка́т ?",
+      "translation": "звала её: — Мадемуазель Нини? — Что вам, моя добрая Кейт?",
+      "explanation": "L’appelait — «звала её»; Que voulez-vous — «что вам нужно» (инверсия); ma bonne Kate — «моя добрая Кейт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Je vais sortir deux heures, si vous le permettez, mademoiselle,",
+      "pronunciation": "— жё́ вэ́ сорти́р дё́ ё́р, си́ ву́ лё́ пэрмете́, мадмуазэ́ль,",
+      "translation": "— Я выйду на два часа, если позволите, мадемуазель,",
+      "explanation": "Je vais sortir deux heures — «я выйду на два часа» (aller + инфинитив); si vous le permettez — «если позволите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "puis je reviendrai… — C’est entendu, Kate, je vous attends.",
+      "pronunciation": "пюи́ жё́ рёвье́̃дрэ… — сэ́ а̃та̃ду́, ка́т, жё́ ву́ ата́̃.",
+      "translation": "потом вернусь… — Хорошо, Кейт, я вас жду.",
+      "explanation": "Je reviendrai — «я вернусь» (futur); c’est entendu — «решено, хорошо»; je vous attends — «я вас жду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Kate, l’infirmière, une petite vieille d’une soixantaine d’années,",
+      "pronunciation": "ка́т, лэ̃фирмье́р, ю́н пёти́т вьэ́й дю́н суаса̃тэ́н дане́,",
+      "translation": "Кейт, сиделка, маленькая старушка лет шестидесяти,",
+      "explanation": "L’infirmière — «сиделка»; une soixantaine d’années — «около шестидесяти лет»; petite vieille — «маленькая старушка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "proprette et complaisante, s’habilla rapidement, quitta la maison de Françoise Lemercier…",
+      "pronunciation": "пропрэ́т э́ ко̃плезя́̃т, сабийа́ рапидма́̃, кита́ ла́ мэзо́̃ дё́ фра̃суа́з лёмэрсье́…",
+      "translation": "опрятная и услужливая, быстро оделась и покинула дом Франсуазы Лемерсье…",
+      "explanation": "Proprette et complaisante — «опрятная и услужливая»; s’habilla rapidement — «быстро оделась» (passé simple); фрагмент завершает сцену.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accompagnait": [
+      "ако̃паньэ́",
+      "провожала"
+    ],
+    "agonisait": [
+      "агонизэ́",
+      "умирала"
+    ],
+    "air": [
+      "э́р",
+      "вид"
+    ],
+    "allez": [
+      "але́",
+      "идите; et allez donc — ну и ну"
+    ],
+    "allons": [
+      "ало́̃",
+      "идём; aller + инф. — собираемся"
+    ],
+    "arriver": [
+      "ариве́",
+      "добраться; суметь"
+    ],
+    "attends": [
+      "ата́̃",
+      "жду"
+    ],
+    "attristé": [
+      "атристе́",
+      "печальный"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас"
+    ],
+    "bonne": [
+      "бо́н",
+      "добрая"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cause": [
+      "ко́з",
+      "причина"
+    ],
+    "ce": [
+      "сё́",
+      "то; это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "claquer": [
+      "клаке́",
+      "щёлкать"
+    ],
+    "coin": [
+      "куэ́̃",
+      "угол"
+    ],
+    "collègues": [
+      "колэ́г",
+      "коллеги"
+    ],
+    "complaisante": [
+      "ко̃плезя́̃т",
+      "услужливая"
+    ],
+    "conclure": [
+      "ко̃клю́р",
+      "заключить"
+    ],
+    "conjure": [
+      "ко̃жю́р",
+      "умоляю"
+    ],
+    "conséquent": [
+      "ко̃сека́̃",
+      "следствие; par conséquent — следовательно"
+    ],
+    "d'années": [
+      "дане́",
+      "de + années; лет"
+    ],
+    "d'où": [
+      "ду́",
+      "de + où; откуда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'énergiques": [
+      "денэржи́к",
+      "d’ + énergiques; энергичные"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "descendant": [
+      "десада́̃",
+      "спускаясь"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "dites": [
+      "ди́т",
+      "скажите"
+    ],
+    "doigts": [
+      "дуа́",
+      "пальцы"
+    ],
+    "donc": [
+      "до́̃к",
+      "же; значит"
+    ],
+    "découverte": [
+      "декуве́рт",
+      "открытие"
+    ],
+    "dépérit": [
+      "депери́",
+      "чахнет"
+    ],
+    "effet": [
+      "эфэ́",
+      "следствие; en effet — действительно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonnement": [
+      "а̃пуазонма́̃",
+      "отравление"
+    ],
+    "en": [
+      "а́̃",
+      "об этом; в"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "решено"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fasse": [
+      "фа́с",
+      "сделал (subjonctif)"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit": [
+      "фи́",
+      "сделала"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "grave": [
+      "гра́в",
+      "серьёзный"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "imbéciles": [
+      "э̃беси́л",
+      "болваны"
+    ],
+    "importe": [
+      "э̃по́рт",
+      "важно; il importe — важно"
+    ],
+    "indispensable": [
+      "э̃диспа̃са́бль",
+      "обязательный"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "intéresse": [
+      "э̃терэ́с",
+      "интересует; касается"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeune": [
+      "же́н",
+      "молодая"
+    ],
+    "joyeusement": [
+      "жуаёзма́̃",
+      "радостно"
+    ],
+    "jugeons": [
+      "жюжо́̃",
+      "считаем"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "kate": [
+      "ка́т",
+      "Кейт"
+    ],
+    "l'appelait": [
+      "лапёлэ́",
+      "l’ + appelait; звала её"
+    ],
+    "l'autorité": [
+      "лоторите́",
+      "l’ + autorité; власть"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другая"
+    ],
+    "l'infirmière": [
+      "лэ̃фирмье́р",
+      "l’ + infirmière; сиделка"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то; (книжн.) люди"
+    ],
+    "l'une": [
+      "лю́н",
+      "l’ + une; одна"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lèvres": [
+      "лэ́вр",
+      "губы"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "maintien": [
+      "мэ̃тье́̃",
+      "осанка, вид"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "mauvais": [
+      "мове́",
+      "злой"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "messieurs": [
+      "мэсьё́",
+      "господа"
+    ],
+    "mesures": [
+      "мёзю́р",
+      "меры"
+    ],
+    "mme": [
+      "мада́м",
+      "сокр. madame; госпожа"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; tout au monde — всё на свете"
+    ],
+    "murmurant": [
+      "мюрмюра́̃",
+      "бормоча"
+    ],
+    "médecins": [
+      "мэдсэ́̃",
+      "врачи"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nous": [
+      "ну́",
+      "мы; нам"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый"
+    ],
+    "nécessaire": [
+      "несесэ́р",
+      "необходимый"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "через; по"
+    ],
+    "partis": [
+      "парти́",
+      "ушедшие"
+    ],
+    "perdit": [
+      "пэрди́",
+      "потеряла"
+    ],
+    "permettez": [
+      "пэрмете́",
+      "позволите"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policière": [
+      "полисье́р",
+      "полицейская"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "принять"
+    ],
+    "prie": [
+      "при́",
+      "прошу"
+    ],
+    "proprette": [
+      "пропрэ́т",
+      "опрятная"
+    ],
+    "provient": [
+      "провье́̃",
+      "происходит"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "puis": [
+      "пюи́",
+      "потом"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что в"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; чем"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которая; кто"
+    ],
+    "quitta": [
+      "кита́",
+      "покинула"
+    ],
+    "quittaient": [
+      "китэ́",
+      "покидали"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "rapport": [
+      "рапо́р",
+      "рапорт, отчёт"
+    ],
+    "refermée": [
+      "рёфэрме́",
+      "закрытая вновь"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "вновь принять"
+    ],
+    "reviendrai": [
+      "рёвье́̃дрэ",
+      "вернусь"
+    ],
+    "s'habilla": [
+      "сабийа́",
+      "оделась"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savons": [
+      "саво́̃",
+      "знаем"
+    ],
+    "science": [
+      "сья́̃с",
+      "наука"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется"
+    ],
+    "ses": [
+      "сэ́",
+      "её"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soixantaine": [
+      "суаса̃тэ́н",
+      "около шестидесяти"
+    ],
+    "son": [
+      "со́̃",
+      "её; свой"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "sourire": [
+      "сури́р",
+      "улыбка"
+    ],
+    "supplia": [
+      "сюпли́а",
+      "умоляла"
+    ],
+    "tard": [
+      "та́р",
+      "поздно; plus tard — позже"
+    ],
+    "tous": [
+      "ту́",
+      "все"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "trouver": [
+      "труве́",
+      "найти"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "utile": [
+      "юти́ль",
+      "полезный"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; aller + инф. — собираюсь"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voulez-vous": [
+      "вулэву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вас"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "indispensable",
+      "pronunciation": "э̃диспа̃са́бль",
+      "translation": "обязательный",
+      "reversePrompt": "Обязательный, необходимый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "indispensable"
+    },
+    {
+      "original": "nécessaire",
+      "pronunciation": "несесэ́р",
+      "translation": "необходимый",
+      "reversePrompt": "Необходимый, нужный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "nécessaire"
+    },
+    {
+      "original": "dépérit",
+      "pronunciation": "депери́",
+      "translation": "чахнет",
+      "reversePrompt": "Чахнет, угасает; глагол dépérir, третье лицо единственного числа, настоящее время.",
+      "reverseAnswer": "dépérit"
+    },
+    {
+      "original": "victime",
+      "pronunciation": "викти́м",
+      "translation": "жертва",
+      "reversePrompt": "Жертва, пострадавший; существительное женского рода, единственное число.",
+      "reverseAnswer": "victime"
+    },
+    {
+      "original": "découverte",
+      "pronunciation": "декуве́рт",
+      "translation": "открытие",
+      "reversePrompt": "Открытие, находка; существительное женского рода, единственное число.",
+      "reverseAnswer": "découverte"
+    },
+    {
+      "original": "agonisait",
+      "pronunciation": "агонизэ́",
+      "translation": "умирала",
+      "reversePrompt": "Умирала, была при смерти; глагол agoniser, третье лицо единственного числа, imparfait.",
+      "reverseAnswer": "agonisait"
+    },
+    {
+      "original": "complaisante",
+      "pronunciation": "ко̃плезя́̃т",
+      "translation": "услужливая",
+      "reversePrompt": "Услужливая, любезная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "complaisante"
+    },
+    {
+      "original": "proprette",
+      "pronunciation": "пропрэ́т",
+      "translation": "опрятная",
+      "reversePrompt": "Опрятная, аккуратная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "proprette"
+    },
+    {
+      "original": "refermée",
+      "pronunciation": "рёфэрме́",
+      "translation": "закрытая вновь",
+      "reversePrompt": "Закрытая вновь, затворённая; причастие женского рода, единственное число (refermer).",
+      "reverseAnswer": "refermée"
+    },
+    {
+      "original": "maintien",
+      "pronunciation": "мэ̃тье́̃",
+      "translation": "осанка",
+      "reversePrompt": "Осанка, манера держаться; существительное мужского рода, единственное число.",
+      "reverseAnswer": "maintien"
+    }
+  ],
+  "editorialExceptions": []
+}
