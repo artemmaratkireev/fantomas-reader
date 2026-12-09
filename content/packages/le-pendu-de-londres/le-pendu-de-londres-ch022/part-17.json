@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 17,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 21724,
+    "end": 22934
+  },
+  "connectionNotes": [
+    "qui viennent parfois lui rendre visite, ni même Nini,",
+    "nous ne souffrons d’aucun malaise. Tenez, Tom Bob,",
+    "et dire que je suis prisonnier, et qu’on me la tue,",
+    "et que je n’y puis rien.",
+    "Дэвис заканчивает объяснение: больная лежит, пьёт чистое молоко и дышит чистым воздухом, но таинственный преступник всё равно убивает её. Том Боб не верит, что нельзя найти причину, упрекает Дэвис в неумении вести расследование и требует спасти Франсуазу. Дэвис клянётся отдать за это жизнь и говорит, что Нини приближается к больной только при ней. Том Боб плачет и в отчаянии говорит, что он узник и ничего не может сделать."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "nous ne souffrons d’aucun malaise. Tenez, Tom Bob,",
+      "pronunciation": "ну́ нё́ суфро́̃ доке́̃ малэ́з. тёне́, то́м бо́б,",
+      "translation": "мы не страдаем ни от каких недомоганий. Послушайте, Том Боб,",
+      "explanation": "Nous ne souffrons d’aucun malaise — «мы не страдаем ни от какого недомогания»; tenez — «послушайте» (букв. «держите»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "vous me comprenez bien ? voilà la situation : Françoise est",
+      "pronunciation": "ву́ мё́ ко̃прёне́ бье́̃ ? вуаля́ ла́ ситюасьо́̃ : фра̃суа́з э́",
+      "translation": "вы меня понимаете? вот положение: Франсуаза сейчас",
+      "explanation": "Vous me comprenez bien — «вы меня хорошо понимаете»; voilà la situation — «вот положение»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "en ce moment dans son lit, elle n’en sort pas,",
+      "pronunciation": "а́̃ сё́ мома́̃ да́̃ со́̃ ли́, э́ль на́̃ со́р па́,",
+      "translation": "лежит в постели, не встаёт,",
+      "explanation": "En ce moment — «сейчас»; elle n’en sort pas — «она из неё не выходит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "elle ne boit que du lait qui est pur,",
+      "pronunciation": "э́ль нё́ буа́ кё́ дю́ лэ́ ки́ э́ пю́р,",
+      "translation": "пьёт только молоко, а оно чистое,",
+      "explanation": "Elle ne boit que du lait — «она пьёт только молоко» (ne… que — «только»); qui est pur — «которое чистое».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "elle ne respire qu’un air qui est pur et, pourtant,",
+      "pronunciation": "э́ль нё́ респи́р кэ́̃ э́р ки́ э́ пю́р э́, пурта́̃,",
+      "translation": "дышит только воздухом, а он чист, и всё же",
+      "explanation": "Elle ne respire qu’un air qui est pur — «она дышит только чистым воздухом»; et, pourtant — «и всё же».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "un mystérieux criminel est à l’œuvre qui la tue avec du poison…",
+      "pronunciation": "э́̃ мистерьё́ криминэ́ль э́ а́ лё́вр ки́ ла́ тю́ авэ́к дю́ пуазо́̃…",
+      "translation": "действует таинственный преступник, который убивает её ядом…",
+      "explanation": "Un mystérieux criminel est à l’œuvre — «действует таинственный преступник»; qui la tue — «который её убивает».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— C’est fou, mistress Davis, c’est impossible. — Cela est, Tom Bob…",
+      "pronunciation": "— сэ́ фу́, мистрэ́с дави́с, сэ́ э̃поси́бль. — сёла́ э́, то́м бо́б…",
+      "translation": "— Это безумие, миссис Дэвис, это невозможно. — Это так, Том Боб…",
+      "explanation": "C’est fou — «это безумие»; cela est — «это так, это факт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Non, non, et non, il y a quelque chose",
+      "pronunciation": "— но́̃, но́̃, э́ но́̃, и́ль и́ а́ кэ́лк шо́з",
+      "translation": "— Нет, нет и нет, есть кое-что,",
+      "explanation": "Non, non, et non — «нет, нет и нет»; il y a quelque chose — «есть кое-что»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que vous n’avez pas su voir, mistress Davis…",
+      "pronunciation": "кё́ ву́ наве́ па́ сю́ вуа́р, мистрэ́с дави́с…",
+      "translation": "чего вы не сумели увидеть, миссис Дэвис…",
+      "explanation": "Que vous n’avez pas su voir — «чего вы не сумели увидеть» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Je passe mon temps à chercher. — Sans rien trouver ?",
+      "pronunciation": "— жё́ па́с мо́̃ та́̃ а́ шэрше́. — са́̃ рье́̃ труве́ ?",
+      "translation": "— Я всё время ищу. — И ничего не находите?",
+      "explanation": "Je passe mon temps à chercher — «я всё время ищу»; sans rien trouver — «ничего не находя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Sans rien trouver. — Ah ! vous ne savez pas enquêter alors.",
+      "pronunciation": "— са́̃ рье́̃ труве́. — а́ ! ву́ нё́ саве́ па́ а̃кете́ ало́р.",
+      "translation": "— Ничего не нахожу. — Ах! значит, вы не умеете вести расследование.",
+      "explanation": "Vous ne savez pas enquêter — «вы не умеете вести расследование»; alors — «значит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Les docteurs non plus n’ont pas su… — Les docteurs sont des imbéciles,",
+      "pronunciation": "— лэ́ доктё́р но́̃ плю́ но́̃ па́ сю́… — лэ́ доктё́р со́̃ дэ́ э̃беси́л,",
+      "translation": "— Врачи тоже не сумели… — Врачи — болваны,",
+      "explanation": "Les docteurs non plus n’ont pas su — «врачи тоже не сумели»; des imbéciles — «болваны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "des ânes, mais vous, Davis, vous, vous qui appartenez à la police,",
+      "pronunciation": "дэ́ а́н, мэ́ ву́, дави́с, ву́, ву́ ки́ апартёне́ а́ ла́ поли́с,",
+      "translation": "ослы, но вы, Дэвис, вы, принадлежащая полиции,",
+      "explanation": "Vous qui appartenez à la police — «вы, принадлежащая полиции»; des ânes — «ослы» (бранно).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "vous ne pouvez pas laisser périr Françoise ? Je l’aime Françoise",
+      "pronunciation": "ву́ нё́ пуве́ па́ лесе́ пери́р фра̃суа́з ? жё́ лэ́м фра̃суа́з",
+      "translation": "не можете дать Франсуазе погибнуть? Я люблю Франсуазу,",
+      "explanation": "Vous ne pouvez pas laisser périr Françoise — «вы не можете позволить Франсуазе погибнуть»; je l’aime — «я люблю её».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "vous m’entendez ? Il faut que vous la sauviez.",
+      "pronunciation": "ву́ ма̃та̃де́ ? и́ль фо́ кё́ ву́ ла́ совье́.",
+      "translation": "вы слышите? Вы должны её спасти.",
+      "explanation": "Vous m’entendez — «вы меня слышите»; il faut que vous la sauviez — «вы должны её спасти» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Je donnerais ma vie pour cela, Tom Bob.",
+      "pronunciation": "— жё́ донрэ́ ма́ ви́ пу́р сёла́, то́м бо́б.",
+      "translation": "— Я отдала бы за это жизнь, Том Боб.",
+      "explanation": "Je donnerais ma vie — «я отдала бы жизнь» (conditionnel); pour cela — «за это».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Vous êtes certaine que Nini ? — Nini ne l’approche",
+      "pronunciation": "— ву́ э́т сэртэ́н кё́ нини́ ? — нини́ нё́ лапро́ш",
+      "translation": "— Вы уверены, что Нини?.. — Нини подходит к ней",
+      "explanation": "Vous êtes certaine que Nini — «вы уверены, что Нини…» (недосказанность); ne l’approche — «не приближается к ней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qu’en ma présence… je pousse la précaution jusqu’à faire",
+      "pronunciation": "ка́̃ ма́ преза́̃с… жё́ пу́с ла́ прекосьо́̃ жюска́ фэ́р",
+      "translation": "только при мне… я довожу осторожность до того, что вместе",
+      "explanation": "Qu’en ma présence — «только в моём присутствии» (ne… que); je pousse la précaution jusqu’à — «я довожу осторожность до того, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "avec elle le lit de Françoise… ainsi… De grosses larmes",
+      "pronunciation": "авэ́к э́ль лё́ ли́ дё́ фра̃суа́з… э̃си́… дё́ гро́с ла́рм",
+      "translation": "с ней застилаю постель Франсуазы… вот так… Крупные слёзы",
+      "explanation": "Faire le lit — «застилать постель»; ainsi — «вот так»; de grosses larmes — «крупные слёзы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "coulaient maintenant du visage amaigri de Tom Bob…",
+      "pronunciation": "кулэ́ мэ̃тёна́̃ дю́ виза́ж амэгри́ дё́ то́м бо́б…",
+      "translation": "катились по осунувшемуся лицу Тома Боба…",
+      "explanation": "Coulaient maintenant — «катились теперь»; visage amaigri — «осунувшееся лицо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Et dire, dire, râla-t-il, dans un terrible accès de désespoir,",
+      "pronunciation": "— э́ ди́р, ди́р, рала́тиль, да́̃ э́̃ тэри́бль акэ́ дё́ дезэспуа́р,",
+      "translation": "— И подумать, подумать, — простонал он в страшном приступе отчаяния,",
+      "explanation": "Râla-t-il — «простонал он» (инверсия, passé simple); accès de désespoir — «приступ отчаяния».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et dire que je suis prisonnier, et qu’on me la tue,",
+      "pronunciation": "э́ ди́р кё́ жё́ сюи́ призонье́, э́ ко́̃ мё́ ла́ тю́,",
+      "translation": "что я узник и что её убивают,",
+      "explanation": "Je suis prisonnier — «я узник»; qu’on me la tue — «что её убивают у меня»; фраза продолжается в части 18.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — имеется"
+    ],
+    "accès": [
+      "акэ́",
+      "приступ"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "air": [
+      "э́р",
+      "воздух"
+    ],
+    "alors": [
+      "ало́р",
+      "значит"
+    ],
+    "amaigri": [
+      "амэгри́",
+      "осунувшийся"
+    ],
+    "appartenez": [
+      "апартёне́",
+      "принадлежите"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "boit": [
+      "буа́",
+      "пьёт"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "уверенная"
+    ],
+    "chercher": [
+      "шэрше́",
+      "искать"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "comprenez": [
+      "ко̃прёне́",
+      "понимаете"
+    ],
+    "coulaient": [
+      "кулэ́",
+      "катились"
+    ],
+    "criminel": [
+      "криминэ́ль",
+      "преступник"
+    ],
+    "d'aucun": [
+      "доке́̃",
+      "de + aucun; ни от какого"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dire": [
+      "ди́р",
+      "сказать; подумать"
+    ],
+    "docteurs": [
+      "доктё́р",
+      "доктора"
+    ],
+    "donnerais": [
+      "донрэ́",
+      "отдал бы"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désespoir": [
+      "дезэспуа́р",
+      "отчаяние"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enquêter": [
+      "а̃кете́",
+      "вести расследование"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fou": [
+      "фу́",
+      "безумный"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "grosses": [
+      "гро́с",
+      "крупные"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "imbéciles": [
+      "э̃беси́л",
+      "болваны"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'aime": [
+      "лэ́м",
+      "l’ + aime; люблю её"
+    ],
+    "l'approche": [
+      "лапро́ш",
+      "l’ + approche; приближается к ней"
+    ],
+    "l'œuvre": [
+      "лё́вр",
+      "l’ + œuvre; за работой; à l’œuvre — в действии"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лесе́",
+      "позволить"
+    ],
+    "lait": [
+      "лэ́",
+      "молоко"
+    ],
+    "larmes": [
+      "ла́рм",
+      "слёзы"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lit": [
+      "ли́",
+      "кровать"
+    ],
+    "m'entendez": [
+      "ма̃та̃де́",
+      "меня слышите"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malaise": [
+      "малэ́з",
+      "недомогание"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент; en ce moment — сейчас"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mystérieux": [
+      "мистерьё́",
+      "таинственный"
+    ],
+    "n'avez": [
+      "наве́",
+      "ne + avez; не имеете"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … оттуда"
+    ],
+    "n'ont": [
+      "но́̃",
+      "ne + ont; не имеют"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passe": [
+      "па́с",
+      "провожу"
+    ],
+    "plus": [
+      "плю́",
+      "больше; non plus — тоже не"
+    ],
+    "poison": [
+      "пуазо́̃",
+      "яд"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "pour": [
+      "пу́р",
+      "за; для"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "pousse": [
+      "пу́с",
+      "довожу; pousser — толкать"
+    ],
+    "pouvez": [
+      "пуве́",
+      "можете"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "précaution": [
+      "прекосьо́̃",
+      "осторожность"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "pur": [
+      "пю́р",
+      "чистый"
+    ],
+    "périr": [
+      "пери́р",
+      "погибнуть"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; только в"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что кто-то"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; ne … qu’un — только один"
+    ],
+    "que": [
+      "кё́",
+      "что; ne … que — только"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-то"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "respire": [
+      "респи́р",
+      "дышит"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "râla-t-il": [
+      "рала́тиль",
+      "простонал он"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauviez": [
+      "совье́",
+      "спасли (subjonctif)"
+    ],
+    "savez": [
+      "саве́",
+      "умеете; знаете"
+    ],
+    "situation": [
+      "ситюасьо́̃",
+      "положение"
+    ],
+    "son": [
+      "со́̃",
+      "её; свой"
+    ],
+    "sont": [
+      "со́̃",
+      "суть, являются"
+    ],
+    "sort": [
+      "со́р",
+      "выходит"
+    ],
+    "souffrons": [
+      "суфро́̃",
+      "страдаем"
+    ],
+    "su": [
+      "сю́",
+      "сумели; причастие savoir"
+    ],
+    "suis": [
+      "сюи́",
+      "есть; я"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tenez": [
+      "тёне́",
+      "послушайте; держите"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "trouver": [
+      "труве́",
+      "найти"
+    ],
+    "tue": [
+      "тю́",
+      "убивает"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — имеется"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ânes": [
+      "а́н",
+      "ослы"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "souffrons",
+      "pronunciation": "суфро́̃",
+      "translation": "страдаем",
+      "reversePrompt": "Страдаем, терпим; глагол souffrir, первое лицо множественного числа, настоящее время.",
+      "reverseAnswer": "souffrons"
+    },
+    {
+      "original": "malaise",
+      "pronunciation": "малэ́з",
+      "translation": "недомогание",
+      "reversePrompt": "Недомогание, дурнота; существительное мужского рода, единственное число.",
+      "reverseAnswer": "malaise"
+    },
+    {
+      "original": "mystérieux",
+      "pronunciation": "мистерьё́",
+      "translation": "таинственный",
+      "reversePrompt": "Таинственный, загадочный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "mystérieux"
+    },
+    {
+      "original": "criminel",
+      "pronunciation": "криминэ́ль",
+      "translation": "преступник",
+      "reversePrompt": "Преступник, злодей; существительное мужского рода, единственное число.",
+      "reverseAnswer": "criminel"
+    },
+    {
+      "original": "enquêter",
+      "pronunciation": "а̃кете́",
+      "translation": "вести расследование",
+      "reversePrompt": "Вести расследование, дознаваться; инфинитив.",
+      "reverseAnswer": "enquêter"
+    },
+    {
+      "original": "imbéciles",
+      "pronunciation": "э̃беси́л",
+      "translation": "болваны",
+      "reversePrompt": "Болваны, глупцы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "imbéciles"
+    },
+    {
+      "original": "appartenez",
+      "pronunciation": "апартёне́",
+      "translation": "принадлежите",
+      "reversePrompt": "Принадлежите, относитесь; глагол appartenir, второе лицо множественного числа, настоящее время.",
+      "reverseAnswer": "appartenez"
+    },
+    {
+      "original": "amaigri",
+      "pronunciation": "амэгри́",
+      "translation": "осунувшийся",
+      "reversePrompt": "Осунувшийся, исхудавший; причастие мужского рода, единственное число (amaigrir).",
+      "reverseAnswer": "amaigri"
+    },
+    {
+      "original": "désespoir",
+      "pronunciation": "дезэспуа́р",
+      "translation": "отчаяние",
+      "reversePrompt": "Отчаяние, безнадёжность; существительное мужского рода, единственное число.",
+      "reverseAnswer": "désespoir"
+    },
+    {
+      "original": "prisonnier",
+      "pronunciation": "призонье́",
+      "translation": "узник",
+      "reversePrompt": "Узник, заключённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "prisonnier"
+    }
+  ],
+  "editorialExceptions": []
+}
