@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch022",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/22-le-pacte-des-seigneurs.fr.md",
+    "sha256": "f73714e886e5ee5404137768a6b3373045acb43dccc63b1880dfd463e2034bb4",
+    "start": 14820,
+    "end": 16199
+  },
+  "connectionNotes": [
+    "— Ah ! c’est horrible ! c’est épouvantable s’écria-t-elle… nous sommes trop malheureuses.",
+    "Françoise empoisonnée… non, je n’y puis croire. Cela ne peut pas être.",
+    "et le scrupule à n’ouvrir ces bouteilles, vous et votre infirmière,",
+    "qu’en présence l’une de l’autre.",
+    "Нини в отчаянии не хочет верить в отравление Франсуазы. Врач успокаивает её и рассуждает: больная уже несколько дней, но состояние не меняется, значит, возможно хроническое отравление вредной пищей. Однако это кажется невозможным: Франсуаза по предписанию питается только чистым молоком, присылаемым с фермы в запечатанных бутылках, которые открывают только Нини и сиделка вместе."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Françoise empoisonnée… non, je n’y puis croire. Cela ne peut pas être.",
+      "pronunciation": "фра̃суа́з а̃пуазоне́… но́̃, жё́ ни́ пюи́ круа́р. сёла́ нё́ пё́ па́ э́тр.",
+      "translation": "Франсуаза отравлена… нет, я не могу в это поверить. Этого не может быть.",
+      "explanation": "Je n’y puis croire — «я не могу этому поверить» (puis — книжная форма pouvoir); cela ne peut pas être — «этого не может быть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Et puis, qui donc aurait pu l’empoisonner ? Il faut donc",
+      "pronunciation": "э́ пюи́, ки́ до́̃к орэ́ пю́ ла̃пуазоне́ ? и́ль фо́ до́̃к",
+      "translation": "И потом, кто бы мог её отравить? Значит,",
+      "explanation": "Qui donc aurait pu l’empoisonner — «кто же мог бы её отравить» (conditionnel passé); il faut donc que — «значит, надо, чтобы» (продолжение дальше).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que la fatalité s’acharne sur elle… c’est à devenir folle.",
+      "pronunciation": "кё́ ла́ фаталите́ саша́рн сю́р э́ль… сэ́ а́ дёвёни́р фо́ль.",
+      "translation": "судьба так преследует её… можно сойти с ума.",
+      "explanation": "La fatalité s’acharne sur elle — «судьба преследует её»; c’est à devenir folle — «можно сойти с ума».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Calmez-vous, mademoiselle, calmez-vous. Rien n’est encore désespéré. Je vous disais donc,",
+      "pronunciation": "— калмэву́, мадмуазэ́ль, калмэву́. рье́̃ нэ́ а̃ко́р дезэспере́. жё́ ву́ дизэ́ до́̃к,",
+      "translation": "— Успокойтесь, мадемуазель, успокойтесь. Ещё не всё потеряно. Я говорил, что",
+      "explanation": "Calmez-vous — «успокойтесь»; rien n’est encore désespéré — «ещё ничто не безнадёжно»; je vous disais donc — «я говорил, значит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "que mes collègues et moi pensions à un empoisonnement…",
+      "pronunciation": "кё́ мэ́ колэ́г э́ муа́ па̃сьо́̃ а́ э́̃ а̃пуазонма́̃…",
+      "translation": "мои коллеги и я подозревали отравление…",
+      "explanation": "Mes collègues et moi pensions à un empoisonnement — «мои коллеги и я думали об отравлении» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Mais étant donné que votre amie est malade depuis plusieurs jours,",
+      "pronunciation": "мэ́ эта́̃ доне́ кё́ во́тр ами́ э́ мала́д дёпюи́ плюзьё́р жу́р,",
+      "translation": "Но, поскольку ваша подруга больна уже несколько дней,",
+      "explanation": "Étant donné que — «поскольку, ввиду того что»; depuis plusieurs jours — «уже несколько дней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "une chose me surprend, c’est que cet empoisonnement ait encore des effets.",
+      "pronunciation": "ю́н шо́з мё́ сюпра́̃, сэ́ кё́ сэ́т а̃пуазонма́̃ э́ а̃ко́р дэ́ зэфэ́.",
+      "translation": "меня удивляет одно: это отравление всё ещё даёт последствия.",
+      "explanation": "Une chose me surprend — «одно меня удивляет»; ait encore des effets — «всё ещё оказывает действие» (subjonctif после c’est que… — «то, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "S’il résultait d’aliments toxiques absorbés il y a quelque temps,",
+      "pronunciation": "си́ль резюльтэ́ далима́̃ токси́к абсорбе́ и́ль и́ а́ кэ́лк та́̃,",
+      "translation": "Если бы оно было вызвано ядовитой пищей, съеденной некоторое время назад,",
+      "explanation": "S’il résultait d’aliments toxiques — «если бы оно происходило от ядовитых продуктов»; il y a quelque temps — «некоторое время назад».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "cet empoisonnement aurait eu son issue déjà… Votre amie serait guérie ou…",
+      "pronunciation": "сэ́т а̃пуазонма́̃ орэ́ ю́ со́̃ иссю́ деже́… во́тр ами́ сёрэ́ гери́ у́…",
+      "translation": "отравление уже имело бы исход… Ваша подруга была бы здорова или…",
+      "explanation": "Aurait eu son issue — «имело бы свой исход» (conditionnel passé); serait guérie ou… — «была бы здорова или…» (недосказанность).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Ah ! mon Dieu ! — Or, reprit le docteur, la malade",
+      "pronunciation": "— а́ ! мо́̃ дьё́ ! — о́р, рёпри́ лё́ доктё́р, ла́ мала́д",
+      "translation": "— Ах, Боже мой! — Однако, — продолжил доктор, — больная",
+      "explanation": "Or, reprit le docteur — «однако, продолжил доктор» (or — «а между тем»); Ah ! mon Dieu ! — «ах, Боже мой!».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "ne va ni mieux, ni moins bien… son état est stationnaire…",
+      "pronunciation": "нё́ ва́ ни́ мьё́, ни́ муэ́̃ бье́̃… со́̃ эта́ э́ стасьонэ́р…",
+      "translation": "ни лучше, ни хуже… её состояние стабильное…",
+      "explanation": "Ne va ni mieux, ni moins bien — «ни лучше, ни хуже»; son état est stationnaire — «её состояние стабильно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Cela semblerait indiquer un empoisonnement chronique, une ingestion répétée",
+      "pronunciation": "сёла́ са̃блёрэ́ э̃дике́ э́̃ а̃пуазонма́̃ крони́к, ю́н э̃жэстьо́̃ репете́",
+      "translation": "Это указывало бы на хроническое отравление, на повторный приём",
+      "explanation": "Cela semblerait indiquer — «это, казалось бы, указывало на» (conditionnel); empoisonnement chronique — «хроническое отравление».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "d’aliments nuisibles. Mais cela est inadmissible, d’autre part,",
+      "pronunciation": "далима́̃ нюизи́бль. мэ́ сёла́ э́ инадмиси́бль, до́тр па́р,",
+      "translation": "вредной пищи. Но это недопустимо, с другой стороны,",
+      "explanation": "Une ingestion répétée d’aliments nuisibles — «повторный приём вредной пищи»; cela est inadmissible — «это недопустимо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "puisque, j’en ai eu l’assurance encore par votre infirmière,",
+      "pronunciation": "пюи́ск, жа́̃ э́ ю́ ласюра́̃с а̃ко́р па́р во́тр э̃фирмье́р,",
+      "translation": "поскольку я снова убедился в этом от вашей сиделки,",
+      "explanation": "J’en ai eu l’assurance — «я получил в этом уверенность»; par votre infirmière — «от вашей сиделки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "sur les conseils, sur les ordres même du médecin",
+      "pronunciation": "сю́р лэ́ ко̃сэ́й, сю́р лэ́ о́рдр мэ́м дю́ мэдсэ́̃",
+      "translation": "по советам, по приказу самого врача,",
+      "explanation": "Sur les conseils, sur les ordres — «по советам, по распоряжениям»; même du médecin — «самого врача».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "que vous avez appelé en premier, Mme Françoise",
+      "pronunciation": "кё́ ву́ аве́ апле́ а́̃ прёмье́, мада́м фра̃суа́з",
+      "translation": "которого вы позвали первым, госпожа Франсуаза",
+      "explanation": "Que vous avez appelé en premier — «которого вы позвали первым»; Mme — сокращение от madame.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ne se nourrit, en ce moment, rigoureusement, que de lait pur,",
+      "pronunciation": "нё́ сё́ нури́, а́̃ сё́ мома́̃, ригурёзма́̃, кё́ дё́ лэ́ пю́р,",
+      "translation": "в настоящее время питается строго только чистым молоком,",
+      "explanation": "Ne se nourrit… que de lait pur — «питается только чистым молоком» (ne… que — «только»); rigoureusement — «строго».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "de lait qui vous est envoyé directement par une ferme,",
+      "pronunciation": "дё́ лэ́ ки́ ву́ э́ а̃вуайе́ дирэктма́̃ па́р ю́н фэ́рм,",
+      "translation": "молоком, которое вам присылают прямо с фермы,",
+      "explanation": "Envoyé directement par une ferme — «присланное прямо с фермы»; vous est envoyé — «вам присылают».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "en litres cachetés, de lait qui ne peut pas être empoisonné,",
+      "pronunciation": "а́̃ ли́тр каште́, дё́ лэ́ ки́ нё́ пё́ па́ э́тр а̃пуазоне́,",
+      "translation": "в запечатанных литрах, молоком, которое не может быть отравлено,",
+      "explanation": "En litres cachetés — «в запечатанных литрах»; ne peut pas être empoisonné — «не может быть отравлено».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "de lait qui ne peut pas être mélangé de poison,",
+      "pronunciation": "дё́ лэ́ ки́ нё́ пё́ па́ э́тр мела̃же́ дё́ пуазо́̃,",
+      "translation": "молоком, в которое нельзя подмешать яд,",
+      "explanation": "Mélangé de poison — «смешанное с ядом»; ne peut pas être — «не может быть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "même dans votre entourage, puisque vous poussez la précaution",
+      "pronunciation": "мэ́м да́̃ во́тр а̃тура́ж, пюи́ск ву́ пусэ́ ла́ прекосьо́̃",
+      "translation": "даже в вашем окружении, поскольку вы доводите осторожность",
+      "explanation": "Même dans votre entourage — «даже в вашем окружении»; vous poussez la précaution — «вы доводите осторожность (до крайности)»; фраза продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et le scrupule à n’ouvrir ces bouteilles, vous et votre infirmière,",
+      "pronunciation": "э́ лё́ скрюпю́ль а́ нуври́р сэ́ бутэ́й, ву́ э́ во́тр э̃фирмье́р,",
+      "translation": "и щепетильность до того, что открываете эти бутылки, вы и ваша сиделка,",
+      "explanation": "Et le scrupule à n’ouvrir ces bouteilles — «и щепетильность до того, что открываете эти бутылки»; vous et votre infirmière — «вы и ваша сиделка».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — назад"
+    ],
+    "absorbés": [
+      "абсорбе́",
+      "употреблённые"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "ait": [
+      "э́",
+      "имел бы (subjonctif)"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "appelé": [
+      "апле́",
+      "позвали"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; вспомогательный глагол"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bouteilles": [
+      "бутэ́й",
+      "бутылки"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cachetés": [
+      "каште́",
+      "запечатанные"
+    ],
+    "calmez-vous": [
+      "калмэву́",
+      "успокойтесь"
+    ],
+    "ce": [
+      "сё́",
+      "этот; en ce moment — в настоящее время"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "chronique": [
+      "крони́к",
+      "хронический"
+    ],
+    "collègues": [
+      "колэ́г",
+      "коллеги"
+    ],
+    "conseils": [
+      "ко̃сэ́й",
+      "советы"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "d'aliments": [
+      "далима́̃",
+      "de + aliments; от продуктов"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; другой"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, уже"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devenir": [
+      "дёвёни́р",
+      "становиться; c’est à devenir folle — можно сойти с ума"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "directement": [
+      "дирэктма́̃",
+      "прямо"
+    ],
+    "disais": [
+      "дизэ́",
+      "говорил"
+    ],
+    "docteur": [
+      "доктё́р",
+      "доктор"
+    ],
+    "donc": [
+      "до́̃к",
+      "значит; же"
+    ],
+    "donné": [
+      "доне́",
+      "данный"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déjà": [
+      "деже́",
+      "уже"
+    ],
+    "désespéré": [
+      "дезэспере́",
+      "безнадёжный"
+    ],
+    "effets": [
+      "эфэ́",
+      "последствия"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonnement": [
+      "а̃пуазонма́̃",
+      "отравление"
+    ],
+    "empoisonné": [
+      "а̃пуазоне́",
+      "отравленный"
+    ],
+    "empoisonnée": [
+      "а̃пуазоне́",
+      "отравленная"
+    ],
+    "en": [
+      "а́̃",
+      "в; en premier — первым"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entourage": [
+      "а̃тура́ж",
+      "окружение"
+    ],
+    "envoyé": [
+      "а̃вуайе́",
+      "присылаемое"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел; причастие avoir"
+    ],
+    "fatalité": [
+      "фаталите́",
+      "рок, судьба"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "ferme": [
+      "фэ́рм",
+      "ферма"
+    ],
+    "folle": [
+      "фо́ль",
+      "безумная"
+    ],
+    "françoise": [
+      "фра̃суа́з",
+      "Франсуаза"
+    ],
+    "guérie": [
+      "гери́",
+      "исцелённая"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "inadmissible": [
+      "инадмиси́бль",
+      "недопустимый"
+    ],
+    "indiquer": [
+      "э̃дике́",
+      "указывать"
+    ],
+    "infirmière": [
+      "э̃фирмье́р",
+      "сиделка"
+    ],
+    "ingestion": [
+      "э̃жэстьо́̃",
+      "приём внутрь"
+    ],
+    "issue": [
+      "иссю́",
+      "исход"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я об этом"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'assurance": [
+      "ласюра́̃с",
+      "l’ + assurance; уверенность"
+    ],
+    "l'empoisonner": [
+      "ла̃пуазоне́",
+      "l’ + empoisonner; отравить её"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lait": [
+      "лэ́",
+      "молоко"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "litres": [
+      "ли́тр",
+      "литры"
+    ],
+    "mademoiselle": [
+      "мадмуазэ́ль",
+      "мадемуазель"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malade": [
+      "мала́д",
+      "больная"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "mme": [
+      "мада́м",
+      "сокр. madame; госпожа"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "médecin": [
+      "мэдсэ́̃",
+      "врач"
+    ],
+    "mélangé": [
+      "мела̃же́",
+      "смешанное"
+    ],
+    "même": [
+      "мэ́м",
+      "самый; даже"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'ouvrir": [
+      "нуври́р",
+      "ne + ouvrir; не открывать"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не … этому"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "ni": [
+      "ни́",
+      "ни"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nourrit": [
+      "нури́",
+      "питается; se nourrir — питаться"
+    ],
+    "nuisibles": [
+      "нюизи́бль",
+      "вредные"
+    ],
+    "or": [
+      "о́р",
+      "однако"
+    ],
+    "ordres": [
+      "о́рдр",
+      "приказы"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "через; от"
+    ],
+    "part": [
+      "па́р",
+      "часть; d’autre part — с другой стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensions": [
+      "па̃сьо́̃",
+      "думали"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "poison": [
+      "пуазо́̃",
+      "яд"
+    ],
+    "poussez": [
+      "пусэ́",
+      "доводите; pousser — толкать"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый"
+    ],
+    "précaution": [
+      "прекосьо́̃",
+      "осторожность"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "puis": [
+      "пюи́",
+      "потом; je n’y puis croire — не могу этому поверить"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку"
+    ],
+    "pur": [
+      "пю́р",
+      "чистый"
+    ],
+    "que": [
+      "кё́",
+      "что; чтобы"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "некоторый"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "rigoureusement": [
+      "ригурёзма́̃",
+      "строго"
+    ],
+    "répétée": [
+      "репете́",
+      "повторяемая"
+    ],
+    "résultait": [
+      "резюльтэ́",
+      "происходил"
+    ],
+    "s'acharne": [
+      "саша́рн",
+      "se + acharne; преследует"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если он"
+    ],
+    "scrupule": [
+      "скрюпю́ль",
+      "щепетильность"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semblerait": [
+      "са̃блёрэ́",
+      "казалось бы"
+    ],
+    "serait": [
+      "сёрэ́",
+      "была бы"
+    ],
+    "son": [
+      "со́̃",
+      "его; свой"
+    ],
+    "stationnaire": [
+      "стасьонэ́р",
+      "стабильный"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surprend": [
+      "сюпра́̃",
+      "удивляет"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "toxiques": [
+      "токси́к",
+      "ядовитые"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va": [
+      "ва́",
+      "идёт; ne va ni mieux — не лучше"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы; вам"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — назад"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étant": [
+      "эта́̃",
+      "будучи; étant donné que — поскольку"
+    ],
+    "état": [
+      "эта́",
+      "состояние"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "fatalité",
+      "pronunciation": "фаталите́",
+      "translation": "рок",
+      "reversePrompt": "Рок, судьба; существительное женского рода, единственное число.",
+      "reverseAnswer": "fatalité"
+    },
+    {
+      "original": "désespéré",
+      "pronunciation": "дезэспере́",
+      "translation": "безнадёжный",
+      "reversePrompt": "Безнадёжный, отчаянный; причастие мужского рода, единственное число (désespérer).",
+      "reverseAnswer": "désespéré"
+    },
+    {
+      "original": "stationnaire",
+      "pronunciation": "стасьонэ́р",
+      "translation": "стабильный",
+      "reversePrompt": "Стабильный, не меняющийся; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "stationnaire"
+    },
+    {
+      "original": "chronique",
+      "pronunciation": "крони́к",
+      "translation": "хронический",
+      "reversePrompt": "Хронический, затяжной; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "chronique"
+    },
+    {
+      "original": "ingestion",
+      "pronunciation": "э̃жэстьо́̃",
+      "translation": "приём внутрь",
+      "reversePrompt": "Приём внутрь, проглатывание; существительное женского рода, единственное число.",
+      "reverseAnswer": "ingestion"
+    },
+    {
+      "original": "nuisibles",
+      "pronunciation": "нюизи́бль",
+      "translation": "вредные",
+      "reversePrompt": "Вредные, пагубные; прилагательное общего рода, множественное число.",
+      "reverseAnswer": "nuisibles"
+    },
+    {
+      "original": "inadmissible",
+      "pronunciation": "инадмиси́бль",
+      "translation": "недопустимый",
+      "reversePrompt": "Недопустимый, неприемлемый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "inadmissible"
+    },
+    {
+      "original": "rigoureusement",
+      "pronunciation": "ригурёзма́̃",
+      "translation": "строго",
+      "reversePrompt": "Строго, неукоснительно; наречие.",
+      "reverseAnswer": "rigoureusement"
+    },
+    {
+      "original": "cachetés",
+      "pronunciation": "каште́",
+      "translation": "запечатанные",
+      "reversePrompt": "Запечатанные, опломбированные; причастие мужского рода, множественное число (cacheter).",
+      "reverseAnswer": "cachetés"
+    },
+    {
+      "original": "entourage",
+      "pronunciation": "а̃тура́ж",
+      "translation": "окружение",
+      "reversePrompt": "Окружение, близкие; существительное мужского рода, единственное число.",
+      "reverseAnswer": "entourage"
+    }
+  ],
+  "editorialExceptions": []
+}
