@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 4639,
+    "end": 5692
+  },
+  "connectionNotes": [
+    "vous vous devrez de me servir…",
+    "— Fantômas, ne me confiez pas vos secrets,",
+    "Fantômas précipita ses aveux.",
+    "Il raconta au policier comment il s’était emparé du journaliste,",
+    "Жюв отказывается стать сообщником Фантомаса, даже ради Фандора. Фантомас просит выслушать его без задней мысли, клянётся словом бандита, что скажет правду, и просит лишь о том, что Жюв сможет выполнить. Он говорит, что у Жюва одна привязанность — Фандор, и что он дал бы средства его спасти, но не может; на вопрос, что он сделал с журналистом, Фантомас просит выслушать и начинает признания."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Fantômas, ne me confiez pas vos secrets,",
+      "pronunciation": "— фа̃тома́, нё́ мё́ ко̃фье́ па́ во́ сёкрэ́,",
+      "translation": "— Фантомас, не доверяйте мне ваших тайн,",
+      "explanation": "Ne me confiez pas — «не доверяйте мне» (отрицательный императив); secrets — «тайны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "si vous pensez qu’en me les confiant, vous puissiez m’entraîner à devenir votre complice.",
+      "pronunciation": "си́ ву́ па̃се́ ка́̃ мё́ лэ́ ко̃фья́̃, ву́ пюисье́ ма̃трэне́ а́ дёвни́р во́тр ко̃пли́с.",
+      "translation": "если вы думаете, что, доверяя их мне, сможете сделать меня вашим сообщником.",
+      "explanation": "Si vous pensez qu’en me les confiant — «если вы думаете, что, доверяя их мне»; vous puissiez — «вы могли бы» (subjonctif после отрицательного смысла).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Loyalement, je vous le répète, pas même dans l’espoir de vous tenir à merci,",
+      "pronunciation": "луаялёма́̃, жё́ ву́ лё́ репэ́т, па́ мэ́м да́̃ лэспуа́р дё́ ву́ тёни́р а́ мэрси́,",
+      "translation": "Честно, повторяю вам, даже в надежде держать вас в своей власти,",
+      "explanation": "Je vous le répète — «повторяю вам»; tenir à merci — «держать в своей власти»; loyalement — «честно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "je n’accepterai de contribuer…",
+      "pronunciation": "жё́ наксэптрэ́ дё́ ко̃трибюе́…",
+      "translation": "я не соглашусь содействовать…",
+      "explanation": "Je n’accepterai de contribuer — «я не соглашусь содействовать» (futur); конец реплики Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Non non… ne me parlez pas ainsi, Juve.",
+      "pronunciation": "— но́̃ но́̃… нё́ мё́ парле́ па́ э̃си́, жю́в.",
+      "translation": "— Нет-нет… не говорите так, Жюв.",
+      "explanation": "Non non… ne me parlez pas ainsi — «нет-нет… не говорите так» (императив с отрицанием).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Les minutes sont trop graves. Écoutez-moi, sans arrière-pensée.",
+      "pronunciation": "лэ́ мину́т со́̃ тро́ гра́в. екутемуа́, са́̃ арьэрпа̃се́.",
+      "translation": "Минуты слишком серьёзны. Выслушайте меня без задней мысли.",
+      "explanation": "Les minutes sont trop graves — «минуты слишком серьёзны»; sans arrière-pensée — «без задней мысли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Vous avez ma parole de bandit que je vais vous dire la vérité,",
+      "pronunciation": "ву́ заве́ ма́ паро́ль дё́ ба̃ди́ кё́ жё́ вэ́ ву́ ди́р ла́ верите́,",
+      "translation": "Даю вам слово бандита, что скажу вам правду,",
+      "explanation": "Ma parole de bandit — «слово бандита»; je vais vous dire — «я собираюсь сказать вам» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et c’est de Fandor que je veux vous parler…",
+      "pronunciation": "э́ сэ́ дё́ фа̃до́р кё́ жё́ вё́ ву́ парле́…",
+      "translation": "и я хочу говорить с вами о Фандоре…",
+      "explanation": "C’est de Fandor que je veux vous parler — «именно о Фандоре я хочу с вами говорить» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "mais je ne veux rien vous demander, encore une fois,",
+      "pronunciation": "мэ́ жё́ нё́ вё́ рье́̃ ву́ дёма̃де́, а̃ко́р ю́н фуа́,",
+      "translation": "но я ничего не хочу просить у вас, ещё раз,",
+      "explanation": "Je ne veux rien vous demander — «я ничего не хочу просить у вас»; encore une fois — «ещё раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que vous ne puissiez faire…",
+      "pronunciation": "кё́ ву́ нё́ пюисье́ фэ́р…",
+      "translation": "чего вы не могли бы сделать…",
+      "explanation": "Que vous ne puissiez faire — «чего вы не могли бы сделать» (subjonctif); ne без отрицания — литературное.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Parlez… parlez donc…",
+      "pronunciation": "— парле́… парле́ до́̃к…",
+      "translation": "— Говорите… говорите же…",
+      "explanation": "Parlez donc — «говорите же» (donc усиливает просьбу).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Juve, déclarait gravement Fantômas, vous avez sur terre une affection, une seule, Fandor.",
+      "pronunciation": "— жю́в, деклярэ́ гравма́̃ фа̃тома́, ву́ заве́ сю́р тэ́р ю́н афэксьо́̃, ю́н сё́ль, фа̃до́р.",
+      "translation": "— Жюв, — серьёзно заявил Фантомас, — на земле у вас одна привязанность, единственная — Фандор.",
+      "explanation": "Déclarait gravement — «серьёзно заявлял»; sur terre — «на земле»; une seule — «единственная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Juve, vous ne savez pas ce qu’est devenu votre ami,",
+      "pronunciation": "жю́в, ву́ нё́ саве́ па́ сё́ кэ́ дёвню́ во́тр ами́,",
+      "translation": "Жюв, вы не знаете, что стало с вашим другом,",
+      "explanation": "Vous ne savez pas ce qu’est devenu votre ami — «вы не знаете, что стало с вашим другом» (devenir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et vous feriez n’importe quoi pour le retrouver…",
+      "pronunciation": "э́ ву́ фрье́ э̃по́рт куа́ пу́р лё́ рётруве́…",
+      "translation": "и вы сделали бы что угодно, чтобы его найти…",
+      "explanation": "Vous feriez n’importe quoi — «вы сделали бы что угодно» (conditionnel); pour le retrouver — «чтобы его найти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Juve, si en ce moment il était en mon pouvoir",
+      "pronunciation": "жю́в, си́ а́̃ сё́ мома́̃ и́ль этэ́ а́̃ мо́̃ пувуа́р",
+      "translation": "Жюв, если бы в эту минуту в моей власти было",
+      "explanation": "Il était en mon pouvoir de — «было в моей власти» (imparfait в условном обороте с si).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "de vous indiquer exactement les moyens de sauver Jérôme Fandor,",
+      "pronunciation": "дё́ ву́ э̃дике́ эгзактёма́̃ лэ́ муайе́̃ дё́ сове́ жеро́м фа̃до́р,",
+      "translation": "точно указать вам средства спасти Жерома Фандора,",
+      "explanation": "Vous indiquer exactement les moyens — «точно указать вам средства»; sauver — «спасти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "je vous les donnerais… Mais il n’en est pas ainsi…",
+      "pronunciation": "жё́ ву́ лэ́ донрэ́… мэ́ и́ль на́̃ э́ па́ э̃си́…",
+      "translation": "я бы вам их дал… Но это не так…",
+      "explanation": "Je vous les donnerais — «я бы вам их дал» (conditionnel); il n’en est pas ainsi — «это не так».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Vous ne pouvez pas me dire où est Jérôme Fandor ?",
+      "pronunciation": "— ву́ нё́ пуве́ па́ мё́ ди́р у́ э́ жеро́м фа̃до́р ?",
+      "translation": "— Вы не можете сказать мне, где Жером Фандор?",
+      "explanation": "Vous ne pouvez pas me dire — «вы не можете сказать мне»; où est — «где находится».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Non…",
+      "pronunciation": "— но́̃…",
+      "translation": "— Нет…",
+      "explanation": "Non — короткий отказ Фантомаса.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Mais qu’avez-vous donc fait de lui ?",
+      "pronunciation": "— мэ́ кавэву́ до́̃к фэ́ дё́ люи́ ?",
+      "translation": "— Но что же вы с ним сделали?",
+      "explanation": "Qu’avez-vous donc fait de lui — «что же вы с ним сделали» (инверсия, donc усиливает вопрос).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Écoutez-moi…",
+      "pronunciation": "— екутемуа́…",
+      "translation": "— Выслушайте меня…",
+      "explanation": "Écoutez-moi — «выслушайте меня» (императив с местоимением).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Fantômas précipita ses aveux.",
+      "pronunciation": "фа̃тома́ пресипита́ сэ́ зао́.",
+      "translation": "Фантомас поспешил с признаниями.",
+      "explanation": "Précipita ses aveux — «ускорил свои признания» (passé simple); конец предложения, абзац продолжается в части 6.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affection": [
+      "афэксьо́̃",
+      "привязанность"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "arrière-pensée": [
+      "арьэрпа̃се́",
+      "задняя мысль"
+    ],
+    "aveux": [
+      "аво́",
+      "признания"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "complice": [
+      "ко̃пли́с",
+      "сообщник"
+    ],
+    "confiant": [
+      "ко̃фья́̃",
+      "доверяя"
+    ],
+    "confiez": [
+      "ко̃фье́",
+      "доверяйте"
+    ],
+    "contribuer": [
+      "ко̃трибюе́",
+      "способствовать"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "devenir": [
+      "дёвни́р",
+      "стать"
+    ],
+    "devenu": [
+      "дёвню́",
+      "ставший"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, ведь"
+    ],
+    "donnerais": [
+      "донрэ́",
+      "дал бы"
+    ],
+    "déclarait": [
+      "деклярэ́",
+      "заявлял"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exactement": [
+      "эгзактёма́̃",
+      "точно"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "feriez": [
+      "фрье́",
+      "сделали бы"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "gravement": [
+      "гравма́̃",
+      "серьёзно"
+    ],
+    "graves": [
+      "гра́в",
+      "серьёзные"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "indiquer": [
+      "э̃дике́",
+      "указать"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'espoir": [
+      "лэспуа́р",
+      "l’ + espoir; надежда"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "это"
+    ],
+    "les": [
+      "лэ́",
+      "их"
+    ],
+    "loyalement": [
+      "луаялёма́̃",
+      "честно"
+    ],
+    "lui": [
+      "люи́",
+      "ним; ему"
+    ],
+    "m'entraîner": [
+      "ма̃трэне́",
+      "me + entraîner; увлечь меня"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "мне; меня"
+    ],
+    "merci": [
+      "мэрси́",
+      "милость; à merci — во власти"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "moyens": [
+      "муайе́̃",
+      "средства"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'accepterai": [
+      "наксэптрэ́",
+      "ne + accepterai; не соглашусь"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … об этом"
+    ],
+    "n'importe": [
+      "э̃по́рт",
+      "ne + importe; n’importe quoi — что угодно"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensez": [
+      "па̃се́",
+      "думаете"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; ради"
+    ],
+    "pouvez": [
+      "пуве́",
+      "можете"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "власть"
+    ],
+    "précipita": [
+      "пресипита́",
+      "ускорил"
+    ],
+    "puissiez": [
+      "пюисье́",
+      "могли бы (subjonctif)"
+    ],
+    "qu'avez-vous": [
+      "кавэву́",
+      "что с вами; что вы"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что, доверяя"
+    ],
+    "qu'est": [
+      "кэ́",
+      "que + est; что есть"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répète": [
+      "репэ́т",
+      "повторяю"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "secrets": [
+      "сёкрэ́",
+      "тайны"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "seule": [
+      "сё́ль",
+      "единственная"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tenir": [
+      "тёни́р",
+      "держать"
+    ],
+    "terre": [
+      "тэ́р",
+      "земля"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "une": [
+      "ю́н",
+      "одна; артикль жен. р."
+    ],
+    "vais": [
+      "вэ́",
+      "собираюсь"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écoutez-moi": [
+      "екутемуа́",
+      "выслушайте меня"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "secrets",
+      "pronunciation": "сёкрэ́",
+      "translation": "тайны",
+      "reversePrompt": "Тайны, секреты; существительное мужского рода, множественное число.",
+      "reverseAnswer": "secrets"
+    },
+    {
+      "original": "complice",
+      "pronunciation": "ко̃пли́с",
+      "translation": "сообщник",
+      "reversePrompt": "Сообщник, соучастник; существительное общего рода, единственное число.",
+      "reverseAnswer": "complice"
+    },
+    {
+      "original": "devenir",
+      "pronunciation": "дёвни́р",
+      "translation": "стать",
+      "reversePrompt": "Стать, становиться; инфинитив.",
+      "reverseAnswer": "devenir"
+    },
+    {
+      "original": "contribuer",
+      "pronunciation": "ко̃трибюе́",
+      "translation": "содействовать",
+      "reversePrompt": "Содействовать, способствовать; инфинитив.",
+      "reverseAnswer": "contribuer"
+    },
+    {
+      "original": "répète",
+      "pronunciation": "репэ́т",
+      "translation": "повторяю",
+      "reversePrompt": "Повторяю; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "répète"
+    },
+    {
+      "original": "vérité",
+      "pronunciation": "верите́",
+      "translation": "правда",
+      "reversePrompt": "Правда, истина; существительное женского рода, единственное число.",
+      "reverseAnswer": "vérité"
+    },
+    {
+      "original": "gravement",
+      "pronunciation": "гравма́̃",
+      "translation": "серьёзно",
+      "reversePrompt": "Серьёзно, тяжело; наречие.",
+      "reverseAnswer": "gravement"
+    },
+    {
+      "original": "affection",
+      "pronunciation": "афэксьо́̃",
+      "translation": "привязанность",
+      "reversePrompt": "Привязанность, нежность; существительное женского рода, единственное число.",
+      "reverseAnswer": "affection"
+    },
+    {
+      "original": "exactement",
+      "pronunciation": "эгзактёма́̃",
+      "translation": "точно",
+      "reversePrompt": "Точно, в точности; наречие.",
+      "reverseAnswer": "exactement"
+    },
+    {
+      "original": "aveux",
+      "pronunciation": "аво́",
+      "translation": "признания",
+      "reversePrompt": "Признания, сознание; существительное мужского рода, множественное число.",
+      "reverseAnswer": "aveux"
+    }
+  ],
+  "editorialExceptions": []
+}
