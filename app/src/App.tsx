@@ -9,6 +9,7 @@ const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch019': 'chapter19',
   'le-pendu-de-londres-ch020': 'chapter20',
   'le-pendu-de-londres-ch021': 'chapter21',
+  'le-pendu-de-londres-ch022': 'chapter22',
 }
 
 type Route =

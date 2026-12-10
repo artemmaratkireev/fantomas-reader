@@ -7,6 +7,7 @@ const chapters = [
   { number: 19, file: '19-le-policeman-416.fr.md' },
   { number: 20, file: '20-tous-pour-un-un-pour-tous.fr.md' },
   { number: 21, file: '21-louverture-au-roi.fr.md' },
+  { number: 22, file: '22-le-pacte-des-seigneurs.fr.md' },
 ]
 
 export function speedReading(root: string): Plugin {
