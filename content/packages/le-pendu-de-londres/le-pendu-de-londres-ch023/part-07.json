@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 7025,
+    "end": 8476
+  },
+  "connectionNotes": [
+    "Fantômas ne répondit pas directement à la question du policier.",
+    "— Lorsque j’ai fermé la porte de la prison de Jérôme Fandor,",
+    "la tête ensevelie dans les mains, donnait le spectacle d’un terrible chagrin…",
+    "— Ah ! déclara-t-il, tout cela est horrible Fantômas.",
+    "Фантомас объясняет, что оформление отправки ящика он частично поручил леди Белтам. Жюв сомневается, ведь она уже ушла от него, но Фантомас уверяет, что она знала замысел и должна была выполнить условленное; теперь он боится, что из ревности и ненависти она изменила место назначения. Он считает, что Фандор жив и его можно спасти, если леди Белтам заговорит; Жюв сражён горем."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Lorsque j’ai fermé la porte de la prison de Jérôme Fandor,",
+      "pronunciation": "— ло́рскё же́ фэрме́ ла́ по́рт дё́ ла́ призо́̃ дё́ жеро́м фа̃до́р,",
+      "translation": "— Когда я закрыл дверь тюрьмы Жерома Фандора,",
+      "explanation": "Lorsque j’ai fermé — «когда я закрыл» (passé composé); la prison de Jérôme Fandor — «тюрьма Жерома Фандора» (об ящике).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "j’ai pris soin de faire immédiatement les formalités d’expédition de cette caisse…",
+      "pronunciation": "же́ при́ суэ́̃ дё́ фэ́р имедьятма́̃ лэ́ формалите́ дэкспедисьо́̃ дё́ сэ́т кэ́с…",
+      "translation": "я позаботился немедленно оформить формальности отправки этого ящика…",
+      "explanation": "J’ai pris soin de — «я позаботился о том, чтобы»; formalités d’expédition — «формальности отправки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Malheureusement, pour une certaine partie d’entre elles, je m’en suis rapporté à lady Beltham…",
+      "pronunciation": "малёрёзма́̃, пу́р ю́н сэртэ́н парти́ да́̃тр э́ль, жё́ ма́̃ сюи́ рапорте́ а́ лэ́ди бэльта́м…",
+      "translation": "К несчастью, часть из них я поручил леди Белтам…",
+      "explanation": "Pour une certaine partie d’entre elles — «что касается части из них»; je m’en suis rapporté à — «я положился на» (se rapporter à).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Mais, protestait Juve, vous mentez… Lady Beltham, à ce moment, n’était plus avec vous ?…",
+      "pronunciation": "— мэ́, протэстэ́ жю́в, ву́ ма̃те́… лэ́ди бэльта́м, а́ сё́ мома́̃, нетэ́ плю́ авэ́к ву́ ?…",
+      "translation": "— Но, — возражал Жюв, — вы лжёте… Леди Белтам в то время уже не была с вами?..",
+      "explanation": "Protestait Juve — «возражал Жюв»; n’était plus avec vous — «уже не была с вами» (ne… plus).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Je ne mens pas, Juve…",
+      "pronunciation": "— жё́ нё́ ма́̃ па́, жю́в…",
+      "translation": "— Я не лгу, Жюв…",
+      "explanation": "Je ne mens pas — «я не лгу»; обращение к Жюву.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "ce que je vous dis est encore une fois l’exacte vérité.",
+      "pronunciation": "сё́ кё́ жё́ ву́ ди́ э́т а̃ко́р ю́н фуа́ легза́кт верите́.",
+      "translation": "то, что я вам говорю, — снова чистая правда.",
+      "explanation": "Ce que je vous dis — «то, что я вам говорю»; l’exacte vérité — «точная правда»; encore une fois — «снова».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Lady Beltham était partie, oui, c’est vrai, mais elle était partie connaissant mon projet,",
+      "pronunciation": "лэ́ди бэльта́м этэ́ парти́, уи́, сэ́ врэ́, мэ́ э́ль этэ́ парти́ конэса́̃ мо́̃ прожэ́,",
+      "translation": "Леди Белтам уехала, да, это верно, но она уехала, зная мой замысел,",
+      "explanation": "Était partie — «уехала» (plus-que-parfait); connaissant mon projet — «зная мой замысел» (participe présent).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et je savais trop l’amour qu’elle avait pour moi, à ce moment encore,",
+      "pronunciation": "э́ жё́ савэ́ тро́ ламу́р кэ́ль авэ́ пу́р муа́, а́ сё́ мома́̃ а̃ко́р,",
+      "translation": "и я слишком хорошо знал, какая любовь у неё была ко мне, и тогда ещё,",
+      "explanation": "Je savais trop l’amour qu’elle avait pour moi — «я слишком хорошо знал её любовь ко мне»; à ce moment encore — «и тогда ещё».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "pour douter qu’elle ne fît aux époques arrêtées les démarches convenues…",
+      "pronunciation": "пу́р дуте́ кэ́ль нё́ фи́ о́ зепо́к арэте́ лэ́ дема́рш ко̃вню́…",
+      "translation": "чтобы сомневаться, что она в назначенные сроки выполнит условленные хлопоты…",
+      "explanation": "Pour douter qu’elle ne fît — «чтобы сомневаться, что она выполнит» (subjonctif imparfait, ne без отрицания); démarches convenues — «условленные хлопоты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "La caisse, une fois partie de Londres,",
+      "pronunciation": "ла́ кэ́с, ю́н фуа́ парти́ дё́ ло́̃др,",
+      "translation": "Раз ящик покинул Лондон,",
+      "explanation": "Une fois partie de Londres — «раз выехав из Лондона»; la caisse — подлежащее, ящик.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "j’étais assuré que lady Beltham finirait de s’occuper de son transit, Juve,",
+      "pronunciation": "жетэ́ асюре́ кё́ лэ́ди бэльта́м финирэ́ дё́ сокюпе́ дё́ со́̃ тра̃зи́т, жю́в,",
+      "translation": "я был уверен, что леди Белтам доведёт до конца заботы о его пересылке, Жюв,",
+      "explanation": "J’étais assuré que… finirait de s’occuper — «я был уверен, что… доведёт до конца заботы» (conditionnel в прошедшем); transit — «пересылка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et c’est cela qui me fait tout craindre maintenant.",
+      "pronunciation": "э́ сэ́ сёла́ ки́ мё́ фэ́ ту́ крэ́̃др мэ̃тёна́̃.",
+      "translation": "и именно это заставляет меня теперь всего бояться.",
+      "explanation": "C’est cela qui me fait tout craindre — «именно это заставляет меня всего бояться» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Depuis, j’ai dû comprendre que lady Beltham, qui refusait de venir témoigner à mon procès,",
+      "pronunciation": "дёпюи́, же́ дю́ ко̃пра́̃др кё́ лэ́ди бэльта́м, ки́ рёфюзэ́ дё́ вёни́р темуанье́ а́ мо́̃ просэ́,",
+      "translation": "С тех пор я должен был понять, что леди Белтам, которая отказывалась прийти свидетельствовать на моём суде,",
+      "explanation": "J’ai dû comprendre — «мне пришлось понять» (devoir); refusait de venir témoigner — «отказывалась прийти свидетельствовать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "me vouait une haine terrible de femme jalouse…",
+      "pronunciation": "мё́ вуэ́ ю́н э́н терри́бль дё́ фа́м жалу́з…",
+      "translation": "питала ко мне страшную ненависть ревнивой женщины…",
+      "explanation": "Me vouait une haine — «питала ко мне ненависть» (vouer); femme jalouse — «ревнивая женщина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et j’ai peur qu’elle n’ait changé la destination de la caisse où se trouvait Fandor…",
+      "pronunciation": "э́ же́ пё́р кэ́ль нэ́ ша̃же́ ла́ дэстинасьо́̃ дё́ ла́ кэ́с у́ сё́ труве́ фа̃до́р…",
+      "translation": "и я боюсь, что она изменила место назначения ящика, где находился Фандор…",
+      "explanation": "J’ai peur qu’elle n’ait changé — «боюсь, что она изменила» (subjonctif passé, ne без отрицания); où se trouvait Fandor — «где находился Фандор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Si cela est, Fandor doit être mort de faim…",
+      "pronunciation": "— си́ сёла́ э́, фа̃до́р дуа́ э́тр мо́р дё́ фэ́̃…",
+      "translation": "— Если так, Фандор, должно быть, умер с голоду…",
+      "explanation": "Si cela est — «если это так»; mort de faim — «умер от голода».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Non, non, Fandor avait des provisions suffisantes…",
+      "pronunciation": "— но́̃, но́̃, фа̃до́р авэ́ дэ́ провизьо́̃ сюфиза́̃т…",
+      "translation": "— Нет, нет, у Фандора были достаточные запасы…",
+      "explanation": "Avait des provisions suffisantes — «имел достаточные запасы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "À coup sûr, il vit encore et je suis sûr qu’on peut le sauver",
+      "pronunciation": "а́ ку́ сю́р, и́ль ви́ а̃ко́р э́ жё́ сюи́ сю́р ко́̃ пё́ лё́ сове́",
+      "translation": "Наверняка он ещё жив, и я уверен, что его можно спасти,",
+      "explanation": "À coup sûr — «наверняка»; qu’on peut le sauver — «что его можно спасти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "si, maintenant, lady Beltham veut nous dire, veut me dire,",
+      "pronunciation": "си́, мэ̃тёна́̃, лэ́ди бэльта́м вё́ ну́ ди́р, вё́ мё́ ди́р,",
+      "translation": "если теперь леди Белтам захочет сказать нам, захочет сказать мне,",
+      "explanation": "Si… lady Beltham veut nous dire — «если… леди Белтам захочет сказать нам»; veut me dire — повтор уточняет: «мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "car, à vous, elle n’avouerait jamais, où est Fandor…",
+      "pronunciation": "ка́р, а́ ву́, э́ль навурэ́ жамэ́, у́ э́ фа̃до́р…",
+      "translation": "ибо вам она никогда не призналась бы, где Фандор…",
+      "explanation": "À vous, elle n’avouerait jamais — «вам она никогда не призналась бы» (conditionnel); où est Fandor — «где Фандор»; конец реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Juve, assis sur le hamac du prisonnier, les coudes sur les genoux,",
+      "pronunciation": "жю́в, аси́ сю́р лё́ ама́к дю́ призонье́, лэ́ ку́д сю́р лэ́ жёну́,",
+      "translation": "Жюв, сидя на гамаке узника, опершись локтями на колени,",
+      "explanation": "Assis sur le hamac — «сидя на гамаке»; les coudes sur les genoux — «локти на коленях».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "la tête ensevelie dans les mains, donnait le spectacle d’un terrible chagrin…",
+      "pronunciation": "ла́ тэ́т а̃савли́ да́̃ лэ́ мэ́̃, донэ́ лё́ спэкта́кль дэ́̃ терри́бль шагрэ́̃…",
+      "translation": "уронив голову в ладони, являл зрелище страшного горя…",
+      "explanation": "La tête ensevelie dans les mains — «голова, погребённая в ладонях»; donnait le spectacle de — «являл зрелище»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "arrêtées": [
+      "арэте́",
+      "назначенные"
+    ],
+    "assis": [
+      "аси́",
+      "сидящий"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверен"
+    ],
+    "aux": [
+      "о́",
+      "к (мн. ч.)"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "caisse": [
+      "кэ́с",
+      "ящик"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "некоторая"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "changé": [
+      "ша̃же́",
+      "изменила"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "connaissant": [
+      "конэса́̃",
+      "зная"
+    ],
+    "convenues": [
+      "ко̃вню́",
+      "условленные"
+    ],
+    "coudes": [
+      "ку́д",
+      "локти"
+    ],
+    "coup": [
+      "ку́",
+      "удар; à coup sûr — наверняка"
+    ],
+    "craindre": [
+      "крэ́̃др",
+      "бояться"
+    ],
+    "d'entre": [
+      "да́̃тр",
+      "de + entre; из"
+    ],
+    "d'expédition": [
+      "дэкспедисьо́̃",
+      "de + expédition; отправки"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "destination": [
+      "дэстинасьо́̃",
+      "пункт назначения"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "doit": [
+      "дуа́",
+      "должен"
+    ],
+    "donnait": [
+      "донэ́",
+      "давал"
+    ],
+    "douter": [
+      "дуте́",
+      "сомневаться"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "démarches": [
+      "дема́рш",
+      "действия, хлопоты"
+    ],
+    "dû": [
+      "дю́",
+      "должен был"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elles": [
+      "э́ль",
+      "они (жен.)"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "ensevelie": [
+      "а̃савли́",
+      "погребённая"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faim": [
+      "фэ́̃",
+      "голод"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fait": [
+      "фэ́",
+      "заставляет"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fermé": [
+      "фэрме́",
+      "закрыл"
+    ],
+    "finirait": [
+      "финирэ́",
+      "закончила бы; finirait de — занялась бы до конца"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "formalités": [
+      "формалите́",
+      "формальности"
+    ],
+    "fît": [
+      "фи́",
+      "сделала бы (subjonctif)"
+    ],
+    "genoux": [
+      "жёну́",
+      "колени"
+    ],
+    "haine": [
+      "э́н",
+      "ненависть"
+    ],
+    "hamac": [
+      "ама́к",
+      "гамак"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "immédiatement": [
+      "имедьятма́̃",
+      "немедленно"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; я"
+    ],
+    "j'étais": [
+      "жетэ́",
+      "je + étais; я был"
+    ],
+    "jalouse": [
+      "жалу́з",
+      "ревнивая"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'amour": [
+      "ламу́р",
+      "l’ + amour; любовь"
+    ],
+    "l'exacte": [
+      "легза́кт",
+      "l’ + exacte; точная"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "его"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lorsque": [
+      "ло́рскё",
+      "когда"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне … об этом"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureusement": [
+      "малёрёзма́̃",
+      "к несчастью"
+    ],
+    "me": [
+      "мё́",
+      "мне; меня"
+    ],
+    "mens": [
+      "ма́̃",
+      "лгу"
+    ],
+    "mentez": [
+      "ма̃те́",
+      "лжёте"
+    ],
+    "moi": [
+      "муа́",
+      "мне; ко мне"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "мёртв"
+    ],
+    "n'ait": [
+      "нэ́",
+      "ne + ait; не изменила бы"
+    ],
+    "n'avouerait": [
+      "навурэ́",
+      "ne + avouerait; не призналась бы"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не была"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "нам"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "partie": [
+      "парти́",
+      "часть"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "peut": [
+      "пё́",
+      "можно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne … plus — больше не"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "для; насчёт"
+    ],
+    "pris": [
+      "при́",
+      "взял"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "procès": [
+      "просэ́",
+      "суд"
+    ],
+    "projet": [
+      "прожэ́",
+      "замысел"
+    ],
+    "protestait": [
+      "протэстэ́",
+      "протестовал"
+    ],
+    "provisions": [
+      "провизьо́̃",
+      "запасы"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что можно"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rapporté": [
+      "рапорте́",
+      "положился; se rapporter à — положиться на"
+    ],
+    "refusait": [
+      "рёфюзэ́",
+      "отказывалась"
+    ],
+    "s'occuper": [
+      "сокюпе́",
+      "se + occuper; заниматься"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savais": [
+      "савэ́",
+      "знал"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soin": [
+      "суэ́̃",
+      "забота; prendre soin de — позаботиться о"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "spectacle": [
+      "спэкта́кль",
+      "зрелище"
+    ],
+    "suffisantes": [
+      "сюфиза́̃т",
+      "достаточные"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь; suis rapporté — положился"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверен; à coup sûr — наверняка"
+    ],
+    "terrible": [
+      "терри́бль",
+      "страшная"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "transit": [
+      "тра̃зи́т",
+      "транзит"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "trouvait": [
+      "труве́",
+      "находился"
+    ],
+    "témoigner": [
+      "темуанье́",
+      "свидетельствовать"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "veut": [
+      "вё́",
+      "хочет"
+    ],
+    "vit": [
+      "ви́",
+      "жив"
+    ],
+    "vouait": [
+      "вуэ́",
+      "питала"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "époques": [
+      "епо́к",
+      "сроки, времена"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "immédiatement",
+      "pronunciation": "имедьятма́̃",
+      "translation": "немедленно",
+      "reversePrompt": "Немедленно, тотчас; наречие.",
+      "reverseAnswer": "immédiatement"
+    },
+    {
+      "original": "formalités",
+      "pronunciation": "формалите́",
+      "translation": "формальности",
+      "reversePrompt": "Формальности, процедуры; существительное женского рода, множественное число.",
+      "reverseAnswer": "formalités"
+    },
+    {
+      "original": "démarches",
+      "pronunciation": "дема́рш",
+      "translation": "хлопоты",
+      "reversePrompt": "Хлопоты, действия; существительное женского рода, множественное число.",
+      "reverseAnswer": "démarches"
+    },
+    {
+      "original": "témoigner",
+      "pronunciation": "темуанье́",
+      "translation": "свидетельствовать",
+      "reversePrompt": "Свидетельствовать, давать показания; инфинитив.",
+      "reverseAnswer": "témoigner"
+    },
+    {
+      "original": "procès",
+      "pronunciation": "просэ́",
+      "translation": "суд",
+      "reversePrompt": "Суд, судебный процесс; существительное мужского рода, единственное число.",
+      "reverseAnswer": "procès"
+    },
+    {
+      "original": "haine",
+      "pronunciation": "э́н",
+      "translation": "ненависть",
+      "reversePrompt": "Ненависть; существительное женского рода, единственное число.",
+      "reverseAnswer": "haine"
+    },
+    {
+      "original": "jalouse",
+      "pronunciation": "жалу́з",
+      "translation": "ревнивая",
+      "reversePrompt": "Ревнивая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "jalouse"
+    },
+    {
+      "original": "provisions",
+      "pronunciation": "провизьо́̃",
+      "translation": "запасы",
+      "reversePrompt": "Запасы, провизия; существительное женского рода, множественное число.",
+      "reverseAnswer": "provisions"
+    },
+    {
+      "original": "suffisantes",
+      "pronunciation": "сюфиза́̃т",
+      "translation": "достаточные",
+      "reversePrompt": "Достаточные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "suffisantes"
+    },
+    {
+      "original": "ensevelie",
+      "pronunciation": "а̃савли́",
+      "translation": "погребённая",
+      "reversePrompt": "Погребённая, укрытая; причастие женского рода, единственное число.",
+      "reverseAnswer": "ensevelie"
+    }
+  ],
+  "editorialExceptions": []
+}
