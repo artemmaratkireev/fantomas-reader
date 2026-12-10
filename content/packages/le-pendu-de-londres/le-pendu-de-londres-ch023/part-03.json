@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 2504,
+    "end": 3639
+  },
+  "connectionNotes": [
+    "dès ses premières paroles, Fantômas parlait de Fandor.",
+    "— Je me souviens de tout cela, répondait enfin Juve,",
+    "je vous prie de m’éviter d’épouvantables chagrins, un deuil…",
+    "— Un deuil ? dit Juve. Quoi, vous êtes menacé d’un deuil… Lady Beltham ?",
+    "Жюв подтверждает, что помнит взаимное обещание: он приведёт леди Белтам, а Фантомас поможет найти Фандора. Фантомас просит час доверия и помощи, Жюв отказывается стать орудием его дел даже ради Фандора. Фантомас уверяет, что просит лишь о нравственном деле, и говорит о страшной утрате; часть кончается на этом слове."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Je me souviens de tout cela, répondait enfin Juve,",
+      "pronunciation": "— жё́ мё́ сувье́̃ дё́ ту́ сёла́, репо̃дэ́ а̃фэ́̃ жю́в,",
+      "translation": "— Я прекрасно всё это помню, — отвечал наконец Жюв,",
+      "explanation": "Je me souviens de tout cela — «я прекрасно всё это помню»; répondait enfin Juve — «наконец отвечал Жюв» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "je vous ai promis de vous amener lady Beltham, Fantômas, je vous l’amènerai.",
+      "pronunciation": "жё́ ву́ э́ проми́ дё́ ву́ амнэ́ лэ́ди бэльта́м, фа̃тома́, жё́ ву́ ламэнрэ́.",
+      "translation": "я обещал вам привести леди Белтам, Фантомас, и я её приведу.",
+      "explanation": "Je vous ai promis de vous amener… je vous l’amènerai — «я обещал вам привести… я её приведу» (futur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Juve, je vous ai promis de vous faire retrouver Fandor,",
+      "pronunciation": "— жю́в, жё́ ву́ э́ проми́ дё́ ву́ фэ́р рётруве́ фа̃до́р,",
+      "translation": "— Жюв, я обещал помочь вам найти Фандора,",
+      "explanation": "Faire retrouver — «помочь найти» (faire + инфинитив); je vous ai promis de — «я обещал вам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "je vous le ferai retrouver…",
+      "pronunciation": "жё́ ву́ лё́ фрэ́ рётруве́…",
+      "translation": "и я помогу вам его найти…",
+      "explanation": "Je vous le ferai retrouver — «я помогу вам его найти» (futur simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "« Juve, reprit Fantômas, une fois déjà,",
+      "pronunciation": "« жю́в, рёпри́ фа̃тома́, ю́н фуа́ дежа́,",
+      "translation": "« Жюв, — продолжил Фантомас, — однажды я уже просил,",
+      "explanation": "« Juve, reprit Fantômas — вводные слова автора внутри реплики; une fois déjà — «однажды уже».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je vous ai demandé que nous causions en amis.",
+      "pronunciation": "жё́ ву́ э́ дёма̃де́ кё́ ну́ козьо́̃ а́ ами́.",
+      "translation": "чтобы мы побеседовали по-дружески.",
+      "explanation": "Que nous causions — «чтобы мы побеседовали» (imparfait после demander que); en amis — «по-дружески».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Pouvez-vous, une heure durant, me faire confiance ? voulez-vous, pour une heure, m’aider ?",
+      "pronunciation": "пувеву́, ю́н ё́р дюра́̃, мё́ фэ́р ко̃фья́̃с ? вулеву́, пу́р ю́н ё́р, мэде́ ?",
+      "translation": "Можете ли вы в течение часа доверять мне? Хотите ли вы на один час помочь мне?",
+      "explanation": "Une heure durant — «в течение часа»; me faire confiance — «доверять мне»; m’aider — «помочь мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Vous faire confiance ?… oui, Fantômas… Vous aider ? Non.",
+      "pronunciation": "— ву́ фэ́р ко̃фья́̃с ?… уи́, фа̃тома́… ву́ эде́ ? но́̃.",
+      "translation": "— Доверять вам?.. Да, Фантомас… Помогать вам? Нет.",
+      "explanation": "Vous faire confiance… Vous aider — Жюв повторяет вопросы Фантомаса; Non — резкий отказ.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Vous êtes le génie du mal,",
+      "pronunciation": "ву́ зэ́т лё́ жени́ дю́ ма́ль,",
+      "translation": "Вы — гений зла,",
+      "explanation": "Le génie du mal — «гений зла»; du = de + le.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "tout ce que vous faites aboutit à d’horribles conséquences.",
+      "pronunciation": "ту́ сё́ кё́ ву́ фэ́т абюти́ а́ дори́бль ко̃сека́̃с.",
+      "translation": "всё, что вы делаете, приводит к ужасным последствиям.",
+      "explanation": "Aboutit à — «приводит к»; d’horribles conséquences — «ужасные последствия».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Je ne veux être en rien, même au prix de la vie de Fandor,",
+      "pronunciation": "жё́ нё́ вё́ э́тр а́̃ рье́̃, мэ́м о́ при́ дё́ ла́ ви́ дё́ фа̃до́р,",
+      "translation": "Я не желаю быть ни в чём, даже ценой жизни Фандора,",
+      "explanation": "Je ne veux être en rien — «я не желаю быть ни в чём»; au prix de la vie — «ценой жизни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "l’instrument de vos œuvres…",
+      "pronunciation": "лэ̃стрюма́̃ дё́ во́ ё́вр…",
+      "translation": "орудием ваших дел…",
+      "explanation": "L’instrument de vos œuvres — «орудие ваших дел»; продолжение предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Juve, vous vous trompez lourdement, grossièrement…",
+      "pronunciation": "— жю́в, ву́ ву́ тро̃пе́ лурдёма́̃, гросьэрма́̃…",
+      "translation": "— Жюв, вы глубоко, грубо ошибаетесь…",
+      "explanation": "Vous vous trompez lourdement — «вы глубоко ошибаетесь» (se tromper); grossièrement — «грубо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Entre gens comme nous, je vous assure",
+      "pronunciation": "а́̃тр жа́̃ ко́м ну́, жё́ ву́ асю́р",
+      "translation": "Между такими людьми, как мы, уверяю вас,",
+      "explanation": "Entre gens comme nous — «между такими людьми, как мы»; je vous assure — «уверяю вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qu’il ne devrait pourtant pas y avoir de méprises de ce genre.",
+      "pronunciation": "ки́ль нё́ дёврэ́ пурта́̃ па́ и́ авуа́р дё́ мепри́з дё́ сё́ жа́̃р.",
+      "translation": "не должно бы быть таких недоразумений.",
+      "explanation": "Qu’il ne devrait pas y avoir — «не должно бы быть» (conditionnel); méprises de ce genre — «подобные недоразумения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "C’est un compromis que je vous offre, mais c’est un compromis acceptable.",
+      "pronunciation": "сэ́ тэ́̃ ко̃промэ́ кё́ жё́ ву́ о́фр, мэ́ сэ́ тэ́̃ ко̃промэ́ аксэпта́бль.",
+      "translation": "Я предлагаю вам компромисс, но компромисс приемлемый.",
+      "explanation": "Un compromis que je vous offre — «компромисс, который я вам предлагаю»; acceptable — «приемлемый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Je n’ai pas l’intention de vous demander quoi que ce soit",
+      "pronunciation": "жё́ нэ́ па́ лэ̃та̃сьо́̃ дё́ ву́ дёма̃де́ куа́ кё́ сё́ суа́",
+      "translation": "Я не намерен просить у вас ничего,",
+      "explanation": "Je n’ai pas l’intention de — «я не намерен»; quoi que ce soit — «что бы то ни было» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qui puisse répugner à votre conscience,",
+      "pronunciation": "ки́ пюи́с репюнье́ а́ во́тр ко̃сья́̃с,",
+      "translation": "что могло бы претить вашей совести,",
+      "explanation": "Qui puisse répugner à — «что могло бы претить»; subjonctif после quoi que ce soit.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "car je sais que vous me le refuseriez…",
+      "pronunciation": "ка́р жё́ сэ́ кё́ ву́ мё́ лё́ рёфюзёрье́…",
+      "translation": "ибо знаю, что вы мне отказали бы…",
+      "explanation": "Car je sais que vous me le refuseriez — «ибо знаю, что вы мне в этом отказали бы» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais j’entends vous demander de m’aider,",
+      "pronunciation": "мэ́ жа̃та́̃ ву́ дёма̃де́ дё́ мэде́,",
+      "translation": "Но я хочу просить вас помочь мне,",
+      "explanation": "J’entends vous demander — «я намерен просить вас»; entendre здесь — «хотеть, намереваться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "de m’aider à une œuvre morale, nécessaire,",
+      "pronunciation": "дё́ мэде́ а́ ю́н ё́вр мора́ль, несесэ́р,",
+      "translation": "помочь в деле нравственном, необходимом,",
+      "explanation": "Une œuvre morale, nécessaire — «нравственное, необходимое дело»; повтор «de m’aider» усиливает просьбу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "je vous prie de m’éviter d’épouvantables chagrins, un deuil…",
+      "pronunciation": "жё́ ву́ при́ дё́ мевите́ депувта́бль шагрэ́̃, э́̃ дё́й…",
+      "translation": "прошу избавить меня от ужасных горестей — от утраты…",
+      "explanation": "Je vous prie de m’éviter — «прошу вас избавить меня от»; un deuil — «утрата, траур»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aboutit": [
+      "абюти́",
+      "приводит"
+    ],
+    "acceptable": [
+      "аксэпта́бль",
+      "приемлемый"
+    ],
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "aider": [
+      "эде́",
+      "помогать"
+    ],
+    "amener": [
+      "амнэ́",
+      "привести"
+    ],
+    "amis": [
+      "ами́",
+      "друзья; en amis — по-дружески"
+    ],
+    "assure": [
+      "асю́р",
+      "уверяю"
+    ],
+    "au": [
+      "о́",
+      "к; в (à + le)"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "causions": [
+      "козьо́̃",
+      "беседовали бы"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "chagrins": [
+      "шагрэ́̃",
+      "горести"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compromis": [
+      "ко̃промэ́",
+      "компромисс"
+    ],
+    "confiance": [
+      "ко̃фья́̃с",
+      "доверие"
+    ],
+    "conscience": [
+      "ко̃сья́̃с",
+      "совесть"
+    ],
+    "conséquences": [
+      "ко̃сека́̃с",
+      "последствия"
+    ],
+    "d'horribles": [
+      "дори́бль",
+      "de + horribles; ужасным"
+    ],
+    "d'épouvantables": [
+      "депувта́бль",
+      "de + épouvantables; от ужасных"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "demandé": [
+      "дёма̃де́",
+      "просил"
+    ],
+    "deuil": [
+      "дё́й",
+      "траур, утрата"
+    ],
+    "devrait": [
+      "дёврэ́",
+      "должно бы"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "durant": [
+      "дюра́̃",
+      "в течение"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "в, по"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; сделать"
+    ],
+    "faites": [
+      "фэ́т",
+      "делаете"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "ferai": [
+      "фрэ́",
+      "сделаю; faire retrouver — помочь найти"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "genre": [
+      "жа́̃р",
+      "род, вид"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "grossièrement": [
+      "гросьэрма́̃",
+      "грубо"
+    ],
+    "génie": [
+      "жени́",
+      "гений"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "j'entends": [
+      "жа̃та́̃",
+      "je + entends; намерен"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'amènerai": [
+      "ламэнрэ́",
+      "l’ + amènerai; приведу её"
+    ],
+    "l'instrument": [
+      "лэ̃стрюма́̃",
+      "орудие"
+    ],
+    "l'intention": [
+      "лэ̃та̃сьо́̃",
+      "l’ + intention; намерение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "его"
+    ],
+    "lourdement": [
+      "лурдёма́̃",
+      "тяжело, грубо"
+    ],
+    "m'aider": [
+      "мэде́",
+      "me + aider; помочь мне"
+    ],
+    "m'éviter": [
+      "мевите́",
+      "me + éviter; избавить меня"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "зло"
+    ],
+    "me": [
+      "мё́",
+      "меня, мне"
+    ],
+    "morale": [
+      "мора́ль",
+      "нравственный"
+    ],
+    "méprises": [
+      "мепри́з",
+      "ошибки, недоразумения"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nécessaire": [
+      "несесэ́р",
+      "необходимый"
+    ],
+    "offre": [
+      "о́фр",
+      "предлагаю"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pour": [
+      "пу́р",
+      "на, ради"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "pouvez-vous": [
+      "пувеву́",
+      "можете ли вы"
+    ],
+    "prie": [
+      "при́",
+      "прошу"
+    ],
+    "prix": [
+      "при́",
+      "цена"
+    ],
+    "promis": [
+      "проми́",
+      "пообещал"
+    ],
+    "puisse": [
+      "пюи́с",
+      "мог бы (subjonctif)"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что"
+    ],
+    "que": [
+      "кё́",
+      "чтобы; что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "refuseriez": [
+      "рёфюзёрье́",
+      "отказали бы"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничто; en rien — ни в чём"
+    ],
+    "répondait": [
+      "репо̃дэ́",
+      "отвечал"
+    ],
+    "répugner": [
+      "репюнье́",
+      "претить, внушать отвращение"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "soit": [
+      "суа́",
+      "будь (subjonctif)"
+    ],
+    "souviens": [
+      "сувье́̃",
+      "помню"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "trompez": [
+      "тро̃пе́",
+      "ошибаетесь"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "одна; артикль жен. р."
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez-vous": [
+      "вулеву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "y": [
+      "и́",
+      "там; в этом"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ],
+    "œuvre": [
+      "ё́вр",
+      "дело, труд"
+    ],
+    "œuvres": [
+      "ё́вр",
+      "деяния, дела"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "durant",
+      "pronunciation": "дюра́̃",
+      "translation": "в течение",
+      "reversePrompt": "В течение, на протяжении; предлог.",
+      "reverseAnswer": "durant"
+    },
+    {
+      "original": "aboutit",
+      "pronunciation": "абюти́",
+      "translation": "приводит",
+      "reversePrompt": "Приводит, оканчивается; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "aboutit"
+    },
+    {
+      "original": "conséquences",
+      "pronunciation": "ко̃сека́̃с",
+      "translation": "последствия",
+      "reversePrompt": "Последствия, следствия; существительное женского рода, множественное число.",
+      "reverseAnswer": "conséquences"
+    },
+    {
+      "original": "lourdement",
+      "pronunciation": "лурдёма́̃",
+      "translation": "тяжело",
+      "reversePrompt": "Тяжело, сильно; наречие.",
+      "reverseAnswer": "lourdement"
+    },
+    {
+      "original": "grossièrement",
+      "pronunciation": "гросьэрма́̃",
+      "translation": "грубо",
+      "reversePrompt": "Грубо, неотёсанно; наречие.",
+      "reverseAnswer": "grossièrement"
+    },
+    {
+      "original": "méprises",
+      "pronunciation": "мепри́з",
+      "translation": "недоразумения",
+      "reversePrompt": "Недоразумения, ошибки; существительное женского рода, множественное число.",
+      "reverseAnswer": "méprises"
+    },
+    {
+      "original": "compromis",
+      "pronunciation": "ко̃промэ́",
+      "translation": "компромисс",
+      "reversePrompt": "Компромисс, уступка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "compromis"
+    },
+    {
+      "original": "acceptable",
+      "pronunciation": "аксэпта́бль",
+      "translation": "приемлемый",
+      "reversePrompt": "Приемлемый, допустимый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "acceptable"
+    },
+    {
+      "original": "répugner",
+      "pronunciation": "репюнье́",
+      "translation": "претить",
+      "reversePrompt": "Претить, внушать отвращение; инфинитив.",
+      "reverseAnswer": "répugner"
+    },
+    {
+      "original": "conscience",
+      "pronunciation": "ко̃сья́̃с",
+      "translation": "совесть",
+      "reversePrompt": "Совесть, сознание; существительное женского рода, единственное число.",
+      "reverseAnswer": "conscience"
+    }
+  ],
+  "editorialExceptions": []
+}
