@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 13314,
+    "end": 14425
+  },
+  "connectionNotes": [
+    "Françoise Lemercier était morte.",
+    "Ah ! certes, si Fantômas, à l’abominable annonce de ce deuil",
+    "je m’arrangerai pour que vous puissiez retrouver votre ami.",
+    "End of chapter",
+    "Жюв понимает, как тяжела смерть Франсуазы: Фантомас может замкнуться и не помочь спасти Фандора, а леди Белтам нужно найти за три дня до казни Гаррика. Фантомас сам просит Жюва отомстить за Франсуазу, арестовать убийц и найти леди Белтам, и вновь клянётся помочь найти Фандора. Глава на этом заканчивается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Ah ! certes, si Fantômas, à l’abominable annonce de ce deuil",
+      "pronunciation": "а́ ! сэ́рт, си́ фа̃тома́, а́ лабомина́бль ано́̃с дё́ сё́ дё́й",
+      "translation": "О, конечно, если Фантомас при ужасном известии об этой утрате",
+      "explanation": "Ah ! certes — «о, конечно»; à l’abominable annonce de ce deuil — «при ужасном известии об этой утрате»; Si… s’était écroulé — «если… рухнул» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "s’était écroulé sur son hamac, comme frappé en plein cœur,",
+      "pronunciation": "сэтэ́ екруле́ сю́р со́̃ ама́к, ко́м фрапе́ а́̃ пле́̃ кё́р,",
+      "translation": "рухнул на свой гамак, словно поражённый прямо в сердце,",
+      "explanation": "S’était écroulé sur son hamac — «рухнул на свой гамак»; comme frappé en plein cœur — «словно поражённый прямо в сердце».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Juve, lui-même, s’était senti terriblement inquiet.",
+      "pronunciation": "жю́в, люимэ́м, сэтэ́ са̃ти́ тэриблёма́̃ э̃кье́.",
+      "translation": "то и сам Жюв почувствовал сильную тревогу.",
+      "explanation": "Juve, lui-même, s’était senti — «и сам Жюв почувствовал» (plus-que-parfait); terriblement inquiet — «ужасно встревоженный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Françoise morte, Juve songeait que Fantômas, peut-être,",
+      "pronunciation": "франсуа́з мо́рт, жю́в со̃жэ́ кё́ фа̃тома́, пётэ́тр,",
+      "translation": "Франсуаза мертва, и Жюв думал, что Фантомас, возможно,",
+      "explanation": "Françoise morte — «Франсуаза мертва» (абсолютная конструкция); songeait que — «думал, что»; peut-être — «возможно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "se renfermerait dans un mutisme dédaigneux,",
+      "pronunciation": "сё́ ра̃фэрмёрэ́ да́̃ э́̃ мюти́зм деденье́,",
+      "translation": "замкнётся в презрительном молчании,",
+      "explanation": "Se renfermerait dans un mutisme dédaigneux — «замкнётся в презрительном молчании» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "refuserait de l’aider à sauver Fandor…",
+      "pronunciation": "рёфюзёрэ́ дё́ леде́ а́ сове́ фа̃до́р…",
+      "translation": "откажется помочь спасти Фандора…",
+      "explanation": "Refuserait de l’aider à sauver Fandor — «откажется помочь спасти Фандора» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Si jamais le bandit s’obstinait à ne vouloir guider le policier",
+      "pronunciation": "си́ жамэ́ лё́ ба̃ди́ собстинэ́ а́ нё́ вулуа́р гиде́ лё́ полисье́",
+      "translation": "Если бандит вдруг упрётся и согласится вести полицейского",
+      "explanation": "Si jamais… s’obstinait à ne vouloir… — «если вдруг… упрётся и не захочет…» (imparfait после si); guider le policier — «вести полицейского».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qu’au cas où celui-ci retrouverait lady Beltham avant sa mort,",
+      "pronunciation": "ко́ ка́ у́ сёлюиси́ рётрувёрэ́ лэ́ди бэльта́м ава́̃ са́ мо́р,",
+      "translation": "лишь в том случае, если тот найдёт леди Белтам до его смерти,",
+      "explanation": "Qu’au cas où… retrouverait — «только в том случае, если… найдёт» (conditionnel); avant sa mort — «до его смерти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve devait s’avouer que le sort de Fandor était compromis.",
+      "pronunciation": "жю́в дёвэ́ савуе́ кё́ лё́ со́р дё́ фа̃до́р этэ́ ко̃проми́.",
+      "translation": "Жюв должен был признать, что судьба Фандора под угрозой.",
+      "explanation": "Devait s’avouer que — «должен был признать, что»; le sort de Fandor était compromis — «судьба Фандора была под угрозой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Où chercher lady Beltham ?",
+      "pronunciation": "у́ шэрше́ лэ́ди бэльта́м ?",
+      "translation": "Где искать леди Белтам?",
+      "explanation": "Où chercher lady Beltham — «где искать леди Белтам» (вопрос с инфинитивом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "où la retrouver dans les trois jours",
+      "pronunciation": "у́ ла́ рётруве́ да́̃ лэ́ труа́ жу́р",
+      "translation": "где найти её в эти три дня,",
+      "explanation": "Où la retrouver — «где найти её»; dans les trois jours — «за эти три дня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qui restaient avant l’exécution de Garrick ?",
+      "pronunciation": "ки́ рэстэ́ ава́̃ лэгзекюсьо́̃ дё́ гари́к ?",
+      "translation": "что оставались до казни Гаррика?",
+      "explanation": "Qui restaient — «которые оставались»; l’exécution de Garrick — «казнь Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Et tandis que Juve réfléchissait, sombrement inquiet,",
+      "pronunciation": "э́ та̃ди́ кё́ жю́в рефлешисэ́, со̃брёма́̃ э̃кье́,",
+      "translation": "И пока Жюв размышлял, мрачно встревоженный,",
+      "explanation": "Tandis que Juve réfléchissait — «пока Жюв размышлял» (imparfait); sombrement inquiet — «мрачно встревоженный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il tressaillit, entendant le bandit lui dire encore :",
+      "pronunciation": "и́ль трэсайи́, а̃та̃да́̃ лё́ ба̃ди́ люи́ ди́р а̃ко́р :",
+      "translation": "он вздрогнул, услышав, как бандит снова говорит ему:",
+      "explanation": "Il tressaillit — «он вздрогнул» (passé simple); entendant — «слыша» (participe présent); lui dire encore — «снова говорит ему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Juve, Juve, vengez-moi, en vengeant Françoise…",
+      "pronunciation": "— жю́в, жю́в, ва̃жемуа́, а́̃ ва̃жа́̃ франсуа́з…",
+      "translation": "— Жюв, Жюв, отомстите за меня, отомстив за Франсуазу…",
+      "explanation": "Vengez-moi — «отомстите за меня» (повелительное наклонение); en vengeant Françoise — «отомстив за Франсуазу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Allez là-bas !… Ah, si vous avez besoin d’une nouvelle promesse,",
+      "pronunciation": "але́ лаба́ !… а́, си́ ву́ заве́ бёзуэ́̃ дю́н нувэ́ль промэ́с,",
+      "translation": "Идите туда!.. Ах, если вам нужно новое обещание,",
+      "explanation": "Allez là-bas — «идите туда»; si vous avez besoin d’une nouvelle promesse — «если вам нужно новое обещание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "je vous la donne encore…",
+      "pronunciation": "жё́ ву́ ла́ до́н а̃ко́р…",
+      "translation": "я даю его вам снова…",
+      "explanation": "Je vous la donne encore — «я даю её вам снова» (la = promesse).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Arrêtez les assassins de Françoise,",
+      "pronunciation": "арете́ лэ́ асасэ́̃ дё́ франсуа́з,",
+      "translation": "Арестуйте убийц Франсуазы,",
+      "explanation": "Arrêtez les assassins de Françoise — «арестуйте убийц Франсуазы» (повелительное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "mettez tout en œuvre pour me faire voir lady Beltham avant ma mort",
+      "pronunciation": "мете́ ту́ а́̃ ё́вр пу́р мё́ фэ́р вуа́р лэ́ди бэльта́м ава́̃ ма́ мо́р",
+      "translation": "пустите в ход всё, чтобы я увидел леди Белтам до своей смерти",
+      "explanation": "Mettez tout en œuvre — «пустите в ход всё»; pour me faire voir — «чтобы я увидел» (faire + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et, de même que je ne doute pas de vous, ne doutez pas de moi :",
+      "pronunciation": "э́, дё́ мэ́м кё́ жё́ нё́ ду́т па́ дё́ ву́, нё́ дуте́ па́ дё́ муа́ :",
+      "translation": "и, как я не сомневаюсь в вас, не сомневайтесь во мне:",
+      "explanation": "De même que je ne doute pas de vous — «как я не сомневаюсь в вас»; ne doutez pas de moi — «не сомневайтесь во мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je vous jure que, de mon côté,",
+      "pronunciation": "жё́ ву́ жю́р кё́, дё́ мо́̃ коте́,",
+      "translation": "клянусь вам, что со своей стороны",
+      "explanation": "Je vous jure que — «клянусь вам, что»; de mon côté — «со своей стороны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "je m’arrangerai pour que vous puissiez retrouver votre ami.",
+      "pronunciation": "жё́ маражрэ́ пу́р кё́ ву́ пюисье́ рётруве́ во́тр ами́.",
+      "translation": "я устрою всё, чтобы вы смогли найти своего друга.",
+      "explanation": "Je m’arrangerai pour que vous puissiez — «я устрою так, чтобы вы смогли» (subjonctif); votre ami — «ваш друг»; конец главы.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "allez": [
+      "але́",
+      "идите"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "annonce": [
+      "ано́̃с",
+      "известие"
+    ],
+    "arrêtez": [
+      "арете́",
+      "арестуйте"
+    ],
+    "assassins": [
+      "асасэ́̃",
+      "убийцы"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "celui-ci": [
+      "сёлюиси́",
+      "этот"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "chercher": [
+      "шэрше́",
+      "искать"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compromis": [
+      "ко̃проми́",
+      "под угрозой"
+    ],
+    "côté": [
+      "коте́",
+      "сторона"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deuil": [
+      "дё́й",
+      "траур, утрата"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "donne": [
+      "до́н",
+      "даю"
+    ],
+    "doute": [
+      "ду́т",
+      "сомневаюсь"
+    ],
+    "doutez": [
+      "дуте́",
+      "сомневайтесь"
+    ],
+    "dédaigneux": [
+      "деденье́",
+      "презрительный"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendant": [
+      "а̃та̃да́̃",
+      "слыша"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; сделать"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frappé": [
+      "фрапе́",
+      "поражённый"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "guider": [
+      "гиде́",
+      "направлять"
+    ],
+    "hamac": [
+      "ама́к",
+      "гамак"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inquiet": [
+      "э̃кье́",
+      "встревоженный"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо; si jamais — если вдруг"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "jure": [
+      "жю́р",
+      "клянусь"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'abominable": [
+      "лабомина́бль",
+      "l’ + abominable; отвратительное"
+    ],
+    "l'aider": [
+      "леде́",
+      "l’ + aider; помочь ему"
+    ],
+    "l'exécution": [
+      "лэгзекюсьо́̃",
+      "l’ + exécution; казнь"
+    ],
+    "la": [
+      "ла́",
+      "её"
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "lui-même": [
+      "люимэ́м",
+      "он сам"
+    ],
+    "là-bas": [
+      "лаба́",
+      "туда"
+    ],
+    "m'arrangerai": [
+      "мара̃жрэ́",
+      "me + arrangerai; устрою"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "mettez": [
+      "мете́",
+      "прилагайте"
+    ],
+    "moi": [
+      "муа́",
+      "я; мне"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "morte": [
+      "мо́рт",
+      "мертва"
+    ],
+    "mutisme": [
+      "мюти́зм",
+      "молчание"
+    ],
+    "même": [
+      "мэ́м",
+      "такой же; de même que — так же как"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nouvelle": [
+      "нувэ́ль",
+      "новая"
+    ],
+    "où": [
+      "у́",
+      "где; в котором"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "plein": [
+      "пле́̃",
+      "полный; en plein cœur — прямо в сердце"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "promesse": [
+      "промэ́с",
+      "обещание"
+    ],
+    "puissiez": [
+      "пюисье́",
+      "смогли бы"
+    ],
+    "qu'au": [
+      "ко́",
+      "que + au; лишь в"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "refuserait": [
+      "рёфюзёрэ́",
+      "отказался бы"
+    ],
+    "renfermerait": [
+      "ра̃фэрмёрэ́",
+      "замкнулся бы"
+    ],
+    "restaient": [
+      "рэстэ́",
+      "оставались"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "retrouverait": [
+      "рётрувёрэ́",
+      "нашёл бы"
+    ],
+    "réfléchissait": [
+      "рефлешисэ́",
+      "размышлял"
+    ],
+    "s'avouer": [
+      "савуе́",
+      "se + avouer; признать"
+    ],
+    "s'obstinait": [
+      "собстинэ́",
+      "упорствовал"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; (он) был"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "senti": [
+      "са̃ти́",
+      "почувствовавший"
+    ],
+    "si": [
+      "си́",
+      "если; так"
+    ],
+    "sombrement": [
+      "со̃брёма́̃",
+      "мрачно"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "songeait": [
+      "со̃жэ́",
+      "думал"
+    ],
+    "sort": [
+      "со́р",
+      "судьба"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "пока"
+    ],
+    "terriblement": [
+      "тэриблёма́̃",
+      "ужасно"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "tressaillit": [
+      "трэсайи́",
+      "вздрогнул"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vengeant": [
+      "ва̃жа́̃",
+      "мстя"
+    ],
+    "vengez-moi": [
+      "ва̃жемуа́",
+      "отомстите за меня"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vouloir": [
+      "вулуа́р",
+      "хотеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écroulé": [
+      "екруле́",
+      "рухнувший"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "œuvre": [
+      "ё́вр",
+      "дело; mettre tout en œuvre — пустить в ход всё"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "terriblement",
+      "pronunciation": "тэриблёма́̃",
+      "translation": "ужасно",
+      "reversePrompt": "Ужасно, страшно; наречие.",
+      "reverseAnswer": "terriblement"
+    },
+    {
+      "original": "deuil",
+      "pronunciation": "дё́й",
+      "translation": "траур",
+      "reversePrompt": "Траур, утрата; существительное мужского рода, единственное число.",
+      "reverseAnswer": "deuil"
+    },
+    {
+      "original": "mutisme",
+      "pronunciation": "мюти́зм",
+      "translation": "молчание",
+      "reversePrompt": "Упорное молчание; существительное мужского рода, единственное число.",
+      "reverseAnswer": "mutisme"
+    },
+    {
+      "original": "dédaigneux",
+      "pronunciation": "деденье́",
+      "translation": "презрительный",
+      "reversePrompt": "Презрительный, высокомерный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "dédaigneux"
+    },
+    {
+      "original": "compromis",
+      "pronunciation": "ко̃проми́",
+      "translation": "под угрозой",
+      "reversePrompt": "Поставленный под угрозу; причастие мужского рода, единственное число.",
+      "reverseAnswer": "compromis"
+    },
+    {
+      "original": "tressaillit",
+      "pronunciation": "трэсайи́",
+      "translation": "вздрогнул",
+      "reversePrompt": "Вздрогнул; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tressaillit"
+    },
+    {
+      "original": "assassins",
+      "pronunciation": "асасэ́̃",
+      "translation": "убийцы",
+      "reversePrompt": "Убийцы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "assassins"
+    },
+    {
+      "original": "inquiet",
+      "pronunciation": "э̃кье́",
+      "translation": "встревоженный",
+      "reversePrompt": "Встревоженный, обеспокоенный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "inquiet"
+    },
+    {
+      "original": "réfléchissait",
+      "pronunciation": "рефлешисэ́",
+      "translation": "размышлял",
+      "reversePrompt": "Размышлял; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "réfléchissait"
+    },
+    {
+      "original": "sombrement",
+      "pronunciation": "со̃брёма́̃",
+      "translation": "мрачно",
+      "reversePrompt": "Мрачно, угрюмо; наречие.",
+      "reverseAnswer": "sombrement"
+    }
+  ],
+  "editorialExceptions": []
+}
