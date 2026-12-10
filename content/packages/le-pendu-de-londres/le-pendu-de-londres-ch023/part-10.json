@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 11077,
+    "end": 12262
+  },
+  "connectionNotes": [
+    "Qui ? Je ne le sais pas.",
+    "D’une voix lente, torturée, Fantômas fit à Juve",
+    "pour le donner à Nini et faire chanter le riche Anglais ?",
+    "D’une voix sourde, Fantômas, baissant la tête, vaincu, prostré, reconnut :",
+    "Фантомас рассказывает Жюву, что узнал от миссис Дэвис, и просит его заменить себя, раз он сам в тюрьме. Жюв сразу готов спасать Франсуазу и спрашивает о Фандоре; Фантомас связывает одно с другим. У двери Фантомас окликает Жюва и подсказывает: Жюв уже понял, что живой Джек — это Даниэль, ребёнок Франсуазы, которого Фантомас похитил и отдал Нини, чтобы шантажировать богатого англичанина."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "D’une voix lente, torturée, Fantômas fit à Juve",
+      "pronunciation": "дю́н вуа́ ла́̃т, тортюре́, фа̃тома́ фи́ а́ жю́в",
+      "translation": "Своим медленным, измученным голосом Фантомас рассказал Жюву",
+      "explanation": "D’une voix lente, torturée — «медленным, измученным голосом»; fit à Juve le récit — «рассказал Жюву» (passé simple); продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "le récit de ce que lui avait rapporté Mistress Davis.",
+      "pronunciation": "лё́ ресси́ дё́ сё́ кё́ люи́ авэ́ рапорте́ мистрэ́с дави́с.",
+      "translation": "всё, что ему передала миссис Дэвис.",
+      "explanation": "Le récit de ce que lui avait rapporté Mistress Davis — «рассказ о том, что ему передала миссис Дэвис» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Juve, affirmait le bandit, si j’étais libre, moi, Fantômas,",
+      "pronunciation": "— жю́в, афирмэ́ лё́ ба̃ди́, си́ жетэ́ ли́бр, муа́, фа̃тома́,",
+      "translation": "— Жюв, — утверждал бандит, — будь я на свободе, я, Фантомас,",
+      "explanation": "Si j’étais libre — «будь я свободен» (imparfait после si); moi, Fantômas — усиление подлежащего.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "je saurais bien sauvegarder Françoise de ceux qui la tuent…",
+      "pronunciation": "жё́ сорэ́ бье́̃ совгарде́ франсуа́з дё́ сё́ ки́ ла́ тю́…",
+      "translation": "я бы сумел уберечь Франсуазу от тех, кто её убивает…",
+      "explanation": "Je saurais bien sauvegarder — «я сумел бы уберечь» (conditionnel); ceux qui la tuent — «те, кто её убивает».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mais je suis prisonnier, et je n’ignore pas",
+      "pronunciation": "мэ́ жё́ сюи́ призонье́, э́ жё́ ниньо́р па́",
+      "translation": "Но я узник, и я знаю,",
+      "explanation": "Je n’ignore pas — «я не не знаю», то есть «я хорошо знаю» (двойное отрицание); prisonnier — «узник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qu’il n’y a qu’un homme au monde, assez habile pour me remplacer.",
+      "pronunciation": "ки́ль ни́ а́ кэ́̃ о́м о́ мо́̃д, асе́ аби́ль пу́р мё́ ра̃пласе́.",
+      "translation": "что на свете есть лишь один человек, достаточно ловкий, чтобы меня заменить.",
+      "explanation": "Il n’y a qu’un homme — «есть лишь один человек» (ne… que); assez habile pour me remplacer — «достаточно ловкий, чтобы меня заменить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Cet homme, c’est vous. Et c’est pourquoi je vous implore…",
+      "pronunciation": "сэ́т о́м, сэ́ ву́. э́ сэ́ пуркуа́ жё́ ву́ э̃пло́р…",
+      "translation": "Этот человек — вы. Вот почему я вас умоляю…",
+      "explanation": "C’est pourquoi — «вот почему»; je vous implore — «я вас умоляю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Voulez-vous sauver Françoise ?",
+      "pronunciation": "вулеву́ сове́ франсуа́з ?",
+      "translation": "Хотите ли вы спасти Франсуазу?",
+      "explanation": "Voulez-vous sauver Françoise — «хотите ли вы спасти Франсуазу» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve, déjà, était debout :",
+      "pronunciation": "жю́в, дежа́, этэ́ дёбу́ :",
+      "translation": "Жюв уже стоял на ногах:",
+      "explanation": "Juve, déjà, était debout — «Жюв уже стоял на ногах»; двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Je le veux, dit-il… Mais, Fantômas, Fandor sera libre ?",
+      "pronunciation": "— жё́ лё́ вё́, дити́ль… мэ́, фа̃тома́, фа̃до́р сёра́ ли́бр ?",
+      "translation": "— Хочу, — сказал он… — Но, Фантомас, Фандор будет свободен?",
+      "explanation": "Je le veux — «я хочу этого»; Fandor sera libre — «Фандор будет свободен» (futur simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Vous sauverez Fandor si Françoise vit…",
+      "pronunciation": "— ву́ соврэ́ фа̃до́р си́ франсуа́з ви́…",
+      "translation": "— Вы спасёте Фандора, если Франсуаза будет жива…",
+      "explanation": "Vous sauverez Fandor si Françoise vit — «вы спасёте Фандора, если Франсуаза жива» (futur после si в настоящем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Cette fois, Juve n’en demanda pas plus. Il traversa la cellule,",
+      "pronunciation": "сэ́т фуа́, жю́в на́̃ дёма̃да́ па́ плю́. и́ль траверса́ ла́ сэлю́ль,",
+      "translation": "На этот раз Жюв больше ничего не спросил. Он пересёк камеру,",
+      "explanation": "N’en demanda pas plus — «больше ничего не спросил» (passé simple); il traversa la cellule — «он пересёк камеру».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "il gagna la porte, prêt à frapper, pour se faire ouvrir par le gardien.",
+      "pronunciation": "и́ль ганья́ ла́ по́рт, прэ́ а́ фрапе́, пу́р сё́ фэ́р уври́р па́р лё́ гардье́̃.",
+      "translation": "добрался до двери, готовый стучать, чтобы надзиратель открыл.",
+      "explanation": "Il gagna la porte — «он добрался до двери»; prêt à frapper — «готовый стучать»; se faire ouvrir — «чтобы ему открыли».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Ce fut Fantômas qui le rappela :",
+      "pronunciation": "сё́ фю́ фа̃тома́ ки́ лё́ рапёла́ :",
+      "translation": "Но Фантомас окликнул его:",
+      "explanation": "Ce fut Fantômas qui le rappela — «именно Фантомас окликнул его» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Juve, avouait le bandit, il faut que je vous donne une indication précieuse…",
+      "pronunciation": "— жю́в, авуэ́ лё́ ба̃ди́, и́ль фо́ кё́ жё́ ву́ до́н ю́н э̃дикасьо́̃ пресьё́з…",
+      "translation": "— Жюв, — признавался бандит, — я должен дать вам ценное указание…",
+      "explanation": "Il faut que je vous donne — «мне нужно дать вам» (subjonctif); indication précieuse — «ценное указание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "si toutefois vous ne l’avez point déjà devinée…",
+      "pronunciation": "си́ тутфуа́ ву́ нё́ лаве́ пуэ́̃ дежа́ дёвине́…",
+      "translation": "если вы, впрочем, ещё не догадались об этом…",
+      "explanation": "Si toutefois vous ne l’avez point déjà devinée — «если вы, впрочем, ещё не угадали этого» (point = pas).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Jack, le fils de Nini, vous n’ignorez pas qu’il est mort ?",
+      "pronunciation": "жа́к, лё́ фи́с дё́ нини́, ву́ ниньоре́ па́ ки́ль э́ мо́р ?",
+      "translation": "Джек, сын Нини, вы ведь знаете, что он мёртв?",
+      "explanation": "Jack, le fils de Nini — «Джек, сын Нини»; vous n’ignorez pas qu’il est mort — «вы ведь знаете, что он мёртв» (двойное отрицание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Non, je ne l’ignore pas… oh ! j’ai compris vos ruses, Fantômas.",
+      "pronunciation": "— но́̃, жё́ нё́ линьо́р па́… о́ ! же́ ко̃при́ во́ рю́з, фа̃тома́.",
+      "translation": "— Да, я знаю… о! я разгадал ваши уловки, Фантомас.",
+      "explanation": "Je ne l’ignore pas — «я это знаю» (двойное отрицание); j’ai compris vos ruses — «я разгадал ваши уловки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Celui que lord Duncan appelle maintenant son fils,",
+      "pronunciation": "сёлюи́ кё́ ло́р дюнка́̃ апэ́ль мэ̃тёна́̃ со́̃ фи́с,",
+      "translation": "Тот, кого лорд Дункан теперь называет своим сыном,",
+      "explanation": "Celui que lord Duncan appelle son fils — «тот, кого лорд Дункан называет своим сыном»; maintenant — «теперь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "c’est, n’est-ce pas, le petit Daniel, l’enfant de Françoise,",
+      "pronunciation": "сэ́, нэ́с па́, лё́ пёти́ данье́ль, ла̃фа́̃ дё́ франсуа́з,",
+      "translation": "это, не так ли, маленький Даниэль, ребёнок Франсуазы,",
+      "explanation": "N’est-ce pas — «не так ли»; le petit Daniel, l’enfant de Françoise — «маленький Даниэль, ребёнок Франсуазы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "l’enfant que vous avez volé à votre maîtresse",
+      "pronunciation": "ла̃фа́̃ кё́ ву́ аве́ воле́ а́ во́тр мэтрэ́с",
+      "translation": "ребёнок, которого вы украли у своей возлюбленной,",
+      "explanation": "L’enfant que vous avez volé — «ребёнок, которого вы украли»; à votre maîtresse — «у вашей возлюбленной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "pour le donner à Nini et faire chanter le riche Anglais ?",
+      "pronunciation": "пу́р лё́ доне́ а́ нини́ э́ фэ́р ша̃те́ лё́ ри́ш а̃глэ́ ?",
+      "translation": "чтобы отдать Нини и шантажировать богатого англичанина?",
+      "explanation": "Pour le donner à Nini et faire chanter — «чтобы отдать Нини и шантажировать»; le riche Anglais — «богатого англичанина»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "есть"
+    ],
+    "affirmait": [
+      "афирмэ́",
+      "утверждал"
+    ],
+    "anglais": [
+      "а̃глэ́",
+      "англичанин"
+    ],
+    "appelle": [
+      "апэ́ль",
+      "называет"
+    ],
+    "assez": [
+      "асе́",
+      "достаточно"
+    ],
+    "au": [
+      "о́",
+      "в (à + le)"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "avouait": [
+      "авуэ́",
+      "признавался"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "ceux": [
+      "сё́",
+      "те"
+    ],
+    "chanter": [
+      "ша̃те́",
+      "петь; faire chanter — шантажировать"
+    ],
+    "compris": [
+      "ко̃при́",
+      "понял"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "debout": [
+      "дёбу́",
+      "на ногах"
+    ],
+    "demanda": [
+      "дёма̃да́",
+      "попросил"
+    ],
+    "devinée": [
+      "дёвине́",
+      "угадано"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "donne": [
+      "до́н",
+      "дам"
+    ],
+    "donner": [
+      "доне́",
+      "отдать"
+    ],
+    "duncan": [
+      "дюнка́̃",
+      "Дункан"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; сделать"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fit": [
+      "фи́",
+      "сделал; fit le récit — рассказал"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frapper": [
+      "фрапе́",
+      "стучать"
+    ],
+    "fut": [
+      "фю́",
+      "был"
+    ],
+    "gagna": [
+      "ганья́",
+      "добрался до"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "habile": [
+      "аби́ль",
+      "ловкий"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "implore": [
+      "э̃пло́р",
+      "умоляю"
+    ],
+    "indication": [
+      "э̃дикасьо́̃",
+      "указание"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; я"
+    ],
+    "j'étais": [
+      "жетэ́",
+      "je + étais; я был"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'avez": [
+      "лаве́",
+      "l’ + avez; вы это"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'ignore": [
+      "линьо́р",
+      "l’ + ignore; не знаю этого"
+    ],
+    "la": [
+      "ла́",
+      "её"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lente": [
+      "ла́̃т",
+      "медленный"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободный"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "возлюбленная"
+    ],
+    "me": [
+      "мё́",
+      "меня; мне"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "moi": [
+      "муа́",
+      "я (усиление)"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; au monde — на свете"
+    ],
+    "mort": [
+      "мо́р",
+      "мёртв"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … больше"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "не так ли"
+    ],
+    "n'ignore": [
+      "ниньо́р",
+      "ne + ignore; не не знаю"
+    ],
+    "n'ignorez": [
+      "ниньоре́",
+      "ne + ignorez; не не знаете"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не там"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "oh": [
+      "о́",
+      "о"
+    ],
+    "ouvrir": [
+      "уври́р",
+      "открыть"
+    ],
+    "par": [
+      "па́р",
+      "посредством"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plus": [
+      "плю́",
+      "больше; n’en demanda pas plus — не просил больше"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе не"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему; c’est pourquoi — вот почему"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "précieuse": [
+      "пресьё́з",
+      "ценное"
+    ],
+    "prêt": [
+      "прэ́",
+      "готовый"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; кроме одного"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "rappela": [
+      "рапёла́",
+      "окликнул"
+    ],
+    "rapporté": [
+      "рапорте́",
+      "рассказала"
+    ],
+    "remplacer": [
+      "ра̃пласе́",
+      "заменить"
+    ],
+    "riche": [
+      "ри́ш",
+      "богатый"
+    ],
+    "ruses": [
+      "рю́з",
+      "уловки"
+    ],
+    "récit": [
+      "ресси́",
+      "рассказ"
+    ],
+    "saurais": [
+      "сорэ́",
+      "сумел бы"
+    ],
+    "sauvegarder": [
+      "совгарде́",
+      "уберечь"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "sauverez": [
+      "соврэ́",
+      "спасёте"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "torturée": [
+      "тортюре́",
+      "измученный"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "traversa": [
+      "траверса́",
+      "пересёк"
+    ],
+    "tuent": [
+      "тю́",
+      "убивают"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vit": [
+      "ви́",
+      "жив"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "volé": [
+      "воле́",
+      "украли"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez-vous": [
+      "вулеву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "sauvegarder",
+      "pronunciation": "совгарде́",
+      "translation": "уберечь",
+      "reversePrompt": "Уберечь, защитить; инфинитив.",
+      "reverseAnswer": "sauvegarder"
+    },
+    {
+      "original": "habile",
+      "pronunciation": "аби́ль",
+      "translation": "ловкий",
+      "reversePrompt": "Ловкий, умелый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "habile"
+    },
+    {
+      "original": "remplacer",
+      "pronunciation": "ра̃пласе́",
+      "translation": "заменить",
+      "reversePrompt": "Заменить; инфинитив.",
+      "reverseAnswer": "remplacer"
+    },
+    {
+      "original": "implore",
+      "pronunciation": "э̃пло́р",
+      "translation": "умоляю",
+      "reversePrompt": "Умоляю; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "implore"
+    },
+    {
+      "original": "debout",
+      "pronunciation": "дёбу́",
+      "translation": "стоя",
+      "reversePrompt": "Стоя, на ногах; наречие.",
+      "reverseAnswer": "debout"
+    },
+    {
+      "original": "précieuse",
+      "pronunciation": "пресьё́з",
+      "translation": "ценная",
+      "reversePrompt": "Ценная, драгоценная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "précieuse"
+    },
+    {
+      "original": "devinée",
+      "pronunciation": "дёвине́",
+      "translation": "угадана",
+      "reversePrompt": "Угадана, разгадана; причастие женского рода, единственное число.",
+      "reverseAnswer": "devinée"
+    },
+    {
+      "original": "ruses",
+      "pronunciation": "рю́з",
+      "translation": "уловки",
+      "reversePrompt": "Уловки, хитрости; существительное женского рода, множественное число.",
+      "reverseAnswer": "ruses"
+    },
+    {
+      "original": "riche",
+      "pronunciation": "ри́ш",
+      "translation": "богатый",
+      "reversePrompt": "Богатый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "riche"
+    },
+    {
+      "original": "chanter",
+      "pronunciation": "ша̃те́",
+      "translation": "петь",
+      "reversePrompt": "Петь; инфинитив.",
+      "reverseAnswer": "chanter"
+    }
+  ],
+  "editorialExceptions": []
+}
