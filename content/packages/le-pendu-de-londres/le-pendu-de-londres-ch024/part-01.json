@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 0,
+    "end": 1451
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "La maison qu’habitait la malheureuse Françoise Lemercier, dans la cité de Londres, comportait,",
+    "Nini était là, le regard fixe, l’œil sec, les membres légèrement tremblants.",
+    "Elle surmontait son émotion, mais on s’étonnait presque de la voir si forte, si résignée.",
+    "Глава начинается с описания дома Франсуазы Лемерсье с двумя выходами. Франсуаза умерла в четыре часа дня, и к восьми вечера в доме и вокруг него не прекращается суета: соседки-кумушки проникли в квартиру, осмотрели её и выразили соболезнования единственной подруге умершей, Нини Гинон, таинственной жене лорда Дункана."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "La maison qu’habitait la malheureuse Françoise Lemercier, dans la cité de Londres, comportait,",
+      "pronunciation": "ла́ мэзо́̃ кабитэ́ ла́ малёрё́з франсуа́з лёмэрсье́, да́̃ ла́ сите́ дё́ ло́̃др, ко̃портэ́,",
+      "translation": "Дом, в котором жила несчастная Франсуаза Лемерсье в лондонском Сити, имел,",
+      "explanation": "La maison qu’habitait… Françoise Lemercier — «дом, в котором жила… Франсуаза Лемерсье» (qu’ = que, относительное); comportait — «имел, включал»; продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "comme la plupart des demeures anglaises, deux issues bien distinctes.",
+      "pronunciation": "ко́м ла́ плюпа́р дэ́ дёмё́р а̃глэ́з, дё́ иси́ бье́̃ дисте́̃кт.",
+      "translation": "как и большинство английских жилищ, два совершенно отдельных выхода.",
+      "explanation": "Comme la plupart des demeures anglaises — «как большинство английских жилищ»; deux issues bien distinctes — «два совершенно отдельных выхода».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "L’une, la principale, qui faisait communiquer les appartements avec Jewin Street,",
+      "pronunciation": "лю́н, ла́ пренсипа́л, ки́ фёзэ́ комюнике́ лэ́ апартёма́̃ авэ́к жу́ин стри́т,",
+      "translation": "Один, главный, соединял комнаты с Джуин-стрит,",
+      "explanation": "L’une, la principale — «один, главный» (l’une — «одна из двух», issue женского рода); faisait communiquer… avec — «соединял с».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "l’autre, réunissant l’immeuble à une courette intérieure",
+      "pronunciation": "ло́тр, реюниса́̃ лимё́бль а́ ю́н курэ́т э̃терьё́р",
+      "translation": "другой связывал здание с внутренним двориком,",
+      "explanation": "L’autre — «другой»; réunissant l’immeuble à une courette — «соединяя здание с двориком» (participe présent).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qui elle-même aboutissait sur un passage étroit,",
+      "pronunciation": "ки́ элмэ́м абутисэ́ сю́р э́̃ паса́ж этруа́,",
+      "translation": "который в свою очередь выходил в узкий проход,",
+      "explanation": "Qui elle-même aboutissait sur — «который сам выходил на»; passage étroit — «узкий проход».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "passage par lequel les fournisseurs, porteurs de charbon, etc.,",
+      "pronunciation": "паса́ж па́р лёкэ́ль лэ́ фурнисё́р, портё́р дё́ шарбо́̃, этсетера́,",
+      "translation": "проход, по которому поставщики, угольщики и прочие",
+      "explanation": "Passage par lequel — «проход, по которому»; porteurs de charbon, etc. — «угольщики и так далее».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "avaient coutume de faire leurs livraisons.",
+      "pronunciation": "авэ́ куту́м дё́ фэ́р лё́р ливрэзо́̃.",
+      "translation": "имели обыкновение привозить свои товары.",
+      "explanation": "Avaient coutume de faire — «имели обыкновение делать» (plus-que-parfait/imparfait); leurs livraisons — «свои поставки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Françoise Lemercier était morte vers quatre heures de l’après-midi.",
+      "pronunciation": "франсуа́з лёмэрсье́ этэ́ мо́рт вэ́р ка́тр ё́р дё́ лапрэмиди́.",
+      "translation": "Франсуаза Лемерсье умерла около четырёх часов дня.",
+      "explanation": "Était morte vers quatre heures — «умерла около четырёх часов»; l’après-midi — «после полудня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Il était maintenant huit heures du soir,",
+      "pronunciation": "и́ль этэ́ мэ̃тёна́̃ юи́т ё́р дю́ суа́р,",
+      "translation": "Теперь было восемь часов вечера,",
+      "explanation": "Il était maintenant huit heures — «теперь было восемь часов»; du soir — «вечера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et depuis que la malheureuse jeune femme avait rendu le dernier soupir,",
+      "pronunciation": "э́ дёпюи́ кё́ ла́ малёрё́з жё́н фа́м авэ́ ра̃дю́ лё́ дэрнье́ супи́р,",
+      "translation": "и с тех пор как несчастная молодая женщина испустила последний вздох,",
+      "explanation": "Depuis que… avait rendu le dernier soupir — «с тех пор как… испустила последний вздох» (plus-que-parfait); rendre le dernier soupir — «умереть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "une activité fébrile n’avait cessé de régner dans le voisinage.",
+      "pronunciation": "ю́н активите́ фебри́ль навэ́ сесе́ дё́ рене́ да́̃ лё́ вуазина́ж.",
+      "translation": "в округе не прекращалось лихорадочное оживление.",
+      "explanation": "N’avait cessé de régner — «не переставала царить» (ne… cesser de); une activité fébrile — «лихорадочное оживление».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Tout d’abord, c’étaient les commères, les voisines, qui,",
+      "pronunciation": "ту́ дабо́р, сетэ́ лэ́ комэ́р, лэ́ вуази́н, ки́,",
+      "translation": "Сначала это были кумушки, соседки, которые,",
+      "explanation": "Tout d’abord — «сначала»; c’étaient les commères — «это были кумушки»; qui — подлежащее («которые»), продолжение дальше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "flairant la sinistre issue de la maladie, épiant aux portes depuis déjà quelques heures,",
+      "pronunciation": "флэра́̃ ла́ сини́стр иси́ дё́ ла́ малади́, епья́̃ о́ по́рт дёпюи́ дежа́ кэ́лк ё́р,",
+      "translation": "чуя зловещий исход болезни, уже несколько часов подглядывали у дверей,",
+      "explanation": "Flairant… épiant — «чуя… подглядывая» (participe présent); depuis déjà quelques heures — «уже несколько часов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "s’étaient introduites dans l’appartement sitôt la nouvelle connue.",
+      "pronunciation": "сетэ́ э̃тродюи́т да́̃ лапартёма́̃ ситу́ ла́ нувэ́ль кони́.",
+      "translation": "и как только новость стала известна, проникли в квартиру.",
+      "explanation": "S’étaient introduites — «проникли» (plus-que-parfait, женский род); sitôt la nouvelle connue — «как только стала известна новость».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Mines patelines, figures désolées, elles avaient curieusement considéré le modeste intérieur,",
+      "pronunciation": "ми́н патэли́н, фигю́р дезоле́, э́ль авэ́ кюрьёзма́̃ ко̃сидере́ лё́ моде́ст э̃терьё́р,",
+      "translation": "С медоточивыми минами, с удручёнными лицами они с любопытством осмотрели скромное жилище,",
+      "explanation": "Mines patelines — «медоточивые мины»; elles avaient considéré — «они осмотрели» (plus-que-parfait); curieusement — «с любопытством».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "frémi à la contemplation du cadavre encore chaud,",
+      "pronunciation": "фреми́ а́ ла́ ко̃та̃плясьо́̃ дю́ када́вр а̃ко́р шо́,",
+      "translation": "содрогнулись при виде ещё тёплого трупа",
+      "explanation": "Frémi à la contemplation du cadavre — «содрогнувшись при виде трупа»; encore chaud — «ещё тёплого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et aussi, par manière de politesse, adressé des condoléances plus ou moins sincères",
+      "pronunciation": "э́ оси́, па́р манье́р дё́ полите́с, адресе́ дэ́ ко̃доле́а̃с плю́ у́ муа́̃ сэ̃сэ́р",
+      "translation": "и, из вежливости, высказали более или менее искренние соболезнования",
+      "explanation": "Par manière de politesse — «из вежливости»; plus ou moins sincères — «более или менее искренние»; adressé des condoléances — «высказали соболезнования».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "à l’unique amie que la défunte avait eu à ses côtés",
+      "pronunciation": "а́ люни́к ами́ кё́ ла́ дефэ́̃т авэ́ ю́ а́ сэ́ коте́",
+      "translation": "единственной подруге, которая была у покойной рядом",
+      "explanation": "L’unique amie que la défunte avait eue — «единственная подруга, которая была у покойной»; à ses côtés — «рядом с ней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "pendant les quelques jours qu’avait duré sa maladie.",
+      "pronunciation": "па̃да́̃ лэ́ кэ́лк жу́р кавэ́ дюре́ са́ малади́.",
+      "translation": "в те несколько дней, что длилась её болезнь.",
+      "explanation": "Pendant les quelques jours qu’avait duré sa maladie — «в течение нескольких дней, что длилась её болезнь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Cette unique amie, c’était Nini, Nini Guinon,",
+      "pronunciation": "сэ́т юни́к ами́, сетэ́ нини́, нини́ гино́̃,",
+      "translation": "Этой единственной подругой была Нини, Нини Гинон,",
+      "explanation": "Cette unique amie, c’était Nini — «этой единственной подругой была Нини» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "la mystérieuse femme de lord Duncan, mais dont nul ne connaissait la qualité.",
+      "pronunciation": "ла́ мистерьё́з фа́м дё́ ло́р дюнка́̃, мэ́ до́̃ ню́ль нё́ конэсэ́ ла́ калите́.",
+      "translation": "таинственная жена лорда Дункана, но чьё положение никто не знал.",
+      "explanation": "La mystérieuse femme de lord Duncan — «таинственная жена лорда Дункана»; dont nul ne connaissait la qualité — «чьё положение никто не знал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Nini était là, le regard fixe, l’œil sec, les membres légèrement tremblants.",
+      "pronunciation": "нини́ этэ́ ла́, лё́ рёга́р фи́кс, лё́й сэ́к, лэ́ ма́̃бр лежэрма́̃ тра̃бла́̃.",
+      "translation": "Нини была там: неподвижный взгляд, сухие глаза, слегка дрожащие руки.",
+      "explanation": "Nini était là — «Нини была там»; le regard fixe, l’œil sec — «неподвижный взгляд, сухие глаза»; продолжение абзаца в следующей части.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aboutissait": [
+      "абутисэ́",
+      "выходил"
+    ],
+    "activité": [
+      "активите́",
+      "деятельность"
+    ],
+    "adressé": [
+      "адресе́",
+      "высказали"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "anglaises": [
+      "а̃глэ́з",
+      "английские"
+    ],
+    "appartements": [
+      "апартёма́̃",
+      "комнаты, квартира"
+    ],
+    "aussi": [
+      "оси́",
+      "также"
+    ],
+    "aux": [
+      "о́",
+      "à + les; у"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "c'étaient": [
+      "сетэ́",
+      "c’ + étaient; это были"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это была"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "cessé": [
+      "сесе́",
+      "переставала"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "charbon": [
+      "шарбо́̃",
+      "уголь"
+    ],
+    "chaud": [
+      "шо́",
+      "тёплый"
+    ],
+    "cité": [
+      "сите́",
+      "город (центр Лондона)"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "communiquer": [
+      "комюнике́",
+      "сообщаться"
+    ],
+    "commères": [
+      "комэ́р",
+      "кумушки, сплетницы"
+    ],
+    "comportait": [
+      "ко̃портэ́",
+      "имел, включал"
+    ],
+    "condoléances": [
+      "ко̃доле́а̃с",
+      "соболезнования"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знал"
+    ],
+    "connue": [
+      "кони́",
+      "известна"
+    ],
+    "considéré": [
+      "ко̃сидере́",
+      "осмотрели"
+    ],
+    "contemplation": [
+      "ко̃та̃плясьо́̃",
+      "созерцание"
+    ],
+    "courette": [
+      "курэ́т",
+      "дворик"
+    ],
+    "coutume": [
+      "куту́м",
+      "обычай; avaient coutume — имели обыкновение"
+    ],
+    "curieusement": [
+      "кюрьёзма́̃",
+      "с любопытством"
+    ],
+    "côtés": [
+      "коте́",
+      "стороны"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "de + abord; сначала"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeures": [
+      "дёмё́р",
+      "жилища"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "distinctes": [
+      "дисте́̃кт",
+      "отдельные"
+    ],
+    "dont": [
+      "до́̃",
+      "о которой"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "duncan": [
+      "дюнка́̃",
+      "Дункан"
+    ],
+    "duré": [
+      "дюре́",
+      "длился"
+    ],
+    "défunte": [
+      "дефэ́̃т",
+      "покойная"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "désolées": [
+      "дезоле́",
+      "удручённые"
+    ],
+    "elle-même": [
+      "элмэ́м",
+      "она сама"
+    ],
+    "elles": [
+      "э́ль",
+      "они"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "etc": [
+      "этсетера́",
+      "и так далее"
+    ],
+    "eu": [
+      "ю́",
+      "имела (причастие)"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; соединял"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "figures": [
+      "фигю́р",
+      "лица"
+    ],
+    "fixe": [
+      "фи́кс",
+      "неподвижный"
+    ],
+    "flairant": [
+      "флэра́̃",
+      "чуя"
+    ],
+    "fournisseurs": [
+      "фурнисё́р",
+      "поставщики"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frémi": [
+      "фреми́",
+      "содрогнувшись"
+    ],
+    "fébrile": [
+      "фебри́ль",
+      "лихорадочная"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "introduites": [
+      "э̃тродюи́т",
+      "проникли"
+    ],
+    "intérieur": [
+      "э̃терьё́р",
+      "интерьер"
+    ],
+    "intérieure": [
+      "э̃терьё́р",
+      "внутренний"
+    ],
+    "issue": [
+      "иси́",
+      "исход"
+    ],
+    "issues": [
+      "иси́",
+      "выходы"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодая"
+    ],
+    "jewin": [
+      "жуи́н",
+      "Джуин"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'appartement": [
+      "лапартёма́̃",
+      "l’ + appartement; квартира"
+    ],
+    "l'après-midi": [
+      "лапрэмиди́",
+      "l’ + après-midi; после полудня"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'immeuble": [
+      "лимё́бль",
+      "l’ + immeuble; здание"
+    ],
+    "l'une": [
+      "лю́н",
+      "l’ + une; один"
+    ],
+    "l'unique": [
+      "люни́к",
+      "l’ + unique; единственная"
+    ],
+    "l'œil": [
+      "лё́й",
+      "l’ + œil; глаз"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "который"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "livraisons": [
+      "ливрэзо́̃",
+      "доставки"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "là": [
+      "ла́",
+      "там"
+    ],
+    "légèrement": [
+      "лежэрма́̃",
+      "слегка"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "maladie": [
+      "малади́",
+      "болезнь"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "manière": [
+      "манье́р",
+      "способ; par manière de politesse — из вежливости"
+    ],
+    "membres": [
+      "ма́̃бр",
+      "члены, конечности"
+    ],
+    "mines": [
+      "ми́н",
+      "мины, выражения лица"
+    ],
+    "modeste": [
+      "моде́ст",
+      "скромный"
+    ],
+    "moins": [
+      "муа́̃",
+      "менее"
+    ],
+    "morte": [
+      "мо́рт",
+      "мертва"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "таинственная"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не переставала"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nouvelle": [
+      "нувэ́ль",
+      "новость"
+    ],
+    "nul": [
+      "ню́ль",
+      "никто"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "passage": [
+      "паса́ж",
+      "проход"
+    ],
+    "patelines": [
+      "патэли́н",
+      "медоточивые"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "в течение"
+    ],
+    "plupart": [
+      "плюпа́р",
+      "большинство"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "politesse": [
+      "полите́с",
+      "вежливость"
+    ],
+    "portes": [
+      "по́рт",
+      "двери"
+    ],
+    "porteurs": [
+      "портё́р",
+      "носильщики"
+    ],
+    "principale": [
+      "пренсипа́ль",
+      "главный"
+    ],
+    "qu'avait": [
+      "кавэ́",
+      "que + avait; который длился"
+    ],
+    "qu'habitait": [
+      "кабитэ́",
+      "que + habitait; в котором жила"
+    ],
+    "qualité": [
+      "калите́",
+      "положение"
+    ],
+    "quatre": [
+      "ка́тр",
+      "четыре"
+    ],
+    "que": [
+      "кё́",
+      "как; что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "rendu": [
+      "ра̃дю́",
+      "отдала"
+    ],
+    "régner": [
+      "рене́",
+      "царить"
+    ],
+    "réunissant": [
+      "реюниса́̃",
+      "соединяя"
+    ],
+    "s'étaient": [
+      "сетэ́",
+      "se + étaient; (они) были"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sec": [
+      "сэ́к",
+      "сухой"
+    ],
+    "ses": [
+      "сэ́",
+      "её"
+    ],
+    "sincères": [
+      "сэ̃сэ́р",
+      "искренние"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "sitôt": [
+      "ситу́",
+      "как только"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "soupir": [
+      "супи́р",
+      "вздох"
+    ],
+    "street": [
+      "стри́т",
+      "улица"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "tremblants": [
+      "тра̃бла́̃",
+      "дрожащие"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "unique": [
+      "юни́к",
+      "единственная"
+    ],
+    "vers": [
+      "вэ́р",
+      "около"
+    ],
+    "voisinage": [
+      "вуазина́ж",
+      "округа, соседи"
+    ],
+    "voisines": [
+      "вуази́н",
+      "соседки"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "épiant": [
+      "епья́̃",
+      "подглядывая"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étroit": [
+      "этруа́",
+      "узкий"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "courette",
+      "pronunciation": "курэ́т",
+      "translation": "дворик",
+      "reversePrompt": "Дворик; существительное женского рода, единственное число.",
+      "reverseAnswer": "courette"
+    },
+    {
+      "original": "fournisseurs",
+      "pronunciation": "фурнисё́р",
+      "translation": "поставщики",
+      "reversePrompt": "Поставщики; существительное мужского рода, множественное число.",
+      "reverseAnswer": "fournisseurs"
+    },
+    {
+      "original": "coutume",
+      "pronunciation": "куту́м",
+      "translation": "обыкновение",
+      "reversePrompt": "Обычай, обыкновение; существительное женского рода, единственное число.",
+      "reverseAnswer": "coutume"
+    },
+    {
+      "original": "fébrile",
+      "pronunciation": "фебри́ль",
+      "translation": "лихорадочная",
+      "reversePrompt": "Лихорадочная, горячечная; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "fébrile"
+    },
+    {
+      "original": "commères",
+      "pronunciation": "комэ́р",
+      "translation": "кумушки",
+      "reversePrompt": "Кумушки, сплетницы; существительное женского рода, множественное число.",
+      "reverseAnswer": "commères"
+    },
+    {
+      "original": "flairant",
+      "pronunciation": "флэра́̃",
+      "translation": "чуя",
+      "reversePrompt": "Чуя, нюхом чувствуя; причастие настоящего времени.",
+      "reverseAnswer": "flairant"
+    },
+    {
+      "original": "épiant",
+      "pronunciation": "епья́̃",
+      "translation": "подглядывая",
+      "reversePrompt": "Подглядывая, выслеживая; причастие настоящего времени.",
+      "reverseAnswer": "épiant"
+    },
+    {
+      "original": "patelines",
+      "pronunciation": "патэли́н",
+      "translation": "медоточивые",
+      "reversePrompt": "Медоточивые, вкрадчивые; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "patelines"
+    },
+    {
+      "original": "condoléances",
+      "pronunciation": "ко̃доле́а̃с",
+      "translation": "соболезнования",
+      "reversePrompt": "Соболезнования; существительное женского рода, множественное число.",
+      "reverseAnswer": "condoléances"
+    },
+    {
+      "original": "cadavre",
+      "pronunciation": "када́вр",
+      "translation": "труп",
+      "reversePrompt": "Труп; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cadavre"
+    }
+  ],
+  "editorialExceptions": []
+}
