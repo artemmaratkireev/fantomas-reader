@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 8477,
+    "end": 9750
+  },
+  "connectionNotes": [
+    "la tête ensevelie dans les mains, donnait le spectacle d’un terrible chagrin…",
+    "— Ah ! déclara-t-il, tout cela est horrible Fantômas.",
+    "Était-il si certain que cela, en trois jours, de pouvoir retrouver lady Beltham ?…",
+    "— Juve, j’avais déjà votre promesse en ce qui concerne lady Beltham,",
+    "Жюв говорит, что смерть не искупит злодеяний Фантомаса. Тот напоминает, что только что доверился ему и просит о милости; Жюв чувствует, что Фантомас сказал правду, и подтверждает обещание привести леди Белтам. Но его охватывает тревога: Гаррика должны повесить через три дня, и найти леди Белтам за это время трудно."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Ah ! déclara-t-il, tout cela est horrible Fantômas.",
+      "pronunciation": "— а́ ! деклара́тиль, ту́ сёла́ э́ ори́бль фа̃тома́.",
+      "translation": "— Ах! — воскликнул он. — Всё это ужасно, Фантомас.",
+      "explanation": "Déclara-t-il — «заявил он» (вставка автора после тире); tout cela est horrible — «всё это ужасно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Fantômas vous allez mourir,",
+      "pronunciation": "фа̃тома́ ву́ зале́ мури́р,",
+      "translation": "Фантомас, вы умрёте,",
+      "explanation": "Vous allez mourir — «вы умрёте» (aller + инфинитив, ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "mais votre mort même ne sera pas une expiation suffisante à vos forfaits.",
+      "pronunciation": "мэ́ во́тр мо́р мэ́м нё́ сёра́ па́ ю́н экспьясьо́̃ сюфиза́̃т а́ во́ форфэ́.",
+      "translation": "но даже ваша смерть не станет достаточным искуплением ваших злодеяний.",
+      "explanation": "Ne sera pas une expiation suffisante — «не станет достаточным искуплением» (futur simple); forfaits — «злодеяния».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Juve, dit doucement le bandit, je viens de me confier à vous.",
+      "pronunciation": "— жю́в, ди́ дусма́̃ лё́ ба̃ди́, жё́ вье́̃ дё́ мё́ ко̃фье́ а́ ву́.",
+      "translation": "— Жюв, — тихо сказал бандит, — я только что доверился вам.",
+      "explanation": "Je viens de me confier à vous — «я только что доверился вам» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Allez-vous m’en payer par de la haine ?",
+      "pronunciation": "алевву́ ма́̃ пейе́ па́р дё́ ла́ э́н ?",
+      "translation": "Станете ли вы платить мне за это ненавистью?",
+      "explanation": "M’en payer par de la haine — «платить мне за это ненавистью» (en — «за это»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Oublierez-vous que j’ai une grâce à vous demander ?…",
+      "pronunciation": "убльеревву́ кё́ же́ ю́н гра́с а́ ву́ дёма̃де́ ?…",
+      "translation": "Забудете ли вы, что мне нужно просить у вас одну милость?..",
+      "explanation": "Oublierez-vous que — «забудете ли вы, что» (futur, инверсия); une grâce à vous demander — «милость, о которой я должен вас просить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le bandit avait calculé juste.",
+      "pronunciation": "лё́ ба̃ди́ авэ́ калькюле́ жю́ст.",
+      "translation": "Бандит рассчитал верно.",
+      "explanation": "Avait calculé juste — «рассчитал верно» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Juve comprenait que Fantômas, en effet, venait de lui dire la vérité,",
+      "pronunciation": "жю́в ко̃прёнэ́ кё́ фа̃тома́, а́̃ эфэ́, вёнэ́ дё́ люи́ ди́р ла́ верите́,",
+      "translation": "Жюв понимал, что Фантомас и в самом деле только что сказал ему правду,",
+      "explanation": "Venait de lui dire — «только что сказал ему» (venir de); en effet — «в самом деле».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "venait, en lui confiant ce qu’il connaissait de Fandor,",
+      "pronunciation": "вёнэ́, а́̃ люи́ ко̃фья́̃ сё́ ки́ль конэсэ́ дё́ фа̃до́р,",
+      "translation": "только что, доверившись ему, рассказав, что знал о Фандоре,",
+      "explanation": "Venait, en lui confiant — «только что, доверившись ему»; ce qu’il connaissait de Fandor — «что он знал о Фандоре».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "ce qu’il savait du sort du journaliste, de se livrer à lui.",
+      "pronunciation": "сё́ ки́ль савэ́ дю́ со́р дю́ журнали́ст, дё́ сё́ ливре́ а́ люи́.",
+      "translation": "что ему известно о судьбе журналиста, выдал себя ему.",
+      "explanation": "Ce qu’il savait du sort — «что ему было известно о судьбе»; se livrer à lui — «выдать себя ему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il ne voulait pas être en reste de générosité…",
+      "pronunciation": "и́ль нё́ вулэ́ па́ э́тр а́̃ рэ́ст дё́ женерозите́…",
+      "translation": "Он не хотел оставаться в долгу в великодушии…",
+      "explanation": "Être en reste de générosité — «остаться в долгу в великодушии»; ne voulait pas — «не хотел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Fantômas, répondit-il, vous m’avez demandé – je ne sais trop pourquoi,",
+      "pronunciation": "— фа̃тома́, репо̃дити́ль, ву́ маве́ дёма̃де́ – жё́ нё́ сэ́ тро́ пуркуа́,",
+      "translation": "— Фантомас, — ответил он, — вы просили меня — не знаю почему,",
+      "explanation": "Vous m’avez demandé… à revoir — «вы просили меня… снова увидеть»; je ne sais trop pourquoi — «не знаю почему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et je ne veux pas le savoir – à revoir lady Beltham avant de mourir…",
+      "pronunciation": "э́ жё́ нё́ вё́ па́ лё́ савуа́р – а́ рёвуа́р лэ́ди бэльта́м ава́̃ дё́ мури́р…",
+      "translation": "и не хочу знать — снова увидеть леди Белтам перед смертью…",
+      "explanation": "Je ne veux pas le savoir — «не хочу этого знать»; avant de mourir — «перед смертью».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Vous me prouvez maintenant que lady Beltham, seule, peut, sur votre ordre,",
+      "pronunciation": "ву́ мё́ пруве́ мэ̃тёна́̃ кё́ лэ́ди бэльта́м, сё́ль, пё́, сю́р во́тр о́рдр,",
+      "translation": "Теперь вы доказываете мне, что только леди Белтам по вашему приказу может,",
+      "explanation": "Vous me prouvez que — «вы доказываете мне, что»; sur votre ordre — «по вашему приказу»; seule — «лишь она одна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "me permettre de retrouver Fandor, je vous renouvelle ma promesse : soyez en paix…",
+      "pronunciation": "мё́ пэрмэ́тр дё́ рётруве́ фа̃до́р, жё́ ву́ рёнувэ́ль ма́ промэ́с : суайе́ а́̃ пэ́…",
+      "translation": "позволить мне найти Фандора, — я возобновляю своё обещание: будьте спокойны…",
+      "explanation": "Me permettre de retrouver — «позволить мне найти»; je vous renouvelle ma promesse — «я возобновляю обещание»; soyez en paix — «будьте спокойны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Si c’est cela que vous venez encore me demander,",
+      "pronunciation": "си́ сэ́ сёла́ кё́ ву́ вёне́ а̃ко́р мё́ дёма̃де́,",
+      "translation": "Если вы ещё просите меня об этом,",
+      "explanation": "Si c’est cela que vous venez… me demander — «если вы снова просите меня об этом» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "je ferai tout au monde pour que vous revoyez votre maîtresse…",
+      "pronunciation": "жё́ фрэ́ ту́ о́ мо́̃д пу́р кё́ ву́ рёвуайе́ во́тр мэтрэ́с…",
+      "translation": "я сделаю всё на свете, чтобы вы вновь увидели свою возлюбленную…",
+      "explanation": "Je ferai tout au monde pour que vous revoyez — «я сделаю всё на свете, чтобы вы вновь увидели» (subjonctif); votre maîtresse — «вашу возлюбленную».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Hélas ! tandis qu’il parlait, Juve ne pouvait s’empêcher de frémir,",
+      "pronunciation": "ела́с ! та̃ди́ ки́ль парлэ́, жю́в нё́ пувэ́ са̃пеше́ дё́ фреми́р,",
+      "translation": "Увы! Пока он говорил, Жюв не мог удержаться от дрожи,",
+      "explanation": "Tandis qu’il parlait — «пока он говорил»; ne pouvait s’empêcher de frémir — «не мог удержаться от дрожи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "pris d’une angoisse secrète.,.",
+      "pronunciation": "при́ дю́н а̃гуа́с сёкрэ́т…",
+      "translation": "охваченный тайной тревогой.",
+      "explanation": "Pris d’une angoisse secrète — «охваченный тайной тревогой»; опечатка «.,.» в источнике сохранена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "N’était-ce pas, en somme, dans trois jours, dans trois jours seulement,",
+      "pronunciation": "нетэсё́ па́, а́̃ со́м, да́̃ труа́ жу́р, да́̃ труа́ жу́р сёльма́̃,",
+      "translation": "Разве не через три дня, всего через три дня,",
+      "explanation": "N’était-ce pas… dans trois jours — «разве не через три дня» (риторический вопрос); en somme — «в общем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "que l’on devait pendre Garrick ?",
+      "pronunciation": "кё́ ло́̃ дёвэ́ па́̃др гари́к ?",
+      "translation": "должны были повесить Гаррика?",
+      "explanation": "Que l’on devait pendre Garrick — «что должны были повесить Гаррика»; l’on = on.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Était-il si certain que cela, en trois jours, de pouvoir retrouver lady Beltham ?…",
+      "pronunciation": "этэти́ль си́ сэртэ́̃ кё́ сёла́, а́̃ труа́ жу́р, дё́ пувуа́р рётруве́ лэ́ди бэльта́м ?…",
+      "translation": "Было ли так уж верно, что за три дня удастся найти леди Белтам?..",
+      "explanation": "Était-il si certain que cela — «было ли так уж верно»; de pouvoir retrouver — «что удастся найти»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "allez": [
+      "але́",
+      "собираетесь"
+    ],
+    "allez-vous": [
+      "алевву́",
+      "станете ли вы"
+    ],
+    "angoisse": [
+      "а̃гуа́с",
+      "тревога"
+    ],
+    "au": [
+      "о́",
+      "в (à + le)"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "calculé": [
+      "калькюле́",
+      "рассчитал"
+    ],
+    "ce": [
+      "сё́",
+      "то"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "уверенный"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимал"
+    ],
+    "confiant": [
+      "ко̃фья́̃",
+      "доверяя"
+    ],
+    "confier": [
+      "ко̃фье́",
+      "довериться"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знал"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "через; в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "demandé": [
+      "дёма̃де́",
+      "просили"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "doucement": [
+      "дусма́̃",
+      "тихо"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara-t-il": [
+      "деклара́тиль",
+      "заявил он"
+    ],
+    "effet": [
+      "эфэ́",
+      "действительно; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expiation": [
+      "экспьясьо́̃",
+      "искупление"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "ferai": [
+      "фрэ́",
+      "сделаю"
+    ],
+    "forfaits": [
+      "форфэ́",
+      "злодеяния"
+    ],
+    "frémir": [
+      "фреми́р",
+      "содрогнуться"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grâce": [
+      "гра́с",
+      "милость, услуга"
+    ],
+    "générosité": [
+      "женерозите́",
+      "великодушие"
+    ],
+    "haine": [
+      "э́н",
+      "ненависть"
+    ],
+    "horrible": [
+      "ори́бль",
+      "ужасно"
+    ],
+    "hélas": [
+      "ела́с",
+      "увы"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "journaliste": [
+      "журнали́ст",
+      "журналист"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juste": [
+      "жю́ст",
+      "верно"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "livrer": [
+      "ливре́",
+      "выдать себя"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'avez": [
+      "маве́",
+      "me + avez; вы меня"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне за это"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "возлюбленная"
+    ],
+    "me": [
+      "мё́",
+      "себя; мне"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; au monde — на свете"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'était-ce": [
+      "нетэсё́",
+      "разве не"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "ordre": [
+      "о́рдр",
+      "приказ"
+    ],
+    "oublierez-vous": [
+      "убльеревву́",
+      "забудете ли вы"
+    ],
+    "paix": [
+      "пэ́",
+      "мир"
+    ],
+    "par": [
+      "па́р",
+      "посредством"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "payer": [
+      "пейе́",
+      "платить"
+    ],
+    "pendre": [
+      "па́̃др",
+      "повесить"
+    ],
+    "permettre": [
+      "пэрмэ́тр",
+      "позволить"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "pris": [
+      "при́",
+      "охваченный"
+    ],
+    "promesse": [
+      "промэ́с",
+      "обещание"
+    ],
+    "prouvez": [
+      "пруве́",
+      "доказываете"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "renouvelle": [
+      "рёнувэ́ль",
+      "возобновляю"
+    ],
+    "reste": [
+      "рэ́ст",
+      "остаток; en reste de — в долгу в"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "revoir": [
+      "рёвуа́р",
+      "увидеть снова"
+    ],
+    "revoyez": [
+      "рёвуайе́",
+      "снова увидели бы"
+    ],
+    "répondit-il": [
+      "репо̃дити́ль",
+      "ответил он"
+    ],
+    "s'empêcher": [
+      "са̃пеше́",
+      "se + empêcher; удержаться"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "secrète": [
+      "сёкрэ́т",
+      "тайная"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна, единственная"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "si": [
+      "си́",
+      "если; так"
+    ],
+    "somme": [
+      "со́м",
+      "итог; en somme — в общем"
+    ],
+    "sort": [
+      "со́р",
+      "судьба"
+    ],
+    "soyez": [
+      "суайе́",
+      "будьте"
+    ],
+    "suffisante": [
+      "сюфиза́̃т",
+      "достаточное"
+    ],
+    "sur": [
+      "сю́р",
+      "по; на"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "пока"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что (сделал)"
+    ],
+    "venez": [
+      "вёне́",
+      "приходите; venez demander — снова просите"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "viens": [
+      "вье́̃",
+      "только что; venir de — только что"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était-il": [
+      "этэти́ль",
+      "разве было"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "doucement",
+      "pronunciation": "дусма́̃",
+      "translation": "тихо",
+      "reversePrompt": "Тихо, мягко; наречие.",
+      "reverseAnswer": "doucement"
+    },
+    {
+      "original": "grâce",
+      "pronunciation": "гра́с",
+      "translation": "милость",
+      "reversePrompt": "Милость, услуга; существительное женского рода, единственное число.",
+      "reverseAnswer": "grâce"
+    },
+    {
+      "original": "calculé",
+      "pronunciation": "калькюле́",
+      "translation": "рассчитал",
+      "reversePrompt": "Рассчитал; причастие мужского рода, единственное число.",
+      "reverseAnswer": "calculé"
+    },
+    {
+      "original": "générosité",
+      "pronunciation": "женерозите́",
+      "translation": "великодушие",
+      "reversePrompt": "Великодушие, щедрость; существительное женского рода, единственное число.",
+      "reverseAnswer": "générosité"
+    },
+    {
+      "original": "forfaits",
+      "pronunciation": "форфэ́",
+      "translation": "злодеяния",
+      "reversePrompt": "Злодеяния, преступления; существительное мужского рода, множественное число.",
+      "reverseAnswer": "forfaits"
+    },
+    {
+      "original": "expiation",
+      "pronunciation": "экспьясьо́̃",
+      "translation": "искупление",
+      "reversePrompt": "Искупление; существительное женского рода, единственное число.",
+      "reverseAnswer": "expiation"
+    },
+    {
+      "original": "promesse",
+      "pronunciation": "промэ́с",
+      "translation": "обещание",
+      "reversePrompt": "Обещание; существительное женского рода, единственное число.",
+      "reverseAnswer": "promesse"
+    },
+    {
+      "original": "angoisse",
+      "pronunciation": "а̃гуа́с",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, мучительное беспокойство; существительное женского рода, единственное число.",
+      "reverseAnswer": "angoisse"
+    },
+    {
+      "original": "frémir",
+      "pronunciation": "фреми́р",
+      "translation": "содрогнуться",
+      "reversePrompt": "Содрогнуться, вздрогнуть; инфинитив.",
+      "reverseAnswer": "frémir"
+    },
+    {
+      "original": "maîtresse",
+      "pronunciation": "мэтрэ́с",
+      "translation": "возлюбленная",
+      "reversePrompt": "Возлюбленная, любовница; существительное женского рода, единственное число.",
+      "reverseAnswer": "maîtresse"
+    }
+  ],
+  "editorialExceptions": []
+}
