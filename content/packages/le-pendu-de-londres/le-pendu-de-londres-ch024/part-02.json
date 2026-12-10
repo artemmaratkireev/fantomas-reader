@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 1452,
+    "end": 2781
+  },
+  "connectionNotes": [
+    "Nini était là, le regard fixe, l’œil sec, les membres légèrement tremblants.",
+    "Elle surmontait son émotion, mais on s’étonnait presque",
+    "décédée, feignait-on de croire à la suite d’une fièvre d’un caractère épidémique peut-être.",
+    "Puis, c’étaient des fleurs qu’on avait apportées :",
+    "Нини держится спокойно, и соседки восхищаются её хладнокровием, не подозревая об обстоятельствах смерти Франсуазы. После кумушек появляется служащий похоронного бюро, а затем врач с офицером полиции, который вручает Нини разрешение на погребение и советует принять санитарные меры из-за якобы эпидемической болезни."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Elle surmontait son émotion, mais on s’étonnait presque",
+      "pronunciation": "э́ль сюрмо̃тэ́ со́̃ емосьо́̃, мэ́ о́̃ сетонэ́ прэ́ск",
+      "translation": "Она преодолевала волнение, но почти все удивлялись,",
+      "explanation": "Elle surmontait son émotion — «она преодолевала волнение» (imparfait); on s’étonnait — «все удивлялись» (on — «люди вообще»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "de la voir si forte, si résignée.",
+      "pronunciation": "дё́ ла́ вуа́р си́ фо́рт, си́ резинье́.",
+      "translation": "видя её такой сильной, такой покорной.",
+      "explanation": "De la voir si forte, si résignée — «видя её такой сильной, такой покорной» (инфинитив после s’étonner de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "On l’applaudissait, on l’admirait de ne pas se livrer à un désespoir bruyant.",
+      "pronunciation": "о́̃ ляплодисэ́, о́̃ ладмирэ́ дё́ нё́ па́ сё́ ливре́ а́ э́̃ дезэспуа́р брюия́̃.",
+      "translation": "Ей аплодировали, ею восхищались за то, что она не предаётся шумному отчаянию.",
+      "explanation": "On l’applaudissait, on l’admirait — «ей аплодировали, ею восхищались» (l’ = её); de ne pas se livrer à — «за то, что она не предаётся».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Cette Française, disaient les voisines,",
+      "pronunciation": "— сэ́т фра̃сэ́з, дизэ́ лэ́ вуази́н,",
+      "translation": "— Эта француженка, — говорили соседки, —",
+      "explanation": "Disaient les voisines — «говорили соседки» (инверсия после прямой речи); «Cette Française» — Нини как француженка.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "a décidément tout le flegme, tout le calme d’une Anglo-Saxonne…",
+      "pronunciation": "а́ десидема́̃ ту́ лё́ фле́гм, ту́ лё́ ка́льм дю́н а̃глосаксо́н…",
+      "translation": "решительно сохраняет всё хладнокровие, всё спокойствие англосаксонки…",
+      "explanation": "A décidément tout le flegme — «решительно сохраняет всё хладнокровие»; d’une Anglo-Saxonne — «англосаксонки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Et à coup sûr, par son attitude,",
+      "pronunciation": "э́ а́ ку́ сю́р, па́р со́̃ атитю́д,",
+      "translation": "И, разумеется, своим поведением",
+      "explanation": "Et à coup sûr — «и наверняка»; par son attitude — «своим поведением».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nini Guinon qui en imposait déjà aux Anglaises,",
+      "pronunciation": "нини́ гино́̃ ки́ а́̃ э̃позэ́ дежа́ о́ а̃глэ́з,",
+      "translation": "Нини Гинон, которая уже внушала уважение англичанкам,",
+      "explanation": "Qui en imposait déjà aux Anglaises — «которая уже внушала уважение англичанкам» (en imposer à).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "aurait pu se glorifier de sa fermeté, de son sang-froid",
+      "pronunciation": "орэ́ пю́ сё́ глорифье́ дё́ са́ фэрмёте́, дё́ со́̃ са̃фруа́",
+      "translation": "могла бы гордиться своей твёрдостью, своим самообладанием,",
+      "explanation": "Aurait pu se glorifier de — «могла бы гордиться» (conditionnel passé); sa fermeté, son sang-froid — «твёрдость, самообладание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "si l’on avait su, soupçonné même les tragiques circonstances",
+      "pronunciation": "си́ ло́̃ авэ́ сю́, су̃псоне́ мэ́м лэ́ тражи́к сирко̃ста́̃с",
+      "translation": "если бы знали или хотя бы подозревали трагические обстоятельства,",
+      "explanation": "Si l’on avait su, soupçonné même — «если бы знали, хотя бы подозревали» (plus-que-parfait); circonstances tragiques — «трагические обстоятельства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui faisaient que sa compatriote était morte,",
+      "pronunciation": "ки́ фёзэ́ кё́ са́ ко̃патрио́т этэ́ мо́рт,",
+      "translation": "из-за которых её землячка умерла,",
+      "explanation": "Qui faisaient que sa compatriote était morte — «из-за которых её землячка умерла»; compatriote — человек той же страны.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et les motifs qui faisaient qu’elle avait passé de vie à trépas…",
+      "pronunciation": "э́ лэ́ моти́ф ки́ фёзэ́ кэ́ль авэ́ пасе́ дё́ ви́ а́ трепа́…",
+      "translation": "и причины, по которым она покинула этот мир…",
+      "explanation": "Les motifs qui faisaient qu’elle avait passé — «причины, по которым она ушла»; passer de vie à trépas — «умереть» (устойчивый оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Après les commères, c’était le tour d’un personnage tout vêtu de noir",
+      "pronunciation": "апрэ́ лэ́ комэ́р, сетэ́ лё́ ту́р дэ́̃ пэрсона́ж ту́ вэтю́ дё́ нуа́р",
+      "translation": "После кумушек наступила очередь человека, весь одетого в чёрное,",
+      "explanation": "Après les commères — «после кумушек»; c’était le tour de… — «наступила очередь…»; tout vêtu de noir — «весь в чёрном».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qui venait faire à Nini ses offres de service",
+      "pronunciation": "ки́ вёнэ́ фэ́р а́ нини́ сэ́ о́фр дё́ сэрви́с",
+      "translation": "который пришёл предложить Нини свои услуги",
+      "explanation": "Qui venait faire… ses offres de service — «который пришёл предложить свои услуги» (venir + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "pour la rédaction des faire-part, l’organisation des obsèques.",
+      "pronunciation": "пу́р ла́ редаксьо́̃ дэ́ фэрпа́р, лорганизасьо́̃ дэ́ опсэ́к.",
+      "translation": "по составлению извещений и организации похорон.",
+      "explanation": "Pour la rédaction des faire-part, l’organisation des obsèques — «для составления извещений, организации похорон».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Nini affirma qu’elle n’avait aucune qualité pour passer la commande,",
+      "pronunciation": "нини́ афирма́ кэ́ль навэ́ окю́н калите́ пу́р пасе́ ла́ кома́̃д,",
+      "translation": "Нини заявила, что не имеет никаких полномочий делать заказ,",
+      "explanation": "N’avait aucune qualité pour — «не имела никаких полномочий для»; passer la commande — «сделать заказ».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "mais, néanmoins, elle engageait l’employé des pompes funèbres à se charger des démarches.",
+      "pronunciation": "мэ́, неа̃муа́̃, э́ль а̃гажэ́ лапплуайе́ дэ́ по́̃п фюнэ́бр а́ сё́ шарже́ дэ́ дема́рш.",
+      "translation": "но всё же побудила служащего похоронного бюро взяться за хлопоты.",
+      "explanation": "Mais, néanmoins — «но всё же»; l’employé des pompes funèbres — «служащий похоронного бюро»; se charger des démarches — «взять на себя хлопоты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "La famille paierait sûrement, par la suite.",
+      "pronunciation": "ла́ фами́й пэрэ́ сюрма́̃, па́р ла́ сюи́т.",
+      "translation": "Семья, конечно, заплатит потом.",
+      "explanation": "La famille paierait — «семья заплатила бы» (conditionnel в косвенной речи); par la suite — «впоследствии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Quelques instants après, cet homme survenait, assisté d’un officier de police,",
+      "pronunciation": "кэ́лк э̃ста́̃ апрэ́, сэ́т о́м сюрвёнэ́, асисте́ дю́н офисье́ дё́ поли́с,",
+      "translation": "Несколько мгновений спустя этот человек явился в сопровождении полицейского офицера,",
+      "explanation": "Quelques instants après — «несколько мгновений спустя»; assisté d’un officier de police — «в сопровождении полицейского офицера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "un médecin de la Ville chargé de constater le décès.",
+      "pronunciation": "э́̃ мэдсэ́̃ дё́ ла́ ви́ль шарже́ дё́ ко̃стате́ лё́ десэ́.",
+      "translation": "городского врача, которому поручено засвидетельствовать смерть.",
+      "explanation": "Un médecin de la Ville chargé de constater le décès — «городской врач, которому поручено засвидетельствовать смерть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il confiait à Nini le permis d’inhumer,",
+      "pronunciation": "и́ль ко̃фьэ́ а́ нини́ лё́ пэрми́ динюме́,",
+      "translation": "Он вручил Нини разрешение на погребение,",
+      "explanation": "Il confiait à Nini le permis d’inhumer — «он вручал Нини разрешение на погребение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "recommandait de prendre certaines précautions sanitaires, eu égard à la mort de Françoise Lemercier,",
+      "pronunciation": "рёкома̃дэ́ дё́ пра́̃др сэртэ́н прекосьо́̃ санитэ́р, ю́ ега́р а́ ла́ мо́р дё́ франсуа́з лёмэрсье́,",
+      "translation": "посоветовал принять некоторые санитарные меры, учитывая смерть Франсуазы Лемерсье,",
+      "explanation": "Recommandait de prendre certaines précautions — «рекомендовал принять некоторые меры»; eu égard à — «учитывая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "décédée, feignait-on de croire à la suite d’une fièvre d’un caractère épidémique peut-être.",
+      "pronunciation": "деседе́, фэнье́то̃ дё́ круа́р а́ ла́ сюи́т дю́н фье́вр дё́ караксэ́р епидеми́к пётэ́тр.",
+      "translation": "скончавшейся, как делали вид, от лихорадки, возможно, эпидемического характера.",
+      "explanation": "Décédée, feignait-on de croire — «скончавшейся, как делали вид, что верят» (feindre de); peut-être — «возможно»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет"
+    ],
+    "affirma": [
+      "афирма́",
+      "заявила"
+    ],
+    "anglaises": [
+      "а̃глэ́з",
+      "англичанки"
+    ],
+    "anglo-saxonne": [
+      "а̃глосаксо́н",
+      "англосаксонка"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assisté": [
+      "асисте́",
+      "в сопровождении"
+    ],
+    "attitude": [
+      "атитю́д",
+      "поведение"
+    ],
+    "aucune": [
+      "окю́н",
+      "никакого"
+    ],
+    "aurait": [
+      "орэ́",
+      "могла бы"
+    ],
+    "aux": [
+      "о́",
+      "à + les; у"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "bruyant": [
+      "брюия́̃",
+      "шумный"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это был"
+    ],
+    "calme": [
+      "ка́льм",
+      "спокойствие"
+    ],
+    "caractère": [
+      "караксэ́р",
+      "характер"
+    ],
+    "certaines": [
+      "сэртэ́н",
+      "некоторые"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "charger": [
+      "шарже́",
+      "поручить"
+    ],
+    "chargé": [
+      "шарже́",
+      "которому поручено"
+    ],
+    "circonstances": [
+      "сирко̃ста́̃с",
+      "обстоятельства"
+    ],
+    "commande": [
+      "кома́̃д",
+      "заказ"
+    ],
+    "commères": [
+      "комэ́р",
+      "кумушки"
+    ],
+    "compatriote": [
+      "ко̃патрио́т",
+      "соотечественница"
+    ],
+    "confiait": [
+      "ко̃фьэ́",
+      "вручал"
+    ],
+    "constater": [
+      "ко̃стате́",
+      "засвидетельствовать"
+    ],
+    "coup": [
+      "ку́",
+      "удар; à coup sûr — наверняка"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "d'inhumer": [
+      "динюме́",
+      "de + inhumer; хоронить"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "disaient": [
+      "дизэ́",
+      "говорили"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "решительно"
+    ],
+    "décès": [
+      "десэ́",
+      "смерть"
+    ],
+    "décédée": [
+      "деседе́",
+      "скончавшаяся"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "démarches": [
+      "дема́рш",
+      "хлопоты"
+    ],
+    "désespoir": [
+      "дезэспуа́р",
+      "отчаяние"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "engageait": [
+      "а̃гажэ́",
+      "побуждала"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел (причастие)"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faire-part": [
+      "фэрпа́р",
+      "извещения"
+    ],
+    "faisaient": [
+      "фёзэ́",
+      "делали"
+    ],
+    "famille": [
+      "фами́й",
+      "семья"
+    ],
+    "feignait-on": [
+      "фэнье́то̃",
+      "делали вид"
+    ],
+    "fermeté": [
+      "фэрмёте́",
+      "твёрдость"
+    ],
+    "fièvre": [
+      "фье́вр",
+      "лихорадка"
+    ],
+    "flegme": [
+      "фле́гм",
+      "хладнокровие"
+    ],
+    "forte": [
+      "фо́рт",
+      "сильная"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "француженка"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "funèbres": [
+      "фюнэ́бр",
+      "похоронные"
+    ],
+    "glorifier": [
+      "глорифье́",
+      "гордиться"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imposait": [
+      "э̃позэ́",
+      "внушала уважение"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "l'admirait": [
+      "ладмирэ́",
+      "l’ + admirait; ею восхищались"
+    ],
+    "l'applaudissait": [
+      "ляплодисэ́",
+      "l’ + applaudissait; ей аплодировали"
+    ],
+    "l'employé": [
+      "лапплуайе́",
+      "l’ + employé; служащий"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "l'organisation": [
+      "лорганизасьо́̃",
+      "организация"
+    ],
+    "la": [
+      "ла́",
+      "её; артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "livrer": [
+      "ливре́",
+      "предаваться"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "morte": [
+      "мо́рт",
+      "мертва"
+    ],
+    "motifs": [
+      "моти́ф",
+      "причины"
+    ],
+    "médecin": [
+      "мэдсэ́̃",
+      "врач"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имела"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "néanmoins": [
+      "неа̃муа́̃",
+      "тем не менее"
+    ],
+    "obsèques": [
+      "опсэ́к",
+      "похороны"
+    ],
+    "officier": [
+      "офисье́",
+      "офицер"
+    ],
+    "offres": [
+      "о́фр",
+      "предложения"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; все"
+    ],
+    "paierait": [
+      "пэрэ́",
+      "заплатила бы"
+    ],
+    "par": [
+      "па́р",
+      "по; посредством"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "делать, передавать"
+    ],
+    "passé": [
+      "пасе́",
+      "перешла"
+    ],
+    "permis": [
+      "пэрми́",
+      "разрешение"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж, человек"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "pompes": [
+      "по́̃п",
+      "pompes funèbres — похоронное бюро"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "принять"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "précautions": [
+      "прекосьо́̃",
+      "меры предосторожности"
+    ],
+    "pu": [
+      "пю́",
+      "смогла"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qualité": [
+      "калите́",
+      "полномочия, положение"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "recommandait": [
+      "рёкома̃дэ́",
+      "рекомендовал"
+    ],
+    "rédaction": [
+      "редаксьо́̃",
+      "составление"
+    ],
+    "résignée": [
+      "резинье́",
+      "покорная"
+    ],
+    "s'étonnait": [
+      "сетонэ́",
+      "se + étonnait; удивлялись"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "sang-froid": [
+      "са̃фруа́",
+      "самообладание"
+    ],
+    "sanitaires": [
+      "санитэ́р",
+      "санитарные"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "service": [
+      "сэрви́с",
+      "услуга"
+    ],
+    "ses": [
+      "сэ́",
+      "её"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "soupçonné": [
+      "су̃псоне́",
+      "заподозрил"
+    ],
+    "su": [
+      "сю́",
+      "знал"
+    ],
+    "suite": [
+      "сюи́т",
+      "продолжение; par la suite — впоследствии"
+    ],
+    "surmontait": [
+      "сюрмо̃тэ́",
+      "преодолевала"
+    ],
+    "survenait": [
+      "сюрвёнэ́",
+      "появлялся"
+    ],
+    "sûr": [
+      "сю́р",
+      "верный"
+    ],
+    "sûrement": [
+      "сюрма́̃",
+      "наверняка"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "tragiques": [
+      "тражи́к",
+      "трагические"
+    ],
+    "trépas": [
+      "трепа́",
+      "кончина; passer de vie à trépas — умереть"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "ville": [
+      "ви́ль",
+      "город"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "voisines": [
+      "вуази́н",
+      "соседки"
+    ],
+    "vêtu": [
+      "вэтю́",
+      "одетый"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "égard": [
+      "ега́р",
+      "внимание; eu égard à — учитывая"
+    ],
+    "émotion": [
+      "емосьо́̃",
+      "волнение"
+    ],
+    "épidémique": [
+      "епидеми́к",
+      "эпидемический"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "résignée",
+      "pronunciation": "резинье́",
+      "translation": "покорная",
+      "reversePrompt": "Покорная, смирившаяся; причастие женского рода, единственное число.",
+      "reverseAnswer": "résignée"
+    },
+    {
+      "original": "bruyant",
+      "pronunciation": "брюия́̃",
+      "translation": "шумный",
+      "reversePrompt": "Шумный, громкий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "bruyant"
+    },
+    {
+      "original": "glorifier",
+      "pronunciation": "глорифье́",
+      "translation": "гордиться",
+      "reversePrompt": "Гордиться, превозносить; инфинитив.",
+      "reverseAnswer": "glorifier"
+    },
+    {
+      "original": "fermeté",
+      "pronunciation": "фэрмёте́",
+      "translation": "твёрдость",
+      "reversePrompt": "Твёрдость; существительное женского рода, единственное число.",
+      "reverseAnswer": "fermeté"
+    },
+    {
+      "original": "trépas",
+      "pronunciation": "трепа́",
+      "translation": "кончина",
+      "reversePrompt": "Кончина, смерть; существительное мужского рода, единственное число.",
+      "reverseAnswer": "trépas"
+    },
+    {
+      "original": "obsèques",
+      "pronunciation": "опсэ́к",
+      "translation": "похороны",
+      "reversePrompt": "Похороны; существительное женского рода, множественное число.",
+      "reverseAnswer": "obsèques"
+    },
+    {
+      "original": "funèbres",
+      "pronunciation": "фюнэ́бр",
+      "translation": "похоронные",
+      "reversePrompt": "Похоронные, траурные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "funèbres"
+    },
+    {
+      "original": "démarches",
+      "pronunciation": "дема́рш",
+      "translation": "хлопоты",
+      "reversePrompt": "Хлопоты, шаги; существительное женского рода, множественное число.",
+      "reverseAnswer": "démarches"
+    },
+    {
+      "original": "sanitaires",
+      "pronunciation": "санитэ́р",
+      "translation": "санитарные",
+      "reversePrompt": "Санитарные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "sanitaires"
+    },
+    {
+      "original": "épidémique",
+      "pronunciation": "епидеми́к",
+      "translation": "эпидемический",
+      "reversePrompt": "Эпидемический; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "épidémique"
+    }
+  ],
+  "editorialExceptions": []
+}
