@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 3640,
+    "end": 4638
+  },
+  "connectionNotes": [
+    "je vous prie de m’éviter d’épouvantables chagrins, un deuil…",
+    "— Un deuil ? dit Juve. Quoi, vous êtes menacé d’un deuil… Lady Beltham ?",
+    "vous vous devrez de me servir…",
+    "— Fantômas, ne me confiez pas vos secrets,",
+    "Жюв спрашивает, не грозит ли Фантомасу утрата, и называет леди Белтам; тот отвечает, что о ней не беспокоится, но не решается назвать, о ком речь. Автор поясняет, как трудно далось это соглашение даже Фантомасу. Тот первым возобновляет разговор и обещает отдаться в руки Жюва, рассчитывая, что тот станет его должником; часть кончается на этой мысли."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Un deuil ? dit Juve. Quoi, vous êtes menacé d’un deuil… Lady Beltham ?",
+      "pronunciation": "— э́̃ дё́й ? ди́ жю́в. куа́, ву́ зэ́т мёнасе́ дэ́̃ дё́й… лэ́ди бэльта́м ?",
+      "translation": "— Утрата? — сказал Жюв. — Как, вам грозит утрата?.. Леди Белтам?",
+      "explanation": "Un deuil — «утрата, траур»; menacé d’un deuil — «вам грозит утрата»; Lady Beltham? — догадка Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Non ! non, je vous ai déjà dit, Juve,",
+      "pronunciation": "— но́̃ ! но́̃, жё́ ву́ э́ дежа́ ди́, жю́в,",
+      "translation": "— Нет! Нет, я вам уже говорил, Жюв,",
+      "explanation": "Je vous ai déjà dit — «я вам уже говорил» (passé composé); продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que j’ignorais où était lady Beltham.",
+      "pronunciation": "кё́ жиньоре́ у́ этэ́ лэ́ди бэльта́м.",
+      "translation": "что не знаю, где леди Белтам.",
+      "explanation": "Que j’ignorais où était — «что я не знал, где была» (imparfait, косвенная речь).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Je ne vous ai pas menti, je ne sais rien d’elle.",
+      "pronunciation": "жё́ нё́ ву́ э́ па́ ма̃ти́, жё́ нё́ сэ́ рье́̃ дэ́ль.",
+      "translation": "Я не солгал вам, я ничего о ней не знаю.",
+      "explanation": "Je ne vous ai pas menti — «я вам не солгал»; je ne sais rien — «я ничего не знаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Ce n’est pas d’elle que je m’inquiète…",
+      "pronunciation": "сё́ нэ́ па́ дэ́ль кё́ жё́ мэ̃кье́т…",
+      "translation": "Не о ней я беспокоюсь…",
+      "explanation": "Ce n’est pas d’elle que… — «не о ней…» (выделительный оборот c’est… que); s’inquiéter de — «беспокоиться о».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— De qui alors ?",
+      "pronunciation": "— дё́ ки́ ало́р ?",
+      "translation": "— О ком же тогда?",
+      "explanation": "De qui alors — «о ком же тогда» (вопрос Жюва).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— De qui… de…",
+      "pronunciation": "— дё́ ки́… дё́…",
+      "translation": "— О ком… о…",
+      "explanation": "De qui… de… — «о ком… о…» (Фантомас запинается).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Mais Fantômas, à son tour, n’acheva pas la phrase commencée…",
+      "pronunciation": "мэ́ фа̃тома́, а́ со́̃ ту́р, нашва́ па́ ла́ фра́з кома̃се́…",
+      "translation": "Но Фантомас, в свою очередь, не договорил начатой фразы…",
+      "explanation": "À son tour — «в свою очередь»; n’acheva pas — «не закончил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Elle était difficile entre toutes à conclure,",
+      "pronunciation": "э́ль этэ́ дифиси́ль а́̃тр ту́т а́ ко̃клю́р,",
+      "translation": "Она была трудна, как никакая другая, чтобы её завершить,",
+      "explanation": "Difficile entre toutes — «трудная, как никакая другая»; à conclure — «чтобы завершить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "l’entente qui devait lier Juve au bandit, le policier au criminel.",
+      "pronunciation": "ла̃та́̃т ки́ дёвэ́ лье́ жю́в о́ ба̃ди́, лё́ полисье́ о́ криминэ́ль.",
+      "translation": "эта договорённость, что должна была связать Жюва с бандитом, полицейского с преступником.",
+      "explanation": "L’entente qui devait lier — «соглашение, которое должно было связать»; le policier au criminel — «полицейского с преступником».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Et Fantômas lui-même, quelle fût son audace,",
+      "pronunciation": "э́ фа̃тома́ люимэ́м, кэ́ль фю́ сэ́н ода́с,",
+      "translation": "И сам Фантомас, как бы ни была велика его дерзость,",
+      "explanation": "Quelle fût son audace — «как бы ни была велика его дерзость» (subjonctif, уступительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "quel que fût son génie,",
+      "pronunciation": "кэ́ль кё́ фю́ со́̃ жени́,",
+      "translation": "каким бы ни был его гений,",
+      "explanation": "Quel que fût son génie — «каким бы ни был его гений» (subjonctif); продолжение предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "tremblait d’avoir à prier Juve,",
+      "pronunciation": "тра̃блэ́ давуа́р а́ прие́ жю́в,",
+      "translation": "дрожал от необходимости просить Жюва,",
+      "explanation": "Tremblait d’avoir à prier — «дрожал от необходимости просить»; avoir à + инфинитив — «быть вынужденным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "d’avoir à se mettre à sa merci…",
+      "pronunciation": "давуа́р а́ сё́ мэ́тр а́ са́ мэрси́…",
+      "translation": "от необходимости отдаться в его власть…",
+      "explanation": "Se mettre à sa merci — «отдаться в чью-либо власть»; конец абзаца.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Pourtant, comme les deux adversaires, un instant, étaient demeurés silencieux,",
+      "pronunciation": "пурта́̃, ко́м лэ́ дё́ адвэрсэ́р, э́̃н э̃ста́̃, этэ́ дёмюре́ сила̃сьё́,",
+      "translation": "Однако, пока два противника какое-то время хранили молчание,",
+      "explanation": "Étaient demeurés silencieux — «хранили молчание» (plus-que-parfait); un instant — «какое-то время».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "c’est Fantômas encore qui reprit la parole :",
+      "pronunciation": "сэ́ фа̃тома́ а̃ко́р ки́ рёпри́ ла́ паро́ль :",
+      "translation": "первым снова заговорил Фантомас:",
+      "explanation": "C’est Fantômas encore qui reprit — «снова именно Фантомас заговорил» (выделительный оборот); reprendre la parole — «снова взять слово».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Écoutez, Juve, vous êtes persuadé que je suis un être méprisable,",
+      "pronunciation": "— екуте́, жю́в, ву́ зэ́т пэрсюаде́ кё́ жё́ сюи́ э́̃ э́тр меприза́бль,",
+      "translation": "— Послушайте, Жюв, вы убеждены, что я презренное существо,",
+      "explanation": "Vous êtes persuadé que — «вы убеждены, что»; être méprisable — «презренное существо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "incapable de sentiments un peu nobles…",
+      "pronunciation": "э̃капа́бль дё́ са̃тима́̃ э́̃ пё́ но́бль…",
+      "translation": "неспособное на сколько-нибудь благородные чувства…",
+      "explanation": "Incapable de sentiments un peu nobles — «неспособное на сколько-нибудь благородные чувства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Avant même de vous adresser ma requête,",
+      "pronunciation": "ава́̃ мэ́м дё́ ву́ задресе́ ма́ рёкэ́т,",
+      "translation": "Прежде чем обратиться к вам с просьбой,",
+      "explanation": "Adresser ma requête — «обратиться со своей просьбой»; avant même de — «ещё прежде чем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il me plaît de me placer entièrement entre vos mains…",
+      "pronunciation": "и́ль мё́ плэ́ дё́ мё́ пласе́ а̃тьэрма́̃ а́̃тр во́ мэ́̃…",
+      "translation": "мне угодно полностью отдаться в ваши руки…",
+      "explanation": "Il me plaît de — «мне угодно»; entre vos mains — «в ваши руки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "J’imagine qu’après cela, vous vous sentirez vous-même mon obligé,",
+      "pronunciation": "жимажи́н капрэ́ сёла́, ву́ ву́ са̃тире́ вумэ́м мо́̃ оближе́,",
+      "translation": "Полагаю, что после этого вы сами почувствуете себя моим должником,",
+      "explanation": "J’imagine qu’après cela — «полагаю, что после этого»; mon obligé — «мой должник, тот, кто мне обязан».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "vous vous devrez de me servir…",
+      "pronunciation": "ву́ ву́ дёвре́ дё́ мё́ сэрви́р…",
+      "translation": "вы будете обязаны мне служить…",
+      "explanation": "Vous vous devrez de me servir — «вы будете обязаны мне служить» (futur); конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adresser": [
+      "адрэсе́",
+      "адресовать"
+    ],
+    "adversaires": [
+      "адвэрсэ́р",
+      "противники"
+    ],
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "au": [
+      "о́",
+      "к (à + le)"
+    ],
+    "audace": [
+      "ода́с",
+      "дерзость"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "этого"
+    ],
+    "comme": [
+      "ко́м",
+      "как; когда"
+    ],
+    "commencée": [
+      "кома̃се́",
+      "начатая"
+    ],
+    "conclure": [
+      "ко̃клю́р",
+      "завершить"
+    ],
+    "criminel": [
+      "криминэ́ль",
+      "преступник"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; от необходимости"
+    ],
+    "d'elle": [
+      "дэ́ль",
+      "de + elle; о ней"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeurés": [
+      "дёмюре́",
+      "оставшиеся"
+    ],
+    "deuil": [
+      "дё́й",
+      "утрата, траур"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должно было"
+    ],
+    "devrez": [
+      "дёвре́",
+      "будете должны"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудная"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "снова"
+    ],
+    "entièrement": [
+      "а̃тьэрма́̃",
+      "полностью"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между; среди"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fût": [
+      "фю́",
+      "была бы (subjonctif)"
+    ],
+    "génie": [
+      "жени́",
+      "гений"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "incapable": [
+      "э̃капа́бль",
+      "неспособный"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "j'ignorais": [
+      "жиньоре́",
+      "je + ignorais; я не знал"
+    ],
+    "j'imagine": [
+      "жимажи́н",
+      "je + imagine; я полагаю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'entente": [
+      "ла̃та́̃т",
+      "l’ + entente; соглашение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lier": [
+      "лье́",
+      "связать"
+    ],
+    "lui-même": [
+      "люимэ́м",
+      "он сам"
+    ],
+    "m'inquiète": [
+      "мэ̃кье́т",
+      "me + inquiète; я беспокоюсь"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "мне; себя"
+    ],
+    "menacé": [
+      "мёнасе́",
+      "угрожает; под угрозой"
+    ],
+    "menti": [
+      "ма̃ти́",
+      "солгал"
+    ],
+    "merci": [
+      "мэрси́",
+      "милость; à sa merci — в его власти"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "поставить"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "méprisable": [
+      "меприза́бль",
+      "презренный"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'acheva": [
+      "нашва́",
+      "ne + acheva; не закончил"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nobles": [
+      "но́бль",
+      "благородные"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "obligé": [
+      "оближе́",
+      "обязанный; должник"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово; речь"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "persuadé": [
+      "пэрсюаде́",
+      "убеждён"
+    ],
+    "peu": [
+      "пё́",
+      "немного"
+    ],
+    "phrase": [
+      "фра́з",
+      "фраза"
+    ],
+    "placer": [
+      "пласе́",
+      "поместить"
+    ],
+    "plaît": [
+      "плэ́",
+      "нравится; il me plaît de — мне угодно"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "prier": [
+      "прие́",
+      "просить"
+    ],
+    "qu'après": [
+      "капрэ́",
+      "que + après; что после"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelle": [
+      "кэ́ль",
+      "какова бы ни была"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "quoi": [
+      "куа́",
+      "что; как"
+    ],
+    "reprit": [
+      "рёпри́",
+      "возобновил"
+    ],
+    "requête": [
+      "рёкэ́т",
+      "просьба"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentiments": [
+      "са̃тима́̃",
+      "чувства"
+    ],
+    "sentirez": [
+      "са̃тире́",
+      "почувствуете"
+    ],
+    "servir": [
+      "сэрви́р",
+      "служить"
+    ],
+    "silencieux": [
+      "сила̃сьё́",
+      "молчаливые"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "toutes": [
+      "ту́т",
+      "всех"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожал"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vous-même": [
+      "вумэ́м",
+      "вы сами"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écoutez": [
+      "екуте́",
+      "слушайте"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ],
+    "être": [
+      "э́тр",
+      "существо; быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "menacé",
+      "pronunciation": "мёнасе́",
+      "translation": "под угрозой",
+      "reversePrompt": "Под угрозой, находящийся под угрозой; причастие мужского рода, единственное число.",
+      "reverseAnswer": "menacé"
+    },
+    {
+      "original": "méprisable",
+      "pronunciation": "меприза́бль",
+      "translation": "презренный",
+      "reversePrompt": "Презренный, достойный презрения; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "méprisable"
+    },
+    {
+      "original": "difficile",
+      "pronunciation": "дифиси́ль",
+      "translation": "трудный",
+      "reversePrompt": "Трудный, сложный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "difficile"
+    },
+    {
+      "original": "audace",
+      "pronunciation": "ода́с",
+      "translation": "дерзость",
+      "reversePrompt": "Дерзость, смелость; существительное женского рода, единственное число.",
+      "reverseAnswer": "audace"
+    },
+    {
+      "original": "tremblait",
+      "pronunciation": "тра̃блэ́",
+      "translation": "дрожал",
+      "reversePrompt": "Дрожал, трепетал; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tremblait"
+    },
+    {
+      "original": "silencieux",
+      "pronunciation": "сила̃сьё́",
+      "translation": "молчаливые",
+      "reversePrompt": "Молчаливые, безмолвные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "silencieux"
+    },
+    {
+      "original": "requête",
+      "pronunciation": "рёкэ́т",
+      "translation": "просьба",
+      "reversePrompt": "Просьба, ходатайство; существительное женского рода, единственное число.",
+      "reverseAnswer": "requête"
+    },
+    {
+      "original": "obligé",
+      "pronunciation": "оближе́",
+      "translation": "должник",
+      "reversePrompt": "Обязанный, должник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "obligé"
+    },
+    {
+      "original": "adversaires",
+      "pronunciation": "адвэрсэ́р",
+      "translation": "противники",
+      "reversePrompt": "Противники, соперники; существительное мужского рода, множественное число.",
+      "reverseAnswer": "adversaires"
+    },
+    {
+      "original": "criminel",
+      "pronunciation": "криминэ́ль",
+      "translation": "преступник",
+      "reversePrompt": "Преступник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "criminel"
+    }
+  ],
+  "editorialExceptions": []
+}
