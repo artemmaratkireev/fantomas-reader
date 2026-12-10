@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 0,
+    "end": 1297
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Précédé du porte-clés, Juve, quelques minutes à peine",
+    "pour qu’un tel désespoir apparaisse dans son maintien…",
+    "Juve, après quelques secondes de contemplation muette, répéta :",
+    "Глава начинается в камере Гаррика: Жюв, переодетый полисменом № 416, входит к осуждённому, едва миссис Дэвис ушла. Надзиратель оставляет их одних, Жюв спрашивает, зачем его звали, а Фантомас, повернувшись, показывает ему лицо, искажённое горем и залитое слезами. Часть обрывается на размышлении Жюва: что могло так подействовать на бандита."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Précédé du porte-clés, Juve, quelques minutes à peine",
+      "pronunciation": "преседе́ дю́ порткле́, жю́в, кэ́лк мину́т а́ пэ́н",
+      "translation": "Жюв, которого сопровождал тюремщик, спустя всего несколько минут",
+      "explanation": "Précédé du porte-clés — «в сопровождении тюремщика» (porte-clés — «носитель ключей»); предложение продолжается в следующих фрагментах.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "après que mistress Davis eut quitté Garrick,",
+      "pronunciation": "апрэ́ кё́ мистрэ́с дави́с ю́ ките́ гари́к,",
+      "translation": "после того как миссис Дэвис ушла от Гаррика,",
+      "explanation": "Après que… eut quitté — «после того как… ушла» (eut quitté — литературная форма passé antérieur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "faisait son entrée dans la cellule du condamné à mort.",
+      "pronunciation": "фёзэ́ со́̃ а̃тре́ да́̃ ла́ сэлю́ль дю́ ко̃дамне́ а́ мо́р.",
+      "translation": "вошёл в камеру приговорённого к смерти.",
+      "explanation": "Faire son entrée — «входить»; condamné à mort — «приговорённый к смерти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "De la voix rauque qui lui était habituelle, le gardien annonçait :",
+      "pronunciation": "дё́ ла́ вуа́ ро́к ки́ люи́ этэ́ абитюэ́ль, лё́ гардье́̃ ано̃сэ́ :",
+      "translation": "Своим обычным хриплым голосом надзиратель объявил:",
+      "explanation": "De la voix… qui lui était habituelle — «своим обычным голосом»; annonçait — «объявлял» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Garrick, voilà votre partenaire… vous devenez enragé pour les cartes, ma parole…",
+      "pronunciation": "— гари́к, вуаля́ во́тр партенэ́р… ву́ дёвнэ́ а̃раже́ пу́р лэ́ ка́рт, ма́ паро́ль…",
+      "translation": "— Гаррик, вот ваш партнёр… вы просто помешались на картах, честное слово…",
+      "explanation": "Voilà — «вот»; enragé pour les cartes — «помешанный на картах»; ma parole — «честное слово».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— J’aime assez cela, répondit le prisonnier qui, tournant le dos",
+      "pronunciation": "— жэ́м асе́ сёла́, репо̃ди́ лё́ призонье́ ки́, турна́̃ лё́ до́",
+      "translation": "— Мне это вполне нравится, — ответил узник, который, повернувшись спиной",
+      "explanation": "J’aime assez cela — «мне это вполне нравится»; qui, tournant le dos — «который, повернувшись спиной»; продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "à l’entrée de la cellule, affectait de ne pas se retourner…",
+      "pronunciation": "а́ ла̃тре́ дё́ ла́ сэлю́ль, афэктэ́ дё́ нё́ па́ сё́ рётурне́…",
+      "translation": "ко входу в камеру, делал вид, что не оборачивается…",
+      "explanation": "Affectait de ne pas se retourner — «делал вид, что не оборачивается» (affecter de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Eh bien, alors jouez, continua le gardien, et bonne chance !…",
+      "pronunciation": "— э́ бье́̃, ало́р жуэ́, ко̃тинюа́ лё́ гардье́̃, э́ бо́н ша́̃с !…",
+      "translation": "— Ну что ж, тогда играйте, — продолжил надзиратель, — и удачи!…",
+      "explanation": "Eh bien — «ну что ж»; jouez — повелительное наклонение; bonne chance — «удачи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le policeman s’introduisit dans le cachot, le gardien s’éloigna, il boucla soigneusement la porte,",
+      "pronunciation": "лё́ полисма́н са̃тродюи́ да́̃ лё́ кашо́, лё́ гардье́̃ селуаньа́, и́ль букла́ суаньёзма́̃ ла́ по́рт,",
+      "translation": "Полисмен вошёл в камеру, надзиратель удалился, тщательно запер дверь,",
+      "explanation": "S’introduire — «входить»; il boucla… la porte — «он запер дверь» (подлежащее — надзиратель); предложение продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "son pas lourd enfin ébranla en échos lointains les couloirs interminables de la prison…",
+      "pronunciation": "со́̃ па́ лу́р а̃фэ́̃ ебра̃ла́ а́̃ эко́ луэ̃тэ́̃ лэ́ кулуа́р э̃тэрмина́бль дё́ ла́ призо́̃…",
+      "translation": "и его тяжёлые шаги наконец отозвались далёким эхом в бесконечных коридорах тюрьмы…",
+      "explanation": "Son pas lourd — «его тяжёлые шаги»; ébranla en échos — «отозвался эхом» (букв. «потряс эхом»); couloirs interminables — «бесконечные коридоры».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Certain qu’on ne pouvait plus l’entendre, le policeman 416, Juve, interrogea d’une voix calme :",
+      "pronunciation": "сэртэ́̃ ко́̃ нё́ пувэ́ плю́ ла̃та́̃др, лё́ полисма́н ка́тр са́̃ сэ́з, жю́в, э̃терожа́ дю́н вуа́ ка́льм :",
+      "translation": "Убедившись, что его уже не услышат, полисмен № 416, Жюв, спросил спокойным голосом:",
+      "explanation": "Certain qu’on ne pouvait plus l’entendre — «убедившись, что его больше не услышат»; 416 — номер полисмена, под видом которого пришёл Жюв.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Vous m’avez demandé Fantômas ?",
+      "pronunciation": "— ву́ мавэ́ дёма̃де́ фа̃тома́ ?",
+      "translation": "— Вы меня звали, Фантомас?",
+      "explanation": "Vous m’avez demandé — «вы просили позвать меня»; Fantômas — обращение: наедине Жюв называет Гаррика настоящим именем.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Je vous ai demandé…",
+      "pronunciation": "— жё́ ву́ э́ дёма̃де́…",
+      "translation": "— Я вас звал…",
+      "explanation": "Je vous ai demandé… — «я вас звал…»; фраза не закончена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Brusquement, le condamné qui, jusqu’alors n’avait pas changé de posture",
+      "pronunciation": "брюскёма́̃, лё́ ко̃дамне́ ки́, жюскало́р навэ́ па́ ша̃же́ дё́ постю́р",
+      "translation": "Внезапно осуждённый, до сих пор не менявший позы,",
+      "explanation": "Brusquement — «внезапно»; jusqu’alors n’avait pas changé de posture — «до тех пор не менял позы» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "se retourna, regarda Juve… Et Juve, muet de stupéfaction, recula d’un pas :",
+      "pronunciation": "рётурна́, рёгарда́ жю́в… э́ жю́в, мюэ́ дё́ стюпефаксьо́̃, рёкюла́ дэ́̃ па́ :",
+      "translation": "повернулся, посмотрел на Жюва… И Жюв, онемев от изумления, отступил на шаг:",
+      "explanation": "Muet de stupéfaction — «онемев от изумления»; recula d’un pas — «отступил на шаг» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Fantômas, qu’avez-vous ?",
+      "pronunciation": "— фа̃тома́, кавэву́ ?",
+      "translation": "— Фантомас, что с вами?",
+      "explanation": "Qu’avez-vous — «что с вами» (вопрос с инверсией).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Un horrible chagrin.",
+      "pronunciation": "— э́̃ ори́бль шагрэ́̃.",
+      "translation": "— Ужасное горе.",
+      "explanation": "Un horrible chagrin — «ужасное горе» (ответ без глагола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Sur le visage du bandit, un visage blême, grimaçant,",
+      "pronunciation": "сю́р лё́ виза́ж дю́ ба̃ди́, э́̃ виза́ж бле́м, гримаса́̃,",
+      "translation": "На лице бандита, бледном, искажённом гримасой,",
+      "explanation": "Sur le visage du bandit — «на лице бандита»; blême, grimaçant — «бледный, искажённый гримасой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "où les yeux allumaient un reflet fiévreux, deux grosses larmes roulèrent lentement.",
+      "pronunciation": "у́ лэ́ зье́ алюмэ́ э́̃ рёфлэ́ фьевре́, дё́ гро́с ла́рм рулэ́р ла̃тма́̃.",
+      "translation": "где глаза горели лихорадочным блеском, медленно скатились две крупные слезы.",
+      "explanation": "Où les yeux allumaient un reflet fiévreux — «где глаза зажигались лихорадочным блеском»; larmes roulèrent — «слёзы скатились» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Que pouvait avoir Fantômas ? pensait Juve,",
+      "pronunciation": "кё́ пувэ́ авуа́р фа̃тома́ ? па̃сэ́ жю́в,",
+      "translation": "Что могло случиться с Фантомасом? — думал Жюв, —",
+      "explanation": "Que pouvait avoir Fantômas — «что могло случиться с Фантомасом» (букв. «что мог иметь»); pensait Juve — «думал Жюв» (вставная фраза).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "pour qu’il soit dans un tel état,",
+      "pronunciation": "пу́р ки́ль суа́ да́̃ э́̃ тэ́ль ета́,",
+      "translation": "чтобы он был в таком состоянии,",
+      "explanation": "Pour qu’il soit… — «чтобы он был…»; после pour que стоит subjonctif (soit); продолжение в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "pour qu’un tel désespoir apparaisse dans son maintien…",
+      "pronunciation": "пу́р кэ́̃ тэ́ль дезэспуа́р апарэ́с да́̃ со́̃ мэ̃тье́̃…",
+      "translation": "чтобы такое отчаяние проступало в его облике…",
+      "explanation": "Pour qu’un tel désespoir apparaisse — «чтобы такое отчаяние проступало» (subjonctif); dans son maintien — «в его облике»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать (номер)"
+    ],
+    "affectait": [
+      "афэктэ́",
+      "делал вид"
+    ],
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "allumaient": [
+      "алюмэ́",
+      "зажигали"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "annonçait": [
+      "ано̃сэ́",
+      "объявлял"
+    ],
+    "apparaisse": [
+      "апарэ́с",
+      "проявлялось (subjonctif)"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assez": [
+      "асе́",
+      "довольно"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; eh bien — ну что ж"
+    ],
+    "blême": [
+      "бле́м",
+      "бледный"
+    ],
+    "bonne": [
+      "бо́н",
+      "добрая"
+    ],
+    "boucla": [
+      "букла́",
+      "запер"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "резко"
+    ],
+    "cachot": [
+      "кашо́",
+      "карцер, камера"
+    ],
+    "calme": [
+      "ка́льм",
+      "спокойный"
+    ],
+    "cartes": [
+      "ка́рт",
+      "карты"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "уверенный"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "chance": [
+      "ша́̃с",
+      "удача"
+    ],
+    "changé": [
+      "ша̃же́",
+      "изменил"
+    ],
+    "condamné": [
+      "ко̃дамне́",
+      "осуждённый"
+    ],
+    "continua": [
+      "ко̃тинюа́",
+      "продолжил"
+    ],
+    "couloirs": [
+      "кулуа́р",
+      "коридоры"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandé": [
+      "дёма̃де́",
+      "попросили"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devenez": [
+      "дёвнэ́",
+      "становитесь"
+    ],
+    "dos": [
+      "до́",
+      "спина"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désespoir": [
+      "дезэспуа́р",
+      "отчаяние"
+    ],
+    "eh": [
+      "э́",
+      "эй; ну"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "enragé": [
+      "а̃раже́",
+      "одержимый, помешанный"
+    ],
+    "entrée": [
+      "а̃тре́",
+      "вход"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имела; вспомогательная форма в après que"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "совершал; faire son entrée — входить"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fiévreux": [
+      "фьевре́",
+      "лихорадочный"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grimaçant": [
+      "гримаса́̃",
+      "искажённый гримасой"
+    ],
+    "grosses": [
+      "гро́с",
+      "крупные"
+    ],
+    "habituelle": [
+      "абитюэ́ль",
+      "привычный"
+    ],
+    "horrible": [
+      "ори́бль",
+      "ужасный"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interminables": [
+      "э̃тэрмина́бль",
+      "бесконечные"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросил"
+    ],
+    "j'aime": [
+      "жэ́м",
+      "je + aime; люблю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jouez": [
+      "жуэ́",
+      "играйте"
+    ],
+    "jusqu'alors": [
+      "жюскало́р",
+      "до тех пор"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'entendre": [
+      "ла̃та́̃др",
+      "l’ + entendre; услышать его"
+    ],
+    "l'entrée": [
+      "ла̃тре́",
+      "l’ + entrée; вход"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "larmes": [
+      "ла́рм",
+      "слёзы"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lentement": [
+      "ла̃тма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lointains": [
+      "луэ̃тэ́̃",
+      "далёкие"
+    ],
+    "lourd": [
+      "лу́р",
+      "тяжёлый"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'avez": [
+      "мавэ́",
+      "me + avez; вы меня"
+    ],
+    "ma": [
+      "ма́",
+      "моя; ma parole — честное слово"
+    ],
+    "maintien": [
+      "мэ̃тье́̃",
+      "осанка, вид"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть; condamné à mort — приговорённый к смерти"
+    ],
+    "muet": [
+      "мюэ́",
+      "онемевший"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "où": [
+      "у́",
+      "где; в котором"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово"
+    ],
+    "partenaire": [
+      "партенэ́р",
+      "партнёр"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "pensait": [
+      "па̃сэ́",
+      "думал"
+    ],
+    "plus": [
+      "плю́",
+      "больше; ne … plus — больше не"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "porte-clés": [
+      "порткле́",
+      "тюремщик (букв. «носитель ключей»)"
+    ],
+    "posture": [
+      "постю́р",
+      "поза"
+    ],
+    "pour": [
+      "пу́р",
+      "за; насчёт"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "précédé": [
+      "преседе́",
+      "предшествуемый; précédé de — в сопровождении"
+    ],
+    "qu'avez-vous": [
+      "кавэву́",
+      "que + avez-vous; что с вами"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; чтобы он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что кто-то"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; чтобы такой"
+    ],
+    "que": [
+      "кё́",
+      "что; как"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quitté": [
+      "ките́",
+      "покинула"
+    ],
+    "rauque": [
+      "ро́к",
+      "хриплый"
+    ],
+    "recula": [
+      "рёкюла́",
+      "отступил"
+    ],
+    "reflet": [
+      "рёфлэ́",
+      "отблеск"
+    ],
+    "regarda": [
+      "рёгарда́",
+      "посмотрел"
+    ],
+    "retourna": [
+      "рётурна́",
+      "повернулся"
+    ],
+    "retourner": [
+      "рётурне́",
+      "оборачиваться"
+    ],
+    "roulèrent": [
+      "рулэ́р",
+      "скатились"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "s'introduisit": [
+      "са̃тродюи́",
+      "se + introduisit; вошёл"
+    ],
+    "s'éloigna": [
+      "селуаньа́",
+      "se + éloigna; удалился"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "soigneusement": [
+      "суаньёзма́̃",
+      "тщательно"
+    ],
+    "soit": [
+      "суа́",
+      "был бы (subjonctif)"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "stupéfaction": [
+      "стюпефаксьо́̃",
+      "оцепенение"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такой"
+    ],
+    "tournant": [
+      "турна́̃",
+      "повернувшись"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "ье́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ébranla": [
+      "ебра̃ла́",
+      "потряс"
+    ],
+    "échos": [
+      "эко́",
+      "эхо"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "état": [
+      "ета́",
+      "состояние"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "rauque",
+      "pronunciation": "ро́к",
+      "translation": "хриплый",
+      "reversePrompt": "Хриплый, сиплый; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "rauque"
+    },
+    {
+      "original": "enragé",
+      "pronunciation": "а̃раже́",
+      "translation": "помешанный",
+      "reversePrompt": "Помешанный, одержимый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "enragé"
+    },
+    {
+      "original": "cachot",
+      "pronunciation": "кашо́",
+      "translation": "карцер",
+      "reversePrompt": "Карцер, тёмная камера; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cachot"
+    },
+    {
+      "original": "soigneusement",
+      "pronunciation": "суаньёзма́̃",
+      "translation": "тщательно",
+      "reversePrompt": "Тщательно, аккуратно; наречие.",
+      "reverseAnswer": "soigneusement"
+    },
+    {
+      "original": "lointains",
+      "pronunciation": "луэ̃тэ́̃",
+      "translation": "далёкие",
+      "reversePrompt": "Далёкие, отдалённые; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "lointains"
+    },
+    {
+      "original": "interminables",
+      "pronunciation": "э̃тэрмина́бль",
+      "translation": "бесконечные",
+      "reversePrompt": "Бесконечные, нескончаемые; прилагательное общего рода, множественное число.",
+      "reverseAnswer": "interminables"
+    },
+    {
+      "original": "stupéfaction",
+      "pronunciation": "стюпефаксьо́̃",
+      "translation": "оцепенение",
+      "reversePrompt": "Оцепенение, изумление; существительное женского рода, единственное число.",
+      "reverseAnswer": "stupéfaction"
+    },
+    {
+      "original": "blême",
+      "pronunciation": "бле́м",
+      "translation": "бледный",
+      "reversePrompt": "Бледный, мертвенно-бледный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "blême"
+    },
+    {
+      "original": "grimaçant",
+      "pronunciation": "гримаса́̃",
+      "translation": "искажённый",
+      "reversePrompt": "Искажённый гримасой; причастие мужского рода, единственное число.",
+      "reverseAnswer": "grimaçant"
+    },
+    {
+      "original": "fiévreux",
+      "pronunciation": "фьевре́",
+      "translation": "лихорадочный",
+      "reversePrompt": "Лихорадочный, горячечный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "fiévreux"
+    }
+  ],
+  "editorialExceptions": []
+}
