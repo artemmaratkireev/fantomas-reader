@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 5693,
+    "end": 7024
+  },
+  "connectionNotes": [
+    "Fantômas précipita ses aveux.",
+    "Il raconta au policier comment il s’était emparé du journaliste,",
+    "Fantômas ne répondit pas directement à la question du policier.",
+    "— Lorsque j’ai fermé la porte de la prison de Jérôme Fandor,",
+    "Фантомас рассказывает, как похитил журналиста, чтобы запугать Жюва, и запер его в таинственной комнате. Жюв кричит, где она, а Фантомас признаётся, что не знает: комната была огромным ящиком, который должны были отправить в далёкую страну, но Фантомас сам попал в тюрьму. На вопрос Жюва, что стало с ящиком, Фантомас отвечает не сразу; часть кончается этим."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Il raconta au policier comment il s’était emparé du journaliste,",
+      "pronunciation": "и́ль раконта́ о́ полисье́ кома́̃ и́ль сетэ́ а̃паре́ дю́ журнали́ст,",
+      "translation": "Он рассказал полицейскому, как завладел журналистом,",
+      "explanation": "Il raconta… comment il s’était emparé — «он рассказал… как завладел» (plus-que-parfait); s’emparer de — «завладеть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "comment, voulant en faire un otage dont il se servirait pour l’effrayer,",
+      "pronunciation": "кома́̃, вула́̃ а́̃ фэ́р э́̃ ота́ж до́̃ и́ль сё́ сэрвирэ́ пу́р лефрейе́,",
+      "translation": "как, желая сделать из него заложника, которым воспользуется, чтобы запугать его,",
+      "explanation": "Voulant en faire un otage — «желая сделать из него заложника»; dont il se servirait — «которым он воспользовался бы» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "lui, Juve, pour paralyser ses enquêtes de policier,",
+      "pronunciation": "люи́, жю́в, пу́р парализе́ сэ́ а̃кэ́т дё́ полисье́,",
+      "translation": "его, Жюва, чтобы парализовать его полицейские расследования,",
+      "explanation": "Paralyser ses enquêtes — «парализовать его расследования»; lui, Juve — уточнение: «его, Жюва».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "il avait enfermé le journaliste dans une chambre mystérieuse, aménagée par ses soins…",
+      "pronunciation": "и́ль авэ́ а̃фэрме́ лё́ журнали́ст да́̃ ю́н ша́̃бр мистерьё́з, аменаже́ па́р сэ́ суэ́̃…",
+      "translation": "он запер журналиста в таинственной комнате, обустроенной по его указаниям…",
+      "explanation": "Il avait enfermé — «он запер» (plus-que-parfait); aménagée par ses soins — «обустроенной по его указаниям»; конец абзаца.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Cette chambre, affirmait Fantômas, j’en avais minutieusement étudié les plans.",
+      "pronunciation": "— сэ́т ша́̃бр, афирмэ́ фа̃тома́, жа́̃ авэ́ минюсьёзма́̃ етюдье́ лэ́ пла́̃.",
+      "translation": "— Эту комнату, — утверждал Фантомас, — я самым тщательным образом изучил по планам.",
+      "explanation": "Affirmait — «утверждал»; j’en avais étudié les plans — «я изучил её планы» (en заменяет «de la chambre»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Fandor n’a certainement pas pu s’en évader.",
+      "pronunciation": "фа̃до́р на́ сэртэнма́̃ па́ пю́ са́̃ евадэ́.",
+      "translation": "Фандор наверняка не мог из неё выбраться.",
+      "explanation": "N’a certainement pas pu s’en évader — «наверняка не мог из неё выбраться» (s’évader de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Et quand même il eût crié de toutes ses forces, on ne l’aurait pas entendu…",
+      "pronunciation": "э́ ка́̃ мэ́м и́ль ю́ крие́ дё́ ту́т сэ́ фо́рс, о́̃ нё́ лоре́ па́ а̃та̃дю́…",
+      "translation": "И даже если бы он кричал изо всех сил, его бы не услышали…",
+      "explanation": "Quand même il eût crié — «даже если бы он кричал» (subjonctif plus-que-parfait); on ne l’aurait pas entendu — «его не услышали бы» (conditionnel passé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Mais cette chambre… cette chambre, hurlait Juve, où est-elle ?…",
+      "pronunciation": "— мэ́ сэ́т ша́̃бр… сэ́т ша́̃бр, юрлэ́ жю́в, у́ этэ́ль ?…",
+      "translation": "— Но эта комната… эта комната, — кричал Жюв, — где она?..",
+      "explanation": "Hurlait Juve — «кричал Жюв»; où est-elle — «где она» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Je n’en sais rien…",
+      "pronunciation": "— жё́ на́̃ сэ́ рье́̃…",
+      "translation": "— Я ничего об этом не знаю…",
+      "explanation": "Je n’en sais rien — «я ничего об этом не знаю» (en заменяет «de cela»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Vous ne…",
+      "pronunciation": "— ву́ нё́…",
+      "translation": "— Вы не…",
+      "explanation": "Vous ne… — Жюв не договаривает фразу.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Non, Juve. Comprenez-moi bien : c’est la pure vérité, je ne sais pas…",
+      "pronunciation": "— но́̃, жю́в. ко̃прёнемуа́ бье́̃ : сэ́ ла́ пю́р верите́, жё́ нё́ сэ́ па́…",
+      "translation": "— Нет, Жюв. Поймите меня правильно: это чистая правда, я не знаю…",
+      "explanation": "Comprenez-moi bien — «поймите меня правильно»; c’est la pure vérité — «это чистая правда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Juve, cette cachette, que j’avais fait construire avec des soins extrêmes,",
+      "pronunciation": "жю́в, сэ́т кашэ́т, кё́ жавэ́ фэ́ ко̃стрюи́р авэ́к дэ́ суэ́̃ экстрэ́м,",
+      "translation": "Жюв, этот тайник, который я приказал построить с исключительной тщательностью,",
+      "explanation": "J’avais fait construire — «я приказал построить» (faire + инфинитив); des soins extrêmes — «исключительная тщательность».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "cette cachette qui, à l’intérieur, avait toutes les apparences d’une chambre,",
+      "pronunciation": "сэ́т кашэ́т ки́, а́ лэ̃терьё́р, авэ́ ту́т лэ́ апара́̃с дю́н ша́̃бр,",
+      "translation": "этот тайник, который внутри имел все признаки комнаты,",
+      "explanation": "À l’intérieur — «внутри»; avait toutes les apparences d’une chambre — «имел все признаки комнаты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "était, en réalité, une énorme caisse.",
+      "pronunciation": "этэ́, а́̃ реалите́, ю́н ено́рм кэ́с.",
+      "translation": "был, на самом деле, огромным ящиком.",
+      "explanation": "En réalité — «на самом деле»; une énorme caisse — «огромный ящик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Au moment où j’y emprisonnais Fandor,",
+      "pronunciation": "о́ мома́̃ у́ жи́ а̃призонэ́ фа̃до́р,",
+      "translation": "В тот момент, когда я заключал туда Фандора,",
+      "explanation": "Au moment où j’y emprisonnais — «в тот момент, когда я туда заключал» (imparfait); y — «туда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "je prenais mes dispositions pour la faire expédier dans un pays lointain…",
+      "pronunciation": "жё́ прёнэ́ мэ́ диспозисьо́̃ пу́р ла́ фэ́р экспедье́ да́̃ э́̃ пеи́ луэ̃тэ́̃…",
+      "translation": "я принимал меры, чтобы отправить его в далёкую страну…",
+      "explanation": "Je prenais mes dispositions pour — «я принимал меры, чтобы»; faire expédier — «отправить» (faire + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Vous le savez, les événements, se sont précipités. Je pensais voyager avec cette caisse.",
+      "pronunciation": "ву́ лё́ саве́, лэ́ эвэнёма́̃, сё́ со́̃ пресипите́. жё́ па̃сэ́ вуаяже́ авэ́к сэ́т кэ́с.",
+      "translation": "Вы знаете, события развивались стремительно. Я думал путешествовать вместе с этим ящиком.",
+      "explanation": "Vous le savez — «вы это знаете»; se sont précipités — «развивались стремительно» (букв. «бросились»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Le destin a voulu que je ne puisse le faire…",
+      "pronunciation": "лё́ дэстэ́̃ а́ вюлю́ кё́ жё́ нё́ пюи́с лё́ фэ́р…",
+      "translation": "Судьба решила, что я не смогу этого сделать…",
+      "explanation": "A voulu que je ne puisse — «решила, что я не смогу» (subjonctif); le faire — «сделать это».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Le lendemain de l’incarcération de Fandor, je partais pour rejoindre Françoise sur le Victoria,",
+      "pronunciation": "лё́ ла̃дмэ́̃ дё́ ла̃карсэрасьо́̃ дё́ фа̃до́р, жё́ партэ́ пу́р рёжуэ́̃др франсуа́з сю́р лё́ викторья́,",
+      "translation": "На следующий день после заключения Фандора я уехал, чтобы присоединиться к Франсуазе на «Виктории»,",
+      "explanation": "Le lendemain de — «на следующий день после»; rejoindre Françoise sur le Victoria — «присоединиться к Франсуазе на «Виктории»».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et depuis je suis prisonnier…",
+      "pronunciation": "э́ дёпюи́ жё́ сюи́ призонье́…",
+      "translation": "и с тех пор я узник…",
+      "explanation": "Depuis — «с тех пор»; je suis prisonnier — «я узник»; конец реплики.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mais cette caisse… cette prison… qu’est-elle devenue ?…",
+      "pronunciation": "— мэ́ сэ́т кэ́с… сэ́т призо́̃… кэтэ́ль дёвню́ ?…",
+      "translation": "— Но этот ящик… эта тюрьма… что с ней стало?..",
+      "explanation": "Qu’est-elle devenue — «что с ней стало» (инверсия, devenir); конец реплики Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Fantômas ne répondit pas directement à la question du policier.",
+      "pronunciation": "фа̃тома́ нё́ репо̃ди́ па́ дирэктёма́̃ а́ ла́ кэстьо́̃ дю́ полисье́.",
+      "translation": "Фантомас не ответил прямо на вопрос полицейского.",
+      "explanation": "Ne répondit pas directement — «не ответил прямо» (passé simple); à la question du policier — «на вопрос полицейского»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; вспомогательный глагол"
+    ],
+    "affirmait": [
+      "афирмэ́",
+      "утверждал"
+    ],
+    "aménagée": [
+      "аменаже́",
+      "обустроенная"
+    ],
+    "apparences": [
+      "апара́̃с",
+      "видимость"
+    ],
+    "au": [
+      "о́",
+      "к (à + le)"
+    ],
+    "avais": [
+      "авэ́",
+      "имел"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "cachette": [
+      "кашэ́т",
+      "тайник"
+    ],
+    "caisse": [
+      "кэ́с",
+      "ящик"
+    ],
+    "certainement": [
+      "сэртэнма́̃",
+      "несомненно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "comprenez-moi": [
+      "ко̃прёнемуа́",
+      "поймите меня"
+    ],
+    "construire": [
+      "ко̃стрюи́р",
+      "построить"
+    ],
+    "crié": [
+      "крие́",
+      "кричал"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "destin": [
+      "дэстэ́̃",
+      "судьба"
+    ],
+    "devenue": [
+      "дёвню́",
+      "стала"
+    ],
+    "directement": [
+      "дирэктёма́̃",
+      "прямо"
+    ],
+    "dispositions": [
+      "диспозисьо́̃",
+      "распоряжения, меры"
+    ],
+    "dont": [
+      "до́̃",
+      "которым"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "emparé": [
+      "а̃паре́",
+      "завладел"
+    ],
+    "emprisonnais": [
+      "а̃призонэ́",
+      "заключал в тюрьму"
+    ],
+    "en": [
+      "а́̃",
+      "из этого; в"
+    ],
+    "enfermé": [
+      "а̃фэрме́",
+      "запер"
+    ],
+    "enquêtes": [
+      "а̃кэ́т",
+      "расследования"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "услышал"
+    ],
+    "est-elle": [
+      "этэ́ль",
+      "она находится"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expédier": [
+      "экспедье́",
+      "отправить"
+    ],
+    "extrêmes": [
+      "экстрэ́м",
+      "крайние"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (subjonctif)"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fait": [
+      "фэ́",
+      "заставил; сделал"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "forces": [
+      "фо́рс",
+      "силы"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "hurlait": [
+      "юрлэ́",
+      "кричал"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'avais": [
+      "жавэ́",
+      "je + avais; я имел"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я … её"
+    ],
+    "j'y": [
+      "жи́",
+      "je + y; я там"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "journaliste": [
+      "журнали́ст",
+      "журналист"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'aurait": [
+      "лоре́",
+      "l’ + aurait; услышал бы его"
+    ],
+    "l'effrayer": [
+      "лефрейе́",
+      "l’ + effrayer; напугать его"
+    ],
+    "l'incarcération": [
+      "ла̃карсэрасьо́̃",
+      "l’ + incarcération; заключение"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ + intérieur; внутри"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lendemain": [
+      "ла̃дмэ́̃",
+      "следующий день"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lointain": [
+      "луэ̃тэ́̃",
+      "далёкий"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "minutieusement": [
+      "минюсьёзма́̃",
+      "тщательно"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "таинственная"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; quand même — даже если бы"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; не"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не … об этом"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то"
+    ],
+    "otage": [
+      "ота́ж",
+      "заложник"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "посредством"
+    ],
+    "paralyser": [
+      "парализе́",
+      "парализовать"
+    ],
+    "partais": [
+      "партэ́",
+      "уезжал"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pays": [
+      "пеи́",
+      "страна"
+    ],
+    "pensais": [
+      "па̃сэ́",
+      "думал"
+    ],
+    "plans": [
+      "пла́̃",
+      "планы"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prenais": [
+      "прёнэ́",
+      "принимал"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "узник"
+    ],
+    "précipités": [
+      "пресипите́",
+      "стремительные"
+    ],
+    "pu": [
+      "пю́",
+      "смог"
+    ],
+    "puisse": [
+      "пюи́с",
+      "мог бы (subjonctif)"
+    ],
+    "pure": [
+      "пю́р",
+      "чистая"
+    ],
+    "qu'est-elle": [
+      "кэтэ́ль",
+      "что с ней"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "которую; что"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "raconta": [
+      "раконта́",
+      "рассказал"
+    ],
+    "rejoindre": [
+      "рёжуэ́̃др",
+      "присоединиться"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réalité": [
+      "реалите́",
+      "действительность"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответил"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; из неё"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; он (завладел)"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "servirait": [
+      "сэрвирэ́",
+      "воспользовался бы"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "soins": [
+      "суэ́̃",
+      "заботы"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "suis": [
+      "сюи́",
+      "являюсь"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "toutes": [
+      "ту́т",
+      "всех"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "victoria": [
+      "викторья́",
+      "«Виктория» (судно)"
+    ],
+    "voulant": [
+      "вула́̃",
+      "желая"
+    ],
+    "voulu": [
+      "вюлю́",
+      "захотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyager": [
+      "вуаяже́",
+      "путешествовать"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "énorme": [
+      "ено́рм",
+      "огромная"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étudié": [
+      "етюдье́",
+      "изучил"
+    ],
+    "évader": [
+      "евадэ́",
+      "бежать"
+    ],
+    "événements": [
+      "эвэнёма́̃",
+      "события"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "otage",
+      "pronunciation": "ота́ж",
+      "translation": "заложник",
+      "reversePrompt": "Заложник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "otage"
+    },
+    {
+      "original": "enquêtes",
+      "pronunciation": "а̃кэ́т",
+      "translation": "расследования",
+      "reversePrompt": "Расследования, следствия; существительное женского рода, множественное число.",
+      "reverseAnswer": "enquêtes"
+    },
+    {
+      "original": "mystérieuse",
+      "pronunciation": "мистерьё́з",
+      "translation": "таинственная",
+      "reversePrompt": "Таинственная, загадочная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "mystérieuse"
+    },
+    {
+      "original": "minutieusement",
+      "pronunciation": "минюсьёзма́̃",
+      "translation": "тщательно",
+      "reversePrompt": "Тщательно, дотошно; наречие.",
+      "reverseAnswer": "minutieusement"
+    },
+    {
+      "original": "cachette",
+      "pronunciation": "кашэ́т",
+      "translation": "тайник",
+      "reversePrompt": "Тайник, укрытие; существительное женского рода, единственное число.",
+      "reverseAnswer": "cachette"
+    },
+    {
+      "original": "énorme",
+      "pronunciation": "ено́рм",
+      "translation": "огромный",
+      "reversePrompt": "Огромный, громадный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "énorme"
+    },
+    {
+      "original": "caisse",
+      "pronunciation": "кэ́с",
+      "translation": "ящик",
+      "reversePrompt": "Ящик, кофр; существительное женского рода, единственное число.",
+      "reverseAnswer": "caisse"
+    },
+    {
+      "original": "expédier",
+      "pronunciation": "экспедье́",
+      "translation": "отправить",
+      "reversePrompt": "Отправить, переслать; инфинитив.",
+      "reverseAnswer": "expédier"
+    },
+    {
+      "original": "destin",
+      "pronunciation": "дэстэ́̃",
+      "translation": "судьба",
+      "reversePrompt": "Судьба, рок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "destin"
+    },
+    {
+      "original": "dispositions",
+      "pronunciation": "диспозисьо́̃",
+      "translation": "меры",
+      "reversePrompt": "Меры, распоряжения; существительное женского рода, множественное число.",
+      "reverseAnswer": "dispositions"
+    }
+  ],
+  "editorialExceptions": []
+}
