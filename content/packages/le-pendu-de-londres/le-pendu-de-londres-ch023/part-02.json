@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch023",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/23-vengez-moi.fr.md",
+    "sha256": "fb500ef1214cf71475a9b1c9e5be19f74ee5c216aef200ff99c9df23b4515f3d",
+    "start": 1298,
+    "end": 2503
+  },
+  "connectionNotes": [
+    "pour qu’un tel désespoir apparaisse dans son maintien…",
+    "Juve, après quelques secondes de contemplation muette, répéta :",
+    "dès ses premières paroles, Fantômas parlait de Fandor.",
+    "— Je me souviens de tout cela, répondait enfin Juve, je vous ai promis de vous amener lady Beltham, Fantômas, je vous l’amènerai.",
+    "Жюв, ничего не понимая, спрашивает, почему его позвали. Фантомас напоминает их прежний уговор: Жюв обещал найти леди Белтам до казни, а Фантомас — дать средства спасти Фандора. Жюв, в свою очередь, бледнеет и вспоминает, как узнал о вызове, надеясь на сведения о Фандоре; часть кончается на этой мысли."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve, après quelques secondes de contemplation muette, répéta :",
+      "pronunciation": "жю́в, апрэ́ кэ́лк сёго́̃д дё́ ко̃та̃пласьо́̃ мюэ́т, репета́ :",
+      "translation": "Жюв, после нескольких секунд безмолвного раздумья, повторил:",
+      "explanation": "Après quelques secondes de contemplation muette — «после нескольких секунд безмолвного раздумья»; répéta — «повторил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Vous avez un chagrin et vous m’avez demandé ? moi ?… je ne comprends pas.",
+      "pronunciation": "— ву́ аве́ э́̃ шагрэ́̃ э́ ву́ маве́ дёма̃де́ ? муа́ ?… жё́ нё́ ко̃пра́̃ па́.",
+      "translation": "— У вас горе, и вы позвали меня? меня?.. Я не понимаю.",
+      "explanation": "Vous m’avez demandé — «вы меня позвали»; je ne comprends pas — «я не понимаю» (отрицание ne… pas).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Juve, vous rappelez-vous notre causerie de l’autre jour ?",
+      "pronunciation": "— жю́в, ву́ рапёлеву́ но́тр козри́ дё́ ло́тр жу́р ?",
+      "translation": "— Жюв, вы помните наш разговор на днях?",
+      "explanation": "Vous rappelez-vous — «вы помните» (возвратный глагол, инверсия); l’autre jour — «на днях».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je m’en souviens, Fantômas !",
+      "pronunciation": "— жё́ ма́̃ сувье́̃, фа̃тома́ !",
+      "translation": "— Помню, Фантомас!",
+      "explanation": "Je m’en souviens — «я это помню» (se souvenir de + местоимение en).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Vous souvenez-vous que, donnant donnant, si vous m’avez confié",
+      "pronunciation": "— ву́ сувнэву́ кё́, дона́̃ дона́̃, си́ ву́ маве́ ко̃фье́",
+      "translation": "— Помните ли вы, что, баш на баш, если вы мне доверили,",
+      "explanation": "Vous souvenez-vous que — «помните ли вы, что»; donnant donnant — «баш на баш, услуга за услугу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que lady Beltham vous avait échappé, si je vous ai avoué",
+      "pronunciation": "кё́ лэ́ди бэльта́м ву́ авэ́ ешапе́, си́ жё́ ву́ э́ авуе́",
+      "translation": "что леди Белтам ускользнула от вас, если я вам признался,",
+      "explanation": "Lady Beltham vous avait échappé — «леди Белтам ускользнула от вас» (plus-que-parfait); si je vous ai avoué — «если я вам признался».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que j’avais perdu les traces de Fandor, vous m’avez promis, vous,",
+      "pronunciation": "кё́ жавэ́ пэрдю́ лэ́ тра́с дё́ фа̃до́р, ву́ маве́ проми́, ву́,",
+      "translation": "что потерял следы Фандора, вы мне пообещали, вы,",
+      "explanation": "J’avais perdu les traces de Fandor — «я потерял следы Фандора»; vous m’avez promis — «вы мне пообещали».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "de retrouver lady Beltham avant mon exécution,",
+      "pronunciation": "дё́ рётруве́ лэ́ди бэльта́м ава́̃ мо́̃ эгзекюсьо́̃,",
+      "translation": "найти леди Белтам до моей казни,",
+      "explanation": "Retrouver lady Beltham avant mon exécution — «найти леди Белтам до моей казни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et moi, de vous fournir les moyens de sauver Jérôme Fandor ?",
+      "pronunciation": "э́ муа́, дё́ ву́ фурни́р лэ́ муайе́̃ дё́ сове́ жеро́м фа̃до́р ?",
+      "translation": "а я — предоставить вам средства спасти Жерома Фандора?",
+      "explanation": "Fournir les moyens de sauver — «предоставить средства спасти»; Jérôme Fandor — полное имя журналиста.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Vous vous souvenez ?",
+      "pronunciation": "ву́ ву́ сувнэ́ ?",
+      "translation": "Вы помните?",
+      "explanation": "Vous vous souvenez — «вы помните» (se souvenir); короткий вопрос завершает длинную реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Juve, à son tour avait pâli…",
+      "pronunciation": "жю́в, а́ со́̃ ту́р авэ́ пали́…",
+      "translation": "Жюв, в свою очередь, побледнел…",
+      "explanation": "À son tour — «в свою очередь»; avait pâli — «побледнел» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Quand mistress Davis, en passant par la chambre du gardiennage,",
+      "pronunciation": "ка́̃ мистрэ́с дави́с, а́̃ паса́̃ па́р ла́ ша́̃бр дю́ гардьена́ж,",
+      "translation": "Когда миссис Дэвис, проходя через комнату надзирателей,",
+      "explanation": "Chambre du gardiennage — «комната надзирателей»; en passant par — «проходя через».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "avait annoncé que Garrick désirait voir le policeman 416,",
+      "pronunciation": "авэ́ ано̃се́ кё́ гари́к дезирэ́ вуа́р лё́ полисма́н ка́тр са́̃ сэ́з,",
+      "translation": "сообщила, что Гаррик желает видеть полисмена № 416,",
+      "explanation": "Avait annoncé que… désirait voir — «объявила, что… желает видеть»; policeman 416 — личина Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Juve n’avait pu s’empêcher de tressaillir…",
+      "pronunciation": "жю́в навэ́ пю́ са̃пеше́ дё́ трэсайи́р…",
+      "translation": "Жюв не смог не вздрогнуть…",
+      "explanation": "N’avait pu s’empêcher de — «не смог удержаться, чтобы не»; tressaillir — «вздрогнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Si Fantômas le demandait, c’était assurément qu’il avait une proposition à lui faire ?",
+      "pronunciation": "си́ фа̃тома́ лё́ дёма̃дэ́, сетэ́ асюрема́̃ ки́ль авэ́ ю́н пропозисьо́̃ а́ люи́ фэ́р ?",
+      "translation": "Если Фантомас его звал, то, несомненно, потому, что хотел сделать ему предложение?",
+      "explanation": "Si Fantômas le demandait — «если Фантомас его звал»; c’était assurément qu’… — «значит, несомненно, …» (оборот c’est que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve était persuadé qu’en lui affirmant que Fandor était en vie,",
+      "pronunciation": "жю́в этэ́ пэрсюаде́ ка́̃ люи́ афирма́̃ кё́ фа̃до́р этэ́ а́̃ ви́,",
+      "translation": "Жюв был убеждён, что, утверждая, будто Фандор жив,",
+      "explanation": "Persuadé qu’en lui affirmant que… — «убеждён, что, утверждая, будто…»; en vie — «жив».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et que peut-être on pouvait encore le sauver,",
+      "pronunciation": "э́ кё́ пётэ́тр о́̃ пувэ́ а̃ко́р лё́ сове́,",
+      "translation": "и что, возможно, его ещё можно спасти,",
+      "explanation": "Peut-être on pouvait encore le sauver — «возможно, его ещё можно было спасти»; продолжение предыдущего фрагмента.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Fantômas ne lui avait pas menti…",
+      "pronunciation": "фа̃тома́ нё́ люи́ авэ́ па́ ма̃ти́…",
+      "translation": "Фантомас ему не солгал…",
+      "explanation": "Ne lui avait pas menti — «ему не солгал» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "C’était en pensant à Fandor, en se demandant si le bandit",
+      "pronunciation": "сетэ́ а́̃ па̃са́̃ а́ фа̃до́р, а́̃ сё́ дёма̃да́̃ си́ лё́ ба̃ди́",
+      "translation": "Именно думая о Фандоре и гадая, не собирается ли бандит",
+      "explanation": "C’était en pensant à Fandor… qu’il s’était précipité — «именно думая о Фандоре… он бросился» (выделительный оборот c’est… que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "allait réellement lui donner un renseignement important,",
+      "pronunciation": "алэ́ реэльма́̃ люи́ доне́ э́̃ ра̃сэньёма́̃ э̃порта́̃,",
+      "translation": "и вправду дать ему важные сведения,",
+      "explanation": "Allait réellement lui donner — «действительно собирался дать ему» (aller + инфинитив); renseignement — «сведение».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’il s’était précipité vers son cachot, et voilà qu’en effet,",
+      "pronunciation": "ки́ль сетэ́ пресипите́ вэ́р со́̃ кашо́, э́ вуаля́ ка́̃ эфэ́,",
+      "translation": "он бросился к его камере, и вот действительно,",
+      "explanation": "S’était précipité vers son cachot — «бросился к его камере»; et voilà qu’en effet — «и вот действительно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dès ses premières paroles, Fantômas parlait de Fandor.",
+      "pronunciation": "дэ́ сэ́ прёмье́р паро́ль, фа̃тома́ парлэ́ дё́ фа̃до́р.",
+      "translation": "с первых же слов Фантомас заговорил о Фандоре.",
+      "explanation": "Dès ses premières paroles — «с первых же слов»; parlait de Fandor — «говорил о Фандоре»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "ка́тр са́̃ сэ́з",
+      "четыреста шестнадцать (номер)"
+    ],
+    "affirmant": [
+      "афирма́̃",
+      "утверждая"
+    ],
+    "ai": [
+      "э́",
+      "имею; вспомогательный глагол"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "annoncé": [
+      "ано̃се́",
+      "объявила"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assurément": [
+      "асюрема́̃",
+      "несомненно"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "avez": [
+      "аве́",
+      "имеете"
+    ],
+    "avoué": [
+      "авуе́",
+      "признался"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "cachot": [
+      "кашо́",
+      "карцер, камера"
+    ],
+    "causerie": [
+      "козри́",
+      "беседа"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю"
+    ],
+    "confié": [
+      "ко̃фье́",
+      "доверили"
+    ],
+    "contemplation": [
+      "ко̃та̃пласьо́̃",
+      "созерцание, раздумье"
+    ],
+    "davis": [
+      "дави́с",
+      "Дэвис"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandait": [
+      "дёма̃дэ́",
+      "требовал, звал"
+    ],
+    "demandant": [
+      "дёма̃да́̃",
+      "спрашивая себя"
+    ],
+    "demandé": [
+      "дёма̃де́",
+      "позвали, попросили"
+    ],
+    "donnant": [
+      "дона́̃",
+      "дающий; donnant donnant — баш на баш"
+    ],
+    "donner": [
+      "доне́",
+      "дать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dès": [
+      "дэ́",
+      "с, уже с"
+    ],
+    "désirait": [
+      "дезирэ́",
+      "желал"
+    ],
+    "effet": [
+      "эфэ́",
+      "следствие; en effet — действительно"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécution": [
+      "эгзекюсьо́̃",
+      "казнь"
+    ],
+    "faire": [
+      "фэ́р",
+      "сделать"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fournir": [
+      "фурни́р",
+      "предоставить"
+    ],
+    "gardiennage": [
+      "гардьена́ж",
+      "охрана, караул"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "important": [
+      "э̃порта́̃",
+      "важный"
+    ],
+    "j'avais": [
+      "жавэ́",
+      "je + avais; я имел"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'avez": [
+      "маве́",
+      "me + avez; вы меня"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне … об этом"
+    ],
+    "menti": [
+      "ма̃ти́",
+      "солгал"
+    ],
+    "mistress": [
+      "мистрэ́с",
+      "миссис"
+    ],
+    "moi": [
+      "муа́",
+      "я; меня"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "moyens": [
+      "муайе́̃",
+      "средства"
+    ],
+    "muette": [
+      "мюэ́т",
+      "безмолвная"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не мог"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "on": [
+      "о́̃",
+      "можно, кто-то"
+    ],
+    "par": [
+      "па́р",
+      "через"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passant": [
+      "паса́̃",
+      "проходя"
+    ],
+    "pensant": [
+      "па̃са́̃",
+      "думая"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерял"
+    ],
+    "persuadé": [
+      "пэрсюаде́",
+      "убеждён"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "premières": [
+      "прёмье́р",
+      "первые"
+    ],
+    "promis": [
+      "проми́",
+      "пообещали"
+    ],
+    "proposition": [
+      "пропозисьо́̃",
+      "предложение"
+    ],
+    "précipité": [
+      "пресипите́",
+      "бросился"
+    ],
+    "pu": [
+      "пю́",
+      "смог; причастие pouvoir"
+    ],
+    "pâli": [
+      "пали́",
+      "побледнел"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что в"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "rappelez-vous": [
+      "рапёлеву́",
+      "вы помните"
+    ],
+    "renseignement": [
+      "ра̃сэньёма́̃",
+      "сведение"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "réellement": [
+      "реэльма́̃",
+      "действительно"
+    ],
+    "répéta": [
+      "репета́",
+      "повторил"
+    ],
+    "s'empêcher": [
+      "са̃пеше́",
+      "se + empêcher; удержаться"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; он (поспешил)"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souvenez": [
+      "сувнэ́",
+      "помните"
+    ],
+    "souvenez-vous": [
+      "сувнэву́",
+      "вы помните"
+    ],
+    "souviens": [
+      "сувье́̃",
+      "помню"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "traces": [
+      "тра́с",
+      "следы"
+    ],
+    "tressaillir": [
+      "трэсайи́р",
+      "вздрогнуть"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь; en vie — жив"
+    ],
+    "voilà": [
+      "вуаля́",
+      "вот"
+    ],
+    "voir": [
+      "вуа́р",
+      "видеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échappé": [
+      "ешапе́",
+      "ускользнула"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "contemplation",
+      "pronunciation": "ко̃та̃пласьо́̃",
+      "translation": "раздумье",
+      "reversePrompt": "Раздумье, созерцание; существительное женского рода, единственное число.",
+      "reverseAnswer": "contemplation"
+    },
+    {
+      "original": "causerie",
+      "pronunciation": "козри́",
+      "translation": "беседа",
+      "reversePrompt": "Беседа, разговор; существительное женского рода, единственное число.",
+      "reverseAnswer": "causerie"
+    },
+    {
+      "original": "échappé",
+      "pronunciation": "ешапе́",
+      "translation": "ускользнула",
+      "reversePrompt": "Ускользнула, убежала; причастие мужского рода, единственное число.",
+      "reverseAnswer": "échappé"
+    },
+    {
+      "original": "traces",
+      "pronunciation": "тра́с",
+      "translation": "следы",
+      "reversePrompt": "Следы, отпечатки; существительное женского рода, множественное число.",
+      "reverseAnswer": "traces"
+    },
+    {
+      "original": "fournir",
+      "pronunciation": "фурни́р",
+      "translation": "предоставить",
+      "reversePrompt": "Предоставить, обеспечить; инфинитив.",
+      "reverseAnswer": "fournir"
+    },
+    {
+      "original": "pâli",
+      "pronunciation": "пали́",
+      "translation": "побледнел",
+      "reversePrompt": "Побледнел; причастие мужского рода, единственное число.",
+      "reverseAnswer": "pâli"
+    },
+    {
+      "original": "gardiennage",
+      "pronunciation": "гардьена́ж",
+      "translation": "охрана",
+      "reversePrompt": "Охрана, надзор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "gardiennage"
+    },
+    {
+      "original": "tressaillir",
+      "pronunciation": "трэсайи́р",
+      "translation": "вздрогнуть",
+      "reversePrompt": "Вздрогнуть, содрогнуться; инфинитив.",
+      "reverseAnswer": "tressaillir"
+    },
+    {
+      "original": "assurément",
+      "pronunciation": "асюрема́̃",
+      "translation": "несомненно",
+      "reversePrompt": "Несомненно, безусловно; наречие.",
+      "reverseAnswer": "assurément"
+    },
+    {
+      "original": "renseignement",
+      "pronunciation": "ра̃сэньёма́̃",
+      "translation": "сведение",
+      "reversePrompt": "Сведение, справка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "renseignement"
+    }
+  ],
+  "editorialExceptions": []
+}
