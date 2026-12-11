@@ -171,6 +171,30 @@ export const chapter23ReverseWords = [
   { original: 'tressaillit', translation: 'вздрогнул', partNumber: 12 },
 ] as const
 
+// Exact exam words from parts 9-12 of chapter 24 (five per part, 20 distinct prompts).
+export const chapter24ReverseWords = [
+  { original: 'allures', translation: 'повадки', partNumber: 9 },
+  { original: 'haie', translation: 'цепь', partNumber: 9 },
+  { original: 'dévisageait', translation: 'разглядывал', partNumber: 9 },
+  { original: 'intervention', translation: 'вмешательство', partNumber: 9 },
+  { original: 'perpétuellement', translation: 'постоянно', partNumber: 9 },
+  { original: 'colloque', translation: 'беседа', partNumber: 10 },
+  { original: 'références', translation: 'рекомендации', partNumber: 10 },
+  { original: 'appréhender', translation: 'задержать', partNumber: 10 },
+  { original: 'agilité', translation: 'ловкость', partNumber: 10 },
+  { original: 'hercules', translation: 'геркулесы', partNumber: 10 },
+  { original: 'anxiété', translation: 'тревога', partNumber: 11 },
+  { original: 'tempêtait', translation: 'бушевал', partNumber: 11 },
+  { original: 'innocent', translation: 'невиновный', partNumber: 11 },
+  { original: 'reprocher', translation: 'упрекать', partNumber: 11 },
+  { original: 'sévèrement', translation: 'строго', partNumber: 11 },
+  { original: 'nervosité', translation: 'нервозность', partNumber: 12 },
+  { original: 'méditait', translation: 'обдумывал', partNumber: 12 },
+  { original: 'plaisant', translation: 'шутник', partNumber: 12 },
+  { original: 'relâcher', translation: 'отпустить', partNumber: 12 },
+  { original: 'exhiba', translation: 'предъявил', partNumber: 12 },
+] as const
+
 const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
   ['le-pendu-de-londres-ch017', chapter17ReverseWords],
   ['le-pendu-de-londres-ch018', chapter18ReverseWords],
@@ -179,6 +203,7 @@ const chapterReverseWords = new Map<string, readonly ChapterReverseWord[]>([
   ['le-pendu-de-londres-ch021', chapter21ReverseWords],
   ['le-pendu-de-londres-ch022', chapter22ReverseWords],
   ['le-pendu-de-londres-ch023', chapter23ReverseWords],
+  ['le-pendu-de-londres-ch024', chapter24ReverseWords],
 ])
 
 export function chapterReverseVocabulary(target: PartVocabulary, parts: readonly PartVocabulary[]): readonly ReverseWord[] {
