@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 11717,
+    "end": 13204
+  },
+  "connectionNotes": [
+    "Beaumôme ne tarda pas à le savoir !",
+    "Le policier avait fait signe au sergent de police,",
+    "Vos imputations sont vagues… Il n’y a pas flagrant délit…",
+    "— Il n’y a pas flagrant délit, reprit-il, tout en considérant le paquet que Beaumôme venait de laisser choir, ça n’est pas certain…",
+    "Жюв просит сержанта задержать Бомома, называя его убийцей сыщика Френча. Сержант не знает Жюва и сомневается. Бомом пытается бежать, но трое полисменов хватают его; сержант уже готов поверить Жюву, но замечает, что явного преступления нет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Le policier avait fait signe au sergent de police,",
+      "pronunciation": "лё́ полисье́ авэ́ фэ́ си́нь о́ сэржа́̃ дё́ поли́с,",
+      "translation": "Полицейский сделал знак сержанту полиции,",
+      "explanation": "Avait fait signe au sergent — «сделал знак сержанту» (plus-que-parfait; faire signe à).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et un rapide colloque s’engagea entre les deux hommes. Juve insistait, très nerveux :",
+      "pronunciation": "э́ э́̃ рапи́д коло́к са̃гажа́ а́̃тр лэ́ дё́ о́м. жю́в э̃систэ́ трэ́ нэрвё́ :",
+      "translation": "и между двумя мужчинами завязался короткий разговор. Жюв настаивал, очень нервный:",
+      "explanation": "S’engagea — «завязался» (passé simple); un rapide colloque — «короткая беседа»; très nerveux — «очень нервный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Monsieur le sergent, disait-il, je vous en prie, emparez-vous de cet individu,",
+      "pronunciation": "— мёсьё́ лё́ сэржа́̃, дизэти́ль, жё́ ву́ за́̃ при́, а̃парэву́ дё́ сэ́т э̃дивиду́,",
+      "translation": "— Господин сержант, — говорил он, — прошу вас, схватите этого типа,",
+      "explanation": "Je vous en prie — «прошу вас»; emparez-vous de — «схватите» (повелительное, s’emparer de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "c’est un coupable, un criminel, il faut absolument l’arrêter, l’interroger…",
+      "pronunciation": "сэ́ э́̃ купа́бль, э́̃ криминэ́ль, и́ль фо́ абсолюма́̃ ларете́, лэ̃терожэ́…",
+      "translation": "он виновен, он преступник, его непременно надо арестовать, допросить…",
+      "explanation": "Il faut absolument l’arrêter — «его непременно надо арестовать»; l’interroger — «допросить его».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Pardon, monsieur, répliquait le sergent,",
+      "pronunciation": "— пардо́̃, мёсьё́, репликэ́ лё́ сэржа́̃,",
+      "translation": "— Простите, сударь, — возражал сержант,",
+      "explanation": "Répliquait — «возражал» (imparfait); Pardon, monsieur — «простите, сударь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "mais je ne vous connais pas, de quel droit intervenez-vous ?",
+      "pronunciation": "мэ́ жё́ нё́ ву́ конэ́ па́, дё́ кэ́ль друа́ э̃тэрвёнэву́ ?",
+      "translation": "но я вас не знаю, по какому праву вы вмешиваетесь?",
+      "explanation": "De quel droit intervenez-vous ? — «по какому праву вы вмешиваетесь?» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Juve cherchait des références, mettait en avant des noms familiers au sergent,",
+      "pronunciation": "жю́в шэршэ́ дэ́ рефера́̃с, мэтэ́ а́̃ ава́̃ дэ́ но́̃ фамилье́ о́ сэржа́̃,",
+      "translation": "Жюв искал рекомендации, называл имена, знакомые сержанту,",
+      "explanation": "Mettait en avant des noms familiers — «выдвигал знакомые имена»; des références — «рекомендации».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il parlait de Shepard, il nommait l’individu qu’il voulait faire appréhender.",
+      "pronunciation": "и́ль парлэ́ дё́ шепа́р, и́ль номэ́ лэ̃дивиду́ ки́ль вулэ́ фэ́р апреа̃де́.",
+      "translation": "он говорил о Шепарде, называл человека, которого хотел задержать.",
+      "explanation": "Faire appréhender — «велеть задержать» (faire + инфинитив); il parlait de Shepard — «говорил о Шепарде».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— C’est un gaillard, dit-il, qui a commis un crime,",
+      "pronunciation": "— сэ́ э́̃ гайя́р, дити́ль, ки́ а́ коми́ э́̃ кри́м,",
+      "translation": "— Это молодчик, — сказал он, — который совершил преступление,",
+      "explanation": "Qui a commis un crime — «который совершил преступление» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "il s’appelle Beaumôme… Il a assassiné le détective French…",
+      "pronunciation": "и́ль сапэ́ль бомо́м… и́ль а́ асасине́ лё́ детекти́в фрэ́нш…",
+      "translation": "его зовут Бомом… Он убил сыщика Френча…",
+      "explanation": "Il s’appelle Beaumôme — «его зовут Бомом»; il a assassiné — «он убил» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Juve parlait avec tant d’assurance que le sergent parut un instant ébranlé.",
+      "pronunciation": "жю́в парлэ́ авэ́к та́̃ дасюра́̃с кё́ лё́ сэржа́̃ парю́ э́̃ э̃ста́̃ ебра̃ле́.",
+      "translation": "Жюв говорил с такой уверенностью, что сержант на миг поколебался.",
+      "explanation": "Tant d’assurance que — «столько уверенности, что»; parut un instant ébranlé — «на миг показался поколебленным» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Précisément à ce moment Beaumôme qui n’avait rien perdu de cette conversation,",
+      "pronunciation": "пресизема́̃ а́ сё́ мома́̃ бомо́м ки́ навэ́ рье́̃ пэрдю́ дё́ сэ́т ко̃вэрсасьо́̃,",
+      "translation": "Как раз в этот момент Бомом, не упустивший ни слова из этого разговора,",
+      "explanation": "N’avait rien perdu de cette conversation — «ничего не упустил из этого разговора» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "très inquiétante pour lui, essayait de repartir, abandonnant son linge,",
+      "pronunciation": "трэ́ э̃кьета́̃т пу́р люи́, эсэе́ дё́ рёпарти́р, абадона́̃ со́̃ ле́̃ж,",
+      "translation": "очень тревожного для него, пытался уйти, бросив своё бельё,",
+      "explanation": "Très inquiétante pour lui — «очень тревожная для него»; abandonnant son linge — «бросая своё бельё» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "ne songeant qu’à trouver le salut dans la fuite.",
+      "pronunciation": "нё́ со̃жа́̃ ка́ труве́ лё́ салю́ да́̃ ла́ фюи́т.",
+      "translation": "думая лишь о том, чтобы найти спасение в бегстве.",
+      "explanation": "Ne songeant qu’à trouver le salut — «помышляя лишь о том, чтобы найти спасение» (ne… que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Escomptant son agilité, il s’élança… mais cette maladresse devait lui être fatale.",
+      "pronunciation": "эско̃та́̃ со́̃ ажилите́, и́ль села̃са́… мэ́ сэ́т маладрэ́с дёвэ́ люи́ э́тр фата́ль.",
+      "translation": "Рассчитывая на свою ловкость, он бросился бежать… но эта неосторожность оказалась для него роковой.",
+      "explanation": "Escomptant son agilité — «рассчитывая на свою ловкость»; devait lui être fatale — «должна была оказаться для него роковой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Trois policemen, trois hercules, plus rapides que l’éclair se jetèrent sur lui,",
+      "pronunciation": "труа́ полисме́н, труа́ эркю́ль, плю́ рапи́д кё́ лекле́р сё́ жётэ́р сю́р люи́,",
+      "translation": "Три полисмена, три геркулеса, быстрее молнии бросились на него,",
+      "explanation": "Plus rapides que l’éclair — «быстрее молнии» (сравнительная степень); se jetèrent sur lui — «бросились на него» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "l’immobilisèrent, toute résistance était impossible.",
+      "pronunciation": "лимобилизэ́р, ту́т резиста́̃с этэ́ э̃поси́бль.",
+      "translation": "обездвижили его, всякое сопротивление было невозможно.",
+      "explanation": "L’immobilisèrent — «обездвижили его» (passé simple); toute résistance — «всякое сопротивление».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Cette tentative d’évasion succédant aux déclarations de Juve, avait convaincu le sergent.",
+      "pronunciation": "сэ́т та̃тати́в дэвазьо́̃ сюкседа́̃ о́ деклара̃сьо́̃ дё́ жю́в, авэ́ ко̃вэ̃кю́ лё́ сэржа́̃.",
+      "translation": "Эта попытка побега, последовавшая за заявлениями Жюва, убедила сержанта.",
+      "explanation": "Cette tentative d’évasion — «эта попытка побега»; succédant aux déclarations — «следуя за заявлениями» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Ma foi, dit-il à Juve, si cet individu se sauve",
+      "pronunciation": "— ма́ фуа́, дити́ль а́ жю́в, си́ сэ́т э̃дивиду́ сё́ со́в",
+      "translation": "— Право же, — сказал он Жюву, — если этот тип бежит,",
+      "explanation": "Si cet individu se sauve — «если этот тип убегает» (si + настоящее время); dit-il à Juve — «сказал он Жюву».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "c’est évidemment qu’il n’a pas la conscience tranquille… Toutefois, monsieur,",
+      "pronunciation": "сэ́ евидама́̃ ки́ль на́ па́ ла́ ко̃сья́̃с тра̃ки́ль… тутфуа́, мёсьё́,",
+      "translation": "значит, у него явно нечиста совесть… Однако, сударь,",
+      "explanation": "C’est évidemment qu’il n’a pas la conscience tranquille — «значит, у него явно неспокойна совесть»; toutefois — «однако».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je ne vois pas à quel titre opérer son arrestation ?…",
+      "pronunciation": "жё́ нё́ вуа́ па́ а́ кэ́ль ти́тр опере́ со́̃ арестасьо́̃ ?…",
+      "translation": "я не вижу, на каком основании произвести арест?…",
+      "explanation": "Je ne vois pas à quel titre — «я не вижу, на каком основании»; opérer son arrestation — «произвести его арест».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Vos imputations sont vagues… Il n’y a pas flagrant délit…",
+      "pronunciation": "во́ э̃пютасьо́̃ со́̃ ва́г… и́ль ни́ а́ па́ флагра́̃ дели́…",
+      "translation": "Ваши обвинения расплывчаты… Нет явного преступления…",
+      "explanation": "Vos imputations sont vagues — «ваши обвинения расплывчаты»; flagrant délit — «преступление, пойманное на месте».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет"
+    ],
+    "abandonnant": [
+      "абадона́̃",
+      "бросая"
+    ],
+    "absolument": [
+      "абсолюма́̃",
+      "непременно"
+    ],
+    "agilité": [
+      "ажилите́",
+      "ловкость"
+    ],
+    "appréhender": [
+      "апреа̃де́",
+      "задержать"
+    ],
+    "arrestation": [
+      "арестасьо́̃",
+      "арест"
+    ],
+    "assassiné": [
+      "асасине́",
+      "убил"
+    ],
+    "au": [
+      "о́",
+      "à + le; к"
+    ],
+    "aux": [
+      "о́",
+      "à + les; за"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "вперёд; mettre en avant — выдвигать"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cherchait": [
+      "шэршэ́",
+      "искал"
+    ],
+    "colloque": [
+      "коло́к",
+      "краткая беседа"
+    ],
+    "commis": [
+      "коми́",
+      "совершил"
+    ],
+    "connais": [
+      "конэ́",
+      "знаю"
+    ],
+    "conscience": [
+      "ко̃сья́̃с",
+      "совесть"
+    ],
+    "convaincu": [
+      "ко̃вэ̃кю́",
+      "убедил"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновный"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "criminel": [
+      "криминэ́ль",
+      "преступник"
+    ],
+    "d'assurance": [
+      "дасюра́̃с",
+      "de + assurance; уверенности"
+    ],
+    "d'évasion": [
+      "девазьо́̃",
+      "de + évasion; побега"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "disait-il": [
+      "дизэти́ль",
+      "говорил он"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "déclarations": [
+      "деклара̃сьо́̃",
+      "заявления"
+    ],
+    "délit": [
+      "дели́",
+      "преступление; flagrant délit — на месте преступления"
+    ],
+    "détective": [
+      "детекти́в",
+      "сыщик"
+    ],
+    "emparez-vous": [
+      "а̃парэву́",
+      "схватите"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "escomptant": [
+      "эско̃та́̃",
+      "рассчитывая"
+    ],
+    "essayait": [
+      "эсэе́",
+      "пытался"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; сделать"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "familiers": [
+      "фамилье́",
+      "знакомые"
+    ],
+    "fatale": [
+      "фата́ль",
+      "роковая"
+    ],
+    "faut": [
+      "фо́",
+      "надо"
+    ],
+    "flagrant": [
+      "флагра́̃",
+      "очевидный"
+    ],
+    "foi": [
+      "фуа́",
+      "вера"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "fuite": [
+      "фюи́т",
+      "бегство"
+    ],
+    "gaillard": [
+      "гайя́р",
+      "молодчик"
+    ],
+    "hercules": [
+      "эркю́ль",
+      "геркулесы"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможное"
+    ],
+    "imputations": [
+      "э̃пютасьо́̃",
+      "обвинения"
+    ],
+    "individu": [
+      "э̃дивиду́",
+      "тип"
+    ],
+    "inquiétante": [
+      "э̃кьета́̃т",
+      "тревожная"
+    ],
+    "insistait": [
+      "э̃систэ́",
+      "настаивал"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "intervenez-vous": [
+      "э̃тэрвёнэву́",
+      "вмешиваетесь ли вы"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jetèrent": [
+      "жётэ́р",
+      "бросились"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'arrêter": [
+      "ларете́",
+      "l’ + arrêter; арестовать его"
+    ],
+    "l'immobilisèrent": [
+      "лимобилизэ́р",
+      "l’ + immobilisèrent; обездвижили его"
+    ],
+    "l'individu": [
+      "лэ̃дивиду́",
+      "l’ + individu; тип"
+    ],
+    "l'interroger": [
+      "лэ̃тероже́",
+      "l’ + interroger; допросить его"
+    ],
+    "l'éclair": [
+      "лекле́р",
+      "l’ + éclair; молния"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "lui": [
+      "люи́",
+      "него"
+    ],
+    "ma": [
+      "ма́",
+      "моя; ma foi — право"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maladresse": [
+      "маладрэ́с",
+      "неловкость"
+    ],
+    "mettait": [
+      "мэтэ́",
+      "выдвигал"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; не имеет"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; нет"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nerveux": [
+      "нэрвё́",
+      "нервный"
+    ],
+    "nommait": [
+      "номэ́",
+      "называл"
+    ],
+    "noms": [
+      "но́̃",
+      "имена"
+    ],
+    "opérer": [
+      "опере́",
+      "произвести"
+    ],
+    "pardon": [
+      "пардо́̃",
+      "простите"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "parut": [
+      "парю́",
+      "показался"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерял"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policemen": [
+      "полисме́н",
+      "полисмены"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pour": [
+      "пу́р",
+      "для"
+    ],
+    "prie": [
+      "при́",
+      "прошу"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "как раз"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которого он"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; лишь"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rapide": [
+      "рапи́д",
+      "быстрый"
+    ],
+    "rapides": [
+      "рапи́д",
+      "быстрые"
+    ],
+    "repartir": [
+      "рёпарти́р",
+      "снова уйти"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "références": [
+      "рефера́̃с",
+      "рекомендации"
+    ],
+    "répliquait": [
+      "репликэ́",
+      "возражал"
+    ],
+    "résistance": [
+      "резиста́̃с",
+      "сопротивление"
+    ],
+    "s'appelle": [
+      "сапэ́ль",
+      "его зовут"
+    ],
+    "s'engagea": [
+      "са̃гажа́",
+      "завязалась"
+    ],
+    "s'élança": [
+      "села̃са́",
+      "бросился"
+    ],
+    "salut": [
+      "салю́",
+      "спасение"
+    ],
+    "sauve": [
+      "со́в",
+      "спасается"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "shepard": [
+      "шепа́р",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signe": [
+      "си́нь",
+      "знак"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "songeant": [
+      "со̃жа́̃",
+      "помышляя"
+    ],
+    "sont": [
+      "со́̃",
+      "являются"
+    ],
+    "succédant": [
+      "сюкседа́̃",
+      "следуя за"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tant": [
+      "та́̃",
+      "так"
+    ],
+    "tentative": [
+      "та̃тати́в",
+      "попытка"
+    ],
+    "titre": [
+      "ти́тр",
+      "основание"
+    ],
+    "toute": [
+      "ту́т",
+      "всякая"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "tranquille": [
+      "тра̃ки́ль",
+      "спокойная"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trouver": [
+      "труве́",
+      "найти"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vagues": [
+      "ва́г",
+      "расплывчатые"
+    ],
+    "vois": [
+      "вуа́",
+      "вижу"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ébranlé": [
+      "ебра̃ле́",
+      "поколеблен"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "évidemment": [
+      "евидама́̃",
+      "очевидно"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "colloque",
+      "pronunciation": "коло́к",
+      "translation": "беседа",
+      "reversePrompt": "Беседа, переговоры; существительное мужского рода, единственное число.",
+      "reverseAnswer": "colloque"
+    },
+    {
+      "original": "nerveux",
+      "pronunciation": "нэрвё́",
+      "translation": "нервный",
+      "reversePrompt": "Нервный, возбуждённый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "nerveux"
+    },
+    {
+      "original": "références",
+      "pronunciation": "рефера́̃с",
+      "translation": "рекомендации",
+      "reversePrompt": "Рекомендации, ссылки; существительное женского рода, множественное число.",
+      "reverseAnswer": "références"
+    },
+    {
+      "original": "appréhender",
+      "pronunciation": "апреа̃де́",
+      "translation": "задержать",
+      "reversePrompt": "Задержать, арестовать; инфинитив.",
+      "reverseAnswer": "appréhender"
+    },
+    {
+      "original": "ébranlé",
+      "pronunciation": "ебра̃ле́",
+      "translation": "поколеблен",
+      "reversePrompt": "Поколеблен, потрясён; причастие мужского рода, единственное число.",
+      "reverseAnswer": "ébranlé"
+    },
+    {
+      "original": "agilité",
+      "pronunciation": "ажилите́",
+      "translation": "ловкость",
+      "reversePrompt": "Ловкость, проворство; существительное женского рода, единственное число.",
+      "reverseAnswer": "agilité"
+    },
+    {
+      "original": "maladresse",
+      "pronunciation": "маладрэ́с",
+      "translation": "неловкость",
+      "reversePrompt": "Неловкость, промах; существительное женского рода, единственное число.",
+      "reverseAnswer": "maladresse"
+    },
+    {
+      "original": "hercules",
+      "pronunciation": "эркю́ль",
+      "translation": "геркулесы",
+      "reversePrompt": "Геркулесы, силачи; существительное мужского рода, множественное число.",
+      "reverseAnswer": "hercules"
+    },
+    {
+      "original": "imputations",
+      "pronunciation": "э̃пютасьо́̃",
+      "translation": "обвинения",
+      "reversePrompt": "Обвинения, вменения; существительное женского рода, множественное число.",
+      "reverseAnswer": "imputations"
+    },
+    {
+      "original": "flagrant",
+      "pronunciation": "флагра́̃",
+      "translation": "очевидный",
+      "reversePrompt": "Очевидный, явный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "flagrant"
+    }
+  ],
+  "editorialExceptions": []
+}
