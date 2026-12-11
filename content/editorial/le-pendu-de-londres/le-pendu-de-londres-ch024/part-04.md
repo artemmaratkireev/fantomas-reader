@@ -16,11 +16,11 @@ devaient effectuer la mise en bière, étaient venus y déposer un cercueil…
 ### Start of This Part
 Nini, superstitieuse malgré tout, inquiète, ne voulait pas non plus passer la nuit
 ### End of This Part
-j’y avais déjà pensé, j’ai déjà fait un paquet avec les draps…
+des fois que les « curieux » de par ici voudraient y fourrer leur nez…
 ### Start of the Next Part
-— Faut les détruire au plus vite…
+— C’est juste, observa Nini, j’y avais déjà pensé, j’ai déjà fait un paquet avec les draps…
 ### Narrative Connection
-Нини, боясь ночевать рядом с гробом и покойной, прячется на кухне. Там раздаётся тихое царапанье: приходит Бомом. Оба бледны, он требует выпить, а затем напоминает, что бельё надо уничтожить; Нини уже собрала простыни в свёрток.
+Нини, боясь ночевать рядом с гробом и покойной, прячется на кухне. Там раздаётся тихое царапанье: приходит Бомом. Оба бледны, он требует выпить, а затем напоминает, что бельё надо уничтожить, пока любопытные не сунули сюда нос.
 
 ## Study Fragments
 ### Fragment 1
@@ -104,14 +104,25 @@ La mégère — «мегера» (так автор называет Нини); 
 #### Scene Break Before This Fragment
 No
 #### Original
-Un minable individu se présentait devant elle qu’elle accueillit d’un cri de joie étouffé.
+Un minable individu se présentait devant elle
 #### Pronunciation
-э́̃ мина́бль э̃дивиду́ сё́ презантэ́ дёва́̃ э́ль кэ́ль акёи́ дэ́̃ кри́ дё́ жуа́ етуфе́.
+э́̃ мина́бль э̃дивиду́ сё́ презантэ́ дёва́̃ э́ль
 #### Translation
-Перед ней появился жалкий тип, которого она встретила заглушённым криком радости.
+Перед ней появился жалкий тип,
 #### Explanation
-Un minable individu — «жалкий тип»; qu’elle accueillit d’un cri de joie étouffé — «которого она встретила заглушённым криком радости».
+Un minable individu — «жалкий тип»; se présentait devant elle — «появился перед ней».
 ### Fragment 9
+#### Scene Break Before This Fragment
+No
+#### Original
+qu’elle accueillit d’un cri de joie étouffé.
+#### Pronunciation
+кэ́ль акёи́ дэ́̃ кри́ дё́ жуа́ етуфе́.
+#### Translation
+которого она встретила заглушённым криком радости.
+#### Explanation
+Qu’elle accueillit — «которого она встретила» (passé simple); d’un cri de joie étouffé — «заглушённым криком радости».
+### Fragment 10
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -122,7 +133,7 @@ C’était Beaumôme.
 Это был Бомом.
 #### Explanation
 C’était Beaumôme — «это был Бомом» (обособленная короткая реплика автора).
-### Fragment 10
+### Fragment 11
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -133,7 +144,7 @@ No
 — Ах! — воскликнула Нини, как только впустила апаша в квартиру, —
 #### Explanation
 Sitôt qu’elle eut fait entrer — «как только впустила» (passé antérieur); l’apache — «апаш» (хулиган, бандит).
-### Fragment 11
+### Fragment 12
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -144,7 +155,7 @@ je t’attendais depuis ce matin… tu sais ce qui est arrivé…
 я ждала тебя с самого утра… ты знаешь, что случилось…
 #### Explanation
 Je t’attendais depuis ce matin — «я ждала тебя с самого утра» (imparfait + depuis); ce qui est arrivé — «что случилось».
-### Fragment 12
+### Fragment 13
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -155,28 +166,17 @@ No
 — Да, — ответил Бомом, — я узнал об этом в квартале, значит, всё кончено…
 #### Explanation
 Répliqua Beaumôme — «ответил Бомом»; alors ça y est — «значит, всё свершилось».
-### Fragment 13
-#### Scene Break Before This Fragment
-No
-#### Original
-Ils se regardèrent. L’un et l’autre avaient pâli.
-#### Pronunciation
-и́ль сё́ рёгардэ́р. лэ́̃ э́ ло́тр авэ́ пали́.
-#### Translation
-Они посмотрели друг на друга. Оба побледнели.
-#### Explanation
-Ils se regardèrent — «они посмотрели друг на друга»; l’un et l’autre avaient pâli — «оба побледнели» (plus-que-parfait).
 ### Fragment 14
 #### Scene Break Before This Fragment
 No
 #### Original
-Beaumôme interrogea :
+Ils se regardèrent. L’un et l’autre avaient pâli. Beaumôme interrogea :
 #### Pronunciation
-бомо́м э̃терожа́ :
+и́ль сё́ рёгардэ́р. лэ́̃ э́ ло́тр авэ́ пали́. бомо́м э̃терожа́ :
 #### Translation
-Бомом спросил:
+Они посмотрели друг на друга. Оба побледнели. Бомом спросил:
 #### Explanation
-Interrogea — «спросил» (passé simple); двоеточие вводит реплику.
+Ils se regardèrent — «они посмотрели друг на друга»; l’un et l’autre avaient pâli — «оба побледнели» (plus-que-parfait); interrogea — «спросил» (passé simple), двоеточие вводит реплику.
 ### Fragment 15
 #### Scene Break Before This Fragment
 No
@@ -265,28 +265,6 @@ des fois que les « curieux » de par ici voudraient y fourrer leur nez…
 а вдруг здешние «любопытные» захотят сунуть сюда нос…
 #### Explanation
 Des fois que — «а вдруг» (разговорное); les « curieux » — «любопытные» (в кавычках, жаргон о полиции); y fourrer leur nez — «совать туда нос».
-### Fragment 23
-#### Scene Break Before This Fragment
-No
-#### Original
-— C’est juste, observa Nini,
-#### Pronunciation
-— сэ́ жю́ст, опсэрва́ нини́,
-#### Translation
-— Верно, — заметила Нини,
-#### Explanation
-C’est juste — «верно»; observa Nini — «заметила Нини».
-### Fragment 24
-#### Scene Break Before This Fragment
-No
-#### Original
-j’y avais déjà pensé, j’ai déjà fait un paquet avec les draps…
-#### Pronunciation
-жи́ авэ́ дежа́ па̃се́, же́ дежа́ фэ́ э́̃ пакэ́ авэ́к лэ́ дра́…
-#### Translation
-я уже об этом подумала, я уже сделала свёрток из простыней…
-#### Explanation
-J’y avais déjà pensé — «я уже об этом думала» (plus-que-parfait); un paquet avec les draps — «свёрток из простыней».
 
 ## Complete Hint Glossary
 ### Hint 1
@@ -834,7 +812,7 @@ eut
 #### Pronunciation
 ю́
 #### Contextual Meaning
-прошедшее вспомогательного avoir
+forma avoir (passé antérieur)
 ### Hint 79
 #### Source Form
 fait
@@ -1374,76 +1352,6 @@ nez
 не́
 #### Contextual Meaning
 нос
-### Hint 156
-#### Source Form
-C’est
-#### Pronunciation
-сэ́
-#### Contextual Meaning
-c’ + est; это
-### Hint 157
-#### Source Form
-juste
-#### Pronunciation
-жю́ст
-#### Contextual Meaning
-верно
-### Hint 158
-#### Source Form
-observa
-#### Pronunciation
-опсэрва́
-#### Contextual Meaning
-заметила
-### Hint 159
-#### Source Form
-j’y
-#### Pronunciation
-жи́
-#### Contextual Meaning
-je + y; я об этом
-### Hint 160
-#### Source Form
-avais
-#### Pronunciation
-авэ́
-#### Contextual Meaning
-имела
-### Hint 161
-#### Source Form
-déjà
-#### Pronunciation
-дежа́
-#### Contextual Meaning
-уже
-### Hint 162
-#### Source Form
-pensé
-#### Pronunciation
-па̃се́
-#### Contextual Meaning
-подумала
-### Hint 163
-#### Source Form
-paquet
-#### Pronunciation
-пакэ́
-#### Contextual Meaning
-свёрток
-### Hint 164
-#### Source Form
-avec
-#### Pronunciation
-авэ́к
-#### Contextual Meaning
-с
-### Hint 165
-#### Source Form
-draps
-#### Pronunciation
-дра́
-#### Contextual Meaning
-простыни
 
 ## Exam Vocabulary
 ### Exam Word 1
