@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 13205,
+    "end": 14513
+  },
+  "connectionNotes": [
+    "Vos imputations sont vagues… Il n’y a pas flagrant délit…",
+    "— Il n’y a pas flagrant délit, reprit-il,",
+    "il serait bon que vous en soyez puni et sévèrement.",
+    "Juve réprima un geste de nervosité.",
+    "Жюв просит держать Бомома два часа на посту и обещает принести доказательства. Бомом клянётся в невиновности, но сержант склоняется верить Жюву; он согласен, но предупреждает, что к Жюву приставит одного из своих людей."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Il n’y a pas flagrant délit, reprit-il,",
+      "pronunciation": "— и́ль ни́ а́ па́ флагра́̃ дели́, рёприти́ль,",
+      "translation": "— Нет явного преступления, — продолжил он,",
+      "explanation": "Il n’y a pas flagrant délit — «нет явного преступления» (flagrant délit — «преступление, пойманное на месте»); reprit-il — «продолжил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "tout en considérant le paquet que Beaumôme venait de laisser choir,",
+      "pronunciation": "ту́ а́̃ ко̃сидера́̃ лё́ пакэ́ кё́ бомо́м вёнэ́ дё́ лэсе́ шуа́р,",
+      "translation": "глядя на свёрток, который Бомом только что уронил,",
+      "explanation": "Tout en considérant — «глядя на, рассматривая» (tout en + причастие — одновременность); venait de laisser choir — «только что уронил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ça n’est pas certain… Voyons, sergent,",
+      "pronunciation": "са́ нэ́ па́ сэртэ́̃… вуайо́̃, сэржа́̃,",
+      "translation": "это ещё не наверняка… Послушайте, сержант,",
+      "explanation": "Ça n’est pas certain — «это не наверняка»; Voyons — «послушайте, ну-ка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "voulez-vous faire mener cet homme au poste, et l’y maintenir pendant deux heures ?",
+      "pronunciation": "вулеву́ фэ́р мёне́ сэ́т о́м о́ по́ст, э́ ли́ мэ̃тёни́р па̃да́̃ дё́ ё́р ?",
+      "translation": "не отведёте ли этого человека на пост и не продержите ли его там два часа?",
+      "explanation": "Faire mener au poste — «велеть отвести в участок»; l’y maintenir — «удерживать его там».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "si dans ce délai je viens vous apporter des précisions suffisantes,",
+      "pronunciation": "си́ да́̃ сё́ делэ́ жё́ вье́̃ ву́ апорте́ дэ́ пресизьо́̃ сюфиза́̃т,",
+      "translation": "если за это время я принесу вам достаточные уточнения,",
+      "explanation": "Si dans ce délai je viens vous apporter — «если в этот срок я принесу вам»; des précisions suffisantes — «достаточные уточнения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "j’imagine que vous pourrez le garder définitivement ?…",
+      "pronunciation": "жимажи́н кё́ ву́ пуре́ лё́ гарде́ дефинитивма́̃ ?…",
+      "translation": "полагаю, вы сможете оставить его окончательно?…",
+      "explanation": "Pourrez le garder définitivement — «сможете оставить его окончательно» (futur); j’imagine que — «полагаю, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le visage de Juve reflétait une telle anxiété,",
+      "pronunciation": "лё́ виза́ж дё́ жю́в рёфлетэ́ ю́н тэ́ль а̃ксьете́,",
+      "translation": "Лицо Жюва выражало такую тревогу,",
+      "explanation": "Le visage de Juve reflétait — «лицо Жюва отражало»; une telle anxiété — «такую тревогу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "un tel désir de convaincre que le sergent hésita.",
+      "pronunciation": "э́̃ тэ́ль дези́р дё́ ко̃вэ́̃кр кё́ лё́ сэржа́̃ езита́.",
+      "translation": "такое желание убедить, что сержант заколебался.",
+      "explanation": "Un tel désir de convaincre — «такое желание убедить»; hésita — «заколебался» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Beaumôme, cependant, tempêtait, jurait ses grands dieux",
+      "pronunciation": "бомо́м, сёпа̃да́̃, та̃пэтэ́, жюрэ́ сэ́ гра́̃ дьё́",
+      "translation": "Бомом между тем бушевал, клялся всеми святыми,",
+      "explanation": "Tempêtait — «бушевал»; jurait ses grands dieux — «клялся всеми святыми» (устойчивое выражение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qu’il était innocent, qu’il n’avait rien à se reprocher,",
+      "pronunciation": "ки́ль этэ́ ино̃са́̃, ки́ль навэ́ рье́̃ а́ сё́ рёпроше́,",
+      "translation": "что он невиновен, что ему не в чем себя упрекнуть,",
+      "explanation": "Qu’il n’avait rien à se reprocher — «что ему не в чем себя упрекнуть» (rien à + инфинитив); innocent — «невиновный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’il ne comprenait pas ce qu’on lui voulait…",
+      "pronunciation": "ки́ль нё́ ко̃прёнэ́ па́ сё́ ко́̃ люи́ вулэ́…",
+      "translation": "что он не понимает, чего от него хотят…",
+      "explanation": "Ne comprenait pas ce qu’on lui voulait — «не понимал, чего от него хотят».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mais le sergent de police n’eut cure de ses déclarations.",
+      "pronunciation": "мэ́ лё́ сэржа́̃ дё́ поли́с ню́ кю́р дё́ сэ́ деклара̃сьо́̃.",
+      "translation": "Но сержант полиции не обратил внимания на его заявления.",
+      "explanation": "N’eut cure de — «не обратил внимания на» (n’avoir cure de — литературное выражение); passé simple.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "En considérant Juve, en voyant de quel ton assuré cet homme venait de lui parler,",
+      "pronunciation": "а́̃ ко̃сидера́̃ жю́в, а́̃ вуая́̃ дё́ кэ́ль то́̃ асюре́ сэ́т о́м вёнэ́ дё́ люи́ парле́,",
+      "translation": "Глядя на Жюва, видя, каким уверенным тоном говорил этот человек,",
+      "explanation": "En voyant de quel ton assuré — «видя, каким уверенным тоном»; cet homme venait de lui parler — «этот человек только что с ним говорил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il était prêt de soupçonner qu’à coup sûr, le policier ne parlait pas au hasard…",
+      "pronunciation": "и́ль этэ́ прэ́ дё́ супсоне́ ка́ ку́ сю́р, лё́ полисье́ нё́ парлэ́ па́ о́ аза́р…",
+      "translation": "он был готов заподозрить, что полицейский говорит не наугад…",
+      "explanation": "Il était prêt de soupçonner — «был готов заподозрить»; à coup sûr — «наверняка»; au hasard — «наугад».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Je le ferais bien, répondit-il enfin, ce que vous me proposez, monsieur…",
+      "pronunciation": "— жё́ лё́ фёрэ́ бье́̃, репо̃дити́ль а̃фэ́̃, сё́ кё́ ву́ мё́ пропозе́, мёсьё́…",
+      "translation": "— Я бы охотно сделал это, — ответил он наконец, — то, что вы предлагаете, сударь…",
+      "explanation": "Je le ferais bien — «я бы охотно это сделал» (conditionnel); répondit-il enfin — «ответил он наконец».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "car cet homme m’apparaît, en effet, avoir des procédés équivoques…",
+      "pronunciation": "ка́р сэ́т о́м мапарэ́, а́̃ нэфэ́, авуа́р дэ́ проседе́ еки́вок…",
+      "translation": "ведь этот человек, в самом деле, кажется, прибегает к двусмысленным приёмам…",
+      "explanation": "Avoir des procédés équivoques — «прибегать к двусмысленным приёмам»; en effet — «в самом деле».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mais… je ne vous connais pas ? Vous demandez deux heures avant de m’apporter des précisions…",
+      "pronunciation": "мэ́… жё́ нё́ ву́ конэ́ па́ ? ву́ дёма̃де́ дё́ ё́р ава́̃ дё́ мапорте́ дэ́ пресизьо́̃…",
+      "translation": "но… я вас не знаю? Вы просите два часа, прежде чем принести мне уточнения…",
+      "explanation": "Je ne vous connais pas ? — «я вас не знаю?»; avant de m’apporter — «прежде чем принести мне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "vous allez donc faire une enquête ?…",
+      "pronunciation": "ву́ але́ до́̃к фэ́р ю́н а̃кэ́т ?…",
+      "translation": "значит, вы собираетесь вести расследование?…",
+      "explanation": "Vous allez donc faire une enquête ? — «значит, вы собираетесь вести расследование?» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Si j’accepte votre offre, je vous préviens",
+      "pronunciation": "си́ жаксэ́пт во́тр о́фр, жё́ ву́ превье́̃",
+      "translation": "Если я приму ваше предложение, предупреждаю вас,",
+      "explanation": "Si j’accepte votre offre — «если я приму ваше предложение»; je vous préviens — «предупреждаю вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "que je vais vous faire accompagner par un de mes hommes,",
+      "pronunciation": "кё́ жё́ вэ́ ву́ фэ́р ако̃паньэ́ па́р э́̃ дё́ мэ́ о́м,",
+      "translation": "что я прикажу одному из моих людей сопровождать вас,",
+      "explanation": "Je vais vous faire accompagner par — «я прикажу, чтобы вас сопровождал» (faire + инфинитив); un de mes hommes — «один из моих людей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "car, si, d’aventure, vous vous moquiez de la police,",
+      "pronunciation": "ка́р, си́, дава̃тю́р, ву́ ву́ моки́е дё́ ла́ поли́с,",
+      "translation": "ведь если бы вы вдруг посмеялись над полицией,",
+      "explanation": "Si, d’aventure, vous vous moquiez — «если бы вы вдруг посмеялись» (imparfait после si); de la police — «над полицией».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "il serait bon que vous en soyez puni et sévèrement.",
+      "pronunciation": "и́ль сёрэ́ бо́̃ кё́ ву́ а́̃ суайе́ пюни́ э́ севэрма́̃.",
+      "translation": "было бы хорошо, чтобы вы были наказаны, и строго.",
+      "explanation": "Il serait bon que vous en soyez puni — «было бы хорошо, чтобы вы были за это наказаны» (subjonctif); sévèrement — «строго».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет"
+    ],
+    "accompagner": [
+      "ако̃панье́",
+      "сопровождать"
+    ],
+    "allez": [
+      "але́",
+      "вы идёте; aller + инфинитив — собираться"
+    ],
+    "anxiété": [
+      "а̃ксьете́",
+      "тревога"
+    ],
+    "apporter": [
+      "апорте́",
+      "принести"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "au": [
+      "о́",
+      "à + le; в"
+    ],
+    "avant": [
+      "ава́̃",
+      "до"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "охотно"
+    ],
+    "bon": [
+      "бо́̃",
+      "хорошо"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "однако"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "верный"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "choir": [
+      "шуа́р",
+      "упасть"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимал"
+    ],
+    "connais": [
+      "конэ́",
+      "знаю"
+    ],
+    "considérant": [
+      "ко̃сидера́̃",
+      "рассматривая"
+    ],
+    "convaincre": [
+      "ко̃вэ́̃кр",
+      "убедить"
+    ],
+    "coup": [
+      "ку́",
+      "удар; à coup sûr — наверняка"
+    ],
+    "cure": [
+      "кю́р",
+      "заботы; n’avoir cure de — не обращать внимания"
+    ],
+    "d'aventure": [
+      "дава̃тю́р",
+      "случайно; d’aventure — вдруг"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demandez": [
+      "дёма̃де́",
+      "просите"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dieux": [
+      "дьё́",
+      "боги; jurer ses grands dieux — божиться"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "déclarations": [
+      "деклара̃сьо́̃",
+      "заявления"
+    ],
+    "définitivement": [
+      "дефинитивма́̃",
+      "окончательно"
+    ],
+    "délai": [
+      "делэ́",
+      "срок"
+    ],
+    "délit": [
+      "дели́",
+      "преступление; flagrant délit — на месте преступления"
+    ],
+    "désir": [
+      "дези́р",
+      "желание"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "enquête": [
+      "а̃кэ́т",
+      "расследование"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставить; сделать"
+    ],
+    "ferais": [
+      "фёрэ́",
+      "сделал бы"
+    ],
+    "flagrant": [
+      "флагра́̃",
+      "очевидный"
+    ],
+    "garder": [
+      "гарде́",
+      "держать"
+    ],
+    "grands": [
+      "гра́̃",
+      "великие"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай; au hasard — наугад"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "hésita": [
+      "езита́",
+      "заколебался"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "innocent": [
+      "ино̃са́̃",
+      "невиновный"
+    ],
+    "j'accepte": [
+      "жаксэ́пт",
+      "я принимаю"
+    ],
+    "j'imagine": [
+      "жимажи́н",
+      "я полагаю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jurait": [
+      "жюрэ́",
+      "клялся"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'y": [
+      "ли́",
+      "le + y; его там"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "позволить; оставить"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'apparaît": [
+      "мапарэ́",
+      "мне кажется"
+    ],
+    "m'apporter": [
+      "мапорте́",
+      "принести мне"
+    ],
+    "maintenir": [
+      "мэ̃тёни́р",
+      "удерживать"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "mener": [
+      "мёне́",
+      "отвести"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "moquiez": [
+      "моки́е",
+      "насмехались бы"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'eut": [
+      "ню́",
+      "ne + eut; не имел"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; нет"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "offre": [
+      "о́фр",
+      "предложение"
+    ],
+    "paquet": [
+      "пакэ́",
+      "свёрток"
+    ],
+    "par": [
+      "па́р",
+      "кем; через"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "в течение"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "poste": [
+      "по́ст",
+      "пост; участок"
+    ],
+    "pourrez": [
+      "пуре́",
+      "сможете"
+    ],
+    "procédés": [
+      "проседе́",
+      "приёмы"
+    ],
+    "proposez": [
+      "пропозе́",
+      "предлагаете"
+    ],
+    "précisions": [
+      "пресизьо́̃",
+      "уточнения"
+    ],
+    "préviens": [
+      "превье́̃",
+      "предупреждаю"
+    ],
+    "prêt": [
+      "прэ́",
+      "готов"
+    ],
+    "puni": [
+      "пюни́",
+      "наказан"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что нам"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; что в"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "reflétait": [
+      "рёфлетэ́",
+      "отражало"
+    ],
+    "reprit-il": [
+      "рёприти́ль",
+      "продолжил он"
+    ],
+    "reprocher": [
+      "рёпроше́",
+      "упрекать"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répondit-il": [
+      "репо̃дити́ль",
+      "ответил он"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serait": [
+      "сёрэ́",
+      "было бы"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soupçonner": [
+      "супсоне́",
+      "подозревать"
+    ],
+    "soyez": [
+      "суайе́",
+      "будьте"
+    ],
+    "suffisantes": [
+      "сюфиза́̃т",
+      "достаточные"
+    ],
+    "sévèrement": [
+      "севэрма́̃",
+      "строго"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такое"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая"
+    ],
+    "tempêtait": [
+      "та̃пэтэ́",
+      "бушевал"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; tout en — одновременно"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vais": [
+      "вэ́",
+      "собираюсь"
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "voulez-vous": [
+      "вулеву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вам"
+    ],
+    "voyant": [
+      "вуая́̃",
+      "видя"
+    ],
+    "voyons": [
+      "вуайо́̃",
+      "ну-ка"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "équivoques": [
+      "еки́вок",
+      "двусмысленные"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "définitivement",
+      "pronunciation": "дефинитивма́̃",
+      "translation": "окончательно",
+      "reversePrompt": "Окончательно, насовсем; наречие.",
+      "reverseAnswer": "définitivement"
+    },
+    {
+      "original": "anxiété",
+      "pronunciation": "а̃ксьете́",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, беспокойство; существительное женского рода, единственное число.",
+      "reverseAnswer": "anxiété"
+    },
+    {
+      "original": "tempêtait",
+      "pronunciation": "та̃пэтэ́",
+      "translation": "бушевал",
+      "reversePrompt": "Бушевал, неистовствовал; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tempêtait"
+    },
+    {
+      "original": "innocent",
+      "pronunciation": "ино̃са́̃",
+      "translation": "невиновный",
+      "reversePrompt": "Невиновный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "innocent"
+    },
+    {
+      "original": "reprocher",
+      "pronunciation": "рёпроше́",
+      "translation": "упрекать",
+      "reversePrompt": "Упрекать, ставить в вину; инфинитив.",
+      "reverseAnswer": "reprocher"
+    },
+    {
+      "original": "cure",
+      "pronunciation": "кю́р",
+      "translation": "забота",
+      "reversePrompt": "Забота (n’avoir cure de — не обращать внимания); существительное женского рода, единственное число.",
+      "reverseAnswer": "cure"
+    },
+    {
+      "original": "soupçonner",
+      "pronunciation": "супсоне́",
+      "translation": "подозревать",
+      "reversePrompt": "Подозревать; инфинитив.",
+      "reverseAnswer": "soupçonner"
+    },
+    {
+      "original": "équivoques",
+      "pronunciation": "еки́вок",
+      "translation": "двусмысленные",
+      "reversePrompt": "Двусмысленные, сомнительные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "équivoques"
+    },
+    {
+      "original": "puni",
+      "pronunciation": "пюни́",
+      "translation": "наказан",
+      "reversePrompt": "Наказан; причастие мужского рода, единственное число.",
+      "reverseAnswer": "puni"
+    },
+    {
+      "original": "sévèrement",
+      "pronunciation": "севэрма́̃",
+      "translation": "строго",
+      "reversePrompt": "Строго, сурово; наречие.",
+      "reverseAnswer": "sévèrement"
+    }
+  ],
+  "editorialExceptions": []
+}
