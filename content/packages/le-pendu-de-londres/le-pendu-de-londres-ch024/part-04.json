@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 4090,
+    "end": 5430
+  },
+  "connectionNotes": [
+    "devaient effectuer la mise en bière, étaient venus y déposer un cercueil…",
+    "Nini, superstitieuse malgré tout, inquiète, ne voulait pas non plus passer la nuit",
+    "des fois que les « curieux » de par ici voudraient y fourrer leur nez…",
+    "— C’est juste, observa Nini, j’y avais déjà pensé, j’ai déjà fait un paquet avec les draps…",
+    "Нини, боясь ночевать рядом с гробом и покойной, прячется на кухне. Там раздаётся тихое царапанье: приходит Бомом. Оба бледны, он требует выпить, а затем напоминает, что бельё надо уничтожить, пока любопытные не сунули сюда нос."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Nini, superstitieuse malgré tout, inquiète, ne voulait pas non plus passer la nuit",
+      "pronunciation": "нини́, сюпэрстисьё́з малгре́ ту́, э̃кьэ́т, нё́ вулэ́ па́ но́̃ плю́ пасе́ ла́ нюи́",
+      "translation": "Нини, суеверная, несмотря ни на что, встревоженная, не хотела проводить ночь",
+      "explanation": "Nini, superstitieuse malgré tout, inquiète — «Нини, суеверная, несмотря ни на что, встревоженная»; ne voulait pas non plus — «не хотела тоже» (non plus — «тоже не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "à côté de cette boîte oblongue qui demeurait ouverte et béante,",
+      "pronunciation": "а́ коте́ дё́ сэ́т буа́т обло́̃г ки́ дёмёрэ́ уве́рт э́ беа́̃т,",
+      "translation": "рядом с этим продолговатым ящиком, который оставался открытым и зияющим,",
+      "explanation": "À côté de cette boîte oblongue — «рядом с этим продолговатым ящиком» (гроб); qui demeurait ouverte et béante — «который оставался открытым и зияющим».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "paraissant immense dans la petite pièce.",
+      "pronunciation": "парэса́̃ имма́̃с да́̃ ла́ пёти́т пьэ́с.",
+      "translation": "казавшимся огромным в маленькой комнате.",
+      "explanation": "Paraissant immense — «казавшимся огромным» (participe présent); dans la petite pièce — «в маленькой комнате».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Et Nini se réfugiait dans la cuisine, préférant y rester toute la nuit",
+      "pronunciation": "э́ нини́ сё́ рефюжье́ да́̃ ла́ кюизи́н, префера́̃ и́ рэсте́ ту́т ла́ нюи́",
+      "translation": "И Нини укрылась на кухне, предпочитая провести там всю ночь",
+      "explanation": "Se réfugiait dans la cuisine — «укрылась на кухне»; préférant y rester — «предпочитая оставаться там» (y — «там»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "plutôt que de choisir entre l’une des sinistres compagnies qui s’offrait à elle,",
+      "pronunciation": "плюто́ кё́ дё́ шуази́р а́̃тр лю́н дэ́ сини́стр ко̃пани́ ки́ софрэ́ а́ э́ль,",
+      "translation": "вместо того чтобы выбирать между зловещими соседствами, предложенными ей,",
+      "explanation": "Plutôt que de choisir entre — «вместо того чтобы выбирать между»; l’une des sinistres compagnies — «одно из зловещих соседств» (гроб или умершая).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "lorsqu’un grattement léger se fit entendre à la porte qui donnait sur le couloir.",
+      "pronunciation": "лорскэ́̃ гратма́̃ лежэ́ сё́ фи́ а̃та́̃др а́ ла́ по́рт ки́ донэ́ сю́р лё́ кулуа́р.",
+      "translation": "когда у двери, выходившей в коридор, послышалось лёгкое царапанье.",
+      "explanation": "Lorsqu’un grattement léger se fit entendre — «когда послышалось лёгкое царапанье» (se faire entendre); la porte qui donnait sur le couloir — «дверь, выходившая в коридор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "La mégère tressaillit, puis alla ouvrir.",
+      "pronunciation": "ла́ межэ́р трэсаи́, пюи́ ала́ уври́р.",
+      "translation": "Мегера вздрогнула, затем пошла открывать.",
+      "explanation": "La mégère — «мегера» (так автор называет Нини); tressaillit — «вздрогнула» (passé simple); puis alla ouvrir — «затем пошла открывать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Un minable individu se présentait devant elle",
+      "pronunciation": "э́̃ мина́бль э̃дивиду́ сё́ презантэ́ дёва́̃ э́ль",
+      "translation": "Перед ней появился жалкий тип,",
+      "explanation": "Un minable individu — «жалкий тип»; se présentait devant elle — «появился перед ней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "qu’elle accueillit d’un cri de joie étouffé.",
+      "pronunciation": "кэ́ль акёи́ дэ́̃ кри́ дё́ жуа́ етуфе́.",
+      "translation": "которого она встретила заглушённым криком радости.",
+      "explanation": "Qu’elle accueillit — «которого она встретила» (passé simple); d’un cri de joie étouffé — «заглушённым криком радости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "C’était Beaumôme.",
+      "pronunciation": "сетэ́ бомо́м.",
+      "translation": "Это был Бомом.",
+      "explanation": "C’était Beaumôme — «это был Бомом» (обособленная короткая реплика автора).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Ah ! s’écria Nini sitôt qu’elle eut fait entrer l’apache dans l’appartement,",
+      "pronunciation": "— а́ ! секрия́ нини́ ситу́ кэ́ль ю́ фэ́ а̃тре́ лапа́ш да́̃ лапартёма́̃,",
+      "translation": "— Ах! — воскликнула Нини, как только впустила апаша в квартиру, —",
+      "explanation": "Sitôt qu’elle eut fait entrer — «как только впустила» (passé antérieur); l’apache — «апаш» (хулиган, бандит).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "je t’attendais depuis ce matin… tu sais ce qui est arrivé…",
+      "pronunciation": "жё́ тата̃дэ́ дёпюи́ сё́ матэ́̃… тю́ сэ́ сё́ ки́ э́ ариве́…",
+      "translation": "я ждала тебя с самого утра… ты знаешь, что случилось…",
+      "explanation": "Je t’attendais depuis ce matin — «я ждала тебя с самого утра» (imparfait + depuis); ce qui est arrivé — «что случилось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Oui, répliqua Beaumôme, j’ai appris cela dans le quartier, alors ça y est…",
+      "pronunciation": "— уи́, реплика́ бомо́м, же́ апри́ сёла́ да́̃ лё́ картье́, ало́р са́ и́ э́…",
+      "translation": "— Да, — ответил Бомом, — я узнал об этом в квартале, значит, всё кончено…",
+      "explanation": "Répliqua Beaumôme — «ответил Бомом»; alors ça y est — «значит, всё свершилось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Ils se regardèrent. L’un et l’autre avaient pâli. Beaumôme interrogea :",
+      "pronunciation": "и́ль сё́ рёгардэ́р. лэ́̃ э́ ло́тр авэ́ пали́. бомо́м э̃терожа́ :",
+      "translation": "Они посмотрели друг на друга. Оба побледнели. Бомом спросил:",
+      "explanation": "Ils se regardèrent — «они посмотрели друг на друга»; l’un et l’autre avaient pâli — «оба побледнели» (plus-que-parfait); interrogea — «спросил» (passé simple), двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Rien à boire ici ? j’ai couru pour venir, il fait soif…",
+      "pronunciation": "— рье́̃ а́ буа́р иси́ ? же́ кюрю́ пу́р вёни́р, и́ль фэ́ суа́ф…",
+      "translation": "— Нет ли чего выпить? Я бежал сюда, хочется пить…",
+      "explanation": "Rien à boire ici ? — «нет ли тут чего выпить?»; il fait soif — «хочется пить» (разговорное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Nini prit dans le placard une bouteille de gin à demi pleine,",
+      "pronunciation": "нини́ при́ да́̃ лё́ плака́р ю́н бутэ́й дё́ джи́н а́ дёми́ плэ́н,",
+      "translation": "Нини достала из шкафа наполовину полную бутылку джина,",
+      "explanation": "Une bouteille de gin à demi pleine — «наполовину полная бутылка джина»; prit dans le placard — «достала из шкафа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "en versa une rasade à son amoureux sinistre, elle-même en prit une bonne rasade :",
+      "pronunciation": "а́̃ вэрса́ ю́н раза́д а́ со́̃ амурё́ сини́стр, элмэ́м а́̃ при́ ю́н бо́н раза́д :",
+      "translation": "налила стопку своему зловещему возлюбленному и сама выпила добрую стопку:",
+      "explanation": "En versa une rasade — «налила стопку»; son amoureux sinistre — «зловещий возлюбленный»; elle-même en prit — «она сама тоже выпила».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Ça remonte, murmura-t-elle.",
+      "pronunciation": "— са́ рёмо́̃т, мюрмюратэ́ль.",
+      "translation": "— Согревает, — прошептала она.",
+      "explanation": "Ça remonte — «согревает, бодрит»; murmura-t-elle — «прошептала она» (инверсия после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Beaumôme voulut boire encore puis, lorsque l’eau-de-feu eut étanché sa soif ardente,",
+      "pronunciation": "бомо́м вулю́ буа́р а̃ко́р пюи́, лорскё́ лодфё́ ю́ ета̃ше́ са́ суа́ф арда́̃т,",
+      "translation": "Бомом захотел выпить ещё, а когда огненная вода утолила его жгучую жажду,",
+      "explanation": "Voulut boire encore — «захотел выпить ещё»; l’eau-de-feu eut étanché — «огненная вода утолила» (passé antérieur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il se préoccupa des détails pratiques :",
+      "pronunciation": "и́ль сё́ прэокюпа́ дэ́ дета́й прати́к :",
+      "translation": "он занялся практическими подробностями:",
+      "explanation": "Se préoccupa des détails pratiques — «занялся практическими подробностями».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Le linge, fit-il, faudrait voir à s’en débarrasser,",
+      "pronunciation": "— лё́ ле́̃ж, фити́ль, фодрэ́ вуа́р а́ са́̃ дебарасе́,",
+      "translation": "— Бельё, — сказал он, — надо бы от него избавиться,",
+      "explanation": "Faudrait voir à s’en débarrasser — «надо бы позаботиться избавиться от этого» (разговорная речь); fit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "des fois que les « curieux » de par ici voudraient y fourrer leur nez…",
+      "pronunciation": "дэ́ фуа́ кё́ лэ́ « кюрьё́ » дё́ па́р иси́ вюдрэ́ и́ фуре́ лё́р не́…",
+      "translation": "а вдруг здешние «любопытные» захотят сунуть сюда нос…",
+      "explanation": "Des fois que — «а вдруг» (разговорное); les « curieux » — «любопытные» (в кавычках, жаргон о полиции); y fourrer leur nez — «совать туда нос».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accueillit": [
+      "акёи́",
+      "встретила"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "alla": [
+      "ала́",
+      "пошла"
+    ],
+    "alors": [
+      "ало́р",
+      "значит"
+    ],
+    "amoureux": [
+      "амурё́",
+      "возлюбленный"
+    ],
+    "appris": [
+      "апри́",
+      "узнал"
+    ],
+    "ardente": [
+      "арда́̃т",
+      "жгучая"
+    ],
+    "arrivé": [
+      "ариве́",
+      "случилось"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "boire": [
+      "буа́р",
+      "пить"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая"
+    ],
+    "bouteille": [
+      "бутэ́й",
+      "бутылка"
+    ],
+    "boîte": [
+      "буа́т",
+      "ящик"
+    ],
+    "béante": [
+      "беа́̃т",
+      "зияющий"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это был"
+    ],
+    "ce": [
+      "сё́",
+      "этого"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "choisir": [
+      "шуази́р",
+      "выбирать"
+    ],
+    "compagnies": [
+      "ко̃пани́",
+      "соседства"
+    ],
+    "couloir": [
+      "кулуа́р",
+      "коридор"
+    ],
+    "couru": [
+      "кюрю́",
+      "бежал"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "cuisine": [
+      "кюизи́н",
+      "кухня"
+    ],
+    "curieux": [
+      "кюрьё́",
+      "любопытные"
+    ],
+    "côté": [
+      "коте́",
+      "сторона; à côté de — рядом с"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeurait": [
+      "дёмёрэ́",
+      "оставался"
+    ],
+    "demi": [
+      "дёми́",
+      "наполовину"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с"
+    ],
+    "des": [
+      "дэ́",
+      "из; артикль мн. ч."
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "donnait": [
+      "донэ́",
+      "выходила"
+    ],
+    "débarrasser": [
+      "дебарасе́",
+      "избавиться"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "elle-même": [
+      "элмэ́м",
+      "она сама"
+    ],
+    "en": [
+      "а́̃",
+      "из этого"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "entrer": [
+      "а̃тре́",
+      "впустить"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "forma avoir (passé antérieur)"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "faudrait": [
+      "фодрэ́",
+      "надо бы"
+    ],
+    "fit": [
+      "фи́",
+      "раздалось (se fit entendre)"
+    ],
+    "fit-il": [
+      "фити́ль",
+      "сказал он"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; des fois que — а вдруг"
+    ],
+    "fourrer": [
+      "фуре́",
+      "совать"
+    ],
+    "gin": [
+      "джи́н",
+      "джин"
+    ],
+    "grattement": [
+      "гратма́̃",
+      "царапанье"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "immense": [
+      "имма́̃с",
+      "огромный"
+    ],
+    "individu": [
+      "э̃дивиду́",
+      "тип"
+    ],
+    "inquiète": [
+      "э̃кьэ́т",
+      "встревоженная"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросил"
+    ],
+    "j'ai": [
+      "же́",
+      "я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joie": [
+      "жуа́",
+      "радость"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, хулиган"
+    ],
+    "l'appartement": [
+      "лапартёма́̃",
+      "l’ + appartement; квартира"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'eau-de-feu": [
+      "лодфё́",
+      "огненная вода, водка"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "l'une": [
+      "лю́н",
+      "l’ + une; одна"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "lorsqu'un": [
+      "лорскэ́̃",
+      "lorsque + un; когда"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "léger": [
+      "леже́",
+      "лёгкий"
+    ],
+    "malgré": [
+      "малгре́",
+      "несмотря на"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "minable": [
+      "мина́бль",
+      "жалкий"
+    ],
+    "murmura-t-elle": [
+      "мюрмюратэ́ль",
+      "прошептала она"
+    ],
+    "mégère": [
+      "межэ́р",
+      "мегера, злая баба"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nez": [
+      "не́",
+      "нос"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "не"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "oblongue": [
+      "обло́̃г",
+      "продолговатый"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "ouverte": [
+      "уве́рт",
+      "открытый"
+    ],
+    "ouvrir": [
+      "уври́р",
+      "открыть"
+    ],
+    "par": [
+      "па́р",
+      "по"
+    ],
+    "paraissant": [
+      "парэса́̃",
+      "казавшийся"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "провести"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "placard": [
+      "плака́р",
+      "шкаф"
+    ],
+    "pleine": [
+      "плэ́н",
+      "полная"
+    ],
+    "plus": [
+      "плю́",
+      "больше; non plus — тоже не"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pratiques": [
+      "прати́к",
+      "практические"
+    ],
+    "prit": [
+      "при́",
+      "взяла"
+    ],
+    "préférant": [
+      "префера́̃",
+      "предпочитая"
+    ],
+    "préoccupa": [
+      "прэокюпа́",
+      "занялся"
+    ],
+    "présentait": [
+      "презантэ́",
+      "появился"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pâli": [
+      "пали́",
+      "побледнели"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; которого она"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал"
+    ],
+    "que": [
+      "кё́",
+      "чем; что"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rasade": [
+      "раза́д",
+      "порция, стопка"
+    ],
+    "regardèrent": [
+      "рёгардэ́р",
+      "посмотрели"
+    ],
+    "remonte": [
+      "рёмо́̃т",
+      "согревает"
+    ],
+    "rester": [
+      "рэсте́",
+      "оставаться"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réfugiait": [
+      "рефюжье́",
+      "укрылась"
+    ],
+    "répliqua": [
+      "реплика́",
+      "возразил"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; от этого"
+    ],
+    "s'offrait": [
+      "софрэ́",
+      "se + offrait; предлагалась"
+    ],
+    "s'écria": [
+      "секрия́",
+      "воскликнула"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаешь"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "sinistres": [
+      "сини́стр",
+      "зловещие"
+    ],
+    "sitôt": [
+      "ситу́",
+      "как только"
+    ],
+    "soif": [
+      "суа́ф",
+      "жажда"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "superstitieuse": [
+      "сюпэрстисьё́з",
+      "суеверная"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "t'attendais": [
+      "тата̃дэ́",
+      "te + attendais; ждала тебя"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "toute": [
+      "ту́т",
+      "всю"
+    ],
+    "tressaillit": [
+      "трэсаи́",
+      "вздрогнула"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "versa": [
+      "вэрса́",
+      "налила"
+    ],
+    "voir": [
+      "вуа́р",
+      "посмотреть"
+    ],
+    "voudraient": [
+      "вюдрэ́",
+      "захотели бы"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотела"
+    ],
+    "voulut": [
+      "вулю́",
+      "захотел"
+    ],
+    "y": [
+      "и́",
+      "там"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "étanché": [
+      "ета̃ше́",
+      "утолил"
+    ],
+    "étouffé": [
+      "етуфе́",
+      "заглушённый"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "superstitieuse",
+      "pronunciation": "сюпэрстисьё́з",
+      "translation": "суеверная",
+      "reversePrompt": "Суеверная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "superstitieuse"
+    },
+    {
+      "original": "oblongue",
+      "pronunciation": "обло́̃г",
+      "translation": "продолговатая",
+      "reversePrompt": "Продолговатая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "oblongue"
+    },
+    {
+      "original": "béante",
+      "pronunciation": "беа́̃т",
+      "translation": "зияющая",
+      "reversePrompt": "Зияющая, широко раскрытая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "béante"
+    },
+    {
+      "original": "mégère",
+      "pronunciation": "межэ́р",
+      "translation": "мегера",
+      "reversePrompt": "Мегера, злая баба; существительное женского рода, единственное число.",
+      "reverseAnswer": "mégère"
+    },
+    {
+      "original": "tressaillit",
+      "pronunciation": "трэсаи́",
+      "translation": "вздрогнула",
+      "reversePrompt": "Вздрогнула; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tressaillit"
+    },
+    {
+      "original": "minable",
+      "pronunciation": "мина́бль",
+      "translation": "жалкий",
+      "reversePrompt": "Жалкий, ничтожный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "minable"
+    },
+    {
+      "original": "étouffé",
+      "pronunciation": "етуфе́",
+      "translation": "заглушённый",
+      "reversePrompt": "Заглушённый, сдавленный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "étouffé"
+    },
+    {
+      "original": "rasade",
+      "pronunciation": "раза́д",
+      "translation": "стопка",
+      "reversePrompt": "Стопка, полный стакан; существительное женского рода, единственное число.",
+      "reverseAnswer": "rasade"
+    },
+    {
+      "original": "amoureux",
+      "pronunciation": "амурё́",
+      "translation": "возлюбленный",
+      "reversePrompt": "Возлюбленный, воздыхатель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "amoureux"
+    },
+    {
+      "original": "étanché",
+      "pronunciation": "ета̃ше́",
+      "translation": "утолил",
+      "reversePrompt": "Утолил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "étanché"
+    }
+  ],
+  "editorialExceptions": []
+}
