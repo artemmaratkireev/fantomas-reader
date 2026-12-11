@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 10459,
+    "end": 11716
+  },
+  "connectionNotes": [
+    "elle habite tout à côté…",
+    "Les réponses de Beaumôme étaient si catégoriques, elles étaient faites sur un ton si naturel,",
+    "Beaumôme ne tarda pas à le savoir !",
+    "Le policier avait fait signe au sergent de police, et un rapide colloque s’engagea entre les deux hommes.",
+    "Ответы Бомома звучат так естественно, что сержант готов его отпустить. Бомом уже проходит между полицейскими, но перед ним встаёт штатский: это Жюв. Бомом роняет узел; его нечистая совесть тревожит его, и он гадает, что нужно Жюву."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les réponses de Beaumôme étaient si catégoriques, elles étaient faites sur un ton si naturel,",
+      "pronunciation": "лэ́ репо́̃с дё́ бомо́м этэ́ си́ категори́к, э́ль этэ́ фэ́т сю́р э́̃ то́̃ си́ натюрэ́ль,",
+      "translation": "Ответы Бомома были так категоричны, они были даны таким естественным тоном,",
+      "explanation": "Les réponses… si catégoriques — «ответы так категоричны»; sur un ton si naturel — «таким естественным тоном».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que le sergent hésitait à poursuivre l’interrogatoire,",
+      "pronunciation": "кё́ лё́ сэржа́̃ езитэ́ а́ пурсюи́вр лэ̃терогато́р,",
+      "translation": "что сержант колебался, продолжать ли допрос,",
+      "explanation": "Hésitait à poursuivre l’interrogatoire — «колебался, продолжать ли допрос» (hésiter à + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à empêcher cet homme libre de continuer sa promenade.",
+      "pronunciation": "а́ а̃пэше́ сэ́т о́м ли́бр дё́ ко̃тинюе́ са́ промена́д.",
+      "translation": "мешать ли этому свободному человеку продолжать прогулку.",
+      "explanation": "À empêcher cet homme libre de continuer — «мешать этому свободному человеку продолжать» (продолжение предыдущей конструкции).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Après tout, c’était son droit de transporter,",
+      "pronunciation": "апрэ́ ту́, сетэ́ со́̃ друа́ дё́ тра̃спорте́,",
+      "translation": "В конце концов, это было его право переносить,",
+      "explanation": "Après tout — «в конце концов»; c’était son droit de transporter — «это было его право переносить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "même à cette heure tardive, des paquets de linge dans les rues de Londres.",
+      "pronunciation": "мэ́м а́ сэ́т ё́р тарди́в, дэ́ пакэ́ дё́ ле́̃ж да́̃ лэ́ рю́ дё́ ло́̃др.",
+      "translation": "даже в такой поздний час, свёртки с бельём по улицам Лондона.",
+      "explanation": "Même à cette heure tardive — «даже в этот поздний час»; des paquets de linge — «свёртки с бельём».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Après avoir un instant hésité à laisser partir ce personnage",
+      "pronunciation": "апрэ́ авуа́р э́̃ э̃ста́̃ езите́ а́ лэсе́ парти́р сё́ пэрсона́ж",
+      "translation": "Немного поколебавшись, стоит ли отпускать этого типа",
+      "explanation": "Après avoir un instant hésité — «немного поколебавшись» (инфинитив прошедшего времени); laisser partir — «отпустить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "aux allures à peine suspectes, le sergent s’y décida :",
+      "pronunciation": "о́ алю́р а́ пэ́н сюспэ́кт, лё́ сэржа́̃ си́ десида́ :",
+      "translation": "с едва ли подозрительными повадками, сержант решился:",
+      "explanation": "Aux allures à peine suspectes — «с едва подозрительными повадками»; s’y décida — «решился на это» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Passez votre chemin, fit-il…",
+      "pronunciation": "— пасэ́ во́тр шёмэ́̃, фити́ль…",
+      "translation": "— Проходите, — сказал он…",
+      "explanation": "Passez votre chemin — «идите своей дорогой»; fit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Beaumôme ne comptait pas se faire donner l’ordre deux fois.",
+      "pronunciation": "бомо́м нё́ ко̃тэ́ па́ сё́ фэ́р доне́ ло́рдр дё́ фуа́.",
+      "translation": "Бомом не ждал, чтобы ему дважды давали приказ.",
+      "explanation": "Ne comptait pas se faire donner l’ordre deux fois — «не собирался ждать приказа дважды» (se faire donner).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Déjà il se glissait entre la haie de géants aux uniformes sombres",
+      "pronunciation": "дежа́ и́ль сё́ глисэ́ а́̃тр ла́ э́ дё́ жеа́̃ о́ юнифо́рм со́̃бр",
+      "translation": "Он уже скользил между цепью великанов в тёмных мундирах,",
+      "explanation": "Se glissait entre la haie de géants — «скользил между цепью великанов» (haie — «ряд, цепь»); uniformes sombres — «тёмные мундиры».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qui, soudain avaient fait le cercle autour de lui,",
+      "pronunciation": "ки́, судэ́̃ авэ́ фэ́ лё́ сэ́ркль оту́р дё́ люи́,",
+      "translation": "которые вдруг замкнули вокруг него круг,",
+      "explanation": "Qui… avaient fait le cercle autour de lui — «которые образовали вокруг него круг» (faire le cercle).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et s’applaudissait de n’être pas plus longuement inquiété,",
+      "pronunciation": "э́ сапло̃дисэ́ дё́ нэ́тр па́ плю́ ло̃гёма́̃ э̃кьете́,",
+      "translation": "и радовался, что его больше не задерживают,",
+      "explanation": "S’applaudissait de n’être pas plus longuement inquiété — «радовался, что его не задерживают дольше» (se applaudir de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "lorsqu’un homme se dressa devant lui, un civil.",
+      "pronunciation": "лорскэ́̃ о́м сё́ дреса́ дёва́̃ люи́, э́̃ сиви́ль.",
+      "translation": "когда перед ним встал человек, штатский.",
+      "explanation": "Lorsqu’un homme se dressa devant lui — «когда перед ним встал человек» (passé simple); un civil — «штатский».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Beaumôme, à sa vue, laissa tomber son paquet de linge.",
+      "pronunciation": "бомо́м, а́ са́ вю́, лэса́ то̃бе́ со́̃ пакэ́ дё́ ле́̃ж.",
+      "translation": "Бомом, увидев его, уронил свой свёрток с бельём.",
+      "explanation": "À sa vue — «при виде его»; laissa tomber son paquet — «уронил свой свёрток».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Cet homme Beaumôme venait de le reconnaître. C’était Juve.",
+      "pronunciation": "сэ́т о́м бомо́м вёнэ́ дё́ лё́ рёконэ́тр. сетэ́ жю́в.",
+      "translation": "Этого человека Бомом только что узнал. Это был Жюв.",
+      "explanation": "Venait de le reconnaître — «только что узнал его» (venir de + инфинитив); C’était Juve — «это был Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve qui le dévisageait, Juve qui se plaçait en face de lui,",
+      "pronunciation": "жю́в ки́ лё́ девизажэ́, жю́в ки́ сё́ плясэ́ а́̃ фа́с дё́ люи́,",
+      "translation": "Жюв, который разглядывал его, Жюв, который встал напротив,",
+      "explanation": "Juve qui le dévisageait — «Жюв, который его разглядывал»; se plaçait en face de lui — «вставал напротив него».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Juve qui voulait l’empêcher de passer…",
+      "pronunciation": "жю́в ки́ вулэ́ ла̃пэше́ дё́ пасе́…",
+      "translation": "Жюв, который хотел помешать ему пройти…",
+      "explanation": "Voulait l’empêcher de passer — «хотел помешать ему пройти» (empêcher de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Certes Beaumôme n’avait rien à faire avec le policier français,",
+      "pronunciation": "сэ́рт бомо́м навэ́ рье́̃ а́ фэ́р авэ́к лё́ полисье́ фра̃сэ́,",
+      "translation": "Конечно, Бомом не имел дела с французским полицейским,",
+      "explanation": "Certes — «конечно»; n’avait rien à faire avec — «не имел дела с»; le policier français — «французский полицейский» (Жюв).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il ne redoutait qu’indirectement son intervention. Il la redoutait néanmoins.",
+      "pronunciation": "и́ль нё́ рёдутэ́ кэ̃директма́̃ со́̃ э̃тэрва̃сьо́̃. и́ль ла́ рёдутэ́ неа̃муа́̃.",
+      "translation": "он боялся его вмешательства лишь косвенно. Но всё же боялся.",
+      "explanation": "Ne redoutait qu’indirectement — «боялся лишь косвенно» (ne… que); il la redoutait néanmoins — «но всё же боялся её».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Sa conscience chargée de vols et de crimes était perpétuellement troublée.",
+      "pronunciation": "са́ ко̃сья́̃с шарже́ дё́ во́ль э́ дё́ кри́м этэ́ пэрпетюэльма́̃ трубле́.",
+      "translation": "Его совесть, отягощённая кражами и преступлениями, постоянно была неспокойна.",
+      "explanation": "Sa conscience chargée de vols et de crimes — «его совесть, отягощённая кражами и преступлениями»; perpétuellement troublée — «постоянно встревожена».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Que pouvait donc lui vouloir Juve ?",
+      "pronunciation": "кё́ пувэ́ до́̃к люи́ вулуа́р жю́в ?",
+      "translation": "Чего же мог хотеть от него Жюв?",
+      "explanation": "Que pouvait donc lui vouloir Juve ? — «чего же мог хотеть от него Жюв?» (donc — усиление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Beaumôme ne tarda pas à le savoir !",
+      "pronunciation": "бомо́м нё́ тарда́ па́ а́ лё́ савуа́р !",
+      "translation": "Бомом скоро это узнал!",
+      "explanation": "Ne tarda pas à le savoir — «скоро это узнал» (ne pas tarder à).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allures": [
+      "алю́р",
+      "повадки"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг"
+    ],
+    "aux": [
+      "о́",
+      "à + les; с"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "catégoriques": [
+      "категори́к",
+      "категоричные"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cercle": [
+      "сэ́ркль",
+      "круг"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chargée": [
+      "шарже́",
+      "отягощённая"
+    ],
+    "chemin": [
+      "шёмэ́̃",
+      "путь"
+    ],
+    "civil": [
+      "сиви́ль",
+      "штатский"
+    ],
+    "comptait": [
+      "ко̃тэ́",
+      "рассчитывал"
+    ],
+    "conscience": [
+      "ко̃сья́̃с",
+      "совесть"
+    ],
+    "continuer": [
+      "ко̃тинюе́",
+      "продолжать"
+    ],
+    "crimes": [
+      "кри́м",
+      "преступления"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "dressa": [
+      "дреса́",
+      "встал"
+    ],
+    "droit": [
+      "друа́",
+      "право"
+    ],
+    "décida": [
+      "десида́",
+      "решился"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "dévisageait": [
+      "девизажэ́",
+      "пристально разглядывал"
+    ],
+    "elles": [
+      "э́ль",
+      "они"
+    ],
+    "empêcher": [
+      "а̃пэше́",
+      "помешать"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "лицо; en face de — напротив"
+    ],
+    "faire": [
+      "фэ́р",
+      "заставлять"
+    ],
+    "fait": [
+      "фэ́",
+      "сделали"
+    ],
+    "faites": [
+      "фэ́т",
+      "сделаны"
+    ],
+    "fit-il": [
+      "фити́ль",
+      "сказал он"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "français": [
+      "фра̃сэ́",
+      "французский"
+    ],
+    "glissait": [
+      "глисэ́",
+      "скользил"
+    ],
+    "géants": [
+      "жеа́̃",
+      "великаны"
+    ],
+    "haie": [
+      "э́",
+      "цепь; ряд"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hésitait": [
+      "езитэ́",
+      "колебался"
+    ],
+    "hésité": [
+      "езите́",
+      "поколебавшись"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inquiété": [
+      "э̃кьете́",
+      "обеспокоен"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "intervention": [
+      "э̃тэрва̃сьо́̃",
+      "вмешательство"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'empêcher": [
+      "ла̃пэше́",
+      "l’ + empêcher; помешать ему"
+    ],
+    "l'interrogatoire": [
+      "лэ̃терогато́р",
+      "l’ + interrogatoire; допрос"
+    ],
+    "l'ordre": [
+      "ло́рдр",
+      "l’ + ordre; приказ"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laissa": [
+      "лэса́",
+      "уронил"
+    ],
+    "laisser": [
+      "лэсе́",
+      "позволить"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "libre": [
+      "ли́бр",
+      "свободный"
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "longuement": [
+      "ло̃гёма́̃",
+      "долго"
+    ],
+    "lorsqu'un": [
+      "лорскэ́̃",
+      "lorsque + un; когда"
+    ],
+    "lui": [
+      "люи́",
+      "него"
+    ],
+    "même": [
+      "мэ́м",
+      "даже"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'être": [
+      "нэ́тр",
+      "ne + être; не быть"
+    ],
+    "naturel": [
+      "натюрэ́ль",
+      "естественный"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "néanmoins": [
+      "неа̃муа́̃",
+      "тем не менее"
+    ],
+    "paquet": [
+      "пакэ́",
+      "свёрток"
+    ],
+    "paquets": [
+      "пакэ́",
+      "свёртки"
+    ],
+    "partir": [
+      "парти́р",
+      "уйти"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "пройти"
+    ],
+    "passez": [
+      "пасэ́",
+      "проходите"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "perpétuellement": [
+      "пэрпетюэльма́̃",
+      "постоянно"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "тип"
+    ],
+    "plaçait": [
+      "плясэ́",
+      "ставил"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "poursuivre": [
+      "пурсюи́вр",
+      "продолжать"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "promenade": [
+      "промена́д",
+      "прогулка"
+    ],
+    "qu'indirectement": [
+      "кэ̃директма́̃",
+      "que + indirectement; лишь косвенно"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "reconnaître": [
+      "рёконэ́тр",
+      "узнать"
+    ],
+    "redoutait": [
+      "рёдутэ́",
+      "опасался"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "rues": [
+      "рю́",
+      "улицы"
+    ],
+    "réponses": [
+      "репо́̃с",
+      "ответы"
+    ],
+    "s'applaudissait": [
+      "сапло̃дисэ́",
+      "se + applaudissait; радовался"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; на это"
+    ],
+    "sa": [
+      "са́",
+      "свой"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "sombres": [
+      "со́̃бр",
+      "тёмные"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "вдруг"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "suspectes": [
+      "сюспэ́кт",
+      "подозрительные"
+    ],
+    "tarda": [
+      "тарда́",
+      "замедлил"
+    ],
+    "tardive": [
+      "тарди́в",
+      "поздний"
+    ],
+    "tomber": [
+      "то̃бе́",
+      "упасть"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "transporter": [
+      "тра̃спорте́",
+      "переносить"
+    ],
+    "troublée": [
+      "трубле́",
+      "встревожена"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "uniformes": [
+      "юнифо́рм",
+      "мундиры"
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что"
+    ],
+    "vols": [
+      "во́ль",
+      "кражи"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "vouloir": [
+      "вулуа́р",
+      "хотеть"
+    ],
+    "vue": [
+      "вю́",
+      "вид"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "catégoriques",
+      "pronunciation": "категори́к",
+      "translation": "категоричные",
+      "reversePrompt": "Категоричные, решительные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "catégoriques"
+    },
+    {
+      "original": "tardive",
+      "pronunciation": "тарди́в",
+      "translation": "поздняя",
+      "reversePrompt": "Поздняя; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "tardive"
+    },
+    {
+      "original": "allures",
+      "pronunciation": "алю́р",
+      "translation": "повадки",
+      "reversePrompt": "Повадки, манеры; существительное женского рода, множественное число.",
+      "reverseAnswer": "allures"
+    },
+    {
+      "original": "haie",
+      "pronunciation": "э́",
+      "translation": "цепь",
+      "reversePrompt": "Живая изгородь, ряд (haie de géants — цепь великанов); существительное женского рода, единственное число.",
+      "reverseAnswer": "haie"
+    },
+    {
+      "original": "dévisageait",
+      "pronunciation": "девизажэ́",
+      "translation": "разглядывал",
+      "reversePrompt": "Пристально разглядывал; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "dévisageait"
+    },
+    {
+      "original": "intervention",
+      "pronunciation": "э̃тэрва̃сьо́̃",
+      "translation": "вмешательство",
+      "reversePrompt": "Вмешательство; существительное женского рода, единственное число.",
+      "reverseAnswer": "intervention"
+    },
+    {
+      "original": "redoutait",
+      "pronunciation": "рёдутэ́",
+      "translation": "опасался",
+      "reversePrompt": "Опасался, боялся; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "redoutait"
+    },
+    {
+      "original": "perpétuellement",
+      "pronunciation": "пэрпетюэльма́̃",
+      "translation": "постоянно",
+      "reversePrompt": "Постоянно, непрерывно; наречие.",
+      "reverseAnswer": "perpétuellement"
+    },
+    {
+      "original": "civil",
+      "pronunciation": "сиви́ль",
+      "translation": "штатский",
+      "reversePrompt": "Штатский, гражданский человек; существительное мужского рода, единственное число.",
+      "reverseAnswer": "civil"
+    },
+    {
+      "original": "inquiété",
+      "pronunciation": "э̃кьете́",
+      "translation": "обеспокоен",
+      "reversePrompt": "Обеспокоен, потревожен; причастие мужского рода, единственное число.",
+      "reverseAnswer": "inquiété"
+    }
+  ],
+  "editorialExceptions": []
+}
