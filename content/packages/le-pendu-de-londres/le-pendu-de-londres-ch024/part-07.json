@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 8012,
+    "end": 9292
+  },
+  "connectionNotes": [
+    "où Beaumôme ne se contenterait plus de promesses, il faudrait lui céder.",
+    "Soit, elle lui céderait :",
+    "la considéra un instant avant de s’y engager.",
+    "Elle était déserte et silencieuse.",
+    "Нини соглашается вознаградить Бомома, они целуются. Новая сцена: автор напоминает, что ночью в Лондоне полицейских множество и они появляются при малейшем подозрении. Бомом, счастливый, уходит из дома с узлом и осторожно выходит на более широкую улицу."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Soit, elle lui céderait :",
+      "pronunciation": "суа́, э́ль люи́ седрэ́ :",
+      "translation": "Ну что ж, она уступит:",
+      "explanation": "Soit — «ну что ж, пусть»; elle lui céderait — «она уступит ему» (conditionnel — мысль Нини); двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— C’est entendu, proféra-t-elle, reviens, Beaumôme, et tu seras récompensé…",
+      "pronunciation": "— сэ́ а̃та̃дю́, профера́тэль, рёвье́̃, бомо́м, э́ тю́ сёра́ рекопа̃се́…",
+      "translation": "— Решено, — произнесла Нини, — возвращайся, Бомом, и будешь вознаграждён…",
+      "explanation": "C’est entendu — «решено»; proféra-t-elle — «произнесла она»; tu seras récompensé — «будешь вознаграждён» (futur, пассив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "L’apache eut encore un sourire gouailleur :",
+      "pronunciation": "лапа́ш ю́ а̃ко́р э́̃ сюри́р гуайё́р :",
+      "translation": "Апаш снова насмешливо улыбнулся:",
+      "explanation": "L’apache eut encore un sourire gouailleur — «апаш снова насмешливо улыбнулся» (passé simple; gouailleur — насмешливый).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Un acompte, fit-il impérativement…",
+      "pronunciation": "— э́̃ ако́̃т, фити́ль, э̃перативма́̃…",
+      "translation": "— Задаток, — сказал он повелительно…",
+      "explanation": "Un acompte — «задаток, аванс»; fit-il impérativement — «сказал он повелительно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Pour toute réponse Nini s’approcha de Beaumôme, leurs lèvres s’unirent en un long baiser.",
+      "pronunciation": "пу́р ту́т репо́̃с нини́ сапроша́ дё́ бомо́м, лё́р лэ́вр сюни́р а́̃ э́̃ ло́̃ бэзе́.",
+      "translation": "В ответ Нини приблизилась к Бомому, их губы слились в долгом поцелуе.",
+      "explanation": "Pour toute réponse — «вместо всякого ответа»; leurs lèvres s’unirent — «их губы слились» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Lorsque, quelques jours auparavant, il avait dit à Michel",
+      "pronunciation": "лорскё́, кэ́лк жу́р опарава́̃, и́ль авэ́ ди́ а́ мише́ль",
+      "translation": "Когда несколько дней назад он сказал Мишелю,",
+      "explanation": "Lorsque, quelques jours auparavant — «когда несколько дней назад»; il avait dit à Michel — «он сказал Мишелю» (plus-que-parfait; il — Жюв).",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 7,
+      "original": "que la catégorie la plus nombreuse à Londres était, sans contredit, les policemen,",
+      "pronunciation": "кё́ ла́ категори́ ла́ плю́ но̃брё́з а́ ло́̃др этэ́, са́̃ ко̃трёди́, лэ́ полисме́н,",
+      "translation": "что самая многочисленная в Лондоне категория, бесспорно, полисмены,",
+      "explanation": "La catégorie la plus nombreuse à Londres — «самая многочисленная категория в Лондоне» (превосходная степень); sans contredit — «бесспорно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Juve exagérait à peine.",
+      "pronunciation": "жю́в эгзажерэ́ а́ пэ́н.",
+      "translation": "Жюв почти не преувеличивал.",
+      "explanation": "Juve exagérait à peine — «Жюв едва преувеличивал» (à peine — «едва, почти не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "La nuit en particulier, et de préférence dans les quartiers mal famés de Londres,",
+      "pronunciation": "ла́ нюи́ а́̃ партикюлье́, э́ дё́ префера́̃с да́̃ лэ́ картье́ ма́ль фаме́ дё́ ло́̃др,",
+      "translation": "Особенно ночью, и предпочтительно в дурных кварталах Лондона,",
+      "explanation": "La nuit en particulier — «ночью в особенности»; de préférence dans les quartiers mal famés — «предпочтительно в кварталах с дурной славой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "les agents de police pullulent, encore qu’il soit difficile aux passants attardés",
+      "pronunciation": "лэ́ аже́̃ дё́ поли́с пюлю́ль, а̃ко́р ки́ль суа́ дифиси́ль о́ паса́̃ атарде́",
+      "translation": "кишат полицейские агенты, хотя прохожим, запоздавшим",
+      "explanation": "Les agents de police pullulent — «полицейские агенты кишат»; encore qu’il soit difficile — «хотя трудно» (encore que + subjonctif); aux passants attardés — «запоздавшим прохожим».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "dans les quartiers déserts de s’apercevoir de leur présence.",
+      "pronunciation": "да́̃ лэ́ картье́ дезэ́р дё́ сапэрсёвуа́р дё́ лё́р преза́̃с.",
+      "translation": "в безлюдных кварталах, трудно заметить их присутствие.",
+      "explanation": "Difficile… de s’apercevoir de leur présence — «трудно заметить их присутствие»; quartiers déserts — «безлюдные кварталы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mais dès qu’un fait suspect se produit, les policemen surgissent de partout",
+      "pronunciation": "мэ́ дэ́ кэ́̃ фэ́ сюспэ́ сё́ продюи́, лэ́ полисме́н сюржи́с дё́ парту́",
+      "translation": "Но как только происходит что-то подозрительное, полисмены появляются отовсюду",
+      "explanation": "Dès qu’un fait suspect se produit — «как только происходит подозрительный случай»; surgissent de partout — «появляются отовсюду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et viennent se rendre compte de ce qui semble",
+      "pronunciation": "э́ вье́н сё́ ра́̃др ко́̃т дё́ сё́ ки́ са́̃бль",
+      "translation": "и приходят разобраться, что, по-видимому,",
+      "explanation": "Viennent se rendre compte — «приходят разобраться» (se rendre compte de); ce qui semble — «что, кажется».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "avoir troublé l’ordre et la sécurité…",
+      "pronunciation": "авуа́р трубле́ ло́рдр э́ ла́ секюрите́…",
+      "translation": "нарушило порядок и безопасность…",
+      "explanation": "Avoir troublé l’ordre et la sécurité — «нарушило порядок и безопасность» (инфинитив прошедшего времени); конец абзаца.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Beaumôme, à pas de loup, descendit l’escalier,",
+      "pronunciation": "бомо́м, а́ па́ дё́ лу́, десанди́ лэскалье́,",
+      "translation": "Бомом, крадучись, спустился по лестнице,",
+      "explanation": "À pas de loup — «крадучись, на цыпочках»; descendit l’escalier — «спустился по лестнице» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "tout grisé encore de la tendre caresse que venait de lui accorder Nini.",
+      "pronunciation": "ту́ гризе́ а̃ко́р дё́ ла́ та́̃др карэ́с кё́ вёнэ́ дё́ люи́ акорде́ нини́.",
+      "translation": "совсем опьянённый нежной лаской, которую только что подарила ему Нини.",
+      "explanation": "Tout grisé encore de la tendre caresse — «всё ещё опьянённый нежной лаской»; que venait de lui accorder Nini — «которую только что подарила ему Нини» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "L’apache, enfin convaincu qu’il allait atteindre le plus cher de ses rêves,",
+      "pronunciation": "лапа́ш, а̃фэ́̃ ко̃вэ̃кю́ ки́ль алэ́ атэ́̃др лё́ плю́ шэ́р дё́ сэ́ рэ́в,",
+      "translation": "Апаш, наконец убеждённый, что достигнет самого заветного из своих желаний,",
+      "explanation": "Enfin convaincu qu’il allait atteindre — «наконец убеждённый, что достигнет» (aller + инфинитив); le plus cher de ses rêves — «самое заветное из его мечтаний» (превосходная степень).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "chantonnait, tout joyeux, en traversant la courette intérieure de l’immeuble.",
+      "pronunciation": "ша̃тонэ́, ту́ жуаё́, а́̃ траверса́̃ ла́ курэ́т э̃терьё́р дё́ лимё́бль.",
+      "translation": "напевал, весь радостный, пересекая внутренний дворик дома.",
+      "explanation": "Chantonnait, tout joyeux — «напевал, весь радостный»; en traversant — «пересекая» (герундий); la courette intérieure — «внутренний дворик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Puis il se glissa dans l’étroit passage derrière la maison.",
+      "pronunciation": "пюи́ и́ль сё́ глиса́ да́̃ летруа́ паса́ж дэрье́р ла́ мэзо́̃.",
+      "translation": "Затем он проскользнул в узкий проход за домом.",
+      "explanation": "Puis il se glissa — «затем он проскользнул» (passé simple); l’étroit passage — «узкий проход».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il longea les murs avec précaution,",
+      "pronunciation": "и́ль ло̃жа́ лэ́ мю́р авэ́к прекосьо́̃,",
+      "translation": "Он шёл вдоль стен, осторожно,",
+      "explanation": "Il longea les murs avec précaution — «он шёл вдоль стен, осторожно» (longer — идти вдоль).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "arriva dans une rue un peu plus large,",
+      "pronunciation": "арива́ да́̃ ю́н рю́ э́̃ пё́ плю́ ла́рж,",
+      "translation": "добрался до более широкой улицы,",
+      "explanation": "Arriva dans une rue un peu plus large — «добрался до улицы немного шире» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "la considéra un instant avant de s’y engager.",
+      "pronunciation": "ла́ ко̃сидера́ э́̃ э̃ста́̃ ава́̃ дё́ си́ а̃гаже́.",
+      "translation": "осмотрел её на мгновение, прежде чем в неё ступить.",
+      "explanation": "La considéra un instant — «осмотрел её мгновение»; avant de s’y engager — «прежде чем ступить на неё» (y — «в неё»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accorder": [
+      "акорде́",
+      "даровать"
+    ],
+    "acompte": [
+      "ако́̃т",
+      "задаток"
+    ],
+    "agents": [
+      "аже́̃",
+      "агенты"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "arriva": [
+      "арива́",
+      "добрался"
+    ],
+    "attardés": [
+      "атарде́",
+      "запоздавшие"
+    ],
+    "atteindre": [
+      "атэ́̃др",
+      "достичь"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "раньше"
+    ],
+    "aux": [
+      "о́",
+      "à + les; для"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "baiser": [
+      "бэзе́",
+      "поцелуй"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "caresse": [
+      "карэ́с",
+      "ласка"
+    ],
+    "catégorie": [
+      "категори́",
+      "категория"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "chantonnait": [
+      "ша̃тонэ́",
+      "напевал"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорогой"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт"
+    ],
+    "considéra": [
+      "ко̃сидера́",
+      "осмотрел"
+    ],
+    "contredit": [
+      "ко̃трёди́",
+      "спору; sans contredit — бесспорно"
+    ],
+    "convaincu": [
+      "ко̃вэ̃кю́",
+      "убеждённый"
+    ],
+    "courette": [
+      "курэ́т",
+      "дворик"
+    ],
+    "céderait": [
+      "седрэ́",
+      "уступила бы"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "derrière": [
+      "дэрье́р",
+      "за"
+    ],
+    "descendit": [
+      "десанди́",
+      "спустился"
+    ],
+    "difficile": [
+      "дифиси́ль",
+      "трудно"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dès": [
+      "дэ́",
+      "как только"
+    ],
+    "déserts": [
+      "дезэ́р",
+      "безлюдные"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "engager": [
+      "а̃гаже́",
+      "ступить"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "решено"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "форма avoir (passé simple)"
+    ],
+    "exagérait": [
+      "эгзажерэ́",
+      "преувеличивал"
+    ],
+    "fait": [
+      "фэ́",
+      "факт"
+    ],
+    "famés": [
+      "фаме́",
+      "с репутацией"
+    ],
+    "fit-il": [
+      "фити́ль",
+      "сказал он"
+    ],
+    "glissa": [
+      "глиса́",
+      "проскользнул"
+    ],
+    "gouailleur": [
+      "гуайё́р",
+      "насмешливая"
+    ],
+    "grisé": [
+      "гризе́",
+      "опьянён"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impérativement": [
+      "э̃перативма́̃",
+      "повелительно"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "мгновение"
+    ],
+    "intérieure": [
+      "э̃терьё́р",
+      "внутренний"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "joyeux": [
+      "жуаё́",
+      "радостный"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, хулиган"
+    ],
+    "l'escalier": [
+      "лэскалье́",
+      "l’ + escalier; лестница"
+    ],
+    "l'immeuble": [
+      "лимё́бль",
+      "l’ + immeuble; здание"
+    ],
+    "l'ordre": [
+      "ло́рдр",
+      "l’ + ordre; порядок"
+    ],
+    "l'étroit": [
+      "летруа́",
+      "l’ + étroit; узкий"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "large": [
+      "ла́рж",
+      "широкая"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "long": [
+      "ло́̃",
+      "долгий"
+    ],
+    "longea": [
+      "ло̃жа́",
+      "шёл вдоль"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "loup": [
+      "лу́",
+      "волк"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "lèvres": [
+      "лэ́вр",
+      "губы"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "michel": [
+      "мише́ль",
+      "Мишель"
+    ],
+    "murs": [
+      "мю́р",
+      "стены"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nombreuse": [
+      "но̃брё́з",
+      "многочисленная"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "particulier": [
+      "партикюлье́",
+      "особенный; en particulier — в частности"
+    ],
+    "partout": [
+      "парту́",
+      "повсюду"
+    ],
+    "pas": [
+      "па́",
+      "шаг; à pas de loup — крадучись"
+    ],
+    "passage": [
+      "паса́ж",
+      "проход"
+    ],
+    "passants": [
+      "паса́̃",
+      "прохожие"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "peu": [
+      "пё́",
+      "немного"
+    ],
+    "plus": [
+      "плю́",
+      "самый; больше"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policemen": [
+      "полисме́н",
+      "полисмены"
+    ],
+    "pour": [
+      "пу́р",
+      "за; для"
+    ],
+    "produit": [
+      "продюи́",
+      "происходит"
+    ],
+    "proféra-t-elle": [
+      "профера́тэль",
+      "произнесла она"
+    ],
+    "précaution": [
+      "прекосьо́̃",
+      "осторожность"
+    ],
+    "préférence": [
+      "префера́̃с",
+      "предпочтение; de préférence — предпочтительно"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pullulent": [
+      "пюлю́ль",
+      "кишат"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; хотя он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; что"
+    ],
+    "quartiers": [
+      "картье́",
+      "кварталы"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "что"
+    ],
+    "rendre": [
+      "ра́̃др",
+      "отдавать; se rendre compte — осознать"
+    ],
+    "reviens": [
+      "рёвье́̃",
+      "вернись"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "récompensé": [
+      "рекопа̃се́",
+      "вознаграждён"
+    ],
+    "réponse": [
+      "репо́̃с",
+      "ответ"
+    ],
+    "rêves": [
+      "рэ́в",
+      "мечты"
+    ],
+    "s'apercevoir": [
+      "сапэрсёвуа́р",
+      "заметить"
+    ],
+    "s'approcha": [
+      "сапроша́",
+      "приблизилась"
+    ],
+    "s'unirent": [
+      "сюни́р",
+      "слились"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; в неё"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semble": [
+      "са́̃бль",
+      "кажется"
+    ],
+    "seras": [
+      "сёра́",
+      "будешь"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "soit": [
+      "суа́",
+      "ну что ж; Soit — пусть будет так"
+    ],
+    "sourire": [
+      "сюри́р",
+      "улыбка"
+    ],
+    "surgissent": [
+      "сюржи́с",
+      "появляются"
+    ],
+    "suspect": [
+      "сюспэ́",
+      "подозрительный"
+    ],
+    "sécurité": [
+      "секюрите́",
+      "безопасность"
+    ],
+    "tendre": [
+      "та́̃др",
+      "нежная"
+    ],
+    "tout": [
+      "ту́",
+      "совсем"
+    ],
+    "toute": [
+      "ту́т",
+      "всякий"
+    ],
+    "traversant": [
+      "траверса́̃",
+      "пересекая"
+    ],
+    "troublé": [
+      "трубле́",
+      "нарушил"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что"
+    ],
+    "viennent": [
+      "вье́н",
+      "приходят"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "gouailleur",
+      "pronunciation": "гуайё́р",
+      "translation": "насмешливый",
+      "reversePrompt": "Насмешливый, дерзкий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "gouailleur"
+    },
+    {
+      "original": "acompte",
+      "pronunciation": "ако́̃т",
+      "translation": "задаток",
+      "reversePrompt": "Задаток, аванс; существительное мужского рода, единственное число.",
+      "reverseAnswer": "acompte"
+    },
+    {
+      "original": "impérativement",
+      "pronunciation": "э̃перативма́̃",
+      "translation": "повелительно",
+      "reversePrompt": "Повелительно, настоятельно; наречие.",
+      "reverseAnswer": "impérativement"
+    },
+    {
+      "original": "lèvres",
+      "pronunciation": "лэ́вр",
+      "translation": "губы",
+      "reversePrompt": "Губы; существительное женского рода, множественное число.",
+      "reverseAnswer": "lèvres"
+    },
+    {
+      "original": "pullulent",
+      "pronunciation": "пюлю́ль",
+      "translation": "кишат",
+      "reversePrompt": "Кишат, во множестве водятся; глагол в настоящем времени, третье лицо множественного числа.",
+      "reverseAnswer": "pullulent"
+    },
+    {
+      "original": "attardés",
+      "pronunciation": "атарде́",
+      "translation": "запоздавшие",
+      "reversePrompt": "Запоздавшие; причастие мужского рода, множественное число.",
+      "reverseAnswer": "attardés"
+    },
+    {
+      "original": "famés",
+      "pronunciation": "фаме́",
+      "translation": "с дурной славой",
+      "reversePrompt": "С репутацией (mal famés — с дурной славой); причастие мужского рода, множественное число.",
+      "reverseAnswer": "famés"
+    },
+    {
+      "original": "grisé",
+      "pronunciation": "гризе́",
+      "translation": "опьянённый",
+      "reversePrompt": "Опьянённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "grisé"
+    },
+    {
+      "original": "chantonnait",
+      "pronunciation": "ша̃тонэ́",
+      "translation": "напевал",
+      "reversePrompt": "Напевал вполголоса; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "chantonnait"
+    },
+    {
+      "original": "convaincu",
+      "pronunciation": "ко̃вэ̃кю́",
+      "translation": "убеждённый",
+      "reversePrompt": "Убеждённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "convaincu"
+    }
+  ],
+  "editorialExceptions": []
+}
