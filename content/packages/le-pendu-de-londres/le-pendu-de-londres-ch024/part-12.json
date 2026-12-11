@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 14514,
+    "end": 15427
+  },
+  "connectionNotes": [
+    "il serait bon que vous en soyez puni et sévèrement.",
+    "Juve réprima un geste de nervosité.",
+    "l’individu que vous avez fait appréhender.",
+    "End of chapter",
+    "Жюв понимает, что ему нужно остаться одному, но боится, что полицейские не поверят ему и отпустят Бомома. Он показывает сержанту своё удостоверение. Сержант соглашается: Бомома задержат, а через два часа в участке решат, оставить ли его под арестом. Глава на этом заканчивается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve réprima un geste de nervosité.",
+      "pronunciation": "жю́в реприма́ э́̃ жэ́ст дё́ нэрвозите́.",
+      "translation": "Жюв подавил нервный жест.",
+      "explanation": "Réprima un geste de nervosité — «подавил нервный жест» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Certes, il ne prétendait pas se moquer de la police,",
+      "pronunciation": "сэ́рт, и́ль нё́ прета̃дэ́ па́ сё́ моке́ дё́ ла́ поли́с,",
+      "translation": "Конечно, он вовсе не собирался насмехаться над полицией,",
+      "explanation": "Il ne prétendait pas se moquer — «он не собирался насмехаться» (prétendre — «претендовать, намереваться»); se moquer de — «насмехаться над».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "tout au contraire,",
+      "pronunciation": "ту́ о́ ко̃трэ́р,",
+      "translation": "напротив,",
+      "explanation": "Tout au contraire — «как раз наоборот».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "mais il avait besoin d’être seul",
+      "pronunciation": "мэ́ и́ль авэ́ бёзуэ́̃ дэ́тр сё́ль",
+      "translation": "но ему нужно было остаться одному,",
+      "explanation": "Il avait besoin d’être seul — «ему нужно было остаться одному» (avoir besoin de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "pour réaliser le projet qu’il méditait.",
+      "pronunciation": "пу́р реализе́ лё́ проже́ ки́ль медитэ́.",
+      "translation": "чтобы осуществить замысел, который он обдумывал.",
+      "explanation": "Pour réaliser le projet qu’il méditait — «чтобы осуществить замысел, который он обдумывал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "D’autre part comment se débarrasser du sergent",
+      "pronunciation": "до́тр па́р кома́̃ сё́ дебарасе́ дю́ сэржа́̃",
+      "translation": "С другой стороны, как избавиться от сержанта",
+      "explanation": "D’autre part — «с другой стороны»; comment se débarrasser de — «как избавиться от».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et surtout du policeman qui allait s’attacher à ses pas,",
+      "pronunciation": "э́ сюрту́ дю́ полисма́н ки́ алэ́ саташе́ а́ сэ́ па́,",
+      "translation": "и особенно от полисмена, который будет ходить за ним по пятам,",
+      "explanation": "Qui allait s’attacher à ses pas — «который собирался ходить за ним по пятам» (s’attacher aux pas de qqn).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "sans éveiller les soupçons de ces hommes,",
+      "pronunciation": "са́̃ евейе́ лэ́ супсо́̃ дё́ сэ́ о́м,",
+      "translation": "не вызвав подозрений у этих людей,",
+      "explanation": "Sans éveiller les soupçons — «не вызывая подозрений» (sans + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "sans les inciter à croire",
+      "pronunciation": "са́̃ лэ́ э̃сите́ а́ круа́р",
+      "translation": "не заставив их поверить,",
+      "explanation": "Sans les inciter à croire — «не заставляя их поверить» (inciter à + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qu’il n’était qu’un mauvais plaisant,",
+      "pronunciation": "кэ́̃ нетэ́ кэ́̃ мовэ́ плеза́̃,",
+      "translation": "что он всего лишь дурной шутник,",
+      "explanation": "Qu’il n’était qu’un mauvais plaisant — «что он всего лишь дурной шутник» (ne… que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et par suite les pousser à relâcher Beaumôme ?",
+      "pronunciation": "э́ па́р сюи́т лэ́ пусе́ а́ рёлаше́ бомо́м ?",
+      "translation": "и, следовательно, не подтолкнув их отпустить Бомома?",
+      "explanation": "Par suite — «следовательно»; les pousser à relâcher — «подтолкнуть их отпустить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Juve, encore qu’il eût désiré le cacher le plus possible, n’hésita plus.",
+      "pronunciation": "жю́в, а̃ко́р ки́ль ю́ дезире́ лё́ каше́ лё́ плю́ поси́бль, нэзита́ плю́.",
+      "translation": "Жюв, хотя ему и хотелось как можно дольше это скрывать, больше не колебался.",
+      "explanation": "Encore qu’il eût désiré — «хотя бы он и желал» (encore que + subjonctif); le cacher le plus possible — «скрывать как можно дольше».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Il se souvint qu’il était lui aussi policeman",
+      "pronunciation": "и́ль сё́ сувэ́̃ ки́ль этэ́ люи́ оси́ полисма́н",
+      "translation": "Он вспомнил, что он тоже полисмен,",
+      "explanation": "Il se souvint — «он вспомнил» (passé simple); lui aussi policeman — «тоже полисмен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et, aux yeux stupéfaits du sergent,",
+      "pronunciation": "э́, о́ йё́ стюпефэ́ дю́ сэржа́̃,",
+      "translation": "и на глазах у ошеломлённого сержанта",
+      "explanation": "Aux yeux stupéfaits du sergent — «на глазах у ошеломлённого сержанта».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "il exhiba sa carte d’identité,",
+      "pronunciation": "и́ль эгзиба́ са́ ка́рт дида̃тите́,",
+      "translation": "предъявил своё удостоверение личности,",
+      "explanation": "Il exhiba sa carte d’identité — «он предъявил удостоверение личности» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "les preuves indiscutables de l’emploi qu’il occupait.",
+      "pronunciation": "лэ́ прё́в э̃дискюта́бль дё́ ла̃плуа́ ки́ль окюпэ́.",
+      "translation": "неоспоримые доказательства должности, которую он занимал.",
+      "explanation": "Les preuves indiscutables de l’emploi — «неоспоримые доказательства должности»; qu’il occupait — «которую он занимал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Vous êtes des nôtres, s’écria le sergent,",
+      "pronunciation": "— ву́ э́т дэ́ но́тр, секрия́ лё́ сэржа́̃,",
+      "translation": "— Вы из наших, — воскликнул сержант,",
+      "explanation": "Vous êtes des nôtres — «вы из наших»; s’écria — «воскликнул» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "alors ça va bien,",
+      "pronunciation": "ало́р са́ ва́ бье́̃,",
+      "translation": "тогда всё в порядке,",
+      "explanation": "Alors ça va bien — «тогда всё хорошо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "je vous donne rendez-vous dans deux heures au poste de police.",
+      "pronunciation": "жё́ ву́ до́н ра̃деву́ да́̃ дё́ ё́р о́ по́ст дё́ поли́с.",
+      "translation": "я назначаю вам встречу через два часа в полицейском участке.",
+      "explanation": "Je vous donne rendez-vous — «назначаю вам встречу»; dans deux heures — «через два часа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "On décidera s’il y a lieu ou non",
+      "pronunciation": "о́̃ десидёра́ си́ль и́ а́ льё́ у́ но́̃",
+      "translation": "Решим, есть ли основание",
+      "explanation": "On décidera — «решим» (futur); s’il y a lieu ou non — «есть ли основание или нет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "de maintenir en état d’arrestation",
+      "pronunciation": "дё́ мэ̃тёни́р а́̃ ета́ дарестасьо́̃",
+      "translation": "держать под арестом",
+      "explanation": "Maintenir en état d’arrestation — «держать под арестом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’individu que vous avez fait appréhender.",
+      "pronunciation": "лэ̃дивиду́ кё́ ву́ аве́ фэ́ апреа̃де́.",
+      "translation": "человека, которого вы велели задержать.",
+      "explanation": "L’individu que vous avez fait appréhender — «человек, которого вы велели задержать» (faire + инфинитив); конец главы.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "appréhender": [
+      "апреа̃де́",
+      "задержать"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "aux": [
+      "о́",
+      "à + les; в"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "cacher": [
+      "каше́",
+      "скрывать"
+    ],
+    "carte": [
+      "ка́рт",
+      "карточка"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "contraire": [
+      "ко̃трэ́р",
+      "противоположное"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "d'arrestation": [
+      "дарестасьо́̃",
+      "de + arrestation; ареста"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; другая"
+    ],
+    "d'identité": [
+      "дида̃тите́",
+      "de + identité; удостоверения личности"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "dans": [
+      "да́̃",
+      "через; в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "donne": [
+      "до́н",
+      "даю"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "débarrasser": [
+      "дебарасе́",
+      "избавиться"
+    ],
+    "décidera": [
+      "десидёра́",
+      "решит"
+    ],
+    "désiré": [
+      "дезире́",
+      "пожелал"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; encore que — хотя"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exhiba": [
+      "эгзиба́",
+      "предъявил"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (subjonctif)"
+    ],
+    "fait": [
+      "фэ́",
+      "сделали"
+    ],
+    "geste": [
+      "жэ́ст",
+      "жест"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "hommes": [
+      "о́м",
+      "люди"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inciter": [
+      "э̃сите́",
+      "побуждать"
+    ],
+    "indiscutables": [
+      "э̃дискюта́бль",
+      "неоспоримые"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'emploi": [
+      "ла̃плуа́",
+      "l’ + emploi; должность"
+    ],
+    "l'individu": [
+      "лэ̃дивиду́",
+      "l’ + individu; тип"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lieu": [
+      "льё́",
+      "место; avoir lieu — иметь место"
+    ],
+    "lui": [
+      "люи́",
+      "он сам"
+    ],
+    "maintenir": [
+      "мэ̃тёни́р",
+      "сохранять"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mauvais": [
+      "мовэ́",
+      "дурной"
+    ],
+    "moquer": [
+      "моке́",
+      "насмехаться"
+    ],
+    "méditait": [
+      "медитэ́",
+      "обдумывал"
+    ],
+    "n'hésita": [
+      "нэзита́",
+      "не колебался"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nervosité": [
+      "нэрвозите́",
+      "нервозность"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nôtres": [
+      "но́тр",
+      "наши"
+    ],
+    "occupait": [
+      "окюпэ́",
+      "занимал"
+    ],
+    "on": [
+      "о́̃",
+      "мы; кто-то"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "по; через"
+    ],
+    "part": [
+      "па́р",
+      "сторона; d’autre part — с другой стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plaisant": [
+      "плеза́̃",
+      "шутник"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможное; le plus possible — как можно больше"
+    ],
+    "poste": [
+      "по́ст",
+      "участок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pousser": [
+      "пусе́",
+      "подталкивать"
+    ],
+    "preuves": [
+      "прё́в",
+      "доказательства"
+    ],
+    "projet": [
+      "проже́",
+      "замысел"
+    ],
+    "prétendait": [
+      "прета̃дэ́",
+      "намеревался"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; лишь"
+    ],
+    "que": [
+      "кё́",
+      "которого"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "relâcher": [
+      "рёлаше́",
+      "отпустить"
+    ],
+    "rendez-vous": [
+      "ра̃деву́",
+      "встреча"
+    ],
+    "réaliser": [
+      "реализе́",
+      "осуществить"
+    ],
+    "réprima": [
+      "реприма́",
+      "подавил"
+    ],
+    "s'attacher": [
+      "саташе́",
+      "привязаться"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "s'écria": [
+      "секрия́",
+      "воскликнул"
+    ],
+    "sa": [
+      "са́",
+      "свой"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "seul": [
+      "сё́ль",
+      "один"
+    ],
+    "soupçons": [
+      "супсо́̃",
+      "подозрения"
+    ],
+    "souvint": [
+      "сувэ́̃",
+      "вспомнил"
+    ],
+    "stupéfaits": [
+      "стюпефэ́",
+      "ошеломлённые"
+    ],
+    "suite": [
+      "сюи́т",
+      "продолжение; par suite — вследствие этого"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "tout": [
+      "ту́",
+      "совсем; tout au contraire — как раз наоборот"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "va": [
+      "ва́",
+      "идёт"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — имеется"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "état": [
+      "ета́",
+      "состояние"
+    ],
+    "éveiller": [
+      "евейе́",
+      "будить"
+    ],
+    "êtes": [
+      "э́т",
+      "вы есть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "nervosité",
+      "pronunciation": "нэрвозите́",
+      "translation": "нервозность",
+      "reversePrompt": "Нервозность, возбуждение; существительное женского рода, единственное число.",
+      "reverseAnswer": "nervosité"
+    },
+    {
+      "original": "prétendait",
+      "pronunciation": "прета̃дэ́",
+      "translation": "намеревался",
+      "reversePrompt": "Намеревался, претендовал; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "prétendait"
+    },
+    {
+      "original": "méditait",
+      "pronunciation": "медитэ́",
+      "translation": "обдумывал",
+      "reversePrompt": "Обдумывал, вынашивал; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "méditait"
+    },
+    {
+      "original": "soupçons",
+      "pronunciation": "супсо́̃",
+      "translation": "подозрения",
+      "reversePrompt": "Подозрения; существительное мужского рода, множественное число.",
+      "reverseAnswer": "soupçons"
+    },
+    {
+      "original": "plaisant",
+      "pronunciation": "плеза́̃",
+      "translation": "шутник",
+      "reversePrompt": "Шутник, насмешник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "plaisant"
+    },
+    {
+      "original": "relâcher",
+      "pronunciation": "рёлаше́",
+      "translation": "отпустить",
+      "reversePrompt": "Отпустить, освободить; инфинитив.",
+      "reverseAnswer": "relâcher"
+    },
+    {
+      "original": "stupéfaits",
+      "pronunciation": "стюпефэ́",
+      "translation": "ошеломлённые",
+      "reversePrompt": "Ошеломлённые, изумлённые; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "stupéfaits"
+    },
+    {
+      "original": "exhiba",
+      "pronunciation": "эгзиба́",
+      "translation": "предъявил",
+      "reversePrompt": "Предъявил, показал; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "exhiba"
+    },
+    {
+      "original": "indiscutables",
+      "pronunciation": "э̃дискюта́бль",
+      "translation": "неоспоримые",
+      "reversePrompt": "Неоспоримые, бесспорные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "indiscutables"
+    },
+    {
+      "original": "appréhender",
+      "pronunciation": "апреа̃де́",
+      "translation": "задержать",
+      "reversePrompt": "Задержать, арестовать; инфинитив.",
+      "reverseAnswer": "appréhender"
+    }
+  ],
+  "editorialExceptions": []
+}
