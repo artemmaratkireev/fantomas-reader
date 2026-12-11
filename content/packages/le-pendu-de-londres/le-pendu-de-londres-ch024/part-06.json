@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 6637,
+    "end": 8011
+  },
+  "connectionNotes": [
+    "Beaumôme avait déjà chargé le paquet sur son épaule :",
+    "— Tout de suite, déclara-t-il sombrement, faut pas hésiter à se débarrasser de machines aussi compromettantes…",
+    "où Beaumôme ne se contenterait plus de promesses, il faudrait lui céder.",
+    "Soit, elle lui céderait :",
+    "Бомом готов уйти и выбросить узел. Нини боится остаться одна между гробом и покойной, и Бомом злорадно не обещает вернуться скоро. Нини ласково упрашивает его, а он требует платы за охрану; она понимает, что придётся уступить."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Tout de suite, déclara-t-il sombrement, faut pas hésiter à se débarrasser de machines aussi compromettantes…",
+      "pronunciation": "— ту́ дё́ сюи́, деклара́тиль со̃брёма́̃, фо́ па́ езите́ а́ сё́ дебарасе́ дё́ маши́н оси́ ко̃промета́̃т…",
+      "translation": "— Сейчас же, — мрачно заявил он, — нечего колебаться, надо избавиться от таких компрометирующих штук…",
+      "explanation": "Tout de suite — «сейчас же»; faut pas hésiter à — «нельзя колебаться, чтобы» (разговорное, без il); machines aussi compromettantes — «такие компрометирующие штуки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Nini comprenait qu’il avait raison, mais elle demeurait perplexe à l’idée que Beaumôme allait l’abandonner :",
+      "pronunciation": "нини́ ко̃прёнэ́ ки́ль авэ́ рэзо́̃, мэ́ э́ль дёмёрэ́ пэрплэ́кс а́ леде́ кё́ бомо́м алэ́ лаба̃доне́ :",
+      "translation": "Нини понимала, что он прав, но оставалась озадаченной мыслью, что Бомом собирается её бросить:",
+      "explanation": "Nini comprenait qu’il avait raison — «Нини понимала, что он прав» (imparfait); demeurait perplexe à l’idée que — «оставалась озадаченной мыслью, что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Reviendras-tu bientôt ? demanda-t-elle…",
+      "pronunciation": "— рёвьэ̃драту́ бье̃то́ ? дёма̃датэ́ль…",
+      "translation": "— Скоро вернёшься? — спросила она…",
+      "explanation": "Reviendras-tu bientôt ? — «вернёшься ли скоро?» (инверсия в вопросе); demanda-t-elle — «спросила она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Ça dépend, dit l’apache, dans dix minutes ou demain matin…",
+      "pronunciation": "— са́ депа́̃, ди́ лапа́ш, да́̃ ди́с мину́т у́ дёмэ́̃ матэ́̃…",
+      "translation": "— Смотря как, — сказал апаш, — через десять минут или завтра утром…",
+      "explanation": "Ça dépend — «смотря как»; l’apache — «апаш»; dans dix minutes ou demain matin — «через десять минут или завтра утром».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Il comprenait que Nini avait peur de rester seule dans l’appartement",
+      "pronunciation": "и́ль ко̃прёнэ́ кё́ нини́ авэ́ пё́р дё́ рэсте́ сё́ль да́̃ лапартёма́̃",
+      "translation": "Он понимал, что Нини боится остаться одна в квартире",
+      "explanation": "Il comprenait que Nini avait peur — «он понимал, что Нини боится»; rester seule dans l’appartement — «остаться одной в квартире».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "entre le cercueil d’une part, et la morte de l’autre.",
+      "pronunciation": "а́̃тр лё́ сэркё́й дю́н па́р, э́ ла́ мо́рт дё́ ло́тр.",
+      "translation": "между гробом с одной стороны и покойной с другой.",
+      "explanation": "Entre le cercueil d’une part, et la morte de l’autre — «между гробом с одной стороны и покойной с другой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Méchamment, il demeurait énigmatique :",
+      "pronunciation": "мешама́̃, и́ль дёмёрэ́ енигмати́к :",
+      "translation": "Злобно он оставался загадочным:",
+      "explanation": "Méchamment — «злобно»; il demeurait énigmatique — «он оставался загадочным»; двоеточие вводит мысль Бомома.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "« C’était bien son tour, pensait-il, de la faire enrager…",
+      "pronunciation": "« сетэ́ бье́̃ со́̃ ту́р, па̃сэти́ль, дё́ ла́ фэ́р а̃раже́…",
+      "translation": "«Теперь её очередь, — думал он, — помучиться…",
+      "explanation": "C’était bien son tour — «теперь именно её очередь» (bien — усиление); de la faire enrager — «помучить её, позлить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Nini se rendait compte des sentiments qui animaient la vilaine âme de Beaumôme.",
+      "pronunciation": "нини́ сё́ ра̃дэ́ ко́̃т дэ́ са̃тима́̃ ки́ анимэ́ ла́ вилэ́н а́м дё́ бомо́м.",
+      "translation": "Нини понимала чувства, оживлявшие гнусную душу Бомома.",
+      "explanation": "Se rendait compte des sentiments — «осознавала чувства» (se rendre compte de); la vilaine âme — «гнусная душа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Elle était furieuse contre lui, elle l’aurait volontiers étranglé,",
+      "pronunciation": "э́ль этэ́ фюрьё́з ко́̃тр люи́, э́ль лорэ́ волонтье́ ета̃гле́,",
+      "translation": "Она была в ярости на него, охотно бы его задушила,",
+      "explanation": "Elle l’aurait volontiers étranglé — «она бы охотно его задушила» (conditionnel passé); furieuse contre lui — «в ярости на него».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "mais souple comme toutes les femmes, experte à dissimuler ses sentiments,",
+      "pronunciation": "мэ́ су́пль ко́м ту́т лэ́ фа́м, экспэ́рт а́ дисимюле́ сэ́ са̃тима́̃,",
+      "translation": "но, гибкая, как все женщины, искусная в умении скрывать свои чувства,",
+      "explanation": "Souple comme toutes les femmes — «гибкая, как все женщины»; experte à dissimuler — «искусная в умении скрывать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "elle se fit enjôleuse et câline :",
+      "pronunciation": "э́ль сё́ фи́ а̃жолё́з э́ кали́н :",
+      "translation": "она стала вкрадчивой и ласковой:",
+      "explanation": "Elle se fit enjôleuse et câline — «она стала вкрадчивой и ласковой» (se faire + прилагательное, passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Beaumôme, supplia-t-elle d’une voix douce, tu n’es pas gentil de me laisser seule ainsi,",
+      "pronunciation": "— бомо́м, сюпля́тэль, дю́н вуа́ ду́с, тю́ нэ́ па́ жа̃ти́ дё́ мё́ лэсе́ сё́ль э̃си́,",
+      "translation": "— Бомом, — взмолилась она мягким голосом, — нехорошо оставлять меня одну,",
+      "explanation": "Supplia-t-elle d’une voix douce — «взмолилась она мягким голосом»; tu n’es pas gentil de — «нехорошо с твоей стороны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de ne pas me promettre de revenir tout de suite,",
+      "pronunciation": "дё́ нё́ па́ мё́ промэ́тр дё́ рёвни́р ту́ дё́ сюи́,",
+      "translation": "не обещать мне вернуться сразу,",
+      "explanation": "De ne pas me promettre de revenir — «не обещать мне вернуться»; tout de suite — «сразу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et cela lorsque j’ai peur, lorsque que j’ai du chagrin…",
+      "pronunciation": "э́ сёла́ лорскё́ же́ пё́р, лорскё́ кё́ же́ дю́ шагрэ́̃…",
+      "translation": "и это когда мне страшно, когда у меня горе…",
+      "explanation": "Lorsque j’ai peur, lorsque j’ai du chagrin — «когда мне страшно, когда у меня горе» (avoir peur, avoir du chagrin).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Beaumôme éclata de rire :",
+      "pronunciation": "бомо́м еклата́ дё́ ри́р :",
+      "translation": "Бомом расхохотался:",
+      "explanation": "Éclata de rire — «расхохотался» (éclater de rire); двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Du chagrin, répéta-t-il, non, mais des fois, Nini, faudrait pas me la faire…",
+      "pronunciation": "— дю́ шагрэ́̃, репетати́ль, но́̃, мэ́ дэ́ фуа́, нини́, фодрэ́ па́ мё́ ла́ фэ́р…",
+      "translation": "— Горе, — повторил он, — нет, но иногда, Нини, не надо мне зубы заговаривать…",
+      "explanation": "Faudrait pas me la faire — «не надо мне зубы заговаривать» (разговорное); des fois — «иногда»; répéta-t-il — «повторил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "quant à ce qui est d’avoir peur, je ne dis pas non,",
+      "pronunciation": "ка́̃ а́ сё́ ки́ э́ давуа́р пё́р, жё́ нё́ ди́ па́ но́̃,",
+      "translation": "что до страха, я не говорю нет,",
+      "explanation": "Quant à ce qui est d’avoir peur — «что до того, чтобы бояться»; je ne dis pas non — «я не говорю нет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "mais on peut s’arranger, s’il faut un gardien à madame,",
+      "pronunciation": "мэ́ о́̃ пё́ сара̃же́, си́ль фо́ э́̃ гардьэ́̃ а́ мада́м,",
+      "translation": "но можно договориться, если мадам нужен сторож,",
+      "explanation": "On peut s’arranger — «можно договориться»; s’il faut un gardien à madame — «если мадам нужен сторож» (иронично).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "elle l’aura, seulement, ces choses-là, ça se paye…",
+      "pronunciation": "э́ль лора́, сёльма́̃, сэ́ шо́зла, са́ сё́ пэ́…",
+      "translation": "она его получит, только такие дела оплачиваются…",
+      "explanation": "Elle l’aura — «она его получит»; ces choses-là, ça se paye — «такие вещи оплачиваются» (разговорное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Nini avait compris que le moment était venu",
+      "pronunciation": "нини́ авэ́ ко̃при́ кё́ лё́ мома́̃ этэ́ вёню́",
+      "translation": "Нини поняла, что наступил момент,",
+      "explanation": "Nini avait compris — «Нини поняла» (plus-que-parfait); le moment était venu — «наступил момент».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "où Beaumôme ne se contenterait plus de promesses, il faudrait lui céder.",
+      "pronunciation": "у́ бомо́м нё́ сё́ ко̃та̃трэ́ плю́ дё́ промэ́с, и́ль фодрэ́ люи́ седе́.",
+      "translation": "когда Бомом больше не удовлетворится обещаниями, надо будет уступить.",
+      "explanation": "Où Beaumôme ne se contenterait plus de promesses — «когда Бомом больше не удовлетворится обещаниями» (conditionnel); il faudrait lui céder — «придётся ему уступить».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "animaient": [
+      "анимэ́",
+      "одушевляли"
+    ],
+    "aussi": [
+      "оси́",
+      "так же"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "скоро"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cercueil": [
+      "сэркё́й",
+      "гроб"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chagrin": [
+      "шагрэ́̃",
+      "горе"
+    ],
+    "choses-là": [
+      "шо́зла",
+      "такие дела"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимала"
+    ],
+    "compris": [
+      "ко̃при́",
+      "поняла"
+    ],
+    "compromettantes": [
+      "ко̃промета́̃т",
+      "компрометирующие"
+    ],
+    "compte": [
+      "ко́̃т",
+      "счёт"
+    ],
+    "contenterait": [
+      "ко̃та̃трэ́",
+      "довольствовался бы"
+    ],
+    "contre": [
+      "ко́̃тр",
+      "против"
+    ],
+    "câline": [
+      "кали́н",
+      "ласковая"
+    ],
+    "céder": [
+      "седе́",
+      "уступить"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; иметь"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "через; в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "demanda-t-elle": [
+      "дёма̃датэ́ль",
+      "спросила она"
+    ],
+    "demeurait": [
+      "дёмёрэ́",
+      "оставалась"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "dissimuler": [
+      "дисимюле́",
+      "скрывать"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "douce": [
+      "ду́с",
+      "мягкая"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "débarrasser": [
+      "дебарасе́",
+      "избавиться"
+    ],
+    "déclara-t-il": [
+      "деклара́тиль",
+      "заявил он"
+    ],
+    "dépend": [
+      "депа́̃",
+      "зависит"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "enjôleuse": [
+      "а̃жолё́з",
+      "вкрадчивая"
+    ],
+    "enrager": [
+      "а̃раже́",
+      "злить"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "experte": [
+      "экспэ́рт",
+      "искусная"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faudrait": [
+      "фодрэ́",
+      "надо бы"
+    ],
+    "faut": [
+      "фо́",
+      "надо"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fit": [
+      "фи́",
+      "сделалась"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; des fois — иногда, а вдруг"
+    ],
+    "furieuse": [
+      "фюрьё́з",
+      "разъярённая"
+    ],
+    "gardien": [
+      "гардьэ́̃",
+      "сторож"
+    ],
+    "gentil": [
+      "жа̃ти́",
+      "добрый"
+    ],
+    "hésiter": [
+      "езите́",
+      "колебаться"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'abandonner": [
+      "лаба̃доне́",
+      "l’ + abandonner; бросить её"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, хулиган"
+    ],
+    "l'appartement": [
+      "лапартёма́̃",
+      "l’ + appartement; квартира"
+    ],
+    "l'aura": [
+      "лора́",
+      "l’ + aura; получит"
+    ],
+    "l'aurait": [
+      "лорэ́",
+      "l’ + aurait; задушила бы его"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другая"
+    ],
+    "l'idée": [
+      "леде́",
+      "l’ + idée; мысль"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "оставлять"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "него"
+    ],
+    "machines": [
+      "маши́н",
+      "штуки (разг.)"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "morte": [
+      "мо́рт",
+      "умершая"
+    ],
+    "méchamment": [
+      "мешама́̃",
+      "злобно"
+    ],
+    "n'es": [
+      "нэ́",
+      "ne + es; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "on": [
+      "о́̃",
+      "мы; кто-то"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где; когда"
+    ],
+    "part": [
+      "па́р",
+      "сторона; d’une part — с одной стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "paye": [
+      "пэ́",
+      "оплачивается"
+    ],
+    "pensait-il": [
+      "па̃сэти́ль",
+      "думал он"
+    ],
+    "perplexe": [
+      "пэрплэ́кс",
+      "озадаченная"
+    ],
+    "peur": [
+      "пё́р",
+      "страх"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "promesses": [
+      "промэ́с",
+      "обещания"
+    ],
+    "promettre": [
+      "промэ́тр",
+      "обещать"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "quant": [
+      "ка́̃",
+      "что до; quant à — что касается"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "правота"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавала; se rendre compte — осознавать"
+    ],
+    "rester": [
+      "рэсте́",
+      "оставаться"
+    ],
+    "revenir": [
+      "рёвни́р",
+      "вернуться"
+    ],
+    "reviendras-tu": [
+      "рёвьэ̃драту́",
+      "вернёшься ли ты"
+    ],
+    "rire": [
+      "ри́р",
+      "смех"
+    ],
+    "répéta-t-il": [
+      "репетати́ль",
+      "повторил он"
+    ],
+    "s'arranger": [
+      "сара̃же́",
+      "договориться"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentiments": [
+      "са̃тима́̃",
+      "чувства"
+    ],
+    "ses": [
+      "сэ́",
+      "её"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "sombrement": [
+      "со̃брёма́̃",
+      "мрачно"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "souple": [
+      "су́пль",
+      "гибкая"
+    ],
+    "suite": [
+      "сюи́т",
+      "продолжение"
+    ],
+    "supplia-t-elle": [
+      "сюпля́тэль",
+      "взмолилась она"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout de suite — сейчас же"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "venu": [
+      "вёню́",
+      "наступил"
+    ],
+    "vilaine": [
+      "вилэ́н",
+      "гнусная"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "volontiers": [
+      "волонтье́",
+      "охотно"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "âme": [
+      "а́м",
+      "душа"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "éclata": [
+      "еклата́",
+      "разразился"
+    ],
+    "énigmatique": [
+      "енигмати́к",
+      "загадочный"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "étranglé": [
+      "ета̃гле́",
+      "задушен"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "sombrement",
+      "pronunciation": "со̃брёма́̃",
+      "translation": "мрачно",
+      "reversePrompt": "Мрачно, хмуро; наречие.",
+      "reverseAnswer": "sombrement"
+    },
+    {
+      "original": "perplexe",
+      "pronunciation": "пэрплэ́кс",
+      "translation": "озадаченная",
+      "reversePrompt": "Озадаченная, растерянная; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "perplexe"
+    },
+    {
+      "original": "énigmatique",
+      "pronunciation": "енигмати́к",
+      "translation": "загадочный",
+      "reversePrompt": "Загадочный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "énigmatique"
+    },
+    {
+      "original": "enrager",
+      "pronunciation": "а̃раже́",
+      "translation": "злить",
+      "reversePrompt": "Злить, мучить (faire enrager); инфинитив.",
+      "reverseAnswer": "enrager"
+    },
+    {
+      "original": "vilaine",
+      "pronunciation": "вилэ́н",
+      "translation": "гнусная",
+      "reversePrompt": "Гнусная, дурная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "vilaine"
+    },
+    {
+      "original": "enjôleuse",
+      "pronunciation": "а̃жолё́з",
+      "translation": "вкрадчивая",
+      "reversePrompt": "Вкрадчивая, обольстительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "enjôleuse"
+    },
+    {
+      "original": "câline",
+      "pronunciation": "кали́н",
+      "translation": "ласковая",
+      "reversePrompt": "Ласковая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "câline"
+    },
+    {
+      "original": "étranglé",
+      "pronunciation": "ета̃гле́",
+      "translation": "задушил",
+      "reversePrompt": "Задушил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "étranglé"
+    },
+    {
+      "original": "gardien",
+      "pronunciation": "гардьэ́̃",
+      "translation": "сторож",
+      "reversePrompt": "Сторож, охранник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "gardien"
+    },
+    {
+      "original": "souple",
+      "pronunciation": "су́пль",
+      "translation": "гибкая",
+      "reversePrompt": "Гибкая, податливая; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "souple"
+    }
+  ],
+  "editorialExceptions": []
+}
