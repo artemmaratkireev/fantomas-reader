@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 9293,
+    "end": 10458
+  },
+  "connectionNotes": [
+    "la considéra un instant avant de s’y engager.",
+    "Elle était déserte et silencieuse. Beaumôme s’avança, son paquet sur le dos,",
+    "elle habite tout à côté…",
+    "Les réponses de Beaumôme étaient si catégoriques, elles étaient faites sur un ton si naturel, que le sergent hésitait à poursuivre l’interrogatoire, à empêcher cet homme libre de continuer sa promenade.",
+    "Бомом с узлом выходит на пустую улицу, но слышит три свистка. Появляются сержант и полисмены, они останавливают его и спрашивают, куда он идёт и что несёт. Бомом уверенно отвечает, что это старое бельё от знакомой, у которой умерла подруга."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Elle était déserte et silencieuse. Beaumôme s’avança, son paquet sur le dos,",
+      "pronunciation": "э́ль этэ́ дезэ́рт э́ силя̃сьё́з. бомо́м сава̃са́, со́̃ пакэ́ сю́р лё́ до́,",
+      "translation": "Она была безлюдной и тихой. Бомом двинулся вперёд со свёртком на спине,",
+      "explanation": "Elle était déserte et silencieuse — «она была безлюдной и тихой» (elle — улица, rue); s’avança, son paquet sur le dos — «двинулся вперёд, со свёртком на спине» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "cherchant des yeux tout alentour un endroit propice",
+      "pronunciation": "шэрша́̃ дэ́ йё́ ту́ ала̃ту́р э́̃ а̃друа́ пропи́с",
+      "translation": "высматривая вокруг подходящее место",
+      "explanation": "Cherchant des yeux tout alentour — «ища глазами вокруг»; un endroit propice — «подходящее место».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "pour se débarrasser de cet encombrant fardeau.",
+      "pronunciation": "пу́р сё́ дебарасе́ дё́ сэ́т а̃ко̃бра́̃ фардо́.",
+      "translation": "чтобы избавиться от этой громоздкой ноши.",
+      "explanation": "Se débarrasser de cet encombrant fardeau — «избавиться от этой громоздкой ноши» (se débarrasser de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Mais Beaumôme n’avait pas fait cent mètres,",
+      "pronunciation": "мэ́ бомо́м навэ́ па́ фэ́ са́̃ мэ́тр,",
+      "translation": "Но Бомом не прошёл и ста метров,",
+      "explanation": "N’avait pas fait cent mètres — «не прошёл и ста метров» (plus-que-parfait); конструкция «ne… pas… que» продолжается.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qu’il entendait soudain retentir trois coups de sifflets stridents.",
+      "pronunciation": "ки́ль а̃та̃дэ́ судэ́̃ рёта̃ти́р труа́ ку́ дэ́ сифлэ́ стрида́̃.",
+      "translation": "как вдруг услышал три пронзительных свистка.",
+      "explanation": "Qu’il entendait soudain retentir — «как вдруг услышал, что раздаются»; trois coups de sifflets stridents — «три пронзительных свистка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Il connaissait ce signal, il maugréa :",
+      "pronunciation": "и́ль конэсэ́ сё́ синьа́л, и́ль могреа́ :",
+      "translation": "Он знал этот сигнал, он проворчал:",
+      "explanation": "Il connaissait ce signal — «он знал этот сигнал»; maugréa — «проворчал» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Bon Dieu de sort ! c’est encore les flics qui vont venir me barber…",
+      "pronunciation": "— бо́̃ дьё́ дё́ со́р ! сэ́ а̃ко́р лэ́ фли́к ки́ во́̃ вёни́р мё́ барбе́…",
+      "translation": "— Чёрт побери! Опять эти легавые пристанут…",
+      "explanation": "Bon Dieu de sort — «чёрт побери» (ругательство); les flics — «легавые» (разговорное); venir me barber — «прийти донимать меня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "faut-il qu’ils soient curieux, ces gaillards-là.",
+      "pronunciation": "фоти́ль ки́ль суа́ кюрьё́, сэ́ гайяр-ла́.",
+      "translation": "ну и любопытные же эти молодцы.",
+      "explanation": "Faut-il qu’ils soient curieux — «до чего же они любопытны» (subjonctif в восклицании); ces gaillards-là — «эти молодцы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Beaumôme était homme d’expérience. Il ne s’était pas trompé : devant lui apparut un colosse,",
+      "pronunciation": "бомо́м этэ́ о́м дэкспэрья́̃с. и́ль нё́ сэтэ́ па́ тро̃пе́ : дёва́̃ люи́ апарю́ э́̃ коло́с,",
+      "translation": "Бомом был человеком опытным. Он не ошибся: перед ним появился колосс,",
+      "explanation": "Homme d’expérience — «человек опытный»; il ne s’était pas trompé — «он не ошибся» (plus-que-parfait); un colosse — «колосс, здоровяк».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "un sergent de police, puis, comme pour prêter main forte à ce chef,",
+      "pronunciation": "э́̃ сэржа́̃ дё́ поли́с, пюи́, ко́м пу́р прете́ ма́̃ фо́рт а́ сэ́ шэ́ф,",
+      "translation": "сержант полиции, а затем, как бы для поддержки этого начальника,",
+      "explanation": "Un sergent de police — «сержант полиции»; prêter main forte à — «оказать поддержку» (устойчивое выражение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "si la nécessité s’en faisait sentir, de toutes parts surgirent des policemen.",
+      "pronunciation": "си́ ла́ несесите́ са́̃ фёзэ́ са̃ти́р, дё́ ту́т па́р сюржи́р дэ́ полисме́н.",
+      "translation": "если потребуется, со всех сторон возникли полисмены.",
+      "explanation": "Si la nécessité s’en faisait sentir — «если в этом чувствовалась необходимость»; de toutes parts — «со всех сторон»; surgirent — «возникли» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le sergent, d’un signe de la main, arrêta Beaumôme :",
+      "pronunciation": "лё́ сэржа́̃, дэ́̃ си́нь дё́ ла́ ма́̃, арета́ бомо́м :",
+      "translation": "Сержант, махнув рукой, остановил Бомома:",
+      "explanation": "D’un signe de la main — «знаком руки, жестом»; arrêta — «остановил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Où allez-vous ? fit-il…",
+      "pronunciation": "— у́ алеву́ ? фити́ль…",
+      "translation": "— Куда вы идёте? — спросил он…",
+      "explanation": "Où allez-vous ? — «куда вы идёте?» (инверсия в вопросе); fit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Chez moi, répliqua l’apache…",
+      "pronunciation": "— ше́ муа́, реплика́ лапа́ш…",
+      "translation": "— Домой, — ответил апаш…",
+      "explanation": "Chez moi — «домой, ко мне»; répliqua l’apache — «ответил апаш».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Où demeurez-vous ?",
+      "pronunciation": "— у́ дёмёреву́ ?",
+      "translation": "— Где вы живёте?",
+      "explanation": "Où demeurez-vous ? — «где вы живёте?» (инверсия); demeurer — «проживать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Beaumôme donna son adresse à Whitechapel, et se préparait déjà à reprendre sa marche interrompue,",
+      "pronunciation": "бомо́м дона́ со́̃ надрэ́с а́ уайтшапэ́ль, э́ сё́ препарэ́ дежа́ а́ рёпра́̃др са́ ма́рш э̃тэроню́,",
+      "translation": "Бомом назвал свой адрес в Уайтчепеле и уже собирался продолжить прерванный путь,",
+      "explanation": "Donna son adresse — «назвал свой адрес»; se préparait déjà à reprendre — «уже собирался возобновить»; sa marche interrompue — «свой прерванный путь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mais le sergent n’était sans doute pas suffisamment renseigné :",
+      "pronunciation": "мэ́ лё́ сэржа́̃ нетэ́ са́̃ ду́т па́ сюфизама́̃ ра̃сэнье́ :",
+      "translation": "но сержант, видимо, был недостаточно осведомлён:",
+      "explanation": "N’était sans doute pas suffisamment renseigné — «видимо, не был достаточно осведомлён» (sans doute — «вероятно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Que portez-vous dans ce paquet ? demanda-t-il…",
+      "pronunciation": "— кё́ портеву́ да́̃ сё́ пакэ́ ? дёма̃дати́ль…",
+      "translation": "— Что вы несёте в этом свёртке? — спросил он…",
+      "explanation": "Que portez-vous dans ce paquet ? — «что вы несёте в этом свёртке?»; demanda-t-il — «спросил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Du linge… du vieux linge sale…",
+      "pronunciation": "— дю́ ле́̃ж… дю́ вьё́ ле́̃ж са́ль…",
+      "translation": "— Бельё… старое грязное бельё…",
+      "explanation": "Du linge… du vieux linge sale — «бельё… старое грязное бельё» (часть. артикль du).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— D’où vient-il, ce linge ?",
+      "pronunciation": "— ду́ вьэ̃ти́ль, сё́ ле́̃ж ?",
+      "translation": "— Откуда оно?",
+      "explanation": "D’où vient-il, ce linge ? — «откуда оно, это бельё?» (инверсия, выделение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— De chez une de mes amies dont la copine est morte…",
+      "pronunciation": "— дё́ ше́ ю́н дё́ мэ́ ами́ до́̃ ла́ копи́н э́ мо́рт…",
+      "translation": "— От одной моей знакомой, у которой умерла подруга…",
+      "explanation": "De chez une de mes amies — «от одной из моих знакомых»; dont la copine est morte — «у которой подруга умерла» (dont — «у которой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "elle habite tout à côté…",
+      "pronunciation": "э́ль аби́т ту́ а́ коте́…",
+      "translation": "она живёт совсем рядом…",
+      "explanation": "Elle habite tout à côté — «она живёт совсем рядом» (tout à côté — «совсем близко»); конец реплики.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adresse": [
+      "адрэ́с",
+      "адрес"
+    ],
+    "alentour": [
+      "ала̃ту́р",
+      "вокруг"
+    ],
+    "allez-vous": [
+      "алеву́",
+      "идёте ли вы"
+    ],
+    "amies": [
+      "ами́",
+      "подруги"
+    ],
+    "apparut": [
+      "апарю́",
+      "появился"
+    ],
+    "arrêta": [
+      "арета́",
+      "остановил"
+    ],
+    "barber": [
+      "барбе́",
+      "донимать"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bon": [
+      "бо́̃",
+      "добрый"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cent": [
+      "са́̃",
+      "сто"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chef": [
+      "шэ́ф",
+      "начальник"
+    ],
+    "cherchant": [
+      "шэрша́̃",
+      "ища"
+    ],
+    "chez": [
+      "ше́",
+      "у; домой"
+    ],
+    "colosse": [
+      "коло́с",
+      "колосс"
+    ],
+    "comme": [
+      "ко́м",
+      "как; словно"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знал"
+    ],
+    "copine": [
+      "копи́н",
+      "подруга"
+    ],
+    "coups": [
+      "ку́",
+      "удары"
+    ],
+    "curieux": [
+      "кюрьё́",
+      "любопытные"
+    ],
+    "côté": [
+      "коте́",
+      "сторона; tout à côté — совсем рядом"
+    ],
+    "d'expérience": [
+      "дэкспэрья́̃с",
+      "de + expérience; опытный"
+    ],
+    "d'où": [
+      "ду́",
+      "откуда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda-t-il": [
+      "дёма̃дати́ль",
+      "спросил он"
+    ],
+    "demeurez-vous": [
+      "дёмёреву́",
+      "живёте ли вы"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "donna": [
+      "дона́",
+      "дал"
+    ],
+    "dont": [
+      "до́̃",
+      "чья"
+    ],
+    "dos": [
+      "до́",
+      "спина"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из"
+    ],
+    "débarrasser": [
+      "дебарасе́",
+      "избавиться"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "déserte": [
+      "дезэ́рт",
+      "безлюдная"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encombrant": [
+      "а̃ко̃бра́̃",
+      "громоздкий"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "опять"
+    ],
+    "endroit": [
+      "а̃друа́",
+      "место"
+    ],
+    "entendait": [
+      "а̃та̃дэ́",
+      "слышал"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "fardeau": [
+      "фардо́",
+      "ноша"
+    ],
+    "faut-il": [
+      "фоти́ль",
+      "надо ли"
+    ],
+    "fit-il": [
+      "фити́ль",
+      "сказал он"
+    ],
+    "flics": [
+      "фли́к",
+      "легавые"
+    ],
+    "forte": [
+      "фо́рт",
+      "сильная"
+    ],
+    "gaillards-là": [
+      "гайяр-ла́",
+      "эти молодцы"
+    ],
+    "habite": [
+      "аби́т",
+      "живёт"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interrompue": [
+      "э̃тэроню́",
+      "прерванная"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, хулиган"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "lui": [
+      "люи́",
+      "ним"
+    ],
+    "main": [
+      "ма́̃",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marche": [
+      "ма́рш",
+      "ходьба"
+    ],
+    "maugréa": [
+      "могреа́",
+      "проворчал"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "moi": [
+      "муа́",
+      "я"
+    ],
+    "morte": [
+      "мо́рт",
+      "умерла"
+    ],
+    "mètres": [
+      "мэ́тр",
+      "метры"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nécessité": [
+      "несесите́",
+      "необходимость"
+    ],
+    "où": [
+      "у́",
+      "куда; где"
+    ],
+    "paquet": [
+      "пакэ́",
+      "свёрток"
+    ],
+    "parts": [
+      "па́р",
+      "стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policemen": [
+      "полисме́н",
+      "полисмены"
+    ],
+    "portez-vous": [
+      "портеву́",
+      "несёте ли вы"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "propice": [
+      "пропи́с",
+      "подходящее"
+    ],
+    "préparait": [
+      "препарэ́",
+      "готовился"
+    ],
+    "prêter": [
+      "прете́",
+      "одолжить; prêter main forte — помогать"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; как он"
+    ],
+    "qu'ils": [
+      "ки́ль",
+      "que + ils; чтобы они"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "renseigné": [
+      "ра̃сэнье́",
+      "осведомлён"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "возобновить"
+    ],
+    "retentir": [
+      "рёта̃ти́р",
+      "раздаваться"
+    ],
+    "répliqua": [
+      "реплика́",
+      "ответил"
+    ],
+    "s'avança": [
+      "сава̃са́",
+      "двинулся вперёд"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; из этого"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; был"
+    ],
+    "sa": [
+      "са́",
+      "свой"
+    ],
+    "sale": [
+      "са́ль",
+      "грязное"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentir": [
+      "са̃ти́р",
+      "чувствовать"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sifflets": [
+      "сифлэ́",
+      "свистки"
+    ],
+    "signal": [
+      "синьа́л",
+      "сигнал"
+    ],
+    "signe": [
+      "си́нь",
+      "знак"
+    ],
+    "silencieuse": [
+      "силя̃сьё́з",
+      "тихая"
+    ],
+    "soient": [
+      "суа́",
+      "были бы"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "sort": [
+      "со́р",
+      "судьба; Bon Dieu de sort — проклятье"
+    ],
+    "soudain": [
+      "судэ́̃",
+      "внезапно"
+    ],
+    "stridents": [
+      "стрида́̃",
+      "пронзительные"
+    ],
+    "suffisamment": [
+      "сюфизама́̃",
+      "достаточно"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surgirent": [
+      "сюржи́р",
+      "возникли"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trompé": [
+      "тро̃пе́",
+      "ошибся"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venir": [
+      "вёни́р",
+      "прийти"
+    ],
+    "vient-il": [
+      "вье̃ти́ль",
+      "приходит ли оно"
+    ],
+    "vieux": [
+      "вьё́",
+      "старое"
+    ],
+    "vont": [
+      "во́̃",
+      "собираются"
+    ],
+    "whitechapel": [
+      "уайтшапэ́ль",
+      "Уайтчепел"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "silencieuse",
+      "pronunciation": "силя̃сьё́з",
+      "translation": "тихая",
+      "reversePrompt": "Тихая, безмолвная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "silencieuse"
+    },
+    {
+      "original": "propice",
+      "pronunciation": "пропи́с",
+      "translation": "подходящее",
+      "reversePrompt": "Подходящее, благоприятное; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "propice"
+    },
+    {
+      "original": "encombrant",
+      "pronunciation": "а̃ко̃бра́̃",
+      "translation": "громоздкий",
+      "reversePrompt": "Громоздкий, обременительный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "encombrant"
+    },
+    {
+      "original": "fardeau",
+      "pronunciation": "фардо́",
+      "translation": "ноша",
+      "reversePrompt": "Ноша, бремя; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fardeau"
+    },
+    {
+      "original": "sifflets",
+      "pronunciation": "сифлэ́",
+      "translation": "свистки",
+      "reversePrompt": "Свистки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "sifflets"
+    },
+    {
+      "original": "stridents",
+      "pronunciation": "стрида́̃",
+      "translation": "пронзительные",
+      "reversePrompt": "Пронзительные; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "stridents"
+    },
+    {
+      "original": "maugréa",
+      "pronunciation": "могреа́",
+      "translation": "проворчал",
+      "reversePrompt": "Проворчал; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "maugréa"
+    },
+    {
+      "original": "barber",
+      "pronunciation": "барбе́",
+      "translation": "донимать",
+      "reversePrompt": "Донимать, надоедать (разг.); инфинитив.",
+      "reverseAnswer": "barber"
+    },
+    {
+      "original": "colosse",
+      "pronunciation": "коло́с",
+      "translation": "колосс",
+      "reversePrompt": "Колосс, великан; существительное мужского рода, единственное число.",
+      "reverseAnswer": "colosse"
+    },
+    {
+      "original": "renseigné",
+      "pronunciation": "ра̃сэнье́",
+      "translation": "осведомлён",
+      "reversePrompt": "Осведомлён, проинформирован; причастие мужского рода, единственное число.",
+      "reverseAnswer": "renseigné"
+    }
+  ],
+  "editorialExceptions": []
+}
