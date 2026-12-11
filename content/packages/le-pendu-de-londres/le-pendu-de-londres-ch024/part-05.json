@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 5431,
+    "end": 6636
+  },
+  "connectionNotes": [
+    "des fois que les « curieux » de par ici voudraient y fourrer leur nez…",
+    "— C’est juste, observa Nini,",
+    "Beaumôme avait déjà chargé le paquet sur son épaule :",
+    "— Tout de suite, déclara-t-il sombrement, faut pas hésiter à se débarrasser de machines aussi compromettantes…",
+    "Нини и Бомом пытаются сжечь бельё в печке, но оно дымит и привлекает внимание. Бомом решает вынести всё в узле и выбросить подальше; Нини спрашивает, когда он отправится, а он уже взвалил свёрток на плечо."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— C’est juste, observa Nini,",
+      "pronunciation": "— сэ́ жю́ст, опсэрва́ нини́,",
+      "translation": "— Верно, — заметила Нини,",
+      "explanation": "C’est juste — «верно»; observa Nini — «заметила Нини» (passé simple); реплика продолжается в следующем фрагменте.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "j’y avais déjà pensé, j’ai déjà fait un paquet avec les draps…",
+      "pronunciation": "жи́ авэ́ дежа́ па̃се́, же́ дежа́ фэ́ э́̃ пакэ́ авэ́к лэ́ дра́…",
+      "translation": "я уже об этом подумала, я уже сложила простыни в свёрток…",
+      "explanation": "J’y avais déjà pensé — «я уже об этом подумала» (plus-que-parfait); j’ai déjà fait un paquet — «я уже сделала свёрток».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Faut les détruire au plus vite…",
+      "pronunciation": "— фо́ лэ́ детрюи́р о́ плю́ ви́т…",
+      "translation": "— Надо уничтожить их как можно скорее…",
+      "explanation": "Faut les détruire — «надо их уничтожить» (разговорное, без il); au plus vite — «как можно скорее».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "L’apache et celle qu’il espérait voir devenir un jour sa maîtresse",
+      "pronunciation": "лапа́ш э́ сэ́ль ки́ль эспэрэ́ вуа́р дёвни́р э́̃ жу́р са́ мэтрэ́с",
+      "translation": "Апаш и та, кого он надеялся когда-нибудь сделать своей любовницей,",
+      "explanation": "L’apache et celle qu’il espérait voir devenir… sa maîtresse — «апаш и та, кого он надеялся сделать… своей любовницей»; un jour — «когда-нибудь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "s’étaient enfermés dans la cuisine, et s’efforçaient de bourrer le fourneau",
+      "pronunciation": "сетэ́ а̃фэрме́ да́̃ ла́ кюизи́н, э́ сэфорсэ́ дё́ буре́ лё́ фурно́",
+      "translation": "заперлись на кухне и старались набить печку",
+      "explanation": "S’étaient enfermés dans la cuisine — «заперлись на кухне» (plus-que-parfait); s’efforçaient de bourrer — «старались набить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "avec l’énorme quantité de linge qu’ils prétendaient faire disparaître…",
+      "pronunciation": "авэ́к лено́рм катите́ дё́ ле́̃ж ки́ль претадэ́ фэ́р диспарэ́тр…",
+      "translation": "огромным количеством белья, которое собирались заставить исчезнуть…",
+      "explanation": "L’énorme quantité de linge — «огромное количество белья»; qu’ils prétendaient faire disparaître — «которое они собирались заставить исчезнуть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mais ils étaient à la fois maladroits et pressés.",
+      "pronunciation": "мэ́ и́ль этэ́ а́ ла́ фуа́ маладруа́ э́ прэсе́.",
+      "translation": "Но они были и неловкими, и торопились.",
+      "explanation": "À la fois maladroits et pressés — «и неловкие, и торопливые» (à la fois — «одновременно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "En dépit de leurs efforts, le tirage s’effectuait mal, le linge, humide probablement,",
+      "pronunciation": "а́̃ депи́ дё́ лё́р эфо́р, лё́ тира́ж сэфэктюэ́ ма́ль, лё́ ле́̃ж, юми́д пробабльма́̃,",
+      "translation": "Несмотря на все усилия, тяга была плохой, бельё, вероятно, влажное,",
+      "explanation": "En dépit de leurs efforts — «несмотря на их усилия»; le tirage s’effectuait mal — «тяга шла плохо» (tirage — тяга в печи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ne voulait pas se consumer, il dégageait une fumée épaisse, âcre, suspecte…",
+      "pronunciation": "нё́ вулэ́ па́ сё́ ко̃сюме́, и́ль дегажэ́ ю́н фюме́ епэ́с, а́кр, сюспэ́кт…",
+      "translation": "не хотело гореть, оно давало густой, едкий, подозрительный дым…",
+      "explanation": "Ne voulait pas se consumer — «не хотело гореть» (о белье); une fumée épaisse, âcre, suspecte — «густой, едкий, подозрительный дым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Mon Dieu, murmura Nini alarmée, on va se demander ce que nous faisons…",
+      "pronunciation": "— мо́̃ дьё́, мюрмюра́ нини́ аларме́, о́̃ ва́ сё́ дёма̃де́ сё́ кё́ ну́ фёзо́̃…",
+      "translation": "— Боже мой, — прошептала встревоженная Нини, — подумают, что мы тут делаем…",
+      "explanation": "Mon Dieu — «Боже мой»; on va se demander — «начнут спрашивать себя» (aller + инфинитив); ce que nous faisons — «что мы делаем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Elle s’arrêta, indécise, cessant d’attiser le feu.",
+      "pronunciation": "э́ль сарета́, э̃деси́з, сеса́̃ датизе́ лё́ фё́.",
+      "translation": "Она остановилась, не зная, что делать, перестав раздувать огонь.",
+      "explanation": "Elle s’arrêta, indécise — «она остановилась в нерешительности» (passé simple); cessant d’attiser le feu — «переставая раздувать огонь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Mais Beaumôme était l’homme des décisions promptes. Il arracha du fourneau le paquet de linge,",
+      "pronunciation": "мэ́ бомо́м этэ́ ло́м дэ́ десизьо́̃ про́̃пт. и́ль араша́ дю́ фурно́ лё́ пакэ́ дё́ ле́̃ж,",
+      "translation": "Но Бомом был человеком быстрых решений. Он выхватил из печки свёрток с бельём,",
+      "explanation": "L’homme des décisions promptes — «человек быстрых решений»; il arracha du fourneau le paquet — «он вырвал из печки свёрток».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "le jeta sur le carreau de la pièce,",
+      "pronunciation": "лё́ жёта́ сю́р лё́ каро́ дё́ ла́ пьэ́с,",
+      "translation": "бросил его на пол комнаты,",
+      "explanation": "Le jeta sur le carreau de la pièce — «бросил на пол комнаты» (carreau — плитка пола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "s’empara d’une toile grise qu’il venait de trouver dans un coin,",
+      "pronunciation": "са̃пара́ дю́н туа́ль гри́з ки́ль вёнэ́ дё́ труве́ да́̃ э́̃ куэ́̃,",
+      "translation": "схватил серый холст, который только что нашёл в углу,",
+      "explanation": "S’empara d’une toile grise — «схватил серый холст»; qu’il venait de trouver — «который только что нашёл» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "fit un volumineux ballot du tout.",
+      "pronunciation": "фи́ э́̃ волюминё́ бало́ дю́ ту́.",
+      "translation": "сделал из всего объёмистый узел.",
+      "explanation": "Fit un volumineux ballot du tout — «сделал из всего объёмистый узел» (ballot — узел, тюк).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Qu’est-ce que tu comptes faire ? interrogea Nini…",
+      "pronunciation": "— кэ́ск кё́ тю́ ко́̃т фэ́р ? э̃терожа́ нини́…",
+      "translation": "— Что ты собираешься делать? — спросила Нини…",
+      "explanation": "Qu’est-ce que tu comptes faire ? — «что ты собираешься делать?» (разговорное); interrogea Nini — «спросила Нини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Beaumôme expliqua :",
+      "pronunciation": "бомо́м эксплика́ :",
+      "translation": "Бомом объяснил:",
+      "explanation": "Beaumôme expliqua — «Бомом объяснил» (passé simple); двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Je vais aller foutre tout cela quelque part… ailleurs…",
+      "pronunciation": "— жё́ вэ́ але́ фу́тр ту́ сёла́ кэ́лк па́р… айё́р…",
+      "translation": "— Я пойду выбрасывать всё это куда-нибудь… в другое место…",
+      "explanation": "Je vais aller foutre — «я пойду выброшу» (foutre — грубое слово); quelque part… ailleurs — «куда-нибудь… в другое место».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "dans un égout, un terrain vague, ou peut-être bien",
+      "pronunciation": "да́̃ э́̃ егу́, э́̃ тэрэ́̃ ва́г, у́ пётэ́тр бье́̃",
+      "translation": "в канализацию, на пустырь или, может быть,",
+      "explanation": "Dans un égout, un terrain vague — «в канализацию, на пустырь»; ou peut-être bien — «или, может быть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "du haut du pont de Londres au milieu de la Tamise…",
+      "pronunciation": "дю́ о́ дю́ по́̃ дё́ ло́̃др о́ мильё́ дё́ ла́ тами́з…",
+      "translation": "с Лондонского моста посреди Темзы…",
+      "explanation": "Du haut du pont de Londres — «с высоты Лондонского моста»; au milieu de la Tamise — «посреди Темзы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Quand cela ?",
+      "pronunciation": "— ка́̃ сёла́ ?",
+      "translation": "— Когда?",
+      "explanation": "Quand cela ? — «когда именно?» (короткая реплика Нини).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Beaumôme avait déjà chargé le paquet sur son épaule :",
+      "pronunciation": "бомо́м авэ́ дежа́ шарже́ лё́ пакэ́ сю́р со́̃ епо́ль :",
+      "translation": "Бомом уже взвалил свёрток на плечо:",
+      "explanation": "Avait déjà chargé le paquet sur son épaule — «уже взвалил свёрток на плечо» (plus-que-parfait); двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ailleurs": [
+      "айё́р",
+      "в другое место"
+    ],
+    "alarmée": [
+      "аларме́",
+      "встревоженная"
+    ],
+    "aller": [
+      "але́",
+      "идти"
+    ],
+    "arracha": [
+      "араша́",
+      "вырвал"
+    ],
+    "au": [
+      "о́",
+      "à + le; в, на"
+    ],
+    "avais": [
+      "авэ́",
+      "имела"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "ballot": [
+      "бало́",
+      "узел"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bourrer": [
+      "буре́",
+      "набивать"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "carreau": [
+      "каро́",
+      "плитка пола"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та"
+    ],
+    "cessant": [
+      "сеса́̃",
+      "переставая"
+    ],
+    "chargé": [
+      "шарже́",
+      "взвалил"
+    ],
+    "coin": [
+      "куэ́̃",
+      "угол"
+    ],
+    "comptes": [
+      "ко́̃т",
+      "собираешься"
+    ],
+    "consumer": [
+      "ко̃сюме́",
+      "сгорать"
+    ],
+    "cuisine": [
+      "кюизи́н",
+      "кухня"
+    ],
+    "d'attiser": [
+      "датизе́",
+      "de + attiser; раздувать"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "спрашивать"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devenir": [
+      "дёвни́р",
+      "стать"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть"
+    ],
+    "draps": [
+      "дра́",
+      "простыни"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décisions": [
+      "десизьо́̃",
+      "решения"
+    ],
+    "dégageait": [
+      "дегажэ́",
+      "выделяло"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "dépit": [
+      "депи́",
+      "вопреки; en dépit de — несмотря на"
+    ],
+    "détruire": [
+      "детрюи́р",
+      "уничтожить"
+    ],
+    "efforts": [
+      "эфо́р",
+      "усилия"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfermés": [
+      "а̃фэрме́",
+      "заперлись"
+    ],
+    "espérait": [
+      "эспэрэ́",
+      "надеялся"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expliqua": [
+      "эксплика́",
+      "объяснил"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisons": [
+      "фёзо́̃",
+      "делаем"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "faut": [
+      "фо́",
+      "надо"
+    ],
+    "feu": [
+      "фё́",
+      "огонь"
+    ],
+    "fit": [
+      "фи́",
+      "сделал"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; à la fois — одновременно"
+    ],
+    "fourneau": [
+      "фурно́",
+      "печка"
+    ],
+    "foutre": [
+      "фу́тр",
+      "выбросить (груб.)"
+    ],
+    "fumée": [
+      "фюме́",
+      "дым"
+    ],
+    "grise": [
+      "гри́з",
+      "серая"
+    ],
+    "haut": [
+      "о́",
+      "верх"
+    ],
+    "humide": [
+      "юми́д",
+      "влажное"
+    ],
+    "il": [
+      "и́ль",
+      "он; оно"
+    ],
+    "ils": [
+      "и́ль",
+      "они"
+    ],
+    "indécise": [
+      "э̃деси́з",
+      "нерешительная"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросила"
+    ],
+    "j'ai": [
+      "же́",
+      "я имею"
+    ],
+    "j'y": [
+      "жи́",
+      "je + y; я об этом"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeta": [
+      "жёта́",
+      "бросил"
+    ],
+    "jour": [
+      "жу́р",
+      "день; un jour — когда-нибудь"
+    ],
+    "juste": [
+      "жю́ст",
+      "верно"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш, хулиган"
+    ],
+    "l'homme": [
+      "ло́м",
+      "l’ + homme; человек"
+    ],
+    "l'énorme": [
+      "лено́рм",
+      "l’ + énorme; огромное"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "londres": [
+      "ло́̃др",
+      "Лондон"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "maladroits": [
+      "маладруа́",
+      "неловкие"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "milieu": [
+      "мильё́",
+      "середина"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "прошептала"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "observa": [
+      "опсэрва́",
+      "заметила"
+    ],
+    "on": [
+      "о́̃",
+      "мы; кто-то"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "paquet": [
+      "пакэ́",
+      "свёрток"
+    ],
+    "part": [
+      "па́р",
+      "место; quelque part — куда-нибудь"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pensé": [
+      "па̃се́",
+      "подумала"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "plus": [
+      "плю́",
+      "больше; au plus vite — как можно скорее"
+    ],
+    "pont": [
+      "по́̃",
+      "мост"
+    ],
+    "pressés": [
+      "прэсе́",
+      "торопились"
+    ],
+    "probablement": [
+      "пробабльма́̃",
+      "вероятно"
+    ],
+    "promptes": [
+      "про́̃пт",
+      "быстрые"
+    ],
+    "prétendaient": [
+      "претадэ́",
+      "собирались"
+    ],
+    "qu'est-ce": [
+      "кэ́ск",
+      "что"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; которую он"
+    ],
+    "qu'ils": [
+      "ки́ль",
+      "que + ils; которое они"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "quantité": [
+      "катите́",
+      "количество"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-то"
+    ],
+    "s'arrêta": [
+      "сарета́",
+      "остановилась"
+    ],
+    "s'effectuait": [
+      "сэфэктюэ́",
+      "se + effectuait; осуществлялась"
+    ],
+    "s'efforçaient": [
+      "сэфорсэ́",
+      "старались"
+    ],
+    "s'empara": [
+      "са̃пара́",
+      "схватил"
+    ],
+    "s'étaient": [
+      "сетэ́",
+      "se + étaient; (они) были"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "suspecte": [
+      "сюспэ́кт",
+      "подозрительный"
+    ],
+    "tamise": [
+      "тами́з",
+      "Темза"
+    ],
+    "terrain": [
+      "тэрэ́̃",
+      "участок"
+    ],
+    "tirage": [
+      "тира́ж",
+      "тяга"
+    ],
+    "toile": [
+      "туа́ль",
+      "холст"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "trouver": [
+      "труве́",
+      "найти"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va": [
+      "ва́",
+      "собирается"
+    ],
+    "vague": [
+      "ва́г",
+      "пустой; terrain vague — пустырь"
+    ],
+    "vais": [
+      "вэ́",
+      "иду"
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что"
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "volumineux": [
+      "волюминё́",
+      "объёмистый"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотело"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "âcre": [
+      "а́кр",
+      "едкий"
+    ],
+    "égout": [
+      "егу́",
+      "канализация"
+    ],
+    "épaisse": [
+      "епэ́с",
+      "густой"
+    ],
+    "épaule": [
+      "епо́ль",
+      "плечо"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "maîtresse",
+      "pronunciation": "мэтрэ́с",
+      "translation": "любовница",
+      "reversePrompt": "Любовница, хозяйка; существительное женского рода, единственное число.",
+      "reverseAnswer": "maîtresse"
+    },
+    {
+      "original": "fourneau",
+      "pronunciation": "фурно́",
+      "translation": "печка",
+      "reversePrompt": "Печка, плита; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fourneau"
+    },
+    {
+      "original": "maladroits",
+      "pronunciation": "маладруа́",
+      "translation": "неловкие",
+      "reversePrompt": "Неловкие, неуклюжие; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "maladroits"
+    },
+    {
+      "original": "âcre",
+      "pronunciation": "а́кр",
+      "translation": "едкий",
+      "reversePrompt": "Едкий, резкий; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "âcre"
+    },
+    {
+      "original": "indécise",
+      "pronunciation": "э̃деси́з",
+      "translation": "нерешительная",
+      "reversePrompt": "Нерешительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "indécise"
+    },
+    {
+      "original": "pressés",
+      "pronunciation": "прэсе́",
+      "translation": "торопливые",
+      "reversePrompt": "Торопливые, спешащие; причастие мужского рода, множественное число.",
+      "reverseAnswer": "pressés"
+    },
+    {
+      "original": "ballot",
+      "pronunciation": "бало́",
+      "translation": "узел",
+      "reversePrompt": "Узел, тюк; существительное мужского рода, единственное число.",
+      "reverseAnswer": "ballot"
+    },
+    {
+      "original": "égout",
+      "pronunciation": "егу́",
+      "translation": "канализация",
+      "reversePrompt": "Канализация, сточная труба; существительное мужского рода, единственное число.",
+      "reverseAnswer": "égout"
+    },
+    {
+      "original": "carreau",
+      "pronunciation": "каро́",
+      "translation": "плитка",
+      "reversePrompt": "Плитка, пол из плиток; существительное мужского рода, единственное число.",
+      "reverseAnswer": "carreau"
+    },
+    {
+      "original": "tirage",
+      "pronunciation": "тира́ж",
+      "translation": "тяга",
+      "reversePrompt": "Тяга в печи; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tirage"
+    }
+  ],
+  "editorialExceptions": []
+}
