@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch024",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/24-la-capture-de-beaumome.fr.md",
+    "sha256": "ebb79aa0218b9178c5f1e245a6953738f411a035bd01f73d2fbb0c2f4899be92",
+    "start": 2782,
+    "end": 4089
+  },
+  "connectionNotes": [
+    "décédée, feignait-on de croire à la suite d’une fièvre d’un caractère épidémique peut-être.",
+    "Puis, c’étaient des fleurs qu’on avait apportées :",
+    "devaient effectuer la mise en bière, étaient venus y déposer un cercueil…",
+    "Nini, superstitieuse malgré tout, inquiète, ne voulait pas non plus passer la nuit à côté de cette boîte oblongue qui demeurait ouverte et béante, paraissant immense dans la petite pièce.",
+    "Соседки приносят цветы и обряжают покойную, а Нини, оставшись одна, сортирует вещи Франсуазы. С наступлением ночи ей становится страшно оставаться наедине со своей жертвой, а в соседней комнате уже стоит приготовленный гроб."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Puis, c’étaient des fleurs qu’on avait apportées :",
+      "pronunciation": "пюи́, сетэ́ дэ́ флё́р ко́̃ авэ́ апорте́ :",
+      "translation": "Затем принесли цветы:",
+      "explanation": "Puis, c’étaient des fleurs — «затем это были цветы» (c’étaient + существительное); qu’on avait apportées — «которые принесли» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "les voisines étaient intervenues, s’offrant à faire la toilette de la morte,",
+      "pronunciation": "лэ́ вуази́н этэ́ э̃тэрвёню́, софра́̃ а́ фэ́р ла́ туале́т дё́ ла́ мо́рт,",
+      "translation": "соседки вмешались, вызвавшись обрядить покойную,",
+      "explanation": "Les voisines étaient intervenues — «соседки вмешались» (plus-que-parfait); s’offrant à faire la toilette — «вызываясь обрядить».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et Nini avait consenti…",
+      "pronunciation": "э́ нини́ авэ́ ко̃са̃ти́…",
+      "translation": "и Нини согласилась…",
+      "explanation": "Nini avait consenti — «Нини согласилась» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Pendant qu’on y procédait, la soi-disant amie de Françoise Lemercier",
+      "pronunciation": "па̃да́̃ ко́̃ и́ просэдэ́, ла́ суадиза́̃ ами́ дё́ франсуа́з лёмэрсье́",
+      "translation": "Пока этим занимались, так называемая подруга Франсуазы Лемерсье",
+      "explanation": "Pendant qu’on y procédait — «пока этим занимались» (y — «к этому»); la soi-disant amie — «так называемая подруга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "s’était retirée dans une pièce voisine",
+      "pronunciation": "сэтэ́ рётире́ да́̃ ю́н пьэ́с вуази́н",
+      "translation": "удалилась в соседнюю комнату,",
+      "explanation": "S’était retirée dans une pièce voisine — «удалилась в соседнюю комнату» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "où on avait entassé pêle-mêle la plupart des objets,",
+      "pronunciation": "у́ о́̃ авэ́ а̃тасе́ пэлмэ́ль ла́ плюпа́р дэ́ обже́,",
+      "translation": "куда как попало свалили большую часть вещей,",
+      "explanation": "Où on avait entassé pêle-mêle — «куда как попало свалили»; la plupart des objets — «большую часть вещей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "des linges, des vêtements qui avaient servi à la défunte",
+      "pronunciation": "дэ́ ле́̃ж, дэ́ вэтма́̃ ки́ авэ́ сэрви́ а́ ла́ дефэ́̃т",
+      "translation": "белья, одежды, которыми пользовалась покойная",
+      "explanation": "Des linges, des vêtements qui avaient servi — «бельё, одежду, которые служили»; la défunte — «покойная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "pendant les derniers jours de son existence.",
+      "pronunciation": "па̃да́̃ лэ́ дэрнье́ жу́р дё́ со́̃ эгзиста́̃с.",
+      "translation": "в последние дни своей жизни.",
+      "explanation": "Pendant les derniers jours de son existence — «в последние дни её жизни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Avec un soin minutieux, Nini tria ces objets, en fit plusieurs paquets.",
+      "pronunciation": "авэ́к э́̃ суэ́̃ минюсьё́, нини́ трия́ сэ́ обже́, а́̃ фи́ плюзьё́р пакэ́.",
+      "translation": "С тщательной аккуратностью Нини рассортировала эти вещи, сделала несколько свёртков.",
+      "explanation": "Avec un soin minutieux — «с тщательной аккуратностью»; tria — «рассортировала» (passé simple); en fit plusieurs paquets — «сделала из них несколько свёртков».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Ce travail était si absorbant qu’elle s’y adonnait encore longtemps",
+      "pronunciation": "сё́ трава́й этэ́ си́ апсорба́̃ кэ́ль си́ адонэ́ а̃ко́р ло̃та́̃",
+      "translation": "Эта работа так поглощала её, что она занималась ею ещё долго",
+      "explanation": "Si absorbant qu’elle s’y adonnait — «настолько поглощающая, что она ею занималась» (s’adonner à); encore longtemps — «ещё долго».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "après le départ des femmes",
+      "pronunciation": "апрэ́ лё́ депа́р дэ́ фа́м",
+      "translation": "после ухода женщин,",
+      "explanation": "Après le départ des femmes — «после ухода женщин».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qui s’étaient occupées d’installer la morte sur son lit de repos.",
+      "pronunciation": "ки́ сетэ́ окюпе́ дэ̃стале́ ла́ мо́рт сю́р со́̃ ли́ дё́ рёпо́.",
+      "translation": "которые уложили умершую на смертном ложе.",
+      "explanation": "Qui s’étaient occupées d’installer la morte — «которые занимались тем, чтобы уложить умершую»; lit de repos — «смертное ложе».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "La nuit était tombée. Nini, machinalement, avait allumé une lampe.",
+      "pronunciation": "ла́ нюи́ этэ́ то̃бе́. нини́, машинальма́̃, авэ́ алюме́ ю́н ла́̃п.",
+      "translation": "Наступила ночь. Нини машинально зажгла лампу.",
+      "explanation": "La nuit était tombée — «наступила ночь» (plus-que-parfait); machinalement — «машинально»; avait allumé — «зажгла».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Désormais elle était seule et malgré sa force de caractère,",
+      "pronunciation": "дезормэ́ э́ль этэ́ сё́ль э́ малгре́ са́ фо́рс дё́ караксэ́р,",
+      "translation": "Теперь она была одна, и, несмотря на силу характера,",
+      "explanation": "Désormais elle était seule — «теперь она была одна»; malgré sa force de caractère — «несмотря на силу характера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "elle éprouvait une vague inquiétude, elle ressentait un certain effroi",
+      "pronunciation": "э́ль епрувэ́ ю́н ва́г э̃кьетю́д, э́ль рёса̃тэ́ э́̃ сэртэ́̃ эфруа́",
+      "translation": "она испытывала смутную тревогу, ощущала некий страх",
+      "explanation": "Elle éprouvait une vague inquiétude — «она испытывала смутную тревогу»; elle ressentait un certain effroi — «ощущала некий страх».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "à l’idée qu’elle allait peut-être passer la nuit en tête à tête",
+      "pronunciation": "а́ леде́ кэ́ль алэ́ пётэ́тр пасе́ ла́ нюи́ а́̃ тэ́т а́ тэ́т",
+      "translation": "при мысли, что, возможно, проведёт ночь наедине",
+      "explanation": "À l’idée qu’elle allait… passer la nuit en tête à tête — «при мысли, что она проведёт ночь наедине» (aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "avec celle qui, désormais, dormait son dernier sommeil… avec sa victime.",
+      "pronunciation": "авэ́к сэ́ль ки́, дезормэ́, дормэ́ со́̃ дэрнье́ сомэ́й… авэ́к са́ викти́м.",
+      "translation": "с той, что теперь спала вечным сном… со своей жертвой.",
+      "explanation": "Avec celle qui… dormait son dernier sommeil — «с той, что спала вечным сном»; sa victime — «её жертва».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Rester dans la chambre de la morte ! Jamais.",
+      "pronunciation": "рэсте́ да́̃ ла́ ша́̃бр дё́ ла́ мо́рт ! жамэ́.",
+      "translation": "Оставаться в комнате покойной! Никогда.",
+      "explanation": "Rester dans la chambre de la morte — «оставаться в комнате покойной» (восклицание с инфинитивом); Jamais — «никогда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Il y avait bien une pièce voisine, une sorte de petit salon",
+      "pronunciation": "и́ль и́ авэ́ бье́̃ ю́н пьэ́с вуази́н, ю́н со́рт дё́ пёти́ сало́̃",
+      "translation": "Была, правда, соседняя комната, нечто вроде маленькой гостиной,",
+      "explanation": "Il y avait bien une pièce voisine — «была, правда, соседняя комната»; une sorte de petit salon — «нечто вроде маленькой гостиной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "où Nini se serait volontiers installée, mais elle redoutait également de s’y établir",
+      "pronunciation": "у́ нини́ сё́ сёрэ́ волонтье́ э̃стале́, мэ́ э́ль рёдутэ́ эгальма́̃ дё́ си́ этабли́р",
+      "translation": "где Нини охотно бы устроилась, но она боялась расположиться и там,",
+      "explanation": "Où Nini se serait volontiers installée — «где Нини охотно бы устроилась» (conditionnel passé); elle redoutait — «она боялась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "car, depuis une heure environ, les hommes qui, le lendemain,",
+      "pronunciation": "ка́р, дёпюи́ ю́н ё́р а̃виро́̃, лэ́ о́м ки́, лё́ ла̃дмэ́̃,",
+      "translation": "потому что уже около часа мужчины, которые на следующий день,",
+      "explanation": "Car, depuis une heure environ — «потому что уже около часа»; les hommes qui, le lendemain — «мужчины, которые на следующий день».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "devaient effectuer la mise en bière, étaient venus y déposer un cercueil…",
+      "pronunciation": "дёвэ́ эфэктюе́ ла́ ми́з а́̃ бье́р, этэ́ вёню́ и́ депозе́ э́̃ сэркё́й…",
+      "translation": "должны были положить тело в гроб, принесли туда и поставили гроб…",
+      "explanation": "Devaient effectuer la mise en bière — «должны были положить тело в гроб»; étaient venus y déposer un cercueil — «пришли и поставили там гроб»; конец абзаца.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "absorbant": [
+      "апсорба́̃",
+      "поглощающий"
+    ],
+    "adonnait": [
+      "адонэ́",
+      "предавалась"
+    ],
+    "allait": [
+      "алэ́",
+      "собиралась"
+    ],
+    "allumé": [
+      "алюме́",
+      "зажгла"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "apportées": [
+      "апорте́",
+      "принесённые"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне"
+    ],
+    "bière": [
+      "бье́р",
+      "гроб"
+    ],
+    "c'étaient": [
+      "сетэ́",
+      "c’ + étaient; это были"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "caractère": [
+      "караксэ́р",
+      "характер"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та"
+    ],
+    "cercueil": [
+      "сэркё́й",
+      "гроб"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "некоторый"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "consenti": [
+      "ко̃са̃ти́",
+      "согласилась"
+    ],
+    "d'installer": [
+      "дэ̃стале́",
+      "de + installer; уложить"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "уже"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "derniers": [
+      "дэрнье́",
+      "последние"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "devaient": [
+      "дёвэ́",
+      "должны были"
+    ],
+    "dormait": [
+      "дормэ́",
+      "спала"
+    ],
+    "défunte": [
+      "дефэ́̃т",
+      "покойная"
+    ],
+    "départ": [
+      "депа́р",
+      "уход"
+    ],
+    "déposer": [
+      "депозе́",
+      "поставить"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "effectuer": [
+      "эфэктюе́",
+      "выполнить"
+    ],
+    "effroi": [
+      "эфруа́",
+      "страх"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "из этого"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entassé": [
+      "а̃тасе́",
+      "свалили"
+    ],
+    "environ": [
+      "а̃виро́̃",
+      "около"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "existence": [
+      "эгзиста́̃с",
+      "существование"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fit": [
+      "фи́",
+      "сделала"
+    ],
+    "fleurs": [
+      "флё́р",
+      "цветы"
+    ],
+    "force": [
+      "фо́рс",
+      "сила"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "hommes": [
+      "о́м",
+      "мужчины"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "inquiétude": [
+      "э̃кьетю́д",
+      "тревога"
+    ],
+    "installée": [
+      "э̃стале́",
+      "устроилась бы"
+    ],
+    "intervenues": [
+      "э̃тэрвёню́",
+      "вмешались"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "l'idée": [
+      "леде́",
+      "l’ + idée; мысль"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lampe": [
+      "ла́̃п",
+      "лампа"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lendemain": [
+      "ла̃дмэ́̃",
+      "на следующий день"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "linges": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "lit": [
+      "ли́",
+      "постель"
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго"
+    ],
+    "machinalement": [
+      "машинальма́̃",
+      "машинально"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malgré": [
+      "малгре́",
+      "несмотря на"
+    ],
+    "minutieux": [
+      "минюсьё́",
+      "тщательный"
+    ],
+    "mise": [
+      "ми́з",
+      "помещение; mise en bière — укладка в гроб"
+    ],
+    "morte": [
+      "мо́рт",
+      "умершая"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "objets": [
+      "обже́",
+      "вещи"
+    ],
+    "occupées": [
+      "окюпе́",
+      "занимались"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paquets": [
+      "пакэ́",
+      "свёртки"
+    ],
+    "passer": [
+      "пасе́",
+      "провести"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "пока; в течение"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "возможно"
+    ],
+    "pièce": [
+      "пьэ́с",
+      "комната"
+    ],
+    "plupart": [
+      "плюпа́р",
+      "большинство"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "procédait": [
+      "просэдэ́",
+      "приступали"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pêle-mêle": [
+      "пэлмэ́ль",
+      "как попало"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; которые"
+    ],
+    "qui": [
+      "ки́",
+      "которые"
+    ],
+    "redoutait": [
+      "рёдутэ́",
+      "боялась"
+    ],
+    "repos": [
+      "рёпо́",
+      "покой; lit de repos — смертное ложе"
+    ],
+    "ressentait": [
+      "рёса̃тэ́",
+      "ощущала"
+    ],
+    "rester": [
+      "рэсте́",
+      "оставаться"
+    ],
+    "retirée": [
+      "рётире́",
+      "удалилась"
+    ],
+    "s'offrant": [
+      "софра́̃",
+      "вызываясь"
+    ],
+    "s'y": [
+      "си́",
+      "se + y; (занималась) этим"
+    ],
+    "s'étaient": [
+      "сетэ́",
+      "se + étaient; (они) были"
+    ],
+    "s'était": [
+      "сэтэ́",
+      "se + était; (она) была"
+    ],
+    "sa": [
+      "са́",
+      "её"
+    ],
+    "salon": [
+      "сало́̃",
+      "гостиная"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serait": [
+      "сёрэ́",
+      "была бы"
+    ],
+    "servi": [
+      "сэрви́",
+      "служили"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "soi-disant": [
+      "суадиза́̃",
+      "так называемая"
+    ],
+    "soin": [
+      "суэ́̃",
+      "тщательность"
+    ],
+    "sommeil": [
+      "сомэ́й",
+      "сон"
+    ],
+    "son": [
+      "со́̃",
+      "её"
+    ],
+    "sorte": [
+      "со́рт",
+      "род"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "toilette": [
+      "туале́т",
+      "туалет, обряжание"
+    ],
+    "tombée": [
+      "то̃бе́",
+      "наступила"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "tria": [
+      "трия́",
+      "рассортировала"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова; tête à tête — с глазу на глаз"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vague": [
+      "ва́г",
+      "смутное"
+    ],
+    "venus": [
+      "вёню́",
+      "пришли"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "voisine": [
+      "вуази́н",
+      "соседняя"
+    ],
+    "voisines": [
+      "вуази́н",
+      "соседки"
+    ],
+    "volontiers": [
+      "волонтье́",
+      "охотно"
+    ],
+    "vêtements": [
+      "вэтма́̃",
+      "одежда"
+    ],
+    "y": [
+      "и́",
+      "к этому"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "également": [
+      "эгальма́̃",
+      "также"
+    ],
+    "éprouvait": [
+      "епрувэ́",
+      "испытывала"
+    ],
+    "établir": [
+      "этабли́р",
+      "расположиться"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "toilette",
+      "pronunciation": "туале́т",
+      "translation": "обряжение",
+      "reversePrompt": "Обряжение, туалет умершей; существительное женского рода, единственное число.",
+      "reverseAnswer": "toilette"
+    },
+    {
+      "original": "entassé",
+      "pronunciation": "а̃тасе́",
+      "translation": "свалили",
+      "reversePrompt": "Свалили, нагромоздили; причастие мужского рода, единственное число.",
+      "reverseAnswer": "entassé"
+    },
+    {
+      "original": "minutieux",
+      "pronunciation": "минюсьё́",
+      "translation": "тщательный",
+      "reversePrompt": "Тщательный, скрупулёзный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "minutieux"
+    },
+    {
+      "original": "absorbant",
+      "pronunciation": "апсорба́̃",
+      "translation": "поглощающий",
+      "reversePrompt": "Поглощающий, отнимающий всё время; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "absorbant"
+    },
+    {
+      "original": "adonnait",
+      "pronunciation": "адонэ́",
+      "translation": "предавалась",
+      "reversePrompt": "Предавалась, занималась; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "adonnait"
+    },
+    {
+      "original": "inquiétude",
+      "pronunciation": "э̃кьетю́д",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, беспокойство; существительное женского рода, единственное число.",
+      "reverseAnswer": "inquiétude"
+    },
+    {
+      "original": "effroi",
+      "pronunciation": "эфруа́",
+      "translation": "страх",
+      "reversePrompt": "Страх, ужас; существительное мужского рода, единственное число.",
+      "reverseAnswer": "effroi"
+    },
+    {
+      "original": "redoutait",
+      "pronunciation": "рёдутэ́",
+      "translation": "боялась",
+      "reversePrompt": "Боялась, опасалась; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "redoutait"
+    },
+    {
+      "original": "lampe",
+      "pronunciation": "ла́̃п",
+      "translation": "лампа",
+      "reversePrompt": "Лампа; существительное женского рода, единственное число.",
+      "reverseAnswer": "lampe"
+    },
+    {
+      "original": "cercueil",
+      "pronunciation": "сэркё́й",
+      "translation": "гроб",
+      "reversePrompt": "Гроб; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cercueil"
+    }
+  ],
+  "editorialExceptions": []
+}
