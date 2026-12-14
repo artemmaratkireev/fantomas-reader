@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 0,
+    "end": 1226
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Deux heures.",
+    "n’était pas la seule préoccupation qui hantait le cerveau de Juve.",
+    "Garrick et le policeman, en présence du gardien, s’étaient salués presque cordialement, affectant de se donner l’un à l’autre leurs qualifications officielles.",
+    "У Жюва есть два часа. Он оставляет группу, уводящую Бомома, едет в тюрьму и надевает форму полисмена. Со стороны кажется, что он просто спешит на пост при заключённом Гаррике, но на самом деле ему нужно поговорить с Фантомасом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Deux heures.",
+      "pronunciation": "дё́ ё́р.",
+      "translation": "Два часа.",
+      "explanation": "Deux heures — «два часа» (короткая фраза-ремарка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Juve avait deux heures devant lui.",
+      "pronunciation": "жю́в авэ́ дё́ ё́р дёва́̃ люи́.",
+      "translation": "У Жюва было два часа в запасе.",
+      "explanation": "Avait deux heures devant lui — «у него было два часа впереди» (devant lui — «перед ним»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "À peine s’était-il écarté du petit groupe qui entraînait Beaumôme,",
+      "pronunciation": "а́ пэ́н сэтэти́ль екарте́ дю́ пёти́ гру́п ки́ а̃трэнэ́ бомо́м,",
+      "translation": "Едва он отошёл от небольшой группы, уводившей Бомома,",
+      "explanation": "À peine… que — «едва… как» (с инверсией: s’était-il écarté); du petit groupe — «от небольшой группы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que le policier sautait dans un taxi et se faisait conduire à la prison.",
+      "pronunciation": "кё́ лё́ полисье́ сотэ́ да́̃ э́̃ такси́ э́ сё́ фёзэ́ ко̃дюи́р а́ ла́ призо́̃.",
+      "translation": "как полицейский сел в такси и велел отвезти его в тюрьму.",
+      "explanation": "Se faisait conduire — «велел отвезти себя» (se faire + инфинитив, imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Ce que Juve voulait tenter était assurément bien extraordinaire, presque invraisemblable,",
+      "pronunciation": "сё́ кё́ жю́в вулэ́ та̃те́ этэ́ асюрема́̃ бье́̃ экстраордине́р, прэ́ск э̃врэса̃бла́бль,",
+      "translation": "То, что Жюв собирался предпринять, было несомненно необыкновенно, почти невероятно,",
+      "explanation": "Ce que Juve voulait tenter — «то, что Жюв собирался предпринять»; presque invraisemblable — «почти невероятно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "car il était tout frémissant lorsque dans la petite chambre qui lui était réservée",
+      "pronunciation": "ка́р и́ль этэ́ ту́ фремиса́̃ лорскё́ да́̃ ла́ пёти́т ша́̃бр ки́ люи́ этэ́ резерве́",
+      "translation": "ведь он весь дрожал, когда в маленькой комнате, отведённой ему",
+      "explanation": "Tout frémissant — «весь дрожащий»; la chambre qui lui était réservée — «комната, отведённая ему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dans le pavillon précédant le greffe,",
+      "pronunciation": "да́̃ лё́ павийо́̃ преседа́̃ лё́ грэ́ф,",
+      "translation": "во флигеле перед канцелярией,",
+      "explanation": "Le pavillon précédant le greffe — «флигель перед канцелярией суда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "il revêtit son uniforme de policeman.",
+      "pronunciation": "и́ль рёвэти́ со́̃ юнифо́рм дё́ полисма́н.",
+      "translation": "надевал форму полисмена.",
+      "explanation": "Il revêtit son uniforme — «он надел форму» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Quel pouvait donc être le but que poursuivait cet homme ?",
+      "pronunciation": "кэ́ль пувэ́ до́̃к э́тр лё́ бю́т кё́ пурсюивэ́ сэ́т о́м ?",
+      "translation": "Какова же могла быть цель, которую преследовал этот человек?",
+      "explanation": "Quel pouvait donc être le but — «какова же могла быть цель» (donc — усиление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et pourquoi mettait-il, une fois habillé, un tel empressement,",
+      "pronunciation": "э́ пуркуа́ мэтэти́ль, ю́н фуа́ абийе́, э́̃ тэ́ль а̃прэсма́̃,",
+      "translation": "и почему, уже одетый, он с таким рвением,",
+      "explanation": "Mettait-il… un tel empressement — «проявлял ли он такое рвение» (инверсия); une fois habillé — «уже одевшись».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "une hâte fébrile à traverser la cour,",
+      "pronunciation": "ю́н а́т фебри́ль а́ траверсе́ ла́ ку́р,",
+      "translation": "с лихорадочной поспешностью пересекал двор,",
+      "explanation": "Une hâte fébrile — «лихорадочная спешка»; traverser la cour — «пересечь двор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "à faire constater sa présence au bureau des gardiens-chefs,",
+      "pronunciation": "а́ фэ́р ко̃стате́ са́ преза́̃с о́ бюро́ дэ́ гардьэ̃-шэ́ф,",
+      "translation": "чтобы отметиться в конторе старших надзирателей",
+      "explanation": "Faire constater sa présence — «отметиться, засвидетельствовать присутствие»; gardiens-chefs — «старшие надзиратели».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et à se diriger vers la cellule de Tom Bob ?",
+      "pronunciation": "э́ а́ сё́ дижире́ вэ́р ла́ сэлю́ль дё́ то́м бо́б ?",
+      "translation": "и направиться в камеру Тома Боба?",
+      "explanation": "Se diriger vers la cellule — «направиться к камере».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Cela tenait tout simplement à ce que Juve, ou pour mieux dire le policeman 416,",
+      "pronunciation": "сёла́ тёнэ́ ту́ сэ̃пльма́̃ а́ сё́ кё́ жю́в, у́ пу́р мьё́ ди́р лё́ полисма́н катрса̃сэ́з,",
+      "translation": "Всё объяснялось просто: Жюв, или, вернее, полисмен 416,",
+      "explanation": "Cela tenait à ce que — «дело было в том, что»; pour mieux dire — «вернее сказать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "était de service auprès du prisonnier Garrick,",
+      "pronunciation": "этэ́ дё́ сэрви́с опрэ́ дю́ присонье́ гари́к,",
+      "translation": "нёс службу при заключённом Гаррике,",
+      "explanation": "Être de service auprès de — «нести службу при».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et qu’il était plus que temps de rejoindre son poste.",
+      "pronunciation": "э́ ки́ль этэ́ плю́ кё́ та́̃ дё́ рёжуэ́̃др со́̃ по́ст.",
+      "translation": "и пора было возвращаться на пост.",
+      "explanation": "Il était plus que temps de — «было давно пора» (plus que temps); rejoindre son poste — «вернуться на пост».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Telle était du moins l’opinion qu’auraient pu avoir la plupart des gens,",
+      "pronunciation": "тэ́ль этэ́ дю́ муа́̃ лопиньо́̃ коре́ пю́ авуа́р ла́ плюпа́р дэ́ жа́̃,",
+      "translation": "Так, во всяком случае, мог бы думать почти всякий,",
+      "explanation": "Telle était du moins l’opinion — «таково, по крайней мере, было мнение»; qu’auraient pu avoir — «которое могли бы иметь» (conditionnel passé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "en voyant le policeman se dépêcher à travers les couloirs.",
+      "pronunciation": "а́̃ вуая́̃ лё́ полисма́н сё́ депеше́ а́ траве́р лэ́ кулуа́р.",
+      "translation": "видя, как полисмен спешит по коридорам.",
+      "explanation": "En voyant le policeman se dépêcher — «видя, как полисмен спешит» (voir + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Mais quiconque aurait entendu la conversation",
+      "pronunciation": "мэ́ кико́̃к орэ́ а̃та̃дю́ ла́ ко̃вэрсасьо́̃",
+      "translation": "Но любой, кто услышал бы разговор,",
+      "explanation": "Quiconque aurait entendu — «всякий, кто услышал бы» (conditionnel passé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "qu’il engageait quelques instants après avec le détenu,",
+      "pronunciation": "ки́ль а̃гажэ́ кэ́лк э̃ста́̃ апрэ́ авэ́к лё́ детёню́,",
+      "translation": "который он вёл спустя несколько мгновений с узником,",
+      "explanation": "Engageait la conversation — «вёл, завязывал разговор»; le détenu — «заключённый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "aurait estimé que le souci d’être à l’heure",
+      "pronunciation": "орэ́ естиме́ кё́ лё́ суси́ дэ́тр а́ лё́р",
+      "translation": "счёл бы, что забота прийти вовремя",
+      "explanation": "Aurait estimé que — «счёл бы, что»; le souci d’être à l’heure — «забота прийти вовремя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "n’était pas la seule préoccupation qui hantait le cerveau de Juve.",
+      "pronunciation": "нетэ́ па́ ла́ сё́ль преокюпасьо́̃ ки́ а̃тэ́ лё́ сэрво́ дё́ жю́в.",
+      "translation": "не была единственной мыслью, занимавшей голову Жюва.",
+      "explanation": "N’était pas la seule préoccupation — «не была единственной заботой»; hantait le cerveau — «занимала, преследовала мозг».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assurément": [
+      "асюрема́̃",
+      "несомненно"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auprès": [
+      "опрэ́",
+      "при"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "весьма"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "bureau": [
+      "бюро́",
+      "контора"
+    ],
+    "but": [
+      "бю́т",
+      "цель"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "то; этот"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "cerveau": [
+      "сэрво́",
+      "мозг"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната"
+    ],
+    "conduire": [
+      "ко̃дюи́р",
+      "отвезти"
+    ],
+    "constater": [
+      "ко̃стате́",
+      "засвидетельствовать"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "couloirs": [
+      "кулуа́р",
+      "коридоры"
+    ],
+    "cour": [
+      "ку́р",
+      "двор"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "diriger": [
+      "дижире́",
+      "направиться"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dépêcher": [
+      "депеше́",
+      "спешить"
+    ],
+    "détenu": [
+      "детёню́",
+      "заключённый"
+    ],
+    "empressement": [
+      "а̃прэсма́̃",
+      "рвение"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "engageait": [
+      "а̃гажэ́",
+      "завязывал"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "услышал"
+    ],
+    "entraînait": [
+      "а̃трэнэ́",
+      "уводил"
+    ],
+    "estimé": [
+      "естиме́",
+      "счёл бы"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraordinaire": [
+      "экстраордине́р",
+      "необыкновенный"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "frémissant": [
+      "фремиса́̃",
+      "дрожащий"
+    ],
+    "fébrile": [
+      "фебри́ль",
+      "лихорадочная"
+    ],
+    "gardiens-chefs": [
+      "гардьэ̃-шэ́ф",
+      "старшие надзиратели"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "gens": [
+      "жа́̃",
+      "люди"
+    ],
+    "greffe": [
+      "грэ́ф",
+      "канцелярия суда"
+    ],
+    "groupe": [
+      "гру́п",
+      "группа"
+    ],
+    "habillé": [
+      "абийе́",
+      "одетый"
+    ],
+    "hantait": [
+      "а̃тэ́",
+      "преследовал"
+    ],
+    "heures": [
+      "ё́р",
+      "часы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hâte": [
+      "а́т",
+      "спешка"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "invraisemblable": [
+      "э̃врэса̃бла́бль",
+      "невероятный"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час; à l’heure — вовремя"
+    ],
+    "l'opinion": [
+      "лопиньо́̃",
+      "l’ + opinion; мнение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mettait-il": [
+      "мэтэти́ль",
+      "ставил ли он"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "moins": [
+      "муа́̃",
+      "менее; du moins — по крайней мере"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pavillon": [
+      "павийо́̃",
+      "флигель"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "plupart": [
+      "плюпа́р",
+      "большинство"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "poste": [
+      "по́ст",
+      "пост"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "poursuivait": [
+      "пурсюивэ́",
+      "преследовал"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisonnier": [
+      "присонье́",
+      "заключённый"
+    ],
+    "précédant": [
+      "преседа́̃",
+      "предшествующий"
+    ],
+    "préoccupation": [
+      "преокюпасьо́̃",
+      "забота"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "pu": [
+      "пю́",
+      "мог"
+    ],
+    "qu'auraient": [
+      "коре́",
+      "que + auraient; которое могли бы"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quiconque": [
+      "кико́̃к",
+      "любой, кто"
+    ],
+    "rejoindre": [
+      "рёжуэ́̃др",
+      "вернуться к"
+    ],
+    "revêtit": [
+      "рёвэти́",
+      "надел"
+    ],
+    "réservée": [
+      "резерве́",
+      "отведённая"
+    ],
+    "s'était-il": [
+      "сэтэти́ль",
+      "был ли он (se + était)"
+    ],
+    "sa": [
+      "са́",
+      "свой"
+    ],
+    "sautait": [
+      "сотэ́",
+      "прыгал"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба"
+    ],
+    "seule": [
+      "сё́ль",
+      "единственная"
+    ],
+    "simplement": [
+      "сэ̃пльма́̃",
+      "просто"
+    ],
+    "son": [
+      "со́̃",
+      "свой"
+    ],
+    "souci": [
+      "суси́",
+      "забота"
+    ],
+    "taxi": [
+      "такси́",
+      "такси"
+    ],
+    "tel": [
+      "тэ́ль",
+      "такой"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "состояло"
+    ],
+    "tenter": [
+      "та̃те́",
+      "попытаться"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "tout": [
+      "ту́",
+      "весь"
+    ],
+    "travers": [
+      "траве́р",
+      "поперёк; à travers — через"
+    ],
+    "traverser": [
+      "траверсе́",
+      "пересечь"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "uniforme": [
+      "юнифо́рм",
+      "форма"
+    ],
+    "vers": [
+      "вэ́р",
+      "к"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "voyant": [
+      "вуая́̃",
+      "видя"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écarté": [
+      "екарте́",
+      "отошёл"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "invraisemblable",
+      "pronunciation": "э̃врэса̃бла́бль",
+      "translation": "невероятный",
+      "reversePrompt": "Невероятный, неправдоподобный; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "invraisemblable"
+    },
+    {
+      "original": "frémissant",
+      "pronunciation": "фремиса́̃",
+      "translation": "дрожащий",
+      "reversePrompt": "Дрожащий, трепещущий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "frémissant"
+    },
+    {
+      "original": "greffe",
+      "pronunciation": "грэ́ф",
+      "translation": "канцелярия",
+      "reversePrompt": "Канцелярия суда или тюрьмы; существительное мужского рода, единственное число.",
+      "reverseAnswer": "greffe"
+    },
+    {
+      "original": "empressement",
+      "pronunciation": "а̃прэсма́̃",
+      "translation": "рвение",
+      "reversePrompt": "Рвение, поспешность; существительное мужского рода, единственное число.",
+      "reverseAnswer": "empressement"
+    },
+    {
+      "original": "fébrile",
+      "pronunciation": "фебри́ль",
+      "translation": "лихорадочная",
+      "reversePrompt": "Лихорадочная, горячечная; прилагательное общего рода, единственное число.",
+      "reverseAnswer": "fébrile"
+    },
+    {
+      "original": "écarté",
+      "pronunciation": "екарте́",
+      "translation": "отошёл",
+      "reversePrompt": "Отошёл, отстранился; причастие мужского рода, единственное число.",
+      "reverseAnswer": "écarté"
+    },
+    {
+      "original": "quiconque",
+      "pronunciation": "кико́̃к",
+      "translation": "любой",
+      "reversePrompt": "Любой, кто; неопределённое местоимение.",
+      "reverseAnswer": "quiconque"
+    },
+    {
+      "original": "détenu",
+      "pronunciation": "детёню́",
+      "translation": "узник",
+      "reversePrompt": "Узник, заключённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "détenu"
+    },
+    {
+      "original": "préoccupation",
+      "pronunciation": "преокюпасьо́̃",
+      "translation": "забота",
+      "reversePrompt": "Забота, тревога; существительное женского рода, единственное число.",
+      "reverseAnswer": "préoccupation"
+    },
+    {
+      "original": "hantait",
+      "pronunciation": "а̃тэ́",
+      "translation": "преследовал",
+      "reversePrompt": "Преследовал, не давал покоя; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "hantait"
+    }
+  ],
+  "editorialExceptions": []
+}
