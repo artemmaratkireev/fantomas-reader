@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 1227,
+    "end": 2349
+  },
+  "connectionNotes": [
+    "n’était pas la seule préoccupation qui hantait le cerveau de Juve.",
+    "Garrick et le policeman, en présence du gardien, s’étaient salués presque cordialement,",
+    "C’était d’une voix torturée, hésitante, que Fantômas venait de répéter les derniers mots du policier…",
+    "Juve ne s’y trompait pas.",
+    "Жюв и Гаррик в присутствии надзирателя обмениваются официальными приветствиями, но как только остаются одни, Жюв сообщает, что расследовал дело у Франсуазы, подозревает Нини, но не понимает, как она отравила Франсуазу. Он рассказывает, что арестовал Бомома, убегавшего со свёртком белья, а Фантомас измученным, нерешительным голосом повторяет слова о свёртке."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Garrick et le policeman, en présence du gardien, s’étaient salués presque cordialement,",
+      "pronunciation": "гари́к э́ лё́ полисма́н, а́̃ преза́̃с дю́ гардье́̃, сетэ́ салюэ́ прэ́ск кордьалма́̃,",
+      "translation": "Гаррик и полисмен в присутствии надзирателя поприветствовали друг друга почти сердечно,",
+      "explanation": "Garrick et le policeman… s’étaient salués — «Гаррик и полисмен… поприветствовали друг друга» (plus-que-parfait); en présence du gardien — «в присутствии надзирателя».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "affectant de se donner l’un à l’autre leurs qualifications officielles.",
+      "pronunciation": "афекта́̃ дё́ сё́ доне́ лэ́̃ а́ ло́тр лё́р калификасьо́̃ офисьэ́ль.",
+      "translation": "притворяясь, что называют друг друга официальными званиями.",
+      "explanation": "Affectant de se donner — «притворяясь, что называют» (participe présent); l’un à l’autre — «друг другу»; qualifications officielles — «официальные звания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Bonsoir Garrick, avait dit Juve…",
+      "pronunciation": "— бо̃суа́р гари́к, авэ́ ди́ жю́в…",
+      "translation": "— Добрый вечер, Гаррик, — сказал Жюв…",
+      "explanation": "Avait dit Juve — «сказал Жюв» (plus-que-parfait в ремарке).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Bonsoir « 416 », avait répliqué Fantômas…",
+      "pronunciation": "— бо̃суа́р « катрса̃сэ́з », авэ́ репликэ́ фа̃тома́…",
+      "translation": "— Добрый вечер, «416», — ответил Фантомас…",
+      "explanation": "Avait répliqué — «ответил» (plus-que-parfait); « 416 » — номер полисмена, которым Фантомас называет Жюва.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mais sitôt qu’ils furent seuls, l’entretien changea de tournure.",
+      "pronunciation": "мэ́ сито́ ки́ль фю́р сё́ль, ла̃трётье́̃ жа̃жа́ дё́ турню́р.",
+      "translation": "Но едва они остались одни, разговор принял другой оборот.",
+      "explanation": "Sitôt qu’ils furent seuls — «едва они остались одни» (passé simple); l’entretien changea de tournure — «разговор принял другой оборот».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Rompant avec les banalités du début,",
+      "pronunciation": "ро̃па́̃ авэ́к лэ́ баналите́ дю́ дебю́,",
+      "translation": "Отбросив банальности вступления,",
+      "explanation": "Rompant avec — «порывая с»; les banalités du début — «банальности вступления».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "car avec angoisse il sentait s’écouler les minutes, Juve déclara :",
+      "pronunciation": "ка́р авэ́к а̃гуа́с и́ль са̃тэ́ секуле́ лэ́ мину́т, жю́в деклара́ :",
+      "translation": "ведь с тревогой чувствовал, как утекают минуты, Жюв заявил:",
+      "explanation": "Car avec angoisse il sentait s’écouler les minutes — «ведь с тревогой чувствовал, как утекают минуты»; Juve déclara — «Жюв заявил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Fantômas, je viens d’enquêter chez votre malheureuse amie Françoise.",
+      "pronunciation": "— фа̃тома́, жё́ вье́̃ да̃кете́ ше́ во́тр малёрё́з ами́ франсуа́з.",
+      "translation": "— Фантомас, я только что расследовал дело у вашей несчастной подруги Франсуазы.",
+      "explanation": "Je viens d’enquêter — «я только что расследовал» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Eh bien ?",
+      "pronunciation": "— э́ бье́̃ ?",
+      "translation": "— Ну и что?",
+      "explanation": "Eh bien ? — «ну и что?» (короткий вопрос).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Eh bien j’avoue que si j’ai quelque idée,",
+      "pronunciation": "— э́ бье́̃ жаву́ кё́ си́ же́ кэ́лкё идэ́,",
+      "translation": "— Ну так вот, признаюсь, что если у меня и есть некоторая мысль,",
+      "explanation": "J’avoue que si j’ai quelque idée — «признаю, что если у меня есть какая-то мысль»; фраза продолжается дальше.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et je suis bien persuadé que ceci ne vous étonnera pas,",
+      "pronunciation": "э́ жё́ сюи́ бье́̃ пэрсюаде́ кё́ сёси́ нё́ ву́ етонра́ па́,",
+      "translation": "а я вполне убеждён, что вас это не удивит,",
+      "explanation": "Je suis bien persuadé que — «я вполне убеждён, что»; ne vous étonnera pas — «вас не удивит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "relativement à la culpabilité de Nini,",
+      "pronunciation": "рёлативма́̃ а́ ла́ кюльпабилите́ дё́ нини́,",
+      "translation": "о виновности Нини,",
+      "explanation": "Relativement à la culpabilité de Nini — «относительно виновности Нини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "je ne m’imagine point encore, comment, pratiquement,",
+      "pronunciation": "жё́ нё́ мимажи́н пуэ́̃ а̃ко́р, кома́̃, пратикма́̃,",
+      "translation": "то я пока не представляю, как именно,",
+      "explanation": "Je ne m’imagine point encore — «я пока не представляю себе» (ne… point усиливает отрицание); comment — «как».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "elle a pu empoisonner votre maîtresse…",
+      "pronunciation": "э́ль а́ пю́ а̃пуазоне́ во́тр мэтрэ́с…",
+      "translation": "на практике, она могла отравить вашу подругу…",
+      "explanation": "Elle a pu empoisonner — «она могла отравить» (passé composé); pratiquement — «практически, на деле».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Pourtant je viens de faire une rencontre…",
+      "pronunciation": "пурта́̃ жё́ вье́̃ дё́ фэ́р ю́н ра̃ко́̃тр…",
+      "translation": "Однако я только что встретил кое-кого…",
+      "explanation": "Je viens de faire une rencontre — «я только что кого-то встретил» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Sortant de chez Françoise j’ai croisé Beaumôme,",
+      "pronunciation": "сорта́̃ дё́ ше́ франсуа́з же́ круазе́ бомо́м,",
+      "translation": "Выйдя от Франсуазы, я столкнулся с Бомомом,",
+      "explanation": "Sortant de chez — «выходя от» (participe présent); j’ai croisé — «я столкнулся, встретил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "l’apache Beaumôme que j’ai fait arrêter provisoirement…",
+      "pronunciation": "лапа́ш бомо́м кё́ же́ фэ́ арете́ провизуарма́̃…",
+      "translation": "апашем Бомомом, которого я велел временно арестовать…",
+      "explanation": "Que j’ai fait arrêter — «которого я велел арестовать» (faire + инфинитив); provisoirement — «временно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Fantômas paraissait profondément troublé :",
+      "pronunciation": "фа̃тома́ парэсэ́ профо̃дема́̃ трубле́ :",
+      "translation": "Фантомас казался глубоко взволнованным:",
+      "explanation": "Paraissait profondément troublé — «казался глубоко взволнованным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Vous avez arrêté Beaumôme, pourquoi Juve ?",
+      "pronunciation": "— ву́ аве́ арете́ бомо́м, пуркуа́ жю́в ?",
+      "translation": "— Вы арестовали Бомома, почему, Жюв?",
+      "explanation": "Vous avez arrêté Beaumôme — «вы арестовали Бомома» (passé composé); pourquoi — «почему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Il fuyait, emportant un paquet de linge…",
+      "pronunciation": "— и́ль фюийэ́, а̃порта́̃ э́̃ пакэ́ дё́ ле́̃ж…",
+      "translation": "— Он бежал, унося свёрток с бельём…",
+      "explanation": "Il fuyait, emportant — «он бежал, унося» (participe présent); un paquet de linge — «свёрток с бельём».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Un paquet de linge…",
+      "pronunciation": "— э́̃ пакэ́ дё́ ле́̃ж…",
+      "translation": "— Свёрток с бельём…",
+      "explanation": "Un paquet de linge… — эхо-повтор слов Жюва; многоточие передаёт растерянность.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "C’était d’une voix torturée, hésitante, que Fantômas venait de répéter les derniers mots du policier…",
+      "pronunciation": "сетэ́ дю́н вуа́ тортюре́, езита́̃т, кё́ фа̃тома́ вёнэ́ дё́ репете́ лэ́ дэрнье́ мо́ дю́ полисье́…",
+      "translation": "Фантомас только что повторил последние слова полицейского измученным, нерешительным голосом…",
+      "explanation": "C’était d’une voix torturée… que — «именно измученным голосом» (выделительный оборот); venait de répéter — «только что повторил».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "a": [
+      "а́",
+      "(она) имеет; вспомогательный глагол"
+    ],
+    "affectant": [
+      "афекта́̃",
+      "притворяясь"
+    ],
+    "amie": [
+      "ами́",
+      "подруга"
+    ],
+    "angoisse": [
+      "а̃гуа́с",
+      "тревога"
+    ],
+    "arrêter": [
+      "арете́",
+      "арестовать"
+    ],
+    "arrêté": [
+      "арете́",
+      "арестовали"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "banalités": [
+      "баналите́",
+      "банальности"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "ну; хорошо"
+    ],
+    "bonsoir": [
+      "бо̃суа́р",
+      "добрый вечер"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ceci": [
+      "сёси́",
+      "это"
+    ],
+    "changea": [
+      "жа̃жа́",
+      "изменила"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "cordialement": [
+      "кордьалма́̃",
+      "сердечно"
+    ],
+    "croisé": [
+      "круазе́",
+      "встретил"
+    ],
+    "culpabilité": [
+      "кюльпабилите́",
+      "виновность"
+    ],
+    "d'enquêter": [
+      "да̃кете́",
+      "de + enquêter; расследовать"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "derniers": [
+      "дэрнье́",
+      "последние"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "début": [
+      "дебю́",
+      "начало"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonner": [
+      "а̃пуазоне́",
+      "отравить"
+    ],
+    "emportant": [
+      "а̃порта́̃",
+      "унося"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fait": [
+      "фэ́",
+      "велел (faire)"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "furent": [
+      "фю́р",
+      "были (passé simple)"
+    ],
+    "fuyait": [
+      "фюийэ́",
+      "бежал"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hésitante": [
+      "езита́̃т",
+      "колеблющийся"
+    ],
+    "idée": [
+      "идэ́",
+      "мысль"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "j'avoue": [
+      "жаву́",
+      "je + avoue; признаю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'entretien": [
+      "ла̃трётье́̃",
+      "l’ + entretien; беседа"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "m'imagine": [
+      "мимажи́н",
+      "me + imagine; представляю себе"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "подруга, возлюбленная"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "officielles": [
+      "офисьэ́ль",
+      "официальные"
+    ],
+    "paquet": [
+      "пакэ́",
+      "свёрток"
+    ],
+    "paraissait": [
+      "парэсэ́",
+      "казался"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "persuadé": [
+      "пэрсюаде́",
+      "убеждённый"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе не"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "pratiquement": [
+      "пратикма́̃",
+      "практически"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "profondément": [
+      "профо̃дема́̃",
+      "глубоко"
+    ],
+    "provisoirement": [
+      "провизуарма́̃",
+      "временно"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "pu": [
+      "пю́",
+      "смогла"
+    ],
+    "qu'ils": [
+      "ки́ль",
+      "que + ils; что они"
+    ],
+    "qualifications": [
+      "калификасьо́̃",
+      "звания"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какая-то"
+    ],
+    "relativement": [
+      "рёлативма́̃",
+      "относительно"
+    ],
+    "rencontre": [
+      "ра̃ко́̃тр",
+      "встреча"
+    ],
+    "rompant": [
+      "ро̃па́̃",
+      "порывая"
+    ],
+    "répliqué": [
+      "репликэ́",
+      "ответил"
+    ],
+    "répéter": [
+      "репете́",
+      "повторить"
+    ],
+    "s'écouler": [
+      "секуле́",
+      "утекать"
+    ],
+    "s'étaient": [
+      "сетэ́",
+      "se + étaient; (они) были"
+    ],
+    "salués": [
+      "салюэ́",
+      "поприветствовали"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовал"
+    ],
+    "seuls": [
+      "сё́ль",
+      "одни"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sitôt": [
+      "сито́",
+      "как только"
+    ],
+    "sortant": [
+      "сорта́̃",
+      "выходя"
+    ],
+    "suis": [
+      "сюи́",
+      "есть"
+    ],
+    "torturée": [
+      "тортюре́",
+      "измученный"
+    ],
+    "tournure": [
+      "турню́р",
+      "оборот"
+    ],
+    "troublé": [
+      "трубле́",
+      "взволнован"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "только что (venir de)"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étonnera": [
+      "етонра́",
+      "удивит"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "cordialement",
+      "pronunciation": "кордьалма́̃",
+      "translation": "сердечно",
+      "reversePrompt": "Сердечно, дружелюбно; наречие.",
+      "reverseAnswer": "cordialement"
+    },
+    {
+      "original": "qualifications",
+      "pronunciation": "калификасьо́̃",
+      "translation": "звания",
+      "reversePrompt": "Звания, должности; существительное женского рода, множественное число.",
+      "reverseAnswer": "qualifications"
+    },
+    {
+      "original": "banalités",
+      "pronunciation": "баналите́",
+      "translation": "банальности",
+      "reversePrompt": "Банальности, пустые фразы; существительное женского рода, множественное число.",
+      "reverseAnswer": "banalités"
+    },
+    {
+      "original": "angoisse",
+      "pronunciation": "а̃гуа́с",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, мучительное беспокойство; существительное женского рода, единственное число.",
+      "reverseAnswer": "angoisse"
+    },
+    {
+      "original": "culpabilité",
+      "pronunciation": "кюльпабилите́",
+      "translation": "виновность",
+      "reversePrompt": "Виновность; существительное женского рода, единственное число.",
+      "reverseAnswer": "culpabilité"
+    },
+    {
+      "original": "empoisonner",
+      "pronunciation": "а̃пуазоне́",
+      "translation": "отравить",
+      "reversePrompt": "Отравить; инфинитив.",
+      "reverseAnswer": "empoisonner"
+    },
+    {
+      "original": "provisoirement",
+      "pronunciation": "провизуарма́̃",
+      "translation": "временно",
+      "reversePrompt": "Временно, на время; наречие.",
+      "reverseAnswer": "provisoirement"
+    },
+    {
+      "original": "profondément",
+      "pronunciation": "профо̃дема́̃",
+      "translation": "глубоко",
+      "reversePrompt": "Глубоко, сильно; наречие.",
+      "reverseAnswer": "profondément"
+    },
+    {
+      "original": "torturée",
+      "pronunciation": "тортюре́",
+      "translation": "измученный",
+      "reversePrompt": "Измученный, терзаемый; причастие женского рода, единственное число.",
+      "reverseAnswer": "torturée"
+    },
+    {
+      "original": "hésitante",
+      "pronunciation": "езита́̃т",
+      "translation": "нерешительный",
+      "reversePrompt": "Нерешительный, колеблющийся; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "hésitante"
+    }
+  ],
+  "editorialExceptions": []
+}
