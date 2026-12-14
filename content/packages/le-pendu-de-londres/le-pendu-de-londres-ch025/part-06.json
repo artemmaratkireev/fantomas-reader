@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 5638,
+    "end": 6815
+  },
+  "connectionNotes": [
+    "le nègre Job, ce complice de la bande…",
+    "Or, sur ces photographies que Fantômas considérait anxieusement,",
+    "— Pas encore, dit Juve, mais bientôt…",
+    "— Je veux mieux que cela ! répliqua Fantômas…",
+    "На фотографиях рядом с леди Белтам виден силуэт Бомома, и это убеждает Жюва, что Бомом убил Френча. Фантомас иронично хвалит Жюва, но тот обрывает насмешки и собирается уйти в полицейский участок. Фантомас удерживает его: он помог Жюву, теперь Жюв должен оказать услугу и найти леди Белтам. Жюв отвечает, что пока не нашёл её, но скоро найдёт."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Or, sur ces photographies que Fantômas considérait anxieusement,",
+      "pronunciation": "о́р, сю́р сэ́ фотографи́ кё́ фа̃тома́ ко̃сидерэ́ а̃ксьёзма́̃,",
+      "translation": "Так вот, на этих фотографиях, которые Фантомас тревожно рассматривал,",
+      "explanation": "Or — «итак, так вот» (вводит новую деталь); que Fantômas considérait anxieusement — «которые Фантомас тревожно рассматривал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "apparaissait, à côté de lady Beltham,",
+      "pronunciation": "апарэсэ́, а́ коте́ дё́ лэ́ди бэльта́м,",
+      "translation": "рядом с леди Белтам появлялся",
+      "explanation": "Apparaissait, à côté de — «появлялся рядом с»; lady Beltham — «леди Белтам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "la silhouette caractéristique de l’apache Beaumôme.",
+      "pronunciation": "ла́ силюэ́т каректеристи́к дё́ лапа́ш бомо́м.",
+      "translation": "характерный силуэт апаша Бомома.",
+      "explanation": "La silhouette caractéristique — «характерный силуэт»; l’apache — «апаш».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "C’était ce voisinage, joint à mille autres détails,",
+      "pronunciation": "сетэ́ сё́ вуазина́ж, жуэ́̃ а́ ми́ль о́тр дета́й,",
+      "translation": "Именно это соседство, наряду с тысячей других подробностей,",
+      "explanation": "Ce voisinage — «это соседство»; joint à mille autres détails — «в сочетании с тысячью других подробностей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qui avait déterminé Juve à voir en Beaumôme l’assassin de French…",
+      "pronunciation": "ки́ авэ́ детермине́ жю́в а́ вуа́р а́̃ бомо́м ласасэ́̃ дё́ фрэ́нш…",
+      "translation": "побудило Жюва увидеть в Бомоме убийцу Френча…",
+      "explanation": "Avait déterminé Juve à voir — «побудило Жюва увидеть» (déterminer qqn à + инфинитив, plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Vous avez raison, dit Fantômas.",
+      "pronunciation": "— ву́ аве́ рэзо́̃, ди́ фа̃тома́.",
+      "translation": "— Вы правы, — сказал Фантомас.",
+      "explanation": "Vous avez raison — «вы правы»; dit Fantômas — «сказал Фантомас» (ремарка после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Juve, vous êtes fort, très fort… presque aussi fort que moi.",
+      "pronunciation": "жю́в, ву́ э́т фо́р, трэ́ фо́р… прэ́ск оси́ фо́р кё́ муа́.",
+      "translation": "Жюв, вы сильны, очень сильны… почти так же сильны, как я.",
+      "explanation": "Vous êtes fort — «вы сильны»; aussi fort que moi — «так же силён, как я».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Je vous félicite de la manière dont vous avez mené cette enquête",
+      "pronunciation": "жё́ ву́ фелиси́т дё́ ла́ манье́р до́̃ ву́ аве́ мёне́ сэ́т а̃кэ́т",
+      "translation": "Поздравляю вас с тем, как вы вели это расследование",
+      "explanation": "Je vous félicite de — «поздравляю вас с»; la manière dont vous avez mené cette enquête — «тем, как вы вели это расследование».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et réussi à démasquer le coupable, l’auteur de l’assassinat de French.",
+      "pronunciation": "э́ реюси́ а́ демаске́ лё́ купа́бль, лото́р дё́ ласасина́ дё́ фрэ́нш.",
+      "translation": "и сумели разоблачить виновного, убийцу Френча.",
+      "explanation": "Réussi à démasquer — «сумели разоблачить» (réussir à + инфинитив); le coupable — «виновный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Je vous félicite encore…",
+      "pronunciation": "жё́ ву́ фелиси́т а̃ко́р…",
+      "translation": "Поздравляю вас ещё раз…",
+      "explanation": "Je vous félicite encore — «поздравляю вас ещё раз»; многоточие — ироничная пауза.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Mais Juve n’avait que faire de ces railleries.",
+      "pronunciation": "мэ́ жю́в навэ́ кё́ фэ́р дё́ сэ́ райри́.",
+      "translation": "Но Жюву было не до этих насмешек.",
+      "explanation": "N’avait que faire de — «было не до»; railleries — «насмешки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Suffit, coupa-t-il. Je suis maintenant armé pour faire définitivement le procès de Beaumôme,",
+      "pronunciation": "— сюфи́, купати́ль. жё́ сюи́ мэ̃тёна́̃ арме́ пу́р фэ́р дефинитивма́̃ лё́ просэ́ дё́ бомо́м,",
+      "translation": "— Довольно, — оборвал он. — Теперь я вооружён, чтобы окончательно провести процесс над Бомомом,",
+      "explanation": "Suffit — «довольно»; coupa-t-il — «оборвал он» (passé simple, инверсия); armé pour faire le procès — «вооружён, чтобы провести процесс».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "je vous quitte…",
+      "pronunciation": "жё́ ву́ ки́т…",
+      "translation": "я вас покидаю…",
+      "explanation": "Je vous quitte — «я вас покидаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Juve allait, en effet, sortir de la cellule pour se précipiter au poste de police,",
+      "pronunciation": "жю́в алэ́, а́̃ эфэ́, сорти́р дё́ ла́ сэлю́ль пу́р сё́ пресипите́ о́ по́ст дё́ поли́с,",
+      "translation": "Жюв и в самом деле собирался выйти из камеры, чтобы поспешить в полицейский участок,",
+      "explanation": "Allait… sortir… pour se précipiter — «собирался выйти, чтобы поспешить» (aller + инфинитив, imparfait); en effet — «в самом деле».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "lorsque Fantômas le retint :",
+      "pronunciation": "лорскё́ фа̃тома́ лё́ рётэ́̃ :",
+      "translation": "когда Фантомас удержал его:",
+      "explanation": "Lorsque Fantômas le retint — «когда Фантомас удержал его» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Un instant, Juve, vous oubliez nos bonnes conventions : donnant, donnant…",
+      "pronunciation": "— э́̃ э̃ста́̃, жю́в, ву́ ублие́ но́ бо́н ко̃ва̃сьо́̃ : дона́̃, дона́̃…",
+      "translation": "— Минутку, Жюв, вы забываете наши добрые договорённости: баш на баш…",
+      "explanation": "Un instant — «минутку»; donnant, donnant — «баш на баш» (пословица о равном обмене).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Je viens de faciliter votre rôle",
+      "pronunciation": "жё́ вье́̃ дё́ фасилите́ во́тр ро́ль",
+      "translation": "Я только что облегчил вашу роль",
+      "explanation": "Je viens de faciliter — «я только что облегчил» (venir de + инфинитив); votre rôle — «вашу роль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et de vous mettre à même de maintenir sous les verrous",
+      "pronunciation": "э́ дё́ ву́ мэ́тр а́ мэ́м дё́ мэ̃тёни́р су́ лэ́ вэру́",
+      "translation": "и дал вам возможность держать за решёткой",
+      "explanation": "Vous mettre à même de maintenir — «дать вам возможность держать» (mettre qqn à même de); sous les verrous — «за решёткой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "un assassin que, d’ailleurs, je ne suis pas fâché de voir appréhender,",
+      "pronunciation": "э́̃ асасэ́̃ кё́, дайё́р, жё́ нё́ сюи́ па́ фаше́ дё́ вуа́р апреа̃де́,",
+      "translation": "убийцу, которого, впрочем, я не против видеть задержанным,",
+      "explanation": "Un assassin que… je ne suis pas fâché de voir appréhender — «убийцу, которого я не против видеть задержанным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il me faut un service en échange.",
+      "pronunciation": "и́ль мё́ фо́ э́̃ сэрви́с а́̃ ета́̃ж.",
+      "translation": "мне нужна услуга взамен.",
+      "explanation": "Il me faut un service — «мне нужна услуга»; en échange — «взамен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Vous m’aviez promis de retrouver lady Beltham, vous ne l’avez pas fait…",
+      "pronunciation": "ву́ мавье́ проми́ дё́ рётруве́ лэ́ди бэльта́м, ву́ нё́ лаве́ па́ фэ́…",
+      "translation": "Вы обещали найти леди Белтам, но не сделали этого…",
+      "explanation": "Vous m’aviez promis de — «вы обещали мне» (plus-que-parfait); vous ne l’avez pas fait — «вы этого не сделали».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Pas encore, dit Juve, mais bientôt…",
+      "pronunciation": "— па́ а̃ко́р, ди́ жю́в, мэ́ бье̃то́…",
+      "translation": "— Пока нет, — сказал Жюв, — но скоро…",
+      "explanation": "Pas encore — «пока нет»; mais bientôt — «но скоро».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "anxieusement": [
+      "а̃ксьёзма́̃",
+      "тревожно"
+    ],
+    "apparaissait": [
+      "апарэсэ́",
+      "появлялся"
+    ],
+    "appréhender": [
+      "апреа̃де́",
+      "задержать"
+    ],
+    "armé": [
+      "арме́",
+      "вооружён"
+    ],
+    "assassin": [
+      "асасэ́̃",
+      "убийца"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "скоро"
+    ],
+    "bonnes": [
+      "бо́н",
+      "добрые"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "caractéristique": [
+      "каректеристи́к",
+      "характерный"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "considérait": [
+      "ко̃сидерэ́",
+      "рассматривал"
+    ],
+    "conventions": [
+      "ко̃ва̃сьо́̃",
+      "договорённости"
+    ],
+    "coupa-t-il": [
+      "купати́ль",
+      "оборвал он"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновный"
+    ],
+    "côté": [
+      "коте́",
+      "сторона"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donnant": [
+      "дона́̃",
+      "отдавая"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "définitivement": [
+      "дефинитивма́̃",
+      "окончательно"
+    ],
+    "démasquer": [
+      "демаске́",
+      "разоблачить"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "déterminé": [
+      "детермине́",
+      "побудил"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enquête": [
+      "а̃кэ́т",
+      "расследование"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faciliter": [
+      "фасилите́",
+      "облегчить"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fait": [
+      "фэ́",
+      "сделано (причастие faire)"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fort": [
+      "фо́р",
+      "сильный"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "fâché": [
+      "фаше́",
+      "недоволен"
+    ],
+    "félicite": [
+      "фелиси́т",
+      "поздравляю"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "миг"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joint": [
+      "жуэ́̃",
+      "присоединённый"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш"
+    ],
+    "l'assassin": [
+      "ласасэ́̃",
+      "l’ + assassin; убийца"
+    ],
+    "l'assassinat": [
+      "ласасина́",
+      "l’ + assassinat; убийство"
+    ],
+    "l'auteur": [
+      "лото́р",
+      "l’ + auteur; автор"
+    ],
+    "l'avez": [
+      "лаве́",
+      "l’ + avez; вы это"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "m'aviez": [
+      "мавье́",
+      "me + aviez; вы мне"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "maintenir": [
+      "мэ̃тёни́р",
+      "удержать"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manière": [
+      "манье́р",
+      "способ"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mené": [
+      "мёне́",
+      "вёл"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "поставить"
+    ],
+    "mille": [
+      "ми́ль",
+      "тысяча"
+    ],
+    "moi": [
+      "муа́",
+      "мне"
+    ],
+    "même": [
+      "мэ́м",
+      "такой же; à même de — в состоянии"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nos": [
+      "но́",
+      "наши"
+    ],
+    "or": [
+      "о́р",
+      "итак"
+    ],
+    "oubliez": [
+      "ублие́",
+      "забываете"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "poste": [
+      "по́ст",
+      "полицейский участок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "presque": [
+      "прэ́ск",
+      "почти"
+    ],
+    "procès": [
+      "просэ́",
+      "процесс"
+    ],
+    "promis": [
+      "проми́",
+      "обещали"
+    ],
+    "précipiter": [
+      "пресипите́",
+      "броситься"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "quitte": [
+      "ки́т",
+      "покидаю"
+    ],
+    "railleries": [
+      "райри́",
+      "насмешки"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "правота"
+    ],
+    "retint": [
+      "рётэ́̃",
+      "удержал"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "réussi": [
+      "реюси́",
+      "удалось"
+    ],
+    "rôle": [
+      "ро́ль",
+      "роль"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "service": [
+      "сэрви́с",
+      "услуга"
+    ],
+    "silhouette": [
+      "силюэ́т",
+      "силуэт"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выйти"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suffit": [
+      "сюфи́",
+      "довольно"
+    ],
+    "suis": [
+      "сюи́",
+      "есть"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "verrous": [
+      "вэру́",
+      "запоры"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "voisinage": [
+      "вуазина́ж",
+      "соседство"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échange": [
+      "ета́̃ж",
+      "обмен"
+    ],
+    "êtes": [
+      "э́т",
+      "вы есть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "caractéristique",
+      "pronunciation": "каректеристи́к",
+      "translation": "характерный",
+      "reversePrompt": "Характерный, типичный; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "caractéristique"
+    },
+    {
+      "original": "voisinage",
+      "pronunciation": "вуазина́ж",
+      "translation": "соседство",
+      "reversePrompt": "Соседство, близость; существительное мужского рода, единственное число.",
+      "reverseAnswer": "voisinage"
+    },
+    {
+      "original": "déterminé",
+      "pronunciation": "детермине́",
+      "translation": "побудил",
+      "reversePrompt": "Побудил, определил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "déterminé"
+    },
+    {
+      "original": "démasquer",
+      "pronunciation": "демаске́",
+      "translation": "разоблачить",
+      "reversePrompt": "Разоблачить, раскрыть; инфинитив.",
+      "reverseAnswer": "démasquer"
+    },
+    {
+      "original": "railleries",
+      "pronunciation": "райри́",
+      "translation": "насмешки",
+      "reversePrompt": "Насмешки; существительное женского рода, множественное число.",
+      "reverseAnswer": "railleries"
+    },
+    {
+      "original": "définitivement",
+      "pronunciation": "дефинитивма́̃",
+      "translation": "окончательно",
+      "reversePrompt": "Окончательно; наречие.",
+      "reverseAnswer": "définitivement"
+    },
+    {
+      "original": "précipiter",
+      "pronunciation": "пресипите́",
+      "translation": "поспешить",
+      "reversePrompt": "Броситься, поспешить; инфинитив.",
+      "reverseAnswer": "précipiter"
+    },
+    {
+      "original": "conventions",
+      "pronunciation": "ко̃ва̃сьо́̃",
+      "translation": "договорённости",
+      "reversePrompt": "Договорённости, соглашения; существительное женского рода, множественное число.",
+      "reverseAnswer": "conventions"
+    },
+    {
+      "original": "verrous",
+      "pronunciation": "вэру́",
+      "translation": "запоры",
+      "reversePrompt": "Запоры, засовы; в выражении «за решёткой»; существительное мужского рода, множественное число.",
+      "reverseAnswer": "verrous"
+    },
+    {
+      "original": "fâché",
+      "pronunciation": "фаше́",
+      "translation": "недовольный",
+      "reversePrompt": "Недовольный, раздосадованный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "fâché"
+    }
+  ],
+  "editorialExceptions": []
+}
