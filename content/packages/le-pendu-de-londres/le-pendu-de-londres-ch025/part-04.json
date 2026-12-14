@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 3403,
+    "end": 4620
+  },
+  "connectionNotes": [
+    "Pourtant il se décida :",
+    "— Juve, déclarait-il, s’il ne s’agissait de venger Françoise,",
+    "buvait littéralement les paroles de son adversaire.",
+    "Et, soudain, le voile se déchira.",
+    "Фантомас соглашается помочь: Франсуазу убили, а он не прощает вызова себе. Он рассказывает, как некогда убил человека, посыпая простыни мышьяком: яд проникает через кожу, и никто не понимает причину смерти. Он советует Жюву проанализировать простыни Франсуазы. Жюв, задыхаясь от ужаса, слушает каждое слово."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Juve, déclarait-il, s’il ne s’agissait de venger Françoise,",
+      "pronunciation": "— жю́в, декларэти́ль, си́ль нё́ сажисэ́ дё́ ва̃же́ франсуа́з,",
+      "translation": "— Жюв, — говорил он, — если бы речь не шла о мести за Франсуазу,",
+      "explanation": "Déclarait-il — «говорил он» (вставка в диалоге, imparfait); s’il ne s’agissait de — «если бы речь не шла о» (imparfait после si).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "vous n’obtiendriez rien de moi.",
+      "pronunciation": "ву́ нобтьёндрие́ рье́̃ дё́ муа́.",
+      "translation": "вы ничего бы от меня не добились.",
+      "explanation": "Vous n’obtiendriez rien — «вы ничего бы не добились» (conditionnel); rien de moi — «от меня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Mais on l’a tuée, elle qui était innocente, elle que j’aimais.",
+      "pronunciation": "мэ́ о́̃ ла́ тюэ́, э́ль ки́ этэ́ иноса́̃т, э́ль кё́ жемэ́.",
+      "translation": "Но её убили, невиновную, ту, которую я любил.",
+      "explanation": "On l’a tuée — «её убили» (passé composé, неопределённое on); elle qui était innocente — «она, которая была невиновной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "En s’en prenant à elle, c’est à moi que l’on a déclaré la guerre…",
+      "pronunciation": "а́̃ са́̃ прёна́̃ а́ э́ль, сэ́ а́ муа́ кё́ ло́̃ а́ деклере́ ла́ гэ́р…",
+      "translation": "Нападая на неё, мне объявили войну…",
+      "explanation": "En s’en prenant à elle — «нападая на неё» (gérondif от s’en prendre à); déclarer la guerre — «объявить войну».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Soit. Ce n’est pas impunément que l’on me brave.",
+      "pronunciation": "суа́. сё́ нэ́ па́ э̃пюнема́̃ кё́ ло́̃ мё́ бра́в.",
+      "translation": "Ладно. Не безнаказанно мне бросают вызов.",
+      "explanation": "Soit — «ладно»; ce n’est pas impunément que — «не безнаказанно» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Vous voulez l’explication de ce crime ? la voici.",
+      "pronunciation": "ву́ вуле́ лэкспликасьо́̃ дё́ сё́ кри́м ? ла́ вуаси́.",
+      "translation": "Вы хотите объяснения этого преступления? Вот оно.",
+      "explanation": "Vous voulez l’explication — «вы хотите объяснения»; la voici — «вот оно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nul ne comprend comment Françoise a pu être empoisonnée,",
+      "pronunciation": "ню́ль нё́ ко̃пра́̃ кома́̃ франсуа́з а́ пю́ э́тр а̃пуазоне́,",
+      "translation": "Никто не понимает, как Франсуазу могли отравить,",
+      "explanation": "Nul ne comprend — «никто не понимает»; a pu être empoisonnée — «могла быть отравлена» (страдательный залог).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "je vais vous le dire, car je sais ce que Fantômas a fait jadis.",
+      "pronunciation": "жё́ вэ́ ву́ лё́ ди́р, ка́р жё́ сэ́ сё́ кё́ фа̃тома́ а́ фэ́ жади́с.",
+      "translation": "я вам скажу, ведь я знаю, что Фантомас делал когда-то.",
+      "explanation": "Je vais vous le dire — «я вам это скажу» (ближайшее будущее); ce que Fantômas a fait jadis — «что Фантомас делал некогда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve, poursuivit son interlocuteur, Fantômas jadis a eu l’occasion de tuer",
+      "pronunciation": "жю́в, пурсюиви́ со́̃ э̃терлокютё́р, фа̃тома́ жади́ а́ ю́ локазьо́̃ дё́ тюе́",
+      "translation": "Жюв, — продолжил собеседник, — Фантомас однажды имел случай убить,",
+      "explanation": "Poursuivit son interlocuteur — «продолжил собеседник» (passé simple); a eu l’occasion de — «имел случай».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "ou pour mieux dire de faire mourir par le poison",
+      "pronunciation": "у́ пу́р мьё́ ди́р дё́ фэ́р мури́р па́р лё́ пуазо́̃",
+      "translation": "или, вернее, умертвить ядом",
+      "explanation": "Faire mourir par le poison — «умертвить ядом» (faire + инфинитив); pour mieux dire — «вернее сказать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "quelqu’un dont il voulait se défaire,",
+      "pronunciation": "кэлкэ́̃ до́̃ и́ль вулэ́ сё́ дефэ́р,",
+      "translation": "того, от кого он хотел избавиться,",
+      "explanation": "Quelqu’un dont il voulait se défaire — «тот, от кого он хотел избавиться» (dont при se défaire de).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "il s’est contenté pour cela de saupoudrer de façon répétée,",
+      "pronunciation": "и́ль сэ́ ко̃та̃те́ пу́р сёла́ дё́ сопудре́ дё́ фасо́̃ репете́,",
+      "translation": "он ограничился тем, что многократно посыпал",
+      "explanation": "Il s’est contenté de — «он ограничился тем, что» (se contenter de); de façon répétée — «многократно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "les draps du lit de sa future victime avec de l’arsenic en poudre…",
+      "pronunciation": "лэ́ дра́ дю́ ли́ дё́ са́ фютю́р викти́м авэ́к дё́ ларсёни́к а́̃ пу́др…",
+      "translation": "простыни постели своей будущей жертвы мышьяковым порошком…",
+      "explanation": "Les draps du lit — «простыни постели»; arsenic en poudre — «мышьяк в порошке».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Cette poudre par les pores de la peau, peu à peu,",
+      "pronunciation": "сэ́т пу́др па́р лэ́ по́р дё́ ла́ по́, пё́ а́ пё́,",
+      "translation": "Этот порошок через поры кожи, понемногу,",
+      "explanation": "Par les pores de la peau — «через поры кожи»; peu à peu — «понемногу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "lentement a pénétré dans l’organisme.",
+      "pronunciation": "ла̃тёма́̃ а́ пенетре́ да́̃ лоргани́зм.",
+      "translation": "медленно проник в организм.",
+      "explanation": "A pénétré dans l’organisme — «проник в организм» (passé composé); lentement — «медленно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "La victime, condamnée par Fantômas, est morte sans qu’on ait jamais su pourquoi…",
+      "pronunciation": "ла́ викти́м, ко̃дане́ па́р фа̃тома́, э́ мо́рт са́̃ ко́̃ э́ жамэ́ сю́ пуркуа́…",
+      "translation": "Жертва, осуждённая Фантомасом, умерла, и никто так и не узнал почему…",
+      "explanation": "Condamnée par Fantômas — «осуждённая Фантомасом»; sans qu’on ait jamais su — «так что никто никогда не узнал» (subjonctif после sans que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Juve, quelque chose me dit qu’on a empoisonné la pauvre Françoise Lemercier",
+      "pronunciation": "жю́в, кэ́лкё шо́з мё́ ди́ ко́̃ а́ а̃пуазоне́ ла́ по́вр франсуа́з лёмэрсье́",
+      "translation": "Жюв, что-то подсказывает мне, что беднягу Франсуазу Лемерсье отравили",
+      "explanation": "Quelque chose me dit que — «что-то подсказывает мне, что»; on a empoisonné — «отравили» (неопределённое on).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "de la même manière…",
+      "pronunciation": "дё́ ла́ мэ́м манье́р…",
+      "translation": "точно таким же образом…",
+      "explanation": "De la même manière — «таким же образом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Juve, si vous m’en croyez,",
+      "pronunciation": "жю́в, си́ ву́ ма́̃ круайе́,",
+      "translation": "Жюв, если вы мне верите,",
+      "explanation": "Si vous m’en croyez — «если вы мне верите» (croire qqn en cela).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "faites analyser les draps du lit dans lequel a expiré cette malheureuse.",
+      "pronunciation": "фэ́т анализе́ лэ́ дра́ дю́ ли́ да́̃ лёкэ́ль а́ экспире́ сэ́т малёрё́з.",
+      "translation": "прикажите проанализировать простыни постели, на которой скончалась эта несчастная.",
+      "explanation": "Faites analyser — «прикажите проанализировать» (faire + инфинитив, императив); a expiré — «скончалась».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Haletant, incapable de dissimuler son émotion, Juve, muet d’horreur,",
+      "pronunciation": "алта́̃, э̃капа́бль дё́ дисимюле́ со́̃ емосьо́̃, жю́в, мюэ́ доро́р,",
+      "translation": "Задыхаясь, не в силах скрыть волнение, Жюв, онемев от ужаса,",
+      "explanation": "Haletant, incapable de — «задыхаясь, неспособный»; muet d’horreur — «онемев от ужаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "buvait littéralement les paroles de son adversaire.",
+      "pronunciation": "бювэ́ литералема́̃ лэ́ паро́ль дё́ со́̃ адвэрсэ́р.",
+      "translation": "буквально впитывал слова своего противника.",
+      "explanation": "Buvait littéralement les paroles — «буквально впитывал слова» (imparfait).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "(она) имеет; вспомогательный глагол"
+    ],
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "ait": [
+      "э́",
+      "имел (subjonctif)"
+    ],
+    "analyser": [
+      "анализе́",
+      "проанализировать"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "brave": [
+      "бра́в",
+      "бросает вызов"
+    ],
+    "buvait": [
+      "бювэ́",
+      "пил"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "comprend": [
+      "ко̃пра́̃",
+      "понимает"
+    ],
+    "condamnée": [
+      "ко̃дане́",
+      "осуждённая"
+    ],
+    "contenté": [
+      "ко̃та̃те́",
+      "удовольствовался"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "croyez": [
+      "круайе́",
+      "верите"
+    ],
+    "d'horreur": [
+      "доро́р",
+      "de + horreur; от ужаса"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dissimuler": [
+      "дисимюле́",
+      "скрыть"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "draps": [
+      "дра́",
+      "простыни"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclarait-il": [
+      "декларэти́ль",
+      "заявлял он"
+    ],
+    "déclaré": [
+      "деклере́",
+      "объявили"
+    ],
+    "défaire": [
+      "дефэ́р",
+      "избавиться"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "empoisonné": [
+      "а̃пуазоне́",
+      "отравили"
+    ],
+    "empoisonnée": [
+      "а̃пуазоне́",
+      "отравлена"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "eu": [
+      "ю́",
+      "имел"
+    ],
+    "expiré": [
+      "экспире́",
+      "скончалась"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fait": [
+      "фэ́",
+      "велел (faire)"
+    ],
+    "faites": [
+      "фэ́т",
+      "сделайте"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "future": [
+      "фютю́р",
+      "будущая"
+    ],
+    "guerre": [
+      "гэ́р",
+      "война"
+    ],
+    "haletant": [
+      "алта́̃",
+      "задыхаясь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impunément": [
+      "э̃пюнема́̃",
+      "безнаказанно"
+    ],
+    "incapable": [
+      "э̃капа́бль",
+      "неспособный"
+    ],
+    "innocente": [
+      "иноса́̃т",
+      "невиновная"
+    ],
+    "interlocuteur": [
+      "э̃терлокютё́р",
+      "собеседник"
+    ],
+    "j'aimais": [
+      "жемэ́",
+      "je + aimais; я любил"
+    ],
+    "jadis": [
+      "жади́с",
+      "некогда"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'a": [
+      "ла́",
+      "l’ + a; её"
+    ],
+    "l'arsenic": [
+      "ларсёни́к",
+      "l’ + arsenic; мышьяк"
+    ],
+    "l'explication": [
+      "лэкспликасьо́̃",
+      "l’ + explication; объяснение"
+    ],
+    "l'occasion": [
+      "локазьо́̃",
+      "l’ + occasion; случай"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "l'organisme": [
+      "лоргани́зм",
+      "l’ + organisme; организм"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lentement": [
+      "ла̃тёма́̃",
+      "медленно"
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "в котором"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lit": [
+      "ли́",
+      "постель"
+    ],
+    "littéralement": [
+      "литералема́̃",
+      "буквально"
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; мне в этом"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "manière": [
+      "манье́р",
+      "способ"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "moi": [
+      "муа́",
+      "мне"
+    ],
+    "morte": [
+      "мо́рт",
+      "умерла"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "muet": [
+      "мюэ́",
+      "онемевший"
+    ],
+    "même": [
+      "мэ́м",
+      "такой же; de la même manière — таким же образом"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "n'obtiendriez": [
+      "нобтьёндрие́",
+      "ne + obtiendriez; не добились бы"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nul": [
+      "ню́ль",
+      "никто"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; на..."
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pauvre": [
+      "по́вр",
+      "бедная"
+    ],
+    "peau": [
+      "по́",
+      "кожа"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "poison": [
+      "пуазо́̃",
+      "яд"
+    ],
+    "pores": [
+      "по́р",
+      "поры"
+    ],
+    "poudre": [
+      "пу́др",
+      "порошок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "prenant": [
+      "прёна́̃",
+      "нападая"
+    ],
+    "pu": [
+      "пю́",
+      "смогла"
+    ],
+    "pénétré": [
+      "пенетре́",
+      "проник"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какая-то"
+    ],
+    "qui": [
+      "ки́",
+      "которая"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répétée": [
+      "репете́",
+      "повторяющийся"
+    ],
+    "s'agissait": [
+      "сажисэ́",
+      "se + agissait; шла речь"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en"
+    ],
+    "s'est": [
+      "сэ́",
+      "se + est; он"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "saupoudrer": [
+      "сопудре́",
+      "посыпать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "soit": [
+      "суа́",
+      "ладно"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "su": [
+      "сю́",
+      "узнал"
+    ],
+    "tuer": [
+      "тюе́",
+      "убить"
+    ],
+    "tuée": [
+      "тюэ́",
+      "убита"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; je vais — я собираюсь"
+    ],
+    "venger": [
+      "ва̃же́",
+      "отомстить"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "voulez": [
+      "вуле́",
+      "вы хотите"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "émotion": [
+      "емосьо́̃",
+      "волнение"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "impunément",
+      "pronunciation": "э̃пюнема́̃",
+      "translation": "безнаказанно",
+      "reversePrompt": "Безнаказанно; наречие.",
+      "reverseAnswer": "impunément"
+    },
+    {
+      "original": "saupoudrer",
+      "pronunciation": "сопудре́",
+      "translation": "посыпать",
+      "reversePrompt": "Посыпать, присыпать; инфинитив.",
+      "reverseAnswer": "saupoudrer"
+    },
+    {
+      "original": "poudre",
+      "pronunciation": "пу́др",
+      "translation": "порошок",
+      "reversePrompt": "Порошок, пудра; существительное женского рода, единственное число.",
+      "reverseAnswer": "poudre"
+    },
+    {
+      "original": "pores",
+      "pronunciation": "по́р",
+      "translation": "поры",
+      "reversePrompt": "Поры; существительное мужского рода, множественное число.",
+      "reverseAnswer": "pores"
+    },
+    {
+      "original": "pénétré",
+      "pronunciation": "пенетре́",
+      "translation": "проник",
+      "reversePrompt": "Проник, проникло; причастие мужского рода, единственное число.",
+      "reverseAnswer": "pénétré"
+    },
+    {
+      "original": "condamnée",
+      "pronunciation": "ко̃дане́",
+      "translation": "осуждённая",
+      "reversePrompt": "Осуждённая; причастие женского рода, единственное число.",
+      "reverseAnswer": "condamnée"
+    },
+    {
+      "original": "analyser",
+      "pronunciation": "анализе́",
+      "translation": "проанализировать",
+      "reversePrompt": "Проанализировать; инфинитив.",
+      "reverseAnswer": "analyser"
+    },
+    {
+      "original": "empoisonnée",
+      "pronunciation": "а̃пуазоне́",
+      "translation": "отравленная",
+      "reversePrompt": "Отравленная; причастие женского рода, единственное число.",
+      "reverseAnswer": "empoisonnée"
+    },
+    {
+      "original": "dissimuler",
+      "pronunciation": "дисимюле́",
+      "translation": "скрыть",
+      "reversePrompt": "Скрыть, утаить; инфинитив.",
+      "reverseAnswer": "dissimuler"
+    },
+    {
+      "original": "littéralement",
+      "pronunciation": "литералема́̃",
+      "translation": "буквально",
+      "reversePrompt": "Буквально, дословно; наречие.",
+      "reverseAnswer": "littéralement"
+    }
+  ],
+  "editorialExceptions": []
+}
