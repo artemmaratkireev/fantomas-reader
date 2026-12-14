@@ -16,11 +16,11 @@ n’était pas la seule préoccupation qui hantait le cerveau de Juve.
 ### Start of This Part
 Garrick et le policeman, en présence du gardien, s’étaient salués presque cordialement,
 ### End of This Part
-la vérité que le bandit devinait, devait deviner, c’était sûr.
+C’était d’une voix torturée, hésitante, que Fantômas venait de répéter les derniers mots du policier…
 ### Start of the Next Part
-Fantômas, d’ailleurs, blême, décomposé, paraissait en proie au plus grand trouble.
+Juve ne s’y trompait pas.
 ### Narrative Connection
-Жюв и Гаррик в присутствии надзирателя обмениваются официальными приветствиями, но как только остаются одни, Жюв сообщает, что расследовал дело у Франсуазы, подозревает Нини, но не понимает, как она отравила Франсуазу. Он рассказывает, что арестовал Бомома, убегавшего со свёртком белья. Фантомас взволнованно повторяет слова о свёртке, и Жюв понимает, что Фантомас догадывается об истине.
+Жюв и Гаррик в присутствии надзирателя обмениваются официальными приветствиями, но как только остаются одни, Жюв сообщает, что расследовал дело у Франсуазы, подозревает Нини, но не понимает, как она отравила Франсуазу. Он рассказывает, что арестовал Бомома, убегавшего со свёртком белья, а Фантомас измученным, нерешительным голосом повторяет слова о свёртке.
 
 ## Study Fragments
 ### Fragment 1
@@ -82,14 +82,25 @@ Sitôt qu’ils furent seuls — «едва они остались одни» (
 #### Scene Break Before This Fragment
 No
 #### Original
-Rompant avec les banalités du début, car avec angoisse il sentait s’écouler les minutes, Juve déclara :
+Rompant avec les banalités du début,
 #### Pronunciation
-ро̃па́̃ авэ́к лэ́ баналите́ дю́ дебю́, ка́р авэ́к а̃гуа́с и́ль са̃тэ́ секуле́ лэ́ мину́т, жю́в деклара́ :
+ро̃па́̃ авэ́к лэ́ баналите́ дю́ дебю́,
 #### Translation
-Отбросив банальности вступления, ведь с тревогой чувствовал, как утекают минуты, Жюв заявил:
+Отбросив банальности вступления,
 #### Explanation
-Rompant avec — «порывая с»; les banalités du début — «банальности вступления»; il sentait s’écouler les minutes — «чувствовал, как утекают минуты».
+Rompant avec — «порывая с»; les banalités du début — «банальности вступления».
 ### Fragment 7
+#### Scene Break Before This Fragment
+No
+#### Original
+car avec angoisse il sentait s’écouler les minutes, Juve déclara :
+#### Pronunciation
+ка́р авэ́к а̃гуа́с и́ль са̃тэ́ секуле́ лэ́ мину́т, жю́в деклара́ :
+#### Translation
+ведь с тревогой чувствовал, как утекают минуты, Жюв заявил:
+#### Explanation
+Car avec angoisse il sentait s’écouler les minutes — «ведь с тревогой чувствовал, как утекают минуты»; Juve déclara — «Жюв заявил» (passé simple).
+### Fragment 8
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -100,7 +111,7 @@ No
 — Фантомас, я только что расследовал дело у вашей несчастной подруги Франсуазы.
 #### Explanation
 Je viens d’enquêter — «я только что расследовал» (venir de + инфинитив).
-### Fragment 8
+### Fragment 9
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -111,7 +122,7 @@ No
 — Ну и что?
 #### Explanation
 Eh bien ? — «ну и что?» (короткий вопрос).
-### Fragment 9
+### Fragment 10
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -122,40 +133,73 @@ No
 — Ну так вот, признаюсь, что если у меня и есть некоторая мысль,
 #### Explanation
 J’avoue que si j’ai quelque idée — «признаю, что если у меня есть какая-то мысль»; фраза продолжается дальше.
-### Fragment 10
-#### Scene Break Before This Fragment
-No
-#### Original
-et je suis bien persuadé que ceci ne vous étonnera pas, relativement à la culpabilité de Nini,
-#### Pronunciation
-э́ жё́ сюи́ бье́̃ пэрсюаде́ кё́ сёси́ нё́ ву́ етонра́ па́, рёлативма́̃ а́ ла́ кюльпабилите́ дё́ нини́,
-#### Translation
-а я вполне убеждён, что вас это не удивит, о виновности Нини,
-#### Explanation
-Je suis bien persuadé que — «я вполне убеждён, что»; ne vous étonnera pas — «вас не удивит»; la culpabilité de Nini — «виновность Нини».
 ### Fragment 11
 #### Scene Break Before This Fragment
 No
 #### Original
-je ne m’imagine point encore, comment, pratiquement, elle a pu empoisonner votre maîtresse…
+et je suis bien persuadé que ceci ne vous étonnera pas,
 #### Pronunciation
-жё́ нё́ мимажи́н пуэ́̃ а̃ко́р, кома́̃, пратикма́̃, э́ль а́ пю́ а̃пуазоне́ во́тр мэтрэ́с…
+э́ жё́ сюи́ бье́̃ пэрсюаде́ кё́ сёси́ нё́ ву́ етонра́ па́,
 #### Translation
-то я пока не представляю, как именно она могла отравить вашу подругу…
+а я вполне убеждён, что вас это не удивит,
 #### Explanation
-Je ne m’imagine point — «я не представляю себе» (ne… point усиливает отрицание); elle a pu empoisonner — «она могла отравить».
+Je suis bien persuadé que — «я вполне убеждён, что»; ne vous étonnera pas — «вас не удивит».
 ### Fragment 12
 #### Scene Break Before This Fragment
 No
 #### Original
-Pourtant je viens de faire une rencontre… Sortant de chez Françoise j’ai croisé Beaumôme,
+relativement à la culpabilité de Nini,
 #### Pronunciation
-пурта́̃ жё́ вье́̃ дё́ фэ́р ю́н ра̃ко́̃тр… сорта́̃ дё́ ше́ франсуа́з же́ круазе́ бомо́м,
+рёлативма́̃ а́ ла́ кюльпабилите́ дё́ нини́,
 #### Translation
-Однако я только что встретил кое-кого… Выйдя от Франсуазы, я столкнулся с Бомомом,
+о виновности Нини,
 #### Explanation
-Je viens de faire une rencontre — «я только что встретил кого-то»; sortant de chez — «выходя от».
+Relativement à la culpabilité de Nini — «относительно виновности Нини».
 ### Fragment 13
+#### Scene Break Before This Fragment
+No
+#### Original
+je ne m’imagine point encore, comment, pratiquement,
+#### Pronunciation
+жё́ нё́ мимажи́н пуэ́̃ а̃ко́р, кома́̃, пратикма́̃,
+#### Translation
+то я пока не представляю, как именно,
+#### Explanation
+Je ne m’imagine point encore — «я пока не представляю себе» (ne… point усиливает отрицание); comment — «как».
+### Fragment 14
+#### Scene Break Before This Fragment
+No
+#### Original
+elle a pu empoisonner votre maîtresse…
+#### Pronunciation
+э́ль а́ пю́ а̃пуазоне́ во́тр мэтрэ́с…
+#### Translation
+на практике, она могла отравить вашу подругу…
+#### Explanation
+Elle a pu empoisonner — «она могла отравить» (passé composé); pratiquement — «практически, на деле».
+### Fragment 15
+#### Scene Break Before This Fragment
+No
+#### Original
+Pourtant je viens de faire une rencontre…
+#### Pronunciation
+пурта́̃ жё́ вье́̃ дё́ фэ́р ю́н ра̃ко́̃тр…
+#### Translation
+Однако я только что встретил кое-кого…
+#### Explanation
+Je viens de faire une rencontre — «я только что кого-то встретил» (venir de + инфинитив).
+### Fragment 16
+#### Scene Break Before This Fragment
+No
+#### Original
+Sortant de chez Françoise j’ai croisé Beaumôme,
+#### Pronunciation
+сорта́̃ дё́ ше́ франсуа́з же́ круазе́ бомо́м,
+#### Translation
+Выйдя от Франсуазы, я столкнулся с Бомомом,
+#### Explanation
+Sortant de chez — «выходя от» (participe présent); j’ai croisé — «я столкнулся, встретил».
+### Fragment 17
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -166,7 +210,7 @@ l’apache Beaumôme que j’ai fait arrêter provisoirement…
 апашем Бомомом, которого я велел временно арестовать…
 #### Explanation
 Que j’ai fait arrêter — «которого я велел арестовать» (faire + инфинитив); provisoirement — «временно».
-### Fragment 14
+### Fragment 18
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -177,7 +221,7 @@ Fantômas paraissait profondément troublé :
 Фантомас казался глубоко взволнованным:
 #### Explanation
 Paraissait profondément troublé — «казался глубоко взволнованным».
-### Fragment 15
+### Fragment 19
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -188,7 +232,7 @@ No
 — Вы арестовали Бомома, почему, Жюв?
 #### Explanation
 Vous avez arrêté Beaumôme — «вы арестовали Бомома» (passé composé); pourquoi — «почему».
-### Fragment 16
+### Fragment 20
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -199,7 +243,7 @@ No
 — Он бежал, унося свёрток с бельём…
 #### Explanation
 Il fuyait, emportant — «он бежал, унося» (participe présent); un paquet de linge — «свёрток с бельём».
-### Fragment 17
+### Fragment 21
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -210,7 +254,7 @@ No
 — Свёрток с бельём…
 #### Explanation
 Un paquet de linge… — эхо-повтор слов Жюва; многоточие передаёт растерянность.
-### Fragment 18
+### Fragment 22
 #### Scene Break Before This Fragment
 No
 #### Original
@@ -221,50 +265,6 @@ C’était d’une voix torturée, hésitante, que Fantômas venait de répéter
 Фантомас только что повторил последние слова полицейского измученным, нерешительным голосом…
 #### Explanation
 C’était d’une voix torturée… que — «именно измученным голосом» (выделительный оборот); venait de répéter — «только что повторил».
-### Fragment 19
-#### Scene Break Before This Fragment
-No
-#### Original
-Juve ne s’y trompait pas.
-#### Pronunciation
-жю́в нё́ си́ тро̃пэ́ па́.
-#### Translation
-Жюв не обманывался.
-#### Explanation
-Ne s’y trompait pas — «не обманывался на этот счёт» (se tromper).
-### Fragment 20
-#### Scene Break Before This Fragment
-No
-#### Original
-Certes, il ne comprenait pas encore l’importance exacte du paquet qu’il avait vu emporter par Beaumôme,
-#### Pronunciation
-сэ́рт, и́ль нё́ ко̃прёнэ́ па́ а̃ко́р ле̃порта́̃с эгза́кт дю́ пакэ́ ки́ль авэ́ вю́ а̃порте́ па́р бомо́м,
-#### Translation
-Конечно, он ещё не понимал точного значения свёртка, который видел у Бомома,
-#### Explanation
-Il ne comprenait pas encore — «он ещё не понимал»; l’importance exacte — «точное значение».
-### Fragment 21
-#### Scene Break Before This Fragment
-No
-#### Original
-mais il se doutait qu’en le signalant à Fantômas, rapidement il arriverait à savoir la vérité,
-#### Pronunciation
-мэ́ и́ль сё́ дутэ́ ка́̃ лё́ синьяла́̃ а́ фа̃тома́, рапидма́̃ и́ль аривёрэ́ а́ савуа́р ла́ верите́,
-#### Translation
-но подозревал, что, указав на него Фантомасу, быстро узнает правду,
-#### Explanation
-Il se doutait que — «он подозревал, что»; en le signalant — «указав на него» (gérondif); il arriverait à savoir — «он добрался бы до того, чтобы узнать».
-### Fragment 22
-#### Scene Break Before This Fragment
-No
-#### Original
-la vérité que le bandit devinait, devait deviner, c’était sûr.
-#### Pronunciation
-ла́ верите́ кё́ лё́ ба̃ди́ дёвинэ́, дёвэ́ дёвине́, сетэ́ сю́р.
-#### Translation
-правду, которую бандит угадывал, должен был угадывать, это было несомненно.
-#### Explanation
-La vérité que le bandit devinait — «правда, которую бандит угадывал»; devait deviner — «должен был угадывать»; c’était sûr — «это было несомненно».
 
 ## Complete Hint Glossary
 ### Hint 1
@@ -1093,160 +1093,6 @@ policier
 полисье́
 #### Contextual Meaning
 полицейский
-### Hint 119
-#### Source Form
-s’y
-#### Pronunciation
-си́
-#### Contextual Meaning
-se + y; в этом
-### Hint 120
-#### Source Form
-trompait
-#### Pronunciation
-тро̃пэ́
-#### Contextual Meaning
-обманывался
-### Hint 121
-#### Source Form
-Certes
-#### Pronunciation
-сэ́рт
-#### Contextual Meaning
-конечно
-### Hint 122
-#### Source Form
-comprenait
-#### Pronunciation
-ко̃прёнэ́
-#### Contextual Meaning
-понимал
-### Hint 123
-#### Source Form
-l’importance
-#### Pronunciation
-ле̃порта́̃с
-#### Contextual Meaning
-l’ + importance; важность
-### Hint 124
-#### Source Form
-exacte
-#### Pronunciation
-эгза́кт
-#### Contextual Meaning
-точная
-### Hint 125
-#### Source Form
-qu’il
-#### Pronunciation
-ки́ль
-#### Contextual Meaning
-que + il; который он
-### Hint 126
-#### Source Form
-vu
-#### Pronunciation
-вю́
-#### Contextual Meaning
-видел
-### Hint 127
-#### Source Form
-emporter
-#### Pronunciation
-а̃порте́
-#### Contextual Meaning
-уносить
-### Hint 128
-#### Source Form
-par
-#### Pronunciation
-па́р
-#### Contextual Meaning
-через; кем
-### Hint 129
-#### Source Form
-doutait
-#### Pronunciation
-дутэ́
-#### Contextual Meaning
-подозревал
-### Hint 130
-#### Source Form
-qu’en
-#### Pronunciation
-ка́̃
-#### Contextual Meaning
-que + en; что, указав
-### Hint 131
-#### Source Form
-signalant
-#### Pronunciation
-синьяла́̃
-#### Contextual Meaning
-указывая
-### Hint 132
-#### Source Form
-rapidement
-#### Pronunciation
-рапидма́̃
-#### Contextual Meaning
-быстро
-### Hint 133
-#### Source Form
-arriverait
-#### Pronunciation
-аривёрэ́
-#### Contextual Meaning
-добрался бы
-### Hint 134
-#### Source Form
-savoir
-#### Pronunciation
-савуа́р
-#### Contextual Meaning
-узнать
-### Hint 135
-#### Source Form
-vérité
-#### Pronunciation
-верите́
-#### Contextual Meaning
-правда
-### Hint 136
-#### Source Form
-bandit
-#### Pronunciation
-ба̃ди́
-#### Contextual Meaning
-бандит
-### Hint 137
-#### Source Form
-devinait
-#### Pronunciation
-дёвинэ́
-#### Contextual Meaning
-угадывал
-### Hint 138
-#### Source Form
-devait
-#### Pronunciation
-дёвэ́
-#### Contextual Meaning
-должен был
-### Hint 139
-#### Source Form
-deviner
-#### Pronunciation
-дёвине́
-#### Contextual Meaning
-угадать
-### Hint 140
-#### Source Form
-sûr
-#### Pronunciation
-сю́р
-#### Contextual Meaning
-уверенный
 
 ## Exam Vocabulary
 ### Exam Word 1
@@ -1284,6 +1130,17 @@ banalités
 banalités
 ### Exam Word 4
 #### French Form
+angoisse
+#### Pronunciation
+а̃гуа́с
+#### Forward Exam Translation
+тревога
+#### Reverse Exam Prompt
+Тревога, мучительное беспокойство; существительное женского рода, единственное число.
+#### Reverse Exam Answer
+angoisse
+### Exam Word 5
+#### French Form
 culpabilité
 #### Pronunciation
 кюльпабилите́
@@ -1293,7 +1150,7 @@ culpabilité
 Виновность; существительное женского рода, единственное число.
 #### Reverse Exam Answer
 culpabilité
-### Exam Word 5
+### Exam Word 6
 #### French Form
 empoisonner
 #### Pronunciation
@@ -1304,7 +1161,7 @@ empoisonner
 Отравить; инфинитив.
 #### Reverse Exam Answer
 empoisonner
-### Exam Word 6
+### Exam Word 7
 #### French Form
 provisoirement
 #### Pronunciation
@@ -1315,7 +1172,18 @@ provisoirement
 Временно, на время; наречие.
 #### Reverse Exam Answer
 provisoirement
-### Exam Word 7
+### Exam Word 8
+#### French Form
+profondément
+#### Pronunciation
+профо̃дема́̃
+#### Forward Exam Translation
+глубоко
+#### Reverse Exam Prompt
+Глубоко, сильно; наречие.
+#### Reverse Exam Answer
+profondément
+### Exam Word 9
 #### French Form
 torturée
 #### Pronunciation
@@ -1326,7 +1194,7 @@ torturée
 Измученный, терзаемый; причастие женского рода, единственное число.
 #### Reverse Exam Answer
 torturée
-### Exam Word 8
+### Exam Word 10
 #### French Form
 hésitante
 #### Pronunciation
@@ -1337,28 +1205,6 @@ hésitante
 Нерешительный, колеблющийся; прилагательное женского рода, единственное число.
 #### Reverse Exam Answer
 hésitante
-### Exam Word 9
-#### French Form
-signalant
-#### Pronunciation
-синьяла́̃
-#### Forward Exam Translation
-указывая
-#### Reverse Exam Prompt
-Указывая, сообщая; причастие настоящего времени.
-#### Reverse Exam Answer
-signalant
-### Exam Word 10
-#### French Form
-rapidement
-#### Pronunciation
-рапидма́̃
-#### Forward Exam Translation
-быстро
-#### Reverse Exam Prompt
-Быстро; наречие.
-#### Reverse Exam Answer
-rapidement
 
 ## Editorial Exceptions
 None
