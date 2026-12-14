@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 6816,
+    "end": 7877
+  },
+  "connectionNotes": [
+    "— Pas encore, dit Juve, mais bientôt…",
+    "— Je veux mieux que cela ! répliqua Fantômas…",
+    "j’amènerai lady Beltham…",
+    "Et Juve comprit que, de la sorte, il serait l’instrument",
+    "Фантомас требует большего: когда Жюв найдёт леди Белтам, он должен привести её в тюрьму, чтобы они вдвоём решили, признает ли она себя госпожой Гаррик. Жюв колеблется: это значит свести двух бандитов и помочь одному из них освободиться. Фантомас рассеивает сомнения, пообещав единственный шанс найти Жерома Фандора, и Жюв соглашается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Je veux mieux que cela ! répliqua Fantômas…",
+      "pronunciation": "— жё́ вё́ мьё́ кё́ сёла́ ! реплика́ фа̃тома́…",
+      "translation": "— Я хочу большего, — возразил Фантомас…",
+      "explanation": "Je veux mieux que cela — «я хочу большего»; répliqua — «возразил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Lorsque vous aurez trouvé lady Beltham, Juve,",
+      "pronunciation": "лорскё́ ву́ оре́ труве́ лэ́ди бэльта́м, жю́в,",
+      "translation": "Когда вы найдёте леди Белтам, Жюв,",
+      "explanation": "Lorsque vous aurez trouvé — «когда вы найдёте» (futur antérieur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il faudra l’amener ici, ici même…",
+      "pronunciation": "и́ль фодра́ ламёне́ иси́, иси́ мэ́м…",
+      "translation": "вам придётся привести её сюда, прямо сюда…",
+      "explanation": "Il faudra l’amener — «придётся её привести» (futur); ici même — «прямо здесь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Ne vous inquiétez pas des autorisations,",
+      "pronunciation": "нё́ ву́ э̃кьете́ па́ дэ́ оторизасьо́̃,",
+      "translation": "Не беспокойтесь о разрешениях,",
+      "explanation": "Ne vous inquiétez pas de — «не беспокойтесь о»; autorisations — «разрешения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je me charge de les obtenir par mes collègues.",
+      "pronunciation": "жё́ мё́ ша́рж дё́ лэ́ обтёни́р па́р мэ́ колэ́г.",
+      "translation": "я сам добьюсь их через своих коллег.",
+      "explanation": "Je me charge de les obtenir — «я берусь их получить»; par mes collègues — «через моих коллег».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Lorsque lady Beltham sera là, nous déciderons elle et moi…",
+      "pronunciation": "лорскё́ лэ́ди бэльта́м сёра́ ла́, ну́ десидро́̃ э́ль э́ муа́…",
+      "translation": "Когда леди Белтам будет здесь, мы решим, она и я…",
+      "explanation": "Lorsque… sera là — «когда будет здесь» (futur); nous déciderons — «мы решим».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "entendez-vous bien, Juve, elle et moi,",
+      "pronunciation": "а̃та̃деву́ бье́̃, жю́в, э́ль э́ муа́,",
+      "translation": "слышите, Жюв, она и я,",
+      "explanation": "Entendez-vous bien — «слышите хорошенько» (инверсия, привлечение внимания); elle et moi — «она и я».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "si elle doit ou non déclarer qu’elle est Mme Garrick…",
+      "pronunciation": "си́ э́ль дуа́ у́ но́̃ деклере́ кэ́ль э́ мада́м гари́к…",
+      "translation": "должна ли она заявить, что она — госпожа Гаррик…",
+      "explanation": "Si elle doit ou non déclarer — «должна ли она или нет заявить»; Mme — сокращение от Madame.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve hésitait.",
+      "pronunciation": "жю́в езитэ́.",
+      "translation": "Жюв колебался.",
+      "explanation": "Hésitait — «колебался» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Certes, il comptait bien retrouver lady Beltham dans le plus bref délai,",
+      "pronunciation": "сэ́рт, и́ль ко̃тэ́ бье́̃ рётруве́ лэ́ди бэльта́м да́̃ лё́ плю́ брэ́ф делэ́,",
+      "translation": "Конечно, он рассчитывал найти леди Белтам в кратчайший срок,",
+      "explanation": "Il comptait bien retrouver — «он твёрдо рассчитывал найти»; dans le plus bref délai — «в кратчайший срок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "mais pouvait-il accepter de la conduire auprès de son amant ?",
+      "pronunciation": "мэ́ пувэти́ль аксепте́ дё́ ла́ ко̃дюи́р опрэ́ дё́ со́̃ ама́̃ ?",
+      "translation": "но мог ли он согласиться отвести её к любовнику?",
+      "explanation": "Pouvait-il accepter de — «мог ли он согласиться» (инверсия); auprès de son amant — «к её любовнику».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Devait-il réunir les deux bandits ?",
+      "pronunciation": "дёвэти́ль реюни́р лэ́ дё́ ба̃ди́ ?",
+      "translation": "Должен ли он свести двух бандитов?",
+      "explanation": "Devait-il réunir — «должен ли он свести» (инверсия, imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’était là favoriser la libération ou l’évasion de l’un, l’impunité de l’autre…",
+      "pronunciation": "сетэ́ ла́ фаворизе́ ла́ либерасьо́̃ у́ левазьо́̃ дё́ лэ́̃, лэ̃пюните́ дё́ ло́тр…",
+      "translation": "Это значило бы способствовать освобождению или побегу одного, безнаказанности другой…",
+      "explanation": "C’était là favoriser — «это значило способствовать»; l’impunité de l’autre — «безнаказанность другого».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Car assurément, si Fantômas voulait voir lady Beltham, la voir dans la prison,",
+      "pronunciation": "ка́р асюрема́̃, си́ фа̃тома́ вулэ́ вуа́р лэ́ди бэльта́м, ла́ вуа́р да́̃ ла́ призо́̃,",
+      "translation": "Ведь если Фантомас хотел увидеть леди Белтам, увидеть её в тюрьме,",
+      "explanation": "Si Fantômas voulait voir… c’est qu’il préparait — «если Фантомас хотел увидеть, значит он готовил»; la voir dans la prison — «увидеть её в тюрьме».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "c’est qu’il préparait Dieu sait quoi.",
+      "pronunciation": "сэ́ ки́ль препарэ́ дьё́ сэ́ куа́.",
+      "translation": "значит, он замышлял бог знает что.",
+      "explanation": "Dieu sait quoi — «бог знает что».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve hésitait…",
+      "pronunciation": "жю́в езитэ́…",
+      "translation": "Жюв колебался…",
+      "explanation": "Juve hésitait… — повтор с многоточием усиливает колебание.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Mais Fantômas, d’un dernier mot, leva ses scrupules.",
+      "pronunciation": "мэ́ фа̃тома́, дэ́̃ дэрнье́ мо́, лёва́ сэ́ скрюпю́ль.",
+      "translation": "Но Фантомас одним последним словом рассеял его сомнения.",
+      "explanation": "D’un dernier mot — «одним последним словом»; leva ses scrupules — «рассеял его сомнения» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Juve, déclara-t-il, en me mettant en présence de lady Beltham,",
+      "pronunciation": "— жю́в, деклерати́ль, а́̃ мё́ мэта́̃ а́̃ преза́̃с дё́ лэ́ди бэльта́м,",
+      "translation": "— Жюв, — заявил он, — поставив меня лицом к лицу с леди Белтам,",
+      "explanation": "En me mettant en présence de — «поставив меня лицом к лицу с» (gérondif); déclara-t-il — «заявил он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "en me facilitant un entretien avec elle…",
+      "pronunciation": "а́̃ мё́ фасилита́̃ э́̃ а̃трётье́̃ авэ́к э́ль…",
+      "translation": "устроив мне беседу с ней…",
+      "explanation": "En me facilitant un entretien — «устроив мне беседу» (gérondif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "c’est l’unique chance qu’il vous reste de retrouver Jérôme Fandor, décidez-vous ?…",
+      "pronunciation": "сэ́ люни́к ша́̃с ки́ль ву́ рэ́ст дё́ рётруве́ жеро́м фа̃до́р, десидеву́ ?…",
+      "translation": "вы получите единственный оставшийся шанс найти Жерома Фандора, решайтесь?…",
+      "explanation": "L’unique chance qu’il vous reste — «единственный шанс, который вам остаётся»; décidez-vous — «решайтесь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— C’est entendu, déclara-t-il,",
+      "pronunciation": "— сэ́ а̃та̃дю́, деклерати́ль,",
+      "translation": "— Решено, — заявил он,",
+      "explanation": "C’est entendu — «решено»; déclara-t-il — «заявил он» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "j’amènerai lady Beltham…",
+      "pronunciation": "жамэнрэ́ лэ́ди бэльта́м…",
+      "translation": "я приведу леди Белтам…",
+      "explanation": "J’amènerai — «я приведу» (futur от amener).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accepter": [
+      "аксепте́",
+      "согласиться"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "assurément": [
+      "асюрема́̃",
+      "несомненно"
+    ],
+    "auprès": [
+      "опрэ́",
+      "к"
+    ],
+    "aurez": [
+      "оре́",
+      "будете иметь; lorsque vous aurez trouvé — когда найдёте"
+    ],
+    "autorisations": [
+      "оторизасьо́̃",
+      "разрешения"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bandits": [
+      "ба̃ди́",
+      "бандиты"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "ну; хорошо"
+    ],
+    "bref": [
+      "брэ́ф",
+      "краткий"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "chance": [
+      "ша́̃с",
+      "шанс"
+    ],
+    "charge": [
+      "ша́рж",
+      "берусь; je me charge de — я берусь"
+    ],
+    "collègues": [
+      "колэ́г",
+      "коллеги"
+    ],
+    "comptait": [
+      "ко̃тэ́",
+      "рассчитывал"
+    ],
+    "conduire": [
+      "ко̃дюи́р",
+      "отвести"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devait-il": [
+      "дёвэти́ль",
+      "должен ли он"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "doit": [
+      "дуа́",
+      "должна"
+    ],
+    "déciderons": [
+      "десидро́̃",
+      "решим"
+    ],
+    "décidez-vous": [
+      "десидеву́",
+      "решайтесь"
+    ],
+    "déclara-t-il": [
+      "деклерати́ль",
+      "заявил он"
+    ],
+    "déclarer": [
+      "деклере́",
+      "заявить"
+    ],
+    "délai": [
+      "делэ́",
+      "срок"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entendez-vous": [
+      "а̃та̃деву́",
+      "слышите ли вы"
+    ],
+    "entendu": [
+      "а̃та̃дю́",
+      "решено"
+    ],
+    "entretien": [
+      "а̃трётье́̃",
+      "беседа"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "facilitant": [
+      "фасилита́̃",
+      "облегчая"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faudra": [
+      "фодра́",
+      "придётся"
+    ],
+    "favoriser": [
+      "фаворизе́",
+      "способствовать"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hésitait": [
+      "езитэ́",
+      "колебался"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inquiétez": [
+      "э̃кьете́",
+      "беспокойтесь"
+    ],
+    "j'amènerai": [
+      "жамэнрэ́",
+      "je + amènerai; я приведу"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'amener": [
+      "ламёне́",
+      "l’ + amener; привести её"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'impunité": [
+      "лэ̃пюните́",
+      "l’ + impunité; безнаказанность"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "l'unique": [
+      "люни́к",
+      "l’ + unique; единственный"
+    ],
+    "l'évasion": [
+      "левазьо́̃",
+      "l’ + évasion; побег"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leva": [
+      "лёва́",
+      "снял"
+    ],
+    "libération": [
+      "либерасьо́̃",
+      "освобождение"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "là": [
+      "ла́",
+      "там"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mettant": [
+      "мэта́̃",
+      "ставя"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа"
+    ],
+    "moi": [
+      "муа́",
+      "мне"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "même": [
+      "мэ́м",
+      "именно, прямо; ici même — прямо здесь"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "obtenir": [
+      "обтёни́р",
+      "добиться"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "самый"
+    ],
+    "pouvait-il": [
+      "пувэти́ль",
+      "мог ли он"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "préparait": [
+      "препарэ́",
+      "готовил"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "reste": [
+      "рэ́ст",
+      "остаётся"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "répliqua": [
+      "реплика́",
+      "возразил"
+    ],
+    "réunir": [
+      "реюни́р",
+      "свести"
+    ],
+    "sait": [
+      "сэ́",
+      "знает"
+    ],
+    "scrupules": [
+      "скрюпю́ль",
+      "сомнения"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "trouvé": [
+      "труве́",
+      "найден"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "autorisations",
+      "pronunciation": "оторизасьо́̃",
+      "translation": "разрешения",
+      "reversePrompt": "Разрешения, санкции; существительное женского рода, множественное число.",
+      "reverseAnswer": "autorisations"
+    },
+    {
+      "original": "collègues",
+      "pronunciation": "колэ́г",
+      "translation": "коллеги",
+      "reversePrompt": "Коллеги; существительное мужского рода, множественное число.",
+      "reverseAnswer": "collègues"
+    },
+    {
+      "original": "déciderons",
+      "pronunciation": "десидро́̃",
+      "translation": "решим",
+      "reversePrompt": "Решим; глагол в будущем времени, первое лицо множественного числа.",
+      "reverseAnswer": "déciderons"
+    },
+    {
+      "original": "délai",
+      "pronunciation": "делэ́",
+      "translation": "срок",
+      "reversePrompt": "Срок, отсрочка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "délai"
+    },
+    {
+      "original": "favoriser",
+      "pronunciation": "фаворизе́",
+      "translation": "способствовать",
+      "reversePrompt": "Способствовать, благоприятствовать; инфинитив.",
+      "reverseAnswer": "favoriser"
+    },
+    {
+      "original": "libération",
+      "pronunciation": "либерасьо́̃",
+      "translation": "освобождение",
+      "reversePrompt": "Освобождение; существительное женского рода, единственное число.",
+      "reverseAnswer": "libération"
+    },
+    {
+      "original": "assurément",
+      "pronunciation": "асюрема́̃",
+      "translation": "несомненно",
+      "reversePrompt": "Несомненно, разумеется; наречие.",
+      "reverseAnswer": "assurément"
+    },
+    {
+      "original": "scrupules",
+      "pronunciation": "скрюпю́ль",
+      "translation": "сомнения",
+      "reversePrompt": "Сомнения, щепетильность; существительное мужского рода, множественное число.",
+      "reverseAnswer": "scrupules"
+    },
+    {
+      "original": "entretien",
+      "pronunciation": "а̃трётье́̃",
+      "translation": "беседа",
+      "reversePrompt": "Беседа, разговор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "entretien"
+    },
+    {
+      "original": "amant",
+      "pronunciation": "ама́̃",
+      "translation": "любовник",
+      "reversePrompt": "Любовник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "amant"
+    }
+  ],
+  "editorialExceptions": []
+}
