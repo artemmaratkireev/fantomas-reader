@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 4621,
+    "end": 5637
+  },
+  "connectionNotes": [
+    "buvait littéralement les paroles de son adversaire.",
+    "Et, soudain, le voile se déchira.",
+    "le nègre Job, ce complice de la bande…",
+    "Or, sur ces photographies que Fantômas considérait anxieusement,",
+    "Жюв вдруг понимает, как была подстроена смерть Франсуазы: Фантомас лучше всех знает способы убивать. Он решает удержать Бомома в тюрьме и добавляет, что Бомом убил Френча. Фантомас сомневается, а Жюв достаёт из бумажника документы, украденные у Нини Гинон, и фотографии Френча, которые раньше похитил у фотографа чернокожий Жоб."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Et, soudain, le voile se déchira.",
+      "pronunciation": "э́, суде́̃, лё́ вуа́ль сё́ дешира́.",
+      "translation": "И вдруг завеса спала.",
+      "explanation": "Le voile se déchira — «завеса спала» (passé simple, образное выражение: Жюв вдруг всё понял).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il comprit que l’atroce machination",
+      "pronunciation": "и́ль ко̃при́ кё́ латро́с машинасьо́̃",
+      "translation": "Он понял, что чудовищный замысел,",
+      "explanation": "Il comprit que — «он понял, что» (passé simple); l’atroce machination — «чудовищный замысел, козни».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "dont avait été victime l’infortunée Françoise,",
+      "pronunciation": "до́̃ авэ́ ете́ викти́м лэ̃фортюне́ франсуа́з,",
+      "translation": "жертвой которого стала несчастная Франсуаза,",
+      "explanation": "Dont avait été victime — «жертвой которого была» (dont при être victime de); l’infortunée — «несчастная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "devait avoir été manigancée,",
+      "pronunciation": "дёвэ́ авуа́р ете́ манига̃се́,",
+      "translation": "должен был быть подстроен,",
+      "explanation": "Devait avoir été manigancée — «должна была быть подстроена» (passé de l’infinitif в страдательном залоге).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "préparée comme le disait Fantômas.",
+      "pronunciation": "препаре́ ко́м лё́ дизэ́ фа̃тома́.",
+      "translation": "подготовлен так, как говорил Фантомас.",
+      "explanation": "Préparée comme le disait Fantômas — «подготовлена так, как говорил Фантомас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Fantômas, mieux que personne, savait toutes les manières de tuer.",
+      "pronunciation": "фа̃тома́, мьё́ кё́ пэрсо́н, савэ́ ту́т лэ́ манье́р дё́ тюе́.",
+      "translation": "Фантомас лучше всех знал все способы убивать.",
+      "explanation": "Mieux que personne — «лучше всех»; toutes les manières de tuer — «все способы убивать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Ah, décidément, c’était un adversaire confondant, admirable,",
+      "pronunciation": "а́, десидема́̃, сетэ́ э́̃ адвэрсэ́р ко̃фо̃да́̃, адмира́бль,",
+      "translation": "Ах, это был определённо ошеломляющий, восхитительный противник,",
+      "explanation": "Ah, décidément — «ах, определённо»; adversaire confondant, admirable — «ошеломляющий, восхитительный противник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "ça n’était pas seulement l’insaisissable Fantômas,",
+      "pronunciation": "са́ нетэ́ па́ сёльма́̃ лэ̃сэзиса́бль фа̃тома́,",
+      "translation": "не только неуловимый Фантомас,",
+      "explanation": "Ne… pas seulement — «не только»; l’insaisissable — «неуловимый» (причастие/прилагательное с артиклем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "c’était encore et toujours le Génie du Crime.",
+      "pronunciation": "сетэ́ а̃ко́р э́ тужу́р лё́ жени́ дю́ кри́м.",
+      "translation": "а всё так же и всегда — Гений Преступления.",
+      "explanation": "Encore et toujours — «и по-прежнему, и всегда»; le Génie du Crime — «Гений Преступления».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Il se ressaisit néanmoins.",
+      "pronunciation": "и́ль сё́ рёсэзи́ неамуэ́̃.",
+      "translation": "Однако он взял себя в руки.",
+      "explanation": "Se ressaisir — «взять себя в руки» (passé simple); néanmoins — «тем не менее».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— J’ai compris, Fantômas, merci.",
+      "pronunciation": "— же́ ко̃при́, фа̃тома́, мэрси́.",
+      "translation": "— Я понял, Фантомас, спасибо.",
+      "explanation": "J’ai compris — «я понял» (passé composé); merci — «спасибо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Je vais pouvoir faire maintenir Beaumôme en prison, vous serez vengé.",
+      "pronunciation": "жё́ вэ́ пувуа́р фэ́р мэ̃тёни́р бомо́м а́̃ призо́̃, ву́ сёре́ ва̃же́.",
+      "translation": "Я смогу добиться, чтобы Бомома оставили в тюрьме, и вы будете отомщены.",
+      "explanation": "Je vais pouvoir faire maintenir — «я смогу добиться содержания под стражей» (faire + инфинитив); vous serez vengé — «вы будете отомщены».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Et comme s’il eût été douloureux",
+      "pronunciation": "э́ ко́м си́ль ю́ ете́ дулурё́",
+      "translation": "И словно было мучительно",
+      "explanation": "Comme s’il eût été douloureux — «как будто было мучительно» (eût été — plus-que-parfait du subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de n’arrêter l’apache que pour venger Fantômas, Juve ajouta :",
+      "pronunciation": "дё́ нарете́ лапа́ш кё́ пу́р ва̃же́ фа̃тома́, жю́в ажута́ :",
+      "translation": "арестовывать апаша лишь ради мести за Фантомаса, Жюв добавил:",
+      "explanation": "De n’arrêter… que pour venger — «арестовывать лишь ради мести»; Juve ajouta — «Жюв добавил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— D’ailleurs, Beaumôme est aussi l’assassin de French.",
+      "pronunciation": "— дайё́р, бомо́м э́ оси́ ласасэ́̃ дё́ фрэ́нш.",
+      "translation": "— Впрочем, Бомом также убийца Френча.",
+      "explanation": "D’ailleurs — «впрочем»; l’assassin de French — «убийца Френча».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "J’en suis sûr, j’en ai la preuve.",
+      "pronunciation": "жа́̃ сюи́ сю́р, жа́̃ э́ ла́ прё́в.",
+      "translation": "Я уверен в этом, у меня есть доказательство.",
+      "explanation": "J’en suis sûr — «я в этом уверен»; j’en ai la preuve — «у меня есть доказательство».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— La preuve !… Êtes-vous certain de ce que vous avancez, Juve ?",
+      "pronunciation": "— ла́ прё́в !… этву́ сэртэ́̃ дё́ сё́ кё́ ву́ ава̃се́, жю́в ?",
+      "translation": "— Доказательство!.. Вы уверены в том, что утверждаете, Жюв?",
+      "explanation": "Êtes-vous certain de ce que vous avancez — «вы уверены в том, что утверждаете» (инверсия в вопросе).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Oui, certain…",
+      "pronunciation": "— уи́, сэртэ́̃…",
+      "translation": "— Да, уверен…",
+      "explanation": "Oui, certain — «да, уверен» (краткий ответ).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Juve prit dans son portefeuille les documents qu’il avait volés chez Nini Guinon,",
+      "pronunciation": "жю́в при́ да́̃ со́̃ портфё́й лэ́ докюма́̃ ки́ль авэ́ воле́ ше́ нини́ гино́̃,",
+      "translation": "Жюв достал из бумажника документы, которые он украл у Нини Гинон,",
+      "explanation": "Juve prit — «Жюв достал, взял» (passé simple); qu’il avait volés — «которые он украл» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "les photographies prises par French,",
+      "pronunciation": "лэ́ фотографи́ при́з па́р фрэ́нш,",
+      "translation": "фотографии, сделанные Френчем,",
+      "explanation": "Les photographies prises par French — «фотографии, сделанные Френчем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et qu’avait déjà dérobées, chez le photographe Sigissimons,",
+      "pronunciation": "э́ кавэ́ дежа́ деробе́, ше́ лё́ фотогра́ф сижисимо́̃,",
+      "translation": "и которые уже раньше похитил у фотографа Сижисимона",
+      "explanation": "Qu’avait déjà dérobées — «которые уже раньше похитил»; chez le photographe — «у фотографа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "le nègre Job, ce complice de la bande…",
+      "pronunciation": "лё́ нэ́гр жо́б, сё́ ко̃пли́с дё́ ла́ ба́̃д…",
+      "translation": "чернокожий Жоб, сообщник банды…",
+      "explanation": "Le nègre Job — «чернокожий Жоб» (слово оригинала); ce complice de la bande — «этот сообщник банды».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "admirable": [
+      "адмира́бль",
+      "восхитительный"
+    ],
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ai": [
+      "э́",
+      "имею"
+    ],
+    "ajouta": [
+      "ажута́",
+      "добавил"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avancez": [
+      "ава̃се́",
+      "утверждаете"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; après avoir — после того как"
+    ],
+    "bande": [
+      "ба́̃д",
+      "банда"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "certain": [
+      "сэртэ́̃",
+      "уверенный"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "complice": [
+      "ко̃пли́с",
+      "сообщник"
+    ],
+    "compris": [
+      "ко̃при́",
+      "понял"
+    ],
+    "comprit": [
+      "ко̃при́",
+      "понял"
+    ],
+    "confondant": [
+      "ко̃фо̃да́̃",
+      "ошеломляющий"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "documents": [
+      "докюма́̃",
+      "документы"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "douloureux": [
+      "дулурё́",
+      "мучительный"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déchira": [
+      "дешира́",
+      "разорвалась"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "определённо"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "dérobées": [
+      "деробе́",
+      "похитила"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (subjonctif)"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "génie": [
+      "жени́",
+      "гений"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "job": [
+      "жо́б",
+      "Жоб"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш"
+    ],
+    "l'assassin": [
+      "ласасэ́̃",
+      "l’ + assassin; убийца"
+    ],
+    "l'atroce": [
+      "латро́с",
+      "l’ + atroce; ужасный"
+    ],
+    "l'infortunée": [
+      "лэ̃фортюне́",
+      "l’ + infortunée; несчастная"
+    ],
+    "l'insaisissable": [
+      "лэ̃сэзиса́бль",
+      "l’ + insaisissable; неуловимый"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "machination": [
+      "машинасьо́̃",
+      "козни"
+    ],
+    "maintenir": [
+      "мэ̃тёни́р",
+      "удержать"
+    ],
+    "manigancée": [
+      "манига̃се́",
+      "подстроена"
+    ],
+    "manières": [
+      "манье́р",
+      "способы"
+    ],
+    "merci": [
+      "мэрси́",
+      "спасибо"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "n'arrêter": [
+      "нарете́",
+      "ne + arrêter; не арестовывать"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nègre": [
+      "нэ́гр",
+      "чернокожий (слово оригинала)"
+    ],
+    "néanmoins": [
+      "неамуэ́̃",
+      "тем не менее"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "никто"
+    ],
+    "photographe": [
+      "фотогра́ф",
+      "фотограф"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "portefeuille": [
+      "портфё́й",
+      "бумажник"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "preuve": [
+      "прё́в",
+      "доказательство"
+    ],
+    "prises": [
+      "при́з",
+      "сделанные"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prit": [
+      "при́",
+      "взял"
+    ],
+    "préparée": [
+      "препаре́",
+      "подготовлена"
+    ],
+    "qu'avait": [
+      "кавэ́",
+      "que + avait; которые"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "ressaisit": [
+      "рёсэзи́",
+      "взял себя в руки"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serez": [
+      "сёре́",
+      "будете"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "sigissimons": [
+      "сижисимо́̃",
+      "Сижисимон"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "suis": [
+      "сюи́",
+      "есть"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "toutes": [
+      "ту́т",
+      "все"
+    ],
+    "tuer": [
+      "тюе́",
+      "убить"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vais": [
+      "вэ́",
+      "иду; je vais — я собираюсь"
+    ],
+    "venger": [
+      "ва̃же́",
+      "отомстить"
+    ],
+    "vengé": [
+      "ва̃же́",
+      "отомщён"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "voile": [
+      "вуа́ль",
+      "завеса"
+    ],
+    "volés": [
+      "воле́",
+      "украденные"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ],
+    "êtes-vous": [
+      "этву́",
+      "вы"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "machination",
+      "pronunciation": "машинасьо́̃",
+      "translation": "козни",
+      "reversePrompt": "Козни, интрига; существительное женского рода, единственное число.",
+      "reverseAnswer": "machination"
+    },
+    {
+      "original": "manigancée",
+      "pronunciation": "манига̃се́",
+      "translation": "подстроенная",
+      "reversePrompt": "Подстроенная, замышленная; причастие женского рода, единственное число.",
+      "reverseAnswer": "manigancée"
+    },
+    {
+      "original": "confondant",
+      "pronunciation": "ко̃фо̃да́̃",
+      "translation": "ошеломляющий",
+      "reversePrompt": "Ошеломляющий, поразительный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "confondant"
+    },
+    {
+      "original": "ressaisit",
+      "pronunciation": "рёсэзи́",
+      "translation": "овладел",
+      "reversePrompt": "Овладел собой, взял себя в руки; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "ressaisit"
+    },
+    {
+      "original": "néanmoins",
+      "pronunciation": "неамуэ́̃",
+      "translation": "однако",
+      "reversePrompt": "Тем не менее, однако; наречие.",
+      "reverseAnswer": "néanmoins"
+    },
+    {
+      "original": "douloureux",
+      "pronunciation": "дулурё́",
+      "translation": "мучительный",
+      "reversePrompt": "Мучительный, болезненный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "douloureux"
+    },
+    {
+      "original": "portefeuille",
+      "pronunciation": "портфё́й",
+      "translation": "бумажник",
+      "reversePrompt": "Бумажник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "portefeuille"
+    },
+    {
+      "original": "dérobées",
+      "pronunciation": "деробе́",
+      "translation": "похищенные",
+      "reversePrompt": "Похищенные, украденные; причастие женского рода, множественное число.",
+      "reverseAnswer": "dérobées"
+    },
+    {
+      "original": "complice",
+      "pronunciation": "ко̃пли́с",
+      "translation": "сообщник",
+      "reversePrompt": "Сообщник, соучастник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "complice"
+    },
+    {
+      "original": "photographe",
+      "pronunciation": "фотогра́ф",
+      "translation": "фотограф",
+      "reversePrompt": "Фотограф; существительное мужского рода, единственное число.",
+      "reverseAnswer": "photographe"
+    }
+  ],
+  "editorialExceptions": []
+}
