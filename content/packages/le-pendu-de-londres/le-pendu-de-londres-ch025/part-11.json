@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 10933,
+    "end": 11996
+  },
+  "connectionNotes": [
+    "avait obtenu son incarcération.",
+    "Juve, affectant les allures d’un mendiant ramassé pour vagabondage,",
+    "dans la grande tasse…",
+    "— Du boniment, dit l’autre, des histoires.",
+    "Жюв в гриме бродяги входит в камеру, подаёт знак агенту и делает вид, что засыпает. Агент подзадоривает Бомома, сомневаясь, что тот мог убить сыщика Френча. Уязвлённый Бомом хвастается: по просьбе Нини он сбросил Френча за борт."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve, affectant les allures d’un mendiant ramassé pour vagabondage,",
+      "pronunciation": "жю́в, афекта́̃ лэ́ алю́р дэ́̃ ма̃дья́̃ рамасе́ пу́р вагабо̃да́ж,",
+      "translation": "Жюв, приняв повадки нищего, подобранного за бродяжничество,",
+      "explanation": "Affectant les allures d’un mendiant — «приняв повадки нищего» (причастие); ramassé pour vagabondage — «подобранного за бродяжничество».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "salua aimablement la compagnie,",
+      "pronunciation": "салюа́ эмаблёма́̃ ла́ ко̃пани́,",
+      "translation": "любезно поприветствовал компанию,",
+      "explanation": "Salua aimablement — «любезно поприветствовал» (passé simple); la compagnie — «компанию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "cependant qu’il faisait un signe d’intelligence",
+      "pronunciation": "сёпа̃да́̃ ки́ль фёзэ́ э́̃ си́нь дэ̃телижа́̃с",
+      "translation": "подавая при этом понимающий знак",
+      "explanation": "Cependant qu’il faisait — «между тем как он делал»; signe d’intelligence — «знак понимания, условный знак».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "au compagnon de Beaumôme, autre agent de police.",
+      "pronunciation": "о́ ко̃панье́̃ дё́ бомо́м, о́тр ажа́̃ дё́ поли́с.",
+      "translation": "товарищу Бомома, другому полицейскому агенту.",
+      "explanation": "Autre agent de police — «другой полицейский агент».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Continuez donc à causer, dit-il, ne vous gênez pas pour moi…",
+      "pronunciation": "— ко̃тинюэ́ до́̃к а́ козе́, дити́ль, нё́ ву́ жене́ па́ пу́р муа́…",
+      "translation": "— Продолжайте болтать, — сказал он, — не стесняйтесь меня…",
+      "explanation": "Continuez donc à causer — «продолжайте же болтать»; ne vous gênez pas — «не стесняйтесь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Et Juve feignit de s’installer pour dormir.",
+      "pronunciation": "э́ жю́в фэни́ дё́ сэ̃стале́ пу́р дорми́р.",
+      "translation": "И Жюв притворился, что устраивается спать.",
+      "explanation": "Feignit de s’installer — «притворился, что устраивается» (feindre de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Le premier compagnon de Beaumôme continua la conversation.",
+      "pronunciation": "лё́ прёмье́ ко̃панье́̃ дё́ бомо́м ко̃тинюа́ ла́ ко̃вэрсасьо́̃.",
+      "translation": "Первый товарищ Бомома продолжил разговор.",
+      "explanation": "Continua la conversation — «продолжил разговор» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Bah, dit-il à Beaumôme, on t’accuse d’avoir descendu le détective French,",
+      "pronunciation": "— ба́, дити́ль а́ бомо́м, о́̃ такю́з давуа́р дэса̃дю́ лё́ детэкти́в фрэ́нш,",
+      "translation": "— Да ну, — сказал он Бомому, — тебя обвиняют, что ты убил сыщика Френча,",
+      "explanation": "On t’accuse d’avoir descendu — «тебя обвиняют в том, что ты убил» (descendre — арго); dit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "mais j’en doute… tu n’as pas l’air assez costaud pour cela…",
+      "pronunciation": "мэ́ жа́̃ ду́т… тю́ на́ па́ лэ́р асе́ косто́ пу́р сёла́…",
+      "translation": "но я сомневаюсь… вид у тебя не такой уж здоровяцкий…",
+      "explanation": "J’en doute — «я в этом сомневаюсь»; tu n’as pas l’air — «у тебя не такой вид»; assez costaud — «достаточно крепкий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Beaumôme bondit sous l’outrage.",
+      "pronunciation": "бомо́м бо̃ди́ су́ лутра́ж.",
+      "translation": "Бомом подскочил от оскорбления.",
+      "explanation": "Bondit sous l’outrage — «подскочил от оскорбления» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Pas assez costaud… non, mais tu ne m’as pas regardé…",
+      "pronunciation": "— па́ асе́ косто́… но́̃, мэ́ тю́ нё́ ма́ па́ рёгарде́…",
+      "translation": "— Недостаточно здоровый… нет, но ты на меня не смотрел…",
+      "explanation": "Pas assez costaud — «недостаточно крепкий»; tu ne m’as pas regardé — «ты на меня не смотрел».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Sais-tu que j’ai du cœur au ventre, et pas froid dans les yeux,",
+      "pronunciation": "сэтю́ кё́ же́ дю́ кё́р о́ ва́̃тр, э́ па́ фруа́ да́̃ лэ́ ё́,",
+      "translation": "Знаешь ли ты, что я не из робких и глаз у меня не дрогнет,",
+      "explanation": "Avoir du cœur au ventre — «быть смелым» (идиома); pas froid dans les yeux — «не робкого десятка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "surtout quand j’ai quelqu’un dans le nez…",
+      "pronunciation": "сюрту́ ка́̃ же́ кэлкэ́̃ да́̃ лё́ не́…",
+      "translation": "особенно когда на кого-то зуб…",
+      "explanation": "Avoir quelqu’un dans le nez — «терпеть кого-то не мог» (арго).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "J’en avais ma claque, de ce French…",
+      "pronunciation": "жа́̃ авэ́ ма́ кла́к, дё́ сё́ фрэ́нш…",
+      "translation": "Мне надоел этот Френч…",
+      "explanation": "En avoir sa claque — «быть сытым по горло» (арго); de ce French — «от этого Френча».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "deux ou trois fois il m’avait poissé pour des bêtises de rien…",
+      "pronunciation": "дё́ у́ труа́ фуа́ и́ль мавэ́ пуасе́ пу́р дэ́ бэти́з дё́ рье́̃…",
+      "translation": "два-три раза он хватал меня из-за пустяков…",
+      "explanation": "Il m’avait poissé — «он меня хватал» (poisser — арго, plus-que-parfait); bêtises de rien — «пустяки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Aussi, quand la Nini Guinon m’a dit :",
+      "pronunciation": "оси́, ка́̃ ла́ нини́ гино́̃ ма́ ди́ :",
+      "translation": "Так вот, когда Нини Гинон мне сказала:",
+      "explanation": "Aussi, quand — «так вот, когда»; m’a dit — «сказала мне» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "« Faudrait voir à lui faire un sort, à c’t’homme là »,",
+      "pronunciation": "« фодрэ́ вуа́р а́ люи́ фэ́р э́̃ со́р, а́ сто́м ла́ »,",
+      "translation": "«Надо бы расправиться с этим типом»,",
+      "explanation": "Faudrait voir à — «надо бы заняться тем, чтобы» (разговорное); faire un sort — «расправиться»; c’t’homme là — «этот тип» (просторечие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je n’ai pas hésité à le débarquer par-dessus bord",
+      "pronunciation": "жё́ нэ́ па́ езите́ а́ лё́ дебарке́ пардёсю́ бо́р",
+      "translation": "я не колебался и сбросил его за борт,",
+      "explanation": "Je n’ai pas hésité à — «я не колебался»; débarquer par-dessus bord — «сбросить за борт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "pour le donner à nourrir les poissons…",
+      "pronunciation": "пу́р лё́ доне́ а́ нури́р лэ́ пуасо́̃…",
+      "translation": "чтобы скормить рыбам…",
+      "explanation": "Donner à nourrir les poissons — «скормить рыбам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Ah, ça n’a pas été long…",
+      "pronunciation": "а́, са́ на́ па́ ете́ ло́̃…",
+      "translation": "Ах, это недолго…",
+      "explanation": "Ça n’a pas été long — «это было недолго».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "quel plongeon il a fait, du haut du bateau,",
+      "pronunciation": "кэ́ль пло̃жо́̃ и́ль а́ фэ́, дю́ о́ дю́ бато́,",
+      "translation": "какой прыжок он сделал с борта судна,",
+      "explanation": "Quel plongeon — «какой прыжок в воду»; du haut du bateau — «с высоты судна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dans la grande tasse…",
+      "pronunciation": "да́̃ ла́ гра́̃д та́с…",
+      "translation": "в большую чашку…",
+      "explanation": "La grande tasse — «большая чашка», то есть море (арго).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательный глагол (passé composé)"
+    ],
+    "affectant": [
+      "афекта́̃",
+      "притворяясь"
+    ],
+    "agent": [
+      "ажа́̃",
+      "агент"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "aimablement": [
+      "эмаблёма́̃",
+      "любезно"
+    ],
+    "allures": [
+      "алю́р",
+      "повадки"
+    ],
+    "assez": [
+      "асе́",
+      "достаточно"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "так вот; тоже"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avais": [
+      "авэ́",
+      "имел"
+    ],
+    "bah": [
+      "ба́",
+      "ба"
+    ],
+    "bateau": [
+      "бато́",
+      "судно"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bondit": [
+      "бо̃ди́",
+      "подскочил"
+    ],
+    "bord": [
+      "бо́р",
+      "борт"
+    ],
+    "bêtises": [
+      "бэти́з",
+      "глупости"
+    ],
+    "c't'homme": [
+      "сто́м",
+      "этот человек (разг.)"
+    ],
+    "causer": [
+      "козе́",
+      "болтать"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "claque": [
+      "кла́к",
+      "надоело (en avoir sa claque)"
+    ],
+    "compagnie": [
+      "ко̃пани́",
+      "компания, общество"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "товарищ"
+    ],
+    "continua": [
+      "ко̃тинюа́",
+      "продолжил"
+    ],
+    "continuez": [
+      "ко̃тинюэ́",
+      "продолжайте"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "costaud": [
+      "косто́",
+      "здоровяк"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце; avoir du cœur au ventre — быть смелым"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; что"
+    ],
+    "d'intelligence": [
+      "дэ̃телижа́̃с",
+      "de + intelligence; понимающий"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "descendu": [
+      "дэса̃дю́",
+      "уложил (жарг.), убил"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "dormir": [
+      "дорми́р",
+      "спать"
+    ],
+    "doute": [
+      "ду́т",
+      "сомневаюсь"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "débarquer": [
+      "дебарке́",
+      "сбросить"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; faisait un signe — подавал знак"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; (faire) делать"
+    ],
+    "faudrait": [
+      "фодрэ́",
+      "надо бы"
+    ],
+    "feignit": [
+      "фэни́",
+      "притворился"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "froid": [
+      "фруа́",
+      "холодный"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "gênez": [
+      "жене́",
+      "стесняйтесь"
+    ],
+    "haut": [
+      "о́",
+      "верх; du haut de — с высоты"
+    ],
+    "hésité": [
+      "езите́",
+      "колебался"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид"
+    ],
+    "l'outrage": [
+      "лутра́ж",
+      "l’ + outrage; оскорбление"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "long": [
+      "ло́̃",
+      "долгий"
+    ],
+    "lui": [
+      "люи́",
+      "ним"
+    ],
+    "là": [
+      "ла́",
+      "там"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "m'as": [
+      "ма́",
+      "me + as; ты меня"
+    ],
+    "m'avait": [
+      "мавэ́",
+      "me + avait; меня"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mendiant": [
+      "ма̃дья́̃",
+      "нищий"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; не имеет"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'as": [
+      "на́",
+      "ne + as; не имеешь"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nez": [
+      "не́",
+      "нос; avoir quelqu’un dans le nez — терпеть не мочь"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nourrir": [
+      "нури́р",
+      "кормить"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; на..."
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par-dessus": [
+      "пардёсю́",
+      "через"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plongeon": [
+      "пло̃жо́̃",
+      "прыжок в воду"
+    ],
+    "poissons": [
+      "пуасо́̃",
+      "рыбы"
+    ],
+    "poissé": [
+      "пуасе́",
+      "схватил (жарг.)"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "premier": [
+      "прёмье́",
+      "первый"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "ramassé": [
+      "рамасе́",
+      "подобранный"
+    ],
+    "regardé": [
+      "рёгарде́",
+      "смотрел"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "s'installer": [
+      "сэ̃стале́",
+      "se + installer; устроиться"
+    ],
+    "sais-tu": [
+      "сэтю́",
+      "знаешь ли ты"
+    ],
+    "salua": [
+      "салюа́",
+      "поприветствовал"
+    ],
+    "signe": [
+      "си́нь",
+      "знак"
+    ],
+    "sort": [
+      "со́р",
+      "судьба; faire un sort à qqn — расправиться"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "t'accuse": [
+      "такю́з",
+      "te + accuse; тебя обвиняют"
+    ],
+    "tasse": [
+      "та́с",
+      "чашка; la grande tasse — море (жарг.)"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vagabondage": [
+      "вагабо̃да́ж",
+      "бродяжничество"
+    ],
+    "ventre": [
+      "ва́̃тр",
+      "живот"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "ё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "mendiant",
+      "pronunciation": "ма̃дья́̃",
+      "translation": "нищий",
+      "reversePrompt": "Нищий, попрошайка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "mendiant"
+    },
+    {
+      "original": "vagabondage",
+      "pronunciation": "вагабо̃да́ж",
+      "translation": "бродяжничество",
+      "reversePrompt": "Бродяжничество; существительное мужского рода, единственное число.",
+      "reverseAnswer": "vagabondage"
+    },
+    {
+      "original": "aimablement",
+      "pronunciation": "эмаблёма́̃",
+      "translation": "любезно",
+      "reversePrompt": "Любезно, приветливо; наречие.",
+      "reverseAnswer": "aimablement"
+    },
+    {
+      "original": "feignit",
+      "pronunciation": "фэни́",
+      "translation": "притворился",
+      "reversePrompt": "Притворился; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "feignit"
+    },
+    {
+      "original": "costaud",
+      "pronunciation": "косто́",
+      "translation": "здоровяк",
+      "reversePrompt": "Здоровяк, крепкий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "costaud"
+    },
+    {
+      "original": "bondit",
+      "pronunciation": "бо̃ди́",
+      "translation": "подскочил",
+      "reversePrompt": "Подскочил, вздрогнул; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "bondit"
+    },
+    {
+      "original": "poissé",
+      "pronunciation": "пуасе́",
+      "translation": "схватил",
+      "reversePrompt": "Схватил, поймал (разговорное); причастие мужского рода, единственное число.",
+      "reverseAnswer": "poissé"
+    },
+    {
+      "original": "bêtises",
+      "pronunciation": "бэти́з",
+      "translation": "пустяки",
+      "reversePrompt": "Глупости, пустяки; существительное женского рода, множественное число.",
+      "reverseAnswer": "bêtises"
+    },
+    {
+      "original": "débarquer",
+      "pronunciation": "дебарке́",
+      "translation": "сбросить",
+      "reversePrompt": "Сбросить, высадить; инфинитив.",
+      "reverseAnswer": "débarquer"
+    },
+    {
+      "original": "plongeon",
+      "pronunciation": "пло̃жо́̃",
+      "translation": "прыжок",
+      "reversePrompt": "Прыжок в воду, нырок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "plongeon"
+    }
+  ],
+  "editorialExceptions": []
+}
