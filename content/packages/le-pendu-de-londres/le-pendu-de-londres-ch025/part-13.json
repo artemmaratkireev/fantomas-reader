@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 13084,
+    "end": 14116
+  },
+  "connectionNotes": [
+    "mais dont le principal auteur était, en réalité, Nini Guinon.",
+    "Juve avait écouté, avec la plus grande attention le monologue de Beaumôme.",
+    "et la lumière se faisait dans son esprit…",
+    "Parbleu, l’affaire était claire,",
+    "Жюв задаёт Бомому последний вопрос: зачем убили Франсуазу. Бомом таинственно отвечает: из-за денег и ребёнка. Дама из высшего света собиралась вернуть Франсуазе сына Даниэля, который заменил Нини умершего Джека. Агент ничего не понимает, а Жюв прекрасно всё улавливает."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve avait écouté, avec la plus grande attention le monologue de Beaumôme.",
+      "pronunciation": "жю́в авэ́ екуте́, авэ́к ла́ плю́ гра́̃д ата̃сьо́̃ лё́ моноло́г дё́ бомо́м.",
+      "translation": "Жюв с величайшим вниманием выслушал монолог Бомома.",
+      "explanation": "Avait écouté avec la plus grande attention — «выслушал с величайшим вниманием» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il lui posa une dernière question :",
+      "pronunciation": "и́ль люи́ поза́ ю́н дэрнье́р кэстьо́̃ :",
+      "translation": "Он задал последний вопрос:",
+      "explanation": "Lui posa une dernière question — «задал ему последний вопрос» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Mais pourquoi avez-vous refroidi la Françoise Lemercier ?",
+      "pronunciation": "— мэ́ пуркуа́ авеву́ рёфруади́ ла́ франсуа́з лёмэрсье́ ?",
+      "translation": "— Но зачем вы убрали Франсуазу Лемерсье?",
+      "explanation": "Refroidir — «убить» (арго); la Françoise Lemercier — артикль перед именем: просторечие.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "c’est-y qu’elle te gênait ou qu’elle embarrassait Nini Guinon ?",
+      "pronunciation": "сэти́ кэ́ль тё́ жэнэ́ у́ кэ́ль а̃барасэ́ нини́ гино́̃ ?",
+      "translation": "разве она мешала тебе или стесняла Нини Гинон?",
+      "explanation": "C’est-y que… — «разве…» (просторечие); te gênait — «мешала тебе»; embarrassait — «стесняла».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Beaumôme prit un air mystérieux pour répondre :",
+      "pronunciation": "бомо́м при́ э́̃ э́р мистерьё́ пу́р репо́̃др :",
+      "translation": "Бомом принял таинственный вид, чтобы ответить:",
+      "explanation": "Prit un air mystérieux — «принял таинственный вид» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— C’est là des choses que tu ne peux pas comprendre…",
+      "pronunciation": "— сэ́ ла́ дэ́ шо́з кё́ тю́ нё́ пё́ па́ ко̃пра́̃др…",
+      "translation": "— Это такие вещи, которых тебе не понять…",
+      "explanation": "C’est là des choses que — «это такие вещи, которые»; tu ne peux pas comprendre — «ты не можешь понять».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "des affaires compliquées,",
+      "pronunciation": "дэ́ афэ́р ко̃плике́,",
+      "translation": "запутанные дела,",
+      "explanation": "Des affaires compliquées — «запутанные дела».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "mais je peux bien te dire",
+      "pronunciation": "мэ́ жё́ пё́ бье́̃ тё́ ди́р",
+      "translation": "но я могу тебе сказать,",
+      "explanation": "Je peux bien te dire — «я вполне могу тебе сказать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que si la Nini Guinon a démoli la Françoise,",
+      "pronunciation": "кё́ си́ ла́ нини́ гино́̃ а́ демоли́ ла́ франсуа́з,",
+      "translation": "что если Нини Гинон убрала эту Франсуазу,",
+      "explanation": "A démoli — «убрала» (démolir — арго: убить); si… — «если…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "c’est rapport au salé…",
+      "pronunciation": "сэ́ рапо́р о́ сале́…",
+      "translation": "это всё из-за денег…",
+      "explanation": "C’est rapport au salé — «это из-за денег» (арго: salé — деньги).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Une gonzesse de la haute avait écrit à la Lemercier",
+      "pronunciation": "ю́н гонзэ́с дё́ ла́ о́т авэ́ екри́ а́ ла́ лёмэрсье́",
+      "translation": "Одна дамочка из высшего света написала Лемерсье,",
+      "explanation": "Une gonzesse de la haute — «дама из высшего света» (gonzesse — арго); avait écrit à — «написала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qu’elle allait lui restituer son gosse…",
+      "pronunciation": "кэ́ль алэ́ люи́ реститюе́ со́̃ го́с…",
+      "translation": "что собирается вернуть ей сына…",
+      "explanation": "Allait lui restituer son gosse — «собиралась вернуть ей ребёнка» (aller + инфинитив); gosse — «ребёнок» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Or, le gosse de la Lemercier, le môme Daniel,",
+      "pronunciation": "о́р, лё́ го́с дё́ ла́ лёмэрсье́, лё́ мо́м данье́ль,",
+      "translation": "А сынишка Лемерсье, малыш Даниэль,",
+      "explanation": "Le môme Daniel — «малыш Даниэль» (разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "c’était comme qui dirait, depuis la mort de l’enfant de Nini,",
+      "pronunciation": "сетэ́ ко́м ки́ дирэ́, дёпюи́ ла́ мо́р дё́ ла̃фа́̃ дё́ нини́,",
+      "translation": "был, можно сказать, после смерти ребёнка Нини,",
+      "explanation": "Comme qui dirait — «так сказать»; depuis la mort de — «после смерти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "son remplaçant… le remplaçant du petit Jack…",
+      "pronunciation": "со́̃ ра̃пласа́̃… лё́ ра̃пласа́̃ дю́ пёти́ жа́к…",
+      "translation": "заменой… заменой маленького Джека…",
+      "explanation": "Son remplaçant — «его замена»; le petit Jack — «маленький Джек».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Mais ce n’est pas la peine que je t’explique…",
+      "pronunciation": "мэ́ сё́ нэ́ па́ ла́ пэ́н кё́ жё́ тэксли́к…",
+      "translation": "Но не стоит, чтобы я тебе объяснял…",
+      "explanation": "Ce n’est pas la peine que — «не стоит, чтобы»; je t’explique — «я объясняю тебе» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "tu ne peux pas comprendre… l’autre non plus…",
+      "pronunciation": "тю́ нё́ пё́ па́ ко̃пра́̃др… ло́тр но́̃ плю́…",
+      "translation": "тебе не понять… и другому тоже…",
+      "explanation": "Tu ne peux pas comprendre — «тебе не понять»; l’autre non plus — «и другой тоже не».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Ce que disait Beaumôme était exact",
+      "pronunciation": "сё́ кё́ дизэ́ бомо́м этэ́ эгза́",
+      "translation": "То, что говорил Бомом, было верно",
+      "explanation": "Ce que disait Beaumôme — «то, что говорил Бомом»; était exact — «было верно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "en ce qui concernait l’agent de police chargé de l’espionner.",
+      "pronunciation": "а́̃ сё́ ки́ ко̃сэрнэ́ лажа́̃ дё́ поли́с шарже́ дё́ лэспьоне́.",
+      "translation": "в отношении полицейского агента, которому поручили шпионить за ним.",
+      "explanation": "En ce qui concernait — «что касалось»; chargé de l’espionner — «которому поручено шпионить за ним».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Il ne comprenait rien, en effet, à cette histoire embrouillée,",
+      "pronunciation": "и́ль нё́ ко̃прёнэ́ рье́̃, а́̃ эфэ́, а́ сэ́т исту́ар а̃бруйе́,",
+      "translation": "Он и правда ничего не понимал в этой запутанной истории,",
+      "explanation": "Il ne comprenait rien — «он ничего не понимал»; histoire embrouillée — «запутанная история».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "mais Juve, lui, avait très bien saisi,",
+      "pronunciation": "мэ́ жю́в, люи́, авэ́ трэ́ бье́̃ сэзи́,",
+      "translation": "но Жюв, напротив, прекрасно всё уловил,",
+      "explanation": "Lui — «сам, со своей стороны» (ударное местоимение); avait très bien saisi — «прекрасно уловил».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et la lumière se faisait dans son esprit…",
+      "pronunciation": "э́ ла́ люмье́р сё́ фёзэ́ да́̃ со́̃ эспри́…",
+      "translation": "и в его мыслях всё прояснялось…",
+      "explanation": "La lumière se faisait — «становилось светло, всё прояснялось» (imparfait).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательный глагол (passé composé)"
+    ],
+    "affaires": [
+      "афэ́р",
+      "дела"
+    ],
+    "air": [
+      "э́р",
+      "вид"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "attention": [
+      "ата̃сьо́̃",
+      "внимание"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez-vous": [
+      "авеву́",
+      "вы (в вопросе)"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне; хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "c'est-y": [
+      "сэти́",
+      "разговорное «разве»; c’est-y que — разве"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chargé": [
+      "шарже́",
+      "которому поручено"
+    ],
+    "choses": [
+      "шо́з",
+      "вещи"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compliquées": [
+      "ко̃плике́",
+      "запутанные"
+    ],
+    "comprenait": [
+      "ко̃прёнэ́",
+      "понимал"
+    ],
+    "comprendre": [
+      "ко̃пра́̃др",
+      "понять"
+    ],
+    "concernait": [
+      "ко̃сэрнэ́",
+      "касалось"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с тех пор как"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последний"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dirait": [
+      "дирэ́",
+      "сказал бы; comme qui dirait — так сказать"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "démoli": [
+      "демоли́",
+      "разрушила, убрала (жарг.)"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "embarrassait": [
+      "а̃барасэ́",
+      "стесняла"
+    ],
+    "embrouillée": [
+      "а̃бруйе́",
+      "запутанная"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "esprit": [
+      "эспри́",
+      "ум"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exact": [
+      "эгза́",
+      "верный"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; se faire — становиться"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "gonzesse": [
+      "гонзэ́с",
+      "баба (жарг.)"
+    ],
+    "gosse": [
+      "го́с",
+      "ребёнок (разг.)"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "gênait": [
+      "жэнэ́",
+      "мешала"
+    ],
+    "haute": [
+      "о́т",
+      "высшая; la haute — высший свет"
+    ],
+    "histoire": [
+      "исту́ар",
+      "история"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'agent": [
+      "лажа́̃",
+      "l’ + agent; агент"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'espionner": [
+      "лэспьоне́",
+      "l’ + espionner; шпионить за ним"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ним, сам"
+    ],
+    "lumière": [
+      "люмье́р",
+      "свет"
+    ],
+    "là": [
+      "ла́",
+      "там"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "monologue": [
+      "моноло́г",
+      "монолог"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть"
+    ],
+    "mystérieux": [
+      "мистерьё́",
+      "загадочный"
+    ],
+    "môme": [
+      "мо́м",
+      "малыш (разг.)"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "or": [
+      "о́р",
+      "итак"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; ce n’est pas la peine — не стоит"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peux": [
+      "пё́",
+      "можешь"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "posa": [
+      "поза́",
+      "задал"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prit": [
+      "при́",
+      "взял"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "question": [
+      "кэстьо́̃",
+      "вопрос"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rapport": [
+      "рапо́р",
+      "отношение; c’est rapport à — из-за (жарг.)"
+    ],
+    "refroidi": [
+      "рёфруади́",
+      "охладил; refroidir — убить (жарг.)"
+    ],
+    "remplaçant": [
+      "ра̃пласа́̃",
+      "замена"
+    ],
+    "restituer": [
+      "реститюе́",
+      "вернуть"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répondre": [
+      "репо́̃др",
+      "ответить"
+    ],
+    "saisi": [
+      "сэзи́",
+      "уловил"
+    ],
+    "salé": [
+      "сале́",
+      "деньги (жарг.)"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "t'explique": [
+      "тэксли́к",
+      "te + explique; объясняю тебе"
+    ],
+    "te": [
+      "тё́",
+      "тебе"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "écouté": [
+      "екуте́",
+      "выслушал"
+    ],
+    "écrit": [
+      "екри́",
+      "написала"
+    ],
+    "était": [
+      "этэ́",
+      "был, была, было"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "attention",
+      "pronunciation": "ата̃сьо́̃",
+      "translation": "внимание",
+      "reversePrompt": "Внимание; существительное женского рода, единственное число.",
+      "reverseAnswer": "attention"
+    },
+    {
+      "original": "refroidi",
+      "pronunciation": "рёфруади́",
+      "translation": "убил",
+      "reversePrompt": "Охладил; в арго — убил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "refroidi"
+    },
+    {
+      "original": "embarrassait",
+      "pronunciation": "а̃барасэ́",
+      "translation": "стесняла",
+      "reversePrompt": "Стесняла, смущала; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "embarrassait"
+    },
+    {
+      "original": "mystérieux",
+      "pronunciation": "мистерьё́",
+      "translation": "таинственный",
+      "reversePrompt": "Таинственный, загадочный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "mystérieux"
+    },
+    {
+      "original": "compliquées",
+      "pronunciation": "ко̃плике́",
+      "translation": "сложные",
+      "reversePrompt": "Сложные, запутанные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "compliquées"
+    },
+    {
+      "original": "démoli",
+      "pronunciation": "демоли́",
+      "translation": "разрушила",
+      "reversePrompt": "Разрушил, в арго — убил; причастие мужского рода, единственное число.",
+      "reverseAnswer": "démoli"
+    },
+    {
+      "original": "restituer",
+      "pronunciation": "реститюе́",
+      "translation": "вернуть",
+      "reversePrompt": "Вернуть, возвратить; инфинитив.",
+      "reverseAnswer": "restituer"
+    },
+    {
+      "original": "remplaçant",
+      "pronunciation": "ра̃пласа́̃",
+      "translation": "замена",
+      "reversePrompt": "Замена, заместитель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "remplaçant"
+    },
+    {
+      "original": "embrouillée",
+      "pronunciation": "а̃бруйе́",
+      "translation": "сбивчивая",
+      "reversePrompt": "Сбивчивая, спутанная; причастие женского рода, единственное число.",
+      "reverseAnswer": "embrouillée"
+    },
+    {
+      "original": "lumière",
+      "pronunciation": "люмье́р",
+      "translation": "свет",
+      "reversePrompt": "Свет; существительное женского рода, единственное число.",
+      "reverseAnswer": "lumière"
+    }
+  ],
+  "editorialExceptions": []
+}
