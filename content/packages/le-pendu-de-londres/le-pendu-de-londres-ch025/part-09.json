@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 8779,
+    "end": 9788
+  },
+  "connectionNotes": [
+    "qui avait arrêté Beaumôme…",
+    "— …Encore un verre… Bah !",
+    "toute seule entre un cercueil et le cadavre de Françoise Lemercier.",
+    "Le cachot dans lequel on avait mis Beaumôme avait déjà un habitant,",
+    "Сцена меняется: Бомом, пьяный, шумит в камере полицейского участка и болтает, что ночь в тюрьме быстро проходит. Он повеселел после бутылки джина и представляет, как Нини Гинон мучается одна ночью между гробом и трупом Франсуазы."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— …Encore un verre… Bah !",
+      "pronunciation": "— …а̃ко́р э́̃ вэ́р… ба́ !",
+      "translation": "— …Ещё стаканчик… Ба!",
+      "explanation": "Encore un verre — «ещё стаканчик»; Bah — «ба» (междометие).",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "une nuit en prison, c’est vite passé,",
+      "pronunciation": "ю́н нюи́ а́̃ призо́̃, сэ́ ви́т пасе́,",
+      "translation": "ночь в тюрьме — дело быстрое,",
+      "explanation": "Une nuit en prison, c’est vite passé — «ночь в тюрьме быстро проходит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "surtout quand on vous sert à boire,",
+      "pronunciation": "сюрту́ ка́̃ о́̃ ву́ сэ́р а́ буа́р,",
+      "translation": "особенно когда тебе подносят выпить,",
+      "explanation": "Surtout quand on vous sert à boire — «особенно когда вам подают выпить» (on — неопределённое).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "pas vrai, vieux frère !…",
+      "pronunciation": "па́ врэ́, вьё́ фрэ́р !…",
+      "translation": "правда, старина!..",
+      "explanation": "Pas vrai, vieux frère — «правда, старина» (разговорное обращение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Oui, je vois que tu ne comprends pas un mot",
+      "pronunciation": "уи́, жё́ вуа́ кё́ тю́ нё́ ко̃пра́̃ па́ э́̃ мо́",
+      "translation": "Да, я вижу, ты ни слова не понимаешь",
+      "explanation": "Je vois que tu ne comprends pas un mot — «я вижу, что ты ни слова не понимаешь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "de ce que je te dis, mais ça m’est égal…",
+      "pronunciation": "дё́ сё́ кё́ жё́ тё́ ди́, мэ́ са́ мэ́ ега́ль…",
+      "translation": "из того, что я тебе говорю, но мне всё равно…",
+      "explanation": "De ce que je te dis — «из того, что я тебе говорю»; ça m’est égal — «мне всё равно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "j’ai comme qui dirait envie de jaspiner",
+      "pronunciation": "же́ ко́м ки́ дирэ́ а̃ви́ дё́ жаспине́",
+      "translation": "я, так сказать, не прочь поболтать,",
+      "explanation": "Comme qui dirait — «так сказать» (разговорное); jaspiner — «болтать» (арго).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et, quand je suis saoul, il faut que je dégoise,",
+      "pronunciation": "э́, ка́̃ жё́ сюи́ су́, и́ль фо́ кё́ жё́ дегуа́з,",
+      "translation": "а когда я пьян, мне надо выложить всё, что на душе,",
+      "explanation": "Il faut que je dégoise — «мне надо выболтать» (il faut que + subjonctif); dégoiser — арго.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "c’est dans ma nature…",
+      "pronunciation": "сэ́ да́̃ ма́ натю́р…",
+      "translation": "такова моя натура…",
+      "explanation": "C’est dans ma nature — «такова моя натура».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Beaumôme menait un tapage du diable",
+      "pronunciation": "бомо́м мёнэ́ э́̃ тапа́ж дю́ дья́бль",
+      "translation": "Бомом поднимал адский шум",
+      "explanation": "Menait un tapage du diable — «поднимал адский шум» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "au poste où on l’avait enfermé.",
+      "pronunciation": "о́ по́ст у́ о́̃ лавэ́ а̃фэрме́.",
+      "translation": "в полицейском участке, где его заперли.",
+      "explanation": "Où on l’avait enfermé — «где его заперли» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Après quelques instants de prostration, il s’était ressaisi.",
+      "pronunciation": "апрэ́ кэ́лк э̃ста́̃ дё́ прострасьо́̃, и́ль сетэ́ рёсэзи́.",
+      "translation": "После нескольких минут подавленности он взял себя в руки.",
+      "explanation": "Après quelques instants de prostration — «после нескольких минут подавленности»; il s’était ressaisi — «он взял себя в руки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Sa nature insouciante et gouailleuse avait repris le dessus",
+      "pronunciation": "са́ натю́р э̃сусья́̃т э́ гуайё́з авэ́ рёпри́ лё́ дёсю́",
+      "translation": "Его беззаботная и насмешливая натура взяла верх,",
+      "explanation": "Insouciante et gouailleuse — «беззаботная и насмешливая»; avait repris le dessus — «взяла верх».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "et, grâce à une bonne bouteille de gin",
+      "pronunciation": "э́, гра́с а́ ю́н бо́н бутэ́й дё́ жи́н",
+      "translation": "и благодаря доброй бутылке джина,",
+      "explanation": "Grâce à — «благодаря»; une bonne bouteille de gin — «добрая бутылка джина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qu’un compagnon de cellule avait généreusement partagée avec lui,",
+      "pronunciation": "кэ́̃ ко̃панье́̃ дё́ сэлю́ль авэ́ женерёзма́̃ партаже́ авэ́к люи́,",
+      "translation": "которую щедро разделил с ним сосед по камере,",
+      "explanation": "Avait généreusement partagée — «щедро разделил» (согласование причастия с bouteille).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "il voyait l’existence s’annoncer sous un jour meilleur.",
+      "pronunciation": "и́ль вуайэ́ лэгзиста́̃с санонсе́ су́ э́̃ жу́р мэйё́р.",
+      "translation": "он видел, что жизнь предстаёт в лучшем свете.",
+      "explanation": "Voyait l’existence s’annoncer — «видел, как жизнь обещает быть»; sous un jour meilleur — «в лучшем свете».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Et ce qui l’amusait prodigieusement,",
+      "pronunciation": "э́ сё́ ки́ ламюзэ́ продижьёзма́̃,",
+      "translation": "И что его чрезвычайно забавляло,",
+      "explanation": "Ce qui l’amusait prodigieusement — «то, что его чрезвычайно забавляло».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "c’était de penser que Nini Guinon devait être aux cents coups,",
+      "pronunciation": "сетэ́ дё́ па̃се́ кё́ нини́ гино́̃ дёвэ́ э́тр о́ са́̃ ку́,",
+      "translation": "так это мысль, что Нини Гинон, должно быть, места себе не находит,",
+      "explanation": "Aux cents coups — «не находящая себе места» (идиома); devait être — «должно быть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "terriblement inquiète de ne pas le voir revenir,",
+      "pronunciation": "териблёма́̃ э̃кье́т дё́ нё́ па́ лё́ вуа́р рёвёни́р,",
+      "translation": "ужасно встревоженная, что он не возвращается,",
+      "explanation": "Terriblement inquiète de ne pas le voir revenir — «ужасно встревоженная тем, что он не возвращается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "redoutant peut-être pour lui une aventure fâcheuse,",
+      "pronunciation": "рёдута́̃ пётэ́тр пу́р люи́ ю́н ава̃тю́р фашё́з,",
+      "translation": "быть может, опасаясь за него неприятной истории,",
+      "explanation": "Redoutant peut-être — «быть может, опасаясь» (причастие); aventure fâcheuse — «неприятное происшествие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "mais terrifiée surtout à l’idée qu’il lui fallait passer la nuit,",
+      "pronunciation": "мэ́ терифье́ сюрту́ а́ лиде́ ки́ль люи́ фалэ́ пасе́ ла́ нюи́,",
+      "translation": "но особенно напуганная мыслью, что ей придётся провести ночь",
+      "explanation": "Terrifiée surtout à l’idée que — «напуганная прежде всего мыслью, что»; il lui fallait — «ей приходилось».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "toute seule entre un cercueil et le cadavre de Françoise Lemercier.",
+      "pronunciation": "ту́т сё́ль а́̃тр э́̃ сэркё́й э́ лё́ када́вр дё́ франсуа́з лёмэрсье́.",
+      "translation": "совсем одной между гробом и трупом Франсуазы Лемерсье.",
+      "explanation": "Toute seule — «совсем одна»; entre un cercueil et le cadavre — «между гробом и трупом».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "aventure": [
+      "ава̃тю́р",
+      "приключение"
+    ],
+    "bah": [
+      "ба́",
+      "ба"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "boire": [
+      "буа́р",
+      "пить"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая"
+    ],
+    "bouteille": [
+      "бутэ́й",
+      "бутылка"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "cents": [
+      "са́̃",
+      "сотни; aux cents coups — не в себе"
+    ],
+    "cercueil": [
+      "сэркё́й",
+      "гроб"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "compagnon": [
+      "ко̃панье́̃",
+      "товарищ"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаешь"
+    ],
+    "coups": [
+      "ку́",
+      "удары"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dessus": [
+      "дёсю́",
+      "верх; reprendre le dessus — взять верх"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "diable": [
+      "дья́бль",
+      "дьявол"
+    ],
+    "dirait": [
+      "дирэ́",
+      "сказал бы; comme qui dirait — так сказать"
+    ],
+    "dis": [
+      "ди́",
+      "говорю"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "dégoise": [
+      "дегуа́з",
+      "болтаю (жарг.)"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enfermé": [
+      "а̃фэрме́",
+      "заперт"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "envie": [
+      "а̃ви́",
+      "желание"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frère": [
+      "фрэ́р",
+      "брат"
+    ],
+    "fâcheuse": [
+      "фашё́з",
+      "неприятная"
+    ],
+    "gin": [
+      "жи́н",
+      "джин"
+    ],
+    "gouailleuse": [
+      "гуайё́з",
+      "насмешливая"
+    ],
+    "grâce": [
+      "гра́с",
+      "благодаря"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "généreusement": [
+      "женерёзма́̃",
+      "щедро"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inquiète": [
+      "э̃кье́т",
+      "встревоженная"
+    ],
+    "insouciante": [
+      "э̃сусья́̃т",
+      "беззаботная"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "jaspiner": [
+      "жаспине́",
+      "болтать (жарг.)"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "свет"
+    ],
+    "l'amusait": [
+      "ламюзэ́",
+      "l’ + amusait; забавляло его"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "l’ + avait; его"
+    ],
+    "l'existence": [
+      "лэгзиста́̃с",
+      "l’ + existence; жизнь"
+    ],
+    "l'idée": [
+      "лиде́",
+      "l’ + idée; мысль"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lui": [
+      "люи́",
+      "ним"
+    ],
+    "m'est": [
+      "мэ́",
+      "me + est; мне"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "meilleur": [
+      "мэйё́р",
+      "лучший"
+    ],
+    "menait": [
+      "мёнэ́",
+      "устраивал"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "nature": [
+      "натю́р",
+      "натура"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; на..."
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "partagée": [
+      "партаже́",
+      "разделённая"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "провести"
+    ],
+    "passé": [
+      "пасе́",
+      "прошла"
+    ],
+    "penser": [
+      "па̃се́",
+      "думать"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "может быть"
+    ],
+    "poste": [
+      "по́ст",
+      "полицейский участок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prodigieusement": [
+      "продижьёзма́̃",
+      "чрезвычайно"
+    ],
+    "prostration": [
+      "прострасьо́̃",
+      "подавленность"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; которую … один"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "кто; который; ce qui — что"
+    ],
+    "redoutant": [
+      "рёдута́̃",
+      "опасаясь"
+    ],
+    "repris": [
+      "рёпри́",
+      "вернул"
+    ],
+    "ressaisi": [
+      "рёсэзи́",
+      "взял себя в руки"
+    ],
+    "revenir": [
+      "рёвёни́р",
+      "вернуться"
+    ],
+    "s'annoncer": [
+      "санонсе́",
+      "se + annoncer; обещать себя"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; себе"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "saoul": [
+      "су́",
+      "пьян"
+    ],
+    "sert": [
+      "сэ́р",
+      "подают"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suis": [
+      "сюи́",
+      "есть"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "tapage": [
+      "тапа́ж",
+      "шум"
+    ],
+    "te": [
+      "тё́",
+      "тебе"
+    ],
+    "terriblement": [
+      "териблёма́̃",
+      "ужасно"
+    ],
+    "terrifiée": [
+      "терифье́",
+      "напуганная"
+    ],
+    "toute": [
+      "ту́т",
+      "весь"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "verre": [
+      "вэ́р",
+      "стакан"
+    ],
+    "vieux": [
+      "вьё́",
+      "старый"
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "vois": [
+      "вуа́",
+      "вижу"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyait": [
+      "вуайэ́",
+      "видел"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "égal": [
+      "ега́ль",
+      "безразлично"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "prostration",
+      "pronunciation": "прострасьо́̃",
+      "translation": "подавленность",
+      "reversePrompt": "Подавленность, упадок сил; существительное женского рода, единственное число.",
+      "reverseAnswer": "prostration"
+    },
+    {
+      "original": "insouciante",
+      "pronunciation": "э̃сусья́̃т",
+      "translation": "беззаботная",
+      "reversePrompt": "Беззаботная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "insouciante"
+    },
+    {
+      "original": "gouailleuse",
+      "pronunciation": "гуайё́з",
+      "translation": "насмешливая",
+      "reversePrompt": "Насмешливая, язвительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "gouailleuse"
+    },
+    {
+      "original": "généreusement",
+      "pronunciation": "женерёзма́̃",
+      "translation": "щедро",
+      "reversePrompt": "Щедро; наречие.",
+      "reverseAnswer": "généreusement"
+    },
+    {
+      "original": "prodigieusement",
+      "pronunciation": "продижьёзма́̃",
+      "translation": "чрезвычайно",
+      "reversePrompt": "Чрезвычайно, необыкновенно; наречие.",
+      "reverseAnswer": "prodigieusement"
+    },
+    {
+      "original": "terriblement",
+      "pronunciation": "териблёма́̃",
+      "translation": "ужасно",
+      "reversePrompt": "Ужасно, страшно; наречие.",
+      "reverseAnswer": "terriblement"
+    },
+    {
+      "original": "redoutant",
+      "pronunciation": "рёдута́̃",
+      "translation": "опасаясь",
+      "reversePrompt": "Опасаясь, боясь; причастие настоящего времени.",
+      "reverseAnswer": "redoutant"
+    },
+    {
+      "original": "fâcheuse",
+      "pronunciation": "фашё́з",
+      "translation": "неприятная",
+      "reversePrompt": "Неприятная, досадная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "fâcheuse"
+    },
+    {
+      "original": "cercueil",
+      "pronunciation": "сэркё́й",
+      "translation": "гроб",
+      "reversePrompt": "Гроб; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cercueil"
+    },
+    {
+      "original": "cadavre",
+      "pronunciation": "када́вр",
+      "translation": "труп",
+      "reversePrompt": "Труп; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cadavre"
+    }
+  ],
+  "editorialExceptions": []
+}
