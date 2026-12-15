@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 11997,
+    "end": 13083
+  },
+  "connectionNotes": [
+    "dans la grande tasse…",
+    "— Du boniment, dit l’autre, des histoires.",
+    "mais dont le principal auteur était, en réalité, Nini Guinon.",
+    "Juve avait écouté, avec la plus grande attention le monologue de Beaumôme.",
+    "Агент называет рассказ Бомома враньём, а тот, обиженный, продолжает хвастаться. Жюв просыпается и подзадоривает его. Захмелевший Бомом выкладывает всё: сначала допивает бутылку, а затем, мешая французский с английским, подробно рассказывает о медленном отравлении Франсуазы, главной виновницей которого была Нини Гинон."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Du boniment, dit l’autre, des histoires.",
+      "pronunciation": "— дю́ бонима́̃, ди́ ло́тр, дэ́ исту́ар.",
+      "translation": "— Враньё, — сказал другой, — выдумки.",
+      "explanation": "Du boniment — «враньё, болтовня»; dit l’autre — «сказал другой» (ремарка после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Beaumôme qui continuait à boire,",
+      "pronunciation": "бомо́м ки́ ко̃тинюэ́ а́ буа́р,",
+      "translation": "Бомом, продолжавший пить,",
+      "explanation": "Qui continuait à boire — «который продолжал пить» (continuer à + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "ne l’entendait pas de cette oreille.",
+      "pronunciation": "нё́ латандэ́ па́ дё́ сэ́т орэ́й.",
+      "translation": "не хотел с этим мириться.",
+      "explanation": "Ne l’entendait pas de cette oreille — «не хотел с этим мириться» (идиома).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Non, mais de quoi ?…",
+      "pronunciation": "— но́̃, мэ́ дё́ куа́ ?…",
+      "translation": "— Да ты что?..",
+      "explanation": "Non, mais de quoi — «да ты что» (разговорное возмущение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "c’est-y que je n’ai pas l’air d’un mec à la redresse ?…",
+      "pronunciation": "сэти́ кё́ жё́ нэ́ па́ лэ́р дэ́̃ мэ́к а́ ла́ рёдрэ́с ?…",
+      "translation": "разве я не похож на парня что надо?..",
+      "explanation": "C’est-y que… — «разве…» (просторечное усиление вопроса); mec à la redresse — «крутой парень» (арго).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Flanquer un homme à l’eau… ça n’est rien,",
+      "pronunciation": "фла̃ке́ э́̃ о́м а́ ло́… са́ нэ́ рье́̃,",
+      "translation": "Швырнуть человека в воду… это ерунда,",
+      "explanation": "Flanquer un homme à l’eau — «швырнуть человека в воду»; ça n’est rien — «это ерунда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "un enfant qui vient de naître vous arrangerait cela…",
+      "pronunciation": "э́̃ а̃фа́̃ ки́ вье́̃ дё́ нэ́тр ву́ ара̃жёрэ́ сёла́…",
+      "translation": "новорождённый младенец и тот бы с этим справился…",
+      "explanation": "Un enfant qui vient de naître — «новорождённый» (venir de + инфинитив); vous arrangerait cela — «справился бы с этим» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "D’ailleurs, poursuivait-il, on a fait du plus beau travail, nous deux Nini…",
+      "pronunciation": "дайё́р, пурсюивэти́ль, о́̃ а́ фэ́ дю́ плю́ бо́ трава́й, ну́ дё́ нини́…",
+      "translation": "Впрочем, — продолжал он, — мы с Нини проделали работу и получше…",
+      "explanation": "Poursuivait-il — «продолжал он» (инверсия); du plus beau travail — «работа получше» (превосходная степень); nous deux Nini — «мы с Нини».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve qui, jusqu’alors, avait semblé dormir,",
+      "pronunciation": "жю́в ки́, жюскало́р, авэ́ са̃бле́ дорми́р,",
+      "translation": "Жюв, который до сих пор, казалось, спал,",
+      "explanation": "Avait semblé dormir — «казалось, спал» (plus-que-parfait); jusqu’alors — «до этого момента».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "s’étira lentement, comme s’il se réveillait…",
+      "pronunciation": "сетира́ ла̃тёма́̃, ко́м си́ль сё́ ревейе́…",
+      "translation": "медленно потянулся, словно просыпаясь…",
+      "explanation": "S’étira lentement — «медленно потянулся» (passé simple); comme s’il se réveillait — «словно просыпаясь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Du plus beau travail ?… c’est à savoir… t’en serais capable ?",
+      "pronunciation": "— дю́ плю́ бо́ трава́й ?… сэ́ а́ савуа́р… та́̃ сёрэ́ капа́бль ?",
+      "translation": "— Получше?.. это ещё как посмотреть… а ты на это способен?",
+      "explanation": "C’est à savoir — «это ещё неизвестно»; t’en serais capable — «ты на это способен был бы» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "C’en était trop.",
+      "pronunciation": "са́̃ этэ́ тро́.",
+      "translation": "Это было уже слишком.",
+      "explanation": "C’en était trop — «это было уже слишком».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Beaumôme, lancé, grisé et de plus en plus content de lui,",
+      "pronunciation": "бомо́м, ла̃се́, гризе́ э́ дё́ плю́ а́̃ плю́ ко̃та́̃ дё́ люи́,",
+      "translation": "Бомом, разошедшийся, захмелевший и всё более довольный собой,",
+      "explanation": "Lancé, grisé — «разошедшийся, захмелевший» (причастия); de plus en plus content — «всё более довольный».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "raconta avec la plus parfaite imprudence tout ce qu’il savait.",
+      "pronunciation": "рако̃та́ авэ́к ла́ плю́ парфэ́т э̃прюда́̃с ту́ сё́ ки́ль савэ́.",
+      "translation": "с полнейшей неосторожностью рассказал всё, что знал.",
+      "explanation": "Avec la plus parfaite imprudence — «с полнейшей неосторожностью»; tout ce qu’il savait — «всё, что он знал».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Il vida la bouteille d’abord,",
+      "pronunciation": "и́ль вида́ ла́ бутэ́й даво́р,",
+      "translation": "Сначала он допил бутылку,",
+      "explanation": "Il vida la bouteille — «он опустошил бутылку» (passé simple); d’abord — «сначала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "puis d’une voix pâteuse, s’embarrassant dans des phrases trop longues,",
+      "pronunciation": "пюи́ дю́н вуа́ патё́з, са̃бараса́̃ да́̃ дэ́ фра́з тро́ ло́̃г,",
+      "translation": "затем заплетающимся языком, путаясь в слишком длинных фразах,",
+      "explanation": "D’une voix pâteuse — «заплетающимся языком»; s’embarrassant dans — «запутываясь в».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mélangeant le français et l’anglais,",
+      "pronunciation": "мела̃жа́̃ лё́ фра̃сэ́ э́ ла̃глэ́,",
+      "translation": "мешая французский с английским,",
+      "explanation": "Mélangeant le français et l’anglais — «мешая французский с английским» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "escamotant les mots difficiles à prononcer,",
+      "pronunciation": "эскамота́̃ лэ́ мо́ дифиси́ль а́ прононсе́,",
+      "translation": "проглатывая трудные для произношения слова,",
+      "explanation": "Escamotant les mots — «проглатывая слова»; difficiles à prononcer — «трудные для произношения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il raconta jusque dans ses plus infimes détails,",
+      "pronunciation": "и́ль рако̃та́ жю́ск да́̃ сэ́ плю́ э̃фи́м дета́й,",
+      "translation": "он рассказал до мельчайших подробностей",
+      "explanation": "Jusque dans ses plus infimes détails — «вплоть до мельчайших подробностей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "le lent empoisonnement de la malheureuse Françoise Lemercier,",
+      "pronunciation": "лё́ ла́̃ а̃пуазонма́̃ дё́ ла́ малёрё́з франсуа́з лёмэрсье́,",
+      "translation": "о медленном отравлении несчастной Франсуазы Лемерсье,",
+      "explanation": "Le lent empoisonnement — «медленное отравление»; la malheureuse — «несчастная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "crime dont il s’attribuait la plus grande part pour se donner une importance,",
+      "pronunciation": "кри́м до́̃ и́ль сатрибюэ́ ла́ плю́ гра́̃д па́р пу́р сё́ доне́ ю́н э̃порта́̃с,",
+      "translation": "преступлении, большую долю которого он приписывал себе, чтобы набить цену,",
+      "explanation": "Dont il s’attribuait la plus grande part — «большую долю которого он приписывал себе» (dont при part de); pour se donner une importance — «чтобы придать себе вес».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "mais dont le principal auteur était, en réalité, Nini Guinon.",
+      "pronunciation": "мэ́ до́̃ лё́ прэ̃сипа́ль отё́р этэ́, а́̃ реалите́, нини́ гино́̃.",
+      "translation": "но главным виновником которого на деле была Нини Гинон.",
+      "explanation": "Dont le principal auteur était — «главным виновником которого было»; en réalité — «на самом деле».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательный глагол (passé composé)"
+    ],
+    "arrangerait": [
+      "ара̃жёрэ́",
+      "устроил бы"
+    ],
+    "auteur": [
+      "отё́р",
+      "автор, виновник"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beau": [
+      "бо́",
+      "красивый; du plus beau travail — самая красивая работа"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "boire": [
+      "буа́р",
+      "пить"
+    ],
+    "boniment": [
+      "бонима́̃",
+      "болтовня, враньё"
+    ],
+    "bouteille": [
+      "бутэ́й",
+      "бутылка"
+    ],
+    "c'en": [
+      "са́̃",
+      "c’ + en; c’en était trop — это было уже слишком"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "c'est-y": [
+      "сэти́",
+      "разговорное «разве»; c’est-y que — разве"
+    ],
+    "capable": [
+      "капа́бль",
+      "способен"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "content": [
+      "ко̃та́̃",
+      "доволен"
+    ],
+    "continuait": [
+      "ко̃тинюэ́",
+      "продолжал"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "d'abord": [
+      "даво́р",
+      "сначала"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "difficiles": [
+      "дифиси́ль",
+      "трудные"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "dormir": [
+      "дорми́р",
+      "спать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "empoisonnement": [
+      "а̃пуазонма́̃",
+      "отравление"
+    ],
+    "en": [
+      "а́̃",
+      "в; de plus en plus — всё более"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "escamotant": [
+      "эскамота́̃",
+      "проглатывая"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; (faire) делать"
+    ],
+    "flanquer": [
+      "фла̃ке́",
+      "швырнуть"
+    ],
+    "français": [
+      "фра̃сэ́",
+      "французский"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая"
+    ],
+    "grisé": [
+      "гризе́",
+      "захмелевший"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "histoires": [
+      "исту́ар",
+      "небылицы"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "importance": [
+      "э̃порта́̃с",
+      "значение"
+    ],
+    "imprudence": [
+      "э̃прюда́̃с",
+      "неосторожность"
+    ],
+    "infimes": [
+      "э̃фи́м",
+      "мельчайшие"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'alors": [
+      "жюскало́р",
+      "до тех пор"
+    ],
+    "jusque": [
+      "жю́ск",
+      "до; jusque dans — вплоть до"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'air": [
+      "лэ́р",
+      "l’ + air; вид"
+    ],
+    "l'anglais": [
+      "ла̃глэ́",
+      "l’ + anglais; английский"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'eau": [
+      "ло́",
+      "l’ + eau; вода"
+    ],
+    "l'entendait": [
+      "латандэ́",
+      "l’ + entendait; слышал это; ne l’entendait pas de cette oreille — не хотел с этим мириться"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lancé": [
+      "ла̃се́",
+      "разошедшийся"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lent": [
+      "ла́̃",
+      "медленный"
+    ],
+    "lentement": [
+      "ла̃тёма́̃",
+      "медленно"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "longues": [
+      "ло́̃г",
+      "длинные"
+    ],
+    "lui": [
+      "люи́",
+      "него; собой"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "mec": [
+      "мэ́к",
+      "парень (жарг.)"
+    ],
+    "mots": [
+      "мо́",
+      "слова"
+    ],
+    "mélangeant": [
+      "мела̃жа́̃",
+      "смешивая"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "naître": [
+      "нэ́тр",
+      "родиться"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; мы, люди (неопределённое)"
+    ],
+    "oreille": [
+      "орэ́й",
+      "ухо"
+    ],
+    "parfaite": [
+      "парфэ́т",
+      "полная"
+    ],
+    "part": [
+      "па́р",
+      "доля"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "phrases": [
+      "фра́з",
+      "фразы"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "poursuivait-il": [
+      "пурсюивэти́ль",
+      "продолжал он"
+    ],
+    "principal": [
+      "прэ̃сипа́ль",
+      "главный"
+    ],
+    "prononcer": [
+      "прононсе́",
+      "произносить"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pâteuse": [
+      "патё́з",
+      "заплетающийся"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "raconta": [
+      "рако̃та́",
+      "рассказал"
+    ],
+    "redresse": [
+      "рёдрэ́с",
+      "à la redresse — крутой (жарг.)"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "réalité": [
+      "реалите́",
+      "реальность; en réalité — на самом деле"
+    ],
+    "réveillait": [
+      "ревейе́",
+      "просыпался"
+    ],
+    "s'attribuait": [
+      "сатрибюэ́",
+      "se + attribuait; приписывал себе"
+    ],
+    "s'embarrassant": [
+      "са̃бараса́̃",
+      "запутываясь"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "s'étira": [
+      "сетира́",
+      "se + étira; потянулся"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "savoir": [
+      "савуа́р",
+      "знать; à savoir — ещё надо узнать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semblé": [
+      "са̃бле́",
+      "казалось"
+    ],
+    "serais": [
+      "сёрэ́",
+      "был бы"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "t'en": [
+      "та́̃",
+      "te + en"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "travail": [
+      "трава́й",
+      "работа"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vida": [
+      "вида́",
+      "опустошил"
+    ],
+    "vient": [
+      "вье́̃",
+      "приходит; vient de — только что"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "était": [
+      "этэ́",
+      "был, была, было"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "boniment",
+      "pronunciation": "бонима́̃",
+      "translation": "враньё",
+      "reversePrompt": "Враньё, болтовня; существительное мужского рода, единственное число.",
+      "reverseAnswer": "boniment"
+    },
+    {
+      "original": "arrangerait",
+      "pronunciation": "ара̃жёрэ́",
+      "translation": "справился",
+      "reversePrompt": "Устроил бы, справился бы; глагол в условном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "arrangerait"
+    },
+    {
+      "original": "grisé",
+      "pronunciation": "гризе́",
+      "translation": "захмелевший",
+      "reversePrompt": "Захмелевший, опьянённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "grisé"
+    },
+    {
+      "original": "imprudence",
+      "pronunciation": "э̃прюда́̃с",
+      "translation": "неосторожность",
+      "reversePrompt": "Неосторожность; существительное женского рода, единственное число.",
+      "reverseAnswer": "imprudence"
+    },
+    {
+      "original": "pâteuse",
+      "pronunciation": "патё́з",
+      "translation": "заплетающаяся",
+      "reversePrompt": "Заплетающаяся, вязкая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "pâteuse"
+    },
+    {
+      "original": "mélangeant",
+      "pronunciation": "мела̃жа́̃",
+      "translation": "смешивая",
+      "reversePrompt": "Смешивая; причастие настоящего времени.",
+      "reverseAnswer": "mélangeant"
+    },
+    {
+      "original": "escamotant",
+      "pronunciation": "эскамота́̃",
+      "translation": "проглатывая",
+      "reversePrompt": "Проглатывая, ловко пряча; причастие настоящего времени.",
+      "reverseAnswer": "escamotant"
+    },
+    {
+      "original": "infimes",
+      "pronunciation": "э̃фи́м",
+      "translation": "мельчайшие",
+      "reversePrompt": "Мельчайшие, ничтожные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "infimes"
+    },
+    {
+      "original": "empoisonnement",
+      "pronunciation": "а̃пуазонма́̃",
+      "translation": "отравление",
+      "reversePrompt": "Отравление; существительное мужского рода, единственное число.",
+      "reverseAnswer": "empoisonnement"
+    },
+    {
+      "original": "principal",
+      "pronunciation": "прэ̃сипа́ль",
+      "translation": "главный",
+      "reversePrompt": "Главный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "principal"
+    }
+  ],
+  "editorialExceptions": []
+}
