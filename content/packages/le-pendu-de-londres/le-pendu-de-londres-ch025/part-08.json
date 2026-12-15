@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 7878,
+    "end": 8778
+  },
+  "connectionNotes": [
+    "j’amènerai lady Beltham…",
+    "Et Juve comprit que, de la sorte, il serait l’instrument",
+    "qui avait arrêté Beaumôme…",
+    "— …Encore un verre… Bah ! une nuit en prison, c’est vite passé,",
+    "Жюв понимает, что, приведя леди Белтам, он поможет Фантомасу доказать невиновность и выйти на свободу. Он принимает вызов, считая, что оправданный Гаррик снова станет Том Бобом и его можно будет разоблачить. Жюв быстро переодевается и едет в полицейский участок, где его ждёт сержант, арестовавший Бомома."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Et Juve comprit que, de la sorte, il serait l’instrument",
+      "pronunciation": "э́ жю́в ко̃при́ кё́, дё́ ла́ со́рт, и́ль сёрэ́ лэ̃стрюма́̃",
+      "translation": "И Жюв понял, что таким образом он станет орудием,",
+      "explanation": "Comprit que — «понял, что» (passé simple); de la sorte — «таким образом»; l’instrument — «орудие».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qui permettrait à Fantômas de prouver son innocence,",
+      "pronunciation": "ки́ пэрмэтрэ́ а́ фа̃тома́ дё́ пруве́ со́̃ иноса́̃с,",
+      "translation": "которое позволит Фантомасу доказать свою невиновность,",
+      "explanation": "Qui permettrait à Fantômas de — «которое позволило бы Фантомасу» (conditionnel); prouver son innocence — «доказать свою невиновность».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "d’obtenir sa libération.",
+      "pronunciation": "добтёни́р са́ либерасьо́̃.",
+      "translation": "добиться его освобождения.",
+      "explanation": "D’obtenir sa libération — «добиться его освобождения».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Fantômas ne manquerait évidemment pas",
+      "pronunciation": "фа̃тома́ нё́ ма̃кёрэ́ евидама́̃ па́",
+      "translation": "Фантомас, разумеется, не упустит",
+      "explanation": "Ne manquerait pas de — «непременно» (ne pas manquer de + инфинитив); évidemment — «разумеется».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de décider lady Beltham à reconnaître",
+      "pronunciation": "дё́ десиде́ лэ́ди бэльта́м а́ рёконэ́тр",
+      "translation": "убедить леди Белтам признать,",
+      "explanation": "Décider qqn à reconnaître — «убедить кого-либо признать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qu’elle était Mme Garrick.",
+      "pronunciation": "кэ́ль этэ́ мада́м гари́к.",
+      "translation": "что она — госпожа Гаррик.",
+      "explanation": "Qu’elle était Mme Garrick — «что она госпожа Гаррик» (imparfait в косвенной речи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Toute l’accusation, dès lors, s’effondrerait",
+      "pronunciation": "ту́т лакюзасьо́̃, дэ́ ло́р, сэфо̃дрёрэ́",
+      "translation": "Всё обвинение тогда рухнет,",
+      "explanation": "Toute l’accusation — «всё обвинение»; dès lors — «с этого момента»; s’effondrerait — «рухнуло бы» (conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et le monstre, pour une fois innocent et prisonnier,",
+      "pronunciation": "э́ лё́ мо́̃стр, пу́р ю́н фуа́ иноса́̃ э́ призонье́,",
+      "translation": "и чудовище, на этот раз невиновное и пленённое,",
+      "explanation": "Pour une fois — «на этот раз»; innocent et prisonnier — «невиновный и заключённый».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "serait rendu à la liberté.",
+      "pronunciation": "сёрэ́ ра̃дю́ а́ ла́ либерте́.",
+      "translation": "будет возвращено на свободу.",
+      "explanation": "Serait rendu à la liberté — «был бы возвращён на свободу» (страдательный залог, conditionnel).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "C’était indiscutable, évident.",
+      "pronunciation": "сетэ́ э̃дискюта́бль, евида́̃.",
+      "translation": "Это было бесспорно, очевидно.",
+      "explanation": "Indiscutable, évident — «бесспорно, очевидно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Eh bien, soit, s’était dit Juve,",
+      "pronunciation": "— э́ бье́̃, суа́, сетэ́ ди́ жю́в,",
+      "translation": "— Что ж, ладно, — сказал себе Жюв, —",
+      "explanation": "Eh bien, soit — «что ж, ладно»; s’était dit — «сказал себе» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "aussi bien vaut-il mieux que Fantômas ne soit pas exécuté",
+      "pronunciation": "оси́ бье́̃ воти́ль мьё́ кё́ фа̃тома́ нё́ суа́ па́ эгзекюте́",
+      "translation": "всё же лучше, чтобы Фантомаса не казнили",
+      "explanation": "Aussi bien vaut-il mieux que — «всё же лучше, чтобы» (инверсия); ne soit pas exécuté — «не был казнён» (subjonctif).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "sous le nom de Garrick…",
+      "pronunciation": "су́ лё́ но́̃ дё́ гари́к…",
+      "translation": "под именем Гаррика…",
+      "explanation": "Sous le nom de Garrick — «под именем Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "J’accepte le défi, Garrick libéré, innocenté,",
+      "pronunciation": "жаксэ́пт лё́ дефи́, гари́к либере́, иноса̃те́,",
+      "translation": "Я принимаю вызов: Гаррик освобождён, оправдан,",
+      "explanation": "J’accepte le défi — «я принимаю вызов»; Garrick libéré, innocenté — «Гаррик освобождён, оправдан» (причастия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Tom Bob reprendra plus que jamais son importance,",
+      "pronunciation": "то́м бо́б рёпра̃дра́ плю́ кё́ жамэ́ со́̃ э̃порта́̃с,",
+      "translation": "Том Боб обретёт больше значения, чем когда-либо,",
+      "explanation": "Reprendra son importance — «вернёт себе значение»; plus que jamais — «больше, чем когда-либо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et je serai sur ses pas et, dès lors, je saurai le démasquer…",
+      "pronunciation": "э́ жё́ сёре́ сю́р сэ́ па́ э́, дэ́ ло́р, жё́ соре́ лё́ демаске́…",
+      "translation": "а я буду идти за ним по пятам и тогда сумею его разоблачить…",
+      "explanation": "Je serai sur ses pas — «я буду идти по его следам»; je saurai le démasquer — «я сумею его разоблачить» (futur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "En hâte, Juve courut revêtir des vêtements civils,",
+      "pronunciation": "а́̃ а́т, жю́в кюрю́ рёвэти́р дэ́ вэтма́̃ сиви́ль,",
+      "translation": "Поспешно Жюв побежал переодеться в штатское,",
+      "explanation": "En hâte — «поспешно»; courut revêtir — «побежал надеть» (passé simple); vêtements civils — «штатская одежда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "puis, avisant une voiture qui rôdait à l’extérieur de la prison,",
+      "pronunciation": "пюи́, авиза́̃ ю́н вуатю́р ки́ родэ́ а́ лэкстерьё́р дё́ ла́ призо́̃,",
+      "translation": "затем, заметив экипаж, который бродил возле тюрьмы,",
+      "explanation": "Avisant — «заметив» (причастие настоящего времени); qui rôdait — «которая бродила» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il se fit conduire, aussi vite que possible",
+      "pronunciation": "и́ль сё́ фи́ ко̃дюи́р, оси́ ви́т кё́ поси́бль",
+      "translation": "он велел отвезти себя как можно быстрее",
+      "explanation": "Se fit conduire — «велел себя отвезти» (se faire + инфинитив); aussi vite que possible — «как можно быстрее».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "au poste de police",
+      "pronunciation": "о́ по́ст дё́ поли́с",
+      "translation": "в полицейский участок,",
+      "explanation": "Au poste de police — «в полицейский участок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "où l’attendait le sergent",
+      "pronunciation": "у́ латандэ́ лё́ сэржа́̃",
+      "translation": "где его ждал сержант,",
+      "explanation": "Où l’attendait — «где его ждал» (инверсия подлежащего).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qui avait arrêté Beaumôme…",
+      "pronunciation": "ки́ авэ́ арете́ бомо́м…",
+      "translation": "арестовавший Бомома…",
+      "explanation": "Qui avait arrêté Beaumôme — «который арестовал Бомома» (plus-que-parfait); многоточие закрывает сцену.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "arrêté": [
+      "арете́",
+      "арестовал"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avisant": [
+      "авиза́̃",
+      "заметив"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "ну; хорошо"
+    ],
+    "bob": [
+      "бо́б",
+      "Боб"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "civils": [
+      "сиви́ль",
+      "штатские"
+    ],
+    "comprit": [
+      "ко̃при́",
+      "понял"
+    ],
+    "conduire": [
+      "ко̃дюи́р",
+      "отвести"
+    ],
+    "courut": [
+      "кюрю́",
+      "побежал"
+    ],
+    "d'obtenir": [
+      "добтёни́р",
+      "de + obtenir; добиться"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dès": [
+      "дэ́",
+      "с; dès lors — с тех пор, тогда"
+    ],
+    "décider": [
+      "десиде́",
+      "убедить; решить"
+    ],
+    "défi": [
+      "дефи́",
+      "вызов"
+    ],
+    "démasquer": [
+      "демаске́",
+      "разоблачить"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exécuté": [
+      "эгзекюте́",
+      "казнён"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fit": [
+      "фи́",
+      "велел (faire); se fit conduire — велел себя отвезти"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hâte": [
+      "а́т",
+      "спешка; en hâte — поспешно"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "importance": [
+      "э̃порта́̃с",
+      "значение"
+    ],
+    "indiscutable": [
+      "э̃дискюта́бль",
+      "бесспорный"
+    ],
+    "innocence": [
+      "иноса́̃с",
+      "невиновность"
+    ],
+    "innocent": [
+      "иноса́̃",
+      "невиновный"
+    ],
+    "innocenté": [
+      "иноса̃те́",
+      "оправданный"
+    ],
+    "j'accepte": [
+      "жаксэ́пт",
+      "je + accepte; я принимаю"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'accusation": [
+      "лакюзасьо́̃",
+      "l’ + accusation; обвинение"
+    ],
+    "l'attendait": [
+      "латандэ́",
+      "l’ + attendait; ждал его"
+    ],
+    "l'extérieur": [
+      "лэкстерьё́р",
+      "l’ + extérieur; снаружи"
+    ],
+    "l'instrument": [
+      "лэ̃стрюма́̃",
+      "l’ + instrument; орудие"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "liberté": [
+      "либерте́",
+      "свобода"
+    ],
+    "libération": [
+      "либерасьо́̃",
+      "освобождение"
+    ],
+    "libéré": [
+      "либере́",
+      "освобождённый"
+    ],
+    "lors": [
+      "ло́р",
+      "тогда"
+    ],
+    "manquerait": [
+      "ма̃кёрэ́",
+      "не упустил бы"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа"
+    ],
+    "monstre": [
+      "мо́̃стр",
+      "чудовище"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "permettrait": [
+      "пэрмэтрэ́",
+      "позволил бы"
+    ],
+    "plus": [
+      "плю́",
+      "самый"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно"
+    ],
+    "poste": [
+      "по́ст",
+      "полицейский участок"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prisonnier": [
+      "призонье́",
+      "заключённый"
+    ],
+    "prouver": [
+      "пруве́",
+      "доказать"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая"
+    ],
+    "reconnaître": [
+      "рёконэ́тр",
+      "признать"
+    ],
+    "rendu": [
+      "ра̃дю́",
+      "возвращён"
+    ],
+    "reprendra": [
+      "рёпра̃дра́",
+      "вернёт себе"
+    ],
+    "revêtir": [
+      "рёвэти́р",
+      "надеть"
+    ],
+    "rôdait": [
+      "родэ́",
+      "бродил"
+    ],
+    "s'effondrerait": [
+      "сэфо̃дрёрэ́",
+      "se + effondrerait; рухнуло бы"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; себе"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "saurai": [
+      "соре́",
+      "смогу, сумею"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serai": [
+      "сёре́",
+      "буду"
+    ],
+    "serait": [
+      "сёрэ́",
+      "был бы"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "ses": [
+      "сэ́",
+      "его"
+    ],
+    "soit": [
+      "суа́",
+      "ладно"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sorte": [
+      "со́рт",
+      "способ; de la sorte — таким образом"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tom": [
+      "то́м",
+      "Том"
+    ],
+    "toute": [
+      "ту́т",
+      "весь"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vaut-il": [
+      "воти́ль",
+      "стоит ли"
+    ],
+    "vite": [
+      "ви́т",
+      "быстро"
+    ],
+    "voiture": [
+      "вуатю́р",
+      "экипаж"
+    ],
+    "vêtements": [
+      "вэтма́̃",
+      "одежда"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "évidemment": [
+      "евидама́̃",
+      "очевидно"
+    ],
+    "évident": [
+      "евида́̃",
+      "очевидный"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "innocence",
+      "pronunciation": "иноса́̃с",
+      "translation": "невиновность",
+      "reversePrompt": "Невиновность; существительное женского рода, единственное число.",
+      "reverseAnswer": "innocence"
+    },
+    {
+      "original": "manquerait",
+      "pronunciation": "ма̃кёрэ́",
+      "translation": "упустил",
+      "reversePrompt": "Упустил бы, не преминул бы; глагол в условном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "manquerait"
+    },
+    {
+      "original": "évidemment",
+      "pronunciation": "евидама́̃",
+      "translation": "разумеется",
+      "reversePrompt": "Очевидно, разумеется; наречие.",
+      "reverseAnswer": "évidemment"
+    },
+    {
+      "original": "monstre",
+      "pronunciation": "мо́̃стр",
+      "translation": "чудовище",
+      "reversePrompt": "Чудовище, монстр; существительное мужского рода, единственное число.",
+      "reverseAnswer": "monstre"
+    },
+    {
+      "original": "indiscutable",
+      "pronunciation": "э̃дискюта́бль",
+      "translation": "бесспорный",
+      "reversePrompt": "Бесспорный, неоспоримый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "indiscutable"
+    },
+    {
+      "original": "exécuté",
+      "pronunciation": "эгзекюте́",
+      "translation": "казнённый",
+      "reversePrompt": "Казнённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "exécuté"
+    },
+    {
+      "original": "défi",
+      "pronunciation": "дефи́",
+      "translation": "вызов",
+      "reversePrompt": "Вызов; существительное мужского рода, единственное число.",
+      "reverseAnswer": "défi"
+    },
+    {
+      "original": "revêtir",
+      "pronunciation": "рёвэти́р",
+      "translation": "надеть",
+      "reversePrompt": "Надеть, облачиться; инфинитив.",
+      "reverseAnswer": "revêtir"
+    },
+    {
+      "original": "rôdait",
+      "pronunciation": "родэ́",
+      "translation": "бродил",
+      "reversePrompt": "Бродил, слонялся; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "rôdait"
+    },
+    {
+      "original": "sergent",
+      "pronunciation": "сэржа́̃",
+      "translation": "сержант",
+      "reversePrompt": "Сержант; существительное мужского рода, единственное число.",
+      "reverseAnswer": "sergent"
+    }
+  ],
+  "editorialExceptions": []
+}
