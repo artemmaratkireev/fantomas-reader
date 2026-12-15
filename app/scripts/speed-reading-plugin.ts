@@ -10,6 +10,7 @@ const chapters = [
   { number: 22, file: '22-le-pacte-des-seigneurs.fr.md' },
   { number: 23, file: '23-vengez-moi.fr.md' },
   { number: 24, file: '24-la-capture-de-beaumome.fr.md' },
+  { number: 25, file: '25-le-triomphe-de-juve.fr.md' },
 ]
 
 export function speedReading(root: string): Plugin {
