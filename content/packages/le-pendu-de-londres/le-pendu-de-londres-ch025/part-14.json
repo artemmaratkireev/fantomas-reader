@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch025",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md",
+    "sha256": "eb5ffb74dbbddee3f222e6b45ed7aef1d35e7e6120d527c48fca9aa2c8deb526",
+    "start": 14117,
+    "end": 15184
+  },
+  "connectionNotes": [
+    "et la lumière se faisait dans son esprit…",
+    "Parbleu, l’affaire était claire,",
+    "avant le pont du chemin de fer…",
+    "Juve, notant le renseignement, s’efforçait de demeurer impassible.",
+    "Жюв понимает: «дама из высшего света» — это та самая загадочная особа, которая забрала у Нини маленького Даниэля. Ключ к тайне почти у него в руках. Бомом упоминает «бабу из Уиллздена», и Жюв, нарочно называя неверную улицу, вытягивает из пьяного точный адрес: последний дом перед железнодорожным мостом на Розендаль-авеню."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Parbleu, l’affaire était claire,",
+      "pronunciation": "парблё́, лафэ́р этэ́ клэ́р,",
+      "translation": "Ну конечно, дело было ясное,",
+      "explanation": "Parbleu — «ну конечно» (междометие); l’affaire était claire — «дело было ясным».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "et « la gonzesse de la haute »",
+      "pronunciation": "э́ « ла́ гонзэ́с дё́ ла́ о́т »",
+      "translation": "и «дама из высшего света»,",
+      "explanation": "La gonzesse de la haute — «дама из высшего света» (арго, в кавычках).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qui allait rendre à Françoise Lemercier son enfant",
+      "pronunciation": "ки́ алэ́ ра̃́др а́ франсуа́з лёмэрсье́ со́̃ а̃фа́̃",
+      "translation": "собиравшаяся вернуть Франсуазе Лемерсье сына,",
+      "explanation": "Allait rendre à — «собиралась вернуть кому-либо» (aller + инфинитив, imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "ne pouvait être que la mystérieuse personne",
+      "pronunciation": "нё́ пувэ́ э́тр кё́ ла́ мистерьё́з пэрсо́н",
+      "translation": "могла быть только той загадочной особой,",
+      "explanation": "Ne pouvait être que — «могла быть только» (ne… que — «только»); mystérieuse — «загадочная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qui, quelques jours auparavant, était venue enlever chez Nini Guinon",
+      "pronunciation": "ки́, кэ́лк жу́р опарава́̃, этэ́ вёню́ а̃лёве́ ше́ нини́ гино́̃",
+      "translation": "что несколько дней назад приходила к Нини Гинон, чтобы забрать",
+      "explanation": "Quelques jours auparavant — «несколько дней назад»; était venue enlever — «пришла, чтобы забрать» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "le petit Daniel,",
+      "pronunciation": "лё́ пёти́ данье́ль,",
+      "translation": "маленького Даниэля,",
+      "explanation": "Le petit Daniel — «маленький Даниэль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que la misérable épouse de lord Duncan faisait passer pour son fils Jack.",
+      "pronunciation": "кё́ ла́ мизера́бль епу́з дё́ ло́р да́нкан фёзэ́ пасе́ пу́р со́̃ фи́с жа́к.",
+      "translation": "которого жалкая супруга лорда Дункана выдавала за своего сына Джека.",
+      "explanation": "Faisait passer pour — «выдавала за»; la misérable épouse — «жалкая супруга».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Juve se sentait ému, brusquement,",
+      "pronunciation": "жю́в сё́ са̃тэ́ емю́, брюскёма́̃,",
+      "translation": "Жюв вдруг разволновался,",
+      "explanation": "Se sentait ému — «чувствовал волнение»; brusquement — «внезапно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "la clef du mystère allait être en sa possession.",
+      "pronunciation": "ла́ кле́ дю́ мистэ́р алэ́ э́тр а́̃ са́ посэсьо́̃.",
+      "translation": "ключ к тайне должен был оказаться в его руках.",
+      "explanation": "La clef du mystère — «ключ к тайне»; allait être en sa possession — «должен был оказаться в его руках».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— La gonzesse, répétait Beaumôme d’une voix de plus en plus embarrassée,",
+      "pronunciation": "— ла́ гонзэ́с, репетэ́ бомо́м дю́н вуа́ дё́ плю́ а́̃ плю́ а̃барасе́,",
+      "translation": "— Баба, — повторял Бомом, всё более неразборчиво,",
+      "explanation": "D’une voix de plus en plus embarrassée — «всё более смущённым, запинающимся голосом»; répétait — «повторял» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "la gonzesse de Willesden, elle a bien roulé Nini…",
+      "pronunciation": "ла́ гонзэ́с дё́ уилзде́н, э́ль а́ бье́̃ руле́ нини́…",
+      "translation": "баба из Уиллздена, ловко провела Нини…",
+      "explanation": "Elle a bien roulé — «она ловко обвела вокруг пальца» (passé composé, разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et c’est ce qui m’a fait rigoler…",
+      "pronunciation": "э́ сэ́ сё́ ки́ ма́ фэ́ риголе́…",
+      "translation": "и вот это меня и насмешило…",
+      "explanation": "Ce qui m’a fait rigoler — «то, что меня рассмешило» (faire + инфинитив, разг.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— La « gonzesse de Willesden »… voilà déjà une indication, pensa Juve,",
+      "pronunciation": "— ла́ « гонзэ́с дё́ уилзде́н »… вуала́ дежа́ ю́н э̃дикасьо́̃, па̃са́ жю́в,",
+      "translation": "— «Баба из Уиллздена»… вот уже и указание, — подумал Жюв,",
+      "explanation": "Voilà déjà une indication — «вот уже и указание»; pensa Juve — «подумал Жюв» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "l’indication du quartier où habite cette femme.",
+      "pronunciation": "лэ̃дикасьо́̃ дю́ картье́ у́ аби́т сэ́т фа́м.",
+      "translation": "указание на район, где живёт эта женщина.",
+      "explanation": "L’indication du quartier où habite — «указание на район, где живёт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "À tout hasard, il affirma, plaidant le faux pour savoir le vrai :",
+      "pronunciation": "а́ ту́ аза́р, и́ль афирма́, плэда́̃ лё́ фо́ пу́р савуа́р лё́ врэ́ :",
+      "translation": "На всякий случай он заявил, говоря неправду, чтобы узнать правду:",
+      "explanation": "À tout hasard — «на всякий случай»; plaidant le faux pour savoir le vrai — «говоря неправду, чтобы узнать правду».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Celle qui demeure dans Wilbur street… pas vrai, Beaumôme ?",
+      "pronunciation": "— сэ́ль ки́ дёмё́р да́̃ уи́льбёр стри́т… па́ врэ́, бомо́м ?",
+      "translation": "— Та, что живёт на Уилбер-стрит… правда, Бомом?",
+      "explanation": "Celle qui demeure — «та, что проживает»; pas vrai — «правда ведь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Pas du tout, je vois bien que tu n’y comprends rien, à cette histoire-là…",
+      "pronunciation": "— па́ дю́ ту́, жё́ вуа́ бье́̃ кё́ тю́ ни́ ко̃пра́̃ рье́̃, а́ сэ́т истуарла́…",
+      "translation": "— Вовсе нет, я вижу, ты в этой истории ничего не смыслишь…",
+      "explanation": "Je vois bien que — «я прекрасно вижу, что»; tu n’y comprends rien — «ты в этом ничего не понимаешь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "La gonzesse de Willesden n’habite pas dans Wilbur street,",
+      "pronunciation": "ла́ гонзэ́с дё́ уилзде́н наби́т па́ да́̃ уи́льбёр стри́т,",
+      "translation": "Баба из Уиллздена живёт не на Уилбер-стрит,",
+      "explanation": "N’habite pas dans… mais — «живёт не в…, а».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "mais, au contraire, dans Rosendal avenue…",
+      "pronunciation": "мэ́, о́ ко̃трэ́р, да́̃ розэнда́ль авню́…",
+      "translation": "а, наоборот, на Розендаль-авеню…",
+      "explanation": "Au contraire — «наоборот»; avenue — «проспект».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Si tu connais ce quartier-là,",
+      "pronunciation": "си́ тю́ конэ́ сё́ картьеля́,",
+      "translation": "Если ты знаешь тот район,",
+      "explanation": "Si tu connais ce quartier-là — «если ты знаешь этот район».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "c’est la dernière maison",
+      "pronunciation": "сэ́ ла́ дэрнье́р мэзо́̃",
+      "translation": "это последний дом",
+      "explanation": "C’est la dernière maison — «это последний дом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "avant le pont du chemin de fer…",
+      "pronunciation": "ава́̃ лё́ по́̃ дю́ шёмэ́̃ дё́ фэ́р…",
+      "translation": "перед железнодорожным мостом…",
+      "explanation": "Le pont du chemin de fer — «железнодорожный мост» (буквально: мост железной дороги).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "вспомогательный глагол (passé composé)"
+    ],
+    "affirma": [
+      "афирма́",
+      "заявил"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее"
+    ],
+    "avant": [
+      "ава́̃",
+      "перед"
+    ],
+    "avenue": [
+      "авню́",
+      "проспект"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bien": [
+      "бье́̃",
+      "ловко; хорошо"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "внезапно"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chemin": [
+      "шёмэ́̃",
+      "дорога; chemin de fer — железная дорога"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "claire": [
+      "клэ́р",
+      "ясная"
+    ],
+    "clef": [
+      "кле́",
+      "ключ"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаешь"
+    ],
+    "connais": [
+      "конэ́",
+      "знаешь"
+    ],
+    "contraire": [
+      "ко̃трэ́р",
+      "противоположное; au contraire — наоборот"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeure": [
+      "дёмё́р",
+      "проживает"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последний"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "duncan": [
+      "да́нкан",
+      "Дункан"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "embarrassée": [
+      "а̃барасе́",
+      "смущённая; запинающаяся"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "enlever": [
+      "а̃лёве́",
+      "забрать"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; faire passer pour — выдавать за"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал; (faire) делать"
+    ],
+    "faux": [
+      "фо́",
+      "ложь, неправда"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fer": [
+      "фэ́р",
+      "железо"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "gonzesse": [
+      "гонзэ́с",
+      "баба (жарг.)"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "habite": [
+      "аби́т",
+      "живёт"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай; à tout hasard — на всякий случай"
+    ],
+    "haute": [
+      "о́т",
+      "высшая; la haute — высший свет"
+    ],
+    "histoire-là": [
+      "истуарла́",
+      "эта история"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "indication": [
+      "э̃дикасьо́̃",
+      "указание"
+    ],
+    "jack": [
+      "жа́к",
+      "Джек"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'affaire": [
+      "лафэ́р",
+      "l’ + affaire; дело"
+    ],
+    "l'indication": [
+      "лэ̃дикасьо́̃",
+      "l’ + indication; указание"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "lord": [
+      "ло́р",
+      "лорд"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "жалкая"
+    ],
+    "mystère": [
+      "мистэ́р",
+      "тайна"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "загадочная"
+    ],
+    "n'habite": [
+      "наби́т",
+      "ne + habite; не живёт"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; не … в этом"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parbleu": [
+      "парблё́",
+      "ну конечно"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "провести; faire passer pour — выдавать за"
+    ],
+    "pensa": [
+      "па̃са́",
+      "подумал"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "особа, человек"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "plaidant": [
+      "плэда́̃",
+      "отстаивая"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; de plus en plus — всё более"
+    ],
+    "pont": [
+      "по́̃",
+      "мост"
+    ],
+    "possession": [
+      "посэсьо́̃",
+      "владение"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; за (в выражении passer pour)"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "quartier": [
+      "картье́",
+      "район"
+    ],
+    "quartier-là": [
+      "картьеля́",
+      "тот район"
+    ],
+    "que": [
+      "кё́",
+      "что; ne… que — только"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rendre": [
+      "ра̃́др",
+      "вернуть, отдать"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "rigoler": [
+      "риголе́",
+      "смеяться (разг.)"
+    ],
+    "rosendal": [
+      "розэнда́ль",
+      "Розендаль"
+    ],
+    "roulé": [
+      "руле́",
+      "обвела вокруг пальца"
+    ],
+    "répétait": [
+      "репетэ́",
+      "повторял"
+    ],
+    "sa": [
+      "са́",
+      "его"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовал"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "street": [
+      "стри́т",
+      "стрит, улица"
+    ],
+    "tout": [
+      "ту́",
+      "весь, всё; à tout hasard — на всякий случай"
+    ],
+    "tu": [
+      "тю́",
+      "ты"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venue": [
+      "вёню́",
+      "пришла"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот"
+    ],
+    "vois": [
+      "вуа́",
+      "вижу"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "wilbur": [
+      "уи́льбёр",
+      "Уилбер"
+    ],
+    "willesden": [
+      "уилзде́н",
+      "Уиллзден"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "ému": [
+      "емю́",
+      "взволнован"
+    ],
+    "épouse": [
+      "епу́з",
+      "супруга"
+    ],
+    "était": [
+      "этэ́",
+      "был, была, было"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "mystérieuse",
+      "pronunciation": "мистерьё́з",
+      "translation": "загадочная",
+      "reversePrompt": "Загадочная, таинственная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "mystérieuse"
+    },
+    {
+      "original": "enlever",
+      "pronunciation": "а̃лёве́",
+      "translation": "забрать",
+      "reversePrompt": "Забрать, унести, похитить; инфинитив.",
+      "reverseAnswer": "enlever"
+    },
+    {
+      "original": "misérable",
+      "pronunciation": "мизера́бль",
+      "translation": "жалкая",
+      "reversePrompt": "Жалкая, ничтожная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "misérable"
+    },
+    {
+      "original": "épouse",
+      "pronunciation": "епу́з",
+      "translation": "супруга",
+      "reversePrompt": "Супруга, жена; существительное женского рода, единственное число.",
+      "reverseAnswer": "épouse"
+    },
+    {
+      "original": "brusquement",
+      "pronunciation": "брюскёма́̃",
+      "translation": "внезапно",
+      "reversePrompt": "Внезапно, резко; наречие.",
+      "reverseAnswer": "brusquement"
+    },
+    {
+      "original": "clef",
+      "pronunciation": "кле́",
+      "translation": "ключ",
+      "reversePrompt": "Ключ; существительное женского рода, единственное число.",
+      "reverseAnswer": "clef"
+    },
+    {
+      "original": "rigoler",
+      "pronunciation": "риголе́",
+      "translation": "смеяться",
+      "reversePrompt": "Смеяться, веселиться (разговорное); инфинитив.",
+      "reverseAnswer": "rigoler"
+    },
+    {
+      "original": "affirma",
+      "pronunciation": "афирма́",
+      "translation": "заявил",
+      "reversePrompt": "Заявил, утверждал; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "affirma"
+    },
+    {
+      "original": "plaidant",
+      "pronunciation": "плэда́̃",
+      "translation": "отстаивая",
+      "reversePrompt": "Отстаивая, ссылаясь; причастие настоящего времени.",
+      "reverseAnswer": "plaidant"
+    },
+    {
+      "original": "contraire",
+      "pronunciation": "ко̃трэ́р",
+      "translation": "противоположное",
+      "reversePrompt": "Противоположное; существительное мужского рода, единственное число.",
+      "reverseAnswer": "contraire"
+    }
+  ],
+  "editorialExceptions": []
+}
