@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 0,
+    "end": 1038
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Les trains du Northwestern Railway",
+    "un Orléans ou un Est-Ceinture d’une importance extrême.",
+    "Tous les trains, même les plus grands rapides, qu’ils aillent dans un sens ou dans l’autre, marquent l’arrêt à Willesden Junction.",
+    "Поезда из лондонского вокзала Юстон идут на север через живописный тихий пригород и останавливаются на огромной узловой станции Уиллзден-Джанкшен, которая позволяет некоторым поездам обходить столицу."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Les trains du Northwestern Railway",
+      "pronunciation": "лэ́ тра́̃ дю́ но́рвэстёрн рэ́йлуэй",
+      "translation": "Поезда Северо-Западной железной дороги,",
+      "explanation": "Les trains du Northwestern Railway — «поезда Северо-Западной железной дороги» (английское название компании).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qui partent de Euston Station à Londres",
+      "pronunciation": "ки́ па́рт дё́ ю́стон стэ́йшн а́ ло̃́др",
+      "translation": "отправляющиеся с вокзала Юстон в Лондоне,",
+      "explanation": "Qui partent de — «которые отправляются из»; Euston Station — лондонский вокзал.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "pour aller desservir l’Écosse entière,",
+      "pronunciation": "пу́р але́ дэсэрви́р лэко́с а̃тье́р,",
+      "translation": "чтобы обслуживать всю Шотландию,",
+      "explanation": "Pour aller desservir — «чтобы обслуживать»; l’Écosse entière — «всю Шотландию».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "traversent, avant de s’enfoncer dans la verte campagne,",
+      "pronunciation": "тра́вэрс, ава́̃ дё́ са̃фо̃се́ да́̃ ла́ вэ́рт ка̃па́нь,",
+      "translation": "прежде чем углубиться в зелёную сельскую местность, пересекают",
+      "explanation": "Traversent — сказуемое подлежащего «les trains»; avant de s’enfoncer — «прежде чем углубиться» (avant de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "une banlieue pittoresque peuplée de jolis cottages,",
+      "pronunciation": "ю́н ба̃льё́ питорэ́ск пёпле́ дё́ жоли́ котэ́ж,",
+      "translation": "живописный пригород, населённый красивыми коттеджами",
+      "explanation": "Peuplée de — «населённый чем-либо»; jolis cottages — «красивые коттеджи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "entourée de grands arbres.",
+      "pronunciation": "а̃туре́ дё́ гра̃́ а́рбр.",
+      "translation": "и окружённый большими деревьями.",
+      "explanation": "Entourée de grands arbres — «окружённый большими деревьями» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Cette région septentrionale de Londres est quelque peu accidentée,",
+      "pronunciation": "сэ́т режьо́̃ сэпта̃трьона́ль дё́ ло̃́др э́ кэ́лкё пё́ аксида̃те́,",
+      "translation": "Эта северная область Лондона довольно холмиста,",
+      "explanation": "Quelque peu accidentée — «довольно холмистая» (accidenté — «неровный, с перепадами рельефа»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et la voie du chemin de fer passe fréquemment",
+      "pronunciation": "э́ ла́ вуа́ дю́ шёмэ́̃ дё́ фэ́р па́с фрекама́̃",
+      "translation": "и железнодорожный путь часто проходит",
+      "explanation": "La voie du chemin de fer — «железнодорожный путь»; passe fréquemment — «часто проходит».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "à travers des tranchées, et même sous des tunnels.",
+      "pronunciation": "а́ травэ́р дэ́ тра̃ше́, э́ мэ́м су́ дэ́ тюнэ́ль.",
+      "translation": "сквозь выемки и даже под туннелями.",
+      "explanation": "À travers des tranchées — «сквозь выемки»; même sous des tunnels — «даже под туннелями».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Au bout de dix minutes, le train,",
+      "pronunciation": "о́ бу́ дё́ ди́с мину́т, лё́ тра̃́,",
+      "translation": "Через десять минут поезд,",
+      "explanation": "Au bout de dix minutes — «через десять минут».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qui n’a pas encore pris son élan définitif,",
+      "pronunciation": "ки́ на́ па́ а̃ко́р при́ со́̃ ела̃́ дефинити́ф,",
+      "translation": "который ещё не набрал окончательной скорости,",
+      "explanation": "N’a pas encore pris son élan — «ещё не набрал разгона» (passé composé, отрицание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "ralentit sensiblement puis s’arrête",
+      "pronunciation": "рала̃ти́ са̃сибльма́̃ пюи́ сарэ́т",
+      "translation": "заметно замедляет ход и останавливается",
+      "explanation": "Ralentit sensiblement puis s’arrête — «заметно замедляет ход, затем останавливается» (настоящее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "le long des quais d’une vaste gare,",
+      "pronunciation": "лё́ ло́̃ дэ́ кэ́ дю́н ва́ст га́р,",
+      "translation": "вдоль платформ обширного вокзала,",
+      "explanation": "Le long de — «вдоль»; d’une vaste gare — «обширного вокзала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "généralement silencieuse et déserte,",
+      "pronunciation": "жэнэралма́̃ сила̃сьё́з э́ дезэ́рт,",
+      "translation": "обычно тихого и пустынного,",
+      "explanation": "Généralement silencieuse et déserte — «обычно тихая и пустынная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dont le nom se découvre difficilement sur les murs",
+      "pronunciation": "до́̃ лё́ но́̃ сё́ деку́вр дифисилма́̃ сю́р лэ́ мю́р",
+      "translation": "название которого с трудом отыскать на стенах",
+      "explanation": "Dont le nom se découvre difficilement — «название которой с трудом обнаруживается» (dont — «чей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "au centre d’affiches multicolores innombrables.",
+      "pronunciation": "о́ са̃́тр дафи́ш мюльтиколо́р инно̃бра́бль.",
+      "translation": "среди бесчисленных разноцветных афиш.",
+      "explanation": "Au centre d’affiches — «среди афиш» (буквально: в центре афиш); multicolores innombrables — «бесчисленные разноцветные».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "C’est Willesden Junction, gare de raccordement de la ligne du Nord,",
+      "pronunciation": "сэ́ уилзде́н жа́нкшн, га́р дё́ ракордма́̃ дё́ ла́ ли́нь дю́ но́р,",
+      "translation": "Это Уиллзден-Джанкшен, узловая станция Северной линии,",
+      "explanation": "Gare de raccordement — «узловая станция, где сходятся пути разных линий»; la ligne du Nord — «Северная линия».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "avec les voies des autres Compagnies ;",
+      "pronunciation": "авэ́к лэ́ вуа́ дэ́ о́тр ко̃пани́ ;",
+      "translation": "с путями других компаний;",
+      "explanation": "Avec les voies des autres Compagnies — «с путями других компаний».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "gare grâce à laquelle certains trains peuvent contourner",
+      "pronunciation": "га́р гра́с а́ лакэ́ль сэртэ̃́ тра́̃ пё́в ко̃турне́",
+      "translation": "станция, благодаря которой некоторые поезда могут обойти",
+      "explanation": "Grâce à laquelle — «благодаря которой»; contourner — «обойти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "la capitale de l’Angleterre sans avoir à pénétrer dans l’intérieur de la ville.",
+      "pronunciation": "ла́ капита́ль дё́ ла̃глётэ́р са́̃ авуа́р а́ пенетре́ да́̃ лэ̃терьё́р дё́ ла́ ви́ль.",
+      "translation": "столицу Англии, не заезжая внутрь города.",
+      "explanation": "Sans avoir à pénétrer dans — «не будучи вынужденными заезжать внутрь» (sans + инфинитив); la capitale de l’Angleterre — «столица Англии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "C’est une sorte d’Asnières gigantesque,",
+      "pronunciation": "сэ́ ю́н со́рт данье́р жига̃тэ́ск,",
+      "translation": "Это своего рода гигантский Аньер,",
+      "explanation": "Une sorte de — «своего рода»; Asnières — станция в предместье Парижа.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "un Orléans ou un Est-Ceinture d’une importance extrême.",
+      "pronunciation": "э́̃ орлеа̃́ у́ э́̃ эстсэ̃тю́р дю́н э̃порта́̃с экстрэ́м.",
+      "translation": "вроде Орлеана или Восточной окружной, огромной важности.",
+      "explanation": "Un Orléans, un Est-Ceinture — парижские вокзал и линия, названы для сравнения; d’une importance extrême — «чрезвычайной важности».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accidentée": [
+      "аксида̃те́",
+      "холмистая"
+    ],
+    "aller": [
+      "але́",
+      "идти; чтобы ехать"
+    ],
+    "arbres": [
+      "а́рбр",
+      "деревья"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avant": [
+      "ава́̃",
+      "прежде"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; sans avoir à — не будучи вынужденным"
+    ],
+    "banlieue": [
+      "ба̃льё́",
+      "пригород"
+    ],
+    "bout": [
+      "бу́",
+      "конец; au bout de — через"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "campagne": [
+      "ка̃па́нь",
+      "сельская местность"
+    ],
+    "capitale": [
+      "капита́ль",
+      "столица"
+    ],
+    "centre": [
+      "са̃́тр",
+      "центр"
+    ],
+    "certains": [
+      "сэртэ̃́",
+      "некоторые"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chemin": [
+      "шёмэ́̃",
+      "дорога; chemin de fer — железная дорога"
+    ],
+    "compagnies": [
+      "ко̃пани́",
+      "компании"
+    ],
+    "contourner": [
+      "ко̃турне́",
+      "обойти"
+    ],
+    "cottages": [
+      "котэ́ж",
+      "коттеджи"
+    ],
+    "d'affiches": [
+      "дафи́ш",
+      "de + affiches; афиш"
+    ],
+    "d'asnières": [
+      "данье́р",
+      "de + Asnières; Аньер (пригород Парижа)"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "desservir": [
+      "дэсэрви́р",
+      "обслуживать"
+    ],
+    "difficilement": [
+      "дифисилма́̃",
+      "с трудом"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "découvre": [
+      "деку́вр",
+      "обнаруживается; se découvre — виднеется"
+    ],
+    "définitif": [
+      "дефинити́ф",
+      "окончательный"
+    ],
+    "déserte": [
+      "дезэ́рт",
+      "пустынная"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "entière": [
+      "а̃тье́р",
+      "целая"
+    ],
+    "entourée": [
+      "а̃туре́",
+      "окружённый"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "est-ceinture": [
+      "эстсэ̃тю́р",
+      "Восточная окружная (парижская железнодорожная линия)"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "euston": [
+      "ю́стон",
+      "Юстон (вокзал)"
+    ],
+    "extrême": [
+      "экстрэ́м",
+      "крайняя"
+    ],
+    "fer": [
+      "фэ́р",
+      "железо"
+    ],
+    "fréquemment": [
+      "фрекама́̃",
+      "часто"
+    ],
+    "gare": [
+      "га́р",
+      "вокзал, станция"
+    ],
+    "gigantesque": [
+      "жига̃тэ́ск",
+      "гигантский"
+    ],
+    "grands": [
+      "гра̃́",
+      "большие"
+    ],
+    "grâce": [
+      "гра́с",
+      "благодаря"
+    ],
+    "généralement": [
+      "жэнэралма́̃",
+      "обычно"
+    ],
+    "importance": [
+      "э̃порта́̃с",
+      "значение"
+    ],
+    "innombrables": [
+      "инно̃бра́бль",
+      "бесчисленные"
+    ],
+    "jolis": [
+      "жоли́",
+      "красивые"
+    ],
+    "junction": [
+      "жа́нкшн",
+      "узел (англ. junction)"
+    ],
+    "l'angleterre": [
+      "ла̃глётэ́р",
+      "l’ + Angleterre; Англия"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ + intérieur; внутренность"
+    ],
+    "l'écosse": [
+      "лэко́с",
+      "l’ + Écosse; Шотландия"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laquelle": [
+      "лакэ́ль",
+      "которая; grâce à laquelle — благодаря которой"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "ligne": [
+      "ли́нь",
+      "линия"
+    ],
+    "londres": [
+      "ло̃́др",
+      "Лондон"
+    ],
+    "long": [
+      "ло́̃",
+      "длинный; le long de — вдоль"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "multicolores": [
+      "мюльтиколо́р",
+      "разноцветные"
+    ],
+    "murs": [
+      "мю́р",
+      "стены"
+    ],
+    "même": [
+      "мэ́м",
+      "даже; тот же"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; не имеет"
+    ],
+    "nom": [
+      "но́̃",
+      "имя; название"
+    ],
+    "nord": [
+      "но́р",
+      "север"
+    ],
+    "northwestern": [
+      "но́рвэстёрн",
+      "Северо-Западная (англ. Northwestern)"
+    ],
+    "orléans": [
+      "орлеа̃́",
+      "Орлеанский (вокзал)"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "partent": [
+      "па́рт",
+      "отправляются"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passe": [
+      "па́с",
+      "проходит"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "peuplée": [
+      "пёпле́",
+      "населённый"
+    ],
+    "peuvent": [
+      "пё́в",
+      "могут"
+    ],
+    "pittoresque": [
+      "питорэ́ск",
+      "живописный"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pris": [
+      "при́",
+      "взял; prendre son élan — набрать ход"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "pénétrer": [
+      "пенетре́",
+      "проникнуть"
+    ],
+    "quais": [
+      "кэ́",
+      "платформы"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какая-то; quelque peu — довольно"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "raccordement": [
+      "ракордма́̃",
+      "соединение; gare de raccordement — узловая станция"
+    ],
+    "railway": [
+      "рэ́йлуэй",
+      "железная дорога (англ.)"
+    ],
+    "ralentit": [
+      "рала̃ти́",
+      "замедляет ход"
+    ],
+    "région": [
+      "режьо́̃",
+      "область"
+    ],
+    "s'arrête": [
+      "сарэ́т",
+      "se + arrête; останавливается"
+    ],
+    "s'enfoncer": [
+      "са̃фо̃се́",
+      "se + enfoncer; углубиться"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sensiblement": [
+      "са̃сибльма́̃",
+      "заметно"
+    ],
+    "septentrionale": [
+      "сэпта̃трьона́ль",
+      "северная"
+    ],
+    "silencieuse": [
+      "сила̃сьё́з",
+      "тихая"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sorte": [
+      "со́рт",
+      "вид, род; une sorte de — своего рода"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "station": [
+      "стэ́йшн",
+      "вокзал (англ. station)"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "train": [
+      "тра̃́",
+      "поезд"
+    ],
+    "trains": [
+      "тра́̃",
+      "поезда"
+    ],
+    "tranchées": [
+      "тра̃ше́",
+      "выемки"
+    ],
+    "travers": [
+      "травэ́р",
+      "à travers — сквозь"
+    ],
+    "traversent": [
+      "тра́вэрс",
+      "пересекают"
+    ],
+    "tunnels": [
+      "тюнэ́ль",
+      "туннели"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vaste": [
+      "ва́ст",
+      "обширный"
+    ],
+    "verte": [
+      "вэ́рт",
+      "зелёная"
+    ],
+    "ville": [
+      "ви́ль",
+      "город"
+    ],
+    "voie": [
+      "вуа́",
+      "путь"
+    ],
+    "voies": [
+      "вуа́",
+      "пути"
+    ],
+    "willesden": [
+      "уилзде́н",
+      "Уиллзден"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "élan": [
+      "ела̃́",
+      "разгон"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "desservir",
+      "pronunciation": "дэсэрви́р",
+      "translation": "обслуживать",
+      "reversePrompt": "Обслуживать, связывать транспортом; инфинитив.",
+      "reverseAnswer": "desservir"
+    },
+    {
+      "original": "pittoresque",
+      "pronunciation": "питорэ́ск",
+      "translation": "живописный",
+      "reversePrompt": "Живописный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "pittoresque"
+    },
+    {
+      "original": "accidentée",
+      "pronunciation": "аксида̃те́",
+      "translation": "холмистая",
+      "reversePrompt": "Холмистая, неровная; причастие женского рода, единственное число.",
+      "reverseAnswer": "accidentée"
+    },
+    {
+      "original": "tranchées",
+      "pronunciation": "тра̃ше́",
+      "translation": "выемки",
+      "reversePrompt": "Выемки, траншеи; существительное женского рода, множественное число.",
+      "reverseAnswer": "tranchées"
+    },
+    {
+      "original": "ralentit",
+      "pronunciation": "рала̃ти́",
+      "translation": "замедляет",
+      "reversePrompt": "Замедляет ход; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "ralentit"
+    },
+    {
+      "original": "déserte",
+      "pronunciation": "дезэ́рт",
+      "translation": "пустынная",
+      "reversePrompt": "Пустынная, безлюдная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "déserte"
+    },
+    {
+      "original": "innombrables",
+      "pronunciation": "инно̃бра́бль",
+      "translation": "бесчисленные",
+      "reversePrompt": "Бесчисленные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "innombrables"
+    },
+    {
+      "original": "raccordement",
+      "pronunciation": "ракордма́̃",
+      "translation": "соединение",
+      "reversePrompt": "Соединение, узел; существительное мужского рода, единственное число.",
+      "reverseAnswer": "raccordement"
+    },
+    {
+      "original": "contourner",
+      "pronunciation": "ко̃турне́",
+      "translation": "обойти",
+      "reversePrompt": "Обойти, объехать; инфинитив.",
+      "reverseAnswer": "contourner"
+    },
+    {
+      "original": "gigantesque",
+      "pronunciation": "жига̃тэ́ск",
+      "translation": "гигантский",
+      "reversePrompt": "Гигантский; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "gigantesque"
+    }
+  ],
+  "editorialExceptions": []
+}
