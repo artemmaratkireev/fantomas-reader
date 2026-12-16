@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 3224,
+    "end": 4165
+  },
+  "connectionNotes": [
+    "placée à côté de l’entrée du jardin.",
+    "Ayant sonné deux fois,",
+    "L’intérieur de la maison n’était pas éclairé.",
+    "Une voix dans l’ombre murmura ce simple mot :",
+    "Позвонив дважды, женщина проходит через открывшуюся автоматически калитку, идёт по хрустящему гравию к дому, замечает на крыльце лунный блик, слышит шелест деревьев и стучит в дверь. Дверь приоткрывается в темноту: в доме нет света."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Ayant sonné deux fois,",
+      "pronunciation": "эйя́̃ сонэ́ дё́ фуа́,",
+      "translation": "Позвонив дважды,",
+      "explanation": "Ayant sonné — «позвонив» (причастие), deux fois — «дважды».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "elle vit la grille s’ouvrir,",
+      "pronunciation": "э́ль ви́ ла́ гри́й суври́р,",
+      "translation": "она увидела, как калитка открывается,",
+      "explanation": "Elle vit — «она увидела» (passé simple, voir); s’ouvrir — «открываться».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "déclenchée par un mouvement automatique.",
+      "pronunciation": "декла̃ше́ па́р э́̃ мувма́̃ отома́тик.",
+      "translation": "приведённая в действие автоматическим механизмом.",
+      "explanation": "Déclenchée par un mouvement automatique — «приведённая в действие автоматическим механизмом» (причастие, относится к «grille»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Délibérément la visiteuse pénétra dans la propriété.",
+      "pronunciation": "делиберема́̃ ла́ визитё́з пенетра́ да́̃ ла́ проприете́.",
+      "translation": "Посетительница решительно вошла в усадьбу.",
+      "explanation": "Délibérément — «намеренно, решительно»; pénétra dans — «вошла в» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Elle avisa au fond du parc une masse sombre :",
+      "pronunciation": "э́ль авиза́ о́ фо̃́ дю́ па́рк ю́н ма́с со̃́бр :",
+      "translation": "В глубине парка она заметила тёмную громаду:",
+      "explanation": "Au fond du parc — «в глубине парка»; une masse sombre — «тёмная громада».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "c’était la maison vers laquelle elle allait se diriger.",
+      "pronunciation": "сетэ́ ла́ мэзо́̃ вэ́р лакэ́ль э́ль алэ́ сё́ дириже́.",
+      "translation": "это был дом, к которому она направлялась.",
+      "explanation": "La maison vers laquelle elle allait se diriger — «дом, к которому она собиралась идти» (allait + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Par les allées semées de gravier",
+      "pronunciation": "па́р лэ́ але́ сёме́ дё́ гравье́",
+      "translation": "По дорожкам, усыпанным гравием,",
+      "explanation": "Semées de gravier — «усыпанные гравием» (причастие); allées — «дорожки».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "que faisaient crisser les pas,",
+      "pronunciation": "кё́ фёзэ́ криссе́ лэ́ па́,",
+      "translation": "который скрипел под шагами,",
+      "explanation": "Que faisaient crisser les pas — «которые заставляли скрипеть шаги» (faire + инфинитив, подлежащее поставлено после глагола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "elle se rapprocha de l’immeuble.",
+      "pronunciation": "э́ль сё́ рапроша́ дё́ лимё́бль.",
+      "translation": "она подошла к зданию.",
+      "explanation": "Se rapprocha de — «приблизилась к» (passé simple); l’immeuble — «здание».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le jardin était vide.",
+      "pronunciation": "лё́ жарде̃́ этэ́ ви́д.",
+      "translation": "Сад был пуст.",
+      "explanation": "Le jardin était vide — «сад был пуст» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Aucun autre bruit que celui de la marche saccadée de la promeneuse.",
+      "pronunciation": "окэ̃́ о́тр брюи́ кё́ сёлюи́ дё́ ла́ ма́рш сакаде́ дё́ ла́ промнё́з.",
+      "translation": "Не слышалось никакого шума, кроме прерывистой поступи прохожей.",
+      "explanation": "Aucun autre bruit que — «никакого другого шума, кроме»; marche saccadée — «прерывистая, нервная походка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le porche de l’habitation, vers lequel elle se dirigeait,",
+      "pronunciation": "лё́ по́рш дё́ лабитасьо́̃, вэ́р лёкэ́ль э́ль сё́ дирижэ́,",
+      "translation": "Крыльцо дома, к которому она шла,",
+      "explanation": "Vers lequel elle se dirigeait — «к которому она направлялась»; l’habitation — «жилище, дом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "était éclairé par un rayon de lune",
+      "pronunciation": "этэ́ эклэре́ па́р э́̃ рэйо́̃ дё́ лю́н",
+      "translation": "было освещено лунным лучом,",
+      "explanation": "Éclairé par un rayon de lune — «освещённый лунным лучом» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "qui faisait miroiter la plaque de cuivre,",
+      "pronunciation": "ки́ фёзэ́ мируате́ ла́ пла́к дё́ кюи́вр,",
+      "translation": "игравшим бликами на медной пластине,",
+      "explanation": "Faisait miroiter — «заставлял блестеть»; la plaque de cuivre — «медная пластина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "recouvrant la dernière marche du perron.",
+      "pronunciation": "рёкувра́̃ ла́ дэрнье́р ма́рш дю́ пэро́̃.",
+      "translation": "покрывавшей последнюю ступеньку перед входом.",
+      "explanation": "Recouvrant la dernière marche du perron — «покрывавшая последнюю ступеньку крыльца» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Les grands arbres, de part et d’autre de l’allée",
+      "pronunciation": "лэ́ гра̃́ а́рбр, дё́ па́р э́ до́тр дё́ але́",
+      "translation": "Большие деревья по обе стороны аллеи",
+      "explanation": "De part et d’autre de l’allée — «по обе стороны аллеи».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "frissonnaient avec un bruissement doux",
+      "pronunciation": "фрисонэ́ авэ́к э́̃ брюисма́̃ ду́",
+      "translation": "трепетали с мягким шелестом",
+      "explanation": "Frissonnaient avec un bruissement doux — «трепетали с мягким шелестом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "sous la caresse d’un vent tiède.",
+      "pronunciation": "су́ ла́ каре́с дэ́̃ ва̃́ тье́д.",
+      "translation": "под лаской тёплого ветра.",
+      "explanation": "Sous la caresse d’un vent tiède — «под лаской тёплого ветра».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "La visiteuse était arrivée.",
+      "pronunciation": "ла́ визитё́з этэ́ ариве́.",
+      "translation": "Посетительница пришла.",
+      "explanation": "La visiteuse était arrivée — «посетительница прибыла» (plus-que-parfait с être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "De sa main finement gantée, elle frappa trois coups à la porte,",
+      "pronunciation": "дё́ са́ мэ̃́ финма́̃ га̃те́, э́ль фрапа́ труа́ ку́ а́ ла́ по́рт,",
+      "translation": "Рукой в тонкой перчатке она трижды постучала в дверь,",
+      "explanation": "De sa main finement gantée — «своей рукой в тонкой перчатке»; frappa trois coups — «ударила три раза».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et au bout de quelques instants celle-ci s’entrouvrit",
+      "pronunciation": "э́ о́ бу́ дё́ кэ́лк э̃ста́̃ сэльси́ са̃труври́",
+      "translation": "и через несколько мгновений она приоткрылась",
+      "explanation": "Au bout de quelques instants — «через несколько мгновений»; celle-ci — «последняя, то есть дверь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "sur un trou noir. L’intérieur de la maison n’était pas éclairé.",
+      "pronunciation": "сю́р э́̃ тру́ нуа́р. лэ̃терьё́р дё́ ла́ мэзо́̃ нетэ́ па́ эклэре́.",
+      "translation": "в чёрную пустоту. Внутри дома свет не горел.",
+      "explanation": "S’entrouvrit sur un trou noir — «приоткрылась на чёрный провал»; n’était pas éclairé — «не был освещён».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allait": [
+      "алэ́",
+      "шла; allait se diriger — собиралась направиться"
+    ],
+    "allées": [
+      "але́",
+      "дорожки"
+    ],
+    "arbres": [
+      "а́рбр",
+      "деревья"
+    ],
+    "arrivée": [
+      "ариве́",
+      "прибывшая"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aucun": [
+      "окэ̃́",
+      "никакой"
+    ],
+    "automatique": [
+      "отома́тик",
+      "автоматическое"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avisa": [
+      "авиза́",
+      "заметила"
+    ],
+    "ayant": [
+      "эйя́̃",
+      "имея; ayant sonné — позвонив"
+    ],
+    "bout": [
+      "бу́",
+      "конец; au bout de — через"
+    ],
+    "bruissement": [
+      "брюисма́̃",
+      "шелест"
+    ],
+    "bruit": [
+      "брюи́",
+      "шум"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "caresse": [
+      "каре́с",
+      "ласка"
+    ],
+    "celle-ci": [
+      "сэльси́",
+      "эта (последняя названная)"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот"
+    ],
+    "coups": [
+      "ку́",
+      "удары; trois coups — три удара"
+    ],
+    "crisser": [
+      "криссе́",
+      "скрипеть (о гравии)"
+    ],
+    "cuivre": [
+      "кюи́вр",
+      "медь"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; de part et d’autre — по обе стороны"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последний"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dirigeait": [
+      "дирижэ́",
+      "направлялась"
+    ],
+    "diriger": [
+      "дириже́",
+      "направляться; se diriger — направляться"
+    ],
+    "doux": [
+      "ду́",
+      "мягкий"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclenchée": [
+      "декла̃ше́",
+      "сработавшая, приведённая в действие"
+    ],
+    "délibérément": [
+      "делиберема́̃",
+      "решительно, намеренно"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisaient": [
+      "фёзэ́",
+      "заставляли; делали"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делал; заставлял (faire + инфинитив)"
+    ],
+    "finement": [
+      "финма́̃",
+      "тонко"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "fond": [
+      "фо̃́",
+      "глубина; au fond de — в глубине"
+    ],
+    "frappa": [
+      "фрапа́",
+      "постучала"
+    ],
+    "frissonnaient": [
+      "фрисонэ́",
+      "трепетали"
+    ],
+    "gantée": [
+      "га̃те́",
+      "в перчатке"
+    ],
+    "grands": [
+      "гра̃́",
+      "большие"
+    ],
+    "gravier": [
+      "гравье́",
+      "гравий"
+    ],
+    "grille": [
+      "гри́й",
+      "решётчатая калитка"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "jardin": [
+      "жарде̃́",
+      "сад"
+    ],
+    "l'allée": [
+      "але́",
+      "l’ + allée; аллея, дорожка"
+    ],
+    "l'habitation": [
+      "лабитасьо́̃",
+      "l’ + habitation; жилище"
+    ],
+    "l'immeuble": [
+      "лимё́бль",
+      "l’ + immeuble; здание"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ + intérieur; внутренность"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laquelle": [
+      "лакэ́ль",
+      "которая; vers laquelle — к которой"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "который; vers lequel — к которому"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lune": [
+      "лю́н",
+      "луна"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "marche": [
+      "ма́рш",
+      "ходьба; ступенька"
+    ],
+    "masse": [
+      "ма́с",
+      "глыба, громада"
+    ],
+    "miroiter": [
+      "мируате́",
+      "блестеть"
+    ],
+    "mouvement": [
+      "мувма́̃",
+      "движение"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "par": [
+      "па́р",
+      "по; через; кем"
+    ],
+    "parc": [
+      "па́рк",
+      "парк"
+    ],
+    "part": [
+      "па́р",
+      "часть; de part et d’autre — по обе стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); шаг"
+    ],
+    "perron": [
+      "пэро́̃",
+      "крыльцо (с лестницей)"
+    ],
+    "plaque": [
+      "пла́к",
+      "пластина"
+    ],
+    "porche": [
+      "по́рш",
+      "крыльцо, навес"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "promeneuse": [
+      "промнё́з",
+      "гулявшая, прохожая"
+    ],
+    "propriété": [
+      "проприете́",
+      "владение, участок"
+    ],
+    "pénétra": [
+      "пенетра́",
+      "вошла"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rapprocha": [
+      "рапроша́",
+      "приблизилась"
+    ],
+    "rayon": [
+      "рэйо́̃",
+      "луч"
+    ],
+    "recouvrant": [
+      "рёкувра́̃",
+      "покрывающая"
+    ],
+    "s'entrouvrit": [
+      "са̃труври́",
+      "se + entrouvrit; приоткрылась"
+    ],
+    "s'ouvrir": [
+      "суври́р",
+      "se + ouvrir; открыться"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "saccadée": [
+      "сакаде́",
+      "прерывистая"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semées": [
+      "сёме́",
+      "усыпанные"
+    ],
+    "sombre": [
+      "со̃́бр",
+      "тёмный"
+    ],
+    "sonné": [
+      "сонэ́",
+      "позвонила; sonner — звонить"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tiède": [
+      "тье́д",
+      "тёплый"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "trou": [
+      "тру́",
+      "дыра, провал"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vent": [
+      "ва̃́",
+      "ветер"
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в сторону"
+    ],
+    "vide": [
+      "ви́д",
+      "пустой"
+    ],
+    "visiteuse": [
+      "визитё́з",
+      "посетительница"
+    ],
+    "vit": [
+      "ви́",
+      "увидела"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "éclairé": [
+      "эклэре́",
+      "освещённый"
+    ],
+    "était": [
+      "этэ́",
+      "был, была, было"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "grille",
+      "pronunciation": "гри́й",
+      "translation": "калитка",
+      "reversePrompt": "Решётчатая калитка, ограда; существительное женского рода, единственное число.",
+      "reverseAnswer": "grille"
+    },
+    {
+      "original": "déclenchée",
+      "pronunciation": "декла̃ше́",
+      "translation": "приведённая",
+      "reversePrompt": "Приведённая в действие, запущенная; причастие женского рода, единственное число.",
+      "reverseAnswer": "déclenchée"
+    },
+    {
+      "original": "recouvrant",
+      "pronunciation": "рёкувра́̃",
+      "translation": "покрывающая",
+      "reversePrompt": "Покрывающая, закрывающая; причастие настоящего времени.",
+      "reverseAnswer": "recouvrant"
+    },
+    {
+      "original": "gravier",
+      "pronunciation": "гравье́",
+      "translation": "гравий",
+      "reversePrompt": "Гравий; существительное мужского рода, единственное число.",
+      "reverseAnswer": "gravier"
+    },
+    {
+      "original": "crisser",
+      "pronunciation": "криссе́",
+      "translation": "скрипеть",
+      "reversePrompt": "Скрипеть, хрустеть; инфинитив.",
+      "reverseAnswer": "crisser"
+    },
+    {
+      "original": "saccadée",
+      "pronunciation": "сакаде́",
+      "translation": "прерывистая",
+      "reversePrompt": "Прерывистая, порывистая; причастие женского рода, единственное число.",
+      "reverseAnswer": "saccadée"
+    },
+    {
+      "original": "miroiter",
+      "pronunciation": "мируате́",
+      "translation": "блестеть",
+      "reversePrompt": "Блестеть, переливаться; инфинитив.",
+      "reverseAnswer": "miroiter"
+    },
+    {
+      "original": "cuivre",
+      "pronunciation": "кюи́вр",
+      "translation": "медь",
+      "reversePrompt": "Медь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cuivre"
+    },
+    {
+      "original": "bruissement",
+      "pronunciation": "брюисма́̃",
+      "translation": "шелест",
+      "reversePrompt": "Шелест, лёгкий шум; существительное мужского рода, единственное число.",
+      "reverseAnswer": "bruissement"
+    },
+    {
+      "original": "gantée",
+      "pronunciation": "га̃те́",
+      "translation": "затянутая",
+      "reversePrompt": "Затянутая в перчатку; причастие женского рода, единственное число.",
+      "reverseAnswer": "gantée"
+    }
+  ],
+  "editorialExceptions": []
+}
