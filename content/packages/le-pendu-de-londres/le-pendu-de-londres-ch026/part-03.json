@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 2130,
+    "end": 3223
+  },
+  "connectionNotes": [
+    "et la plupart des intérieurs sont éteints…",
+    "…Par une des larges avenues tracées dans ce quartier de repos,",
+    "placée à côté de l’entrée du jardin.",
+    "Ayant sonné deux fois, elle vit la grille s’ouvrir, déclenchée par un mouvement automatique.",
+    "После разделителя сцены: в ту же ночь, когда Жюв арестовал Бомома, женщина в тёмном плаще торопливо идёт по тихому Уиллздену, читая таблички с названиями улиц. Она сворачивает на Розендаль-авеню, подходит к последнему дому и звонит в калитку сада."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "…Par une des larges avenues tracées dans ce quartier de repos,",
+      "pronunciation": "…па́р ю́н дэ́ ла́рж авню́ трасе́ да́̃ сё́ картье́ дё́ рёпо́,",
+      "translation": "…По одной из широких аллей, проложенных в этом квартале покоя,",
+      "explanation": "Par une des larges avenues — «по одной из широких аллей»; tracées dans — «проложенных в» (причастие); многоточие в начале — новая сцена.",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "une femme enveloppée dans un manteau sombre",
+      "pronunciation": "ю́н фа́м а̃влопе́ да́̃ э́̃ ма̃то́ со̃́бр",
+      "translation": "женщина, закутанная в тёмный плащ,",
+      "explanation": "Enveloppée dans un manteau sombre — «закутанная в тёмный плащ»; une femme — подлежащее глагола «cheminait».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "cheminait ce soir-là avec une hâte fébrile.",
+      "pronunciation": "шёминэ́ сё́ суарла́ авэ́к ю́н а́т фебри́ль.",
+      "translation": "шла в тот вечер с лихорадочной поспешностью.",
+      "explanation": "Cheminait — «шла» (imparfait); ce soir-là — «в тот вечер»; hâte fébrile — «лихорадочная спешка».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Elle semblait mal connaître la région qu’elle parcourait",
+      "pronunciation": "э́ль са̃блэ́ ма́ль конэ́тр ла́ режьо́̃ кэ́ль паркурэ́",
+      "translation": "Она, казалось, плохо знала местность, по которой шла,",
+      "explanation": "Semblait mal connaître — «казалось, плохо знала» (sembler + инфинитив); la région qu’elle parcourait — «местность, по которой шла».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et, comme la nuit était tombée,",
+      "pronunciation": "э́, ко́м ла́ нюи́ этэ́ то̃бе́,",
+      "translation": "и, поскольку наступила ночь,",
+      "explanation": "Comme la nuit était tombée — «поскольку наступила ночь» (comme — «так как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "profitant de la lueur falote des ampoules électriques",
+      "pronunciation": "профита́̃ дё́ ла́ люё́р фало́т дэ́ а̃пу́ль электри́к",
+      "translation": "пользуясь тусклым светом электрических лампочек,",
+      "explanation": "Profitant de — «пользуясь» (причастие); lueur falote — «тусклый свет».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "installées aux carrefours,",
+      "pronunciation": "э̃сталэ́ о́ карфу́р,",
+      "translation": "установленных на перекрёстках,",
+      "explanation": "Installées aux carrefours — «установленных на перекрёстках» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "elle étudiait avec attention les plaques indiquant le nom des rues.",
+      "pronunciation": "э́ль етюдье́ авэ́к ата̃сьо́̃ лэ́ пла́к э̃дика́̃ лё́ но́̃ дэ́ рю́.",
+      "translation": "внимательно изучала таблички с названиями улиц.",
+      "explanation": "Étudiait avec attention — «внимательно изучала»; plaques indiquant le nom des rues — «таблички с названиями улиц».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "C’était le soir, ou pour mieux dire la nuit",
+      "pronunciation": "сетэ́ лё́ суа́р, у́ пу́р мьё́ ди́р ла́ нюи́",
+      "translation": "Это был вечер, вернее сказать, ночь,",
+      "explanation": "C’était le soir, ou pour mieux dire la nuit — «это был вечер, вернее сказать, ночь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui suivait celle où Juve avait arrêté l’apache Beaumôme,",
+      "pronunciation": "ки́ сюивэ́ сэ́ль у́ жю́в авэ́ арете́ лапа́ш бомо́м,",
+      "translation": "после той, когда Жюв арестовал апаша Бомома,",
+      "explanation": "La nuit qui suivait celle où — «ночь, следовавшая за той, когда»; avait arrêté — «арестовал» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "cependant que Nini Guinon, sans nouvelles de son complice,",
+      "pronunciation": "сёпа̃да́̃ кё́ нини́ гино́̃, са́̃ нувэ́ль дё́ со́̃ ко̃пли́с,",
+      "translation": "в то время как Нини Гинон, без вестей от сообщника,",
+      "explanation": "Cependant que — «в то время как»; sans nouvelles de — «без вестей от».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "restait seule jusqu’au lever du jour",
+      "pronunciation": "рестэ́ сё́ль жюско́ лёве́ дю́ жу́р",
+      "translation": "до рассвета оставалась одна",
+      "explanation": "Restait seule jusqu’au lever du jour — «оставалась одна до рассвета».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dans l’appartement tragique où gisait,",
+      "pronunciation": "да́̃ лапартёма́̃ тражи́к у́ жизэ́,",
+      "translation": "в трагической квартире, где лежало",
+      "explanation": "Où gisait — «где лежало» (gésir — «лежать», о мёртвом; инверсия: подлежащее дальше).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "à côté de son cercueil, le cadavre de Françoise Lemercier.",
+      "pronunciation": "а́ коте́ дё́ со́̃ сэркё́й, лё́ када́вр дё́ франсуа́з лёмэрсье́.",
+      "translation": "рядом с гробом труп Франсуазы Лемерсье.",
+      "explanation": "À côté de son cercueil — «рядом со своим гробом»; le cadavre de — «труп».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "La promeneuse affairée s’engagea dans Rosendal Avenue.",
+      "pronunciation": "ла́ промнё́з афэре́ са̃гажа́ да́̃ розэнда́ль авню́.",
+      "translation": "Озабоченная прохожая свернула на Розендаль-авеню.",
+      "explanation": "La promeneuse affairée — «озабоченная прохожая»; s’engagea dans — «свернула на, вступила в» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "C’était évidemment l’itinéraire qu’elle devait suivre,",
+      "pronunciation": "сетэ́ евидама́̃ литинера́р кэ́ль дёвэ́ сюи́вр,",
+      "translation": "Это, очевидно, был маршрут, которому она должна была следовать,",
+      "explanation": "C’était évidemment l’itinéraire qu’elle devait suivre — «это был, очевидно, тот маршрут, которому она должна была следовать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "elle reconnaissait son chemin,",
+      "pronunciation": "э́ль рёконэсэ́ со́̃ шёмэ́̃,",
+      "translation": "она узнавала дорогу,",
+      "explanation": "Reconnaissait son chemin — «узнавала свою дорогу» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "car, désormais, malgré l’obscurité, elle avança d’un pas plus assuré.",
+      "pronunciation": "ка́р, дезормэ́, мальгре́ лобскюрите́, э́ль ава̃са́ дэ́̃ па́ плю́ асюре́.",
+      "translation": "ведь теперь, несмотря на темноту, она шагала увереннее.",
+      "explanation": "Car, désormais, malgré l’obscurité — «ведь теперь, несмотря на темноту»; d’un pas plus assuré — «более уверенным шагом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Parvenue à l’extrémité de l’avenue, la promeneuse avisa la dernière maison,",
+      "pronunciation": "парвёню́ а́ лэкстремите́ дё́ лавню́, ла́ промнё́з авиза́ ла́ дэрнье́р мэзо́̃,",
+      "translation": "Дойдя до конца проспекта, прохожая заметила последний дом",
+      "explanation": "Parvenue à — «добравшись до»; la dernière maison — «последний дом»; avisa — «заметила» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et d’une main qui tremblait légèrement,",
+      "pronunciation": "э́ дю́н мэ̃́ ки́ тра̃блэ́ лежэрма́̃,",
+      "translation": "и слегка дрожащей рукой",
+      "explanation": "D’une main qui tremblait légèrement — «слегка дрожащей рукой» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "elle appuya sur le bouton de la sonnette",
+      "pronunciation": "э́ль апюийя́ сю́р лё́ буто́̃ дё́ ла́ сонэ́т",
+      "translation": "нажала кнопку звонка,",
+      "explanation": "Appuya sur le bouton — «нажала на кнопку» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "placée à côté de l’entrée du jardin.",
+      "pronunciation": "пласе́ а́ коте́ дё́ ла̃тре́ дю́ жарде̃́.",
+      "translation": "расположенного рядом с входом в сад.",
+      "explanation": "Placée à côté de l’entrée du jardin — «расположенного рядом со входом в сад» (причастие).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affairée": [
+      "афэре́",
+      "занятая, озабоченная"
+    ],
+    "ampoules": [
+      "а̃пу́ль",
+      "лампочки"
+    ],
+    "appuya": [
+      "апюийя́",
+      "нажала"
+    ],
+    "arrêté": [
+      "арете́",
+      "арестовал (причастие)"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "attention": [
+      "ата̃сьо́̃",
+      "внимание"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол (plus-que-parfait)"
+    ],
+    "avança": [
+      "ава̃са́",
+      "продвинулась"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avenue": [
+      "авню́",
+      "проспект"
+    ],
+    "avenues": [
+      "авню́",
+      "проспекты, аллеи"
+    ],
+    "avisa": [
+      "авиза́",
+      "заметила"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bouton": [
+      "буто́̃",
+      "кнопка"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "carrefours": [
+      "карфу́р",
+      "перекрёстки"
+    ],
+    "ce": [
+      "сё́",
+      "это; этот"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "cercueil": [
+      "сэркё́й",
+      "гроб"
+    ],
+    "chemin": [
+      "шёмэ́̃",
+      "дорога, путь"
+    ],
+    "cheminait": [
+      "шёминэ́",
+      "шла"
+    ],
+    "comme": [
+      "ко́м",
+      "как; так как"
+    ],
+    "complice": [
+      "ко̃пли́с",
+      "сообщник"
+    ],
+    "connaître": [
+      "конэ́тр",
+      "знать"
+    ],
+    "côté": [
+      "коте́",
+      "сторона; à côté de — рядом с"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernière": [
+      "дэрнье́р",
+      "последний"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "enveloppée": [
+      "а̃влопе́",
+      "укутанная"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "falote": [
+      "фало́т",
+      "тусклый"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "fébrile": [
+      "фебри́ль",
+      "лихорадочная"
+    ],
+    "gisait": [
+      "жизэ́",
+      "лежало (о мёртвом)"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hâte": [
+      "а́т",
+      "спешка; en hâte — поспешно"
+    ],
+    "indiquant": [
+      "э̃дика́̃",
+      "указывающие"
+    ],
+    "installées": [
+      "э̃сталэ́",
+      "установленные"
+    ],
+    "jardin": [
+      "жарде̃́",
+      "сад"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "до (jusque + au)"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'apache": [
+      "лапа́ш",
+      "l’ + apache; апаш"
+    ],
+    "l'appartement": [
+      "лапартёма́̃",
+      "l’ + appartement; квартира"
+    ],
+    "l'avenue": [
+      "лавню́",
+      "l’ + avenue; проспект"
+    ],
+    "l'entrée": [
+      "ла̃тре́",
+      "l’ + entrée; вход"
+    ],
+    "l'extrémité": [
+      "лэкстремите́",
+      "l’ + extrémité; конец"
+    ],
+    "l'itinéraire": [
+      "литинера́р",
+      "l’ + itinéraire; маршрут"
+    ],
+    "l'obscurité": [
+      "лобскюрите́",
+      "l’ + obscurité; темнота"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "larges": [
+      "ла́рж",
+      "широкие"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lever": [
+      "лёве́",
+      "подъём, восход; le lever du jour — рассвет"
+    ],
+    "lueur": [
+      "люё́р",
+      "свет, отблеск"
+    ],
+    "légèrement": [
+      "лежэрма́̃",
+      "слегка"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука"
+    ],
+    "maison": [
+      "мэзо́̃",
+      "дом"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "malgré": [
+      "мальгре́",
+      "несмотря на"
+    ],
+    "manteau": [
+      "ма̃то́",
+      "плащ"
+    ],
+    "mieux": [
+      "мьё́",
+      "лучше"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nom": [
+      "но́̃",
+      "имя; название"
+    ],
+    "nouvelles": [
+      "нувэ́ль",
+      "вести, новости"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "по; через; кем"
+    ],
+    "parcourait": [
+      "паркурэ́",
+      "обходила"
+    ],
+    "parvenue": [
+      "парвёню́",
+      "добравшись"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); шаг"
+    ],
+    "placée": [
+      "пласе́",
+      "расположенный"
+    ],
+    "plaques": [
+      "пла́к",
+      "таблички"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "profitant": [
+      "профита́̃",
+      "пользуясь"
+    ],
+    "promeneuse": [
+      "промнё́з",
+      "гулявшая, прохожая"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "quartier": [
+      "картье́",
+      "район, квартал"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "reconnaissait": [
+      "рёконэсэ́",
+      "узнавала"
+    ],
+    "repos": [
+      "рёпо́",
+      "покой, отдых"
+    ],
+    "restait": [
+      "рестэ́",
+      "оставалась"
+    ],
+    "rosendal": [
+      "розэнда́ль",
+      "Розендаль"
+    ],
+    "rues": [
+      "рю́",
+      "улицы"
+    ],
+    "région": [
+      "режьо́̃",
+      "область"
+    ],
+    "s'engagea": [
+      "са̃гажа́",
+      "se + engagea; свернула"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалось"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "soir-là": [
+      "суарла́",
+      "в тот вечер"
+    ],
+    "sombre": [
+      "со̃́бр",
+      "тёмный"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sonnette": [
+      "сонэ́т",
+      "звонок"
+    ],
+    "suivait": [
+      "сюивэ́",
+      "следовала за; suivre — следовать; la nuit qui suivait celle — ночь, наступившая после той"
+    ],
+    "suivre": [
+      "сюи́вр",
+      "следовать"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tombée": [
+      "то̃бе́",
+      "упавшая; la nuit tombée — с наступлением ночи"
+    ],
+    "tracées": [
+      "трасе́",
+      "проложенные"
+    ],
+    "tragique": [
+      "тражи́к",
+      "трагическая"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожала"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "électriques": [
+      "электри́к",
+      "электрические"
+    ],
+    "était": [
+      "этэ́",
+      "был, была, было"
+    ],
+    "étudiait": [
+      "етюдье́",
+      "изучала"
+    ],
+    "évidemment": [
+      "евидама́̃",
+      "очевидно"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "avenues",
+      "pronunciation": "авню́",
+      "translation": "аллеи",
+      "reversePrompt": "Аллеи, проспекты; существительное женского рода, множественное число.",
+      "reverseAnswer": "avenues"
+    },
+    {
+      "original": "enveloppée",
+      "pronunciation": "а̃влопе́",
+      "translation": "закутанная",
+      "reversePrompt": "Закутанная, окутанная; причастие женского рода, единственное число.",
+      "reverseAnswer": "enveloppée"
+    },
+    {
+      "original": "sombre",
+      "pronunciation": "со̃́бр",
+      "translation": "тёмный",
+      "reversePrompt": "Тёмный, мрачный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sombre"
+    },
+    {
+      "original": "falote",
+      "pronunciation": "фало́т",
+      "translation": "тусклый",
+      "reversePrompt": "Тусклый, бледный; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "falote"
+    },
+    {
+      "original": "ampoules",
+      "pronunciation": "а̃пу́ль",
+      "translation": "лампочки",
+      "reversePrompt": "Лампочки; существительное женского рода, множественное число.",
+      "reverseAnswer": "ampoules"
+    },
+    {
+      "original": "carrefours",
+      "pronunciation": "карфу́р",
+      "translation": "перекрёстки",
+      "reversePrompt": "Перекрёстки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "carrefours"
+    },
+    {
+      "original": "gisait",
+      "pronunciation": "жизэ́",
+      "translation": "лежало",
+      "reversePrompt": "Лежало (о мёртвом теле); глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "gisait"
+    },
+    {
+      "original": "affairée",
+      "pronunciation": "афэре́",
+      "translation": "озабоченная",
+      "reversePrompt": "Занятая, озабоченная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "affairée"
+    },
+    {
+      "original": "tremblait",
+      "pronunciation": "тра̃блэ́",
+      "translation": "дрожала",
+      "reversePrompt": "Дрожала; глагол в прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tremblait"
+    },
+    {
+      "original": "sonnette",
+      "pronunciation": "сонэ́т",
+      "translation": "звонок",
+      "reversePrompt": "Звонок, колокольчик; существительное женского рода, единственное цисло.",
+      "reverseAnswer": "sonnette"
+    }
+  ],
+  "editorialExceptions": []
+}
