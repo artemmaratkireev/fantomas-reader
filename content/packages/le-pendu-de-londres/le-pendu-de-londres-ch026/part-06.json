@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 5061,
+    "end": 6086
+  },
+  "connectionNotes": [
+    "d’un commutateur électrique, et la pièce s’éclaira.",
+    "Dans un salon coquettement décoré de meubles clairs,",
+    "— Madame Garrick… vous êtes madame Garrick… n’est-ce pas ?",
+    "La grande dame blonde ne broncha pas, mais un imperceptible tremblement confirma Nini Guinon dans sa supposition.",
+    "В залитой светом гостиной обе женщины оглядывают друг друга. Хозяйка вскрикивает, узнав Нини Гинон, и спрашивает, кто она. Нини всматривается в высокую светловолосую даму с осанкой королевы и наконец догадывается: это мадам Гаррик."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Dans un salon coquettement décoré de meubles clairs,",
+      "pronunciation": "да́̃ э́̃ сало̃́ кокэтма́̃ декоре́ дё́ мё́бль кле́р,",
+      "translation": "В гостиной, изящно обставленной светлой мебелью",
+      "explanation": "Coquettement décoré de meubles clairs — «кокетливо украшенный светлой мебелью» (наречие + причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "aux formes élégantes, les deux femmes se dévisagèrent.",
+      "pronunciation": "о́ фо́рм елега̃́т, лэ́ дё́ фа́м сё́ девизаже́р.",
+      "translation": "изысканных форм, обе женщины оглядели друг друга.",
+      "explanation": "Aux formes élégantes — «изящных форм»; se dévisagèrent — «оглядели друг друга» (возвратный глагол, взаимное действие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Toutefois celle qui venait d’ouvrir à l’autre,",
+      "pronunciation": "тутфуа́ сэ́ль ки́ вёнэ́ дуври́р а́ ло́тр,",
+      "translation": "Однако та, что только что открыла другой дверь,",
+      "explanation": "Celle qui venait d’ouvrir à l’autre — «та, что только что открыла другой» (venir de + инфинитив — «только что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "en apercevant sa visiteuse,",
+      "pronunciation": "а́̃ апэрсёва́̃ са́ визитё́з,",
+      "translation": "увидев свою гостью,",
+      "explanation": "En apercevant sa visiteuse — «увидев свою гостью» (герундий).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "laissa échapper un grand cri de stupéfaction :",
+      "pronunciation": "лесса́ ешапе́ э́̃ гра́̃ кри́ дё́ стюпефаксьо́̃ :",
+      "translation": "не удержалась от крика изумления:",
+      "explanation": "Laissa échapper un grand cri — «издала громкий крик» (laisser échapper — «упустить, выпустить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Nini Guinon, s’écria-t-elle…",
+      "pronunciation": "— нини́ гино̃́, секриатэ́ль…",
+      "translation": "— Нини Гинон! — воскликнула она…",
+      "explanation": "S’écria-t-elle — «воскликнула она» (вставное слово после реплики; инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nini Guinon, car c’était elle, en effet,",
+      "pronunciation": "нини́ гино̃́, ка́р сетэ́ э́ль, а́̃ эфэ́,",
+      "translation": "Нини Гинон, ибо это действительно была она,",
+      "explanation": "Car c’était elle, en effet — «ведь это действительно была она» (en effet — «в самом деле»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qui venait d’arriver dans la maison solitaire de Rosendal Avenue,",
+      "pronunciation": "ки́ вёнэ́ дариве́ да́̃ ла́ мэзо̃́ солитэ́р дё́ розэнда́ль авню́,",
+      "translation": "только что прибывшая в уединённый дом на Розендаль-авеню,",
+      "explanation": "Qui venait d’arriver — «которая только что прибыла»; maison solitaire — «уединённый дом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "parla à son tour.",
+      "pronunciation": "парла́ а́ со̃́ ту́р.",
+      "translation": "заговорила в свою очередь.",
+      "explanation": "Parla à son tour — «заговорила в свою очередь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Mais qui êtes-vous, demanda-t-elle,",
+      "pronunciation": "— мэ́ ки́ этву́, дёма̃датэ́ль,",
+      "translation": "— Но кто вы? — спросила она,",
+      "explanation": "Mais qui êtes-vous — «но кто вы» (вопрос с инверсией); demanda-t-elle — «спросила она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "en apercevant la personne qui venait de la reconnaître…",
+      "pronunciation": "а́̃ апэрсёва́̃ ла́ пэрсо́н ки́ вёнэ́ дё́ ла́ рёконэ́тр…",
+      "translation": "увидев особу, которая её узнала…",
+      "explanation": "Qui venait de la reconnaître — «которая только что её узнала».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Nini Guinon était en face d’une grande femme,",
+      "pronunciation": "нини́ гино̃́ этэ́ а́̃ фа́с дю́н гра̃́д фа́м,",
+      "translation": "Нини Гинон стояла перед высокой женщиной,",
+      "explanation": "En face d’une grande femme — «перед высокой женщиной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "jeune, élégante et mince,",
+      "pronunciation": "жё́н, елега̃́т э́ мэ̃́с,",
+      "translation": "молодой, элегантной и стройной,",
+      "explanation": "Jeune, élégante et mince — «молодой, элегантной и стройной» (перечисление определений).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "dont l’abondante chevelure blonde avait des reflets étincelants d’or fauve.",
+      "pronunciation": "до̃́ лабо̃да̃́т шёвлю́р бло̃́д авэ́ дэ́ рёфлэ́ етэ̃сла̃́ до́р фо́в.",
+      "translation": "чьи пышные светлые волосы отливали сверкающим рыжевато-золотым блеском.",
+      "explanation": "Dont l’abondante chevelure — «чья обильная шевелюра»; reflets étincelants d’or fauve — «сверкающие отблески рыжего золота».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Cette femme avait une ligne majestueuse, une silhouette admirable.",
+      "pronunciation": "сэ́т фа́м авэ́ ю́н ли́нь мажестюё́з, ю́н силюэ́т адмира́бль.",
+      "translation": "У этой женщины был величественный стан, прекрасный силуэт.",
+      "explanation": "Une ligne majestueuse, une silhouette admirable — «величественная линия, восхитительный силуэт».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Instinctivement, on était tenté de dire qu’elle avait un port de reine.",
+      "pronunciation": "э̃стэ̃ктивма́̃, о́̃ этэ́ та̃те́ дё́ ди́р кэ́ль авэ́ э́̃ по́р дё́ рэ́н.",
+      "translation": "Невольно хотелось сказать, что у неё осанка королевы.",
+      "explanation": "On était tenté de dire que — «хотелось сказать, что»; un port de reine — «осанка королевы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Ces traits, cette tournure, Nini Guinon,",
+      "pronunciation": "сэ́ трэ́, сэ́т турню́р, нини́ гино̃́,",
+      "translation": "Эти черты, эту осанку Нини Гинон",
+      "explanation": "Ces traits, cette tournure — «эти черты, эта осанка» (дополнения перед сказуемым).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "peu à peu croyait pouvoir les identifier.",
+      "pronunciation": "пё́ а́ пё́ круаяе́ пувуа́р лэ́ ида̃тифье́.",
+      "translation": "понемногу, как ей казалось, могла опознать.",
+      "explanation": "Peu à peu — «понемногу»; croyait pouvoir les identifier — «считала, что может их опознать».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Elle connaissait cette physionomie, ce visage.",
+      "pronunciation": "э́ль конэсэ́ сэ́т физьономи́, сё́ виза́ж.",
+      "translation": "Она знала это лицо, этот облик.",
+      "explanation": "Elle connaissait cette physionomie — «она знала это лицо, это выражение» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Elle creusa sa mémoire,",
+      "pronunciation": "э́ль крёза́ са́ мемуа́р,",
+      "translation": "Она напрягла память,",
+      "explanation": "Elle creusa sa mémoire — «она напрягла память» (буквально: «углубила»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et soudain la lumière se fit dans son esprit.",
+      "pronunciation": "э́ суде́̃ ла́ люмье́р сё́ фи́ да́̃ со́̃ эспри́.",
+      "translation": "и вдруг в её уме всё прояснилось.",
+      "explanation": "La lumière se fit dans son esprit — «в её уме всё прояснилось» (se faire la lumière — «стать ясным»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Madame Garrick… vous êtes madame Garrick… n’est-ce pas ?",
+      "pronunciation": "— мада́м гари́к… ву́ э́т мада́м гари́к… нэ́с па́ ?",
+      "translation": "— Мадам Гаррик… вы мадам Гаррик… не так ли?",
+      "explanation": "N’est-ce pas — «не так ли»; повтор «madame Garrick» передаёт её волнение.",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "admirable": [
+      "адмира́бль",
+      "восхитительный"
+    ],
+    "apercevant": [
+      "апэрсёва́̃",
+      "заметив"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avenue": [
+      "авню́",
+      "проспект"
+    ],
+    "blonde": [
+      "бло̃́д",
+      "светлая (о волосах)"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; celle qui — та, которая"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chevelure": [
+      "шёвлю́р",
+      "шевелюра"
+    ],
+    "clairs": [
+      "кле́р",
+      "светлые"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знала"
+    ],
+    "coquettement": [
+      "кокэтма́̃",
+      "изящно"
+    ],
+    "creusa": [
+      "крёза́",
+      "углубила; creuser sa mémoire — напрячь память"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "croyait": [
+      "круаяе́",
+      "считала"
+    ],
+    "d'arriver": [
+      "дариве́",
+      "de + arriver; прибыть"
+    ],
+    "d'or": [
+      "до́р",
+      "de + or; золотой"
+    ],
+    "d'ouvrir": [
+      "дуври́р",
+      "de + ouvrir; открыть"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda-t-elle": [
+      "дёма̃датэ́ль",
+      "спросила она"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dont": [
+      "до̃́",
+      "чей; которого"
+    ],
+    "décoré": [
+      "декоре́",
+      "украшенная"
+    ],
+    "dévisagèrent": [
+      "девизаже́р",
+      "оглядели друг друга"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; при (с причастием: en apercevant — увидев)"
+    ],
+    "esprit": [
+      "эспри́",
+      "ум"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "лицо; en face de — напротив"
+    ],
+    "fauve": [
+      "фо́в",
+      "рыжеватый, рыже-золотистый"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "femmes": [
+      "фа́м",
+      "женщины"
+    ],
+    "fit": [
+      "фи́",
+      "сделал; la lumière se fit — всё прояснилось"
+    ],
+    "formes": [
+      "фо́рм",
+      "формы"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой; громкий"
+    ],
+    "grande": [
+      "гра̃́д",
+      "большая; высокая (о женщине)"
+    ],
+    "guinon": [
+      "гино̃́",
+      "Гинон"
+    ],
+    "identifier": [
+      "ида̃тифье́",
+      "опознать"
+    ],
+    "instinctivement": [
+      "э̃стэ̃ктивма́̃",
+      "инстинктивно"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодая"
+    ],
+    "l'abondante": [
+      "лабо̃да̃́т",
+      "l’ + abondante; обильная"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laissa": [
+      "лесса́",
+      "оставила; laisser échapper — издать (о вскрике)"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "ligne": [
+      "ли́нь",
+      "линия"
+    ],
+    "lumière": [
+      "люмье́р",
+      "свет"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maison": [
+      "мэзо̃́",
+      "дом"
+    ],
+    "majestueuse": [
+      "мажестюё́з",
+      "величественная"
+    ],
+    "meubles": [
+      "мё́бль",
+      "мебель"
+    ],
+    "mince": [
+      "мэ̃́с",
+      "стройная"
+    ],
+    "mémoire": [
+      "мемуа́р",
+      "память"
+    ],
+    "n'est-ce": [
+      "нэ́с",
+      "n’est-ce pas — не так ли"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; мы, люди (неопределённое)"
+    ],
+    "parla": [
+      "парла́",
+      "заговорила"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человек, особа; ne… personne — никто"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "physionomie": [
+      "физьономи́",
+      "облик, выражение лица"
+    ],
+    "port": [
+      "по́р",
+      "осанка"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "reconnaître": [
+      "рёконэ́тр",
+      "узнать; признать"
+    ],
+    "reflets": [
+      "рёфлэ́",
+      "отблески"
+    ],
+    "reine": [
+      "рэ́н",
+      "королева"
+    ],
+    "rosendal": [
+      "розэнда́ль",
+      "Розендаль"
+    ],
+    "s'écria-t-elle": [
+      "секриатэ́ль",
+      "se + écria + elle; воскликнула она"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "salon": [
+      "сало̃́",
+      "гостиная"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "silhouette": [
+      "силюэ́т",
+      "силуэт"
+    ],
+    "solitaire": [
+      "солитэ́р",
+      "уединённый"
+    ],
+    "son": [
+      "со̃́",
+      "его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "stupéfaction": [
+      "стюпефаксьо́̃",
+      "изумление"
+    ],
+    "tenté": [
+      "та̃те́",
+      "склонный"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "tournure": [
+      "турню́р",
+      "осанка, облик"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "traits": [
+      "трэ́",
+      "черты"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de + инфинитив — только что"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "visiteuse": [
+      "визитё́з",
+      "посетительница"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "échapper": [
+      "ешапе́",
+      "ускользнуть, вырваться"
+    ],
+    "élégante": [
+      "елега̃́т",
+      "элегантная"
+    ],
+    "élégantes": [
+      "елега̃́т",
+      "изящные"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "étincelants": [
+      "етэ̃сла̃́",
+      "сверкающие"
+    ],
+    "êtes": [
+      "э́т",
+      "вы есть"
+    ],
+    "êtes-vous": [
+      "этву́",
+      "êtes + vous; (кто) вы"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "coquettement",
+      "pronunciation": "кокэтма́̃",
+      "translation": "изящно",
+      "reversePrompt": "Изящно, кокетливо; наречие.",
+      "reverseAnswer": "coquettement"
+    },
+    {
+      "original": "dévisagèrent",
+      "pronunciation": "девизаже́р",
+      "translation": "оглядели",
+      "reversePrompt": "Пристально оглядели друг друга; глагол в простом прошедшем времени, третье лицо множественного числа.",
+      "reverseAnswer": "dévisagèrent"
+    },
+    {
+      "original": "stupéfaction",
+      "pronunciation": "стюпефаксьо́̃",
+      "translation": "изумление",
+      "reversePrompt": "Изумление, оторопь; существительное женского рода, единственное число.",
+      "reverseAnswer": "stupéfaction"
+    },
+    {
+      "original": "solitaire",
+      "pronunciation": "солитэ́р",
+      "translation": "уединённый",
+      "reversePrompt": "Уединённый, одинокий; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "solitaire"
+    },
+    {
+      "original": "chevelure",
+      "pronunciation": "шёвлю́р",
+      "translation": "шевелюра",
+      "reversePrompt": "Шевелюра, волосы; существительное женского рода, единственное число.",
+      "reverseAnswer": "chevelure"
+    },
+    {
+      "original": "reflets",
+      "pronunciation": "рёфлэ́",
+      "translation": "отблески",
+      "reversePrompt": "Отблески, блики; существительное мужского рода, множественное число.",
+      "reverseAnswer": "reflets"
+    },
+    {
+      "original": "étincelants",
+      "pronunciation": "етэ̃сла̃́",
+      "translation": "сверкающие",
+      "reversePrompt": "Сверкающие, искрящиеся; причастие настоящего времени, мужской род, множественное число.",
+      "reverseAnswer": "étincelants"
+    },
+    {
+      "original": "fauve",
+      "pronunciation": "фо́в",
+      "translation": "рыжеватый",
+      "reversePrompt": "Рыжеватый, рыже-золотистый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "fauve"
+    },
+    {
+      "original": "tournure",
+      "pronunciation": "турню́р",
+      "translation": "осанка",
+      "reversePrompt": "Осанка, облик; существительное женского рода, единственное число.",
+      "reverseAnswer": "tournure"
+    },
+    {
+      "original": "creusa",
+      "pronunciation": "крёза́",
+      "translation": "напрягла",
+      "reversePrompt": "Углубила, напрягла (о памяти); глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "creusa"
+    }
+  ],
+  "editorialExceptions": []
+}
