@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 7049,
+    "end": 8162
+  },
+  "connectionNotes": [
+    "Nini Guinon pinça les lèvres, serra les poings.",
+    "Peut-être l’horrible femme regrettait-elle son audace,",
+    "alors que Nini Guinon était ivre et reposait sur son grabat, gorgée de whisky,",
+    "était venue lui enlever le petit Daniel que jusqu’alors Nini Guinon faisait passer pour Jack.",
+    "Нини Гинон, почувствовав себя разоблачённой, дерзко требует ребёнка Франсуазы, но дама преграждает ей путь и напоминает о первой краже Даниэля. Нини вдруг вспоминает таинственный силуэт той ночи, когда у неё унесли ребёнка, пока она лежала пьяная."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Peut-être l’horrible femme regrettait-elle son audace,",
+      "pronunciation": "пётэ́тр лори́бль фа́м рёгрэтэтэ́ль со́̃ ода́с,",
+      "translation": "Быть может, ужасная женщина жалела о своей дерзости,",
+      "explanation": "Peut-être… regrettait-elle — «быть может, она сожалела» (после peut-être — инверсия с вопросительным порядком); son audace — «её дерзость».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "peut-être maintenant qu’elle se sentait découverte, démasquée,",
+      "pronunciation": "пётэ́тр мэ̃тёна̃́ кэ́ль сё́ са̃тэ́ декуве́рт, демаске́,",
+      "translation": "быть может, теперь, чувствуя себя разоблачённой, раскрытой,",
+      "explanation": "Se sentait découverte, démasquée — «чувствовала себя разоблачённой» (причастия в женском роде).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "craignait-elle d’être tombée dans un piège tendu",
+      "pronunciation": "крэньетэ́ль дэ́тр то̃бе́ да́̃ э́̃ пье́ж та̃дю́",
+      "translation": "она боялась, что угодила в ловушку,",
+      "explanation": "Craignait-elle d’être tombée — «боялась, что попала» (craindre de + инфинитив; инверсия после peut-être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "par un redoutable adversaire, par quelque subtil justicier…",
+      "pronunciation": "па́р э́̃ рёдута́бль адвэрсэ́р, па́р кэ́лкё сюбти́ль жюстисье́…",
+      "translation": "расставленную грозным противником, неявным тонким мстителем…",
+      "explanation": "Un piège tendu par un redoutable adversaire — «ловушка, расставленная грозным противником»; subtil justicier — «искусный мститель».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Nini Guinon paya d’audace :",
+      "pronunciation": "нини́ гино̃́ пэйя́ дода́с :",
+      "translation": "Нини Гинон решила действовать дерзко:",
+      "explanation": "Paya d’audace — «пустила в ход дерзость» (payer d’audace — «действовать нахально, рискнуть»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Je viens chercher, dit-elle, l’enfant de Françoise Lemercier…",
+      "pronunciation": "— жё́ вье́̃ шэрше́, дитэ́ль, ла̃фа́̃ дё́ франсуа́з лёмэрсье́…",
+      "translation": "— Я пришла за ребёнком Франсуазы Лемерсье, — сказала она…",
+      "explanation": "Je viens chercher — «я пришла забрать» (venir + инфинитив — «прийти сделать»); dit-elle — «сказала она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nini Guinon fit quelques pas vers la pièce voisine,",
+      "pronunciation": "нини́ гино̃́ фи́ кэ́лк па́ вэ́р ла́ пье́с вуази́н,",
+      "translation": "Нини Гинон сделала несколько шагов к соседней комнате,",
+      "explanation": "Fit quelques pas — «сделала несколько шагов» (passé simple); la pièce voisine — «соседняя комната».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "où elle venait d’apercevoir, sommeillant sur un fauteuil,",
+      "pronunciation": "у́ э́ль вёнэ́ дапэрсёвуа́р, сомэйя́̃ сю́р э́̃ фото́й,",
+      "translation": "где только что заметила, дремлющим в кресле,",
+      "explanation": "Venait d’apercevoir — «только что заметила»; sommeillant sur un fauteuil — «дремлющего в кресле».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le jeune enfant de la malheureuse défunte.",
+      "pronunciation": "лё́ жё́н а̃фа́̃ дё́ ла́ малёрё́з дефэ̃́т.",
+      "translation": "юного ребёнка несчастной покойной.",
+      "explanation": "Le jeune enfant de la malheureuse défunte — «маленький ребёнок несчастной покойной».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Mais son interlocutrice se jeta devant elle, l’empêchait de passer :",
+      "pronunciation": "мэ́ со́̃ э̃тэрлокютри́с сё́ жёта́ дёва́̃ э́ль, ла̃пэшэ́ дё́ пасе́ :",
+      "translation": "Но её собеседница бросилась ей наперерез и преградила путь:",
+      "explanation": "Se jeta devant elle — «бросилась перед ней»; l’empêchait de passer — «мешала ей пройти» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Nini Guinon, déclara-t-elle,",
+      "pronunciation": "— нини́ гино̃́, деклара́тэль,",
+      "translation": "— Нини Гинон, — заявила она, —",
+      "explanation": "Déclara-t-elle — «заявила она» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "c’est assez d’avoir volé Daniel une première fois,",
+      "pronunciation": "сэ́ асе́ давуа́р воле́ данье́ль ю́н прёмье́р фуа́,",
+      "translation": "довольно того, что вы уже однажды похитили Даниэля,",
+      "explanation": "C’est assez d’avoir volé — «довольно того, что вы украли» (avoir + причастие — совершённое действие); une première fois — «в первый раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "vous ne recommencerez pas…",
+      "pronunciation": "ву́ нё́ рёкома̃сёре́ па́…",
+      "translation": "больше вы этого не сделаете…",
+      "explanation": "Vous ne recommencerez pas — «вы не начнёте снова» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Nini Guinon pâlit affreusement…",
+      "pronunciation": "нини́ гино̃́ пали́ афрёзма́̃…",
+      "translation": "Нини Гинон страшно побледнела…",
+      "explanation": "Pâlit affreusement — «страшно побледнела» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Cette femme savait donc tout… Qui pouvait-elle bien être ?",
+      "pronunciation": "сэ́т фа́м савэ́ до́̃к ту́… ки́ пувэтэ́ль бье́̃ э́тр ?",
+      "translation": "Эта женщина, значит, знала всё… Кем же она могла быть?",
+      "explanation": "Savait donc tout — «значит, знала всё»; Qui pouvait-elle bien être — «кем же она могла быть» (bien — усиление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Mais Nini Guinon, soudain, eut un éclair.",
+      "pronunciation": "мэ́ нини́ гино̃́, суде́̃, ю́ э́̃ еклэ́р.",
+      "translation": "Но Нини Гинон вдруг осенило.",
+      "explanation": "Eut un éclair — «её осенило» (буквально: «сверкнула молния»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Les dernières paroles de la grande femme blonde",
+      "pronunciation": "лэ́ дэрнье́р паро́ль дё́ ла́ гра́̃д фа́м бло̃́д",
+      "translation": "Последние слова высокой светловолосой женщины",
+      "explanation": "Les dernières paroles de la grande femme blonde — «последние слова высокой светловолосой женщины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "venait d’orienter son raisonnement,",
+      "pronunciation": "вёнэ́ дориа̃те́ со́̃ рэзонма́̃,",
+      "translation": "направили ход её мыслей,",
+      "explanation": "Venait d’orienter son raisonnement — «только что направили её рассуждение» (в оригинале единственное число при множественном подлежащем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "elle avait désormais le souvenir, de plus en plus précis",
+      "pronunciation": "э́ль авэ́ дезормэ́ лё́ сувни́р, дё́ плю́ а́̃ плю́ прези́",
+      "translation": "у неё всё яснее становилось воспоминание",
+      "explanation": "Désormais — «теперь»; de plus en plus précis — «всё более чёткое».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "d’une silhouette mystérieuse… de la silhouette de la personne",
+      "pronunciation": "дю́н силюэ́т мистерьё́з… дё́ ла́ силюэ́т дё́ ла́ пэрсо́н",
+      "translation": "о таинственном силуэте… о силуэте человека,",
+      "explanation": "Une silhouette mystérieuse — «таинственный силуэт»; многоточие — работа памяти.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui, quinze jours auparavant, une certaine nuit,",
+      "pronunciation": "ки́, кэ̃́з жу́р опарава́̃, ю́н сэртэ́н нюи́,",
+      "translation": "который, пятнадцать дней назад, одной ночью,",
+      "explanation": "Quinze jours auparavant — «пятнадцать дней назад» (две недели); une certaine nuit — «в некую ночь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "alors que Nini Guinon était ivre et reposait sur son grabat, gorgée de whisky,",
+      "pronunciation": "ало́р кё́ нини́ гино̃́ этэ́ и́вр э́ рёпозэ́ сю́р со́̃ граба́, горже́ дё́ уиски́,",
+      "translation": "когда Нини Гинон была пьяна и лежала на своей жалкой койке, напоённая виски,",
+      "explanation": "Alors que… reposait sur son grabat — «когда лежала на своей жалкой койке»; gorgée de whisky — «напоённая виски».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adversaire": [
+      "адвэрсэ́р",
+      "противник"
+    ],
+    "affreusement": [
+      "афрёзма́̃",
+      "ужасно"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "assez": [
+      "асе́",
+      "достаточно"
+    ],
+    "audace": [
+      "ода́с",
+      "дерзость"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее"
+    ],
+    "avait": [
+      "авэ́",
+      "имела"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; же (усиление в вопросе)"
+    ],
+    "blonde": [
+      "бло̃́д",
+      "светлая (о волосах)"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "некая, определённая"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chercher": [
+      "шэрше́",
+      "искать, забрать"
+    ],
+    "craignait-elle": [
+      "крэньетэ́ль",
+      "боялась ли она"
+    ],
+    "d'apercevoir": [
+      "дапэрсёвуа́р",
+      "de + apercevoir; заметить"
+    ],
+    "d'audace": [
+      "дода́с",
+      "de + audace; дерзостью"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; иметь"
+    ],
+    "d'orienter": [
+      "дориа̃те́",
+      "de + orienter; направить"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dernières": [
+      "дэрнье́р",
+      "последние"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "donc": [
+      "до́̃к",
+      "же; значит"
+    ],
+    "déclara-t-elle": [
+      "деклара́тэль",
+      "заявила она"
+    ],
+    "découverte": [
+      "декуве́рт",
+      "разоблачённая"
+    ],
+    "défunte": [
+      "дефэ̃́т",
+      "покойная"
+    ],
+    "démasquée": [
+      "демаске́",
+      "разоблачённая, с сорванной маской"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; de plus en plus — всё больше"
+    ],
+    "enfant": [
+      "а̃фа́̃",
+      "ребёнок"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имела; eut un éclair — её осенило"
+    ],
+    "fauteuil": [
+      "фото́й",
+      "кресло"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit": [
+      "фи́",
+      "сделала; fit quelques pas — сделала несколько шагов"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "gorgée": [
+      "горже́",
+      "напоённая, пресыщенная"
+    ],
+    "grabat": [
+      "граба́",
+      "жалкая койка"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "guinon": [
+      "гино̃́",
+      "Гинон"
+    ],
+    "interlocutrice": [
+      "э̃тэрлокютри́с",
+      "собеседница"
+    ],
+    "ivre": [
+      "и́вр",
+      "пьян"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeta": [
+      "жёта́",
+      "бросилась; se jeter — броситься"
+    ],
+    "jeune": [
+      "жё́н",
+      "молодой; юный"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "justicier": [
+      "жюстисье́",
+      "мститель, вершитель правосудия"
+    ],
+    "l'empêchait": [
+      "ла̃пэшэ́",
+      "l’ + empêchait; мешала ей"
+    ],
+    "l'enfant": [
+      "ла̃фа́̃",
+      "l’ + enfant; ребёнок"
+    ],
+    "l'horrible": [
+      "лори́бль",
+      "l’ + horrible; ужасное"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "maintenant": [
+      "мэ̃тёна̃́",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "загадочная"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); шаг"
+    ],
+    "passer": [
+      "пасе́",
+      "пройти"
+    ],
+    "paya": [
+      "пэйя́",
+      "заплатила; payer d’audace — действовать нахрапом"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человек, особа; ne… personne — никто"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "может быть"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "piège": [
+      "пье́ж",
+      "ловушка"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более"
+    ],
+    "pouvait-elle": [
+      "пувэтэ́ль",
+      "могла ли она"
+    ],
+    "première": [
+      "прёмье́р",
+      "первая"
+    ],
+    "précis": [
+      "прези́",
+      "чёткое"
+    ],
+    "pâlit": [
+      "пали́",
+      "побледнела"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какая-то"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "quinze": [
+      "кэ̃́з",
+      "пятнадцать"
+    ],
+    "raisonnement": [
+      "рэзонма́̃",
+      "ход мыслей, рассуждение"
+    ],
+    "recommencerez": [
+      "рёкома̃сёре́",
+      "начнёте снова"
+    ],
+    "redoutable": [
+      "рёдута́бль",
+      "грозный"
+    ],
+    "regrettait-elle": [
+      "рёгрэтэтэ́ль",
+      "сожалела ли она"
+    ],
+    "reposait": [
+      "рёпозэ́",
+      "лежала, отдыхала"
+    ],
+    "savait": [
+      "савэ́",
+      "знала"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentait": [
+      "са̃тэ́",
+      "чувствовал(а)"
+    ],
+    "silhouette": [
+      "силюэ́т",
+      "силуэт"
+    ],
+    "sommeillant": [
+      "сомэйя́̃",
+      "дремлющий"
+    ],
+    "son": [
+      "со́̃",
+      "его; её"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "souvenir": [
+      "сувни́р",
+      "воспоминание"
+    ],
+    "subtil": [
+      "сюбти́ль",
+      "тонкий, хитроумный"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tendu": [
+      "та̃дю́",
+      "расставленная, натянутая"
+    ],
+    "tombée": [
+      "то̃бе́",
+      "упавшая; tomber dans un piège — попасть в ловушку"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait de + инфинитив — только что"
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в сторону"
+    ],
+    "viens": [
+      "вье́̃",
+      "прихожу; venir + инфинитив — прийти сделать"
+    ],
+    "voisine": [
+      "вуази́н",
+      "соседняя"
+    ],
+    "volé": [
+      "воле́",
+      "украл, похитил"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "whisky": [
+      "уиски́",
+      "виски"
+    ],
+    "éclair": [
+      "еклэ́р",
+      "вспышка, озарение"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "audace",
+      "pronunciation": "ода́с",
+      "translation": "дерзость",
+      "reversePrompt": "Дерзость, смелость; существительное женского рода, единственное число.",
+      "reverseAnswer": "audace"
+    },
+    {
+      "original": "piège",
+      "pronunciation": "пье́ж",
+      "translation": "ловушка",
+      "reversePrompt": "Ловушка, западня; существительное мужского рода, единственное число.",
+      "reverseAnswer": "piège"
+    },
+    {
+      "original": "redoutable",
+      "pronunciation": "рёдута́бль",
+      "translation": "грозный",
+      "reversePrompt": "Грозный, опасный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "redoutable"
+    },
+    {
+      "original": "subtil",
+      "pronunciation": "сюбти́ль",
+      "translation": "хитроумный",
+      "reversePrompt": "Тонкий, хитроумный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "subtil"
+    },
+    {
+      "original": "justicier",
+      "pronunciation": "жюстисье́",
+      "translation": "мститель",
+      "reversePrompt": "Мститель, вершитель правосудия; существительное мужского рода, единственное число.",
+      "reverseAnswer": "justicier"
+    },
+    {
+      "original": "sommeillant",
+      "pronunciation": "сомэйя́̃",
+      "translation": "дремлющий",
+      "reversePrompt": "Дремлющий; причастие настоящего времени, мужской род, единственное число.",
+      "reverseAnswer": "sommeillant"
+    },
+    {
+      "original": "fauteuil",
+      "pronunciation": "фото́й",
+      "translation": "кресло",
+      "reversePrompt": "Кресло; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fauteuil"
+    },
+    {
+      "original": "défunte",
+      "pronunciation": "дефэ̃́т",
+      "translation": "покойная",
+      "reversePrompt": "Покойная, умершая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "défunte"
+    },
+    {
+      "original": "grabat",
+      "pronunciation": "граба́",
+      "translation": "койка",
+      "reversePrompt": "Жалкая койка, лежанка; существительное мужского рода, единственное число.",
+      "reverseAnswer": "grabat"
+    },
+    {
+      "original": "gorgée",
+      "pronunciation": "горже́",
+      "translation": "напоённая",
+      "reversePrompt": "Напоённая, пресыщенная; причастие женского рода, единственное число.",
+      "reverseAnswer": "gorgée"
+    }
+  ],
+  "editorialExceptions": []
+}
