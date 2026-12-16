@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 4166,
+    "end": 5060
+  },
+  "connectionNotes": [
+    "L’intérieur de la maison n’était pas éclairé.",
+    "Une voix dans l’ombre murmura ce simple mot :",
+    "d’un commutateur électrique, et la pièce s’éclaira.",
+    "Dans un salon coquettement décoré de meubles clairs, aux formes élégantes, les deux femmes se dévisagèrent.",
+    "Из темноты доносится пароль «Даниэль…», гостья отвечает «Франсуаза…», и её проводят на ощупь через вестибюль в комнату с ковром. На её замечание о темноте незнакомка включает электрический свет."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Une voix dans l’ombre murmura ce simple mot :",
+      "pronunciation": "ю́н вуа́ да́̃ ло̃́бр мюрмюра́ сё́ сэ̃́пль мо́ :",
+      "translation": "Голос из темноты прошептал простое слово:",
+      "explanation": "Murmura ce simple mot — «прошептал это простое слово» (passé simple); двоеточие вводит реплику.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Daniel…",
+      "pronunciation": "— данье́ль…",
+      "translation": "— Даниэль…",
+      "explanation": "Первое слово пароля: «Daniel» (имя ребёнка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Et l’arrivante, d’un ton mal assuré, répondit :",
+      "pronunciation": "э́ ларива̃́т, дэ́̃ то̃́ ма́ль асюре́, репо̃ди́ :",
+      "translation": "И вошедшая неуверенным тоном ответила:",
+      "explanation": "L’arrivante — «вновь прибывшая» (отглагольное существительное); d’un ton mal assuré — «неуверенным тоном».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Françoise…",
+      "pronunciation": "— франсуа́з…",
+      "translation": "— Франсуаза…",
+      "explanation": "Ответ-пароль: «Françoise» (имя умершей).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "La porte qui s’était seulement entrebâillée",
+      "pronunciation": "ла́ по́рт ки́ сетэ́ сёльма́̃ а̃трёбайе́",
+      "translation": "Дверь, лишь слегка приоткрытая,",
+      "explanation": "S’était entrebâillée — «приоткрылась» (plus-que-parfait возвратного глагола); seulement — «только».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "s’ouvrit plus grande,",
+      "pronunciation": "суври́ плю́ гра́̃д,",
+      "translation": "распахнулась шире,",
+      "explanation": "S’ouvrit plus grande — «открылась шире» (passé simple); grande — «широко».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "la voix qui venait de l’intérieur reprit :",
+      "pronunciation": "ла́ вуа́ ки́ вёнэ́ дё́ лэ̃терьё́р рёпри́ :",
+      "translation": "и голос, шедший изнутри, продолжил:",
+      "explanation": "La voix qui venait de l’intérieur — «голос, доносившийся изнутри»; reprit — «продолжил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Entrez, madame…",
+      "pronunciation": "— а̃тре́, мада́м…",
+      "translation": "— Входите, мадам…",
+      "explanation": "Entrez, madame — «входите, мадам» (повелительное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "La visiteuse obéit, la porte se referma sur elle.",
+      "pronunciation": "ла́ визитё́з обеи́, ла́ по́рт сё́ рёфэрма́ сю́р э́ль.",
+      "translation": "Посетительница повиновалась, дверь за ней закрылась.",
+      "explanation": "Obéit — «повиновалась»; se referma sur elle — «закрылась за ней».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "L’arrivante sentit alors qu’on lui prenait la main,",
+      "pronunciation": "ларива̃́т са̃ти́ ало́р ко̃́ люи́ прёнэ́ ла́ мэ̃́,",
+      "translation": "Затем она почувствовала, что её берут за руку",
+      "explanation": "On lui prenait la main — «её брали за руку» (on — безличное «кто-то»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et qu’on la conduisait à tâtons.",
+      "pronunciation": "э́ ко̃́ ла́ ко̃дюизэ́ а́ тато̃́.",
+      "translation": "и ведут на ощупь.",
+      "explanation": "On la conduisait à tâtons — «её вели на ощупь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Une autre porte grinça,",
+      "pronunciation": "ю́н о́тр по́рт грэ̃са́,",
+      "translation": "Скрипнула другая дверь,",
+      "explanation": "Grinça — «скрипнула» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "et la visiteuse eut l’impression",
+      "pronunciation": "э́ ла́ визитё́з ю́ лэ̃прэсьо́̃",
+      "translation": "и посетительнице показалось,",
+      "explanation": "Eut l’impression que — «у неё возникло ощущение, что» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "que l’on passait du vestibule dallé de mosaïque,",
+      "pronunciation": "кё́ ло́̃ пасэ́ дю́ вэстиби́ль дале́ дё́ мозаи́к,",
+      "translation": "что её провели из прихожей, выложенной мозаичными плитами,",
+      "explanation": "Passait du vestibule dallé de mosaïque — «переходили из прихожей, выложенной мозаикой» (imparfait, безличное on).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dans une pièce au sol garni d’un tapis.",
+      "pronunciation": "да́̃ ю́н пье́с о́ со́ль гарни́ дэ́̃ тапи́.",
+      "translation": "в комнату с ковром на полу.",
+      "explanation": "Dans une pièce au sol garni d’un tapis — «в комнату с полом, покрытым ковром».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Tant de mystère l’inquiétait,",
+      "pronunciation": "та̃́ дё́ мистэ́р лэ̃кьетэ́,",
+      "translation": "Такая таинственность тревожила её,",
+      "explanation": "Tant de mystère l’inquiétait — «столько таинственности тревожило её».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et elle ne put s’empêcher d’observer à mi-voix :",
+      "pronunciation": "э́ э́ль нё́ пю́ са̃пеше́ добсэрве́ а́ миву́а :",
+      "translation": "и она не удержалась и сказала вполголоса:",
+      "explanation": "Ne put s’empêcher de — «не смогла удержаться, чтобы» (passé simple, pouvoir); à mi-voix — «вполголоса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Comme il fait noir, pourquoi n’a-t-on pas de lumière ici ?",
+      "pronunciation": "— ко́м и́ль фэ́ нуа́р, пуркуа́ нато̃́ па́ дё́ люмье́р иси́ ?",
+      "translation": "— Как темно, почему здесь нет света?",
+      "explanation": "Il fait noir — «темно» (безличная конструкция); n’a-t-on pas — «разве нет» (вопрос с инверсией).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "La mystérieuse personne qui avait introduit ainsi l’énigmatique nouvelle venue",
+      "pronunciation": "ла́ мистерьё́з пэрсо́н ки́ авэ́ э̃тродюи́ э̃си́ ленигма́тик нувэ́ль вёню́",
+      "translation": "Таинственная особа, впустившая столь загадочную гостью,",
+      "explanation": "Qui avait introduit — «которая впустила» (plus-que-parfait); l’énigmatique nouvelle venue — «загадочная новоприбывшая».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "tint compte de la remarque qui lui était faite,",
+      "pronunciation": "тэ̃́ ко̃́т дё́ ла́ рёма́рк ки́ люи́ этэ́ фэ́т,",
+      "translation": "приняла замечание к сведению,",
+      "explanation": "Tint compte de — «приняла во внимание» (passé simple, tenir compte); la remarque qui lui était faite — «замечание, сделанное ей».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "car un instant après on entendit le claquement sec",
+      "pronunciation": "ка́р э́̃ э̃ста́̃ апрэ́ о́̃ а̃та̃ди́ лё́ клакма́̃ сэ́к",
+      "translation": "ибо мгновение спустя послышался сухой щелчок",
+      "explanation": "Un instant après — «мгновение спустя»; on entendit — «послышалось» (passé simple); claquement sec — «сухой щелчок».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "d’un commutateur électrique, et la pièce s’éclaira.",
+      "pronunciation": "дэ́̃ комютатё́р электри́к, э́ ла́ пье́с секлэра́.",
+      "translation": "электрического выключателя, и комната осветилась.",
+      "explanation": "S’éclaira — «осветилась» (passé simple возвратного глагола).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; вспомогательный глагол (plus-que-parfait)"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "claquement": [
+      "клакма́̃",
+      "щелчок"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "commutateur": [
+      "комютатё́р",
+      "выключатель"
+    ],
+    "compte": [
+      "ко̃́т",
+      "счёт; tenir compte de — учесть"
+    ],
+    "conduisait": [
+      "ко̃дюизэ́",
+      "вела"
+    ],
+    "d'observer": [
+      "добсэрве́",
+      "de + observer; заметить"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dallé": [
+      "дале́",
+      "выложенный плитами"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "entendit": [
+      "а̃та̃ди́",
+      "услышали"
+    ],
+    "entrebâillée": [
+      "а̃трёбайе́",
+      "приоткрытая"
+    ],
+    "entrez": [
+      "а̃тре́",
+      "входите"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имела; eut l’impression — у неё возникло ощущение"
+    ],
+    "fait": [
+      "фэ́",
+      "делает; il fait noir — темно"
+    ],
+    "faite": [
+      "фэ́т",
+      "сделанное"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "garni": [
+      "гарни́",
+      "обставленный, покрытый"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; plus grande — шире"
+    ],
+    "grinça": [
+      "грэ̃са́",
+      "скрипнула"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "миг"
+    ],
+    "introduit": [
+      "э̃тродюи́",
+      "ввёл"
+    ],
+    "l'arrivante": [
+      "ларива̃́т",
+      "l’ + arrivante; прибывшая"
+    ],
+    "l'impression": [
+      "лэ̃прэсьо́̃",
+      "l’ + impression; впечатление"
+    ],
+    "l'inquiétait": [
+      "лэ̃кьетэ́",
+      "l’ + inquiétait; тревожила"
+    ],
+    "l'intérieur": [
+      "лэ̃терьё́р",
+      "l’ + intérieur; внутренность"
+    ],
+    "l'ombre": [
+      "ло̃́бр",
+      "l’ + ombre; тень, мрак"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то, люди"
+    ],
+    "l'énigmatique": [
+      "ленигма́тик",
+      "l’ + énigmatique; загадочная"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lui": [
+      "люи́",
+      "ей; ему"
+    ],
+    "lumière": [
+      "люмье́р",
+      "свет"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо; mal assuré — неуверенный"
+    ],
+    "mi-voix": [
+      "миву́а",
+      "вполголоса"
+    ],
+    "mosaïque": [
+      "мозаи́к",
+      "мозаика"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "murmura": [
+      "мюрмюра́",
+      "прошептал"
+    ],
+    "mystère": [
+      "мистэ́р",
+      "тайна"
+    ],
+    "mystérieuse": [
+      "мистерьё́з",
+      "загадочная"
+    ],
+    "n'a-t-on": [
+      "нато̃́",
+      "ne + a-t-on; разве не (вопросительная форма с on)"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "nouvelle": [
+      "нувэ́ль",
+      "новая; nouvelle venue — новоприбывшая"
+    ],
+    "obéit": [
+      "обеи́",
+      "подчинилась"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; мы, люди (неопределённое)"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passait": [
+      "пасэ́",
+      "проходили"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человек, особа; ne… personne — никто"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prenait": [
+      "прёнэ́",
+      "брал"
+    ],
+    "put": [
+      "пю́",
+      "смогла"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "referma": [
+      "рёфэрма́",
+      "закрылась"
+    ],
+    "remarque": [
+      "рёма́рк",
+      "замечание"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжил"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответила"
+    ],
+    "s'empêcher": [
+      "са̃пеше́",
+      "se + empêcher; удержаться"
+    ],
+    "s'ouvrit": [
+      "суври́",
+      "se + ouvrit; открылась"
+    ],
+    "s'éclaira": [
+      "секлэра́",
+      "se + éclaira; осветилась"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; была (возвратный глагол)"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sec": [
+      "сэ́к",
+      "сухой, резкий"
+    ],
+    "sentit": [
+      "са̃ти́",
+      "почувствовала"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "simple": [
+      "сэ̃́пль",
+      "простое"
+    ],
+    "sol": [
+      "со́ль",
+      "пол"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tant": [
+      "та̃́",
+      "столько"
+    ],
+    "tapis": [
+      "тапи́",
+      "ковёр"
+    ],
+    "tint": [
+      "тэ̃́",
+      "держала; tenir compte de — принять во внимание"
+    ],
+    "ton": [
+      "то̃́",
+      "тон"
+    ],
+    "tâtons": [
+      "тато̃́",
+      "à tâtons — на ощупь"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venir de — приходить из"
+    ],
+    "venue": [
+      "вёню́",
+      "пришедшая; nouvelle venue — новоприбывшая"
+    ],
+    "vestibule": [
+      "вэстиби́ль",
+      "вестибюль, прихожая"
+    ],
+    "visiteuse": [
+      "визитё́з",
+      "посетительница"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "électrique": [
+      "электри́к",
+      "электрический"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "entrebâillée",
+      "pronunciation": "а̃трёбайе́",
+      "translation": "приоткрытая",
+      "reversePrompt": "Приоткрытая; причастие женского рода, единственное число.",
+      "reverseAnswer": "entrebâillée"
+    },
+    {
+      "original": "tâtons",
+      "pronunciation": "тато̃́",
+      "translation": "ощупь",
+      "reversePrompt": "Ощупь (в выражении «на ощупь»); существительное мужского рода, множественное число.",
+      "reverseAnswer": "tâtons"
+    },
+    {
+      "original": "grinça",
+      "pronunciation": "грэ̃са́",
+      "translation": "скрипнула",
+      "reversePrompt": "Скрипнула; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "grinça"
+    },
+    {
+      "original": "vestibule",
+      "pronunciation": "вэстиби́ль",
+      "translation": "прихожая",
+      "reversePrompt": "Прихожая, вестибюль; существительное мужского рода, единственное число.",
+      "reverseAnswer": "vestibule"
+    },
+    {
+      "original": "dallé",
+      "pronunciation": "дале́",
+      "translation": "выложенный",
+      "reversePrompt": "Выложенный плитами; причастие мужского рода, единственное число.",
+      "reverseAnswer": "dallé"
+    },
+    {
+      "original": "mosaïque",
+      "pronunciation": "мозаи́к",
+      "translation": "мозаика",
+      "reversePrompt": "Мозаика; существительное женского рода, единственное число.",
+      "reverseAnswer": "mosaïque"
+    },
+    {
+      "original": "garni",
+      "pronunciation": "гарни́",
+      "translation": "покрытый",
+      "reversePrompt": "Покрытый, обставленный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "garni"
+    },
+    {
+      "original": "tapis",
+      "pronunciation": "тапи́",
+      "translation": "ковёр",
+      "reversePrompt": "Ковёр; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tapis"
+    },
+    {
+      "original": "commutateur",
+      "pronunciation": "комютатё́р",
+      "translation": "выключатель",
+      "reversePrompt": "Электрический выключатель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "commutateur"
+    },
+    {
+      "original": "claquement",
+      "pronunciation": "клакма́̃",
+      "translation": "щелчок",
+      "reversePrompt": "Щелчок, хлопок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "claquement"
+    }
+  ],
+  "editorialExceptions": []
+}
