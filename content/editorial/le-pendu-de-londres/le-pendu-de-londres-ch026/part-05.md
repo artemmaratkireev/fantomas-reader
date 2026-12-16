@@ -1113,7 +1113,7 @@ claquement
 #### Reverse Exam Prompt
 Щелчок, хлопок; существительное мужского рода, единственное число.
 #### Reverse Exam Answer
-commutateur
+claquement
 
 ## Editorial Exceptions
 None
