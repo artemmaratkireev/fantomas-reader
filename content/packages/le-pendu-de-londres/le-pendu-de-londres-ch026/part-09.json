@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 8163,
+    "end": 9102
+  },
+  "connectionNotes": [
+    "alors que Nini Guinon était ivre et reposait sur son grabat, gorgée de whisky,",
+    "était venue lui enlever le petit Daniel",
+    "— C’est possible, fit-elle… je vous perds, mais vous le méritez…",
+    "— L’enfant, je veux l’enfant…",
+    "Нини, вспомнив похищение Даниэля, в ярости называет даму похитительницей. Дама признаётся, что это она забрала мальчика, и сообщает, что настоящий Жак мёртв, а Нини подменила его Даниэлем. Нини бросается на неё, но дама презрительно отвечает: она губит Нини, и та это заслужила."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "était venue lui enlever le petit Daniel",
+      "pronunciation": "этэ́ вёню́ люи́ а̃лёве́ лё́ пёти́ данье́ль",
+      "translation": "приходила, чтобы забрать маленького Даниэля,",
+      "explanation": "Était venue lui enlever — «приходила, чтобы забрать у неё» (plus-que-parfait); продолжение фразы из части 8.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "que jusqu’alors Nini Guinon faisait passer pour Jack.",
+      "pronunciation": "кё́ жюскало́р нини́ гино̃́ фёзэ́ пасе́ пу́р жа́к.",
+      "translation": "которого до сих пор Нини Гинон выдавала за Жака.",
+      "explanation": "Que jusqu’alors… faisait passer pour Jack — «которого до сих пор выдавала за Жака» (faire passer pour — «выдавать за»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Perdant toute mesure,",
+      "pronunciation": "пэрда́̃ ту́т мёзю́р,",
+      "translation": "Потеряв всякую меру,",
+      "explanation": "Perdant toute mesure — «потеряв всякую меру» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "la meurtrière de Françoise Lemercier menaça son interlocutrice :",
+      "pronunciation": "ла́ мёртрие́р дё́ франсуа́з лёмэрсье́ мёнаса́ со́̃ э̃тэрлокютри́с :",
+      "translation": "убийца Франсуазы Лемерсье пригрозила собеседнице:",
+      "explanation": "La meurtrière de Françoise — «убийца Франсуазы»; menaça — «пригрозила» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Ah ! je sais maintenant, s’écria-t-elle,",
+      "pronunciation": "— а́ ! жё́ сэ́ мэ̃тёна̃́, секриатэ́ль,",
+      "translation": "— А! Теперь я знаю, — воскликнула она, —",
+      "explanation": "S’écria-t-elle — «воскликнула она» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "je sais tout…",
+      "pronunciation": "жё́ сэ́ ту́…",
+      "translation": "я знаю всё…",
+      "explanation": "Je sais tout — «я знаю всё».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "C’est vous qui avez pris Jack,",
+      "pronunciation": "сэ́ ву́ ки́ аве́ при́ жа́к,",
+      "translation": "Это вы взяли Жака,",
+      "explanation": "C’est vous qui avez pris Jack — «это вы взяли Жака» (выделительный оборот c’est… qui).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "c’est vous qui m’avez volé mon fils…",
+      "pronunciation": "сэ́ ву́ ки́ маве́ воле́ мо̃́ фи́с…",
+      "translation": "это вы украли у меня сына…",
+      "explanation": "M’avez volé mon fils — «украли у меня сына» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Rendez-le moi… Madame qu’en avez-vous fait ?",
+      "pronunciation": "ра̃дэлё́ муа́… мада́м ка́̃ авеву́ фэ́ ?",
+      "translation": "Верните мне его… Мадам, что вы с ним сделали?",
+      "explanation": "Rendez-le moi — «верните мне его» (повелительное); qu’en avez-vous fait — «что вы с ним сделали».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "La grande dame ne se laissa pas intimider",
+      "pronunciation": "ла́ гра́̃д да́м нё́ сё́ лесса́ па́ э̃тимиде́",
+      "translation": "Высокая дама не дала себя запугать",
+      "explanation": "Ne se laissa pas intimider — «не дала себя запугать» (se laisser + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "par les imprécations de Nini Guinon.",
+      "pronunciation": "па́р лэ́ э̃прекасьо́̃ дё́ нини́ гино̃́.",
+      "translation": "проклятиями Нини Гинон.",
+      "explanation": "Imprécations — «проклятия, брань».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Eh bien oui, reconnut-elle, c’est moi…",
+      "pronunciation": "— э́ бье́̃ уи́, рёконютэ́ль, сэ́ муа́…",
+      "translation": "— Ну да, — призналась она, — это я…",
+      "explanation": "Eh bien oui — «ну да»; reconnut-elle — «призналась она» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "c’est moi qui ait été reprendre Daniel chez vous, Nini Guinon,",
+      "pronunciation": "сэ́ муа́ ки́ э́ ете́ рёпра́̃др данье́ль ше́ ву́, нини́ гино̃́,",
+      "translation": "это я забрала у вас Даниэля, Нини Гинон,",
+      "explanation": "C’est moi qui ait été reprendre — «это я ходила забрать» (в оригинале «ait» вместо «ai» — разговорная неточность).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "car je sais aussi que le petit Jack est mort,",
+      "pronunciation": "ка́р жё́ сэ́ оси́ кё́ лё́ пёти́ жа́к э́ мо́р,",
+      "translation": "ибо я знаю также, что маленький Жак мёртв,",
+      "explanation": "Je sais aussi que — «я знаю также, что»; le petit Jack est mort — «маленький Жак мёртв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et que pour tromper votre mari,",
+      "pronunciation": "э́ кё́ пу́р тро̃пе́ во́тр мари́,",
+      "translation": "и что, чтобы обмануть вашего мужа,",
+      "explanation": "Pour tromper votre mari — «чтобы обмануть вашего мужа» (pour + инфинитив — цель).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "vous avez fait passer Daniel à sa place…",
+      "pronunciation": "ву́ аве́ фэ́ пасе́ данье́ль а́ са́ пла́с…",
+      "translation": "вы выдали Даниэля вместо него…",
+      "explanation": "Faire passer Daniel à sa place — «выдать Даниэля вместо него».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Misérable, cria Nini Guinon qui se précipita sur la grande dame,",
+      "pronunciation": "— мизера́бль, криа́ нини́ гино̃́ ки́ сё́ пресипита́ сю́р ла́ гра́̃д да́м,",
+      "translation": "— Негодяйка, — крикнула Нини Гинон, бросаясь на высокую даму, —",
+      "explanation": "Qui se précipita sur — «которая бросилась на» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "vous me perdez…",
+      "pronunciation": "ву́ мё́ пэрде́…",
+      "translation": "вы губите меня…",
+      "explanation": "Vous me perdez — «вы губите меня» (perdre — «погубить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Celle que Nini Guinon prenait, à juste titre peut-être pour Mme Garrick",
+      "pronunciation": "сэ́ль кё́ нини́ гино̃́ прёнэ́, а́ жю́ст ти́тр пётэ́тр пу́р мада́м гари́к",
+      "translation": "Та, кого Нини Гинон, быть может, не без оснований принимала за мадам Гаррик,",
+      "explanation": "À juste titre peut-être — «быть может, по праву»; Celle que… prenait pour — «та, которую принимали за».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ne recula pas,",
+      "pronunciation": "нё́ рёкюла́ па́,",
+      "translation": "не отступила",
+      "explanation": "Ne recula pas — «не отступила» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et toisant dédaigneusement l’abominable pierreuse :",
+      "pronunciation": "э́ туаза́̃ дедэньёзма́̃ лабомина́бль пьерё́з :",
+      "translation": "и презрительно смерила взглядом отвратительную уличную женщину:",
+      "explanation": "Toisant dédaigneusement — «презрительно меряя взглядом»; pierreuse — «уличная женщина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— C’est possible, fit-elle… je vous perds, mais vous le méritez…",
+      "pronunciation": "— сэ́ поси́бль, фитэ́ль… жё́ ву́ пэ́р, мэ́ ву́ лё́ мерите́…",
+      "translation": "— Возможно, — ответила она… — я вас гублю, но вы этого заслуживаете…",
+      "explanation": "Fit-elle — «сказала она» (passé simple, вставное); vous le méritez — «вы этого заслуживаете».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ait": [
+      "э́",
+      "имел (subjonctif)"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "avez-vous": [
+      "авеву́",
+      "вы (в вопросе)"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; eh bien — ну что ж"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; celle qui — та, которая"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "cria": [
+      "криа́",
+      "крикнула"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "daniel": [
+      "данье́ль",
+      "Даниэль"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dédaigneusement": [
+      "дедэньёзма́̃",
+      "презрительно"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "enlever": [
+      "а̃лёве́",
+      "забрать"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала; faisait passer pour — выдавала за"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; il fait noir — темно"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fit-elle": [
+      "фитэ́ль",
+      "сказала она (fit — сказала, passé simple от faire)"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "guinon": [
+      "гино̃́",
+      "Гинон"
+    ],
+    "imprécations": [
+      "э̃прекасьо́̃",
+      "проклятия"
+    ],
+    "interlocutrice": [
+      "э̃тэрлокютри́с",
+      "собеседница"
+    ],
+    "intimider": [
+      "э̃тимиде́",
+      "запугать"
+    ],
+    "jack": [
+      "жа́к",
+      "Жак"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'alors": [
+      "жюскало́р",
+      "до тех пор"
+    ],
+    "juste": [
+      "жю́ст",
+      "справедливый; à juste titre — по праву"
+    ],
+    "l'abominable": [
+      "лабомина́бль",
+      "l’ + abominable; отвратительная"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laissa": [
+      "лесса́",
+      "оставила; se laisser + инфинитив — позволить себе"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "m'avez": [
+      "маве́",
+      "me + avez; вы мне"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "maintenant": [
+      "мэ̃тёна̃́",
+      "теперь"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mari": [
+      "мари́",
+      "муж"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "menaça": [
+      "мёнаса́",
+      "пригрозила"
+    ],
+    "mesure": [
+      "мёзю́р",
+      "мера; perdre toute mesure — потерять всякую меру"
+    ],
+    "meurtrière": [
+      "мёртрие́р",
+      "убийца (ж.)"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "несчастный; негодяйка"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "mon": [
+      "мо̃́",
+      "мой"
+    ],
+    "mort": [
+      "мо́р",
+      "мёртвый; смерть"
+    ],
+    "méritez": [
+      "мерите́",
+      "заслуживаете"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; из-за"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасе́",
+      "пройти; faire passer pour — выдать за"
+    ],
+    "perdant": [
+      "пэрда́̃",
+      "теряя"
+    ],
+    "perdez": [
+      "пэрде́",
+      "губите"
+    ],
+    "perds": [
+      "пэ́р",
+      "гублю"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "может быть"
+    ],
+    "pierreuse": [
+      "пьерё́з",
+      "уличная женщина"
+    ],
+    "place": [
+      "пла́с",
+      "место; à sa place — вместо него"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; за"
+    ],
+    "prenait": [
+      "прёнэ́",
+      "брал; prendre pour — принимать за"
+    ],
+    "pris": [
+      "при́",
+      "взял(а), забрал(а)"
+    ],
+    "précipita": [
+      "пресипита́",
+      "бросилась; se précipiter — броситься"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; что … с ним"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "reconnut-elle": [
+      "рёконютэ́ль",
+      "призналась она"
+    ],
+    "recula": [
+      "рёкюла́",
+      "отступила"
+    ],
+    "rendez-le": [
+      "ра̃дэлё́",
+      "верните его"
+    ],
+    "reprendre": [
+      "рёпра́̃др",
+      "забрать обратно; возобновить"
+    ],
+    "s'écria-t-elle": [
+      "секриатэ́ль",
+      "se + écria + elle; воскликнула она"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "son": [
+      "со́̃",
+      "его; её"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "titre": [
+      "ти́тр",
+      "основание; à juste titre — справедливо"
+    ],
+    "toisant": [
+      "туаза́̃",
+      "меряя взглядом"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "toute": [
+      "ту́т",
+      "весь; всякая"
+    ],
+    "tromper": [
+      "тро̃пе́",
+      "обмануть"
+    ],
+    "venue": [
+      "вёню́",
+      "пришла; était venue — приходила"
+    ],
+    "volé": [
+      "воле́",
+      "украл, похитил"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "meurtrière",
+      "pronunciation": "мёртрие́р",
+      "translation": "убийца",
+      "reversePrompt": "Убийца (о женщине); существительное женского рода, единственное число.",
+      "reverseAnswer": "meurtrière"
+    },
+    {
+      "original": "intimider",
+      "pronunciation": "э̃тимиде́",
+      "translation": "запугать",
+      "reversePrompt": "Запугать, устрашить; инфинитив.",
+      "reverseAnswer": "intimider"
+    },
+    {
+      "original": "imprécations",
+      "pronunciation": "э̃прекасьо́̃",
+      "translation": "проклятия",
+      "reversePrompt": "Проклятия, брань; существительное женского рода, множественное число.",
+      "reverseAnswer": "imprécations"
+    },
+    {
+      "original": "tromper",
+      "pronunciation": "тро̃пе́",
+      "translation": "обмануть",
+      "reversePrompt": "Обмануть; инфинитив.",
+      "reverseAnswer": "tromper"
+    },
+    {
+      "original": "précipita",
+      "pronunciation": "пресипита́",
+      "translation": "бросилась",
+      "reversePrompt": "Бросилась; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "précipita"
+    },
+    {
+      "original": "recula",
+      "pronunciation": "рёкюла́",
+      "translation": "отступила",
+      "reversePrompt": "Отступила; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "recula"
+    },
+    {
+      "original": "toisant",
+      "pronunciation": "туаза́̃",
+      "translation": "меряя",
+      "reversePrompt": "Меряя взглядом; причастие настоящего времени.",
+      "reverseAnswer": "toisant"
+    },
+    {
+      "original": "dédaigneusement",
+      "pronunciation": "дедэньёзма́̃",
+      "translation": "презрительно",
+      "reversePrompt": "Презрительно, высокомерно; наречие.",
+      "reverseAnswer": "dédaigneusement"
+    },
+    {
+      "original": "pierreuse",
+      "pronunciation": "пьерё́з",
+      "translation": "уличная",
+      "reversePrompt": "Уличная женщина; существительное женского рода, единственное число.",
+      "reverseAnswer": "pierreuse"
+    },
+    {
+      "original": "méritez",
+      "pronunciation": "мерите́",
+      "translation": "заслуживаете",
+      "reversePrompt": "Заслуживаете; глагол в настоящем времени, второе лицо множественного числа.",
+      "reverseAnswer": "méritez"
+    }
+  ],
+  "editorialExceptions": []
+}
