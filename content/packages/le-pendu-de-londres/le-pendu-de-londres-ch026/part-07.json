@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 6087,
+    "end": 7048
+  },
+  "connectionNotes": [
+    "— Madame Garrick… vous êtes madame Garrick… n’est-ce pas ?",
+    "La grande dame blonde ne broncha pas,",
+    "Nini Guinon pinça les lèvres, serra les poings.",
+    "Peut-être l’horrible femme regrettait-elle son audace, peut-être maintenant qu’elle se sentait découverte, démasquée, craignait-elle d’être tombée dans un piège tendu par un redoutable adversaire, par quelque subtil justicier…",
+    "Высокая дама не шелохнулась, но дрожь выдала догадку Нини. Нини лицемерно говорит, что Франсуаза умерла и послала её вместо себя. Дама, которую Нини приняла за мадам Гаррик, с иронией обвиняет её в убийстве и говорит, что её предупредили слишком поздно."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "La grande dame blonde ne broncha pas,",
+      "pronunciation": "ла́ гра́̃д да́м бло̃́д нё́ бро̃ша́ па́,",
+      "translation": "Высокая светловолосая дама не шелохнулась,",
+      "explanation": "Ne broncha pas — «не шелохнулась» (passé simple, broncher); la grande dame blonde — «высокая светловолосая дама».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "mais un imperceptible tremblement",
+      "pronunciation": "мэ́ э́̃ э̃пэрсэпти́бль тра̃блёма́̃",
+      "translation": "но едва заметная дрожь",
+      "explanation": "Imperceptible tremblement — «едва заметная дрожь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "confirma Nini Guinon dans sa supposition.",
+      "pronunciation": "ко̃фирма́ нини́ гино̃́ да́̃ са́ сюпозисьо́̃.",
+      "translation": "подтвердила догадку Нини Гинон.",
+      "explanation": "Confirma… dans sa supposition — «подтвердила… в её догадке» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Pourquoi est-ce vous ?",
+      "pronunciation": "— пуркуа́ э́с ву́ ?",
+      "translation": "— Почему это вы?",
+      "explanation": "Pourquoi est-ce vous — «почему это вы» (est-ce — «это ли»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "comment se fait-il que je vous trouve ici, chez moi,",
+      "pronunciation": "кома́̃ сё́ фэти́ль кё́ жё́ ву́ тру́в иси́, ше́ муа́,",
+      "translation": "как так получилось, что я нахожу вас здесь, у себя,",
+      "explanation": "Comment se fait-il que — «как получается, что» (+ subjonctif/indicatif; здесь «trouve» — настоящее); chez moi — «у меня дома».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "alors que j’attendais Françoise Lemercier ?…",
+      "pronunciation": "ало́р кё́ жата̃дэ́ франсуа́з лёмэрсье́ ?…",
+      "translation": "когда я ждала Франсуазу Лемерсье?…",
+      "explanation": "Alors que j’attendais — «тогда как я ждала» (alors que — «в то время как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Nini Guinon prit une mine hypocrite,",
+      "pronunciation": "нини́ гино̃́ при́ ю́н ми́н ипокри́т,",
+      "translation": "Нини Гинон приняла лицемерный вид,",
+      "explanation": "Prit une mine hypocrite — «приняла лицемерный вид» (prendre une mine — «принять вид»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "elle feignit un air désolé :",
+      "pronunciation": "э́ль фэни́ э́̃ э́р дезоле́ :",
+      "translation": "притворилась огорчённой:",
+      "explanation": "Feignit un air désolé — «изобразила огорчённый вид» (feindre — «притворяться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Françoise Lemercier, murmura-t-elle,",
+      "pronunciation": "— франсуа́з лёмэрсье́, мюрмюратэ́ль,",
+      "translation": "— Франсуаза Лемерсье, — прошептала она,",
+      "explanation": "Murmura-t-elle — «прошептала она» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "madame n’est plus de ce monde…",
+      "pronunciation": "мада́м нэ́ плю́ дё́ сё́ мо̃́д…",
+      "translation": "мадам больше нет на свете…",
+      "explanation": "N’est plus de ce monde — «её больше нет на свете» (эвфемизм).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "elle est morte hier…",
+      "pronunciation": "э́ль э́ мо́рт йэ́р…",
+      "translation": "она вчера умерла…",
+      "explanation": "Elle est morte hier — «она умерла вчера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "elle m’a chargé de la remplacer auprès de vous…",
+      "pronunciation": "э́ль ма́ шарже́ дё́ ла́ ра̃пласе́ опрэ́ дё́ ву́…",
+      "translation": "она поручила мне заменить её у вас…",
+      "explanation": "M’a chargé de la remplacer — «поручила мне заменить её»; auprès de vous — «у вас, при вас».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mme Garrick – ou tout au moins cette femme",
+      "pronunciation": "мада́м гари́к – у́ ту́ о́ муэ́̃ сэ́т фа́м",
+      "translation": "Мадам Гаррик — или, по крайней мере, та женщина,",
+      "explanation": "Mme — сокращение «madame»; ou tout au moins — «или, по крайней мере»; тире выделяют вставку.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "que Nini Guinon avait identifiée comme telle,",
+      "pronunciation": "кё́ нини́ гино̃́ авэ́ ида̃тифье́ ко́м тэ́ль,",
+      "translation": "в которой Нини Гинон признала её,",
+      "explanation": "Avait identifiée comme telle — «признала в ней именно её» (plus-que-parfait); comme telle — «как таковую».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "sur la foi de sa ressemblance",
+      "pronunciation": "сю́р ла́ фуа́ дё́ са́ рёса̃бла̃́с",
+      "translation": "на основании сходства",
+      "explanation": "Sur la foi de — «на основании, доверяясь»; ressemblance — «сходство».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "avec les portraits publiés par les journaux de la femme disparue, –",
+      "pronunciation": "авэ́к лэ́ портрэ́ пюблие́ па́р лэ́ журно́ дё́ ла́ фа́м диспарю́, –",
+      "translation": "с портретами пропавшей женщины, опубликованными в газетах, —",
+      "explanation": "Portraits publiés par les journaux — «портреты, опубликованные газетами»; la femme disparue — «пропавшая женщина».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "eut un rire ironique,",
+      "pronunciation": "ю́ э́̃ ри́р иро́ник,",
+      "translation": "рассмеялась с иронией,",
+      "explanation": "Eut un rire ironique — «рассмеялась иронично» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et d’une voix frémissante d’indignation, elle apostropha son interlocutrice :",
+      "pronunciation": "э́ дю́н вуа́ фремиса̃́т дэ̃динья̃сьо́̃, э́ль апострофа́ со́̃ э̃тэрлокютри́с :",
+      "translation": "и дрожащим от возмущения голосом обратилась к собеседнице:",
+      "explanation": "Voix frémissante d’indignation — «голос, дрожащий от возмущения»; apostropha — «резко обратилась к» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Nini Guinon, dit-elle, vous êtes un monstre…",
+      "pronunciation": "— нини́ гино̃́, дитэ́ль, ву́ э́т э́̃ мо̃́стр…",
+      "translation": "— Нини Гинон, — сказала она, — вы чудовище…",
+      "explanation": "Dit-elle — «сказала она»; un monstre — «чудовище».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "si Françoise Lemercier est morte, c’est parce que vous l’avez assassinée…",
+      "pronunciation": "си́ франсуа́з лёмэрсье́ э́ мо́рт, сэ́ па́рс кё́ ву́ лаве́ асасине́…",
+      "translation": "если Франсуаза Лемерсье мертва, то потому, что вы её убили…",
+      "explanation": "C’est parce que — «именно потому, что»; vous l’avez assassinée — «вы её убили» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Ah, j’ai été prévenue trop tard… il aurait fallu agir plus tôt…",
+      "pronunciation": "а́, жэ́ ете́ превёню́ тро́ та́р… и́ль орэ́ фалю́ ажи́р плю́ то́…",
+      "translation": "Ах, меня предупредили слишком поздно… надо было действовать раньше…",
+      "explanation": "J’ai été prévenue trop tard — «меня предупредили слишком поздно» (пассив); il aurait fallu — «надо было бы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Nini Guinon pinça les lèvres, serra les poings.",
+      "pronunciation": "нини́ гино̃́ пэ̃са́ лэ́ лэ́вр, сэра́ лэ́ пуэ́̃.",
+      "translation": "Нини Гинон поджала губы, стиснула кулаки.",
+      "explanation": "Pinça les lèvres, serra les poings — «поджала губы, стиснула кулаки» (passé simple).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "agir": [
+      "ажи́р",
+      "действовать"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "air": [
+      "э́р",
+      "вид"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "apostropha": [
+      "апострофа́",
+      "окликнула, обратилась резко к"
+    ],
+    "assassinée": [
+      "асасине́",
+      "убитая"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "auprès": [
+      "опрэ́",
+      "около; auprès de — рядом с, к"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы"
+    ],
+    "avait": [
+      "авэ́",
+      "имел"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "blonde": [
+      "бло̃́д",
+      "светлая (о волосах)"
+    ],
+    "broncha": [
+      "бро̃ша́",
+      "шелохнулась; ne pas broncher — не дрогнуть"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chargé": [
+      "шарже́",
+      "поручено; m’a chargé de — поручила мне"
+    ],
+    "chez": [
+      "ше́",
+      "у"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "confirma": [
+      "ко̃фирма́",
+      "подтвердила"
+    ],
+    "d'indignation": [
+      "дэ̃динья̃сьо́̃",
+      "de + indignation; возмущения"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "disparue": [
+      "диспарю́",
+      "пропавшая"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "désolé": [
+      "дезоле́",
+      "огорчённый, удручённый"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "est-ce": [
+      "э́с",
+      "est-ce vous — это вы"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eut": [
+      "ю́",
+      "имел(а); eut un rire — рассмеялась"
+    ],
+    "fait-il": [
+      "фэти́ль",
+      "fait + il; comment se fait-il — как получается"
+    ],
+    "fallu": [
+      "фалю́",
+      "нужно было; il aurait fallu — следовало бы"
+    ],
+    "feignit": [
+      "фэни́",
+      "притворилась"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "foi": [
+      "фуа́",
+      "вера; sur la foi de — на основании"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frémissante": [
+      "фремиса̃́т",
+      "дрожащая"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "guinon": [
+      "гино̃́",
+      "Гинон"
+    ],
+    "hier": [
+      "йэ́р",
+      "вчера"
+    ],
+    "hypocrite": [
+      "ипокри́т",
+      "лицемерная"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "identifiée": [
+      "ида̃тифье́",
+      "опознанная"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imperceptible": [
+      "э̃пэрсэпти́бль",
+      "едва заметное"
+    ],
+    "interlocutrice": [
+      "э̃тэрлокютри́с",
+      "собеседница"
+    ],
+    "ironique": [
+      "иро́ник",
+      "ироничный"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; у меня есть"
+    ],
+    "j'attendais": [
+      "жата̃дэ́",
+      "je + attendais; я ждал(а)"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "journaux": [
+      "журно́",
+      "газеты"
+    ],
+    "l'avez": [
+      "лаве́",
+      "l’ + avez; вы её (вспомогательный глагол)"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lèvres": [
+      "лэ́вр",
+      "губы"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mine": [
+      "ми́н",
+      "вид, мина"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; au moins — по меньшей мере"
+    ],
+    "monde": [
+      "мо̃́д",
+      "мир; ce monde — этот свет"
+    ],
+    "monstre": [
+      "мо́̃стр",
+      "чудовище"
+    ],
+    "morte": [
+      "мо́рт",
+      "умерла"
+    ],
+    "murmura-t-elle": [
+      "мюрмюратэ́ль",
+      "прошептала она"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "par": [
+      "па́р",
+      "через; кем"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pinça": [
+      "пэ̃са́",
+      "сжала"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne … plus — больше не"
+    ],
+    "poings": [
+      "пуэ́̃",
+      "кулаки"
+    ],
+    "portraits": [
+      "портрэ́",
+      "портреты"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "prit": [
+      "при́",
+      "взяла, приняла; prendre une mine — принять вид"
+    ],
+    "prévenue": [
+      "превёню́",
+      "предупреждённая"
+    ],
+    "publiés": [
+      "пюблие́",
+      "опубликованные"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "remplacer": [
+      "ра̃пласе́",
+      "заменить"
+    ],
+    "ressemblance": [
+      "рёса̃бла̃́с",
+      "сходство"
+    ],
+    "rire": [
+      "ри́р",
+      "смех"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serra": [
+      "сэра́",
+      "стиснула"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его; её"
+    ],
+    "supposition": [
+      "сюпозисьо́̃",
+      "догадка"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tard": [
+      "та́р",
+      "поздно"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая; comme telle — как таковую"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "tremblement": [
+      "тра̃блёма́̃",
+      "дрожь"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "trouve": [
+      "тру́в",
+      "нахожу"
+    ],
+    "tôt": [
+      "то́",
+      "рано; plus tôt — раньше"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ],
+    "êtes": [
+      "э́т",
+      "вы есть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "imperceptible",
+      "pronunciation": "э̃пэрсэпти́бль",
+      "translation": "незаметный",
+      "reversePrompt": "Едва заметный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "imperceptible"
+    },
+    {
+      "original": "tremblement",
+      "pronunciation": "тра̃блёма́̃",
+      "translation": "дрожь",
+      "reversePrompt": "Дрожь, трепет; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tremblement"
+    },
+    {
+      "original": "hypocrite",
+      "pronunciation": "ипокри́т",
+      "translation": "лицемерная",
+      "reversePrompt": "Лицемерная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "hypocrite"
+    },
+    {
+      "original": "désolé",
+      "pronunciation": "дезоле́",
+      "translation": "огорчённый",
+      "reversePrompt": "Огорчённый, удручённый; причастие мужского рода, единственное число.",
+      "reverseAnswer": "désolé"
+    },
+    {
+      "original": "ressemblance",
+      "pronunciation": "рёса̃бла̃́с",
+      "translation": "сходство",
+      "reversePrompt": "Сходство; существительное женского рода, единственное число.",
+      "reverseAnswer": "ressemblance"
+    },
+    {
+      "original": "frémissante",
+      "pronunciation": "фремиса̃́т",
+      "translation": "дрожащая",
+      "reversePrompt": "Дрожащая, трепещущая; причастие настоящего времени, женский род, единственное число.",
+      "reverseAnswer": "frémissante"
+    },
+    {
+      "original": "apostropha",
+      "pronunciation": "апострофа́",
+      "translation": "окликнула",
+      "reversePrompt": "Резко окликнула; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "apostropha"
+    },
+    {
+      "original": "interlocutrice",
+      "pronunciation": "э̃тэрлокютри́с",
+      "translation": "собеседница",
+      "reversePrompt": "Собеседница; существительное женского рода, единственное число.",
+      "reverseAnswer": "interlocutrice"
+    },
+    {
+      "original": "pinça",
+      "pronunciation": "пэ̃са́",
+      "translation": "сжала",
+      "reversePrompt": "Сжала, поджала; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "pinça"
+    },
+    {
+      "original": "poings",
+      "pronunciation": "пуэ́̃",
+      "translation": "кулаки",
+      "reversePrompt": "Кулаки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "poings"
+    }
+  ],
+  "editorialExceptions": []
+}
