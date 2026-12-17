@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { resolve, dirname } from 'node:path'
+import { speedBookId, speedChapterIds } from '../src/lib/speedAssets'
 
 const manifestPath = fileURLToPath(new URL('../../content/books/le-pendu-de-londres/book.json', import.meta.url))
 const book = JSON.parse(readFileSync(manifestPath, 'utf8')) as {
@@ -20,7 +21,9 @@ test('catalog to table of contents, exact headings, mobile layout and back', asy
   const response = await request.get('/content-release.json')
   expect(response.ok()).toBe(true)
   const release = await response.json() as { chapters: { bookId: string; chapterId: string }[] }
-  const linkedCount = new Set(release.chapters.filter((chapter) => chapter.bookId === book.id).map((chapter) => chapter.chapterId)).size
+  const linked = new Set(release.chapters.filter((chapter) => chapter.bookId === book.id).map((chapter) => chapter.chapterId))
+  if (book.id === speedBookId) for (const id of speedChapterIds) linked.add(id)
+  const linkedCount = linked.size
   await page.goto('/#welcome')
   await page.getByRole('link', { name: 'Фантомас', exact: true }).click()
   await page.getByRole('link', { name: book.title, exact: true }).click()
@@ -102,4 +105,25 @@ test('speed reading is an empty white frame on a dark background and supports re
   await page.goto(`/#books/${book.id}/chapters/unknown/speed`)
   await expect(page.getByRole('heading', { name: 'Глава не найдена' })).toBeVisible()
   await expect(frame).toHaveCount(0)
+})
+
+test('speed reading does not depend on Navigator publication', async ({ page, request }) => {
+  test.skip(book.id !== speedBookId, 'speed reading is configured for one book')
+  const response = await request.get('/content-release.json')
+  expect(response.ok()).toBe(true)
+  const release = await response.json() as { chapters: { bookId: string; chapterId: string }[] }
+  const published = new Set(release.chapters.filter((chapter) => chapter.bookId === book.id).map((chapter) => chapter.chapterId))
+  const speedOnly = speedChapterIds.filter((id) => !published.has(id))
+  test.skip(speedOnly.length === 0, 'every speed-reading chapter is also published in Navigator')
+  for (const id of speedOnly) {
+    const index = Number(id.slice(-3)) - 1
+    await page.goto(`${route}/chapters/${id}/speed`)
+    await expect(page.getByRole('heading', { name: 'Скорочтение', exact: true })).toBeVisible()
+    await expect(page.getByTestId('speed-page')).toBeVisible()
+    await page.goto(route)
+    const link = page.getByRole('link', { name: expectedTitles[index], exact: true })
+    await link.click()
+    await expect(page.getByRole('link', { name: 'Скорочтение', exact: true })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Навигатор', exact: true })).toHaveCount(0)
+  }
 })
