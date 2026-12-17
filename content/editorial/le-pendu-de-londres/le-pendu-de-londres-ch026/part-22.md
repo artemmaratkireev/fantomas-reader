@@ -315,7 +315,7 @@ bien
 #### Pronunciation
 бье́̃
 #### Contextual Meaning
-хорошо; voulut bien — соблаговолил
+хорошо; voulût bien — соблаговолил бы
 ### Hint 8
 #### Source Form
 l’interroger

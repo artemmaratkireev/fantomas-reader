@@ -868,7 +868,7 @@ s’était
 #### Pronunciation
 сетэ́
 #### Contextual Meaning
-se + était; себе
+se + était; вспомогательная форма (s’était introduit — вошёл)
 ### Hint 87
 #### Source Form
 introduit
