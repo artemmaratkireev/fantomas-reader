@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 17,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 14821,
+    "end": 15719
+  },
+  "connectionNotes": [
+    "de celui qu’elle avait tant aimé, et qui pour elle n’était plus qu’un traître…",
+    "Mais lady Beltham se rendait compte aussi",
+    "et je vous suivrai, j’obéirai…",
+    "Mais vous savez quelles sont les conséquences de la visite que je rendrai à Fantômas, et ce qui peut résulter de la présence en face du condamné de celle que l’on reconnaîtra pour être Mme Garrick ?…",
+    "Леди Белтэм понимает, что попала в ловушку и что Жюв сумеет отомстить, но всё ещё любит Фантомаса. Жюв напоминает, что действовать надо немедленно, иначе завтра Гаррик будет повешен. Она овладевает собой, решает спасти возлюбленного — тем более что Франсуаза умерла, — и откровенно обещает последовать за Жювом и подчиниться."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais lady Beltham se rendait compte aussi",
+      "pronunciation": "мэ́ лэ́ди бэльта́м сё́ ра̃дэ́ ко̃́т оси́",
+      "translation": "Но леди Белтэм понимала и то,",
+      "explanation": "Se rendait compte aussi — «понимала и то» (se rendre compte — «осознавать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’elle était prise au piège,",
+      "pronunciation": "кэ́ль этэ́ при́з о́ пье́ж,",
+      "translation": "что попала в ловушку,",
+      "explanation": "Qu’elle était prise au piège — «что она попала в ловушку» (être pris au piège — «оказаться в ловушке»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et qu’assurément si elle refusait d’obéir à Juve,",
+      "pronunciation": "э́ касюрема́̃ си́ э́ль рёфюзэ́ добеи́р а́ жю́в,",
+      "translation": "и что наверняка, если откажется повиноваться Жюву,",
+      "explanation": "Qu’assurément si elle refusait d’obéir — «что наверняка, если она откажется повиноваться» (si + imparfait → условное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Juve saurait se venger…",
+      "pronunciation": "жю́в сорэ́ сё́ ва̃же́…",
+      "translation": "Жюв сумеет отомстить…",
+      "explanation": "Saurait se venger — «сумеет отомстить» (savoir — «уметь», условное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Et puis ses yeux s’emplissaient de larmes,",
+      "pronunciation": "э́ пюи́ сэ́ йё́ са̃плисэ́ дё́ ла́рм,",
+      "translation": "И потом глаза её наполнялись слезами,",
+      "explanation": "S’emplissaient de larmes — «наполнялись слезами» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "car malgré tout, lady Beltham aimait encore,",
+      "pronunciation": "ка́р мальгре́ ту́, лэ́ди бэльта́м эмэ́ а̃ко́р,",
+      "translation": "ибо, несмотря ни на что, леди Белтэм любила по-прежнему,",
+      "explanation": "Malgré tout — «несмотря ни на что»; aimait encore — «любила по-прежнему».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "aimait toujours Fantômas.",
+      "pronunciation": "эмэ́ тужу́р фа̃тома́.",
+      "translation": "любила всё так же Фантомаса.",
+      "explanation": "Aimait toujours — «любила всё так же» (повтор подчеркивает чувство).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Mais il était bien temps de tomber en pâmoison.",
+      "pronunciation": "мэ́ и́ль этэ́ бье́̃ та́̃ дё́ то̃бе́ а́̃ памуазо́̃.",
+      "translation": "Но теперь было не время падать в обморок.",
+      "explanation": "Il était bien temps de — «самое время» (в оригинале иронично: теперь не время для обморока).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— C’est sans tarder, madame qu’il faut agir,",
+      "pronunciation": "— сэ́ са́̃ тарде́, мада́м ки́ль фо́ ажи́р,",
+      "translation": "— Действовать нужно без промедления, мадам,",
+      "explanation": "C’est sans tarder… qu’il faut agir — «действовать нужно без промедления» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "sans quoi demain à pareille heure, Garrick sera pendu.",
+      "pronunciation": "са́̃ куа́ дёмэ́̃ а́ парэ́й ё́р, гари́к сёра́ па̃дю́.",
+      "translation": "иначе завтра в этот же час Гаррик будет повешен.",
+      "explanation": "Sans quoi — «иначе»; à pareille heure — «в тот же час»; sera pendu — «будет повешен» (пассив, будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Lady Beltham se ressaisit aussitôt.",
+      "pronunciation": "лэ́ди бэльта́м сё́ рёсэзи́ осито́.",
+      "translation": "Леди Белтэм тотчас овладела собой.",
+      "explanation": "Se ressaisit — «овладела собой» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Oui, il était impossible de laisser mourir son amant,",
+      "pronunciation": "уи́, и́ль этэ́ э̃поси́бль дё́ лесе́ мури́р со́̃ ама́̃,",
+      "translation": "Да, невозможно было позволить любовнику умереть,",
+      "explanation": "Il était impossible de laisser mourir — «было невозможно позволить умереть» (laisser + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "il fallait le sauver, le sauver à toute force.",
+      "pronunciation": "и́ль фалэ́ лё́ сове́, лё́ сове́ а́ ту́т фо́рс.",
+      "translation": "надо было спасти его, спасти любой ценой.",
+      "explanation": "Il fallait le sauver — «надо было спасти его»; à toute force — «любой ценой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Désormais lady Beltham était résolue,",
+      "pronunciation": "дезормэ́ лэ́ди бэльта́м этэ́ резолю́,",
+      "translation": "Теперь леди Белтэм была полна решимости,",
+      "explanation": "Était résolue — «была решительна»; désormais — «теперь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "sa passion triomphait de sa jalousie.",
+      "pronunciation": "са́ пасьо́̃ трио̃фэ́ дё́ са́ жалюзи́.",
+      "translation": "её страсть одерживала верх над ревностью.",
+      "explanation": "Sa passion triomphait de sa jalousie — «её страсть одерживала верх над ревностью» (triompher de — «победить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Et puis Françoise Lemercier était morte.",
+      "pronunciation": "э́ пюи́ франсуа́з лёмэрсье́ этэ́ мо́рт.",
+      "translation": "К тому же Франсуаза Лемерсье умерла.",
+      "explanation": "Et puis — «к тому же»; était morte — «умерла» (состояние).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Décidément le dieu d’Amour était favorable à lady Beltham…",
+      "pronunciation": "десидема́̃ лё́ дьё́ даму́р этэ́ фавора́бль а́ лэ́ди бэльта́м…",
+      "translation": "Решительно, бог Любви благоволил леди Белтэм…",
+      "explanation": "Décidément — «решительно, безусловно»; favorable à — «благосклонный к».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "La grande dame toutefois, franche et catégorique,",
+      "pronunciation": "ла́ гра́̃д да́м тутфуа́, фра́̃ш э́ категори́к,",
+      "translation": "Высокая дама, однако, откровенно и категорично,",
+      "explanation": "Franche et catégorique — «откровенная и категоричная».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "s’expliqua :",
+      "pronunciation": "сэксплика́ :",
+      "translation": "объяснилась:",
+      "explanation": "S’expliqua — «объяснилась» (passé simple, возвратный глагол).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Pas d’arrière-pensées, pas d’équivoques, dit-elle.",
+      "pronunciation": "— па́ дарьерпа̃се́, па́ декиво́к, дитэ́ль.",
+      "translation": "— Никаких задних мыслей, никаких двусмысленностей, — сказала она.",
+      "explanation": "Pas d’arrière-pensées, pas d’équivoques — «никаких задних мыслей, никаких двусмысленностей» (pas de — «никаких»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Vous avez ma parole, monsieur,",
+      "pronunciation": "ву́ аве́ ма́ паро́ль, мёсьё́,",
+      "translation": "Вы получили моё слово, господин,",
+      "explanation": "Vous avez ma parole — «вы получили моё слово» (parole — «обещание»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et je vous suivrai, j’obéirai…",
+      "pronunciation": "э́ жё́ ву́ сюиврэ́, жобеирэ́…",
+      "translation": "и я последую за вами, я подчинюсь…",
+      "explanation": "Je vous suivrai, j’obéirai — «я последую за вами, я подчинюсь» (будущее время).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "agir": [
+      "ажи́р",
+      "действовать"
+    ],
+    "aimait": [
+      "эмэ́",
+      "любила"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже; также"
+    ],
+    "aussitôt": [
+      "осито́",
+      "тотчас"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; же; il était bien temps — самое время"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "catégorique": [
+      "категори́к",
+      "категоричная"
+    ],
+    "compte": [
+      "ко̃́т",
+      "счёт; se rendre compte — осознавать"
+    ],
+    "d'amour": [
+      "даму́р",
+      "de + Amour; Любви"
+    ],
+    "d'arrière-pensées": [
+      "дарьерпа̃се́",
+      "de + arrière-pensées; задних мыслей"
+    ],
+    "d'obéir": [
+      "добеи́р",
+      "de + obéir; повиноваться"
+    ],
+    "d'équivoques": [
+      "декиво́к",
+      "de + équivoques; двусмысленностей"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "определённо"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; как (en ennemi); en finir — покончить; en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было; il fallait le sauver — надо было спасти"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "favorable": [
+      "фавора́бль",
+      "благосклонный"
+    ],
+    "force": [
+      "фо́рс",
+      "сила; à toute force — любой ценой"
+    ],
+    "franche": [
+      "фра́̃ш",
+      "откровенная"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "heure": [
+      "ё́р",
+      "час; à pareille heure — в тот же час"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impossible": [
+      "э̃поси́бль",
+      "невозможно"
+    ],
+    "j'obéirai": [
+      "жобеирэ́",
+      "je + obéirai; я подчинюсь"
+    ],
+    "jalousie": [
+      "жалюзи́",
+      "ревность"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "laisser": [
+      "лесе́",
+      "позволить, оставить"
+    ],
+    "larmes": [
+      "ла́рм",
+      "слёзы"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malgré": [
+      "мальгре́",
+      "несмотря на"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "morte": [
+      "мо́рт",
+      "умерла"
+    ],
+    "mourir": [
+      "мури́р",
+      "умереть"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pareille": [
+      "парэ́й",
+      "такая же"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово (обещание)"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "passion": [
+      "пасьо́̃",
+      "страсть"
+    ],
+    "pendu": [
+      "па̃дю́",
+      "повешен"
+    ],
+    "piège": [
+      "пье́ж",
+      "ловушка"
+    ],
+    "prise": [
+      "при́з",
+      "пойманная"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (je ne puis — я не могу); et puis — а потом"
+    ],
+    "pâmoison": [
+      "памуазо́̃",
+      "обморок"
+    ],
+    "qu'assurément": [
+      "касюрема́̃",
+      "que + assurément; и что наверняка"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "refusait": [
+      "рёфюзэ́",
+      "отказывалась"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "отдавала; se rendre compte — осознавать"
+    ],
+    "ressaisit": [
+      "рёсэзи́",
+      "овладела собой"
+    ],
+    "résolue": [
+      "резолю́",
+      "решительная"
+    ],
+    "s'emplissaient": [
+      "са̃плисэ́",
+      "наполнялись"
+    ],
+    "s'expliqua": [
+      "сэксплика́",
+      "объяснилась"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "saurait": [
+      "сорэ́",
+      "сумел бы"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "ses": [
+      "сэ́",
+      "его; её (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "suivrai": [
+      "сюиврэ́",
+      "последую"
+    ],
+    "tarder": [
+      "тарде́",
+      "медлить; sans tarder — без промедления"
+    ],
+    "temps": [
+      "та́̃",
+      "время; il était temps — было самое время"
+    ],
+    "tomber": [
+      "то̃бе́",
+      "упасть; tomber en pâmoison — упасть в обморок"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "toute": [
+      "ту́т",
+      "весь"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "triomphait": [
+      "трио̃фэ́",
+      "одерживала верх"
+    ],
+    "venger": [
+      "ва̃же́",
+      "отомстить"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "refusait",
+      "pronunciation": "рёфюзэ́",
+      "translation": "отказывалась",
+      "reversePrompt": "Отказывалась; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "refusait"
+    },
+    {
+      "original": "saurait",
+      "pronunciation": "сорэ́",
+      "translation": "сумел",
+      "reversePrompt": "Сумел бы; глагол в условном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "saurait"
+    },
+    {
+      "original": "s’emplissaient",
+      "pronunciation": "са̃плисэ́",
+      "translation": "наполнялись",
+      "reversePrompt": "Наполнялись; возвратный глагол в имперфекте, третье лицо множественного числа.",
+      "reverseAnswer": "s’emplissaient"
+    },
+    {
+      "original": "pâmoison",
+      "pronunciation": "памуазо́̃",
+      "translation": "обморок",
+      "reversePrompt": "Обморок; существительное женского рода, единственное число.",
+      "reverseAnswer": "pâmoison"
+    },
+    {
+      "original": "tarder",
+      "pronunciation": "тарде́",
+      "translation": "медлить",
+      "reversePrompt": "Медлить; инфинитив.",
+      "reverseAnswer": "tarder"
+    },
+    {
+      "original": "pareille",
+      "pronunciation": "парэ́й",
+      "translation": "такой",
+      "reversePrompt": "Такая же; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "pareille"
+    },
+    {
+      "original": "résolue",
+      "pronunciation": "резолю́",
+      "translation": "решительная",
+      "reversePrompt": "Решительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "résolue"
+    },
+    {
+      "original": "triomphait",
+      "pronunciation": "трио̃фэ́",
+      "translation": "побеждала",
+      "reversePrompt": "Одерживала верх; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "triomphait"
+    },
+    {
+      "original": "jalousie",
+      "pronunciation": "жалюзи́",
+      "translation": "ревность",
+      "reversePrompt": "Ревность; существительное женского рода, единственное число.",
+      "reverseAnswer": "jalousie"
+    },
+    {
+      "original": "catégorique",
+      "pronunciation": "категори́к",
+      "translation": "категоричная",
+      "reversePrompt": "Категоричная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "catégorique"
+    }
+  ],
+  "editorialExceptions": []
+}
