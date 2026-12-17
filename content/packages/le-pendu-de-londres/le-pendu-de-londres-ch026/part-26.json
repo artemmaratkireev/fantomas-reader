@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 26,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 21944,
+    "end": 22627
+  },
+  "connectionNotes": [
+    "vos galons de sergent…",
+    "Ah ! décidément,",
+    "le couple des formidables criminels.",
+    "Lady Beltham amenée par lui, impatiente,",
+    "Жюв понимает, как причудлива его судьба: в тот момент, когда он привёз леди Белтэм к тюрьме, английская полиция узнала её настоящую личность и собирается её арестовать, причём поручает это именно ему. При этом Жюв знает, что Фантомас сидит в соседней камере, и осознаёт, что оба преступника в его власти."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Ah ! décidément,",
+      "pronunciation": "а́ ! десидема́̃,",
+      "translation": "Ах! Воистину,",
+      "explanation": "Ah ! décidément — «ах, воистину» (décidément — «определённо, право же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "la vie aventureuse et mouvementée",
+      "pronunciation": "ла́ ви́ ава̃тюрё́з э́ мувма̃те́",
+      "translation": "полная приключений и событий жизнь,",
+      "explanation": "La vie aventureuse et mouvementée — «жизнь, полная приключений и событий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que menait Juve",
+      "pronunciation": "кё́ мёнэ́ жю́в",
+      "translation": "которую вёл Жюв,",
+      "explanation": "Que menait Juve — «которую вёл Жюв» (mener une vie — «вести жизнь»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "lui ménageait les plus extraordinaires surprises !",
+      "pronunciation": "люи́ менажэ́ лэ́ плю́ экстраординэ́р сюрпри́з !",
+      "translation": "готовила ему самые необычайные сюрпризы!",
+      "explanation": "Lui ménageait les plus extraordinaires surprises — «готовила ему самые необычайные сюрпризы» (ménager — «приберегать, готовить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Voici que par un hasard miraculeux,",
+      "pronunciation": "вуаси́ кё́ па́р э́̃ аза́р миракюлё́,",
+      "translation": "И вот по чудесной случайности,",
+      "explanation": "Par un hasard miraculeux — «по чудесной случайности».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "au moment où précisément",
+      "pronunciation": "о́ мома́̃ у́ пресизема́̃",
+      "translation": "как раз в тот момент,",
+      "explanation": "Au moment où précisément — «как раз в тот момент, когда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "il amenait lady Beltham",
+      "pronunciation": "и́ль амнэ́ лэ́ди бэльта́м",
+      "translation": "когда он привозил леди Белтэм",
+      "explanation": "Il amenait lady Beltham — «он привозил леди Белтэм» (amener — «приводить, привозить»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "à la prison de Pentonville,",
+      "pronunciation": "а́ ла́ призо́̃ дё́ па̃тонви́ль,",
+      "translation": "к тюрьме Пентонвиль,",
+      "explanation": "À la prison de Pentonville — «к тюрьме Пентонвиль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "il apprenait que la police anglaise,",
+      "pronunciation": "и́ль апрёнэ́ кё́ ла́ поли́с а̃глэ́з,",
+      "translation": "он узнал, что английская полиция,",
+      "explanation": "Il apprenait que la police anglaise — «он узнавал, что английская полиция» (apprendre que — «узнавать, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "découvrant soudain l’identité",
+      "pronunciation": "декувра́̃ суде́̃ лида̃тите́",
+      "translation": "внезапно обнаружив личность",
+      "explanation": "Découvrant soudain l’identité — «внезапно обнаружив личность» (причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de la grande criminelle",
+      "pronunciation": "дё́ ла́ гра́̃д криминэ́ль",
+      "translation": "великой преступницы",
+      "explanation": "De la grande criminelle — «великой преступницы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et lui contestant la qualité d’épouse de Garrick,",
+      "pronunciation": "э́ люи́ ко̃тэста́̃ ла́ калите́ депу́з дё́ гари́к,",
+      "translation": "и оспаривая её звание жены Гаррика,",
+      "explanation": "Lui contestant la qualité d’épouse — «оспаривая её звание жены» (contester — «оспаривать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "se disposait à l’arrêter.",
+      "pronunciation": "сё́ диспозэ́ а́ ларэте́.",
+      "translation": "собирается её арестовать.",
+      "explanation": "Se disposait à l’arrêter — «собиралась её арестовать» (se disposer à — «собираться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Et c’était lui, Juve,",
+      "pronunciation": "э́ сетэ́ люи́, жю́в,",
+      "translation": "И именно ему, Жюву,",
+      "explanation": "Et c’était lui, Juve — «и именно ему, Жюву» (выделительный оборот c’est… que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "que l’on chargeait de cela.",
+      "pronunciation": "кё́ ло́̃ шаржэ́ дё́ сёла́.",
+      "translation": "поручали это дело.",
+      "explanation": "Que l’on chargeait de cela — «поручали это» (charger de — «поручать»; on — неопределённое лицо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Et c’est à lui que l’on disait",
+      "pronunciation": "э́ сэ́ а́ люи́ кё́ ло́̃ дизэ́",
+      "translation": "И именно ему говорили, что не знают,",
+      "explanation": "Et c’est à lui que l’on disait — «и именно ему говорили» (выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ignorer où se trouvait Fantômas,",
+      "pronunciation": "иньоре́ у́ сё́ трувэ́ фа̃тома́,",
+      "translation": "где находится Фантомас,",
+      "explanation": "Ignorer où se trouvait Fantômas — «что не знают, где находится Фантомас» (ignorer — «не знать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "alors que Juve savait",
+      "pronunciation": "ало́р кё́ жю́в савэ́",
+      "translation": "тогда как Жюв знал,",
+      "explanation": "Alors que Juve savait — «тогда как Жюв знал» (alors que — «тогда как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "qu’il se trouvait dans la cellule toute proche.",
+      "pronunciation": "ки́ль сё́ трувэ́ да́̃ ла́ сэлю́ль ту́т про́ш.",
+      "translation": "что тот находится в соседней камере.",
+      "explanation": "Qu’il se trouvait dans la cellule toute proche — «что тот находится в соседней камере» (toute proche — «совсем рядом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Juve songea un instant",
+      "pronunciation": "жю́в со̃жа́ э́̃ э̃ста́̃",
+      "translation": "Жюв на миг подумал,",
+      "explanation": "Juve songea un instant — «Жюв на миг подумал» (passé simple; songer — «подумать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’il avait désormais à son entière merci",
+      "pronunciation": "ки́ль авэ́ дезормэ́ а́ со́̃ а̃тье́р мэрси́",
+      "translation": "что отныне полностью в его власти",
+      "explanation": "Qu’il avait désormais à son entière merci — «что отныне полностью в его власти» (à sa merci — «в чьей-то власти»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "le couple des formidables criminels.",
+      "pronunciation": "лё́ ку́пль дэ́ формида́бль криминэ́ль.",
+      "translation": "пара грозных преступников.",
+      "explanation": "Le couple des formidables criminels — «пара грозных преступников».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "alors": [
+      "ало́р",
+      "тогда"
+    ],
+    "amenait": [
+      "амнэ́",
+      "приводил"
+    ],
+    "anglaise": [
+      "а̃глэ́з",
+      "английская"
+    ],
+    "apprenait": [
+      "апрёнэ́",
+      "узнавал"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait été chargé — было поручено"
+    ],
+    "aventureuse": [
+      "ава̃тюрё́з",
+      "полная приключений"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "chargeait": [
+      "шаржэ́",
+      "поручали"
+    ],
+    "contestant": [
+      "ко̃тэста́̃",
+      "оспаривая"
+    ],
+    "couple": [
+      "ку́пль",
+      "пара"
+    ],
+    "criminelle": [
+      "криминэ́ль",
+      "преступница"
+    ],
+    "criminels": [
+      "криминэ́ль",
+      "преступники"
+    ],
+    "d'épouse": [
+      "депу́з",
+      "de + épouse; супруги"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "disposait": [
+      "диспозэ́",
+      "собиралась"
+    ],
+    "décidément": [
+      "десидема́̃",
+      "определённо"
+    ],
+    "découvrant": [
+      "декувра́̃",
+      "обнаружив"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "entière": [
+      "а̃тье́р",
+      "целая, полная"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraordinaires": [
+      "экстраординэ́р",
+      "необычайные"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "formidables": [
+      "формида́бль",
+      "грозные"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "hasard": [
+      "аза́р",
+      "случай; à tout hasard — на всякий случай"
+    ],
+    "ignorer": [
+      "иньоре́",
+      "не знать"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instant": [
+      "э̃ста́̃",
+      "миг"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'arrêter": [
+      "ларэте́",
+      "l’ + arrêter; арестовать её"
+    ],
+    "l'identité": [
+      "лида̃тите́",
+      "l’ + identité; личность"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "menait": [
+      "мёнэ́",
+      "вёл"
+    ],
+    "merci": [
+      "мэрси́",
+      "милость; à sa merci — в чьей-то власти"
+    ],
+    "miraculeux": [
+      "миракюлё́",
+      "чудесный"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mouvementée": [
+      "мувма̃те́",
+      "бурная, полная событий"
+    ],
+    "ménageait": [
+      "менажэ́",
+      "готовила; приберегала"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; par exemple — например"
+    ],
+    "pentonville": [
+      "па̃тонви́ль",
+      "Пентонвиль"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "proche": [
+      "про́ш",
+      "близкий"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "как раз"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "qualité": [
+      "калите́",
+      "качество; en ma qualité de — в качестве"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "savait": [
+      "савэ́",
+      "знал"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "songea": [
+      "со̃жа́",
+      "подумал"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "surprises": [
+      "сюрпри́з",
+      "неожиданности"
+    ],
+    "toute": [
+      "ту́т",
+      "весь, вся; toute proche — совсем рядом"
+    ],
+    "trouvait": [
+      "трувэ́",
+      "находился"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "aventureuse",
+      "pronunciation": "ава̃тюрё́з",
+      "translation": "приключенческая",
+      "reversePrompt": "Полная приключений; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "aventureuse"
+    },
+    {
+      "original": "mouvementée",
+      "pronunciation": "мувма̃те́",
+      "translation": "бурная",
+      "reversePrompt": "Бурная, полная событий; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "mouvementée"
+    },
+    {
+      "original": "ménageait",
+      "pronunciation": "менажэ́",
+      "translation": "готовила",
+      "reversePrompt": "Готовила, приберегала; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "ménageait"
+    },
+    {
+      "original": "miraculeux",
+      "pronunciation": "миракюлё́",
+      "translation": "чудесный",
+      "reversePrompt": "Чудесный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "miraculeux"
+    },
+    {
+      "original": "précisément",
+      "pronunciation": "пресизема́̃",
+      "translation": "как раз",
+      "reversePrompt": "Как раз, именно; наречие.",
+      "reverseAnswer": "précisément"
+    },
+    {
+      "original": "apprenait",
+      "pronunciation": "апрёнэ́",
+      "translation": "узнавал",
+      "reversePrompt": "Узнавал; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "apprenait"
+    },
+    {
+      "original": "contestant",
+      "pronunciation": "ко̃тэста́̃",
+      "translation": "оспаривая",
+      "reversePrompt": "Оспаривая; причастие настоящего времени.",
+      "reverseAnswer": "contestant"
+    },
+    {
+      "original": "disposait",
+      "pronunciation": "диспозэ́",
+      "translation": "собиралась",
+      "reversePrompt": "Собиралась; возвратный глагол в имперфекте, третье лицо единственного числа (se disposer).",
+      "reverseAnswer": "disposait"
+    },
+    {
+      "original": "chargeait",
+      "pronunciation": "шаржэ́",
+      "translation": "поручали",
+      "reversePrompt": "Поручали; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "chargeait"
+    },
+    {
+      "original": "songea",
+      "pronunciation": "со̃жа́",
+      "translation": "подумал",
+      "reversePrompt": "Подумал; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "songea"
+    }
+  ],
+  "editorialExceptions": []
+}
