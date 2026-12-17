@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 9963,
+    "end": 10825
+  },
+  "connectionNotes": [
+    "cependant que soudain ses lèvres blanchissaient…",
+    "— Voilà, hurla Nini Guinon…",
+    "La grande dame s’appuyait au chambranle de la porte,",
+    "sentant ses jambes se dérober sous elle :",
+    "Нини, крича, что ребёнок не достанется никому, не успевает договорить: прогремевший выстрел сражает её. Кровь Нини смешивается с кровью Даниэля. Светловолосая дама, глядя на два трупа в бывшей уютной гостиной, едва не теряет сознание и опирается о косяк двери."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Voilà, hurla Nini Guinon…",
+      "pronunciation": "— вуала́, юрла́ нини́ гино́̃…",
+      "translation": "— Вот, — взвыла Нини Гинон…",
+      "explanation": "Voilà — «вот»; hurla — «взвыла» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "vous n’avez pas voulu me le rendre.",
+      "pronunciation": "ву́ наве́ па́ вюлю́ мё́ лё́ ра̃́др.",
+      "translation": "вы не пожелали мне его отдать.",
+      "explanation": "N’avez pas voulu — «не пожелали» (passé composé с отрицанием); me le rendre — «отдать мне его» (местоимения перед инфинитивом).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Il ne sera pas à vous non plus…",
+      "pronunciation": "и́ль нё́ сёра́ па́ а́ ву́ но́̃ плю́…",
+      "translation": "Он не достанется и вам…",
+      "explanation": "Il ne sera pas à vous non plus — «он не будет и вашим» (non plus — «тоже не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Nini Guinon n’acheva pas.",
+      "pronunciation": "нини́ гино́̃ нашва́ па́.",
+      "translation": "Нини Гинон не договорила.",
+      "explanation": "N’acheva pas — «не договорила» (passé simple с отрицанием).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Une détonation retentit,",
+      "pronunciation": "ю́н детонасьо́̃ рёта̃ти́,",
+      "translation": "Прогремел выстрел,",
+      "explanation": "Une détonation retentit — «прогремел выстрел» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "la misérable s’écroula sur le plancher en poussant un cri.",
+      "pronunciation": "ла́ мизера́бль секрула́ сю́р лё́ пла̃ше́ а́̃ пуса́̃ э́̃ кри́.",
+      "translation": "негодяйка рухнула на пол, издав крик.",
+      "explanation": "S’écroula… en poussant un cri — «рухнула, издав крик» (en + причастие настоящего времени — одновременное действие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Son interlocutrice venait de la foudroyer",
+      "pronunciation": "со́̃ э̃тэрлокютри́с вёнэ́ дё́ ла́ фудруайе́",
+      "translation": "Её собеседница только что сразила её",
+      "explanation": "Venait de la foudroyer — «только что сразила её» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "d’un coup de revolver à bout portant…",
+      "pronunciation": "дэ́̃ ку́ дё́ рэвольвэ́р а́ бу́ порта́̃…",
+      "translation": "выстрелом из револьвера в упор…",
+      "explanation": "À bout portant — «в упор»; un coup de revolver — «выстрел из револьвера».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Désormais sur le tapis moelleux du salon,",
+      "pronunciation": "дезормэ́ сю́р лё́ тапи́ муалё́ дю́ сало̃́,",
+      "translation": "Теперь на мягком ковре гостиной",
+      "explanation": "Désormais — «теперь»; le tapis moelleux — «мягкий ковёр».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "le sang de Nini Guinon venait se mêler",
+      "pronunciation": "лё́ са́̃ дё́ нини́ гино́̃ вёнэ́ сё́ мэле́",
+      "translation": "кровь Нини Гинон смешивалась",
+      "explanation": "Venait se mêler — «смешивалась» (букв. «приходила смешаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "à celui de l’innocente victime,",
+      "pronunciation": "а́ сёлюи́ дё́ линоса́̃т викти́м,",
+      "translation": "с кровью невинной жертвы,",
+      "explanation": "À celui de l’innocente victime — «с кровью невинной жертвы» (celui заменяет «le sang»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "que la misérable avait assassinée, l’instant précédent,",
+      "pronunciation": "кё́ ла́ мизера́бль авэ́ асасине́, ла̃ста́̃ преседа́̃,",
+      "translation": "которую негодяйка убила мгновением раньше,",
+      "explanation": "Avait assassinée — «убила» (plus-que-parfait); l’instant précédent — «мгновением раньше».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "pour assouvir sa rage folle.",
+      "pronunciation": "пу́р асуви́р са́ ра́ж фо́ль.",
+      "translation": "чтобы утолить свою безумную ярость.",
+      "explanation": "Pour assouvir sa rage folle — «чтобы утолить свою безумную ярость».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Mais à la vue de ces deux cadavres",
+      "pronunciation": "мэ́ а́ ла́ вю́ дё́ сэ́ дё́ када́вр",
+      "translation": "Но при виде этих двух трупов",
+      "explanation": "À la vue de — «при виде»; ces deux cadavres — «этих двух трупов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "la femme blonde pâlit à son tour,",
+      "pronunciation": "ла́ фа́м бло̃́д пали́ а́ со́̃ ту́р,",
+      "translation": "светловолосая женщина в свою очередь побледнела,",
+      "explanation": "Pâlit à son tour — «в свою очередь побледнела» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "manqua défaillir en considérant le spectacle.",
+      "pronunciation": "ма̃ка́ дефайи́р а́̃ ко̃сидера́̃ лё́ спекта́кль.",
+      "translation": "едва не лишилась чувств при виде этого зрелища.",
+      "explanation": "Manqua défaillir — «едва не лишилась чувств» (manquer de + инфинитив — «чуть не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Ainsi donc, en l’espace de quelques instants,",
+      "pronunciation": "э̃си́ до́̃к, а́̃ леспа́с дё́ кэ́лк э̃ста́̃,",
+      "translation": "Итак, за несколько мгновений",
+      "explanation": "En l’espace de quelques instants — «за несколько мгновений».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "deux êtres avaient trouvé la mort.",
+      "pronunciation": "дё́ э́тр авэ́ труве́ ла́ мо́р.",
+      "translation": "два существа нашли смерть.",
+      "explanation": "Avaient trouvé la mort — «нашли смерть» (plus-que-parfait; «погибли»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Ce salon délicat, charmant, meublé avec goût,",
+      "pronunciation": "сё́ сало̃́ делика́, шарма́̃, мёбле́ авэ́к гу́,",
+      "translation": "Эта изящная, очаровательная, со вкусом обставленная гостиная,",
+      "explanation": "Meublé avec goût — «со вкусом обставленный»; перечисление определений.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "une véritable bonbonnière,",
+      "pronunciation": "ю́н верита́бль бо̃бонье́р,",
+      "translation": "настоящая бонбоньерка,",
+      "explanation": "Une véritable bonbonnière — «настоящая бонбоньерка» (о уютной изящной комнате).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "devenait brusquement le théâtre du plus affreux carnage.",
+      "pronunciation": "дёвнэ́ брюскёма́̃ лё́ теа́тр дю́ плю́ афрё́ карна́ж.",
+      "translation": "внезапно стала ареной ужасной бойни.",
+      "explanation": "Devenait… le théâtre — «становилась ареной»; le plus affreux carnage — «самая ужасная бойня».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "La grande dame s’appuyait au chambranle de la porte,",
+      "pronunciation": "ла́ гра́̃д да́м сапюийэ́ о́ ша̃бра́̃ль дё́ ла́ по́рт,",
+      "translation": "Высокая дама опиралась на дверной косяк,",
+      "explanation": "S’appuyait au chambranle — «опиралась на дверной косяк» (imparfait).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affreux": [
+      "афрё́",
+      "ужасный"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "assassinée": [
+      "асасине́",
+      "убитая"
+    ],
+    "assouvir": [
+      "асуви́р",
+      "утолить"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avaient": [
+      "авэ́",
+      "имели (aux.)"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; avait assassinée — убила (plus-que-parfait)"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "blonde": [
+      "бло̃́д",
+      "светлая (о волосах)"
+    ],
+    "bonbonnière": [
+      "бо̃бонье́р",
+      "бонбоньерка, уютная вещица"
+    ],
+    "bout": [
+      "бу́",
+      "конец; à bout portant — в упор"
+    ],
+    "brusquement": [
+      "брюскёма́̃",
+      "внезапно"
+    ],
+    "cadavres": [
+      "када́вр",
+      "трупы"
+    ],
+    "carnage": [
+      "карна́ж",
+      "бойня"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот; celui de — тот, что у"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chambranle": [
+      "ша̃бра́̃ль",
+      "дверной косяк"
+    ],
+    "charmant": [
+      "шарма́̃",
+      "очаровательный"
+    ],
+    "considérant": [
+      "ко̃сидера́̃",
+      "рассматривая"
+    ],
+    "coup": [
+      "ку́",
+      "удар; выстрел"
+    ],
+    "cri": [
+      "кри́",
+      "крик"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devenait": [
+      "дёвнэ́",
+      "становился"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "défaillir": [
+      "дефайи́р",
+      "лишиться чувств"
+    ],
+    "délicat": [
+      "делика́",
+      "изящный"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "détonation": [
+      "детонасьо́̃",
+      "выстрел, взрыв"
+    ],
+    "en": [
+      "а́̃",
+      "в; en l’espace de — за (время); en poussant — издавая"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "folle": [
+      "фо́ль",
+      "безумная"
+    ],
+    "foudroyer": [
+      "фудруайе́",
+      "сразить наповал"
+    ],
+    "goût": [
+      "гу́",
+      "вкус"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "hurla": [
+      "юрла́",
+      "взвыла"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "interlocutrice": [
+      "э̃тэрлокютри́с",
+      "собеседница"
+    ],
+    "l'espace": [
+      "леспа́с",
+      "l’ + espace; промежуток"
+    ],
+    "l'innocente": [
+      "линоса́̃т",
+      "l’ + innocente; невинная"
+    ],
+    "l'instant": [
+      "ла̃ста́̃",
+      "l’ + instant; мгновение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manqua": [
+      "ма̃ка́",
+      "едва не; manquer de + инфинитив — чуть не"
+    ],
+    "me": [
+      "мё́",
+      "меня"
+    ],
+    "meublé": [
+      "мёбле́",
+      "обставленный"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "несчастный; негодяйка"
+    ],
+    "moelleux": [
+      "муалё́",
+      "мягкий"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть; мёртвый"
+    ],
+    "mêler": [
+      "мэле́",
+      "смешаться"
+    ],
+    "n'acheva": [
+      "нашва́",
+      "ne + acheva; не закончила"
+    ],
+    "n'avez": [
+      "наве́",
+      "ne + avez; вы не"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plancher": [
+      "пла̃ше́",
+      "пол, настил"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; non plus — тоже (не)"
+    ],
+    "portant": [
+      "порта́̃",
+      "в упор (à bout portant)"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "poussant": [
+      "пуса́̃",
+      "издавая"
+    ],
+    "précédent": [
+      "преседа́̃",
+      "предыдущий"
+    ],
+    "pâlit": [
+      "пали́",
+      "побледнела"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "rage": [
+      "ра́ж",
+      "ярость"
+    ],
+    "rendre": [
+      "ра̃́др",
+      "вернуть, отдать"
+    ],
+    "retentit": [
+      "рёта̃ти́",
+      "прозвучал"
+    ],
+    "revolver": [
+      "рэвольвэ́р",
+      "револьвер"
+    ],
+    "s'appuyait": [
+      "сапюийэ́",
+      "опиралась"
+    ],
+    "s'écroula": [
+      "секрула́",
+      "рухнула"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "salon": [
+      "сало̃́",
+      "гостиная"
+    ],
+    "sang": [
+      "са́̃",
+      "кровь"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "son": [
+      "со́̃",
+      "его; её"
+    ],
+    "spectacle": [
+      "спекта́кль",
+      "зрелище"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tapis": [
+      "тапи́",
+      "ковёр"
+    ],
+    "théâtre": [
+      "теа́тр",
+      "театр, место действия"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; à son tour — в свою очередь"
+    ],
+    "trouvé": [
+      "труве́",
+      "нашёл; trouver la mort — найти смерть"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait de + инфинитив — только что; venait se mêler — смешивалась"
+    ],
+    "victime": [
+      "викти́м",
+      "жертва"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот"
+    ],
+    "voulu": [
+      "вюлю́",
+      "захотел(а); n’avez pas voulu — не пожелали"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vue": [
+      "вю́",
+      "вид; à la vue de — при виде"
+    ],
+    "véritable": [
+      "верита́бль",
+      "настоящий"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "êtres": [
+      "э́тр",
+      "существа"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "détonation",
+      "pronunciation": "детонасьо́̃",
+      "translation": "выстрел",
+      "reversePrompt": "Выстрел, взрыв; существительное женского рода, единственное число.",
+      "reverseAnswer": "détonation"
+    },
+    {
+      "original": "s’écroula",
+      "pronunciation": "секрула́",
+      "translation": "рухнула",
+      "reversePrompt": "Рухнула; возвратный глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "s’écroula"
+    },
+    {
+      "original": "plancher",
+      "pronunciation": "пла̃ше́",
+      "translation": "пол",
+      "reversePrompt": "Пол, настил; существительное мужского рода, единственное число.",
+      "reverseAnswer": "plancher"
+    },
+    {
+      "original": "foudroyer",
+      "pronunciation": "фудруайе́",
+      "translation": "сразить",
+      "reversePrompt": "Сразить наповал; инфинитив.",
+      "reverseAnswer": "foudroyer"
+    },
+    {
+      "original": "moelleux",
+      "pronunciation": "муалё́",
+      "translation": "мягкий",
+      "reversePrompt": "Мягкий, пушистый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "moelleux"
+    },
+    {
+      "original": "assouvir",
+      "pronunciation": "асуви́р",
+      "translation": "утолить",
+      "reversePrompt": "Утолить, насытить; инфинитив.",
+      "reverseAnswer": "assouvir"
+    },
+    {
+      "original": "cadavres",
+      "pronunciation": "када́вр",
+      "translation": "трупы",
+      "reversePrompt": "Трупы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "cadavres"
+    },
+    {
+      "original": "défaillir",
+      "pronunciation": "дефайи́р",
+      "translation": "лишиться",
+      "reversePrompt": "Лишиться чувств, ослабеть; инфинитив.",
+      "reverseAnswer": "défaillir"
+    },
+    {
+      "original": "bonbonnière",
+      "pronunciation": "бо̃бонье́р",
+      "translation": "бонбоньерка",
+      "reversePrompt": "Бонбоньерка, уютная вещица; существительное женского рода, единственное число.",
+      "reverseAnswer": "bonbonnière"
+    },
+    {
+      "original": "carnage",
+      "pronunciation": "карна́ж",
+      "translation": "бойня",
+      "reversePrompt": "Бойня, резня; существительное мужского рода, единственное число.",
+      "reverseAnswer": "carnage"
+    }
+  ],
+  "editorialExceptions": []
+}
