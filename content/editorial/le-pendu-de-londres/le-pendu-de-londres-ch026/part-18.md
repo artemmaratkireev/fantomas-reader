@@ -14,7 +14,7 @@ Template version: 1
 ### End of the Previous Part
 et je vous suivrai, j’obéirai…
 ### Start of This Part
-— Mais vous savez quelles sont les conséquences
+Mais vous savez quelles sont les conséquences
 ### End of This Part
 Soyez assurée que je veillerai à ce que Fantômas tienne sa parole…
 ### Start of the Next Part
@@ -27,11 +27,11 @@ Soyez assurée que je veillerai à ce que Fantômas tienne sa parole…
 #### Scene Break Before This Fragment
 No
 #### Original
-— Mais vous savez quelles sont les conséquences
+Mais vous savez quelles sont les conséquences
 #### Pronunciation
-— мэ́ ву́ саве́ кэ́ль со̃́ лэ́ ко̃сека́̃с
+мэ́ ву́ саве́ кэ́ль со̃́ лэ́ ко̃сека́̃с
 #### Translation
-— Но вы знаете, какие будут последствия
+Но вы знаете, какие будут последствия
 #### Explanation
 Vous savez quelles sont les conséquences — «вы знаете, какие будут последствия» (quelles — «какие»).
 ### Fragment 2
