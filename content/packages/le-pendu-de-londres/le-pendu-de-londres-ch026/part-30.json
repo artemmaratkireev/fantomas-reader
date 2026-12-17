@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 30,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 24800,
+    "end": 25379
+  },
+  "connectionNotes": [
+    "à la prendre.",
+    "— C’est bien, dit Shepard,",
+    "tout perdre…",
+    "End of chapter",
+    "Шепард принимает отставку Жюва: с десяти утра завтрашнего дня тот больше не служит в английской полиции. Жюв покидает тюрьму и возвращается к карете, где его ждёт леди Белтэм под тёмной вуалью. Он называет кучеру адрес и шёпотом говорит ей, что они едва не потеряли всё. Глава на этом заканчивается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— C’est bien, dit Shepard,",
+      "pronunciation": "— сэ́ бье́̃, ди́ шэпа́р,",
+      "translation": "— Хорошо, — сказал Шепард, —",
+      "explanation": "C’est bien, dit Shepard — «хорошо, — сказал Шепард» (c’est bien — «хорошо, ладно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "je prends note",
+      "pronunciation": "жё́ пра́̃ но́т",
+      "translation": "принимаю к сведению",
+      "explanation": "Je prends note — «принимаю к сведению» (prendre note — «принять к сведению»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de votre démission,",
+      "pronunciation": "дё́ во́тр демисьо́̃,",
+      "translation": "вашу отставку,",
+      "explanation": "De votre démission — «вашу отставку» (démission — «отставка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "vous n’appartiendrez plus",
+      "pronunciation": "ву́ напартья̃дре́ плю́",
+      "translation": "вы больше не будете принадлежать",
+      "explanation": "Vous n’appartiendrez plus — «вы больше не будете принадлежать» (будущее время; ne… plus — «больше не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "à la police anglaise",
+      "pronunciation": "а́ ла́ поли́с а̃глэ́з",
+      "translation": "к английской полиции",
+      "explanation": "À la police anglaise — «к английской полиции» (appartenir à — «принадлежать к»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "à partir de demain,",
+      "pronunciation": "а́ парти́р дё́ дёмэ́̃,",
+      "translation": "с завтрашнего дня,",
+      "explanation": "À partir de demain — «с завтрашнего дня» (à partir de — «начиная с»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dix heures du matin.",
+      "pronunciation": "ди́с ё́р дю́ матэ́̃.",
+      "translation": "с десяти часов утра.",
+      "explanation": "Dix heures du matin — «десять часов утра».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Juve salua le coroner, Shepard,",
+      "pronunciation": "жю́в салюа́ лё́ коронэ́р, шэпа́р,",
+      "translation": "Жюв поклонился коронеру и Шепарду,",
+      "explanation": "Juve salua le coroner, Shepard — «Жюв поклонился коронеру и Шепарду» (passé simple; saluer — «поклониться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "puis se retira lentement.",
+      "pronunciation": "пюи́ сё́ рётира́ ла̃тёма́̃.",
+      "translation": "затем медленно удалился.",
+      "explanation": "Puis se retira lentement — «затем медленно удалился» (se retirer — «удаляться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Le policier quitta la prison,",
+      "pronunciation": "лё́ полисье́ кита́ ла́ призо́̃,",
+      "translation": "Полицейский покинул тюрьму,",
+      "explanation": "Le policier quitta la prison — «полицейский покинул тюрьму» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et à peine arrivé dans la rue,",
+      "pronunciation": "э́ а́ пэ́н ариве́ да́̃ ла́ рю́,",
+      "translation": "и, едва оказавшись на улице,",
+      "explanation": "Et à peine arrivé dans la rue — «и едва оказавшись на улице» (à peine — «едва»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "rejoignit la voiture",
+      "pronunciation": "рёжуаньи́ ла́ вуатю́р",
+      "translation": "вернулся к карете,",
+      "explanation": "Rejoignit la voiture — «вернулся к карете» (rejoindre — «присоединиться, добраться до»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "où l’attendait toujours lady Beltham.",
+      "pronunciation": "у́ латандэ́ тужу́р лэ́ди бэльта́м.",
+      "translation": "где его по-прежнему ждала леди Белтэм.",
+      "explanation": "Où l’attendait toujours lady Beltham — «где его по-прежнему ждала леди Белтэм» (инверсия подлежащего).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Eh bien ? interrogea celle-ci,",
+      "pronunciation": "— э́ бье́̃ ? э̃терожа́ сэльси́,",
+      "translation": "— Ну что? — спросила та,",
+      "explanation": "Eh bien ? interrogea celle-ci — «ну что? — спросила та» (celle-ci — «она, последняя названная»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dont le majestueux visage",
+      "pronunciation": "до́̃ лё́ мажестюё́ виза́ж",
+      "translation": "величественное лицо которой",
+      "explanation": "Dont le majestueux visage — «величественное лицо которой» (dont — «чей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "se dissimulait sous de longs voiles sombres.",
+      "pronunciation": "сё́ дисимюлэ́ су́ дё́ ло́̃ вуа́ль со́̃бр.",
+      "translation": "скрывалось под длинными тёмными вуалями.",
+      "explanation": "Se dissimulait sous de longs voiles sombres — «скрывалось под длинными тёмными вуалями» (se dissimuler — «скрываться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Le policier jeta une adresse au cocher,",
+      "pronunciation": "лё́ полисье́ жёта́ ю́н адрэ́с о́ коше́,",
+      "translation": "Полицейский назвал кучеру адрес,",
+      "explanation": "Le policier jeta une adresse au cocher — «полицейский бросил кучеру адрес» (jeter une adresse — «быстро назвать адрес»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "puis s’installant dans la voiture,",
+      "pronunciation": "пюи́ са̃стала́̃ да́̃ ла́ вуатю́р,",
+      "translation": "затем, усаживаясь в карету",
+      "explanation": "Puis s’installant dans la voiture — «затем усаживаясь в карету» (причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à côté de la grande dame,",
+      "pronunciation": "а́ коте́ дё́ ла́ гра́̃д да́м,",
+      "translation": "рядом со знатной дамой,",
+      "explanation": "À côté de la grande dame — «рядом со знатной дамой» (à côté de — «рядом с»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "il chuchota :",
+      "pronunciation": "и́ль шюшота́ :",
+      "translation": "прошептал:",
+      "explanation": "Il chuchota — «прошептал» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Nous avons failli",
+      "pronunciation": "— ну́ аво́̃ файи́",
+      "translation": "— Мы едва не",
+      "explanation": "Nous avons failli — «мы едва не» (faillir + инфинитив — «едва не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "tout perdre…",
+      "pronunciation": "ту́ пэ́рдр…",
+      "translation": "потеряли всё…",
+      "explanation": "Tout perdre — «потерять всё» (perdre — «терять»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "adresse": [
+      "адрэ́с",
+      "адрес"
+    ],
+    "anglaise": [
+      "а̃глэ́з",
+      "английская"
+    ],
+    "arrivé": [
+      "ариве́",
+      "прибывший, оказавшись"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; c’est bien — хорошо, ладно"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "celle-ci": [
+      "сэльси́",
+      "эта (последняя названная)"
+    ],
+    "chuchota": [
+      "шюшота́",
+      "прошептал"
+    ],
+    "cocher": [
+      "коше́",
+      "кучер"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "côté": [
+      "коте́",
+      "сторона, бок; à côté de — рядом с"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "dissimulait": [
+      "дисимюлэ́",
+      "скрывалось"
+    ],
+    "dit": [
+      "ди́",
+      "сказал(а)"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, которого"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "démission": [
+      "демисьо́̃",
+      "отставка"
+    ],
+    "eh": [
+      "э́",
+      "ну"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "failli": [
+      "файи́",
+      "едва не; avoir failli — едва не"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; знатная (la grande dame — знатная дама)"
+    ],
+    "heures": [
+      "ё́р",
+      "часы; trois heures — три часа"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросила"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jeta": [
+      "жёта́",
+      "бросил; jeta une adresse — быстро назвал адрес"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'attendait": [
+      "латандэ́",
+      "l’ + attendait; ждал его"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lentement": [
+      "ла̃тёма́̃",
+      "медленно"
+    ],
+    "longs": [
+      "ло́̃",
+      "длинные"
+    ],
+    "majestueux": [
+      "мажестюё́",
+      "величественный"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "n'appartiendrez": [
+      "напартья̃дре́",
+      "не будете принадлежать"
+    ],
+    "note": [
+      "но́т",
+      "заметка; prendre note — принять к сведению"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "partir": [
+      "парти́р",
+      "отправление; à partir de — начиная с"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд; à peine — едва"
+    ],
+    "perdre": [
+      "пэ́рдр",
+      "потерять, погубить"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "police": [
+      "поли́с",
+      "полиция"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "prends": [
+      "пра́̃",
+      "беру; prendre note — принять к сведению"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "puis": [
+      "пюи́",
+      "затем; je ne puis — я не могу"
+    ],
+    "quitta": [
+      "кита́",
+      "покинул"
+    ],
+    "rejoignit": [
+      "рёжуаньи́",
+      "вновь присоединился, дошёл до"
+    ],
+    "retira": [
+      "рётира́",
+      "удалился"
+    ],
+    "rue": [
+      "рю́",
+      "улица"
+    ],
+    "s'installant": [
+      "са̃стала́̃",
+      "усаживаясь"
+    ],
+    "salua": [
+      "салюа́",
+      "поклонился, поприветствовал"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "sombres": [
+      "со́̃бр",
+      "мрачные, тёмные"
+    ],
+    "sous": [
+      "су́",
+      "под; sous le nom de — под именем"
+    ],
+    "toujours": [
+      "тужу́р",
+      "по-прежнему; всегда"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "voiles": [
+      "вуа́ль",
+      "вуали"
+    ],
+    "voiture": [
+      "вуатю́р",
+      "экипаж, карета"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "démission",
+      "pronunciation": "демисьо́̃",
+      "translation": "отставка",
+      "reversePrompt": "Отставка; существительное женского рода, единственное число.",
+      "reverseAnswer": "démission"
+    },
+    {
+      "original": "n’appartiendrez",
+      "pronunciation": "напартья̃дре́",
+      "translation": "не будете принадлежать",
+      "reversePrompt": "Не будете принадлежать; отрицательная форма глагола в будущем времени, второе лицо множественного числа.",
+      "reverseAnswer": "n’appartiendrez"
+    },
+    {
+      "original": "retira",
+      "pronunciation": "рётира́",
+      "translation": "удалился",
+      "reversePrompt": "Удалился; возвратный глагол в простом прошедшем времени, третье лицо единственного числа (se retirer).",
+      "reverseAnswer": "retira"
+    },
+    {
+      "original": "rejoignit",
+      "pronunciation": "рёжуаньи́",
+      "translation": "вернулся к",
+      "reversePrompt": "Вернулся к, добрался до; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "rejoignit"
+    },
+    {
+      "original": "majestueux",
+      "pronunciation": "мажестюё́",
+      "translation": "величественный",
+      "reversePrompt": "Величественный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "majestueux"
+    },
+    {
+      "original": "dissimulait",
+      "pronunciation": "дисимюлэ́",
+      "translation": "скрывалось",
+      "reversePrompt": "Скрывалось; возвратный глагол в имперфекте, третье лицо единственного числа (se dissimuler).",
+      "reverseAnswer": "dissimulait"
+    },
+    {
+      "original": "voiles",
+      "pronunciation": "вуа́ль",
+      "translation": "вуали",
+      "reversePrompt": "Вуали; существительное мужского рода, множественное число.",
+      "reverseAnswer": "voiles"
+    },
+    {
+      "original": "cocher",
+      "pronunciation": "коше́",
+      "translation": "кучер",
+      "reversePrompt": "Кучер; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cocher"
+    },
+    {
+      "original": "chuchota",
+      "pronunciation": "шюшота́",
+      "translation": "прошептал",
+      "reversePrompt": "Прошептал; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "chuchota"
+    },
+    {
+      "original": "failli",
+      "pronunciation": "файи́",
+      "translation": "едва не",
+      "reversePrompt": "Едва не; причастие прошедшего времени глагола faillir.",
+      "reverseAnswer": "failli"
+    }
+  ],
+  "editorialExceptions": []
+}
