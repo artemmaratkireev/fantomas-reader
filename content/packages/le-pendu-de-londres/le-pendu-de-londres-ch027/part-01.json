@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 1,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 0,
+    "end": 810
+  },
+  "connectionNotes": [
+    "Start of chapter",
+    "Dame Betty, ménagère diligente,",
+    "qui appartenait à son maître, le très honorable M. Joé Lamp.",
+    "Joé Lamp était exigeant.",
+    "Дама Бетти, ворчливая домоправительница лавки сладостей и игрушек, в это утро встала хуже обычного настроения и спустилась с опозданием против своего многолетнего распорядка. Яростно сняв ставни с лавки, она принимается за работу в доме достопочтенного господина Джо Лэмпа."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Dame Betty, ménagère diligente,",
+      "pronunciation": "да́м бэти́, менажэ́р дилижа́̃т,",
+      "translation": "Дама Бетти, усердная домоправительница,",
+      "explanation": "Ménagère diligente — «усердная домоправительница» (ménagère — «хозяйка дома, экономка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "mais perpétuellement grognon,",
+      "pronunciation": "мэ́ пэрпетюэльма́̃ гроньо́̃,",
+      "translation": "но вечно ворчливая,",
+      "explanation": "Perpétuellement grognon — «вечно ворчливая» (grognon — «ворчливый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "s’était levée ce matin-là",
+      "pronunciation": "сетэ́ лёве́ сё́ мате̃ла́",
+      "translation": "в то утро поднялась",
+      "explanation": "S’était levée — «поднялась» (plus-que-parfait возвратного глагола se lever); ce matin-là — «в то утро».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de moins bonne humeur que d’habitude.",
+      "pronunciation": "дё́ муэ́̃ бо́н юмё́р кё́ дабитю́д.",
+      "translation": "в настроении хуже обычного.",
+      "explanation": "De moins bonne humeur que d’habitude — «в настроении хуже обычного» (moins bon que — «хуже, чем»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Dame Betty était descendue en retard",
+      "pronunciation": "да́м бэти́ этэ́ десандю́ а́̃ рёта́р",
+      "translation": "Дама Бетти спустилась с опозданием",
+      "explanation": "Était descendue en retard — «спустилась с опозданием» (descendre — спутник être; en retard — «с опозданием»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "de quelques minutes sur l’horaire",
+      "pronunciation": "дё́ кэ́лк мину́т сю́р лорэ́р",
+      "translation": "на несколько минут против расписания,",
+      "explanation": "De quelques minutes sur l’horaire — «на несколько минут против расписания».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "qu’elle s’était fixé depuis une dizaine d’années,",
+      "pronunciation": "кэ́ль сетэ́ фиксе́ дёпюи́ ю́н дизэ́н дане́,",
+      "translation": "которое она установила для себя лет десять назад",
+      "explanation": "Qu’elle s’était fixé — «которое она себе установила» (plus-que-parfait); une dizaine d’années — «лет десять».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et qui réglait minutieusement",
+      "pronunciation": "э́ ки́ реглэ́ минюсьёзма́̃",
+      "translation": "и которое тщательно регулировало",
+      "explanation": "Et qui réglait minutieusement — «и которое тщательно регулировало» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "les opérations diverses qu’elle devait accomplir chaque jour,",
+      "pronunciation": "лэ́ операсьо́̃ дивэ́рс кэ́ль дёвэ́ ако̃пли́р ша́к жу́р,",
+      "translation": "разные дела, которые ей надо было выполнять каждый день:",
+      "explanation": "Les opérations diverses qu’elle devait accomplir — «разные дела, которые ей надо было выполнять» (devoir + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "depuis la lecture de la Sainte Bible",
+      "pronunciation": "дёпюи́ ла́ лэктю́р дё́ ла́ сэ́̃т би́бль",
+      "translation": "от чтения Святой Библии,",
+      "explanation": "Depuis la lecture de la Sainte Bible — «начиная с чтения Святой Библии» (depuis… jusqu’à — «от… до»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’elle faisait le matin,",
+      "pronunciation": "кэ́ль фёзэ́ лё́ матэ́̃,",
+      "translation": "которое она совершала по утрам,",
+      "explanation": "Qu’elle faisait le matin — «которое она совершала по утрам» (le matin — «по утрам»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "épouvantablement sévère",
+      "pronunciation": "епува̃таблёма́̃ севэ́р",
+      "translation": "ужасающе строгая",
+      "explanation": "Épouvantablement sévère — «ужасающе строгая» (наречие + прилагательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "derrière d’énormes lunettes rondes",
+      "pronunciation": "дэрьэ́р дено́рм люнэ́т ро́̃д",
+      "translation": "за огромными круглыми очками,",
+      "explanation": "Derrière d’énormes lunettes rondes — «за огромными круглыми очками» (d’énormes — de перед прилагательным).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "descendues sur son nez,",
+      "pronunciation": "десандю́ сю́р со́̃ не́,",
+      "translation": "съехавшими на нос,",
+      "explanation": "Descendues sur son nez — «съехавшими на нос» (причастие, согласовано с lunettes).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "jusqu’à la lecture du journal",
+      "pronunciation": "жюска́ ла́ лэктю́р дю́ журна́ль",
+      "translation": "до чтения газеты,",
+      "explanation": "Jusqu’à la lecture du journal — «до чтения газеты».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qu’elle entreprenait, le soir,",
+      "pronunciation": "кэ́ль а̃трёпрёнэ́, лё́ суа́р,",
+      "translation": "за которую она бралась вечером,",
+      "explanation": "Qu’elle entreprenait, le soir — «за которую она бралась вечером» (entreprendre — «браться за»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "après avoir mis ses papillotes…",
+      "pronunciation": "апрэ́ авуа́р ми́ сэ́ папийо́т…",
+      "translation": "накрутив папильотки…",
+      "explanation": "Après avoir mis ses papillotes — «накрутив папильотки» (après avoir + причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et qu’elle ne poursuivait jamais,",
+      "pronunciation": "э́ кэ́ль нё́ пурсюивэ́ жамэ́,",
+      "translation": "и которую никогда не дочитывала,",
+      "explanation": "Et qu’elle ne poursuivait jamais — «и которую никогда не дочитывала» (ne… jamais — «никогда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "le sommeil venant toujours l’interrompre.",
+      "pronunciation": "лё́ сомэ́й вёна́̃ тужу́р лэ̃тэро́̃пр.",
+      "translation": "потому что сон всякий раз её прерывал.",
+      "explanation": "Le sommeil venant toujours l’interrompre — «так как сон всякий раз её прерывал» (venant — причастие настоящего времени, «приходя»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Dame Betty, d’une main rageuse,",
+      "pronunciation": "да́м бэти́, дю́н мэ̃́ ражё́з,",
+      "translation": "Дама Бетти яростной рукой",
+      "explanation": "D’une main rageuse — «яростной рукой» (d’une main — «рукой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "décrocha les volets clôturant la boutique – bonbons et jouets –",
+      "pronunciation": "декроша́ лэ́ волэ́ клютюра́̃ ла́ бути́к – бо̃бо́̃ э́ жуэ́ –",
+      "translation": "сняла ставни, закрывавшие лавку, — конфеты и игрушки, —",
+      "explanation": "Décrocha les volets clôturant la boutique — «сняла ставни, закрывавшие лавку» (clôturant — причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "qui appartenait à son maître, le très honorable M. Joé Lamp.",
+      "pronunciation": "ки́ апартёнэ́ а́ со́̃ мэ́тр, лё́ трэ́ онора́бль мёсьё́. жоэ́ ла́мп.",
+      "translation": "которая принадлежала её хозяину, достопочтенному господину Джо Лэмпу.",
+      "explanation": "Qui appartenait à son maître — «которая принадлежала её хозяину»; le très honorable M. Joé Lamp — «достопочтенный господин Джо Лэмп» (M. — monsieur).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accomplir": [
+      "ако̃пли́р",
+      "выполнять"
+    ],
+    "appartenait": [
+      "апартёнэ́",
+      "принадлежала"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; après avoir — после того как"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bible": [
+      "би́бль",
+      "Библия"
+    ],
+    "bonbons": [
+      "бо̃бо́̃",
+      "конфеты"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая; de bonne heure — рано"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "clôturant": [
+      "клютюра́̃",
+      "закрывающие"
+    ],
+    "d'années": [
+      "дане́",
+      "de + années; лет"
+    ],
+    "d'habitude": [
+      "дабитю́д",
+      "de + habitude; обычно"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'énormes": [
+      "дено́рм",
+      "de + énormes; огромных"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с; depuis deux jours — вот уже два дня"
+    ],
+    "derrière": [
+      "дэрьэ́р",
+      "позади, за"
+    ],
+    "descendue": [
+      "десандю́",
+      "спустившаяся"
+    ],
+    "descendues": [
+      "десандю́",
+      "спустившиеся"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "diligente": [
+      "дилижа́̃т",
+      "усердная"
+    ],
+    "diverses": [
+      "дивэ́рс",
+      "разные"
+    ],
+    "dizaine": [
+      "дизэ́н",
+      "десяток; une dizaine d’années — лет десять"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décrocha": [
+      "декроша́",
+      "снял(а)"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "entreprenait": [
+      "а̃трёпрёнэ́",
+      "начинала, принималась за"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала, совершала"
+    ],
+    "fixé": [
+      "фиксе́",
+      "установил(а)"
+    ],
+    "grognon": [
+      "гроньо́̃",
+      "ворчливая"
+    ],
+    "honorable": [
+      "онора́бль",
+      "достопочтенный"
+    ],
+    "humeur": [
+      "юмё́р",
+      "настроение"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; когда-либо"
+    ],
+    "jouets": [
+      "жуэ́",
+      "игрушки"
+    ],
+    "jour": [
+      "жу́р",
+      "день"
+    ],
+    "journal": [
+      "журна́ль",
+      "газета"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "jusqu'à": [
+      "жюска́",
+      "до"
+    ],
+    "l'horaire": [
+      "лорэ́р",
+      "l’ + horaire; расписание"
+    ],
+    "l'interrompre": [
+      "лэ̃тэро́̃пр",
+      "l’ + interrompre; прервать её"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lecture": [
+      "лэктю́р",
+      "чтение"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "levée": [
+      "лёве́",
+      "поднявшаяся; s’était levée — встала"
+    ],
+    "lunettes": [
+      "люнэ́т",
+      "очки"
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (M. — monsieur)"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "matin-là": [
+      "мате̃ла́",
+      "тем утром"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "minutieusement": [
+      "минюсьёзма́̃",
+      "тщательно"
+    ],
+    "mis": [
+      "ми́",
+      "надел(а), положил(а); причастие от mettre"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; au moins — по меньшей мере"
+    ],
+    "ménagère": [
+      "менажэ́р",
+      "домоправительница, хозяйка"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nez": [
+      "не́",
+      "нос"
+    ],
+    "opérations": [
+      "операсьо́̃",
+      "действия, дела"
+    ],
+    "papillotes": [
+      "папийо́т",
+      "папильотки (бумажки для завивки)"
+    ],
+    "perpétuellement": [
+      "пэрпетюэльма́̃",
+      "постоянно"
+    ],
+    "poursuivait": [
+      "пурсюивэ́",
+      "продолжала"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rageuse": [
+      "ражё́з",
+      "яростная"
+    ],
+    "retard": [
+      "рёта́р",
+      "опоздание; en retard — с опозданием"
+    ],
+    "rondes": [
+      "ро́̃д",
+      "круглые"
+    ],
+    "réglait": [
+      "реглэ́",
+      "регулировал"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; себе"
+    ],
+    "sainte": [
+      "сэ́̃т",
+      "святая"
+    ],
+    "ses": [
+      "сэ́",
+      "его, её (мн. ч.)"
+    ],
+    "soir": [
+      "суа́р",
+      "вечер"
+    ],
+    "sommeil": [
+      "сомэ́й",
+      "сон"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "sévère": [
+      "севэ́р",
+      "суровая, строгая"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "venant": [
+      "вёна́̃",
+      "приходя"
+    ],
+    "volets": [
+      "волэ́",
+      "ставни"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "épouvantablement": [
+      "епува̃таблёма́̃",
+      "ужасающе"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "ménagère",
+      "pronunciation": "менажэ́р",
+      "translation": "домоправительница",
+      "reversePrompt": "Домоправительница, хозяйка; существительное женского рода, единственное число.",
+      "reverseAnswer": "ménagère"
+    },
+    {
+      "original": "grognon",
+      "pronunciation": "гроньо́̃",
+      "translation": "ворчливая",
+      "reversePrompt": "Ворчливая, брюзгливая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "grognon"
+    },
+    {
+      "original": "minutieusement",
+      "pronunciation": "минюсьёзма́̃",
+      "translation": "тщательно",
+      "reversePrompt": "Тщательно, дотошно; наречие.",
+      "reverseAnswer": "minutieusement"
+    },
+    {
+      "original": "accomplir",
+      "pronunciation": "ако̃пли́р",
+      "translation": "выполнять",
+      "reversePrompt": "Выполнять, совершать; инфинитив.",
+      "reverseAnswer": "accomplir"
+    },
+    {
+      "original": "épouvantablement",
+      "pronunciation": "епува̃таблёма́̃",
+      "translation": "ужасающе",
+      "reversePrompt": "Ужасающе, жутко; наречие.",
+      "reverseAnswer": "épouvantablement"
+    },
+    {
+      "original": "lunettes",
+      "pronunciation": "люнэ́т",
+      "translation": "очки",
+      "reversePrompt": "Очки; существительное женского рода, множественное число.",
+      "reverseAnswer": "lunettes"
+    },
+    {
+      "original": "papillotes",
+      "pronunciation": "папийо́т",
+      "translation": "папильотки",
+      "reversePrompt": "Папильотки, бумажки для завивки; существительное женского рода, множественное число.",
+      "reverseAnswer": "papillotes"
+    },
+    {
+      "original": "décrocha",
+      "pronunciation": "декроша́",
+      "translation": "снял",
+      "reversePrompt": "Снял, отцепил; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "décrocha"
+    },
+    {
+      "original": "volets",
+      "pronunciation": "волэ́",
+      "translation": "ставни",
+      "reversePrompt": "Ставни; существительное мужского рода, множественное число.",
+      "reverseAnswer": "volets"
+    },
+    {
+      "original": "clôturant",
+      "pronunciation": "клютюра́̃",
+      "translation": "закрывающие",
+      "reversePrompt": "Закрывающие, ограждающие; причастие настоящего времени.",
+      "reverseAnswer": "clôturant"
+    }
+  ],
+  "editorialExceptions": []
+}
