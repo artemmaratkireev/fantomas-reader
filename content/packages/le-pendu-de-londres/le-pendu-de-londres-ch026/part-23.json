@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 23,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 19729,
+    "end": 20517
+  },
+  "connectionNotes": [
+    "du condamné Garrick.",
+    "Juve ne bronchait pas,",
+    "le détective lui expliquait :",
+    "— Il faut que je vous mette au courant, policeman,",
+    "Жюв молчит, но тревожится: если в Лондоне поняли, что «госпожа Гаррик» — это леди Белтэм, а возможно, и кто такой Гаррик на самом деле, то разоблачение Фантомаса погубит Фандора, потому что бандиты сочтут Жюва предателем. Шепард подзывает Жюва, чтобы объяснить положение дел."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve ne bronchait pas,",
+      "pronunciation": "жю́в нё́ бро̃шэ́ па́,",
+      "translation": "Жюв не шевелился,",
+      "explanation": "Juve ne bronchait pas — «Жюв не шевелился» (ne… pas; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "mais son inquiétude augmentait. Qu’était-il donc arrivé ?",
+      "pronunciation": "мэ́ со́̃ э̃кьетю́д огма̃тэ́. катэти́ль до́̃к ариве́ ?",
+      "translation": "но его тревога росла. Что же случилось?",
+      "explanation": "Son inquiétude augmentait — «его тревога росла»; Qu’était-il donc arrivé — «что же случилось» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et si l’on avait découvert",
+      "pronunciation": "э́ си́ ло́̃ авэ́ деку́вэр",
+      "translation": "И если обнаружили,",
+      "explanation": "Et si l’on avait découvert — «и если обнаружили» (plus-que-parfait после si).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que Mme Garrick et lady Beltham ne faisait qu’une,",
+      "pronunciation": "кё́ мада́м гари́к э́ лэ́ди бэльта́м нё́ фёзэ́ кю́н,",
+      "translation": "что госпожа Гаррик и леди Белтэм — одно лицо,",
+      "explanation": "Que Mme Garrick et lady Beltham ne faisait qu’une — «что госпожа Гаррик и леди Белтэм — одно лицо» (в оригинале единственное число faisait; ne… qu’une — «лишь одно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "s’était-on aperçu aussi",
+      "pronunciation": "сэтэто́̃ апэрсю́ оси́",
+      "translation": "заметили ли также,",
+      "explanation": "S’était-on aperçu aussi — «заметили ли также» (s’apercevoir que — «заметить, что»; on — неопределённое лицо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que le formidable bandit détenu",
+      "pronunciation": "кё́ лё́ формида́бль ба̃ди́ детню́",
+      "translation": "что грозный бандит, содержащийся",
+      "explanation": "Le formidable bandit détenu — «грозный бандит, содержащийся» (détenu — «содержащийся под стражей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "dans la prison sous le nom de Garrick",
+      "pronunciation": "да́̃ ла́ призо́̃ су́ лё́ но́̃ дё́ гари́к",
+      "translation": "в тюрьме под именем Гаррика,",
+      "explanation": "Dans la prison sous le nom de Garrick — «в тюрьме под именем Гаррика» (sous le nom de — «под именем»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "n’était autre que Fantômas ?",
+      "pronunciation": "нетэ́ о́тр кё́ фа̃тома́ ?",
+      "translation": "не кто иной, как Фантомас?",
+      "explanation": "N’était autre que Fantômas — «не кто иной, как Фантомас» (ne… autre que — «не кто иной, как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Or, chose extraordinaire,",
+      "pronunciation": "о́р, шо́з экстраординэ́р,",
+      "translation": "Но, как ни странно,",
+      "explanation": "Or, chose extraordinaire — «но, как ни странно» (or — «но, однако»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Juve, qui aurait été si satisfait",
+      "pronunciation": "жю́в, ки́ орэ́ ете́ си́ сатисфэ́",
+      "translation": "Жюв, который был бы так доволен",
+      "explanation": "Qui aurait été si satisfait — «который был бы так доволен» (прошедшее условное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "d’une telle solution quelque temps auparavant,",
+      "pronunciation": "дю́н тэ́ль солюсьо́̃ кэ́лкё та́̃ опарава́̃,",
+      "translation": "подобным исходом некоторое время назад,",
+      "explanation": "D’une telle solution quelque temps auparavant — «подобным исходом некоторое время назад».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "la redoutait à présent,",
+      "pronunciation": "ла́ рёдутэ́ а́ преза́̃,",
+      "translation": "теперь его страшился,",
+      "explanation": "La redoutait à présent — «теперь его страшился» (la — «её», т. е. solution; à présent — «теперь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "car il se disait :",
+      "pronunciation": "ка́р и́ль сё́ дизэ́ :",
+      "translation": "ибо говорил себе:",
+      "explanation": "Car il se disait — «ибо говорил себе» (se dire — «говорить себе»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Fantômas démasqué, lady Beltham arrêtée,",
+      "pronunciation": "— фа̃тома́ демаскэ́, лэ́ди бэльта́м арете́,",
+      "translation": "— Фантомас разоблачён, леди Белтэм арестована,",
+      "explanation": "Fantômas démasqué, lady Beltham arrêtée — «Фантомас разоблачён, леди Белтэм арестована» (причастия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "c’est le châtiment assuré",
+      "pronunciation": "сэ́ лё́ шатима́̃ асюре́",
+      "translation": "это верное наказание",
+      "explanation": "Le châtiment assuré — «верное наказание» (assuré — «гарантированный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pour les deux coupables,",
+      "pronunciation": "пу́р лэ́ дё́ купа́бль,",
+      "translation": "для обоих виновных,",
+      "explanation": "Pour les deux coupables — «для обоих виновных».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mais c’est aussi la perte certaine de Fandor,",
+      "pronunciation": "мэ́ сэ́ оси́ ла́ пэ́рт сэртэ́н дё́ фа̃до́р,",
+      "translation": "но это и верная гибель Фандора,",
+      "explanation": "La perte certaine de Fandor — «верная гибель Фандора» (perte — «потеря, гибель»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "car les bandits, convaincus que je les aurai trahis,",
+      "pronunciation": "ка́р лэ́ ба̃ди́, ко̃вэ̃ку́ кё́ жё́ лэ́ орэ́ трае́,",
+      "translation": "ведь бандиты, убеждённые, что я их предал,",
+      "explanation": "Convaincus que je les aurai trahis — «убеждённые, что я их предал» (aurai trahis — будущее предшествующее: «окажется, что я предал»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "se refuseront à tenir leurs promesses,",
+      "pronunciation": "сё́ рёфюзёро́̃ а́ тёни́р лё́р промэ́с,",
+      "translation": "откажутся сдержать свои обещания",
+      "explanation": "Se refuseront à tenir leurs promesses — «откажутся сдержать обещания» (будущее время; tenir une promesse — «сдержать обещание»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "à me dire ce qu’est devenu mon malheureux ami.",
+      "pronunciation": "а́ мё́ ди́р сё́ кэ́ дёвню́ мо̃́ малёрё́ ами́.",
+      "translation": "и сказать мне, что стало с моим несчастным другом.",
+      "explanation": "Ce qu’est devenu mon malheureux ami — «что стало с моим несчастным другом» (devenir — «становиться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Mais Shepard venait de l’appeler auprès de lui,",
+      "pronunciation": "мэ́ шэпа́р вёнэ́ дё́ лаплё́ опрэ́ дё́ люи́,",
+      "translation": "Но Шепард только что позвал его к себе,",
+      "explanation": "Mais Shepard venait de l’appeler — «но Шепард только что позвал его» (venir de + инфинитив — «только что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "le détective lui expliquait :",
+      "pronunciation": "лё́ детэкти́в люи́ эксплике́ :",
+      "translation": "сыщик объяснял ему:",
+      "explanation": "Le détective lui expliquait — «сыщик объяснял ему» (imparfait).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "aperçu": [
+      "апэрсю́",
+      "заметил(и)"
+    ],
+    "arrivé": [
+      "ариве́",
+      "прибывший; случившийся"
+    ],
+    "arrêtée": [
+      "арете́",
+      "арестована"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "augmentait": [
+      "огма̃тэ́",
+      "возрастала"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее"
+    ],
+    "auprès": [
+      "опрэ́",
+      "около; auprès de — рядом с, к"
+    ],
+    "aurai": [
+      "орэ́",
+      "буду иметь; je les aurai trahis — окажется, что я их предал"
+    ],
+    "aurait": [
+      "орэ́",
+      "имел бы"
+    ],
+    "aussi": [
+      "оси́",
+      "тоже; также"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait découvert — обнаружили"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "bandits": [
+      "ба̃ди́",
+      "бандиты"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bronchait": [
+      "бро̃шэ́",
+      "шевелился"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "certaine": [
+      "сэртэ́н",
+      "некая, определённая"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "châtiment": [
+      "шатима́̃",
+      "наказание"
+    ],
+    "convaincus": [
+      "ко̃вэ̃ку́",
+      "убеждённые"
+    ],
+    "coupables": [
+      "купа́бль",
+      "виновные"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "devenu": [
+      "дёвню́",
+      "стал, сделался"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "découvert": [
+      "деку́вэр",
+      "обнаружено"
+    ],
+    "démasqué": [
+      "демаскэ́",
+      "разоблачён"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "détenu": [
+      "детню́",
+      "содержащийся"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expliquait": [
+      "эксплике́",
+      "объяснял"
+    ],
+    "extraordinaire": [
+      "экстраординэ́р",
+      "необычайно"
+    ],
+    "faisait": [
+      "фёзэ́",
+      "делала; faisait passer pour — выдавала за"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "formidable": [
+      "формида́бль",
+      "грозный"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inquiétude": [
+      "э̃кьетю́д",
+      "тревога"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'appeler": [
+      "лаплё́",
+      "l’ + appeler; позвать его"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "me": [
+      "мё́",
+      "меня; себя (me tuer — убить себя)"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "mon": [
+      "мо̃́",
+      "мой"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "or": [
+      "о́р",
+      "но, итак"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "perte": [
+      "пэ́рт",
+      "гибель, потеря"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "promesses": [
+      "промэ́с",
+      "обещания"
+    ],
+    "présent": [
+      "преза́̃",
+      "настоящее; à présent — теперь"
+    ],
+    "qu'est": [
+      "кэ́",
+      "que + est; что есть"
+    ],
+    "qu'une": [
+      "кю́н",
+      "que + une; ne… qu’une — только одна"
+    ],
+    "qu'était-il": [
+      "катэти́ль",
+      "чем было; что было"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какой-то; quelque jour — когда-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "redoutait": [
+      "рёдутэ́",
+      "страшился"
+    ],
+    "refuseront": [
+      "рёфюзёро́̃",
+      "откажутся"
+    ],
+    "s'était-on": [
+      "сэтэто́̃",
+      "se + était + on; ли заметили"
+    ],
+    "satisfait": [
+      "сатисфэ́",
+      "довольный"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "solution": [
+      "солюсьо́̃",
+      "развязка, решение"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sous": [
+      "су́",
+      "под; sous le nom de — под именем"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая; comme telle — как таковую"
+    ],
+    "temps": [
+      "та́̃",
+      "время; il était temps — было самое время"
+    ],
+    "tenir": [
+      "тёни́р",
+      "держать; tenir leurs promesses — сдержать обещания"
+    ],
+    "trahis": [
+      "трае́",
+      "предали, предан"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait d’entendre — только что услышал"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bronchait",
+      "pronunciation": "бро̃шэ́",
+      "translation": "шевелился",
+      "reversePrompt": "Шевелился, пошевелился; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "bronchait"
+    },
+    {
+      "original": "inquiétude",
+      "pronunciation": "э̃кьетю́д",
+      "translation": "тревога",
+      "reversePrompt": "Тревога, беспокойство; существительное женского рода, единственное число.",
+      "reverseAnswer": "inquiétude"
+    },
+    {
+      "original": "aperçu",
+      "pronunciation": "апэрсю́",
+      "translation": "заметили",
+      "reversePrompt": "Заметили, увидели; причастие прошедшего времени.",
+      "reverseAnswer": "aperçu"
+    },
+    {
+      "original": "détenu",
+      "pronunciation": "детню́",
+      "translation": "содержащийся",
+      "reversePrompt": "Содержащийся под стражей; причастие мужского рода, единственное число.",
+      "reverseAnswer": "détenu"
+    },
+    {
+      "original": "redoutait",
+      "pronunciation": "рёдутэ́",
+      "translation": "страшился",
+      "reversePrompt": "Страшился, боялся; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "redoutait"
+    },
+    {
+      "original": "démasqué",
+      "pronunciation": "демаскэ́",
+      "translation": "разоблачён",
+      "reversePrompt": "Разоблачён; причастие мужского рода, единственное число.",
+      "reverseAnswer": "démasqué"
+    },
+    {
+      "original": "châtiment",
+      "pronunciation": "шатима́̃",
+      "translation": "наказание",
+      "reversePrompt": "Наказание; существительное мужского рода, единственное число.",
+      "reverseAnswer": "châtiment"
+    },
+    {
+      "original": "convaincus",
+      "pronunciation": "ко̃вэ̃ку́",
+      "translation": "убеждённые",
+      "reversePrompt": "Убеждённые; причастие мужского рода, множественное число.",
+      "reverseAnswer": "convaincus"
+    },
+    {
+      "original": "trahis",
+      "pronunciation": "трае́",
+      "translation": "предал",
+      "reversePrompt": "Предал; причастие прошедшего времени (с глаголом aurai).",
+      "reverseAnswer": "trahis"
+    },
+    {
+      "original": "refuseront",
+      "pronunciation": "рёфюзёро́̃",
+      "translation": "откажутся",
+      "reversePrompt": "Откажутся; глагол в будущем времени, третье лицо множественного числа.",
+      "reverseAnswer": "refuseront"
+    }
+  ],
+  "editorialExceptions": []
+}
