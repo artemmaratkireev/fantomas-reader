@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 20,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 17221,
+    "end": 18061
+  },
+  "connectionNotes": [
+    "au greffe de Pentonville où vous déclarerez vous appeler Mme Garrick…",
+    "Vers sept heures du matin,",
+    "que son mari ne l’a pas assassinée ?",
+    "— Mme Garrick… Mme Garrick… répéta le gardien chef",
+    "Около семи утра измученный Жюв приходит в канцелярию тюрьмы. Старший надзиратель удивляется, что он явился так рано, и напоминает, что завтра Гаррика повесят. Жюв загадочно предлагает представить, что появится новый факт: госпожа Гаррик решит явиться к правосудию, а это может доказать невиновность её мужа."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Vers sept heures du matin,",
+      "pronunciation": "вэ́р сэ́т ё́р дю́ матэ́̃,",
+      "translation": "Около семи часов утра,",
+      "explanation": "Vers sept heures du matin — «около семи часов утра» (vers — «около»).",
+      "sceneBreakBefore": true
+    },
+    {
+      "index": 2,
+      "original": "Juve, les traits tirés, le visage défait,",
+      "pronunciation": "жю́в, лэ́ трэ́ тире́, лё́ виза́ж дефэ́,",
+      "translation": "Жюв, с осунувшимися чертами, с изменившимся лицом,",
+      "explanation": "Les traits tirés, le visage défait — «с осунувшимися чертами, с изменившимся лицом» (абсолютная конструкция).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "en homme qui vient de passer une nuit blanche,",
+      "pronunciation": "а́̃ о́м ки́ вье́̃ дё́ пасе́ ю́н нюи́ бла́̃ш,",
+      "translation": "как человек, проведший бессонную ночь,",
+      "explanation": "En homme qui vient de passer une nuit blanche — «как человек, только что проведший бессонную ночь» (venir de + инфинитив — «только что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et de vivre l’émotion la plus intense de sa vie,",
+      "pronunciation": "э́ дё́ ви́вр лемосьо́̃ ла́ плю́ э̃та́̃с дё́ са́ ви́,",
+      "translation": "и переживший сильнейшее волнение в своей жизни,",
+      "explanation": "Vivre l’émotion la plus intense — «пережить сильнейшее волнение» (превосходная степень).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "se présentait au greffe de la prison.",
+      "pronunciation": "сё́ презата́̃ о́ гре́ф дё́ ла́ призо́̃.",
+      "translation": "явился в канцелярию тюрьмы.",
+      "explanation": "Se présentait au greffe — «явился в канцелярию» (imparfait, повествовательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Un gardien chef l’aperçut :",
+      "pronunciation": "э́̃ гардье́̃ шэ́ф лапэрсю́ :",
+      "translation": "Старший надзиратель заметил его:",
+      "explanation": "Un gardien chef l’aperçut — «старший надзиратель заметил его» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Ah, c’est vous déjà, « 416 ».",
+      "pronunciation": "— а́, сэ́ ву́ дежа́, « катрса̃сэ́з ».",
+      "translation": "— А, это вы уже, «416».",
+      "explanation": "C’est vous déjà — «это вы уже»; « 416 » — прозвище Жюва по номеру полисмена.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Peste, vous arrivez de bonne heure.",
+      "pronunciation": "пэ́ст, ву́ ариве́ дё́ бо́н ё́р.",
+      "translation": "Чёрт возьми, вы пришли рано.",
+      "explanation": "Peste — «чёрт возьми»; de bonne heure — «рано».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Je croyais que votre service",
+      "pronunciation": "жё́ круайе́ кё́ во́тр сэрви́с",
+      "translation": "Я думал, что ваша служба",
+      "explanation": "Je croyais que — «я думал, что» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "ne commençait qu’à neuf heures du matin.",
+      "pronunciation": "нё́ кома̃сэ́ ка́ нё́ф ё́р дю́ матэ́̃.",
+      "translation": "начинается только в девять утра.",
+      "explanation": "Ne commençait qu’à — «начинается только в» (ne… que — «только»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Hé, hé, c’est votre dernier jour de garde. On pend Garrick demain.",
+      "pronunciation": "е́, е́, сэ́ во́тр дэрнье́ жу́р дё́ га́рд. о́̃ па́̃ гари́к дёмэ́̃.",
+      "translation": "Хе-хе, это ваш последний день дежурства. Завтра вешают Гаррика.",
+      "explanation": "Hé, hé — междометие смешка; On pend Garrick demain — «завтра вешают Гаррика» (on — неопределённое лицо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Dans vingt-quatre heures, à l’heure qu’il est,",
+      "pronunciation": "да́̃ вэ̃ка́тр ё́р, а́ лё́р ки́ль э́,",
+      "translation": "Через двадцать четыре часа, в этот самый час,",
+      "explanation": "Dans vingt-quatre heures, à l’heure qu’il est — «через двадцать четыре часа, в этот самый час».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "son cadavre sera déjà froid…",
+      "pronunciation": "со́̃ када́вр сёра́ дежа́ фруа́…",
+      "translation": "его труп уже будет холодным…",
+      "explanation": "Sera déjà froid — «уже будет холодным» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— C’est à savoir, dit énigmatiquement le policier,",
+      "pronunciation": "— сэ́ а́ савуа́р, ди́ енигматикма́̃ лё́ полисье́,",
+      "translation": "— Это ещё как сказать, — загадочно сказал полицейский,",
+      "explanation": "C’est à savoir — «это ещё как сказать»; dit énigmatiquement le policier — «загадочно сказал полицейский».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "qu’à la prison,",
+      "pronunciation": "ка́ ла́ призо́̃,",
+      "translation": "которого в тюрьме",
+      "explanation": "Qu’à la prison — в тексте оригинала фраза продолжается придаточным: «которого в тюрьме…».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "on ne connaissait que sous le nom du policeman 416.",
+      "pronunciation": "о́̃ нё́ конэсэ́ кё́ су́ лё́ но́̃ дю́ полисма́н катрса̃сэ́з.",
+      "translation": "знали только под именем полисмена 416.",
+      "explanation": "On ne connaissait que sous le nom — «знали только под именем» (ne… que — «только»); так в оригинале, фраза сжата.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Que voulez-vous dire ?",
+      "pronunciation": "— кё́ вулеву́ ди́р ?",
+      "translation": "— Что вы хотите сказать?",
+      "explanation": "Que voulez-vous dire — «что вы хотите сказать» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Supposez qu’un fait nouveau survienne…",
+      "pronunciation": "— сюпозе́ кэ́̃ фэ́ нуво́ сюрвье́н…",
+      "translation": "— Предположите, что произойдёт нечто новое…",
+      "explanation": "Supposez qu’un fait nouveau survienne — «предположите, что произойдёт нечто новое» (survienne — сослагательное после supposer que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "que par exemple, Mme Garrick songe",
+      "pronunciation": "кё́ па́р эгза́̃пль, мада́м гари́к со́̃ж",
+      "translation": "что, например, госпожа Гаррик задумает",
+      "explanation": "Que par exemple — «что, например»; songe — «задумает» (songer à — «подумывать о том, чтобы»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "à se présenter devant la justice…",
+      "pronunciation": "а́ сё́ преза̃те́ дёва́̃ ла́ жюсти́с…",
+      "translation": "явиться перед судом…",
+      "explanation": "Se présenter devant la justice — «явиться перед судом».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ceci tendrait peut-être à prouver",
+      "pronunciation": "сёси́ та̃дрэ́ пётэ́тр а́ пруве́",
+      "translation": "это, пожалуй, послужило бы доказательством того,",
+      "explanation": "Ceci tendrait à prouver — «это послужило бы доказательством» (tendre à — «клониться к»; условное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que son mari ne l’a pas assassinée ?",
+      "pronunciation": "кё́ со́̃ мари́ нё́ ла́ па́ асасине́ ?",
+      "translation": "что её муж её не убивал?",
+      "explanation": "Ne l’a pas assassinée — «не убивал её» (passé composé с отрицанием).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "arrivez": [
+      "ариве́",
+      "приходите"
+    ],
+    "assassinée": [
+      "асасине́",
+      "убитая"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "blanche": [
+      "бла́̃ш",
+      "белая"
+    ],
+    "bonne": [
+      "бо́н",
+      "хорошая; de bonne heure — рано"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "ceci": [
+      "сёси́",
+      "это"
+    ],
+    "chef": [
+      "шэ́ф",
+      "старший"
+    ],
+    "commençait": [
+      "кома̃сэ́",
+      "начинал"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знала"
+    ],
+    "croyais": [
+      "круайе́",
+      "считал"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dit": [
+      "ди́",
+      "сказал(а)"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "défait": [
+      "дефэ́",
+      "изменившееся, осунувшееся"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exemple": [
+      "эгза́̃пль",
+      "пример"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; de ce fait — тем самым; un fait — факт; fait disparaître — заставил исчезнуть"
+    ],
+    "froid": [
+      "фруа́",
+      "холодный"
+    ],
+    "garde": [
+      "га́рд",
+      "дежурство, караул"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "greffe": [
+      "гре́ф",
+      "канцелярия (суда, тюрьмы)"
+    ],
+    "heure": [
+      "ё́р",
+      "час; à pareille heure — в тот же час"
+    ],
+    "heures": [
+      "ё́р",
+      "часы; trois heures — три часа"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "hé": [
+      "е́",
+      "эй, ну"
+    ],
+    "intense": [
+      "э̃та́̃с",
+      "сильное"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день; quelque jour — когда-нибудь"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие; faire justice — свершить правосудие"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'a": [
+      "ла́",
+      "l’ + a; её"
+    ],
+    "l'aperçut": [
+      "лапэрсю́",
+      "заметил"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'émotion": [
+      "лемосьо́̃",
+      "l’ + émotion; волнение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "mari": [
+      "мари́",
+      "муж"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "neuf": [
+      "нё́ф",
+      "девять"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый"
+    ],
+    "nuit": [
+      "нюи́",
+      "ночь"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; мы, люди (неопределённое)"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; par exemple — например"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "passer": [
+      "пасе́",
+      "провести; passer une nuit blanche — провести бессонную ночь"
+    ],
+    "pend": [
+      "па́̃",
+      "вешают"
+    ],
+    "peste": [
+      "пэ́ст",
+      "чёрт возьми (междометие)"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "может быть"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prouver": [
+      "пруве́",
+      "доказать"
+    ],
+    "présentait": [
+      "презата́̃",
+      "появлялся"
+    ],
+    "présenter": [
+      "преза̃те́",
+      "явиться"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; ne… que — только"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; ne… qu’à — только в"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sept": [
+      "сэ́т",
+      "семь"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "songe": [
+      "со́̃ж",
+      "задумает; songer à — подумывать о том, чтобы"
+    ],
+    "sous": [
+      "су́",
+      "под; sous le nom de — под именем"
+    ],
+    "supposez": [
+      "сюпозе́",
+      "предположите"
+    ],
+    "survienne": [
+      "сюрвье́н",
+      "случится"
+    ],
+    "tendrait": [
+      "та̃дрэ́",
+      "послужило бы; tendre à — клониться к"
+    ],
+    "tirés": [
+      "тире́",
+      "осунувшиеся"
+    ],
+    "traits": [
+      "трэ́",
+      "черты (лица)"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в сторону; vers sept heures — около семи часов"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vient": [
+      "вье́̃",
+      "приходит; vient de passer — только что провёл"
+    ],
+    "vingt-quatre": [
+      "вэ̃ка́тр",
+      "двадцать четыре"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "vivre": [
+      "ви́вр",
+      "пережить"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "voulez-vous": [
+      "вулеву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "énigmatiquement": [
+      "енигматикма́̃",
+      "загадочно"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "défait",
+      "pronunciation": "дефэ́",
+      "translation": "осунувшееся",
+      "reversePrompt": "Осунувшееся, изменившееся; причастие мужского рода, единственное число.",
+      "reverseAnswer": "défait"
+    },
+    {
+      "original": "l’aperçut",
+      "pronunciation": "лапэрсю́",
+      "translation": "заметил",
+      "reversePrompt": "Заметил; глагол в простом прошедшем времени, третье лицо единственного числа (с l’).",
+      "reverseAnswer": "l’aperçut"
+    },
+    {
+      "original": "croyais",
+      "pronunciation": "круайе́",
+      "translation": "считал",
+      "reversePrompt": "Считал, думал; глагол в имперфекте, первое лицо единственного числа.",
+      "reverseAnswer": "croyais"
+    },
+    {
+      "original": "énigmatiquement",
+      "pronunciation": "енигматикма́̃",
+      "translation": "загадочно",
+      "reversePrompt": "Загадочно; наречие.",
+      "reverseAnswer": "énigmatiquement"
+    },
+    {
+      "original": "Supposez",
+      "pronunciation": "сюпозе́",
+      "translation": "предположите",
+      "reversePrompt": "Предположите; глагол в повелительном наклонении, второе лицо множественного числа.",
+      "reverseAnswer": "Supposez"
+    },
+    {
+      "original": "survienne",
+      "pronunciation": "сюрвье́н",
+      "translation": "произойдёт",
+      "reversePrompt": "Произойдёт, наступит; глагол в сослагательном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "survienne"
+    },
+    {
+      "original": "songe",
+      "pronunciation": "со́̃ж",
+      "translation": "задумает",
+      "reversePrompt": "Задумается, подумывает; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "songe"
+    },
+    {
+      "original": "tendrait",
+      "pronunciation": "та̃дрэ́",
+      "translation": "склонилось бы",
+      "reversePrompt": "Послужило бы; глагол в условном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "tendrait"
+    },
+    {
+      "original": "intense",
+      "pronunciation": "э̃та́̃с",
+      "translation": "сильное",
+      "reversePrompt": "Сильное, интенсивное; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "intense"
+    },
+    {
+      "original": "Peste",
+      "pronunciation": "пэ́ст",
+      "translation": "чёрт возьми",
+      "reversePrompt": "Чёрт возьми; междометие.",
+      "reverseAnswer": "Peste"
+    }
+  ],
+  "editorialExceptions": []
+}
