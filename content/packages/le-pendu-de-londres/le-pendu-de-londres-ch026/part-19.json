@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 19,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 16503,
+    "end": 17220
+  },
+  "connectionNotes": [
+    "Soyez assurée que je veillerai à ce que Fantômas tienne sa parole…",
+    "— Et, interrogea lady Beltham,",
+    "au greffe de Pentonville où vous déclarerez vous appeler Mme Garrick…",
+    "Vers sept heures du matin",
+    "Леди Белтэм спрашивает, принимает ли Фантомас условия, и Жюв подтверждает. Она спокойно просит Жюва поверить её слову так же, как он верит слову Фантомаса, и готова подчиниться. Жюв называет срок: через три часа леди Белтэм должна явиться с ним в канцелярию тюрьмы Пентонвиль и объявить себя госпожой Гаррик."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Et, interrogea lady Beltham,",
+      "pronunciation": "— э́, э̃терожа́ лэ́ди бэльта́м,",
+      "translation": "— И, — спросила леди Белтэм, —",
+      "explanation": "Et, interrogea lady Beltham — «и, — спросила леди Белтэм» (вставное слово, passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "il accepte ces conventions ?",
+      "pronunciation": "и́ль акса́пт сэ́ ко̃ва̃сьо́̃ ?",
+      "translation": "он принимает эти условия?",
+      "explanation": "Il accepte ces conventions — «он принимает эти условия» (conventions — «договорённости»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Il les accepte, madame…",
+      "pronunciation": "— и́ль лэ́ акса́пт, мада́м…",
+      "translation": "— Он принимает их, мадам…",
+      "explanation": "Il les accepte — «он принимает их» (les — «их»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Lady Beltham se leva,",
+      "pronunciation": "лэ́ди бэльта́м сё́ лёва́,",
+      "translation": "Леди Белтэм встала,",
+      "explanation": "Se leva — «встала» (se lever, passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "son visage affectait désormais un calme imperturbable.",
+      "pronunciation": "со́̃ виза́ж афектэ́ дезормэ́ э́̃ ка́льм э̃пэртюрба́бль.",
+      "translation": "лицо её теперь выражало невозмутимое спокойствие.",
+      "explanation": "Affectait un calme imperturbable — «выражало невозмутимое спокойствие» (affecter — «принимать, выражать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Sur ses traits se peignaient",
+      "pronunciation": "сю́р сэ́ трэ́ сё́ пэнье́",
+      "translation": "на её чертах проступали",
+      "explanation": "Se peignaient — «проступали» (se peindre — «отражаться»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "les signes d’une froide résolution :",
+      "pronunciation": "лэ́ си́нь дю́н фруа́д резолюсьо́̃ :",
+      "translation": "признаки холодной решимости:",
+      "explanation": "Les signes d’une froide résolution — «признаки холодной решимости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Vous croyez à la parole de Fantômas, dit-elle,",
+      "pronunciation": "— ву́ круайе́ а́ ла́ паро́ль дё́ фа̃тома́, дитэ́ль,",
+      "translation": "— Вы верите слову Фантомаса, — сказала она, —",
+      "explanation": "Vous croyez à la parole — «вы верите слову» (croire à — «верить чему-либо»); dit-elle — «сказала она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "consentez-vous à croire",
+      "pronunciation": "ко̃са̃теву́ а́ круа́р",
+      "translation": "согласны ли вы поверить",
+      "explanation": "Consentez-vous à croire — «согласны ли вы поверить» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "à celle de lady Beltham ?…",
+      "pronunciation": "а́ сэ́ль дё́ лэ́ди бэльта́м ?…",
+      "translation": "слову леди Белтэм?…",
+      "explanation": "À celle de lady Beltham — «слову леди Белтэм» (celle — «та», здесь заменяет «parole»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Certes.",
+      "pronunciation": "— сэ́рт.",
+      "translation": "— Конечно.",
+      "explanation": "Certes — «конечно» (книжное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Monsieur Juve, poursuivit dès lors la grande dame,",
+      "pronunciation": "— мёсьё́ жю́в, пурсюиви́ дэ́ ло́р ла́ гра́̃д да́м,",
+      "translation": "— Господин Жюв, — продолжила тогда знатная дама, —",
+      "explanation": "Poursuivit dès lors la grande dame — «продолжила тогда знатная дама» (dès lors — «тогда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "dites-moi ce que je dois faire,",
+      "pronunciation": "дитму́а сё́ кё́ жё́ дуа́ фэ́р,",
+      "translation": "скажите мне, что я должна делать,",
+      "explanation": "Dites-moi ce que je dois faire — «скажите мне, что я должна делать» (повелительное; ce que — «то, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "je vous obéirai.",
+      "pronunciation": "жё́ ву́ обеире́.",
+      "translation": "я вам подчинюсь.",
+      "explanation": "Je vous obéirai — «я вам подчинюсь» (будущее время; obéir à — «подчиняться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Quand partons-nous ?",
+      "pronunciation": "ка́̃ парто̃ну́ ?",
+      "translation": "Когда мы отправляемся?",
+      "explanation": "Quand partons-nous — «когда мы отправляемся» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "À travers les rideaux mal joints,",
+      "pronunciation": "а́ трава́р лэ́ ридо́ ма́ль жуэ́̃,",
+      "translation": "Сквозь неплотно сомкнутые занавески",
+      "explanation": "À travers les rideaux mal joints — «сквозь неплотно сомкнутые занавески» (à travers — «сквозь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "paraissait l’aube.",
+      "pronunciation": "парэсэ́ ло́б.",
+      "translation": "показывался рассвет.",
+      "explanation": "Paraissait l’aube — «показывался рассвет» (инверсия: подлежащее после глагола).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Juve consulta sa montre :",
+      "pronunciation": "жю́в ко̃сюльта́ са́ мо̃́тр :",
+      "translation": "Жюв взглянул на часы:",
+      "explanation": "Consulta sa montre — «взглянул на часы» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Nous avons trois heures, dit-il,",
+      "pronunciation": "— ну́ аво́̃ труа́ ё́р, дити́ль,",
+      "translation": "— У нас три часа, — сказал он, —",
+      "explanation": "Nous avons trois heures — «у нас три часа»; dit-il — «сказал он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "trois heures encore au terme desquelles",
+      "pronunciation": "труа́ ё́р а̃ко́р о́ тэ́рм дэкэ́ль",
+      "translation": "три часа, по истечении которых",
+      "explanation": "Au terme desquelles — «по истечении которых» (au terme de — «по истечении»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "vous viendrez avec moi, madame,",
+      "pronunciation": "ву́ вье̃дре́ авэ́к муа́, мада́м,",
+      "translation": "вы приедете со мной, мадам,",
+      "explanation": "Vous viendrez avec moi — «вы приедете со мной» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "au greffe de Pentonville où vous déclarerez vous appeler Mme Garrick…",
+      "pronunciation": "о́ гре́ф дё́ па̃тонви́ль у́ ву́ декларере́ ву́ аплё́ мада́м гари́к…",
+      "translation": "в канцелярию Пентонвиля, где вы назоветесь госпожой Гаррик…",
+      "explanation": "Au greffe de Pentonville — «в канцелярию Пентонвиля» (Pentonville — тюрьма в Лондоне); vous déclarerez vous appeler — «вы заявите, что зовётесь».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accepte": [
+      "акса́пт",
+      "принимает"
+    ],
+    "affectait": [
+      "афектэ́",
+      "принимало; выражало"
+    ],
+    "appeler": [
+      "аплё́",
+      "называться"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "calme": [
+      "ка́льм",
+      "спокойствие"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; celle qui — та, которая"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "consentez-vous": [
+      "ко̃са̃теву́",
+      "согласны ли вы"
+    ],
+    "consulta": [
+      "ко̃сюльта́",
+      "взглянул на"
+    ],
+    "conventions": [
+      "ко̃ва̃сьо́̃",
+      "договорённости"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "croyez": [
+      "круайе́",
+      "верите"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "desquelles": [
+      "дэкэ́ль",
+      "по истечении которых"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "dites-moi": [
+      "дитму́а",
+      "скажите мне"
+    ],
+    "dois": [
+      "дуа́",
+      "должна; ce que je dois faire — что я должна делать"
+    ],
+    "dès": [
+      "дэ́",
+      "с; dès lors — с тех пор, тогда"
+    ],
+    "déclarerez": [
+      "декларере́",
+      "заявите"
+    ],
+    "désormais": [
+      "дезормэ́",
+      "отныне"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "froide": [
+      "фруа́д",
+      "холодная"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "greffe": [
+      "гре́ф",
+      "канцелярия (суда, тюрьмы)"
+    ],
+    "heures": [
+      "ё́р",
+      "часы; trois heures — три часа"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "imperturbable": [
+      "э̃пэртюрба́бль",
+      "невозмутимый"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросила"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joints": [
+      "жуэ́̃",
+      "сомкнутые"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'aube": [
+      "ло́б",
+      "l’ + aube; рассвет"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leva": [
+      "лёва́",
+      "поднялась; se lever — вставать"
+    ],
+    "lors": [
+      "ло́р",
+      "тогда"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо; mal joints — неплотно сомкнутые"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "montre": [
+      "мо̃́тр",
+      "часы"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "obéirai": [
+      "обеире́",
+      "подчинюсь"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "paraissait": [
+      "парэсэ́",
+      "показывалась; paraissait l’aube — занималась заря"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово (обещание)"
+    ],
+    "partons-nous": [
+      "парто̃ну́",
+      "отправляемся ли мы"
+    ],
+    "peignaient": [
+      "пэнье́",
+      "рисовались"
+    ],
+    "pentonville": [
+      "па̃тонви́ль",
+      "Пентонвиль"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжила"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "rideaux": [
+      "ридо́",
+      "занавески"
+    ],
+    "résolution": [
+      "резолюсьо́̃",
+      "решимость"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "ses": [
+      "сэ́",
+      "его; её (мн. ч.)"
+    ],
+    "signes": [
+      "си́нь",
+      "признаки"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "terme": [
+      "тэ́рм",
+      "конец, срок"
+    ],
+    "traits": [
+      "трэ́",
+      "черты (лица)"
+    ],
+    "travers": [
+      "трава́р",
+      "à travers — сквозь"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "viendrez": [
+      "вье̃дре́",
+      "придёте"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "imperturbable",
+      "pronunciation": "э̃пэртюрба́бль",
+      "translation": "невозмутимый",
+      "reversePrompt": "Невозмутимый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "imperturbable"
+    },
+    {
+      "original": "peignaient",
+      "pronunciation": "пэнье́",
+      "translation": "проступали",
+      "reversePrompt": "Отражались, проступали; возвратный глагол в имперфекте, третье лицо множественного числа.",
+      "reverseAnswer": "peignaient"
+    },
+    {
+      "original": "froide",
+      "pronunciation": "фруа́д",
+      "translation": "холодная",
+      "reversePrompt": "Холодная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "froide"
+    },
+    {
+      "original": "résolution",
+      "pronunciation": "резолюсьо́̃",
+      "translation": "решимость",
+      "reversePrompt": "Решимость, решение; существительное женского рода, единственное число.",
+      "reverseAnswer": "résolution"
+    },
+    {
+      "original": "consentez-vous",
+      "pronunciation": "ко̃са̃теву́",
+      "translation": "согласны",
+      "reversePrompt": "Согласны ли вы; глагол в настоящем времени, второе лицо множественного числа, с местоимением vous.",
+      "reverseAnswer": "consentez-vous"
+    },
+    {
+      "original": "rideaux",
+      "pronunciation": "ридо́",
+      "translation": "занавески",
+      "reversePrompt": "Занавески; существительное мужского рода, множественное число.",
+      "reverseAnswer": "rideaux"
+    },
+    {
+      "original": "joints",
+      "pronunciation": "жуэ́̃",
+      "translation": "сомкнутые",
+      "reversePrompt": "Сомкнутые; причастие мужского рода, множественное число.",
+      "reverseAnswer": "joints"
+    },
+    {
+      "original": "consulta",
+      "pronunciation": "ко̃сюльта́",
+      "translation": "взглянул",
+      "reversePrompt": "Взглянул, справился; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "consulta"
+    },
+    {
+      "original": "viendrez",
+      "pronunciation": "вье̃дре́",
+      "translation": "приедете",
+      "reversePrompt": "Приедете; глагол в будущем времени, второе лицо множественного числа.",
+      "reverseAnswer": "viendrez"
+    },
+    {
+      "original": "greffe",
+      "pronunciation": "гре́ф",
+      "translation": "канцелярия",
+      "reversePrompt": "Канцелярия суда или тюрьмы; существительное мужского рода, единственное число.",
+      "reverseAnswer": "greffe"
+    }
+  ],
+  "editorialExceptions": []
+}
