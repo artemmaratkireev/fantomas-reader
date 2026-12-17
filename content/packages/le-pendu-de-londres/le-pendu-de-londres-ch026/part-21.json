@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 21,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 18062,
+    "end": 18936
+  },
+  "connectionNotes": [
+    "que son mari ne l’a pas assassinée ?",
+    "— Mme Garrick… Mme Garrick… répéta le gardien chef,",
+    "de l’instruction du procès Garrick.",
+    "Juve salua et attendit",
+    "Надзиратель повторяет слова Жюва о госпоже Гаррик и сообщает, что есть новости: «госпожа Гаррик» оказалась не госпожой Гаррик. Не дав ему объяснить, Шепард зовёт Жюва в соседний кабинет, где уже находится коронер Тилпинг, ведший следствие по делу Гаррика."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Mme Garrick… Mme Garrick… répéta le gardien chef,",
+      "pronunciation": "— мада́м гари́к… мада́м гари́к… репета́ лё́ гардье́̃ шэ́ф,",
+      "translation": "— Госпожа Гаррик… госпожа Гаррик… — повторил старший надзиратель,",
+      "explanation": "Mme Garrick… répéta le gardien chef — «госпожа Гаррик… — повторил старший надзиратель» (passé simple, вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "en effet, l’événement serait peu ordinaire,",
+      "pronunciation": "а́̃ эфэ́, левэнема́̃ сёрэ́ пё́ ординэ́р,",
+      "translation": "действительно, событие было бы необычным,",
+      "explanation": "En effet — «действительно»; serait — условное наклонение от être.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "mais j’aime à croire qu’il ne se produira pas.",
+      "pronunciation": "мэ́ жэ́м а́ круа́р ки́ль нё́ сё́ продюира́ па́.",
+      "translation": "но я склонен думать, что оно не произойдёт.",
+      "explanation": "J’aime à croire que — «я склонен думать, что» (aimer à + инфинитив); ne se produira pas — «не произойдёт» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Et puis vous savez, policeman,",
+      "pronunciation": "э́ пюи́ ву́ саве́, полисма́н,",
+      "translation": "И потом, вы знаете, полисмен,",
+      "explanation": "Et puis vous savez — «и потом, вы знаете» (разговорная связка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "depuis deux jours, il y a du nouveau…",
+      "pronunciation": "дёпюи́ дё́ жу́р, и́ль и́ а́ дю́ нуво́…",
+      "translation": "вот уже два дня есть новости…",
+      "explanation": "Depuis deux jours — «вот уже два дня»; il y a du nouveau — «есть новости».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Vraiment, fit Juve, c’est-à-dire ?",
+      "pronunciation": "— врэма́̃, фи́ жю́в, сэтади́р ?",
+      "translation": "— В самом деле? — сказал Жюв. — То есть?",
+      "explanation": "Vraiment, fit Juve — «в самом деле, — сказал Жюв» (fit — passé simple от faire); c’est-à-dire — «то есть».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Il y a du nouveau en ce sens",
+      "pronunciation": "— и́ль и́ а́ дю́ нуво́ а́̃ сё́ са́̃с",
+      "translation": "— Новости в том смысле,",
+      "explanation": "Il y a du nouveau en ce sens que — «есть новости в том смысле, что» (en ce sens que — «в том смысле, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "que Mme Garrick n’est pas Mme Garrick…",
+      "pronunciation": "кё́ мада́м гари́к нэ́ па́ мада́м гари́к…",
+      "translation": "что госпожа Гаррик — не госпожа Гаррик…",
+      "explanation": "Mme Garrick n’est pas Mme Garrick — «госпожа Гаррик — не госпожа Гаррик» (парадокс: женщина называет себя ею).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Juve réprima un tressaillement.",
+      "pronunciation": "жю́в реприма́ э́̃ трэсайма́̃.",
+      "translation": "Жюв подавил вздрагивание.",
+      "explanation": "Réprima un tressaillement — «подавил вздрагивание» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Que signifiaient les déclarations de cet homme ?",
+      "pronunciation": "— кё́ синьифьэ́ лэ́ декларасьо́̃ дё́ сэ́т о́м ?",
+      "translation": "— Что означали слова этого человека?",
+      "explanation": "Que signifiaient les déclarations — «что означали заявления» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Le gardien s’arrêta soudain de parler,",
+      "pronunciation": "лё́ гардье́̃ сарэта́ суде́̃ дё́ парле́,",
+      "translation": "Надзиратель вдруг замолчал,",
+      "explanation": "S’arrêta soudain de parler — «вдруг перестал говорить» (s’arrêter de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "mais Juve allait être renseigné :",
+      "pronunciation": "мэ́ жю́в алэ́ э́тр ра̃сэнье́ :",
+      "translation": "но Жюв вот-вот должен был получить объяснение:",
+      "explanation": "Allait être renseigné — «должен был получить сведения» (aller + инфинитив — ближайшее будущее в прошедшем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Quelqu’un qui venait d’entendre le son de sa voix,",
+      "pronunciation": "кэлкэ́̃ ки́ вёнэ́ да̃та̃́др лё́ со́̃ дё́ са́ вуа́,",
+      "translation": "Кто-то, услышав его голос,",
+      "explanation": "Qui venait d’entendre — «который только что услышал» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "entrouvrant la porte d’un petit bureau voisin,",
+      "pronunciation": "а̃трувра́̃ ла́ по́рт дэ́̃ пёти́ бюро́ вуазэ̃́,",
+      "translation": "приоткрыв дверь соседнего небольшого кабинета,",
+      "explanation": "Entrouvrant la porte — «приоткрыв дверь» (причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "l’appelait : C’était Shepard.",
+      "pronunciation": "лаплэ́ : сетэ́ шэпа́р.",
+      "translation": "звал его: это был Шепард.",
+      "explanation": "L’appelait : C’était Shepard — «звал его: это был Шепард» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Policeman 416, disait le détective,",
+      "pronunciation": "— полисма́н катрса̃сэ́з, дизэ́ лё́ детэкти́в,",
+      "translation": "— Полисмен 416, — говорил сыщик, —",
+      "explanation": "Disait le détective — «говорил сыщик» (inversion после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "puisque vous êtes arrivé, venez donc avec nous.",
+      "pronunciation": "пюи́ск ву́ э́т ариве́, вёне́ до́̃к авэ́к ну́.",
+      "translation": "раз вы пришли, идите же с нами.",
+      "explanation": "Puisque vous êtes arrivé — «раз вы пришли» (puisque — «раз, поскольку»); venez donc — «идите же».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Intrigué, Juve s’était introduit dans la pièce",
+      "pronunciation": "э̃трига́, жю́в сетэ́ э̃тродюи́ да́̃ ла́ пье́с",
+      "translation": "Заинтригованный, Жюв вошёл в комнату,",
+      "explanation": "Intrigué — «заинтригованный» (причастие); s’était introduit — «вошёл» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "où l’appelait Shepard et où se trouvait déjà",
+      "pronunciation": "у́ лаплэ́ шэпа́р э́ у́ сё́ трувэ́ дежа́",
+      "translation": "где его звал Шепард и где уже находился",
+      "explanation": "Où l’appelait Shepard et où se trouvait déjà — «где его звал Шепард и где уже находился» (где повторяется).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "un magistrat, M. Tilping,",
+      "pronunciation": "э́̃ мажистра́, мёсьё́. тилпи́нг,",
+      "translation": "некий судья, господин Тилпинг,",
+      "explanation": "Un magistrat, M. Tilping — «судья, господин Тилпинг» (M. — monsieur).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "le coroner qui avait été chargé",
+      "pronunciation": "лё́ коронэ́р ки́ авэ́ ете́ шарже́",
+      "translation": "коронер, которому было поручено",
+      "explanation": "Le coroner qui avait été chargé — «коронер, которому было поручено» (plus-que-parfait, пассив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de l’instruction du procès Garrick.",
+      "pronunciation": "дё́ лэ̃стрюксьо́̃ дю́ просэ́ гари́к.",
+      "translation": "следствие по делу Гаррика.",
+      "explanation": "L’instruction du procès Garrick — «следствие по делу Гаррика» (instruction — «судебное следствие»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "a": [
+      "а́",
+      "имеет; il y a — есть; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "allait": [
+      "алэ́",
+      "собирался"
+    ],
+    "arrivé": [
+      "ариве́",
+      "прибывший"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait été chargé — было поручено"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bureau": [
+      "бюро́",
+      "кабинет"
+    ],
+    "c'est-à-dire": [
+      "сэтади́р",
+      "то есть"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "chargé": [
+      "шарже́",
+      "поручено; chargé de — которому поручено"
+    ],
+    "chef": [
+      "шэ́ф",
+      "старший"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "croire": [
+      "круа́р",
+      "верить"
+    ],
+    "d'entendre": [
+      "да̃та̃́др",
+      "de + entendre; услышать"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с; depuis deux jours — вот уже два дня"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "disait": [
+      "дизэ́",
+      "говорил"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclarations": [
+      "декларасьо́̃",
+      "заявления"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "entrouvrant": [
+      "а̃трувра́̃",
+      "приоткрывая"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fit": [
+      "фи́",
+      "сказал(а) (fit — passé simple от faire)"
+    ],
+    "gardien": [
+      "гардье́̃",
+      "надзиратель"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "intrigué": [
+      "э̃трига́",
+      "заинтригованный"
+    ],
+    "introduit": [
+      "э̃тродюи́",
+      "ввёл; s’était introduit — вошёл"
+    ],
+    "j'aime": [
+      "жэ́м",
+      "je + aime; люблю, склонен"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'appelait": [
+      "лаплэ́",
+      "l’ + appelait; звал его"
+    ],
+    "l'instruction": [
+      "лэ̃стрюксьо́̃",
+      "l’ + instruction; следствие"
+    ],
+    "l'événement": [
+      "левэнема́̃",
+      "l’ + événement; событие"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (M. — monsieur)"
+    ],
+    "magistrat": [
+      "мажистра́",
+      "судья, чиновник юстиции"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nouveau": [
+      "нуво́",
+      "новый"
+    ],
+    "ordinaire": [
+      "ординэ́р",
+      "обычное"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "pièce": [
+      "пье́с",
+      "комната"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "procès": [
+      "просэ́",
+      "процесс"
+    ],
+    "produira": [
+      "продюира́",
+      "произойдёт"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (je ne puis — я не могу); et puis — а потом"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "раз"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "renseigné": [
+      "ра̃сэнье́",
+      "осведомлён"
+    ],
+    "réprima": [
+      "реприма́",
+      "подавил"
+    ],
+    "répéta": [
+      "репета́",
+      "повторила"
+    ],
+    "s'arrêta": [
+      "сарэта́",
+      "остановился"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; вспомогательная форма (s’était introduit — вошёл)"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sens": [
+      "са́̃с",
+      "направление; en ce sens que — в том смысле, что"
+    ],
+    "serait": [
+      "сёрэ́",
+      "был бы"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "signifiaient": [
+      "синьифьэ́",
+      "означали"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "tilping": [
+      "тилпи́нг",
+      "Тилпинг"
+    ],
+    "tressaillement": [
+      "трэсайма́̃",
+      "вздрагивание"
+    ],
+    "trouvait": [
+      "трувэ́",
+      "находился"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait d’entendre — только что услышал"
+    ],
+    "venez": [
+      "вёне́",
+      "приходите; venez donc — идите же"
+    ],
+    "voisin": [
+      "вуазэ̃́",
+      "соседний"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vraiment": [
+      "врэма́̃",
+      "правда"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — есть, имеется"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ],
+    "êtes": [
+      "э́т",
+      "вы есть; vous êtes arrivé — вы пришли"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "réprima",
+      "pronunciation": "реприма́",
+      "translation": "подавил",
+      "reversePrompt": "Подавил; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "réprima"
+    },
+    {
+      "original": "tressaillement",
+      "pronunciation": "трэсайма́̃",
+      "translation": "вздрагивание",
+      "reversePrompt": "Вздрагивание; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tressaillement"
+    },
+    {
+      "original": "signifiaient",
+      "pronunciation": "синьифьэ́",
+      "translation": "означали",
+      "reversePrompt": "Означали; глагол в имперфекте, третье лицо множественного числа.",
+      "reverseAnswer": "signifiaient"
+    },
+    {
+      "original": "déclarations",
+      "pronunciation": "декларасьо́̃",
+      "translation": "заявления",
+      "reversePrompt": "Заявления; существительное женского рода, множественное число.",
+      "reverseAnswer": "déclarations"
+    },
+    {
+      "original": "renseigné",
+      "pronunciation": "ра̃сэнье́",
+      "translation": "осведомлён",
+      "reversePrompt": "Осведомлён; причастие мужского рода, единственное число.",
+      "reverseAnswer": "renseigné"
+    },
+    {
+      "original": "entrouvrant",
+      "pronunciation": "а̃трувра́̃",
+      "translation": "приоткрывая",
+      "reversePrompt": "Приоткрывая; причастие настоящего времени.",
+      "reverseAnswer": "entrouvrant"
+    },
+    {
+      "original": "Intrigué",
+      "pronunciation": "э̃трига́",
+      "translation": "заинтригованный",
+      "reversePrompt": "Заинтригованный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "Intrigué"
+    },
+    {
+      "original": "magistrat",
+      "pronunciation": "мажистра́",
+      "translation": "судья",
+      "reversePrompt": "Судья, магистрат; существительное мужского рода, единственное число.",
+      "reverseAnswer": "magistrat"
+    },
+    {
+      "original": "ordinaire",
+      "pronunciation": "ординэ́р",
+      "translation": "обычное",
+      "reversePrompt": "Обычное; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "ordinaire"
+    },
+    {
+      "original": "produira",
+      "pronunciation": "продюира́",
+      "translation": "произойдёт",
+      "reversePrompt": "Произойдёт; возвратный глагол в будущем времени, третье лицо единственного числа (se produire).",
+      "reverseAnswer": "produira"
+    }
+  ],
+  "editorialExceptions": []
+}

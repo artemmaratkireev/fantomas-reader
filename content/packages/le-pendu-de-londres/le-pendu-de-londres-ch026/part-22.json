@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 22,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 18937,
+    "end": 19728
+  },
+  "connectionNotes": [
+    "de l’instruction du procès Garrick.",
+    "Juve salua et attendit",
+    "du condamné Garrick.",
+    "Juve ne bronchait pas, mais son inquiétude augmentait.",
+    "Жюв кланяется и ждёт допроса. Коронер, не обращая на него внимания, говорит с Шепардом; в руках у него фотографии леди Белтэм, что сильно волнует Жюва. Коронер требует как можно скорее арестовать эту женщину, а Шепард обещает схватить любовницу Фантомаса и выяснить, почему она приказала убить Френча и хотела выдать себя за жену Гаррика."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Juve salua et attendit",
+      "pronunciation": "жю́в салюа́ э́ ата̃ди́",
+      "translation": "Жюв поклонился и ждал,",
+      "explanation": "Juve salua et attendit — «Жюв поклонился и ждал» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’on voulût bien l’interroger.",
+      "pronunciation": "ко́̃ вюлю́ бье́̃ лэ̃тероже́.",
+      "translation": "пока его соблаговолят допросить.",
+      "explanation": "Qu’on voulût bien l’interroger — «пока его соблаговолят допросить» (voulût — сослагательное прошедшее, книжное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Sans toutefois paraître se préoccuper de sa présence,",
+      "pronunciation": "са́̃ тутфуа́ парэ́тр сё́ преокюпе́ дё́ са́ преза́̃с,",
+      "translation": "Не обращая, впрочем, внимания на его присутствие,",
+      "explanation": "Sans toutefois paraître se préoccuper — «не показывая, впрочем, что занят» (sans + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "le coroner continuait sa conversation avec Shepard.",
+      "pronunciation": "лё́ коронэ́р ко̃тинюэ́ са́ ко̃вэрсасьо́̃ авэ́к шэпа́р.",
+      "translation": "коронер продолжал разговор с Шепардом.",
+      "explanation": "Continuait sa conversation — «продолжал разговор» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le magistrat tenait à la main",
+      "pronunciation": "лё́ мажистра́ тёнэ́ а́ ла́ мэ̃́",
+      "translation": "Судья держал в руке",
+      "explanation": "Tenait à la main — «держал в руке» (à la main — «в руке»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "plusieurs photographies,",
+      "pronunciation": "плюзьё́р фотографи́,",
+      "translation": "несколько фотографий,",
+      "explanation": "Plusieurs photographies — «несколько фотографий».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que Juve ne put apercevoir sans une vive émotion.",
+      "pronunciation": "кё́ жю́в нё́ пю́ апэрсёвуа́р са́̃ ю́н ви́в емосьо́̃.",
+      "translation": "которые Жюв не смог увидеть без сильного волнения.",
+      "explanation": "Ne put apercevoir sans une vive émotion — «не смог увидеть без сильного волнения» (put — passé simple от pouvoir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "C’étaient des portraits de lady Beltham.",
+      "pronunciation": "сетэ́ дэ́ портрэ́ дё́ лэ́ди бэльта́м.",
+      "translation": "Это были портреты леди Белтэм.",
+      "explanation": "C’étaient des portraits — «это были портреты» (множественное число: c’étaient).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Le coroner déclarait :",
+      "pronunciation": "лё́ коронэ́р декларэ́ :",
+      "translation": "Коронер заявлял:",
+      "explanation": "Déclarait — «заявлял» (вводит прямую речь).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— Shepard, il faut l’arrêter au plus tôt.",
+      "pronunciation": "— шэпа́р, и́ль фо́ ларэте́ о́ плю́ то́.",
+      "translation": "— Шепард, её надо арестовать как можно скорее.",
+      "explanation": "Il faut l’arrêter au plus tôt — «её надо арестовать как можно скорее» (au plus tôt — «как можно скорее»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Cette femme, nous assure-t-on, se cache en Angleterre.",
+      "pronunciation": "сэ́т фа́м, ну́ асюрто́̃, сё́ ка́ш а́̃ а̃глётэ́р.",
+      "translation": "Эта женщина, как нас уверяют, скрывается в Англии.",
+      "explanation": "Nous assure-t-on — «как нас уверяют» (on — неопределённое лицо; инверсия); se cache — «скрывается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Il est de notre devoir d’opérer sa capture.",
+      "pronunciation": "и́ль э́ дё́ но́тр дёвуа́р допере́ са́ каптю́р.",
+      "translation": "Наш долг — осуществить её поимку.",
+      "explanation": "Il est de notre devoir d’opérer — «наш долг — осуществить» (il est de + сущ. + de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Shepard opinait de la tête :",
+      "pronunciation": "шэпа́р опинэ́ дё́ ла́ тэ́т :",
+      "translation": "Шепард кивал головой:",
+      "explanation": "Opinait de la tête — «кивал головой» (opiner de la tête — «кивать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Vous pouvez être assuré, monsieur le coroner,",
+      "pronunciation": "— ву́ пуве́ э́тр асюре́, мёсьё́ лё́ коронэ́р,",
+      "translation": "— Можете быть уверены, господин коронер,",
+      "explanation": "Vous pouvez être assuré — «можете быть уверены».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "que nous allons faire l’impossible",
+      "pronunciation": "кё́ ну́ ало́̃ фэ́р лэ̃поси́бль",
+      "translation": "что мы сделаем всё невозможное,",
+      "explanation": "Que nous allons faire l’impossible — «что мы сделаем всё невозможное» (aller + инфинитив — ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pour nous saisir de lady Beltham…",
+      "pronunciation": "пу́р ну́ сэзи́р дё́ лэ́ди бэльта́м…",
+      "translation": "чтобы схватить леди Белтэм…",
+      "explanation": "Pour nous saisir de lady Beltham — «чтобы схватить леди Белтэм» (se saisir de — «схватить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ce qui nous permettra de savoir",
+      "pronunciation": "сё́ ки́ ну́ пэрмэтра́ дё́ савуа́р",
+      "translation": "что позволит нам узнать,",
+      "explanation": "Ce qui nous permettra de savoir — «что позволит нам узнать» (permettre de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "pourquoi la maîtresse de Fantômas",
+      "pronunciation": "пуркуа́ ла́ мэтрэ́с дё́ фа̃тома́",
+      "translation": "почему любовница Фантомаса",
+      "explanation": "La maîtresse de Fantômas — «любовница Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "a fait assassiner French",
+      "pronunciation": "а́ фэ́ асасине́ фрэ́нш",
+      "translation": "приказала убить Френча",
+      "explanation": "A fait assassiner French — «приказала убить Френча» (faire + инфинитив — «велеть сделать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et pourquoi elle voulait se faire passer",
+      "pronunciation": "э́ пуркуа́ э́ль вулэ́ сё́ фэ́р пасе́",
+      "translation": "и почему она хотела выдать себя",
+      "explanation": "Voulait se faire passer — «хотела выдать себя» (se faire passer pour — «выдавать себя за»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "pour l’épouse défunte",
+      "pronunciation": "пу́р лепу́з дефэ̃́т",
+      "translation": "за покойную жену",
+      "explanation": "L’épouse défunte — «покойная жена».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "du condamné Garrick.",
+      "pronunciation": "дю́ ко̃дане́ гари́к.",
+      "translation": "осуждённого Гаррика.",
+      "explanation": "Du condamné Garrick — «осуждённого Гаррика» (condamné — «осуждённый»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — есть; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "allons": [
+      "ало́̃",
+      "собираемся (aller)"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "apercevoir": [
+      "апэрсёвуа́р",
+      "заметить"
+    ],
+    "assassiner": [
+      "асасине́",
+      "убить"
+    ],
+    "assure-t-on": [
+      "асюрто́̃",
+      "уверяют"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "attendit": [
+      "ата̃ди́",
+      "подождал"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; voulût bien — соблаговолил бы"
+    ],
+    "c'étaient": [
+      "сетэ́",
+      "c’ + étaient; это были"
+    ],
+    "cache": [
+      "ка́ш",
+      "прячется"
+    ],
+    "capture": [
+      "каптю́р",
+      "поимка"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "continuait": [
+      "ко̃тинюэ́",
+      "продолжал"
+    ],
+    "conversation": [
+      "ко̃вэрсасьо́̃",
+      "разговор"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "d'opérer": [
+      "допере́",
+      "de + opérer; осуществить"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devoir": [
+      "дёвуа́р",
+      "долг"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclarait": [
+      "декларэ́",
+      "заявлял"
+    ],
+    "défunte": [
+      "дефэ̃́т",
+      "покойная"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire assassiner — приказать убить"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; de ce fait — тем самым; un fait — факт; fait disparaître — заставил исчезнуть"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "french": [
+      "фрэ́нш",
+      "Френч"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'arrêter": [
+      "ларэте́",
+      "l’ + arrêter; арестовать её"
+    ],
+    "l'impossible": [
+      "лэ̃поси́бль",
+      "l’ + impossible; невозможное"
+    ],
+    "l'interroger": [
+      "лэ̃тероже́",
+      "l’ + interroger; допросить его"
+    ],
+    "l'épouse": [
+      "лепу́з",
+      "l’ + épouse; супруга"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "magistrat": [
+      "мажистра́",
+      "судья, чиновник юстиции"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука; à la main — в руке"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "opinait": [
+      "опинэ́",
+      "кивал"
+    ],
+    "paraître": [
+      "парэ́тр",
+      "казаться, выглядеть"
+    ],
+    "passer": [
+      "пасе́",
+      "провести; se faire passer pour — выдавать себя за"
+    ],
+    "permettra": [
+      "пэрмэтра́",
+      "позволит"
+    ],
+    "photographies": [
+      "фотографи́",
+      "фотографии"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "portraits": [
+      "портрэ́",
+      "портреты"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pouvez": [
+      "пуве́",
+      "можете"
+    ],
+    "préoccuper": [
+      "преокюпе́",
+      "заботиться"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "put": [
+      "пю́",
+      "смог (passé simple от pouvoir)"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "saisir": [
+      "сэзи́р",
+      "схватить"
+    ],
+    "salua": [
+      "салюа́",
+      "поприветствовал"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "savoir": [
+      "савуа́р",
+      "узнать"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "держал"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "tôt": [
+      "то́",
+      "рано; au plus tôt — как можно скорее"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vive": [
+      "ви́в",
+      "живое, сильное"
+    ],
+    "voulait": [
+      "вулэ́",
+      "хотел"
+    ],
+    "voulût": [
+      "вюлю́",
+      "пожелал бы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "émotion": [
+      "емосьо́̃",
+      "волнение"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "voulût",
+      "pronunciation": "вюлю́",
+      "translation": "пожелал бы",
+      "reversePrompt": "Пожелал бы; глагол в сослагательном прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "voulût"
+    },
+    {
+      "original": "préoccuper",
+      "pronunciation": "преокюпе́",
+      "translation": "заботиться",
+      "reversePrompt": "Заботиться, озабочивать; возвратный инфинитив (se préoccuper).",
+      "reverseAnswer": "préoccuper"
+    },
+    {
+      "original": "apercevoir",
+      "pronunciation": "апэрсёвуа́р",
+      "translation": "заметить",
+      "reversePrompt": "Заметить, увидеть; инфинитив.",
+      "reverseAnswer": "apercevoir"
+    },
+    {
+      "original": "opinait",
+      "pronunciation": "опинэ́",
+      "translation": "кивал",
+      "reversePrompt": "Кивал; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "opinait"
+    },
+    {
+      "original": "d’opérer",
+      "pronunciation": "допере́",
+      "translation": "осуществить",
+      "reversePrompt": "Осуществить, произвести; инфинитив с d’.",
+      "reverseAnswer": "d’opérer"
+    },
+    {
+      "original": "permettra",
+      "pronunciation": "пэрмэтра́",
+      "translation": "позволит",
+      "reversePrompt": "Позволит; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "permettra"
+    },
+    {
+      "original": "assassiner",
+      "pronunciation": "асасине́",
+      "translation": "убить",
+      "reversePrompt": "Убить; инфинитив.",
+      "reverseAnswer": "assassiner"
+    },
+    {
+      "original": "défunte",
+      "pronunciation": "дефэ̃́т",
+      "translation": "покойная",
+      "reversePrompt": "Покойная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "défunte"
+    },
+    {
+      "original": "assure-t-on",
+      "pronunciation": "асюрто́̃",
+      "translation": "уверяют",
+      "reversePrompt": "Уверяют нас; глагол в настоящем времени с местоимением on и дефисом.",
+      "reverseAnswer": "assure-t-on"
+    },
+    {
+      "original": "saisir",
+      "pronunciation": "сэзи́р",
+      "translation": "схватить",
+      "reversePrompt": "Схватить; инфинитив.",
+      "reverseAnswer": "saisir"
+    }
+  ],
+  "editorialExceptions": []
+}
