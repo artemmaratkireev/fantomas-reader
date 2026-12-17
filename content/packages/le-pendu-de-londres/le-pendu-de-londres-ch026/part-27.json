@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 27,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 22628,
+    "end": 23495
+  },
+  "connectionNotes": [
+    "le couple des formidables criminels.",
+    "Lady Beltham amenée par lui, impatiente,",
+    "à la face du monde entier. »",
+    "Mais ces paroles, Juve ne les prononça pas…",
+    "Леди Белтэм нетерпеливо ждёт в карете, а Фантомас в камере не подозревает о решении Жюва. Положение идеально, но Жюв им не воспользуется. Совесть требует, чтобы он назвал леди Белтэм и сказал, что Гаррик — это Фантомас, и достаточно очной ставки, чтобы объявить это всему миру."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Lady Beltham amenée par lui, impatiente,",
+      "pronunciation": "лэ́ди бэльта́м амнэ́ па́р люи́, э̃пасья́̃т,",
+      "translation": "Леди Белтэм, привезённая им, нетерпеливая,",
+      "explanation": "Lady Beltham amenée par lui, impatiente — «леди Белтэм, привезённая им, нетерпеливая» (amenée — причастие женского рода).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "anxieuse de voir Fantômas,",
+      "pronunciation": "а̃ксьё́з дё́ вуа́р фа̃тома́,",
+      "translation": "жаждущая увидеть Фантомаса,",
+      "explanation": "Anxieuse de voir Fantômas — «жаждущая увидеть Фантомаса» (anxieux de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "l’attendait dans une voiture,",
+      "pronunciation": "латандэ́ да́̃ ю́н вуатю́р,",
+      "translation": "ждала его в карете,",
+      "explanation": "L’attendait dans une voiture — «ждала его в карете» (imparfait; l’ — «его»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "à quelques mètres de la porte de la prison.",
+      "pronunciation": "а́ кэ́лк мэ́тр дё́ ла́ по́рт дё́ ла́ призо́̃.",
+      "translation": "в нескольких метрах от двери тюрьмы.",
+      "explanation": "À quelques mètres de la porte de la prison — «в нескольких метрах от двери тюрьмы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "D’autre part, derrière les sombres murs de Pentonville,",
+      "pronunciation": "до́тр па́р, дэрьэ́р лэ́ со́̃бр мю́р дё́ па̃тонви́ль,",
+      "translation": "С другой стороны, за мрачными стенами Пентонвиля,",
+      "explanation": "D’autre part, derrière les sombres murs — «с другой стороны, за мрачными стенами» (d’autre part — «с другой стороны»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Fantômas, enfermé dans son cachot,",
+      "pronunciation": "фа̃тома́, а̃фэрме́ да́̃ со́̃ каше́,",
+      "translation": "Фантомас, запертый в камере,",
+      "explanation": "Fantômas, enfermé dans son cachot — «Фантомас, запертый в камере» (cachot — «карцер, камера»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "attendait sans s’en douter la décision de Juve…",
+      "pronunciation": "ата̃дэ́ са́̃ са́̃ дуте́ ла́ десизьо́̃ дё́ жю́в…",
+      "translation": "ждал, ни о чём не догадываясь, решения Жюва…",
+      "explanation": "Attendait sans s’en douter la décision de Juve — «ждал, не догадываясь, решения Жюва» (se douter de — «догадываться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Jamais la situation n’avait été meilleure,",
+      "pronunciation": "жамэ́ ла́ ситюасьо́̃ навэ́ ете́ мэйё́р,",
+      "translation": "Никогда положение не было лучше,",
+      "explanation": "Jamais la situation n’avait été meilleure — «никогда положение не было лучше» (plus-que-parfait; meilleure — сравнительная степень от bon).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et cependant Juve n’en profiterait pas.",
+      "pronunciation": "э́ сёпа̃да́̃ жю́в на́̃ профитрэ́ па́.",
+      "translation": "и всё же Жюв не воспользуется им.",
+      "explanation": "Et cependant Juve n’en profiterait pas — «и всё же Жюв не воспользуется этим» (profiterait — условное наклонение, будущее в прошедшем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Ah ! une terrible lutte se livrait en lui !",
+      "pronunciation": "а́ ! ю́н тэри́бль лю́т сё́ ливрэ́ а́̃ люи́ !",
+      "translation": "Ах! в нём шла жестокая борьба!",
+      "explanation": "Une terrible lutte se livrait en lui — «в нём шла жестокая борьба» (se livrer — «вестись»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Sa conscience lui commandait d’agir, lui dictait cette déclaration :",
+      "pronunciation": "са́ ко̃сья́̃с люи́ кома̃дэ́ дажи́р, люи́ диктэ́ сэ́т декларасьо́̃ :",
+      "translation": "Совесть велела ему действовать, диктовала такое заявление:",
+      "explanation": "Sa conscience lui commandait d’agir — «совесть велела ему действовать» (commander de — «велеть»; lui dictait — «диктовала ему»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "« Oui, cette femme dont vous avez",
+      "pronunciation": "« уи́, сэ́т фа́м до́̃ ву́ аве́",
+      "translation": "«Да, эта женщина, фотография которой",
+      "explanation": "Cette femme dont vous avez… la photographie — «эта женщина, фотография которой у вас» (dont — «чей, о которой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "sous les yeux la photographie,",
+      "pronunciation": "су́ лэ́ йё́ ла́ фотографи́,",
+      "translation": "у вас перед глазами,",
+      "explanation": "Sous les yeux — «перед глазами» (avoir sous les yeux — «иметь перед глазами»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "c’est bien lady Beltham, la maîtresse de Fantômas,",
+      "pronunciation": "сэ́ бье́̃ лэ́ди бэльта́м, ла́ мэтрэ́с дё́ фа̃тома́,",
+      "translation": "это действительно леди Белтэм, любовница Фантомаса,",
+      "explanation": "C’est bien lady Beltham — «это действительно леди Белтэм» (bien — усиление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et elle se trouve, ne soupçonnant rien,",
+      "pronunciation": "э́ э́ль сё́ тру́в, нё́ супсона́̃ рье́̃,",
+      "translation": "и она находится, ничего не подозревая,",
+      "explanation": "Ne soupçonnant rien — «ничего не подозревая» (причастие настоящего времени, ne… rien).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "à cent mètres d’ici.",
+      "pronunciation": "а́ са́̃ мэ́тр диси́.",
+      "translation": "в ста метрах отсюда.",
+      "explanation": "À cent mètres d’ici — «в ста метрах отсюда».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Quant à Garrick, que vous maintenez en prison,",
+      "pronunciation": "ка́̃ а́ гари́к, кё́ ву́ мэ̃тёне́ а́̃ призо́̃,",
+      "translation": "А что до Гаррика, которого вы держите в тюрьме,",
+      "explanation": "Quant à Garrick, que vous maintenez en prison — «что до Гаррика, которого вы держите в тюрьме» (quant à — «что касается»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que vous allez pendre demain matin, c’est Fantômas lui-même.",
+      "pronunciation": "кё́ ву́ але́ па́̃др дёмэ́̃ матэ́̃, сэ́ фа̃тома́ люимэ́м.",
+      "translation": "которого вы повесите завтра утром, то это сам Фантомас.",
+      "explanation": "Que vous allez pendre demain matin — «которого вы повесите завтра утром» (aller + инфинитив — ближайшее будущее); lui-même — «сам».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Il suffira d’un mot,",
+      "pronunciation": "и́ль сюфира́ дэ́̃ мо́,",
+      "translation": "Достаточно одного слова,",
+      "explanation": "Il suffira d’un mot — «достаточно одного слова» (suffire — «хватать», будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "d’une confrontation des deux bandits,",
+      "pronunciation": "дю́н ко̃фро̃тасьо́̃ дэ́ дё́ ба̃ди́,",
+      "translation": "очной ставки двух бандитов,",
+      "explanation": "Une confrontation des deux bandits — «очная ставка двух бандитов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "pour le proclamer",
+      "pronunciation": "пу́р лё́ прокламе́",
+      "translation": "чтобы объявить это",
+      "explanation": "Pour le proclamer — «чтобы объявить это» (le — «это»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à la face du monde entier. »",
+      "pronunciation": "а́ ла́ фа́с дю́ мо̃́д а̃тье́. »",
+      "translation": "всему миру. »",
+      "explanation": "À la face du monde entier — «всему миру» (à la face de — «перед лицом»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "allez": [
+      "але́",
+      "идёте; allez + инфинитив — собираетесь"
+    ],
+    "amenée": [
+      "амнэ́",
+      "приведённая"
+    ],
+    "anxieuse": [
+      "а̃ксьё́з",
+      "тревожная, жаждущая"
+    ],
+    "attendait": [
+      "ата̃дэ́",
+      "ждал"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "bandits": [
+      "ба̃ди́",
+      "бандиты"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; c’est bien — это именно"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "cachot": [
+      "каше́",
+      "карцер"
+    ],
+    "cent": [
+      "са́̃",
+      "сто"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "commandait": [
+      "кома̃дэ́",
+      "велела, приказывала"
+    ],
+    "confrontation": [
+      "ко̃фро̃тасьо́̃",
+      "очная ставка"
+    ],
+    "conscience": [
+      "ко̃сья́̃с",
+      "совесть"
+    ],
+    "d'agir": [
+      "дажи́р",
+      "de + agir; действовать"
+    ],
+    "d'autre": [
+      "до́тр",
+      "de + autre; d’autre part — с другой стороны"
+    ],
+    "d'ici": [
+      "диси́",
+      "de + ici; отсюда"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "derrière": [
+      "дэрьэ́р",
+      "позади, за"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dictait": [
+      "диктэ́",
+      "диктовала"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, которого; о котором"
+    ],
+    "douter": [
+      "дуте́",
+      "сомневаться; s’en douter — догадываться"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décision": [
+      "десизьо́̃",
+      "решение"
+    ],
+    "déclaration": [
+      "декларасьо́̃",
+      "заявление"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "enfermé": [
+      "а̃фэрме́",
+      "заперт"
+    ],
+    "entier": [
+      "а̃тье́",
+      "весь, целый"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "лицо; en face de — напротив"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impatiente": [
+      "э̃пасья́̃т",
+      "нетерпеливая"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; когда-либо"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'attendait": [
+      "латандэ́",
+      "l’ + attendait; ждал его"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "livrait": [
+      "ливрэ́",
+      "велась, шла"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "lui-même": [
+      "люимэ́м",
+      "он сам"
+    ],
+    "lutte": [
+      "лю́т",
+      "борьба"
+    ],
+    "maintenez": [
+      "мэ̃тёне́",
+      "содержите"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "meilleure": [
+      "мэйё́р",
+      "лучшая"
+    ],
+    "monde": [
+      "мо̃́д",
+      "мир; ce monde — этот свет"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "murs": [
+      "мю́р",
+      "стены"
+    ],
+    "mètres": [
+      "мэ́тр",
+      "метры"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "n'en": [
+      "на́̃",
+      "ne + en; не… об этом"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; par exemple — например"
+    ],
+    "part": [
+      "па́р",
+      "доля; d’autre part — с другой стороны"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "pendre": [
+      "па́̃др",
+      "повесить"
+    ],
+    "pentonville": [
+      "па̃тонви́ль",
+      "Пентонвиль"
+    ],
+    "photographie": [
+      "фотографи́",
+      "фотография"
+    ],
+    "porte": [
+      "по́рт",
+      "дверь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "proclamer": [
+      "прокламе́",
+      "провозгласить"
+    ],
+    "profiterait": [
+      "профитрэ́",
+      "воспользовался бы"
+    ],
+    "quant": [
+      "ка́̃",
+      "что до; quant à — что касается"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "situation": [
+      "ситюасьо́̃",
+      "положение"
+    ],
+    "sombres": [
+      "со́̃бр",
+      "мрачные"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "soupçonnant": [
+      "супсона́̃",
+      "подозревая"
+    ],
+    "sous": [
+      "су́",
+      "под; sous le nom de — под именем"
+    ],
+    "suffira": [
+      "сюфира́",
+      "хватит"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "trouve": [
+      "тру́в",
+      "находится; se trouver — находиться"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "voiture": [
+      "вуатю́р",
+      "экипаж"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "impatiente",
+      "pronunciation": "э̃пасья́̃т",
+      "translation": "нетерпеливая",
+      "reversePrompt": "Нетерпеливая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "impatiente"
+    },
+    {
+      "original": "anxieuse",
+      "pronunciation": "а̃ксьё́з",
+      "translation": "жаждущая",
+      "reversePrompt": "Тревожная, жаждущая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "anxieuse"
+    },
+    {
+      "original": "profiterait",
+      "pronunciation": "профитрэ́",
+      "translation": "воспользовался бы",
+      "reversePrompt": "Воспользовался бы; глагол в условном наклонении, третье лицо единственного числа.",
+      "reverseAnswer": "profiterait"
+    },
+    {
+      "original": "livrait",
+      "pronunciation": "ливрэ́",
+      "translation": "велась",
+      "reversePrompt": "Велась; возвратный глагол в имперфекте, третье лицо единственного числа (se livrer).",
+      "reverseAnswer": "livrait"
+    },
+    {
+      "original": "conscience",
+      "pronunciation": "ко̃сья́̃с",
+      "translation": "совесть",
+      "reversePrompt": "Совесть, сознание; существительное женского рода, единственное число.",
+      "reverseAnswer": "conscience"
+    },
+    {
+      "original": "dictait",
+      "pronunciation": "диктэ́",
+      "translation": "диктовала",
+      "reversePrompt": "Диктовала; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "dictait"
+    },
+    {
+      "original": "soupçonnant",
+      "pronunciation": "супсона́̃",
+      "translation": "подозревая",
+      "reversePrompt": "Подозревая; причастие настоящего времени.",
+      "reverseAnswer": "soupçonnant"
+    },
+    {
+      "original": "maintenez",
+      "pronunciation": "мэ̃тёне́",
+      "translation": "держите",
+      "reversePrompt": "Держите, содержите; глагол в настоящем времени, второе лицо множественного числа.",
+      "reverseAnswer": "maintenez"
+    },
+    {
+      "original": "pendre",
+      "pronunciation": "па́̃др",
+      "translation": "повесить",
+      "reversePrompt": "Повесить; инфинитив.",
+      "reverseAnswer": "pendre"
+    },
+    {
+      "original": "proclamer",
+      "pronunciation": "прокламе́",
+      "translation": "провозгласить",
+      "reversePrompt": "Провозгласить, объявить; инфинитив.",
+      "reverseAnswer": "proclamer"
+    }
+  ],
+  "editorialExceptions": []
+}
