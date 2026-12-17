@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 28,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 23496,
+    "end": 24203
+  },
+  "connectionNotes": [
+    "à la face du monde entier. »",
+    "Mais ces paroles,",
+    "Pour des raisons qui me sont personnelles, je désire résilier mes fonctions.",
+    "J’irai toutefois, jusqu’au bout",
+    "Жюв не произносит слов, к которым призывает его совесть: разоблачение чудовищ означало бы смертный приговор Фандору. Перед ужасной дилеммой он понимает, что ради спасения Фандора должен стать соучастником леди Белтэм и Фантомаса. Не выдавая волнения, он обращается к Шепарду и отказывается принять поручение, слоссылаясь на личные причины."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais ces paroles,",
+      "pronunciation": "мэ́ сэ́ паро́ль,",
+      "translation": "Но эти слова",
+      "explanation": "Mais ces paroles — «но эти слова» (paroles — «слова»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Juve ne les prononça pas…",
+      "pronunciation": "жю́в нё́ лэ́ проно̃са́ па́…",
+      "translation": "Жюв не произнёс…",
+      "explanation": "Juve ne les prononça pas — «Жюв не произнёс их» (passé simple; les — «их»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Parler ainsi,",
+      "pronunciation": "парле́ э̃си́,",
+      "translation": "Так говорить,",
+      "explanation": "Parler ainsi — «так говорить» (инфинитив как подлежащее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "provoquer la déchéance des monstres,",
+      "pronunciation": "провоке́ ла́ дешеа́̃с дэ́ мо́̃стр,",
+      "translation": "вызвать падение чудовищ —",
+      "explanation": "Provoquer la déchéance des monstres — «вызвать падение чудовищ» (déchéance — «падение, крах»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "c’était assurément signer",
+      "pronunciation": "сетэ́ асюрема́̃ синье́",
+      "translation": "это значило бы наверняка подписать",
+      "explanation": "C’était assurément signer — «это значило бы наверняка подписать» (c’était + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "l’arrêt de mort de Fandor,",
+      "pronunciation": "ларэ́ дё́ мо́р дё́ фа̃до́р,",
+      "translation": "смертный приговор Фандору,",
+      "explanation": "L’arrêt de mort de Fandor — «смертный приговор Фандору» (arrêt de mort — «смертный приговор»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "que Fantômas tenait à sa merci.",
+      "pronunciation": "кё́ фа̃тома́ тёнэ́ а́ са́ мэрси́.",
+      "translation": "которого Фантомас держал в своей власти.",
+      "explanation": "Que Fantômas tenait à sa merci — «которого Фантомас держал в своей власти» (à sa merci — «в чьей-то власти»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Ah ! l’effroyable dilemme.",
+      "pronunciation": "а́ ! лефруайа́бль дилэ́м.",
+      "translation": "Ах! ужасная дилемма.",
+      "explanation": "Ah ! l’effroyable dilemme — «ах, ужасная дилемма».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Il fallait commettre une iniquité",
+      "pronunciation": "и́ль фалэ́ комэ́тр ю́н иниките́",
+      "translation": "Приходилось совершить несправедливость,",
+      "explanation": "Il fallait commettre une iniquité — «приходилось совершить несправедливость» (il fallait — «надо было»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "pour en empêcher une autre.",
+      "pronunciation": "пу́р а́̃ а̃пеше́ ю́н о́тр.",
+      "translation": "чтобы предотвратить другую.",
+      "explanation": "Pour en empêcher une autre — «чтобы предотвратить другую» (en — «этим»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Juve, pour sauver Fandor,",
+      "pronunciation": "жю́в, пу́р сове́ фа̃до́р,",
+      "translation": "Жюву, чтобы спасти Фандора,",
+      "explanation": "Juve, pour sauver Fandor — «Жюву, чтобы спасти Фандора».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "devait devenir le complice",
+      "pronunciation": "дёвэ́ дёвни́р лё́ ко̃пли́с",
+      "translation": "приходилось стать соучастником",
+      "explanation": "Devait devenir le complice — «должен был стать соучастником» (devoir + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de lady Beltham et de Fantômas…",
+      "pronunciation": "дё́ лэ́ди бэльта́м э́ дё́ фа̃тома́…",
+      "translation": "леди Белтэм и Фантомаса…",
+      "explanation": "De lady Beltham et de Fantômas — «леди Белтэм и Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Sans qu’un muscle de son visage",
+      "pronunciation": "са́̃ кэ́̃ мю́скль дё́ со́̃ виза́ж",
+      "translation": "Ни один мускул на его лице",
+      "explanation": "Sans qu’un muscle de son visage — «ни один мускул на его лице» (sans que + сослагательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "n’ait tressaillit,",
+      "pronunciation": "нэ́ трэсайи́,",
+      "translation": "не дрогнул,",
+      "explanation": "N’ait tressaillit — «не дрогнул» (в оригинале форма tressaillit вместо tressailli).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Juve avait envisagé ces diverses hypothèses.",
+      "pronunciation": "жю́в авэ́ а̃визаже́ сэ́ дивэ́рс ипотэ́з.",
+      "translation": "Жюв обдумал все эти предположения.",
+      "explanation": "Juve avait envisagé ces diverses hypothèses — «Жюв обдумал все эти предположения» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Estimant qu’il fallait enfin répondre quelque chose,",
+      "pronunciation": "эстима́̃ ки́ль фалэ́ а̃фэ̃́ репо́̃др кэ́лкё шо́з,",
+      "translation": "Решив, что наконец надо что-то ответить,",
+      "explanation": "Estimant qu’il fallait enfin répondre quelque chose — «решив, что наконец надо что-то ответить» (причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "il se tourna vers Shepard :",
+      "pronunciation": "и́ль сё́ турна́ вэ́р шэпа́р :",
+      "translation": "он повернулся к Шепарду:",
+      "explanation": "Il se tourna vers Shepard — «он повернулся к Шепарду» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— M. le détective, déclara-t-il,",
+      "pronunciation": "— мёсьё́. лё́ детэкти́в, деклерати́ль,",
+      "translation": "— Господин сыщик, — заявил он, —",
+      "explanation": "M. le détective, déclara-t-il — «господин сыщик, — заявил он» (инверсия после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "je regrette de ne pouvoir accepter",
+      "pronunciation": "жё́ рёгрэ́т дё́ нё́ пувуа́р аксепте́",
+      "translation": "я сожалею, что не могу принять",
+      "explanation": "Je regrette de ne pouvoir accepter — «я сожалею, что не могу принять» (regretter de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "la mission que vous me confiez.",
+      "pronunciation": "ла́ мисьо́̃ кё́ ву́ мё́ ко̃фье́.",
+      "translation": "поручение, которое вы мне даёте.",
+      "explanation": "La mission que vous me confiez — «поручение, которое вы мне даёте» (confier — «поручать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Pour des raisons qui me sont personnelles, je désire résilier mes fonctions.",
+      "pronunciation": "пу́р дэ́ рэзо́̃ ки́ мё́ со̃́ пэрсонэ́ль, жё́ дези́р резилье́ мэ́ фо̃ксьо́̃.",
+      "translation": "По личным причинам я желаю сложить свои обязанности.",
+      "explanation": "Pour des raisons qui me sont personnelles, je désire résilier mes fonctions — «по личным причинам я желаю сложить свои обязанности» (résilier — «прекратить, расторгнуть»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "accepter": [
+      "аксепте́",
+      "согласиться"
+    ],
+    "ah": [
+      "а́",
+      "ах"
+    ],
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "assurément": [
+      "асюрема́̃",
+      "несомненно"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "avait": [
+      "авэ́",
+      "имел; avait envisagé — обдумал"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "commettre": [
+      "комэ́тр",
+      "совершить"
+    ],
+    "complice": [
+      "ко̃пли́с",
+      "соучастник"
+    ],
+    "confiez": [
+      "ко̃фье́",
+      "поручаете"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "devenir": [
+      "дёвни́р",
+      "стать"
+    ],
+    "dilemme": [
+      "дилэ́м",
+      "дилемма"
+    ],
+    "diverses": [
+      "дивэ́рс",
+      "разные"
+    ],
+    "déchéance": [
+      "дешеа́̃с",
+      "падение, крах"
+    ],
+    "déclara-t-il": [
+      "деклерати́ль",
+      "заявил он"
+    ],
+    "désire": [
+      "дези́р",
+      "желаю"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "empêcher": [
+      "а̃пеше́",
+      "помешать, предотвратить"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "enfin": [
+      "а̃фэ̃́",
+      "наконец"
+    ],
+    "envisagé": [
+      "а̃визаже́",
+      "рассмотрел"
+    ],
+    "estimant": [
+      "эстима́̃",
+      "полагая"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fallait": [
+      "фалэ́",
+      "нужно было; il fallait le sauver — надо было спасти"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fonctions": [
+      "фо̃ксьо́̃",
+      "должность, обязанности"
+    ],
+    "hypothèses": [
+      "ипотэ́з",
+      "предположения"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "iniquité": [
+      "иниките́",
+      "несправедливость"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'arrêt": [
+      "ларэ́",
+      "l’ + arrêt; приговор, остановка"
+    ],
+    "l'effroyable": [
+      "лефруайа́бль",
+      "l’ + effroyable; ужасный"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (M. — monsieur)"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "меня; себя (me tuer — убить себя)"
+    ],
+    "merci": [
+      "мэрси́",
+      "милость; à sa merci — в чьей-то власти"
+    ],
+    "mes": [
+      "мэ́",
+      "мои"
+    ],
+    "mission": [
+      "мисьо́̃",
+      "задание"
+    ],
+    "monstres": [
+      "мо́̃стр",
+      "чудовища"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть; мёртвый"
+    ],
+    "muscle": [
+      "мю́скль",
+      "мускул"
+    ],
+    "n'ait": [
+      "нэ́",
+      "ne + ait; (subj.) не имел бы"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "personnelles": [
+      "пэрсонэ́ль",
+      "личные"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pouvoir": [
+      "пувуа́р",
+      "мочь"
+    ],
+    "prononça": [
+      "проно̃са́",
+      "произнёс"
+    ],
+    "provoquer": [
+      "провоке́",
+      "вызвать"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; ne… que — только"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какой-то; quelque jour — когда-нибудь"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "raisons": [
+      "рэзо́̃",
+      "причины"
+    ],
+    "regrette": [
+      "рёгрэ́т",
+      "сожалею"
+    ],
+    "répondre": [
+      "репо́̃др",
+      "ответить"
+    ],
+    "résilier": [
+      "резилье́",
+      "расторгнуть, сложить"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "signer": [
+      "синье́",
+      "подписать"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sont": [
+      "со̃́",
+      "есть, суть (мн. ч.)"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "держал"
+    ],
+    "tourna": [
+      "турна́",
+      "повернулся"
+    ],
+    "tressaillit": [
+      "трэсайи́",
+      "вздрогнул"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в сторону; vers sept heures — около семи часов"
+    ],
+    "visage": [
+      "виза́ж",
+      "лицо"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "déchéance",
+      "pronunciation": "дешеа́̃с",
+      "translation": "падение",
+      "reversePrompt": "Падение, крах; существительное женского рода, единственное число.",
+      "reverseAnswer": "déchéance"
+    },
+    {
+      "original": "l’effroyable",
+      "pronunciation": "лефруайа́бль",
+      "translation": "ужасная",
+      "reversePrompt": "Ужасная, страшная; прилагательное с артиклем l’.",
+      "reverseAnswer": "l’effroyable"
+    },
+    {
+      "original": "iniquité",
+      "pronunciation": "иниките́",
+      "translation": "несправедливость",
+      "reversePrompt": "Несправедливость; существительное женского рода, единственное число.",
+      "reverseAnswer": "iniquité"
+    },
+    {
+      "original": "empêcher",
+      "pronunciation": "а̃пеше́",
+      "translation": "предотвратить",
+      "reversePrompt": "Предотвратить, помешать; инфинитив.",
+      "reverseAnswer": "empêcher"
+    },
+    {
+      "original": "tressaillit",
+      "pronunciation": "трэсайи́",
+      "translation": "вздрогнул",
+      "reversePrompt": "Вздрогнул; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tressaillit"
+    },
+    {
+      "original": "envisagé",
+      "pronunciation": "а̃визаже́",
+      "translation": "обдумал",
+      "reversePrompt": "Обдумал, рассмотрел; причастие прошедшего времени.",
+      "reverseAnswer": "envisagé"
+    },
+    {
+      "original": "Estimant",
+      "pronunciation": "эстима́̃",
+      "translation": "полагая",
+      "reversePrompt": "Полагая, решив; причастие настоящего времени.",
+      "reverseAnswer": "Estimant"
+    },
+    {
+      "original": "regrette",
+      "pronunciation": "рёгрэ́т",
+      "translation": "сожалею",
+      "reversePrompt": "Сожалею; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "regrette"
+    },
+    {
+      "original": "personnelles",
+      "pronunciation": "пэрсонэ́ль",
+      "translation": "личные",
+      "reversePrompt": "Личные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "personnelles"
+    },
+    {
+      "original": "résilier",
+      "pronunciation": "резилье́",
+      "translation": "расторгнуть",
+      "reversePrompt": "Расторгнуть, прекратить; инфинитив.",
+      "reverseAnswer": "résilier"
+    }
+  ],
+  "editorialExceptions": []
+}
