@@ -584,355 +584,348 @@ aurait
 был (причастие)
 ### Hint 46
 #### Source Form
-si
-#### Pronunciation
-си́
-#### Contextual Meaning
-если
-### Hint 47
-#### Source Form
 satisfait
 #### Pronunciation
 сатисфэ́
 #### Contextual Meaning
 довольный
-### Hint 48
+### Hint 47
 #### Source Form
 d’une
 #### Pronunciation
 дю́н
 #### Contextual Meaning
 de + une
-### Hint 49
+### Hint 48
 #### Source Form
 telle
 #### Pronunciation
 тэ́ль
 #### Contextual Meaning
 такая; comme telle — как таковую
-### Hint 50
+### Hint 49
 #### Source Form
 solution
 #### Pronunciation
 солюсьо́̃
 #### Contextual Meaning
 развязка, решение
-### Hint 51
+### Hint 50
 #### Source Form
 quelque
 #### Pronunciation
 кэ́лкё
 #### Contextual Meaning
 какой-то; quelque jour — когда-нибудь
-### Hint 52
+### Hint 51
 #### Source Form
 temps
 #### Pronunciation
 та́̃
 #### Contextual Meaning
 время; il était temps — было самое время
-### Hint 53
+### Hint 52
 #### Source Form
 auparavant
 #### Pronunciation
 опарава́̃
 #### Contextual Meaning
 ранее
-### Hint 54
+### Hint 53
 #### Source Form
 redoutait
 #### Pronunciation
 рёдутэ́
 #### Contextual Meaning
 страшился
-### Hint 55
+### Hint 54
 #### Source Form
 à
 #### Pronunciation
 а́
 #### Contextual Meaning
 к, в; à ce prix — такой ценой
-### Hint 56
+### Hint 55
 #### Source Form
 présent
 #### Pronunciation
 преза́̃
 #### Contextual Meaning
 настоящее; à présent — теперь
-### Hint 57
+### Hint 56
 #### Source Form
 car
 #### Pronunciation
 ка́р
 #### Contextual Meaning
 ибо
-### Hint 58
+### Hint 57
 #### Source Form
 il
 #### Pronunciation
 и́ль
 #### Contextual Meaning
 он
-### Hint 59
+### Hint 58
 #### Source Form
 se
 #### Pronunciation
 сё́
 #### Contextual Meaning
 себя; возвратная частица
-### Hint 60
+### Hint 59
 #### Source Form
 disait
 #### Pronunciation
 дизэ́
 #### Contextual Meaning
 говорил
-### Hint 61
+### Hint 60
 #### Source Form
 démasqué
 #### Pronunciation
 демаскэ́
 #### Contextual Meaning
 разоблачён
-### Hint 62
+### Hint 61
 #### Source Form
 arrêtée
 #### Pronunciation
 арете́
 #### Contextual Meaning
 арестована
-### Hint 63
+### Hint 62
 #### Source Form
 c’est
 #### Pronunciation
 сэ́
 #### Contextual Meaning
 c’ + est; это; c’est là — вот в чём
-### Hint 64
+### Hint 63
 #### Source Form
 châtiment
 #### Pronunciation
 шатима́̃
 #### Contextual Meaning
 наказание
-### Hint 65
+### Hint 64
 #### Source Form
 assuré
 #### Pronunciation
 асюре́
 #### Contextual Meaning
 уверенный
-### Hint 66
+### Hint 65
 #### Source Form
 pour
 #### Pronunciation
 пу́р
 #### Contextual Meaning
 чтобы; для
-### Hint 67
+### Hint 66
 #### Source Form
 les
 #### Pronunciation
 лэ́
 #### Contextual Meaning
 артикль мн. ч.
-### Hint 68
+### Hint 67
 #### Source Form
 deux
 #### Pronunciation
 дё́
 #### Contextual Meaning
 два
-### Hint 69
+### Hint 68
 #### Source Form
 coupables
 #### Pronunciation
 купа́бль
 #### Contextual Meaning
 виновные
-### Hint 70
+### Hint 69
 #### Source Form
 perte
 #### Pronunciation
 пэ́рт
 #### Contextual Meaning
 гибель, потеря
-### Hint 71
+### Hint 70
 #### Source Form
 certaine
 #### Pronunciation
 сэртэ́н
 #### Contextual Meaning
 некая, определённая
-### Hint 72
+### Hint 71
 #### Source Form
 Fandor
 #### Pronunciation
 фа̃до́р
 #### Contextual Meaning
 Фандор
-### Hint 73
+### Hint 72
 #### Source Form
 bandits
 #### Pronunciation
 ба̃ди́
 #### Contextual Meaning
 бандиты
-### Hint 74
+### Hint 73
 #### Source Form
 convaincus
 #### Pronunciation
 ко̃вэ̃ку́
 #### Contextual Meaning
 убеждённые
-### Hint 75
+### Hint 74
 #### Source Form
 je
 #### Pronunciation
 жё́
 #### Contextual Meaning
 я
-### Hint 76
+### Hint 75
 #### Source Form
 aurai
 #### Pronunciation
 орэ́
 #### Contextual Meaning
 буду иметь; je les aurai trahis — окажется, что я их предал
-### Hint 77
+### Hint 76
 #### Source Form
 trahis
 #### Pronunciation
 трае́
 #### Contextual Meaning
 предали, предан
-### Hint 78
+### Hint 77
 #### Source Form
 refuseront
 #### Pronunciation
 рёфюзёро́̃
 #### Contextual Meaning
 откажутся
-### Hint 79
+### Hint 78
 #### Source Form
 tenir
 #### Pronunciation
 тёни́р
 #### Contextual Meaning
 держать; tenir leurs promesses — сдержать обещания
-### Hint 80
+### Hint 79
 #### Source Form
 leurs
 #### Pronunciation
 лё́р
 #### Contextual Meaning
 их
-### Hint 81
+### Hint 80
 #### Source Form
 promesses
 #### Pronunciation
 промэ́с
 #### Contextual Meaning
 обещания
-### Hint 82
+### Hint 81
 #### Source Form
 me
 #### Pronunciation
 мё́
 #### Contextual Meaning
 меня; себя (me tuer — убить себя)
-### Hint 83
+### Hint 82
 #### Source Form
 dire
 #### Pronunciation
 ди́р
 #### Contextual Meaning
 сказать
-### Hint 84
+### Hint 83
 #### Source Form
 ce
 #### Pronunciation
 сё́
 #### Contextual Meaning
 это
-### Hint 85
+### Hint 84
 #### Source Form
 qu’est
 #### Pronunciation
 кэ́
 #### Contextual Meaning
 que + est; что есть
-### Hint 86
+### Hint 85
 #### Source Form
 devenu
 #### Pronunciation
 дёвню́
 #### Contextual Meaning
 стал, сделался
-### Hint 87
+### Hint 86
 #### Source Form
 mon
 #### Pronunciation
 мо̃́
 #### Contextual Meaning
 мой
-### Hint 88
+### Hint 87
 #### Source Form
 malheureux
 #### Pronunciation
 малёрё́
 #### Contextual Meaning
 несчастный
-### Hint 89
+### Hint 88
 #### Source Form
 ami
 #### Pronunciation
 ами́
 #### Contextual Meaning
 друг
-### Hint 90
+### Hint 89
 #### Source Form
 Shepard
 #### Pronunciation
 шэпа́р
 #### Contextual Meaning
 Шепард
-### Hint 91
+### Hint 90
 #### Source Form
 venait
 #### Pronunciation
 вёнэ́
 #### Contextual Meaning
 приходил; venait d’entendre — только что услышал
-### Hint 92
+### Hint 91
 #### Source Form
 l’appeler
 #### Pronunciation
 лаплё́
 #### Contextual Meaning
 l’ + appeler; позвать его
-### Hint 93
+### Hint 92
 #### Source Form
 auprès
 #### Pronunciation
 опрэ́
 #### Contextual Meaning
 около; auprès de — рядом с, к
-### Hint 94
+### Hint 93
 #### Source Form
 lui
 #### Pronunciation
 люи́
 #### Contextual Meaning
 ему; ей
-### Hint 95
+### Hint 94
 #### Source Form
 détective
 #### Pronunciation
 детэкти́в
 #### Contextual Meaning
 сыщик
-### Hint 96
+### Hint 95
 #### Source Form
 expliquait
 #### Pronunciation
