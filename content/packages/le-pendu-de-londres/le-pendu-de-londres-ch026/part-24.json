@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 24,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 20518,
+    "end": 21235
+  },
+  "connectionNotes": [
+    "le détective lui expliquait :",
+    "— Il faut que je vous mette au courant,",
+    "la maîtresse du formidable Fantômas.",
+    "On ignore qui est Fantômas,",
+    "Шепард вводит Жюва в курс дела: показывает фотографию леди Белтэм и объясняет, что по сообщениям из Франции, признаниям Бедо и новым показаниям Бомома женщина, выдающая себя за госпожу Гаррик, — на самом деле любовница Фантомаса."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Il faut que je vous mette au courant,",
+      "pronunciation": "— и́ль фо́ кё́ жё́ ву́ мэ́т о́ кура́̃,",
+      "translation": "— Я должен ввести вас в курс дела,",
+      "explanation": "Il faut que je vous mette au courant — «я должен ввести вас в курс» (il faut que + сослагательное: mette).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "policeman, des derniers événements,",
+      "pronunciation": "полисма́н, дэ́ дэрнье́ евэнема́̃,",
+      "translation": "полисмен, о последних событиях,",
+      "explanation": "Des derniers événements — «о последних событиях» (mettre au courant de — «ввести в курс»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "car nous allons avoir besoin de vous.",
+      "pronunciation": "ка́р ну́ ало́̃ авуа́р бёзуэ́̃ дё́ ву́.",
+      "translation": "ведь вы нам понадобитесь.",
+      "explanation": "Car nous allons avoir besoin de vous — «ведь вы нам понадобитесь» (avoir besoin de — «нуждаться в»; aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Voici la photographie d’une femme,",
+      "pronunciation": "вуаси́ ла́ фотографи́ дю́н фа́м,",
+      "translation": "Вот фотография одной женщины,",
+      "explanation": "Voici la photographie d’une femme — «вот фотография одной женщины».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "regardez-la bien.",
+      "pronunciation": "рёгардела́ бье́̃.",
+      "translation": "посмотрите на неё хорошенько.",
+      "explanation": "Regardez-la bien — «посмотрите на неё хорошенько» (повелительное, la — «её»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Shepard montrait à Juve",
+      "pronunciation": "шэпа́р мо̃трэ́ а́ жю́в",
+      "translation": "Шепард показывал Жюву",
+      "explanation": "Shepard montrait à Juve — «Шепард показывал Жюву» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "le portrait de lady Beltham.",
+      "pronunciation": "лё́ портрэ́ дё́ лэ́ди бэльта́м.",
+      "translation": "портрет леди Белтэм.",
+      "explanation": "Le portrait de lady Beltham — «портрет леди Белтэм».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Cette femme, continuait le détective,",
+      "pronunciation": "— сэ́т фа́м, ко̃тинюэ́ лё́ детэкти́в,",
+      "translation": "— Эта женщина, — продолжал сыщик, —",
+      "explanation": "Continuait le détective — «продолжал сыщик» (inversion после реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "nous avons cru un moment",
+      "pronunciation": "ну́ аво́̃ крю́ э́̃ мома́̃",
+      "translation": "мы какое-то время считали,",
+      "explanation": "Nous avons cru un moment — «мы какое-то время считали» (passé composé от croire).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que c’était Mme Garrick,",
+      "pronunciation": "кё́ сетэ́ мада́м гари́к,",
+      "translation": "что это госпожа Гаррик,",
+      "explanation": "Que c’était Mme Garrick — «что это госпожа Гаррик».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "mais nous avons appris",
+      "pronunciation": "мэ́ ну́ аво́̃ апри́",
+      "translation": "но мы узнали",
+      "explanation": "Mais nous avons appris — «но мы узнали» (appris — причастие от apprendre).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "par des communications venues de France,",
+      "pronunciation": "па́р дэ́ комюникасьо́̃ вёню́ дё́ фра́̃с,",
+      "translation": "из сообщений, пришедших из Франции,",
+      "explanation": "Des communications venues de France — «сообщения, пришедшие из Франции» (venues — причастие, женский род, мн. ч.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "par les aveux du Bedeau,",
+      "pronunciation": "па́р лэ́ авэ́ дю́ бёдо́,",
+      "translation": "из признаний Бедо,",
+      "explanation": "Les aveux du Bedeau — «признания Бедо» (le Bedeau — прозвище бандита).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "arrêté hier à Paris,",
+      "pronunciation": "арете́ йэ́р а́ пари́,",
+      "translation": "арестованного вчера в Париже,",
+      "explanation": "Arrêté hier à Paris — «арестованного вчера в Париже» (причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "par de nouvelles déclarations de Beaumôme,",
+      "pronunciation": "па́р дё́ нувэ́ль декларасьо́̃ дё́ бомо́м,",
+      "translation": "из новых заявлений Бомома,",
+      "explanation": "De nouvelles déclarations de Beaumôme — «новые заявления Бомома» (de перед прилагательным во мн. ч.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "incarcéré, grâce à vous,",
+      "pronunciation": "э̃карсере́, гра́с а́ ву́,",
+      "translation": "заключённого, благодаря вам, в тюрьму,",
+      "explanation": "Incarcéré, grâce à vous — «заключённого, благодаря вам, в тюрьму» (grâce à — «благодаря»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "par d’autres détails encore,",
+      "pronunciation": "па́р до́тр дета́й а̃ко́р,",
+      "translation": "и из других подробностей,",
+      "explanation": "Par d’autres détails encore — «и из других подробностей» (encore — «ещё, вдобавок»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que cette femme, qui prétend être Mme Garrick,",
+      "pronunciation": "кё́ сэ́т фа́м, ки́ прета́̃ э́тр мада́м гари́к,",
+      "translation": "что эта женщина, выдающая себя за госпожу Гаррик,",
+      "explanation": "Cette femme, qui prétend être Mme Garrick — «эта женщина, выдающая себя за госпожу Гаррик» (prétendre — «утверждать, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "sans doute pour dissimuler sa véritable personnalité,",
+      "pronunciation": "са́̃ ду́т пу́р дисимюле́ са́ верита́бль пэрсоналите́,",
+      "translation": "вероятно, чтобы скрыть свою настоящую личность,",
+      "explanation": "Sans doute pour dissimuler — «вероятно, чтобы скрыть» (sans doute — «вероятно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "n’est autre que lady Beltham,",
+      "pronunciation": "нэ́ о́тр кё́ лэ́ди бэльта́м,",
+      "translation": "не кто иной, как леди Белтэм,",
+      "explanation": "N’est autre que lady Beltham — «не кто иной, как леди Белтэм» (ne… autre que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "la maîtresse du sinistre bandit,",
+      "pronunciation": "ла́ мэтрэ́с дю́ сини́стр ба̃ди́,",
+      "translation": "любовница зловещего бандита,",
+      "explanation": "La maîtresse du sinistre bandit — «любовница зловещего бандита».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "la maîtresse du formidable Fantômas.",
+      "pronunciation": "ла́ мэтрэ́с дю́ формида́бль фа̃тома́.",
+      "translation": "любовница грозного Фантомаса.",
+      "explanation": "La maîtresse du formidable Fantômas — «любовница грозного Фантомаса» (повтор для усиления).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allons": [
+      "ало́̃",
+      "собираемся (aller)"
+    ],
+    "appris": [
+      "апри́",
+      "узнали"
+    ],
+    "arrêté": [
+      "арете́",
+      "арестованный"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "aveux": [
+      "авэ́",
+      "признания"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь; après avoir — после того как"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем"
+    ],
+    "bandit": [
+      "ба̃ди́",
+      "бандит"
+    ],
+    "beaumôme": [
+      "бомо́м",
+      "Бомом"
+    ],
+    "bedeau": [
+      "бёдо́",
+      "Бедо"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; avoir besoin de — нуждаться в"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; regardez bien — посмотрите хорошенько"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "communications": [
+      "комюникасьо́̃",
+      "сообщения"
+    ],
+    "continuait": [
+      "ко̃тинюэ́",
+      "продолжал"
+    ],
+    "courant": [
+      "кура́̃",
+      "курс; au courant — в курсе"
+    ],
+    "cru": [
+      "крю́",
+      "счёл, поверил"
+    ],
+    "d'autres": [
+      "до́тр",
+      "de + autres; других"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "derniers": [
+      "дэрнье́",
+      "последние"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dissimuler": [
+      "дисимюле́",
+      "скрыть"
+    ],
+    "doute": [
+      "ду́т",
+      "сомнение; sans doute — вероятно"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclarations": [
+      "декларасьо́̃",
+      "заявления"
+    ],
+    "détails": [
+      "дета́й",
+      "подробности"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "formidable": [
+      "формида́бль",
+      "грозный"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "grâce": [
+      "гра́с",
+      "благодаря"
+    ],
+    "hier": [
+      "йэ́р",
+      "вчера"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "incarcéré": [
+      "э̃карсере́",
+      "заключённый в тюрьму"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "mette": [
+      "мэ́т",
+      "поставлю; mette au courant — введу в курс"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "montrait": [
+      "мо̃трэ́",
+      "показывал"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "nouvelles": [
+      "нувэ́ль",
+      "вести, новости; de nouvelles — новые"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; par exemple — например"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "personnalité": [
+      "пэрсоналите́",
+      "личность"
+    ],
+    "photographie": [
+      "фотографи́",
+      "фотография"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "portrait": [
+      "портрэ́",
+      "портрет"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prétend": [
+      "прета́̃",
+      "утверждает"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "regardez-la": [
+      "рёгардела́",
+      "посмотрите на неё"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "venues": [
+      "вёню́",
+      "пришедшие"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "véritable": [
+      "верита́бль",
+      "настоящий"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "événements": [
+      "евэнема́̃",
+      "события"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "événements",
+      "pronunciation": "евэнема́̃",
+      "translation": "события",
+      "reversePrompt": "События; существительное мужского рода, множественное число.",
+      "reverseAnswer": "événements"
+    },
+    {
+      "original": "besoin",
+      "pronunciation": "бёзуэ́̃",
+      "translation": "потребность",
+      "reversePrompt": "Потребность, нужда; существительное мужского рода, единственное число.",
+      "reverseAnswer": "besoin"
+    },
+    {
+      "original": "montrait",
+      "pronunciation": "мо̃трэ́",
+      "translation": "показывал",
+      "reversePrompt": "Показывал; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "montrait"
+    },
+    {
+      "original": "aveux",
+      "pronunciation": "авэ́",
+      "translation": "признания",
+      "reversePrompt": "Признания; существительное мужского рода, множественное число.",
+      "reverseAnswer": "aveux"
+    },
+    {
+      "original": "incarcéré",
+      "pronunciation": "э̃карсере́",
+      "translation": "посаженного",
+      "reversePrompt": "Заключённого в тюрьму; причастие мужского рода, единственное число.",
+      "reverseAnswer": "incarcéré"
+    },
+    {
+      "original": "prétend",
+      "pronunciation": "прета́̃",
+      "translation": "утверждает",
+      "reversePrompt": "Утверждает, выдаёт себя; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "prétend"
+    },
+    {
+      "original": "personnalité",
+      "pronunciation": "пэрсоналите́",
+      "translation": "личность",
+      "reversePrompt": "Личность; существительное женского рода, единственное число.",
+      "reverseAnswer": "personnalité"
+    },
+    {
+      "original": "sinistre",
+      "pronunciation": "сини́стр",
+      "translation": "зловещий",
+      "reversePrompt": "Зловещий; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sinistre"
+    },
+    {
+      "original": "appris",
+      "pronunciation": "апри́",
+      "translation": "узнали",
+      "reversePrompt": "Узнали; причастие прошедшего времени.",
+      "reverseAnswer": "appris"
+    },
+    {
+      "original": "dissimuler",
+      "pronunciation": "дисимюле́",
+      "translation": "скрыть",
+      "reversePrompt": "Скрыть; инфинитив.",
+      "reverseAnswer": "dissimuler"
+    }
+  ],
+  "editorialExceptions": []
+}
