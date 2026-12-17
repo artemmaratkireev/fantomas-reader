@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 12461,
+    "end": 13247
+  },
+  "connectionNotes": [
+    "la grande dame semblait éperdue de terreur et d’anxiété.",
+    "Mais Juve très pondéré :",
+    "l’heure suprême a-t-elle donc sonné ?",
+    "Fantômas atteint-il enfin son but ? est-ce l’achèvement de ses crimes ?",
+    "Жюв спокойно называет Фантомаса. Леди Белтэм, подавленная, не понимает, и Жюв объясняет: он щадит её ради человека, которого Фантомас заставил исчезнуть и обещал вернуть, если Жюв найдёт её. Это Жером Фандор. Потрясённая, она восклицает, что роковой час, возможно, пробил."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais Juve très pondéré :",
+      "pronunciation": "мэ́ жю́в трэ́ по̃дере́ :",
+      "translation": "Но Жюв, очень уравновешенно:",
+      "explanation": "Mais Juve très pondéré — «но Жюв, очень уравновешенно» (pondéré — «рассудительный, уравновешенный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— De Fantômas…",
+      "pronunciation": "— дё́ фа̃тома́…",
+      "translation": "— От Фантомаса…",
+      "explanation": "De Fantômas — «от Фантомаса» (короткий ответ, de — источник).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— De Fantômas, répéta lady Beltham, accablée,",
+      "pronunciation": "— дё́ фа̃тома́, репета́ лэ́ди бэльта́м, акабле́,",
+      "translation": "— От Фантомаса, — повторила леди Белтэм, подавленная,",
+      "explanation": "Répéta lady Beltham — «повторила леди Белтэм» (passé simple, инверсия); accablée — «подавленная» (причастие женского рода).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "ne comprenant plus…",
+      "pronunciation": "нё́ ко̃прёна́̃ плю́…",
+      "translation": "уже ничего не понимая…",
+      "explanation": "Ne comprenant plus — «уже не понимая» (ne… plus — «больше не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Vous Juve, vous venez de la part de Fantômas ?",
+      "pronunciation": "ву́ жю́в, ву́ вёне́ дё́ ла́ па́р дё́ фа̃тома́ ?",
+      "translation": "Вы, Жюв, вы пришли от имени Фантомаса?",
+      "explanation": "De la part de — «от имени, со стороны».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Oui madame, et si je vous épargne,",
+      "pronunciation": "— уи́ мада́м, э́ си́ жё́ ву́ епа́рнь,",
+      "translation": "— Да, мадам, и если я вас щажу,",
+      "explanation": "Si je vous épargne — «если я вас щажу» (si + настоящее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "c’est parce que je veux sauver quelqu’un",
+      "pronunciation": "сэ́ па́рс кё́ жё́ вё́ сове́ кэлкэ́̃",
+      "translation": "это потому, что я хочу спасти человека,",
+      "explanation": "C’est parce que — «именно потому, что»; quelqu’un — «кто-то, человек».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "que Fantômas a fait disparaître.",
+      "pronunciation": "кё́ фа̃тома́ а́ фэ́ диспарэ́тр.",
+      "translation": "которого Фантомас заставил исчезнуть.",
+      "explanation": "Que Fantômas a fait disparaître — «которого Фантомас заставил исчезнуть» (faire disparaître — «заставить исчезнуть»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Quelqu’un qu’il m’a promis de retrouver",
+      "pronunciation": "кэлкэ́̃ ки́ль ма́ проми́ дё́ рётруве́",
+      "translation": "кого он обещал мне найти,",
+      "explanation": "Qu’il m’a promis de retrouver — «которого он обещал мне найти» (promettre de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "si de mon côté je vous retrouvais…",
+      "pronunciation": "си́ дё́ мо̃́ коте́ жё́ ву́ рётрувэ́…",
+      "translation": "если я, со своей стороны, найду вас…",
+      "explanation": "Si… je vous retrouvais — «если я вас найду» (si + imparfait в условии).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "— Ce quelqu’un, interrogea lady Beltham, c’est ?…",
+      "pronunciation": "— сё́ кэлкэ́̃, э̃терожа́ лэ́ди бэльта́м, сэ́ ?…",
+      "translation": "— Этот человек, — спросила леди Белтэм, — это?…",
+      "explanation": "Interrogea lady Beltham — «спросила леди Белтэм» (вставное слово); c’est ?… — незаконченный вопрос.",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— C’est celui que j’ai toujours considéré",
+      "pronunciation": "— сэ́ сёлюи́ кё́ же́ тужу́р ко̃сидере́",
+      "translation": "— Это тот, кого я всегда считал",
+      "explanation": "C’est celui que j’ai toujours considéré — «это тот, кого я всегда считал» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "comme le plus digne et le plus noble des amis,",
+      "pronunciation": "ко́м лё́ плю́ ди́нь э́ лё́ плю́ но́бль дэ́ ами́,",
+      "translation": "самым достойным и самым благородным из друзей,",
+      "explanation": "Le plus digne et le plus noble des amis — «самый достойный и самый благородный из друзей» (превосходная степень).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "c’est l’être que je chéris comme un fils…",
+      "pronunciation": "сэ́ лэ́тр кё́ жё́ шери́ ко́м э́̃ фи́с…",
+      "translation": "это существо, которого я люблю как сына…",
+      "explanation": "L’être que je chéris comme un fils — «существо, которого я люблю как сына».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "c’est Jérôme Fandor.",
+      "pronunciation": "сэ́ жеро́м фа̃до́р.",
+      "translation": "это Жером Фандор.",
+      "explanation": "C’est Jérôme Fandor — «это Жером Фандор» (имя названо).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Est-ce possible ? fit-elle,…",
+      "pronunciation": "— э́с поси́бль ? фитэ́ль,…",
+      "translation": "— Возможно ли? — произнесла она,…",
+      "explanation": "Est-ce possible — «возможно ли это» (инверсия); fit-elle — «произнесла она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Fantômas a fait disparaître Fandor…",
+      "pronunciation": "фа̃тома́ а́ фэ́ диспарэ́тр фа̃до́р…",
+      "translation": "Фантомас заставил исчезнуть Фандора…",
+      "explanation": "A fait disparaître Fandor — «заставил исчезнуть Фандора» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Il vous a promis de vous le rendre",
+      "pronunciation": "и́ль ву́ а́ проми́ дё́ ву́ лё́ ра̃́др",
+      "translation": "Он обещал вам вернуть его,",
+      "explanation": "Il vous a promis de vous le rendre — «он обещал вам вернуть его».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "si vous arriviez à me retrouver ?…",
+      "pronunciation": "си́ ву́ аривье́ а́ мё́ рётруве́ ?…",
+      "translation": "если вам удастся меня разыскать?…",
+      "explanation": "Si vous arriviez à me retrouver — «если вам удастся меня найти» (arriver à + инфинитив — «удаваться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— C’est cela même, madame…",
+      "pronunciation": "— сэ́ сёла́ мэ́м, мада́м…",
+      "translation": "— Именно так, мадам…",
+      "explanation": "C’est cela même — «именно так» (même усиливает cela).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mon Dieu, mon Dieu… s’écria lady Beltham,",
+      "pronunciation": "— мо̃́ дьё́, мо̃́ дьё́… секриа́ лэ́ди бэльта́м,",
+      "translation": "— Боже мой, Боже мой… — воскликнула леди Белтэм, —",
+      "explanation": "S’écria lady Beltham — «воскликнула леди Белтэм» (passé simple); mon Dieu — «Боже мой».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "l’heure suprême a-t-elle donc sonné ?",
+      "pronunciation": "лё́р сюпрэ́м атэ́ль до́̃к сонэ́ ?",
+      "translation": "неужели пробил роковой час?",
+      "explanation": "L’heure suprême a-t-elle sonné — «пробил ли роковой час» (инверсия); donc — «неужели».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "a-t-elle": [
+      "атэ́ль",
+      "ли она (a + elle)"
+    ],
+    "accablée": [
+      "акабле́",
+      "подавленная"
+    ],
+    "amis": [
+      "ами́",
+      "друзья"
+    ],
+    "arriviez": [
+      "аривье́",
+      "вам удастся (arriver à)"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот; celui de — тот, что у"
+    ],
+    "chéris": [
+      "шери́",
+      "люблю, дорожу"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comprenant": [
+      "ко̃прёна́̃",
+      "понимая"
+    ],
+    "considéré": [
+      "ко̃сидере́",
+      "считал"
+    ],
+    "côté": [
+      "коте́",
+      "сторона"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "digne": [
+      "ди́нь",
+      "достойный"
+    ],
+    "disparaître": [
+      "диспарэ́тр",
+      "исчезнуть"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "est-ce": [
+      "э́с",
+      "est-ce vous — это вы"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; fait disparaître — заставил исчезнуть"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fils": [
+      "фи́с",
+      "сын"
+    ],
+    "fit-elle": [
+      "фитэ́ль",
+      "сказала она (fit — сказала, passé simple от faire)"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "interrogea": [
+      "э̃терожа́",
+      "спросила"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "jérôme": [
+      "жеро́м",
+      "Жером"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'être": [
+      "лэ́тр",
+      "l’ + être; существо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "меня; мне"
+    ],
+    "mon": [
+      "мо̃́",
+      "мой"
+    ],
+    "même": [
+      "мэ́м",
+      "же, самый; c’est cela même — именно так"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "noble": [
+      "но́бль",
+      "благородный"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "parce": [
+      "па́рс",
+      "parce que — потому что"
+    ],
+    "part": [
+      "па́р",
+      "доля; de la part de — от имени, со стороны"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; non plus — тоже (не)"
+    ],
+    "pondéré": [
+      "по̃дере́",
+      "рассудительный, невозмутимый"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно"
+    ],
+    "promis": [
+      "проми́",
+      "обещал(а)"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelqu'un": [
+      "кэлкэ́̃",
+      "кто-то"
+    ],
+    "rendre": [
+      "ра̃́др",
+      "вернуть, отдать"
+    ],
+    "retrouvais": [
+      "рётрувэ́",
+      "нашёл бы снова (imparfait, условие)"
+    ],
+    "retrouver": [
+      "рётруве́",
+      "найти"
+    ],
+    "répéta": [
+      "репета́",
+      "повторила"
+    ],
+    "s'écria": [
+      "секриа́",
+      "воскликнула"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sonné": [
+      "сонэ́",
+      "прозвучал, пробил (l’heure a sonné — час пробил)"
+    ],
+    "suprême": [
+      "сюпрэ́м",
+      "последний, роковой; l’heure suprême — роковой час"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "venez": [
+      "вёне́",
+      "приходите; venez de — только что"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "épargne": [
+      "епа́рнь",
+      "щажу"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "pondéré",
+      "pronunciation": "по̃дере́",
+      "translation": "уравновешенный",
+      "reversePrompt": "Уравновешенный, рассудительный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "pondéré"
+    },
+    {
+      "original": "accablée",
+      "pronunciation": "акабле́",
+      "translation": "подавленная",
+      "reversePrompt": "Подавленная, сражённая; причастие женского рода, единственное число.",
+      "reverseAnswer": "accablée"
+    },
+    {
+      "original": "épargne",
+      "pronunciation": "епа́рнь",
+      "translation": "щажу",
+      "reversePrompt": "Щажу, берегу; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "épargne"
+    },
+    {
+      "original": "disparaître",
+      "pronunciation": "диспарэ́тр",
+      "translation": "исчезнуть",
+      "reversePrompt": "Исчезнуть; инфинитив.",
+      "reverseAnswer": "disparaître"
+    },
+    {
+      "original": "retrouvais",
+      "pronunciation": "рётрувэ́",
+      "translation": "нашёл",
+      "reversePrompt": "Нашёл бы снова; глагол в имперфекте, первое лицо единственного числа.",
+      "reverseAnswer": "retrouvais"
+    },
+    {
+      "original": "digne",
+      "pronunciation": "ди́нь",
+      "translation": "достойный",
+      "reversePrompt": "Достойный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "digne"
+    },
+    {
+      "original": "noble",
+      "pronunciation": "но́бль",
+      "translation": "благородный",
+      "reversePrompt": "Благородный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "noble"
+    },
+    {
+      "original": "chéris",
+      "pronunciation": "шери́",
+      "translation": "люблю",
+      "reversePrompt": "Люблю, дорожу; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "chéris"
+    },
+    {
+      "original": "arriviez",
+      "pronunciation": "аривье́",
+      "translation": "удастся",
+      "reversePrompt": "Вам удаётся; глагол в имперфекте, второе лицо множественного числа.",
+      "reverseAnswer": "arriviez"
+    },
+    {
+      "original": "suprême",
+      "pronunciation": "сюпрэ́м",
+      "translation": "роковой",
+      "reversePrompt": "Последний, роковой; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "suprême"
+    }
+  ],
+  "editorialExceptions": []
+}
