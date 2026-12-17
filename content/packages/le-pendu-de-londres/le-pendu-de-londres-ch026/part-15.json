@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 13248,
+    "end": 14056
+  },
+  "connectionNotes": [
+    "l’heure suprême a-t-elle donc sonné ?",
+    "Fantômas atteint-il enfin son but ?",
+    "il faut que je le sache.",
+    "— Fantômas vous le dira.",
+    "Леди Белтэм спрашивает, не приближается ли конец преступлений Фантомаса, и объясняет: у него есть страшная тайна, связанная с существом, которое когда-нибудь изменит его жизнь. Известие о том, что Фандор жив и удерживается заложником, говорит ей, что час раскрытия тайны близок. Жюв умоляет назвать место, но она, отчаявшись, отвечает, что не знает его, хотя должна узнать."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Fantômas atteint-il enfin son but ?",
+      "pronunciation": "фа̃тома́ атэ̃ти́ль а̃фэ̃́ со́̃ бю́т ?",
+      "translation": "Достиг ли наконец Фантомас своей цели?",
+      "explanation": "Atteint-il enfin son but — «достиг ли он наконец своей цели» (инверсия вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "est-ce l’achèvement de ses crimes ?",
+      "pronunciation": "э́с лашэвма́̃ дё́ сэ́ кри́м ?",
+      "translation": "не завершение ли это его преступлений?",
+      "explanation": "Est-ce l’achèvement de ses crimes — «не завершение ли это его преступлений».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "— Que voulez-vous dire ?… Parlez…",
+      "pronunciation": "— кё́ вулеву́ ди́р ?… парле́…",
+      "translation": "— Что вы хотите сказать?.. Говорите…",
+      "explanation": "Que voulez-vous dire — «что вы хотите сказать» (инверсия); parlez — «говорите».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Je vais tout vous dire :",
+      "pronunciation": "— жё́ вэ́ ту́ ву́ ди́р :",
+      "translation": "— Я вам всё скажу:",
+      "explanation": "Je vais tout vous dire — «я вам всё скажу» (aller + инфинитив — ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Fantômas a dans sa vie un secret…",
+      "pronunciation": "фа̃тома́ а́ да́̃ са́ ви́ э́̃ сёкрэ́…",
+      "translation": "у Фантомаса в жизни есть тайна…",
+      "explanation": "Fantômas a dans sa vie un secret — «у Фантомаса в жизни есть тайна».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "un secret terrible, un fait…",
+      "pronunciation": "э́̃ сёкрэ́ тэри́бль, э́̃ фэ́…",
+      "translation": "страшная тайна, факт…",
+      "explanation": "Un secret terrible, un fait — «страшная тайна, факт» (перечисление).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ou plutôt un être,",
+      "pronunciation": "у́ плюто́ э́̃ э́тр,",
+      "translation": "или, скорее, существо,",
+      "explanation": "Ou plutôt un être — «или, скорее, существо» (поправка к сказанному).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "dont l’intervention quelque jour modifiera entièrement son existence.",
+      "pronunciation": "до́̃ лэ̃тэрва̃сьо́̃ кэ́лкё жу́р модифиёра́ а̃тьерма́̃ со́̃ эгзиста́̃с.",
+      "translation": "вмешательство которого когда-нибудь полностью изменит его жизнь.",
+      "explanation": "Dont l’intervention… modifiera — «вмешательство которого… изменит» (будущее время); quelque jour — «когда-нибудь».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Quand devait sonner l’heure de la réhabilitation ?…",
+      "pronunciation": "ка́̃ дёвэ́ соне́ лё́р дё́ ла́ реабилитасьо́̃ ?…",
+      "translation": "Когда должен был пробить час реабилитации?..",
+      "explanation": "Devait sonner l’heure — «должен был пробить час» (devoir — «должен»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "je l’ignorais,",
+      "pronunciation": "жё́ линьорэ́,",
+      "translation": "я этого не знала,",
+      "explanation": "Je l’ignorais — «я этого не знала» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "mais voici que vous m’apprenez la capture de Fandor…",
+      "pronunciation": "мэ́ вуаси́ кё́ ву́ маприне́ ла́ каптю́р дё́ фа̃до́р…",
+      "translation": "но вот вы сообщаете мне о поимке Фандора…",
+      "explanation": "Voici que vous m’apprenez — «вот вы сообщаете мне» (voici que — «вот»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "de Fandor vivant, de Fandor conservé comme otage…",
+      "pronunciation": "дё́ фа̃до́р вива́̃, дё́ фа̃до́р ко̃сэрве́ ко́м ота́ж…",
+      "translation": "о Фандоре живом, о Фандоре, сохранённом как заложник…",
+      "explanation": "Fandor vivant… conservé comme otage — «Фандор живой… сохранённый как заложник».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Je sais dès lors que l’heure attendue",
+      "pronunciation": "жё́ сэ́ дэ́ ло́р кё́ лё́р ата̃дю́",
+      "translation": "С тех пор я знаю, что ожидаемый час,",
+      "explanation": "Dès lors — «с тех пор, отныне»; l’heure attendue — «ожидаемый час».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "où le secret de Fantômas sera révélé, approche.",
+      "pronunciation": "у́ лё́ сёкрэ́ дё́ фа̃тома́ сёра́ ревеле́, апро́ш.",
+      "translation": "когда тайна Фантомаса будет раскрыта, приближается.",
+      "explanation": "Où le secret… sera révélé — «когда тайна… будет раскрыта» (где = «когда» в значении времени); approche — «приближается».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Mais, supplia Juve,",
+      "pronunciation": "— мэ́, сюпплиа́ жю́в,",
+      "translation": "— Но, — взмолился Жюв, —",
+      "explanation": "Supplia Juve — «взмолился Жюв» (passé simple, вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "si vous savez, vous, madame, où est Fandor,",
+      "pronunciation": "си́ ву́ саве́, ву́, мада́м, у́ э́ фа̃до́р,",
+      "translation": "если вы знаете, вы, мадам, где Фандор,",
+      "explanation": "Si vous savez… où est Fandor — «если вы знаете, где Фандор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "dites-le moi… Où est-il ?",
+      "pronunciation": "дитлё́ муа́… у́ эти́ль ?",
+      "translation": "скажите мне… Где он?",
+      "explanation": "Dites-le moi — «скажите мне это» (повелительное); où est-il — «где он».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Lady Beltham hochai la tête,",
+      "pronunciation": "лэ́ди бэльта́м оше́ ла́ тэ́т,",
+      "translation": "Леди Белтэм покачала головой,",
+      "explanation": "Hochai la tête — «качала головой» (в оригинале «hochai» вместо «hocha» — опечатка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "se tordit les bras désespérément :",
+      "pronunciation": "сё́ торди́ лэ́ бра́ дезэсперема́̃ :",
+      "translation": "отчаянно заломила руки:",
+      "explanation": "Se tordit les bras — «заломила руки» (passé simple); désespérément — «отчаянно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Je ne le sais pas, je ne le sais pas…",
+      "pronunciation": "— жё́ нё́ лё́ сэ́ па́, жё́ нё́ лё́ сэ́ па́…",
+      "translation": "— Я не знаю, я не знаю…",
+      "explanation": "Je ne le sais pas — «я этого не знаю» (отрицание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "et cependant pour le sauver, pour vous sauver,",
+      "pronunciation": "э́ сёпа̃да́̃ пу́р лё́ сове́, пу́р ву́ сове́,",
+      "translation": "и всё же, чтобы спасти его, чтобы спасти вас,",
+      "explanation": "Pour le sauver, pour vous sauver — «чтобы спасти его, чтобы спасти вас» (pour + инфинитив — цель).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "il faut que je le sache.",
+      "pronunciation": "и́ль фо́ кё́ жё́ лё́ са́ш.",
+      "translation": "мне нужно это знать.",
+      "explanation": "Il faut que je le sache — «нужно, чтобы я это знала» (il faut que + subjonctif).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "approche": [
+      "апро́ш",
+      "приближается"
+    ],
+    "atteint-il": [
+      "атэ̃ти́ль",
+      "достигает ли он"
+    ],
+    "attendue": [
+      "ата̃дю́",
+      "ожидаемый"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "bras": [
+      "бра́",
+      "руки"
+    ],
+    "but": [
+      "бю́т",
+      "цель"
+    ],
+    "capture": [
+      "каптю́р",
+      "поимка"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "conservé": [
+      "ко̃сэрве́",
+      "сохранённый"
+    ],
+    "crimes": [
+      "кри́м",
+      "преступления"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должен был"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dites-le": [
+      "дитлё́",
+      "скажите это"
+    ],
+    "dont": [
+      "до́̃",
+      "которого"
+    ],
+    "dès": [
+      "дэ́",
+      "с; dès lors — с тех пор, тогда"
+    ],
+    "désespérément": [
+      "дезэсперема́̃",
+      "отчаянно"
+    ],
+    "enfin": [
+      "а̃фэ̃́",
+      "наконец"
+    ],
+    "entièrement": [
+      "а̃тьерма́̃",
+      "полностью"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "est-ce": [
+      "э́с",
+      "est-ce vous — это вы"
+    ],
+    "est-il": [
+      "эти́ль",
+      "где он (est-il)"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "existence": [
+      "эгзиста́̃с",
+      "жизнь, существование"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; un fait — факт; fait disparaître — заставил исчезнуть"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "hochai": [
+      "оше́",
+      "качала (hochai вместо hocha — ошибка оригинала)"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день; quelque jour — когда-нибудь"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'achèvement": [
+      "лашэвма́̃",
+      "l’ + achèvement; завершение"
+    ],
+    "l'heure": [
+      "лё́р",
+      "l’ + heure; час"
+    ],
+    "l'ignorais": [
+      "линьорэ́",
+      "l’ + ignorais; я не знал этого"
+    ],
+    "l'intervention": [
+      "лэ̃тэрва̃сьо́̃",
+      "l’ + intervention; вмешательство"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lors": [
+      "ло́р",
+      "тогда"
+    ],
+    "m'apprenez": [
+      "маприне́",
+      "сообщаете мне"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "modifiera": [
+      "модифиёра́",
+      "изменит"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "otage": [
+      "ота́ж",
+      "заложник"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "parlez": [
+      "парле́",
+      "говорите"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "quand": [
+      "ка́̃",
+      "когда"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelque": [
+      "кэ́лкё",
+      "какой-то; quelque jour — когда-нибудь"
+    ],
+    "réhabilitation": [
+      "реабилитасьо́̃",
+      "реабилитация"
+    ],
+    "révélé": [
+      "ревеле́",
+      "раскрыта"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sache": [
+      "са́ш",
+      "знал(а); il faut que je le sache — мне нужно это знать"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sauver": [
+      "сове́",
+      "спасти"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "secret": [
+      "сёкрэ́",
+      "тайна"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "ses": [
+      "сэ́",
+      "его; её (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "son": [
+      "со́̃",
+      "его; её"
+    ],
+    "sonner": [
+      "соне́",
+      "пробить"
+    ],
+    "supplia": [
+      "сюпплиа́",
+      "взмолился"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "tordit": [
+      "торди́",
+      "заломила"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vais": [
+      "вэ́",
+      "иду; je vais dire — сейчас скажу"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vivant": [
+      "вива́̃",
+      "живой"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "voulez-vous": [
+      "вулеву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "l’achèvement",
+      "pronunciation": "лашэвма́̃",
+      "translation": "завершение",
+      "reversePrompt": "Завершение, конец; существительное мужского рода, единственное число (с артиклем l’).",
+      "reverseAnswer": "l’achèvement"
+    },
+    {
+      "original": "réhabilitation",
+      "pronunciation": "реабилитасьо́̃",
+      "translation": "реабилитация",
+      "reversePrompt": "Реабилитация; существительное женского рода, единственное число.",
+      "reverseAnswer": "réhabilitation"
+    },
+    {
+      "original": "modifiera",
+      "pronunciation": "модифиёра́",
+      "translation": "изменит",
+      "reversePrompt": "Изменит; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "modifiera"
+    },
+    {
+      "original": "entièrement",
+      "pronunciation": "а̃тьерма́̃",
+      "translation": "полностью",
+      "reversePrompt": "Полностью; наречие.",
+      "reverseAnswer": "entièrement"
+    },
+    {
+      "original": "otage",
+      "pronunciation": "ота́ж",
+      "translation": "заложник",
+      "reversePrompt": "Заложник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "otage"
+    },
+    {
+      "original": "révélé",
+      "pronunciation": "ревеле́",
+      "translation": "раскрыт",
+      "reversePrompt": "Раскрыт, открыт; причастие мужского рода, единственное число.",
+      "reverseAnswer": "révélé"
+    },
+    {
+      "original": "supplia",
+      "pronunciation": "сюпплиа́",
+      "translation": "взмолился",
+      "reversePrompt": "Взмолился; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "supplia"
+    },
+    {
+      "original": "hochai",
+      "pronunciation": "оше́",
+      "translation": "качала",
+      "reversePrompt": "Качала (головой); глагол в простом прошедшем времени, третье лицо единственного числа (так в оригинале).",
+      "reverseAnswer": "hochai"
+    },
+    {
+      "original": "tordit",
+      "pronunciation": "торди́",
+      "translation": "заломила",
+      "reversePrompt": "Заломила, скрутила; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tordit"
+    },
+    {
+      "original": "désespérément",
+      "pronunciation": "дезэсперема́̃",
+      "translation": "отчаянно",
+      "reversePrompt": "Отчаянно; наречие.",
+      "reverseAnswer": "désespérément"
+    }
+  ],
+  "editorialExceptions": []
+}
