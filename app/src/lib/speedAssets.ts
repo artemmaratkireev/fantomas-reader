@@ -1,0 +1,21 @@
+const speedAssets: Readonly<Record<string, string>> = {
+  'le-pendu-de-londres-ch018': 'chapter18',
+  'le-pendu-de-londres-ch019': 'chapter19',
+  'le-pendu-de-londres-ch020': 'chapter20',
+  'le-pendu-de-londres-ch021': 'chapter21',
+  'le-pendu-de-londres-ch022': 'chapter22',
+  'le-pendu-de-londres-ch023': 'chapter23',
+  'le-pendu-de-londres-ch024': 'chapter24',
+  'le-pendu-de-londres-ch025': 'chapter25',
+  'le-pendu-de-londres-ch026': 'chapter26',
+}
+
+export const speedBookId = 'le-pendu-de-londres'
+
+// Speed reading depends only on this map and the chapter's French source file,
+// not on whether Navigator parts are published.
+export function speedAssetFor(bookId: string | undefined, chapterId: string): string | undefined {
+  return bookId === speedBookId ? speedAssets[chapterId] : undefined
+}
+
+export const speedChapterIds: readonly string[] = Object.keys(speedAssets)

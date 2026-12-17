@@ -1,19 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import books from 'virtual:library-toc'
 import { publishedChapterIds } from './lib/releasedContent'
+import { speedAssetFor } from './lib/speedAssets'
 import Navigator from './components/Navigator'
 import SpeedReader from './components/SpeedReader'
-
-const speedAssets: Readonly<Record<string, string>> = {
-  'le-pendu-de-londres-ch018': 'chapter18',
-  'le-pendu-de-londres-ch019': 'chapter19',
-  'le-pendu-de-londres-ch020': 'chapter20',
-  'le-pendu-de-londres-ch021': 'chapter21',
-  'le-pendu-de-londres-ch022': 'chapter22',
-  'le-pendu-de-londres-ch023': 'chapter23',
-  'le-pendu-de-londres-ch024': 'chapter24',
-  'le-pendu-de-londres-ch025': 'chapter25',
-}
 
 type Route =
   | { kind: 'welcome' }
@@ -77,8 +67,9 @@ export default function App() {
 
   if (route.kind === 'speed') {
     const chapter = book?.chapters.find((item) => item.id === route.chapterId)
-    const available = chapter && publishedChapterIds.has(chapter.id)
-    const speedAsset = book?.id === 'le-pendu-de-londres' && chapter ? speedAssets[chapter.id] : undefined
+    const speedAsset = chapter ? speedAssetFor(book?.id, chapter.id) : undefined
+    // Speed reading is available when it has its own asset; Navigator publication is not required.
+    const available = chapter && (speedAsset !== undefined || publishedChapterIds.has(chapter.id))
     return (
       <main className="catalog" style={{ minHeight: '100dvh', boxSizing: 'border-box', background: '#111', color: '#fff' }}>
         <a className="back" href={book ? `#books/${encodeURIComponent(book.id)}` : '#books'}>К оглавлению</a>
@@ -112,9 +103,11 @@ export default function App() {
           {book.chapters.map((chapter) => {
             const open = expanded?.hash === hash && expanded.chapterId === chapter.id
             const base = `#books/${encodeURIComponent(book.id)}/chapters/${encodeURIComponent(chapter.id)}`
+            const hasNavigator = publishedChapterIds.has(chapter.id)
+            const hasSpeed = speedAssetFor(book.id, chapter.id) !== undefined
             return <li key={chapter.id} style={{ overflowWrap: 'anywhere' }}>
-              {publishedChapterIds.has(chapter.id) ? <>
-                <a href={`${base}/parts/1`} aria-expanded={open} aria-controls={`modes-${chapter.id}`}
+              {hasNavigator || hasSpeed ? <>
+                <a href={hasNavigator ? `${base}/parts/1` : `${base}/speed`} aria-expanded={open} aria-controls={`modes-${chapter.id}`}
                   onClick={(event) => {
                     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
                     event.preventDefault()
@@ -130,7 +123,7 @@ export default function App() {
                       ;(event.currentTarget.previousElementSibling as HTMLElement | null)?.focus()
                     }
                   }} style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', padding: '12px 0' }}>
-                  <a href={`${base}/parts/1`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Навигатор</a>
+                  {hasNavigator && <a href={`${base}/parts/1`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Навигатор</a>}
                   <a href={`${base}/speed`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Скорочтение</a>
                 </div>}
               </> : chapter.title}
