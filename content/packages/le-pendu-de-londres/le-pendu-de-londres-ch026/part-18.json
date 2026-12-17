@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 15720,
+    "end": 16502
+  },
+  "connectionNotes": [
+    "et je vous suivrai, j’obéirai…",
+    "Mais vous savez quelles sont les conséquences",
+    "Soyez assurée que je veillerai à ce que Fantômas tienne sa parole…",
+    "— Et, interrogea lady Beltham, il accepte ces conventions ?",
+    "Леди Белтэм спрашивает о последствиях встречи с Фантомасом: явившись перед осуждённым как госпожа Гаррик, она докажет невиновность Гаррика. Жюв подтверждает: такой ценой он покупает свободу Фандора. Он честно предупреждает, что ничего не обещал: это лишь перемирие и договор, а борьба возобновится, но он проследит, чтобы Фантомас сдержал слово."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais vous savez quelles sont les conséquences",
+      "pronunciation": "мэ́ ву́ саве́ кэ́ль со̃́ лэ́ ко̃сека́̃с",
+      "translation": "Но вы знаете, какие будут последствия",
+      "explanation": "Vous savez quelles sont les conséquences — «вы знаете, какие будут последствия» (quelles — «какие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "de la visite que je rendrai à Fantômas,",
+      "pronunciation": "дё́ ла́ визи́т кё́ жё́ ра̃дрэ́ а́ фа̃тома́,",
+      "translation": "визита, который я нанесу Фантомасу,",
+      "explanation": "La visite que je rendrai — «визит, который я нанесу» (rendre visite — «наносить визит», будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et ce qui peut résulter de la présence",
+      "pronunciation": "э́ сё́ ки́ пё́ резюльте́ дё́ ла́ преза́̃с",
+      "translation": "и что может получиться от присутствия",
+      "explanation": "Ce qui peut résulter — «что может получиться» (ce qui — «то, что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "en face du condamné",
+      "pronunciation": "а́̃ фа́с дю́ ко̃дане́",
+      "translation": "перед осуждённым",
+      "explanation": "En face du condamné — «перед осуждённым» (en face de — «напротив, лицом к лицу»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de celle que l’on reconnaîtra pour être Mme Garrick ?…",
+      "pronunciation": "дё́ сэ́ль кё́ ло́̃ рёконэтра́ пу́р э́тр мада́м гари́к ?…",
+      "translation": "той, кого признают за госпожу Гаррик?…",
+      "explanation": "Celle que l’on reconnaîtra pour être — «та, кого признают за» (reconnaître pour — «признать за»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Juve hocha la tête :",
+      "pronunciation": "жю́в оша́ ла́ тэ́т :",
+      "translation": "Жюв покачал головой:",
+      "explanation": "Hocha la tête — «покачал головой» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Je le sais, madame,",
+      "pronunciation": "— жё́ лё́ сэ́, мада́м,",
+      "translation": "— Я знаю, мадам,",
+      "explanation": "Je le sais — «я знаю это» (le — «это»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "lorsque vous vous serez révélée,",
+      "pronunciation": "лорскё́ ву́ ву́ сёре́ ревеле́,",
+      "translation": "когда вы откроетесь,",
+      "explanation": "Lorsque vous vous serez révélée — «когда вы откроетесь» (будущее предшествующее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "vous aurez, de ce fait, innocenté Garrick",
+      "pronunciation": "ву́ оре́, дё́ сё́ фэ́, иноса̃те́ гари́к",
+      "translation": "вы тем самым оправдаете Гаррика",
+      "explanation": "Vous aurez innocenté — «вы оправдаете» (будущее предшествующее); de ce fait — «тем самым».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "du crime qu’on lui reproche…",
+      "pronunciation": "дю́ кри́м ко́̃ люи́ рёпро́ш…",
+      "translation": "в преступлении, в котором его обвиняют…",
+      "explanation": "Le crime qu’on lui reproche — «преступление, в котором его обвиняют» (reprocher — «ставить в вину»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Lady Beltham précisa :",
+      "pronunciation": "лэ́ди бэльта́м пресиза́ :",
+      "translation": "Леди Белтэм уточнила:",
+      "explanation": "Précisa — «уточнила» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Garrick sera donc libre…",
+      "pronunciation": "— гари́к сёра́ до́̃к ли́бр…",
+      "translation": "— Значит, Гаррик будет свободен…",
+      "explanation": "Sera donc libre — «значит, будет свободен» (donc — «значит»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Fantômas sortira de prison…",
+      "pronunciation": "фа̃тома́ сортира́ дё́ призо́̃…",
+      "translation": "Фантомас выйдет из тюрьмы…",
+      "explanation": "Sortira de prison — «выйдет из тюрьмы» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— À ce prix, répliqua Juve,",
+      "pronunciation": "— а́ сё́ при́, реплика́ жю́в,",
+      "translation": "— Такой ценой, — ответил Жюв, —",
+      "explanation": "À ce prix — «такой ценой»; répliqua Juve — «ответил Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "j’achète la liberté de Fandor…",
+      "pronunciation": "жаше́т ла́ либерте́ дё́ фа̃до́р…",
+      "translation": "я покупаю свободу Фандора…",
+      "explanation": "J’achète la liberté — «я покупаю свободу» (переносное значение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Mais, poursuivit lady Beltham,",
+      "pronunciation": "— мэ́, пурсюиви́ лэ́ди бэльта́м,",
+      "translation": "— Но, — продолжила леди Белтэм, —",
+      "explanation": "Poursuivit lady Beltham — «продолжила леди Белтэм» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Garrick une fois libre,",
+      "pronunciation": "гари́к ю́н фуа́ ли́бр,",
+      "translation": "когда Гаррик будет на свободе,",
+      "explanation": "Une fois libre — «как только будет свободен».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qu’adviendra-t-il de Fantômas ?…",
+      "pronunciation": "кадвья̃дратиль́ дё́ фа̃тома́ ?…",
+      "translation": "что станет с Фантомасом?…",
+      "explanation": "Qu’adviendra-t-il de — «что станет с» (advenir de — «статься с»; будущее, инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Juve, franchement déclara :",
+      "pronunciation": "жю́в, фра̃шма́̃ деклара́ :",
+      "translation": "Жюв откровенно заявил:",
+      "explanation": "Franchement déclara — «откровенно заявил» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Je n’ai rien promis… la lutte reprendra plus que jamais.",
+      "pronunciation": "— жё́ нэ́ рье́̃ проми́… ла́ лю́т рёпра̃дра́ плю́ кё́ жамэ́.",
+      "translation": "— Я ничего не обещал… борьба возобновится сильнее, чем когда-либо.",
+      "explanation": "Je n’ai rien promis — «я ничего не обещал» (ne… rien — «ничего»); plus que jamais — «сильнее, чем когда-либо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "C’est une trêve entre nous, un pacte que nous signons.",
+      "pronunciation": "сэ́ ю́н трэ́в а́̃тр ну́, э́̃ па́кт кё́ ну́ синьо́̃.",
+      "translation": "Это перемирие между нами, договор, который мы подписываем.",
+      "explanation": "Une trêve, un pacte — «перемирие, договор»; que nous signons — «который мы подписываем».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "Soyez assurée que je veillerai à ce que Fantômas tienne sa parole…",
+      "pronunciation": "суае́ асюре́ кё́ жё́ вэйере́ а́ сё́ кё́ фа̃тома́ тье́н са́ паро́ль…",
+      "translation": "Будьте уверены, что я прослежу, чтобы Фантомас сдержал слово…",
+      "explanation": "Soyez assurée que je veillerai — «будьте уверены, что я прослежу» (повелительное); tienne — сослагательное после «veiller à ce que».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "assurée": [
+      "асюре́",
+      "уверенная"
+    ],
+    "aurez": [
+      "оре́",
+      "будете иметь; vous aurez innocenté — вы оправдаете"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "celle": [
+      "сэ́ль",
+      "та; celle qui — та, которая"
+    ],
+    "condamné": [
+      "ко̃дане́",
+      "осуждённый"
+    ],
+    "conséquences": [
+      "ко̃сека́̃с",
+      "последствия"
+    ],
+    "crime": [
+      "кри́м",
+      "преступление"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "donc": [
+      "до́̃к",
+      "же"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил(а)"
+    ],
+    "en": [
+      "а́̃",
+      "в; как (en ennemi); en finir — покончить; en effet — в самом деле"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "face": [
+      "фа́с",
+      "лицо; en face de — напротив"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; de ce fait — тем самым; un fait — факт; fait disparaître — заставил исчезнуть"
+    ],
+    "fandor": [
+      "фа̃до́р",
+      "Фандор"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; cette fois — на этот раз"
+    ],
+    "franchement": [
+      "фра̃шма́̃",
+      "откровенно"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hocha": [
+      "оша́",
+      "качнул; hocher la tête — качать головой"
+    ],
+    "innocenté": [
+      "иноса̃те́",
+      "оправданный"
+    ],
+    "j'achète": [
+      "жаше́т",
+      "je + achète; покупаю"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; когда-либо"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'on": [
+      "ло́̃",
+      "l’ + on; кто-то"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "liberté": [
+      "либерте́",
+      "свобода"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободный"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "lutte": [
+      "лю́т",
+      "борьба"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mme": [
+      "мада́м",
+      "госпожа (сокр. Madame)"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "pacte": [
+      "па́кт",
+      "договор"
+    ],
+    "parole": [
+      "паро́ль",
+      "слово (обещание)"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжила"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "prix": [
+      "при́",
+      "цена"
+    ],
+    "promis": [
+      "проми́",
+      "обещал(а)"
+    ],
+    "précisa": [
+      "пресиза́",
+      "уточнила"
+    ],
+    "présence": [
+      "преза́̃с",
+      "присутствие"
+    ],
+    "qu'adviendra-t-il": [
+      "кадвья̃дратиль́",
+      "что станет"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelles": [
+      "кэ́ль",
+      "какие"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "reconnaîtra": [
+      "рёконэтра́",
+      "узнают"
+    ],
+    "rendrai": [
+      "ра̃дрэ́",
+      "нанесу (visite)"
+    ],
+    "reprendra": [
+      "рёпра̃дра́",
+      "возобновится"
+    ],
+    "reproche": [
+      "рёпро́ш",
+      "ставят в вину"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "répliqua": [
+      "реплика́",
+      "ответил"
+    ],
+    "résulter": [
+      "резюльте́",
+      "получиться в результате"
+    ],
+    "révélée": [
+      "ревеле́",
+      "раскрывшаяся (открывшаяся)"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "savez": [
+      "саве́",
+      "знаете"
+    ],
+    "sera": [
+      "сёра́",
+      "будет"
+    ],
+    "serez": [
+      "сёре́",
+      "будете; vous serez révélée — вы откроетесь"
+    ],
+    "signons": [
+      "синьо́̃",
+      "подписываем"
+    ],
+    "sont": [
+      "со̃́",
+      "есть, суть (мн. ч.)"
+    ],
+    "sortira": [
+      "сортира́",
+      "выйдет"
+    ],
+    "soyez": [
+      "суае́",
+      "будьте; soyez assurée — будьте уверены"
+    ],
+    "tienne": [
+      "тье́н",
+      "сдержал бы; que… tienne sa parole — чтобы сдержал слово"
+    ],
+    "trêve": [
+      "трэ́в",
+      "перемирие"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veillerai": [
+      "вэйере́",
+      "прослежу"
+    ],
+    "visite": [
+      "визи́т",
+      "визит"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "résulter",
+      "pronunciation": "резюльте́",
+      "translation": "получиться",
+      "reversePrompt": "Получиться, произойти в результате; инфинитив.",
+      "reverseAnswer": "résulter"
+    },
+    {
+      "original": "condamné",
+      "pronunciation": "ко̃дане́",
+      "translation": "осуждённый",
+      "reversePrompt": "Осуждённый; существительное или причастие мужского рода, единственное число.",
+      "reverseAnswer": "condamné"
+    },
+    {
+      "original": "reconnaîtra",
+      "pronunciation": "рёконэтра́",
+      "translation": "признают",
+      "reversePrompt": "Признают, узнают; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "reconnaîtra"
+    },
+    {
+      "original": "hocha",
+      "pronunciation": "оша́",
+      "translation": "качнул",
+      "reversePrompt": "Качнул; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "hocha"
+    },
+    {
+      "original": "révélée",
+      "pronunciation": "ревеле́",
+      "translation": "раскрывшаяся",
+      "reversePrompt": "Раскрывшаяся, открывшаяся; причастие женского рода, единственное число.",
+      "reverseAnswer": "révélée"
+    },
+    {
+      "original": "précisa",
+      "pronunciation": "пресиза́",
+      "translation": "уточнила",
+      "reversePrompt": "Уточнила; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "précisa"
+    },
+    {
+      "original": "reproche",
+      "pronunciation": "рёпро́ш",
+      "translation": "ставят",
+      "reversePrompt": "Ставят в вину; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "reproche"
+    },
+    {
+      "original": "trêve",
+      "pronunciation": "трэ́в",
+      "translation": "перемирие",
+      "reversePrompt": "Перемирие; существительное женского рода, единственное число.",
+      "reverseAnswer": "trêve"
+    },
+    {
+      "original": "pacte",
+      "pronunciation": "па́кт",
+      "translation": "договор",
+      "reversePrompt": "Договор, пакт; существительное мужского рода, единственное число.",
+      "reverseAnswer": "pacte"
+    },
+    {
+      "original": "veillerai",
+      "pronunciation": "вэйере́",
+      "translation": "прослежу",
+      "reversePrompt": "Прослежу, позабочусь; глагол в будущем времени, первое лицо единственного числа.",
+      "reverseAnswer": "veillerai"
+    }
+  ],
+  "editorialExceptions": []
+}
