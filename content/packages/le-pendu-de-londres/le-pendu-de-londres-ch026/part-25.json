@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 25,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 21236,
+    "end": 21943
+  },
+  "connectionNotes": [
+    "la maîtresse du formidable Fantômas.",
+    "On ignore qui est Fantômas,",
+    "vos galons de sergent…",
+    "Ah ! décidément, la vie aventureuse",
+    "Шепард говорит, что полиция не знает, кто такой Фантомас, и это пока не её дело, но леди Белтэм находится в Лондоне. Розыск любовницы Фантомаса решено поручить Жюву, и Шепард тайком вручает ему ордер на арест, обещая за арест сержантские нашивки."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "On ignore qui est Fantômas,",
+      "pronunciation": "о́̃ иньо́р ки́ э́ фа̃тома́,",
+      "translation": "Неизвестно, кто такой Фантомас,",
+      "explanation": "On ignore qui est Fantômas — «неизвестно, кто такой Фантомас» (on ignore — «не знают»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "où il est… et cela n’est pas notre affaire",
+      "pronunciation": "у́ и́ль э́… э́ сёла́ нэ́ па́ но́тр афэ́р",
+      "translation": "где он… и сейчас не наше дело",
+      "explanation": "Cela n’est pas notre affaire — «это не наше дело» (affaire — «дело»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "pour le moment,",
+      "pronunciation": "пу́р лё́ мома́̃,",
+      "translation": "на данный момент",
+      "explanation": "Pour le moment — «на данный момент».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de chercher à le découvrir.",
+      "pronunciation": "дё́ шэрше́ а́ лё́ декуври́р.",
+      "translation": "пытаться это выяснить.",
+      "explanation": "De chercher à le découvrir — «пытаться это выяснить» (découvrir — «выяснить, раскрыть»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Mais nous savons",
+      "pronunciation": "мэ́ ну́ саво́̃",
+      "translation": "Но нам известно,",
+      "explanation": "Mais nous savons — «но нам известно» (savoir — «знать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "que lady Beltham est en Angleterre, à Londres.",
+      "pronunciation": "кё́ лэ́ди бэльта́м э́ а́̃ а̃глётэ́р, а́ ло̃́др.",
+      "translation": "что леди Белтэм в Англии, в Лондоне.",
+      "explanation": "Que lady Beltham est en Angleterre, à Londres — «что леди Белтэм в Англии, в Лондоне».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Elle y a été vue, tout récemment.",
+      "pronunciation": "э́ль и́ а́ ете́ вю́, ту́ ресама́̃.",
+      "translation": "Её видели совсем недавно.",
+      "explanation": "Elle y a été vue — «её видели» (пассив, y — «там»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Plusieurs de nos agents",
+      "pronunciation": "плюзьё́р дё́ но́ ажа́̃",
+      "translation": "Несколько наших агентов",
+      "explanation": "Plusieurs de nos agents — «несколько наших агентов».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "s’occupent de la découvrir.",
+      "pronunciation": "сокю́п дё́ ла́ декуври́р.",
+      "translation": "занимаются её поисками.",
+      "explanation": "S’occupent de la découvrir — «занимаются её поисками» (s’occuper de — «заниматься»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Je connais vos qualités, policeman 416,",
+      "pronunciation": "жё́ конэ́ во́ калите́, полисма́н катрса̃сэ́з,",
+      "translation": "Я знаю ваши достоинства, полисмен 416,",
+      "explanation": "Je connais vos qualités — «я знаю ваши достоинства».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et d’accord avec M. le coroner,",
+      "pronunciation": "э́ дако́р авэ́к мёсьё́. лё́ коронэ́р,",
+      "translation": "и с согласия господина коронера",
+      "explanation": "D’accord avec M. le coroner — «с согласия господина коронера» (d’accord avec — «согласно с»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "nous avons décidé",
+      "pronunciation": "ну́ аво́̃ десиде́",
+      "translation": "мы решили",
+      "explanation": "Nous avons décidé — «мы решили» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de vous confier le soin",
+      "pronunciation": "дё́ ву́ ко̃фье́ лё́ суэ́̃",
+      "translation": "поручить вам",
+      "explanation": "De vous confier le soin — «поручить вам» (confier — «поручать»; le soin de — «забота о»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de rechercher la maîtresse de Fantômas.",
+      "pronunciation": "дё́ рёшэрше́ ла́ мэтрэ́с дё́ фа̃тома́.",
+      "translation": "розыск любовницы Фантомаса.",
+      "explanation": "De rechercher la maîtresse de Fantômas — «разыскать любовницу Фантомаса».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Cependant que Juve blêmissait,",
+      "pronunciation": "сёпа̃да́̃ кё́ жю́в блэмисэ́,",
+      "translation": "Пока Жюв бледнел,",
+      "explanation": "Cependant que Juve blêmissait — «пока Жюв бледнел» (cependant que — «пока, в то время как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Shepard, en lui tendant un mandat d’arrêt,",
+      "pronunciation": "шэпа́р, а́̃ люи́ та̃да́̃ э́̃ ма̃да́ дарэ́,",
+      "translation": "Шепард, протягивая ему ордер на арест,",
+      "explanation": "En lui tendant un mandat d’arrêt — «протягивая ему ордер на арест» (en + причастие настоящего времени).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "sur lequel figurait le nom de lady Beltham,",
+      "pronunciation": "сю́р лёкэ́ль фигюрэ́ лё́ но́̃ дё́ лэ́ди бэльта́м,",
+      "translation": "в котором значилось имя леди Белтэм,",
+      "explanation": "Sur lequel figurait le nom — «в котором значилось имя» (lequel — «который», после предлога).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "mandat que venait de signer le coroner,",
+      "pronunciation": "ма̃да́ кё́ вёнэ́ дё́ синье́ лё́ коронэ́р,",
+      "translation": "ордер, который только что подписал коронер,",
+      "explanation": "Mandat que venait de signer le coroner — «ордер, который только что подписал коронер» (venir de + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "ajoutait à l’oreille de son subordonné :",
+      "pronunciation": "ажутэ́ а́ лорэ́й дё́ со́̃ сюбордоне́ :",
+      "translation": "добавил на ухо своему подчинённому:",
+      "explanation": "Ajoutait à l’oreille de son subordonné — «добавил на ухо своему подчинённому» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Cette arrestation, policeman 416,",
+      "pronunciation": "— сэ́т арэстасьо́̃, полисма́н катрса̃сэ́з,",
+      "translation": "— Этот арест, полисмен 416,",
+      "explanation": "Cette arrestation, policeman 416 — «этот арест, полисмен 416».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "vous vaudra, je vous l’assure,",
+      "pronunciation": "ву́ водра́, жё́ ву́ ласю́р,",
+      "translation": "принесёт вам, уверяю вас,",
+      "explanation": "Vous vaudra, je vous l’assure — «принесёт вам, уверяю вас» (valoir — «стоить, принести»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "vos galons de sergent…",
+      "pronunciation": "во́ гало́̃ дё́ сэржа́̃…",
+      "translation": "сержантские нашивки…",
+      "explanation": "Vos galons de sergent — «сержантские нашивки» (galons — «нашивки»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "a": [
+      "а́",
+      "имеет; il y a — есть; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "affaire": [
+      "афэ́р",
+      "дело"
+    ],
+    "agents": [
+      "ажа́̃",
+      "агенты"
+    ],
+    "ajoutait": [
+      "ажутэ́",
+      "добавлял"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "arrestation": [
+      "арэстасьо́̃",
+      "арест"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avons": [
+      "аво́̃",
+      "имеем"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "blêmissait": [
+      "блэмисэ́",
+      "бледнел"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cependant": [
+      "сёпа̃да́̃",
+      "между тем"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chercher": [
+      "шэрше́",
+      "искать, забрать"
+    ],
+    "confier": [
+      "ко̃фье́",
+      "поручить"
+    ],
+    "connais": [
+      "конэ́",
+      "знаю"
+    ],
+    "coroner": [
+      "коронэ́р",
+      "коронер"
+    ],
+    "d'accord": [
+      "дако́р",
+      "согласие; d’accord avec — согласно, с согласия"
+    ],
+    "d'arrêt": [
+      "дарэ́",
+      "de + arrêt; ареста"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "décidé": [
+      "десиде́",
+      "решили"
+    ],
+    "découvrir": [
+      "декуври́р",
+      "раскрыть"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "figurait": [
+      "фигюрэ́",
+      "значилось"
+    ],
+    "galons": [
+      "гало́̃",
+      "нашивки"
+    ],
+    "ignore": [
+      "иньо́р",
+      "не знает, неизвестно (on ignore — неизвестно)"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'assure": [
+      "ласю́р",
+      "l’ + assure; уверяю вас"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "l’ + oreille; ухо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "в котором"
+    ],
+    "londres": [
+      "ло̃́др",
+      "Лондон"
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "m": [
+      "мёсьё́",
+      "господин (M. — monsieur)"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mandat": [
+      "ма̃да́",
+      "ордер"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "nom": [
+      "но́̃",
+      "имя"
+    ],
+    "nos": [
+      "но́",
+      "наши"
+    ],
+    "notre": [
+      "но́тр",
+      "наш"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "on": [
+      "о́̃",
+      "кто-то; мы, люди (неопределённое)"
+    ],
+    "où": [
+      "у́",
+      "где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "plusieurs": [
+      "плюзьё́р",
+      "несколько"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "qualités": [
+      "калите́",
+      "достоинства, качества"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rechercher": [
+      "рёшэрше́",
+      "разыскивать"
+    ],
+    "récemment": [
+      "ресама́̃",
+      "недавно"
+    ],
+    "s'occupent": [
+      "сокю́п",
+      "занимаются"
+    ],
+    "savons": [
+      "саво́̃",
+      "знаем"
+    ],
+    "sergent": [
+      "сэржа́̃",
+      "сержант"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "signer": [
+      "синье́",
+      "подписать"
+    ],
+    "soin": [
+      "суэ́̃",
+      "забота; le soin de — обязанность"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "subordonné": [
+      "сюбордоне́",
+      "подчинённый"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "tendant": [
+      "та̃да́̃",
+      "протягивая"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vaudra": [
+      "водра́",
+      "принесёт, будет стоить"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait d’entendre — только что услышал"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vue": [
+      "вю́",
+      "видели; à la vue de — при виде"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — есть, имеется"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "ignore",
+      "pronunciation": "иньо́р",
+      "translation": "неизвестно",
+      "reversePrompt": "Не знают, неизвестно; глагол в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "ignore"
+    },
+    {
+      "original": "affaire",
+      "pronunciation": "афэ́р",
+      "translation": "дело",
+      "reversePrompt": "Дело; существительное женского рода, единственное число.",
+      "reverseAnswer": "affaire"
+    },
+    {
+      "original": "récemment",
+      "pronunciation": "ресама́̃",
+      "translation": "недавно",
+      "reversePrompt": "Недавно; наречие.",
+      "reverseAnswer": "récemment"
+    },
+    {
+      "original": "qualités",
+      "pronunciation": "калите́",
+      "translation": "достоинства",
+      "reversePrompt": "Достоинства, качества; существительное женского рода, множественное число.",
+      "reverseAnswer": "qualités"
+    },
+    {
+      "original": "décidé",
+      "pronunciation": "десиде́",
+      "translation": "решили",
+      "reversePrompt": "Решили; причастие прошедшего времени.",
+      "reverseAnswer": "décidé"
+    },
+    {
+      "original": "confier",
+      "pronunciation": "ко̃фье́",
+      "translation": "поручить",
+      "reversePrompt": "Поручить; инфинитив.",
+      "reverseAnswer": "confier"
+    },
+    {
+      "original": "blêmissait",
+      "pronunciation": "блэмисэ́",
+      "translation": "бледнел",
+      "reversePrompt": "Бледнел; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "blêmissait"
+    },
+    {
+      "original": "tendant",
+      "pronunciation": "та̃да́̃",
+      "translation": "протягивая",
+      "reversePrompt": "Протягивая; причастие настоящего времени.",
+      "reverseAnswer": "tendant"
+    },
+    {
+      "original": "subordonné",
+      "pronunciation": "сюбордоне́",
+      "translation": "подчинённый",
+      "reversePrompt": "Подчинённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "subordonné"
+    },
+    {
+      "original": "galons",
+      "pronunciation": "гало́̃",
+      "translation": "нашивки",
+      "reversePrompt": "Нашивки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "galons"
+    }
+  ],
+  "editorialExceptions": []
+}
