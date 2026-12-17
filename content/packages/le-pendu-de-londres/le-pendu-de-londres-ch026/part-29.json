@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 29,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 24204,
+    "end": 24799
+  },
+  "connectionNotes": [
+    "Pour des raisons qui me sont personnelles, je désire résilier mes fonctions.",
+    "J’irai toutefois,",
+    "à la prendre.",
+    "— C’est bien, dit Shepard,",
+    "Жюв говорит Шепарду, что дойдёт до конца порученного задания и будет присутствовать при казни Гаррика, но завтра попросит освободить его от службы. Он долго отвечает отказом на уговоры детектива и обещает когда-нибудь объяснить свои причины."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "J’irai toutefois,",
+      "pronunciation": "жире́ тутфуа́,",
+      "translation": "Я дойду, однако,",
+      "explanation": "J’irai toutefois — «я дойду, однако» (irai — будущее время от aller).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "jusqu’au bout de la mission",
+      "pronunciation": "жюско́ бу́ дё́ ла́ мисьо́̃",
+      "translation": "до конца порученного задания,",
+      "explanation": "Jusqu’au bout de la mission — «до конца задания» (jusqu’au bout — «до конца»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qui m’a été assignée,",
+      "pronunciation": "ки́ ма́ ете́ асинье́,",
+      "translation": "которое мне было назначено,",
+      "explanation": "Qui m’a été assignée — «которое мне было назначено» (пассив в passé composé; assignée — согласуется с mission).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et j’assisterai,",
+      "pronunciation": "э́ жасистэре́,",
+      "translation": "и буду присутствовать,",
+      "explanation": "Et j’assisterai — «и буду присутствовать» (assister à — «присутствовать при»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "conformément à votre désir,",
+      "pronunciation": "ко̃формема́̃ а́ во́тр дези́р,",
+      "translation": "как вы того желаете,",
+      "explanation": "Conformément à votre désir — «как вы того желаете» (conformément à — «в соответствии с»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "à l’exécution de Garrick…",
+      "pronunciation": "а́ лэгзекюсьо́̃ дё́ гари́к…",
+      "translation": "при казни Гаррика…",
+      "explanation": "À l’exécution de Garrick — «при казни Гаррика» (exécution — «казнь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Demain toutefois,",
+      "pronunciation": "дёмэ́̃ тутфуа́,",
+      "translation": "Но завтра,",
+      "explanation": "Demain toutefois — «но завтра».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "après la mort du coupable,",
+      "pronunciation": "апрэ́ ла́ мо́р дю́ купа́бль,",
+      "translation": "после смерти виновного,",
+      "explanation": "Après la mort du coupable — «после смерти виновного».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "le policeman 416 vous redemandera sa liberté.",
+      "pronunciation": "лё́ полисма́н катрса̃сэ́з ву́ рёдёма̃дра́ са́ либерте́.",
+      "translation": "полисмен 416 снова попросит у вас свободу.",
+      "explanation": "Le policeman 416 vous redemandera sa liberté — «полисмен 416 снова попросит у вас свободу» (redemander — «просить обратно»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Aux interrogations cordiales,",
+      "pronunciation": "о́ э̃тэрогасьо́̃ кордья́ль,",
+      "translation": "На сердечные расспросы,",
+      "explanation": "Aux interrogations cordiales — «на сердечные расспросы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "aux objurgations chaleureuses du détective,",
+      "pronunciation": "о́ обжюргасьо́̃ шалёрё́з дю́ детэкти́в,",
+      "translation": "на горячие увещевания детектива",
+      "explanation": "Aux objurgations chaleureuses du détective — «на горячие увещевания детектива» (objurgation — «увещевание»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "longtemps Juve opposa",
+      "pronunciation": "ло̃та́̃ жю́в опоза́",
+      "translation": "Жюв долго отвечал",
+      "explanation": "Longtemps Juve opposa — «Жюв долго противопоставлял» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "d’irrévocables dénégations.",
+      "pronunciation": "дирревока́бль денегасьо́̃.",
+      "translation": "бесповоротными отказами.",
+      "explanation": "D’irrévocables dénégations — «бесповоротные отказы» (dénégation — «отрицание, отказ»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— « 416 » demanda Shepard,",
+      "pronunciation": "— « катрса̃сэ́з » дёманда́ шэпа́р,",
+      "translation": "— «416», — спросил Шепард, —",
+      "explanation": "«416» demanda Shepard — «“416”, — спросил Шепард».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "ce n’est pas votre dernier mot,",
+      "pronunciation": "сё́ нэ́ па́ во́тр дэрнье́ мо́,",
+      "translation": "это не ваше последнее слово,",
+      "explanation": "Ce n’est pas votre dernier mot — «это не ваше последнее слово».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "je suppose ?",
+      "pronunciation": "жё́ сюпо́з ?",
+      "translation": "надеюсь?",
+      "explanation": "Je suppose ? — «надеюсь?» (я полагаю).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Monsieur le détective, poursuivit Juve,",
+      "pronunciation": "— мёсьё́ лё́ детэкти́в, пурсюиви́ жю́в,",
+      "translation": "— Господин детектив, — продолжал Жюв, —",
+      "explanation": "Monsieur le détective, poursuivit Juve — «господин детектив, — продолжал Жюв» (poursuivre — «продолжать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je ne puis revenir sur cette décision…",
+      "pronunciation": "жё́ нё́ пюи́ рёвёни́р сю́р сэ́т десизьо́̃…",
+      "translation": "я не могу отказаться от этого решения…",
+      "explanation": "Je ne puis revenir sur cette décision — «я не могу отказаться от этого решения» (je ne puis — книжная форма je ne peux pas).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Peut-être un jour pourrai-je",
+      "pronunciation": "пётэ́тр э́̃ жу́р пурэ́жё",
+      "translation": "Быть может, когда-нибудь я смогу",
+      "explanation": "Peut-être un jour pourrai-je — «быть может, когда-нибудь я смогу» (инверсия после peut-être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "vous expliquer les motifs",
+      "pronunciation": "ву́ эксплике́ лэ́ моти́ф",
+      "translation": "вам объяснить причины,",
+      "explanation": "Vous expliquer les motifs — «вам объяснить причины» (motif — «причина, мотив»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui m’ont déterminé",
+      "pronunciation": "ки́ мо́̃ детермине́",
+      "translation": "которые побудили меня",
+      "explanation": "Qui m’ont déterminé — «которые побудили меня» (déterminer — «побудить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à la prendre.",
+      "pronunciation": "а́ ла́ пра́̃др.",
+      "translation": "принять его.",
+      "explanation": "À la prendre — «принять его» (la — «её», т. е. décision).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "416": [
+      "катрса̃сэ́з",
+      "четыреста шестнадцать"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assignée": [
+      "асинье́",
+      "возложенная"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "bout": [
+      "бу́",
+      "конец; jusqu’au bout — до конца"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chaleureuses": [
+      "шалёрё́з",
+      "горячие"
+    ],
+    "conformément": [
+      "ко̃формема́̃",
+      "в соответствии"
+    ],
+    "cordiales": [
+      "кордья́ль",
+      "сердечные"
+    ],
+    "coupable": [
+      "купа́бль",
+      "виновный"
+    ],
+    "d'irrévocables": [
+      "дирревока́бль",
+      "de + irrévocables; бесповоротные"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "demanda": [
+      "дёманда́",
+      "спросил"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décision": [
+      "десизьо́̃",
+      "решение"
+    ],
+    "dénégations": [
+      "денегасьо́̃",
+      "отрицания, отказы"
+    ],
+    "désir": [
+      "дези́р",
+      "желание"
+    ],
+    "détective": [
+      "детэкти́в",
+      "сыщик"
+    ],
+    "déterminé": [
+      "детермине́",
+      "побудил"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "expliquer": [
+      "эксплике́",
+      "объяснить"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "interrogations": [
+      "э̃тэрогасьо́̃",
+      "вопросы"
+    ],
+    "j'assisterai": [
+      "жасистэре́",
+      "j’ + assisterai; буду присутствовать"
+    ],
+    "j'irai": [
+      "жире́",
+      "j’ + irai; пойду, дойду"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jour": [
+      "жу́р",
+      "день; un jour — однажды"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "до (jusque + au)"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'exécution": [
+      "лэгзекюсьо́̃",
+      "l’ + exécution; казнь"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "liberté": [
+      "либерте́",
+      "свобода"
+    ],
+    "longtemps": [
+      "ло̃та́̃",
+      "долго"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "m'ont": [
+      "мо́̃",
+      "me + ont; меня + вспомогательный глагол"
+    ],
+    "mission": [
+      "мисьо́̃",
+      "задание"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "mort": [
+      "мо́р",
+      "смерть; мёртвый"
+    ],
+    "mot": [
+      "мо́",
+      "слово"
+    ],
+    "motifs": [
+      "моти́ф",
+      "мотивы"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "objurgations": [
+      "обжюргасьо́̃",
+      "увещевания"
+    ],
+    "opposa": [
+      "опоза́",
+      "противопоставил"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "peut-être": [
+      "пётэ́тр",
+      "быть может"
+    ],
+    "policeman": [
+      "полисма́н",
+      "полисмен"
+    ],
+    "pourrai-je": [
+      "пурэ́жё",
+      "смогу ли я"
+    ],
+    "poursuivit": [
+      "пурсюиви́",
+      "продолжил"
+    ],
+    "prendre": [
+      "пра́̃др",
+      "принимать, брать"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (je ne puis — я не могу); et puis — а потом"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "redemandera": [
+      "рёдёма̃дра́",
+      "потребует обратно"
+    ],
+    "revenir": [
+      "рёвёни́р",
+      "вернуться; revenir sur — отказаться от"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "shepard": [
+      "шэпа́р",
+      "Шепард"
+    ],
+    "suppose": [
+      "сюпо́з",
+      "полагаю"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "toutefois": [
+      "тутфуа́",
+      "однако"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "été": [
+      "ете́",
+      "был (причастие)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "assignée",
+      "pronunciation": "асинье́",
+      "translation": "назначенная",
+      "reversePrompt": "Назначенная, возложенная; причастие прошедшего времени женского рода, единственное число.",
+      "reverseAnswer": "assignée"
+    },
+    {
+      "original": "conformément",
+      "pronunciation": "ко̃формема́̃",
+      "translation": "согласно",
+      "reversePrompt": "Согласно, в соответствии; наречие.",
+      "reverseAnswer": "conformément"
+    },
+    {
+      "original": "redemandera",
+      "pronunciation": "рёдёма̃дра́",
+      "translation": "попросит снова",
+      "reversePrompt": "Попросит снова, потребует обратно; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "redemandera"
+    },
+    {
+      "original": "interrogations",
+      "pronunciation": "э̃тэрогасьо́̃",
+      "translation": "расспросы",
+      "reversePrompt": "Расспросы, вопросы; существительное женского рода, множественное число.",
+      "reverseAnswer": "interrogations"
+    },
+    {
+      "original": "objurgations",
+      "pronunciation": "обжюргасьо́̃",
+      "translation": "увещевания",
+      "reversePrompt": "Увещевания; существительное женского рода, множественное число.",
+      "reverseAnswer": "objurgations"
+    },
+    {
+      "original": "chaleureuses",
+      "pronunciation": "шалёрё́з",
+      "translation": "горячие",
+      "reversePrompt": "Горячие, сердечные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "chaleureuses"
+    },
+    {
+      "original": "opposa",
+      "pronunciation": "опоза́",
+      "translation": "противопоставил",
+      "reversePrompt": "Противопоставил; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "opposa"
+    },
+    {
+      "original": "d’irrévocables",
+      "pronunciation": "дирревока́бль",
+      "translation": "бесповоротные",
+      "reversePrompt": "Бесповоротные; прилагательное с предлогом de, множественное число.",
+      "reverseAnswer": "d’irrévocables"
+    },
+    {
+      "original": "dénégations",
+      "pronunciation": "денегасьо́̃",
+      "translation": "отрицания",
+      "reversePrompt": "Отрицания, отказы; существительное женского рода, множественное число.",
+      "reverseAnswer": "dénégations"
+    },
+    {
+      "original": "motifs",
+      "pronunciation": "моти́ф",
+      "translation": "причины",
+      "reversePrompt": "Причины, мотивы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "motifs"
+    }
+  ],
+  "editorialExceptions": []
+}
