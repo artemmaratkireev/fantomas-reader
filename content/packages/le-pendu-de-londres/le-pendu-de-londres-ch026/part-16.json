@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 14057,
+    "end": 14820
+  },
+  "connectionNotes": [
+    "il faut que je le sache.",
+    "— Fantômas vous le dira.",
+    "de celui qu’elle avait tant aimé, et qui pour elle n’était plus qu’un traître…",
+    "Mais lady Beltham se rendait compte aussi qu’elle était prise au piège, et qu’assurément si elle refusait d’obéir à Juve, Juve saurait se venger…",
+    "Жюв заверяет леди Белтэм, что она увидит Фантомаса. Она возмущается: ей невыносимо снова видеть человека, который её обманул и имел любовницу Франсуазу Лемерсье. Жюв настаивает, что встреча необходима. Леди Белтэм дрожит от возмущения при мысли, что придётся унижаться перед тем, кого она любила и кто стал для неё предателем."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Fantômas vous le dira.",
+      "pronunciation": "— фа̃тома́ ву́ лё́ дира́.",
+      "translation": "— Фантомас вам скажет.",
+      "explanation": "Vous le dira — «вам скажет» (dire — «сказать», будущее время; le — «это»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Fantômas, mais je ne puis pas le voir,",
+      "pronunciation": "— фа̃тома́, мэ́ жё́ нё́ пюи́ па́ лё́ вуа́р,",
+      "translation": "— Фантомас, но я не могу его видеть,",
+      "explanation": "Je ne puis pas — «я не могу» (puis — книжная форма «peux»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "je ne dois plus le rencontrer…",
+      "pronunciation": "жё́ нё́ дуа́ плю́ лё́ ра̃ко̃тре́…",
+      "translation": "я больше не должна с ним встречаться…",
+      "explanation": "Je ne dois plus — «я больше не должна» (devoir; ne… plus — «больше не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "— Vous le verrez, assura Juve…",
+      "pronunciation": "— ву́ лё́ вэре́, асюра́ жю́в…",
+      "translation": "— Вы его увидите, — заверил Жюв…",
+      "explanation": "Vous le verrez — «вы его увидите» (voir, будущее время); assura Juve — «заверил Жюв».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "C’était lady Beltham",
+      "pronunciation": "сетэ́ лэ́ди бэльта́м",
+      "translation": "Это леди Белтэм",
+      "explanation": "C’était lady Beltham qui — «это леди Белтэм» (выделительный оборот c’est… qui).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "qui cette fois se révolta.",
+      "pronunciation": "ки́ сэ́т фуа́ сё́ револта́.",
+      "translation": "на этот раз возмутилась.",
+      "explanation": "Cette fois se révolta — «на этот раз возмутилась» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Revoir Fantômas, fit-elle,",
+      "pronunciation": "— рёвуа́р фа̃тома́, фитэ́ль,",
+      "translation": "— Снова увидеть Фантомаса, — произнесла она, —",
+      "explanation": "Revoir Fantômas — «снова увидеть Фантомаса» (инфинитив в восклицательном повторе); fit-elle — «произнесла она».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "revoir l’homme qui m’a indignement trompée,",
+      "pronunciation": "рёвуа́р ло́м ки́ ма́ э̃динёма́̃ тро̃пе́,",
+      "translation": "снова увидеть человека, который так подло меня обманул,",
+      "explanation": "L’homme qui m’a indignement trompée — «человек, который так подло меня обманул» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "l’homme qui m’a blessée jusqu’au fond du cœur,",
+      "pronunciation": "ло́м ки́ ма́ блесе́ жюско́ фо̃́ дю́ кё́р,",
+      "translation": "человека, который ранил меня до глубины сердца,",
+      "explanation": "Blessée jusqu’au fond du cœur — «ранена до глубины сердца»; jusqu’au — «вплоть до».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui m’a torturé l’âme,",
+      "pronunciation": "ки́ ма́ тортюре́ ла́м,",
+      "translation": "который измучил мне душу,",
+      "explanation": "Qui m’a torturé l’âme — «который измучил мне душу».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "l’homme qui avait une maîtresse…",
+      "pronunciation": "ло́м ки́ авэ́ ю́н мэтрэ́с…",
+      "translation": "человека, у которого была любовница…",
+      "explanation": "L’homme qui avait une maîtresse — «человек, у которого была любовница» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "revoir Fantômas, l’amant de Françoise Lemercier…",
+      "pronunciation": "рёвуа́р фа̃тома́, лама́̃ дё́ франсуа́з лёмэрсье́…",
+      "translation": "снова увидеть Фантомаса, любовника Франсуазы Лемерсье…",
+      "explanation": "L’amant de Françoise Lemercier — «любовник Франсуазы Лемерсье».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Jamais.",
+      "pronunciation": "жамэ́.",
+      "translation": "Никогда.",
+      "explanation": "Jamais — «никогда» (резкий отказ).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Juve insista.",
+      "pronunciation": "жю́в э̃систа́.",
+      "translation": "Жюв настаивал.",
+      "explanation": "Insista — «настаивал» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Vous le reverrez, madame, il le faut…",
+      "pronunciation": "— ву́ лё́ рёвэре́, мада́м, и́ль лё́ фо́…",
+      "translation": "— Вы увидите его снова, мадам, это необходимо…",
+      "explanation": "Vous le reverrez — «вы его увидите снова»; il le faut — «это необходимо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Les yeux de lady Beltham étincelaient.",
+      "pronunciation": "лэ́ йё́ дё́ лэ́ди бэльта́м етэ̃сле́.",
+      "translation": "Глаза леди Белтэм сверкали.",
+      "explanation": "Étincelaient — «сверкали» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "La grande dame était superbe à voir.",
+      "pronunciation": "ла́ гра́̃д да́м этэ́ сюпэ́рб а́ вуа́р.",
+      "translation": "Высокая дама была великолепна на вид.",
+      "explanation": "Superbe à voir — «великолепная на вид» (à voir — «на вид»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Son corps merveilleux frémissait d’indignation",
+      "pronunciation": "со́̃ ко́р мэрвэйё́ фремисэ́ дэ̃динья̃сьо́̃",
+      "translation": "Её чудесное тело дрожало от возмущения",
+      "explanation": "Son corps merveilleux frémissait — «её чудесное тело дрожало» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "à l’idée qu’il lui faudrait encore revenir,",
+      "pronunciation": "а́ лиде́ ки́ль люи́ фодрэ́ а̃ко́р рёвёни́р,",
+      "translation": "при мысли, что ей снова придётся вернуться,",
+      "explanation": "À l’idée qu’il lui faudrait — «при мысли, что ей придётся» (il faudrait — «пришлось бы»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "s’humilier, supplier,",
+      "pronunciation": "сюмилье́, сюпплие́,",
+      "translation": "унижаться, умолять,",
+      "explanation": "S’humilier, supplier — «унижаться, умолять» (инфинитивы).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "prendre les ordres de son amant,",
+      "pronunciation": "пра̃́др лэ́ о́рдр дё́ со́̃ ама́̃,",
+      "translation": "принимать приказы своего любовника,",
+      "explanation": "Prendre les ordres — «принимать приказы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de celui qu’elle avait tant aimé, et qui pour elle n’était plus qu’un traître…",
+      "pronunciation": "дё́ сёлюи́ кэ́ль авэ́ та̃́ эме́, э́ ки́ пу́р э́ль нетэ́ плю́ кэ́̃ трэ́тр…",
+      "translation": "того, кого она так любила и кто для неё был теперь лишь предателем…",
+      "explanation": "Celui qu’elle avait tant aimé — «тот, кого она так любила» (plus-que-parfait); n’était plus qu’un traître — «был теперь лишь предателем».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aimé": [
+      "эме́",
+      "любимый (любил)"
+    ],
+    "amant": [
+      "ама́̃",
+      "любовник"
+    ],
+    "assura": [
+      "асюра́",
+      "заверил"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; avait une maîtresse — у него была любовница; avait aimé — любила"
+    ],
+    "beltham": [
+      "бэльта́м",
+      "Белтам"
+    ],
+    "blessée": [
+      "блесе́",
+      "раненая, оскорблённая"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "celui": [
+      "сёлюи́",
+      "тот; celui de — тот, что у"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "cœur": [
+      "кё́р",
+      "сердце"
+    ],
+    "d'indignation": [
+      "дэ̃динья̃сьо́̃",
+      "de + indignation; возмущения"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dira": [
+      "дира́",
+      "скажет"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fantômas": [
+      "фа̃тома́",
+      "Фантомас"
+    ],
+    "faudrait": [
+      "фодрэ́",
+      "надо бы"
+    ],
+    "faut": [
+      "фо́",
+      "нужно"
+    ],
+    "fit-elle": [
+      "фитэ́ль",
+      "сказала она (fit — сказала, passé simple от faire)"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; cette fois — на этот раз"
+    ],
+    "fond": [
+      "фо̃́",
+      "глубина; au fond de — в глубине"
+    ],
+    "françoise": [
+      "франсуа́з",
+      "Франсуаза"
+    ],
+    "frémissait": [
+      "фремисэ́",
+      "дрожало"
+    ],
+    "grande": [
+      "гра́̃д",
+      "большая; высокая (о женщине)"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "indignement": [
+      "э̃динёма́̃",
+      "низко, недостойно"
+    ],
+    "insista": [
+      "э̃систа́",
+      "настаивал"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; когда-либо"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jusqu'au": [
+      "жюско́",
+      "до (jusque + au)"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'amant": [
+      "лама́̃",
+      "l’ + amant; любовник"
+    ],
+    "l'homme": [
+      "ло́м",
+      "l’ + homme; мужчина"
+    ],
+    "l'idée": [
+      "лиде́",
+      "l’ + idée; мысль"
+    ],
+    "l'âme": [
+      "ла́м",
+      "l’ + âme; душа"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lady": [
+      "лэ́ди",
+      "леди"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lemercier": [
+      "лёмэрсье́",
+      "Лемерсье"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему; ей"
+    ],
+    "m'a": [
+      "ма́",
+      "me + a; мне"
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maîtresse": [
+      "мэтрэ́с",
+      "любовница"
+    ],
+    "merveilleux": [
+      "мэрвэйё́",
+      "чудесное"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "ordres": [
+      "о́рдр",
+      "приказы"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "prendre": [
+      "пра̃́др",
+      "принимать, брать"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (je ne puis — я не могу); затем"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "qu'un": [
+      "кэ́̃",
+      "que + un; ne… que — только"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "rencontrer": [
+      "ра̃ко̃тре́",
+      "встретить"
+    ],
+    "revenir": [
+      "рёвёни́р",
+      "вернуться"
+    ],
+    "reverrez": [
+      "рёвэре́",
+      "увидите снова"
+    ],
+    "revoir": [
+      "рёвуа́р",
+      "увидеть снова"
+    ],
+    "révolta": [
+      "револта́",
+      "возмутилась"
+    ],
+    "s'humilier": [
+      "сюмилье́",
+      "унижаться"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "superbe": [
+      "сюпэ́рб",
+      "великолепная"
+    ],
+    "supplier": [
+      "сюпплие́",
+      "умолять"
+    ],
+    "tant": [
+      "та̃́",
+      "столько; так сильно"
+    ],
+    "torturé": [
+      "тортюре́",
+      "измучил"
+    ],
+    "traître": [
+      "трэ́тр",
+      "предатель"
+    ],
+    "trompée": [
+      "тро̃пе́",
+      "обманутая"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "verrez": [
+      "вэре́",
+      "увидите"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть; à voir — на вид"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "yeux": [
+      "йё́",
+      "глаза"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ],
+    "étincelaient": [
+      "етэ̃сле́",
+      "сверкали"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "rencontrer",
+      "pronunciation": "ра̃ко̃тре́",
+      "translation": "встретить",
+      "reversePrompt": "Встретить, увидеть; инфинитив.",
+      "reverseAnswer": "rencontrer"
+    },
+    {
+      "original": "révolta",
+      "pronunciation": "револта́",
+      "translation": "возмутилась",
+      "reversePrompt": "Возмутилась; глагол в простом прошедшем времени, третье лицо единственного числа (se révolter).",
+      "reverseAnswer": "révolta"
+    },
+    {
+      "original": "indignement",
+      "pronunciation": "э̃динёма́̃",
+      "translation": "подло",
+      "reversePrompt": "Подло, недостойно; наречие.",
+      "reverseAnswer": "indignement"
+    },
+    {
+      "original": "trompée",
+      "pronunciation": "тро̃пе́",
+      "translation": "обманутая",
+      "reversePrompt": "Обманутая; причастие женского рода, единственное число.",
+      "reverseAnswer": "trompée"
+    },
+    {
+      "original": "torturé",
+      "pronunciation": "тортюре́",
+      "translation": "измучил",
+      "reversePrompt": "Измучил; причастие прошедшего времени.",
+      "reverseAnswer": "torturé"
+    },
+    {
+      "original": "insista",
+      "pronunciation": "э̃систа́",
+      "translation": "настаивал",
+      "reversePrompt": "Настаивал; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "insista"
+    },
+    {
+      "original": "étincelaient",
+      "pronunciation": "етэ̃сле́",
+      "translation": "сверкали",
+      "reversePrompt": "Сверкали; глагол в имперфекте, третье лицо множественного числа.",
+      "reverseAnswer": "étincelaient"
+    },
+    {
+      "original": "merveilleux",
+      "pronunciation": "мэрвэйё́",
+      "translation": "чудесный",
+      "reversePrompt": "Чудесный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "merveilleux"
+    },
+    {
+      "original": "s’humilier",
+      "pronunciation": "сюмилье́",
+      "translation": "унижаться",
+      "reversePrompt": "Унижаться; возвратный инфинитив.",
+      "reverseAnswer": "s’humilier"
+    },
+    {
+      "original": "traître",
+      "pronunciation": "трэ́тр",
+      "translation": "предатель",
+      "reversePrompt": "Предатель; существительное мужского рода, единственное число.",
+      "reverseAnswer": "traître"
+    }
+  ],
+  "editorialExceptions": []
+}
