@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch026",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md",
+    "sha256": "5e33c8053a167e66c10ff19ff0c695c50ddaabb6eb4827642dc92b6e5633ae20",
+    "start": 10826,
+    "end": 11636
+  },
+  "connectionNotes": [
+    "La grande dame s’appuyait au chambranle de la porte,",
+    "sentant ses jambes se dérober sous elle :",
+    "et sa main tremblante l’appuyait sur son front :",
+    "— Qu’alliez-vous faire ?",
+    "Дама, опираясь о косяк, в ужасе спрашивает, что наделала Нини и что наделала она сама. Низкий голос говорит, что она свершила правосудие; она оборачивается и цепенеет от ужаса при виде Жюва. Она падает на колени, называет его по имени, а Жюв бросается к ней и хватает за запястье, пока она прижимает револьвер ко лбу."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "sentant ses jambes se dérober sous elle :",
+      "pronunciation": "са̃та́̃ сэ́ жа́̃б сё́ деробе́ су́ э́ль :",
+      "translation": "чувствуя, как подкашиваются ноги:",
+      "explanation": "Sentant ses jambes se dérober — «чувствуя, как подкашиваются ноги» (причастие + se dérober — «ускользать, подкашиваться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— Qu’a-t-elle fait, gémit-elle,",
+      "pronunciation": "— катэ́ль фэ́, жемитэ́ль,",
+      "translation": "— Что она наделала, — простонала она,",
+      "explanation": "Qu’a-t-elle fait — «что она наделала» (вопрос с инверсией); gémit-elle — «простонала она» (вставное слово).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "la malheureuse qu’a-t-elle fait ?…",
+      "pronunciation": "ла́ малёрё́з катэ́ль фэ́ ?…",
+      "translation": "несчастная, что она наделала?…",
+      "explanation": "La malheureuse — «несчастная» (о Нини, переходит в обращение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Puis elle murmurait encore :",
+      "pronunciation": "пюи́ э́ль мюрмюрэ́ а̃ко́р :",
+      "translation": "Затем она снова прошептала:",
+      "explanation": "Murmurait encore — «шептала снова» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Et moi-même, qu’ai-je fait ?",
+      "pronunciation": "— э́ муамэ́м, кэ́ж фэ́ ?",
+      "translation": "— А я сама, что я наделала?",
+      "explanation": "Moi-même — «я сама» (усиленная форма); qu’ai-je fait — «что я наделала» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— … Vous avez fait justice, madame,",
+      "pronunciation": "— … ву́ аве́ фэ́ жюсти́с, мада́м,",
+      "translation": "— … Вы свершили правосудие, мадам, —",
+      "explanation": "Faire justice — «свершить правосудие»; vous avez fait — «вы совершили» (passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "déclara une voix grave.",
+      "pronunciation": "деклара́ ю́н вуа́ гра́в.",
+      "translation": "произнёс серьёзный голос.",
+      "explanation": "Déclara une voix grave — «произнёс серьёзный голос» (инверсия подлежащего).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "La meurtrière se retourna,",
+      "pronunciation": "ла́ мёртрие́р сё́ рётурна́,",
+      "translation": "Убийца обернулась,",
+      "explanation": "Se retourna — «обернулась» (passé simple, возвратный глагол).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et cette fois à la vue du personnage",
+      "pronunciation": "э́ сэ́т фуа́ а́ ла́ вю́ дю́ пэрсона́ж",
+      "translation": "и на этот раз при виде человека,",
+      "explanation": "À la vue du personnage — «при виде человека»; cette fois — «на этот раз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "qui se présentait devant elle,",
+      "pronunciation": "ки́ сё́ презата́̃ дёва́̃ э́ль,",
+      "translation": "представшего перед ней,",
+      "explanation": "Qui se présentait devant elle — «который предстал перед ней» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "elle demeura muette de terreur.",
+      "pronunciation": "э́ль дёмёра́ мюэ́т дё́ тэрё́р.",
+      "translation": "она онемела от ужаса.",
+      "explanation": "Demeura muette de terreur — «онемела от ужаса» (demeurer + прилагательное — «оставаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Le nouvel arrivant la considérait impassible,",
+      "pronunciation": "лё́ нувэ́ль арива́̃ ла́ ко̃сидерэ́ э̃паси́бль,",
+      "translation": "Новоприбывший смотрел на неё невозмутимо,",
+      "explanation": "Le nouvel arrivant — «новоприбывший»; la considérait impassible — «смотрел на неё невозмутимо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "les bras croisés.",
+      "pronunciation": "лэ́ бра́ круазе́.",
+      "translation": "скрестив руки.",
+      "explanation": "Les bras croisés — «скрестив руки» (абсолютная конструкция).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "La femme blonde s’effondra,",
+      "pronunciation": "ла́ фа́м бло̃́д сефо̃дра́,",
+      "translation": "Светловолосая женщина рухнула,",
+      "explanation": "S’effondra — «рухнула» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "elle tomba à genoux dans le sang :",
+      "pronunciation": "э́ль то̃ба́ а́ жёну́ да́̃ лё́ са́̃ :",
+      "translation": "упала на колени в кровь:",
+      "explanation": "Tomba à genoux — «упала на колени».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Juve, fit-elle… c’est vous… Juve…",
+      "pronunciation": "— жю́в, фитэ́ль… сэ́ ву́… жю́в…",
+      "translation": "— Жюв, — произнесла она… — это вы… Жюв…",
+      "explanation": "Fit-elle — «произнесла она» (вставное слово); c’est vous — «это вы».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "comment êtes-vous ici ?…",
+      "pronunciation": "кома́̃ этву́ иси́ ?…",
+      "translation": "как вы здесь оказались?…",
+      "explanation": "Comment êtes-vous ici — «как вы здесь оказались» (инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Mais le policier se précipita",
+      "pronunciation": "мэ́ лё́ полисье́ сё́ пресипита́",
+      "translation": "Но полицейский бросился вперёд",
+      "explanation": "Se précipita — «бросился вперёд» (passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "et, de ses mains nerveuses, il serrait le poignet de la femme tragique :",
+      "pronunciation": "э́, дё́ сэ́ мэ̃́ нэрвё́з, и́ль сэрэ́ лё́ пуаньэ́ дё́ ла́ фа́м тражи́к :",
+      "translation": "и своими нервными руками сжал запястье трагической женщины:",
+      "explanation": "De ses mains nerveuses — «своими нервными руками»; il serrait le poignet — «он сжимал запястье» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Celle-ci dans un effort suprême avait repris le revolver",
+      "pronunciation": "сэльси́ да́̃ э́̃ эфо́р сюпрэ́м авэ́ рёпри́ лё́ рэвольвэ́р",
+      "translation": "Та, в последнем усилии, снова схватила револьвер,",
+      "explanation": "Dans un effort suprême — «в последнем усилии»; avait repris — «снова взяла» (plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "avec lequel elle avait abattu comme un chien Nini Guinon,",
+      "pronunciation": "авэ́к лёкэ́ль э́ль авэ́ абатю́ ко́м э́̃ шье́̃ нини́ гино́̃,",
+      "translation": "из которого застрелила, как собаку, Нини Гинон,",
+      "explanation": "Avec lequel — «из которого»; avait abattu comme un chien — «застрелила, как собаку».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et sa main tremblante l’appuyait sur son front :",
+      "pronunciation": "э́ са́ мэ̃́ тра̃бла́̃т лапюийэ́ сю́р со́̃ фро̃́ :",
+      "translation": "и её дрожащая рука прижимала его ко лбу:",
+      "explanation": "Sa main tremblante — «её дрожащая рука»; l’appuyait sur son front — «прижимала его ко лбу» (imparfait).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "abattu": [
+      "абатю́",
+      "застрелила; abattre — убить"
+    ],
+    "arrivant": [
+      "арива́̃",
+      "прибывший"
+    ],
+    "avait": [
+      "авэ́",
+      "имела; avait repris — взяла обратно; avait abattu — застрелила (plus-que-parfait)"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "вы имеете (avoir)"
+    ],
+    "blonde": [
+      "бло̃́д",
+      "светлая (о волосах)"
+    ],
+    "bras": [
+      "бра́",
+      "руки"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это"
+    ],
+    "celle-ci": [
+      "сэльси́",
+      "эта (последняя названная)"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chien": [
+      "шье́̃",
+      "собака"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "considérait": [
+      "ко̃сидерэ́",
+      "рассматривал"
+    ],
+    "croisés": [
+      "круазе́",
+      "скрещённые"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demeura": [
+      "дёмёра́",
+      "осталась"
+    ],
+    "devant": [
+      "дёва́̃",
+      "перед"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "déclara": [
+      "деклара́",
+      "заявил(а)"
+    ],
+    "dérober": [
+      "деробе́",
+      "ускользать; se dérober — подкашиваться"
+    ],
+    "effort": [
+      "эфо́р",
+      "усилие"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал(а); делает; faire justice — свершить правосудие"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fit-elle": [
+      "фитэ́ль",
+      "сказала она (fit — сказала, passé simple от faire)"
+    ],
+    "fois": [
+      "фуа́",
+      "раз; cette fois — на этот раз"
+    ],
+    "front": [
+      "фро̃́",
+      "лоб"
+    ],
+    "genoux": [
+      "жёну́",
+      "колени"
+    ],
+    "grave": [
+      "гра́в",
+      "низкий, серьёзный"
+    ],
+    "guinon": [
+      "гино́̃",
+      "Гинон"
+    ],
+    "gémit-elle": [
+      "жемитэ́ль",
+      "простонала она"
+    ],
+    "ici": [
+      "иси́",
+      "здесь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impassible": [
+      "э̃паси́бль",
+      "невозмутимый"
+    ],
+    "jambes": [
+      "жа́̃б",
+      "ноги"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие; faire justice — свершить правосудие"
+    ],
+    "juve": [
+      "жю́в",
+      "Жюв"
+    ],
+    "l'appuyait": [
+      "лапюийэ́",
+      "l’ + appuyait; прижимала её"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lequel": [
+      "лёкэ́ль",
+      "в котором"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "madame": [
+      "мада́м",
+      "госпожа"
+    ],
+    "main": [
+      "мэ̃́",
+      "рука"
+    ],
+    "mains": [
+      "мэ̃́",
+      "руки (кисти)"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "malheureuse": [
+      "малёрё́з",
+      "несчастная"
+    ],
+    "meurtrière": [
+      "мёртрие́р",
+      "убийца (ж.)"
+    ],
+    "moi-même": [
+      "муамэ́м",
+      "я сама"
+    ],
+    "muette": [
+      "мюэ́т",
+      "немая"
+    ],
+    "murmurait": [
+      "мюрмюрэ́",
+      "шептала"
+    ],
+    "nerveuses": [
+      "нэрвё́з",
+      "нервные"
+    ],
+    "nini": [
+      "нини́",
+      "Нини"
+    ],
+    "nouvel": [
+      "нувэ́ль",
+      "новый (перед гласной)"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персона"
+    ],
+    "poignet": [
+      "пуаньэ́",
+      "запястье"
+    ],
+    "policier": [
+      "полисье́",
+      "полицейский"
+    ],
+    "précipita": [
+      "пресипита́",
+      "бросилась; se précipiter — броситься"
+    ],
+    "présentait": [
+      "презата́̃",
+      "появлялся"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "qu'a-t-elle": [
+      "катэ́ль",
+      "que + a-t-elle; что сделала она"
+    ],
+    "qu'ai-je": [
+      "кэ́ж",
+      "que + ai-je; что я"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "repris": [
+      "рёпри́",
+      "взяла обратно (reprendre)"
+    ],
+    "retourna": [
+      "рётурна́",
+      "обернулась"
+    ],
+    "revolver": [
+      "рэвольвэ́р",
+      "револьвер"
+    ],
+    "s'effondra": [
+      "сефо̃дра́",
+      "рухнула"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sang": [
+      "са́̃",
+      "кровь"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "sentant": [
+      "са̃та́̃",
+      "чувствуя"
+    ],
+    "serrait": [
+      "сэрэ́",
+      "сжимал"
+    ],
+    "ses": [
+      "сэ́",
+      "его; её (мн. ч.)"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sous": [
+      "су́",
+      "под"
+    ],
+    "suprême": [
+      "сюпрэ́м",
+      "последнее, высшее"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "terreur": [
+      "тэрё́р",
+      "ужас"
+    ],
+    "tomba": [
+      "то̃ба́",
+      "упала"
+    ],
+    "tragique": [
+      "тражи́к",
+      "трагическая"
+    ],
+    "tremblante": [
+      "тра̃бла́̃т",
+      "дрожащая"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vue": [
+      "вю́",
+      "вид; à la vue de — при виде"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "êtes-vous": [
+      "этву́",
+      "êtes + vous; (кто) вы"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "dérober",
+      "pronunciation": "деробе́",
+      "translation": "ускользать",
+      "reversePrompt": "Ускользать, подкашиваться (se dérober); инфинитив.",
+      "reverseAnswer": "dérober"
+    },
+    {
+      "original": "gémit-elle",
+      "pronunciation": "жемитэ́ль",
+      "translation": "простонала",
+      "reversePrompt": "Простонала она; вставное слово после реплики, простое прошедшее время.",
+      "reverseAnswer": "gémit-elle"
+    },
+    {
+      "original": "murmurait",
+      "pronunciation": "мюрмюрэ́",
+      "translation": "шептала",
+      "reversePrompt": "Шептала; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "murmurait"
+    },
+    {
+      "original": "justice",
+      "pronunciation": "жюсти́с",
+      "translation": "правосудие",
+      "reversePrompt": "Правосудие; существительное женского рода, единственное число.",
+      "reverseAnswer": "justice"
+    },
+    {
+      "original": "muette",
+      "pronunciation": "мюэ́т",
+      "translation": "немая",
+      "reversePrompt": "Немая, онемевшая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "muette"
+    },
+    {
+      "original": "croisés",
+      "pronunciation": "круазе́",
+      "translation": "скрещённые",
+      "reversePrompt": "Скрещённые; причастие мужского рода, множественное число.",
+      "reverseAnswer": "croisés"
+    },
+    {
+      "original": "s’effondra",
+      "pronunciation": "сефо̃дра́",
+      "translation": "рухнула",
+      "reversePrompt": "Рухнула; возвратный глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "s’effondra"
+    },
+    {
+      "original": "poignet",
+      "pronunciation": "пуаньэ́",
+      "translation": "запястье",
+      "reversePrompt": "Запястье; существительное мужского рода, единственное число.",
+      "reverseAnswer": "poignet"
+    },
+    {
+      "original": "suprême",
+      "pronunciation": "сюпрэ́м",
+      "translation": "последний",
+      "reversePrompt": "Последний, высший; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "suprême"
+    },
+    {
+      "original": "tremblante",
+      "pronunciation": "тра̃бла́̃т",
+      "translation": "дрожащая",
+      "reversePrompt": "Дрожащая; причастие настоящего времени, женский род, единственное число.",
+      "reverseAnswer": "tremblante"
+    }
+  ],
+  "editorialExceptions": []
+}
