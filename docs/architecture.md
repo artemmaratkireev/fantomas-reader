@@ -25,9 +25,9 @@ Routing is in [`App.tsx`](../app/src/App.tsx) (`parseHash`, route kinds `navigat
 
 ### Speed-reading data path
 
-1. **Source.** The unmodified French chapter Markdown, for example `content/books/le-pendu-de-londres/chapters/25-le-triomphe-de-juve.fr.md`. There is no separate speed-reading source; do not edit a copy.
+1. **Source.** The unmodified French chapter Markdown, for example `content/books/le-pendu-de-londres/chapters/26-justiciere-et-complice.fr.md`. There is no separate speed-reading source; do not edit a copy.
 2. **Asset generation.** The Vite plugin [`speed-reading-plugin.ts`](../app/scripts/speed-reading-plugin.ts) holds a list of `{ number, file }` entries. For each entry it removes the first `##` heading, splits the body into paragraphs at blank lines, collapses whitespace inside each paragraph, and emits `speed/chapter<N>.json`: a JSON array of paragraph strings. A scene separator is the paragraph `***`. The plugin serves the same JSON from the dev server and emits it as a build asset. Nothing is committed under `app/public/speed/`.
-3. **Registration.** [`App.tsx`](../app/src/App.tsx) maps chapter IDs to asset names in `speedAssets`, for example `'le-pendu-de-londres-ch025': 'chapter25'`. The speed route renders `SpeedReader` only when the chapter is published and has an entry in this map. A published chapter without an entry shows an empty frame (`data-testid="speed-reading-frame"`); an unpublished chapter shows "Эта глава пока недоступна."
+3. **Registration.** [`speedAssets.ts`](../app/src/lib/speedAssets.ts) maps chapter IDs to asset names in `speedAssets`, for example `'le-pendu-de-londres-ch026': 'chapter26'`, and exposes them through `speedAssetFor`. The speed route in [`App.tsx`](../app/src/App.tsx) renders `SpeedReader` only when the chapter is published and has an entry in this map. A published chapter without an entry shows an empty frame (`data-testid="speed-reading-frame"`); an unpublished chapter shows "Эта глава пока недоступна."
 4. **Rendering.** `SpeedReader` fetches `${BASE_URL}speed/<asset>.json` with `cache: 'no-cache'` and validates that it is a non-empty array of non-empty strings. It counts words across paragraphs, paginates by binary search so each page fits the frame without scrolling, and repaginates on resize, font-size change, and web-font load. Pages are word ranges, so a paragraph may continue on the next page (`speed-continuation`). The reading position is kept as a word offset when the font size changes.
 
 ### Reader controls
@@ -43,14 +43,14 @@ Adding a chapter to speed reading is a small code change, not a content task:
 
 1. Make sure the chapter's French file exists in `content/books/<bookId>/chapters/` and starts with a `##` heading.
 2. Add `{ number, file }` to the `chapters` list in `speed-reading-plugin.ts`.
-3. Add the chapter ID and `chapter<N>` asset name to `speedAssets` in `App.tsx`.
-4. Add a test like [`chapter25-speed-reader.spec.ts`](../app/tests/chapter25-speed-reader.spec.ts) and make sure the chapter is in the content release.
+3. Add the chapter ID and `chapter<N>` asset name to `speedAssets` in [`speedAssets.ts`](../app/src/lib/speedAssets.ts).
+4. Add a test like [`chapter26-speed-reader.spec.ts`](../app/tests/chapter26-speed-reader.spec.ts) and make sure the chapter is in the content release.
 
-The plugin and `speedAssets` currently cover chapters 18–25 of *Le Pendu de Londres*. Chapter 26 has a source file and Navigator parts in progress but no speed-reading entry yet.
+The plugin and `speedAssets` currently cover chapters 18–26 of *Le Pendu de Londres*. Chapter 27 has a source file and published Navigator parts (parts 1–7; part 8 is not yet published) but no speed-reading entry and no chapter reverse exam yet.
 
 ### Tests
 
-[`chapter25-speed-reader.spec.ts`](../app/tests/chapter25-speed-reader.spec.ts) checks that the asset reproduces the source body word for word, and that the pages cover the chapter exactly, in order, without overflowing the frame (390×844 viewport). [`toc.spec.ts`](../app/tests/toc.spec.ts) checks that the mode links appear only after a chapter is expanded and that `Скорочтение` opens the `/speed` route.
+[`chapter26-speed-reader.spec.ts`](../app/tests/chapter26-speed-reader.spec.ts) checks that the asset reproduces the source body word for word, and that the pages cover the chapter exactly, in order, without overflowing the frame (390×844 viewport). [`toc.spec.ts`](../app/tests/toc.spec.ts) checks that the mode links appear only after a chapter is expanded and that `Скорочтение` opens the `/speed` route.
 
 ## Local storage
 
