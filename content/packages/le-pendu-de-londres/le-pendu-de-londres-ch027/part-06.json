@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 6,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 3574,
+    "end": 4254
+  },
+  "connectionNotes": [
+    "des vieux serviteurs, répondit :",
+    "— Vous avez tort, Joé Lamp,",
+    "entre la ménagère et son maître.",
+    "Joé Lamp n’était pas seulement marchand de bonbons et de jouets.",
+    "Бетти возражает, что хозяин зря выходит из себя: она не упустила ни одного покупателя. Лэмп велит ей заниматься карамелями, а старая служанка, сложив руки, предупреждает, что его ремесло плохо кончится для его здоровья. Он приказывает ей замолчать, а ремесло палача давно служит предметом их споров."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Vous avez tort, Joé Lamp,",
+      "pronunciation": "— ву́ аве́ то́р, жоэ́ ла́мп,",
+      "translation": "— Вы неправы, Джо Лэмп,",
+      "explanation": "Vous avez tort, Joé Lamp — «вы неправы, Джо Лэмп» (avoir tort — «быть неправым»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "de vous mettre ainsi en colère…",
+      "pronunciation": "дё́ ву́ мэ́тр э̃си́ а́̃ колэ́р…",
+      "translation": "что так выходите из себя…",
+      "explanation": "De vous mettre ainsi en colère — «что так выходите из себя» (se mettre en colère — «злиться, выходить из себя»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Je n’ai manqué aucun client",
+      "pronunciation": "жё́ нэ́ ма̃ке́ окэ́̃ кльиа́̃",
+      "translation": "Я не упустила ни одного покупателя",
+      "explanation": "Je n’ai manqué aucun client — «я не упустила ни одного покупателя» (ne… aucun — «ни один»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et vous voilà tout congestionné.",
+      "pronunciation": "э́ ву́ вуала́ ту́ ко̃жестьоне́.",
+      "translation": "и вот вы уже багровый.",
+      "explanation": "Et vous voilà tout congestionné — «и вот вы уже багровый» (vous voilà — «вот вы уже»; congestionné — «с прилившей к лицу кровью»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— Ça ne vous regarde pas, Betty,",
+      "pronunciation": "— са́ нё́ ву́ рёга́рд па́, бэти́,",
+      "translation": "— Это вас не касается, Бетти,",
+      "explanation": "Ça ne vous regarde pas, Betty — «это вас не касается, Бетти» (regarder — здесь «касаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "allez plutôt vous occuper de vos caramels.",
+      "pronunciation": "але́ плюто́ ву́ окюпе́ дё́ во́ карамэ́ль.",
+      "translation": "лучше идите займитесь своими карамелями.",
+      "explanation": "Allez plutôt vous occuper de vos caramels — «лучше идите займитесь своими карамелями» (s’occuper de — «заниматься»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "La vieille servante joignit les mains…",
+      "pronunciation": "ла́ вьэ́й сэрва́̃т жуани́ лэ́ мэ́̃…",
+      "translation": "Старая служанка сложила руки…",
+      "explanation": "La vieille servante joignit les mains — «старая служанка сложила руки» (joignit — passé simple от joindre).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "— Si c’est Dieu possible, dit-elle,",
+      "pronunciation": "— си́ сэ́ дьё́ поси́бль, дитэ́ль,",
+      "translation": "— Господи Боже, — сказала она, —",
+      "explanation": "Si c’est Dieu possible, dit-elle — «Господи Боже, — сказала она» (старинное восклицание; dit-elle — инверсия после прямой речи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "mais, oui, vraiment,",
+      "pronunciation": "мэ́, уи́, врэма́̃,",
+      "translation": "но да, право,",
+      "explanation": "Mais, oui, vraiment — «но да, право» (vraiment — «в самом деле»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "cela vous jouera un mauvais tour…",
+      "pronunciation": "сёла́ ву́ жура́ э́̃ мове́ ту́р…",
+      "translation": "это сыграет с вами злую шутку…",
+      "explanation": "Cela vous jouera un mauvais tour — «это сыграет с вами злую шутку» (jouer un tour — «сыграть шутку»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Vous n’êtes pas de santé si solide…",
+      "pronunciation": "ву́ нэ́т па́ дё́ са̃те́ си́ соли́д…",
+      "translation": "Здоровье у вас не такое уж крепкое…",
+      "explanation": "Vous n’êtes pas de santé si solide — «здоровье у вас не такое уж крепкое» (de santé — «по здоровью»; si — «так, настолько»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Et avec le métier",
+      "pronunciation": "э́ авэ́к лё́ метье́",
+      "translation": "А с тем ремеслом,",
+      "explanation": "Et avec le métier — «а с тем ремеслом» (le métier — «ремесло, занятие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "que vous faites.",
+      "pronunciation": "кё́ ву́ фэ́т.",
+      "translation": "которым вы занимаетесь.",
+      "explanation": "Que vous faites — «которым вы занимаетесь» (faire un métier — «заниматься ремеслом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Le métier que je fais",
+      "pronunciation": "— лё́ метье́ кё́ жё́ фэ́",
+      "translation": "— Ремесло, которым я занимаюсь,",
+      "explanation": "Le métier que je fais — «ремесло, которым я занимаюсь» (que — относительное местоимение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "ne vous regarde pas.",
+      "pronunciation": "нё́ ву́ рёга́рд па́.",
+      "translation": "вас не касается.",
+      "explanation": "Ne vous regarde pas — «вас не касается» (ne… pas).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Je m’en flatte, monsieur Joé…",
+      "pronunciation": "— жё́ ма́̃ фла́т, мёсьё́ жоэ́…",
+      "translation": "— Льщу себя надеждой, господин Джо…",
+      "explanation": "Je m’en flatte, monsieur Joé — «льщу себя надеждой, господин Джо» (se flatter de — «льстить себя надеждой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Et moi, Dame Betty,",
+      "pronunciation": "— э́ муа́, да́м бэти́,",
+      "translation": "— А я, Дама Бетти,",
+      "explanation": "Et moi, Dame Betty — «а я, Дама Бетти» (moi — ударная форма «я»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je vous ordonne de vous taire.",
+      "pronunciation": "жё́ ву́ орно́н дё́ ву́ тэ́р.",
+      "translation": "приказываю вам замолчать.",
+      "explanation": "Je vous ordonne de vous taire — «приказываю вам замолчать» (ordonner de + инфинитив; se taire — «молчать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Le métier de Joé Lamp",
+      "pronunciation": "лё́ метье́ дё́ жоэ́ ла́мп",
+      "translation": "Ремесло Джо Лэмпа,",
+      "explanation": "Le métier de Joé Lamp — «ремесло Джо Лэмпа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "dont parlait, avec tant d’horreur, Dame Betty,",
+      "pronunciation": "до́̃ парлэ́, авэ́к та́̃ доро́р, да́м бэти́,",
+      "translation": "о котором с таким ужасом говорила Дама Бетти,",
+      "explanation": "Dont parlait, avec tant d’horreur, Dame Betty — «о котором с таким ужасом говорила Дама Бетти» (dont — «о котором»; tant d’ — «столько, такой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "était l’un des plus fréquents sujets de discussion",
+      "pronunciation": "этэ́ лэ́̃ дэ́ плю́ фрека́̃ сюжэ́ дё́ дискюсьо́̃",
+      "translation": "было одной из самых частых тем споров",
+      "explanation": "Était l’un des plus fréquents sujets de discussion — «было одной из самых частых тем споров» (l’un des plus… — «один из самых…»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "entre la ménagère et son maître.",
+      "pronunciation": "а́̃тр ла́ менажэ́р э́ со́̃ мэ́тр.",
+      "translation": "между домоправительницей и её хозяином.",
+      "explanation": "Entre la ménagère et son maître — «между домоправительницей и её хозяином» (entre — «между»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так"
+    ],
+    "allez": [
+      "але́",
+      "идите; allez plutôt — лучше идите"
+    ],
+    "aucun": [
+      "окэ́̃",
+      "никакой"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "avez": [
+      "аве́",
+      "имеете; vous avez tort — вы неправы"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est là — вот в чём"
+    ],
+    "caramels": [
+      "карамэ́ль",
+      "карамели, ириски"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "client": [
+      "кльиа́̃",
+      "клиент, покупатель"
+    ],
+    "colère": [
+      "колэ́р",
+      "гнев"
+    ],
+    "congestionné": [
+      "ко̃жестьоне́",
+      "с прилившей кровью, побагровевший"
+    ],
+    "d'horreur": [
+      "доро́р",
+      "de + horreur; от ужаса"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "discussion": [
+      "дискюсьо́̃",
+      "обсуждение, спор"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "dont": [
+      "до́̃",
+      "которого, о котором; à la façon dont — так, как"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fais": [
+      "фэ́",
+      "делаю"
+    ],
+    "faites": [
+      "фэ́т",
+      "делаете; que vous faites — которое вы выполняете"
+    ],
+    "flatte": [
+      "фла́т",
+      "льщу; je m’en flatte — льщу себя надеждой"
+    ],
+    "fréquents": [
+      "фрека́̃",
+      "частые"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joignit": [
+      "жуани́",
+      "сложила"
+    ],
+    "jouera": [
+      "жура́",
+      "сыграет; jouer un tour — сыграть шутку"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'un": [
+      "лэ́̃",
+      "l’ + un; один"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "m'en": [
+      "ма́̃",
+      "me + en; je m’en flatte — льщу себя этим"
+    ],
+    "mains": [
+      "мэ́̃",
+      "руки (кисти)"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "manqué": [
+      "ма̃ке́",
+      "упустил(а), пропустила"
+    ],
+    "mauvais": [
+      "мове́",
+      "дурной, злой"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "поставить; se mettre en colère — рассердиться"
+    ],
+    "moi": [
+      "муа́",
+      "я, мне, меня (ударная форма)"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "ménagère": [
+      "менажэ́р",
+      "домоправительница, хозяйка"
+    ],
+    "métier": [
+      "метье́",
+      "ремесло, занятие"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'êtes": [
+      "нэ́т",
+      "не являетесь"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "occuper": [
+      "окюпе́",
+      "занять; s’occuper de — заниматься"
+    ],
+    "ordonne": [
+      "орно́н",
+      "приказываю"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; ne… plus — больше не; ne… plus qu’un — всего лишь"
+    ],
+    "plutôt": [
+      "плюто́",
+      "скорее"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно; Dieu possible! — Боже мой!"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "regarde": [
+      "рёга́рд",
+      "касается; ça vous regarde — это вас касается"
+    ],
+    "santé": [
+      "са̃те́",
+      "здоровье"
+    ],
+    "servante": [
+      "сэрва́̃т",
+      "служанка"
+    ],
+    "si": [
+      "си́",
+      "если; так (si solide — так крепкий)"
+    ],
+    "solide": [
+      "соли́д",
+      "крепкий"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sujets": [
+      "сюжэ́",
+      "предметы, темы"
+    ],
+    "taire": [
+      "тэ́р",
+      "молчать; se taire — замолчать"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; так сильно"
+    ],
+    "tort": [
+      "то́р",
+      "неправота; avoir tort — быть неправым"
+    ],
+    "tour": [
+      "ту́р",
+      "очередь; шутка; jouer un tour — сыграть злую шутку"
+    ],
+    "tout": [
+      "ту́",
+      "всё; совсем"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "voilà": [
+      "вуала́",
+      "вот; vous voilà — вот вы"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vraiment": [
+      "врэма́̃",
+      "правда"
+    ],
+    "ça": [
+      "са́",
+      "это"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "tort",
+      "pronunciation": "то́р",
+      "translation": "неправота",
+      "reversePrompt": "Неправота, вина; существительное мужского рода, единственное число.",
+      "reverseAnswer": "tort"
+    },
+    {
+      "original": "congestionné",
+      "pronunciation": "ко̃жестьоне́",
+      "translation": "побагровевший",
+      "reversePrompt": "Побагровевший, с прилившей кровью; причастие-прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "congestionné"
+    },
+    {
+      "original": "caramels",
+      "pronunciation": "карамэ́ль",
+      "translation": "карамели",
+      "reversePrompt": "Карамели, ириски; существительное мужского рода, множественное число.",
+      "reverseAnswer": "caramels"
+    },
+    {
+      "original": "joignit",
+      "pronunciation": "жуани́",
+      "translation": "сложила",
+      "reversePrompt": "Сложила, соединила; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "joignit"
+    },
+    {
+      "original": "jouera",
+      "pronunciation": "жура́",
+      "translation": "сыграет",
+      "reversePrompt": "Сыграет; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "jouera"
+    },
+    {
+      "original": "solide",
+      "pronunciation": "соли́д",
+      "translation": "крепкий",
+      "reversePrompt": "Крепкий, прочный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "solide"
+    },
+    {
+      "original": "métier",
+      "pronunciation": "метье́",
+      "translation": "ремесло",
+      "reversePrompt": "Ремесло, занятие; существительное мужского рода, единственное число.",
+      "reverseAnswer": "métier"
+    },
+    {
+      "original": "ordonne",
+      "pronunciation": "орно́н",
+      "translation": "приказываю",
+      "reversePrompt": "Приказываю; глагол в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "ordonne"
+    },
+    {
+      "original": "taire",
+      "pronunciation": "тэ́р",
+      "translation": "молчать",
+      "reversePrompt": "Молчать (se taire — замолчать); инфинитив.",
+      "reverseAnswer": "taire"
+    },
+    {
+      "original": "fréquents",
+      "pronunciation": "фрека́̃",
+      "translation": "частые",
+      "reversePrompt": "Частые; прилагательное мужского рода, множественного числа.",
+      "reverseAnswer": "fréquents"
+    }
+  ],
+  "editorialExceptions": []
+}
