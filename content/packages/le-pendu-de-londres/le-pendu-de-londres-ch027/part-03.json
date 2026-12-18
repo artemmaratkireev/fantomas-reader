@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 3,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 1561,
+    "end": 2221
+  },
+  "connectionNotes": [
+    "n’arrivant au collège voisin qu’à huit heures et demie.",
+    "À vrai dire surtout,",
+    "à faire son apparition.",
+    "C’était un petit homme, blond,",
+    "Хотя Бетти опасалась, что хозяин услышит шум ставен, на деле его будил её грохот, ведь нервная старуха всегда снимала их с грубостью. И в это утро последствие не заставило себя ждать: из комнаты наверху раздаётся гневный, повелительный голос, зовущий Бетти, а затем появляется сам хозяин."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "À vrai dire surtout,",
+      "pronunciation": "а́ врэ́ ди́р сюрту́,",
+      "translation": "А главное, по правде говоря,",
+      "explanation": "À vrai dire surtout — «а главное, по правде говоря» (surtout — «главным образом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "il n’était point nécessaire",
+      "pronunciation": "и́ль нетэ́ пуэ́̃ несэсэ́р",
+      "translation": "вовсе не было нужно,",
+      "explanation": "Il n’était point nécessaire — «вовсе не было нужно» (point — книжное «не»; nécessaire — «необходимый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que Joé Lamp eût l’oreille fine",
+      "pronunciation": "кё́ жоэ́ ла́мп ю́ лорэ́й фи́н",
+      "translation": "чтобы у Джо Лэмпа был тонкий слух,",
+      "explanation": "Que Joé Lamp eût l’oreille fine — «чтобы у Джо Лэмпа был тонкий слух» (eût — сослагательное после il n’était point nécessaire que).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "pour entendre, du haut de sa chambre,",
+      "pronunciation": "пу́р а̃та́̃др, дю́ о́ дё́ са́ ша́̃бр,",
+      "translation": "чтобы расслышать с высоты своей комнаты,",
+      "explanation": "Pour entendre, du haut de sa chambre — «чтобы расслышать с высоты своей комнаты» (du haut de — «с высоты»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Dame Betty décrocher les volets,",
+      "pronunciation": "да́м бэти́ декроше́ лэ́ волэ́,",
+      "translation": "как Дама Бетти снимает ставни,",
+      "explanation": "Dame Betty décrocher les volets — «как Дама Бетти снимает ставни» (инфинитив после entendre — «слышать, как…»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "car nerveuse,",
+      "pronunciation": "ка́р нэрвё́з,",
+      "translation": "ведь, нервничая,",
+      "explanation": "Car nerveuse — «ведь, нервничая» (car — «ибо, ведь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "la vieille femme",
+      "pronunciation": "ла́ вьэ́й фа́м",
+      "translation": "старая женщина,",
+      "explanation": "La vieille femme — «старая женщина» (то есть Бетти).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "en se livrant à cette besogne",
+      "pronunciation": "а́̃ сё́ лива́̃ а́ сэ́т бёзо́нь",
+      "translation": "принимаясь за это дело,",
+      "explanation": "En se livrant à cette besogne — «принимаясь за это дело» (se livrer à — «предаваться, заниматься»; en + причастие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ne manquait jamais de le faire",
+      "pronunciation": "нё́ ма̃кэ́ жамэ́ дё́ лё́ фэ́р",
+      "translation": "всегда делала это",
+      "explanation": "Ne manquait jamais de le faire — «всегда делала это» (ne manquer jamais de — «непременно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "avec une telle brutalité",
+      "pronunciation": "авэ́к ю́н тэ́ль брютали́те",
+      "translation": "с такой грубостью,",
+      "explanation": "Avec une telle brutalité — «с такой грубостью» (tel — «такой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’elle causait un vacarme épouvantable.",
+      "pronunciation": "кэ́ль козэ́ э́̃ вака́рм епува̃та́бль.",
+      "translation": "что поднимала ужасный шум.",
+      "explanation": "Qu’elle causait un vacarme épouvantable — «что поднимала ужасный шум» (causer — «причинять, производить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Ce matin-là, comme les autres,",
+      "pronunciation": "сё́ мате̃ла́, ко́м лэ́ о́тр,",
+      "translation": "В то утро, как и в другие,",
+      "explanation": "Ce matin-là, comme les autres — «в то утро, как и в другие» (les autres — «другие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "le résultat d’une telle façon d’opérer",
+      "pronunciation": "лё́ резюльта́ дю́н тэ́ль фасо́̃ допере́",
+      "translation": "последствие такого способа действовать",
+      "explanation": "Le résultat d’une telle façon d’opérer — «последствие такого способа действовать» (façon de + инфинитив — «способ делать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "ne se fit pas attendre : — Betty.",
+      "pronunciation": "нё́ сё́ фи́ па́ ата́̃др : — бэти́.",
+      "translation": "не заставило себя ждать: — Бетти.",
+      "explanation": "Ne se fit pas attendre — «не заставило себя ждать» (se fit — passé simple от se faire; attendre — «ждать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "La voix qui appelait",
+      "pronunciation": "ла́ вуа́ ки́ аплэ́",
+      "translation": "Голос, который звал,",
+      "explanation": "La voix qui appelait — «голос, который звал» (imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "était coléreuse, impérieuse et désagréable,",
+      "pronunciation": "этэ́ колерё́з, э̃перьё́з э́ дезагреа́бль,",
+      "translation": "был гневный, повелительный и неприятный,",
+      "explanation": "Était coléreuse, impérieuse et désagréable — «был гневный, повелительный и неприятный» (прилагательные женского рода при voix).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "une voix de tête",
+      "pronunciation": "ю́н вуа́ дё́ тэ́т",
+      "translation": "высокий фальцетный голос,",
+      "explanation": "Une voix de tête — «высокий фальцетный голос» (voix de tête — «фальцет»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "qui disposait mal en faveur de l’interlocuteur.",
+      "pronunciation": "ки́ диспозэ́ ма́ль а́̃ фаво́р дё́ лэ̃терлокютё́р.",
+      "translation": "который располагал не в пользу собеседника.",
+      "explanation": "Qui disposait mal en faveur de l’interlocuteur — «который располагал не в пользу собеседника» (disposer mal en faveur de — «настраивать неблагоприятно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Le personnage qui, d’ailleurs,",
+      "pronunciation": "лё́ пэрсона́ж ки́, дайё́р,",
+      "translation": "Человек, который, впрочем,",
+      "explanation": "Le personnage qui, d’ailleurs — «человек, который, впрочем» (d’ailleurs — «впрочем, к тому же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "continuait à appeler de plus en plus fort Betty,",
+      "pronunciation": "ко̃тинюэ́ а́ аплё́ дё́ плю́ а́̃ плю́ фо́р бэти́,",
+      "translation": "продолжал звать Бетти всё громче,",
+      "explanation": "Continuait à appeler de plus en plus fort Betty — «продолжал звать Бетти всё громче» (de plus en plus — «всё более»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "ne tarda pas",
+      "pronunciation": "нё́ тарда́ па́",
+      "translation": "не замедлил",
+      "explanation": "Ne tarda pas — «не замедлил» (ne pas tarder à — «вскоре сделать что-то»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à faire son apparition.",
+      "pronunciation": "а́ фэ́р со́̃ апарисьо́̃.",
+      "translation": "показаться.",
+      "explanation": "À faire son apparition — «появиться» (faire son apparition — «показаться»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "apparition": [
+      "апарисьо́̃",
+      "появление"
+    ],
+    "appelait": [
+      "аплэ́",
+      "звал"
+    ],
+    "appeler": [
+      "аплё́",
+      "звать"
+    ],
+    "attendre": [
+      "ата́̃др",
+      "ждать"
+    ],
+    "autres": [
+      "о́тр",
+      "другие"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "besogne": [
+      "бёзо́нь",
+      "работа, занятие"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "brutalité": [
+      "брютали́те",
+      "грубость"
+    ],
+    "car": [
+      "ка́р",
+      "ибо; ведь"
+    ],
+    "causait": [
+      "козэ́",
+      "причиняла, производила"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "chambre": [
+      "ша́̃бр",
+      "комната, спальня"
+    ],
+    "coléreuse": [
+      "колерё́з",
+      "гневная"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "continuait": [
+      "ко̃тинюэ́",
+      "продолжал"
+    ],
+    "d'ailleurs": [
+      "дайё́р",
+      "впрочем"
+    ],
+    "d'opérer": [
+      "допере́",
+      "de + opérer; действовать"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "disposait": [
+      "диспозэ́",
+      "располагал; disposer mal en faveur de — настраивать неблагоприятно к"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "décrocher": [
+      "декроше́",
+      "снимать, отцеплять"
+    ],
+    "désagréable": [
+      "дезагреа́бль",
+      "неприятная"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "entendre": [
+      "а̃та́̃др",
+      "слышать"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (сослагательное)"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire son apparition — появиться"
+    ],
+    "faveur": [
+      "фаво́р",
+      "благосклонность; en faveur de — в пользу"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ, манера"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fine": [
+      "фи́н",
+      "тонкий (о слухе — острый)"
+    ],
+    "fit": [
+      "фи́",
+      "сделал(а); se fit — passé simple от se faire; ne se fit pas attendre — не заставило себя ждать"
+    ],
+    "fort": [
+      "фо́р",
+      "сильный; громко; de plus en plus fort — всё громче"
+    ],
+    "haut": [
+      "о́",
+      "верх; du haut de — с высоты"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "impérieuse": [
+      "э̃перьё́з",
+      "повелительная"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда; когда-либо"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'interlocuteur": [
+      "лэ̃терлокютё́р",
+      "l’ + interlocuteur; собеседник"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "l’ + oreille; ухо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "livrant": [
+      "лива́̃",
+      "предаваясь; en se livrant à — занимаясь"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо; неблагоприятно"
+    ],
+    "manquait": [
+      "ма̃кэ́",
+      "не упускал; ne manquait jamais de — всегда непременно"
+    ],
+    "matin-là": [
+      "мате̃ла́",
+      "тем утром"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nerveuse": [
+      "нэрвё́з",
+      "нервная"
+    ],
+    "nécessaire": [
+      "несэсэ́р",
+      "необходимый"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "человек, персонаж"
+    ],
+    "plus": [
+      "плю́",
+      "самый; более; de plus en plus — всё более"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе не"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "résultat": [
+      "резюльта́",
+      "результат"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "surtout": [
+      "сюрту́",
+      "особенно"
+    ],
+    "tarda": [
+      "тарда́",
+      "промедлил; ne tarda pas à — вскоре"
+    ],
+    "telle": [
+      "тэ́ль",
+      "такая; une telle — такая"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vacarme": [
+      "вака́рм",
+      "шум, грохот"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "voix": [
+      "вуа́",
+      "голос"
+    ],
+    "volets": [
+      "волэ́",
+      "ставни"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "épouvantable": [
+      "епува̃та́бль",
+      "ужасный"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "nécessaire",
+      "pronunciation": "несэсэ́р",
+      "translation": "необходимый",
+      "reversePrompt": "Необходимый, нужный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "nécessaire"
+    },
+    {
+      "original": "besogne",
+      "pronunciation": "бёзо́нь",
+      "translation": "работа",
+      "reversePrompt": "Работа, дело; существительное женского рода, единственное число.",
+      "reverseAnswer": "besogne"
+    },
+    {
+      "original": "brutalité",
+      "pronunciation": "брютали́те",
+      "translation": "грубость",
+      "reversePrompt": "Грубость, жестокость; существительное женского рода, единственное число.",
+      "reverseAnswer": "brutalité"
+    },
+    {
+      "original": "épouvantable",
+      "pronunciation": "епува̃та́бль",
+      "translation": "ужасный",
+      "reversePrompt": "Ужасный, страшный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "épouvantable"
+    },
+    {
+      "original": "attendre",
+      "pronunciation": "ата́̃др",
+      "translation": "ждать",
+      "reversePrompt": "Ждать; инфинитив.",
+      "reverseAnswer": "attendre"
+    },
+    {
+      "original": "coléreuse",
+      "pronunciation": "колерё́з",
+      "translation": "гневная",
+      "reversePrompt": "Гневная, раздражительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "coléreuse"
+    },
+    {
+      "original": "impérieuse",
+      "pronunciation": "э̃перьё́з",
+      "translation": "повелительная",
+      "reversePrompt": "Повелительная, властная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "impérieuse"
+    },
+    {
+      "original": "désagréable",
+      "pronunciation": "дезагреа́бль",
+      "translation": "неприятная",
+      "reversePrompt": "Неприятная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "désagréable"
+    },
+    {
+      "original": "tarda",
+      "pronunciation": "тарда́",
+      "translation": "промедлил",
+      "reversePrompt": "Промедлил, помедлил; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tarda"
+    },
+    {
+      "original": "apparition",
+      "pronunciation": "апарисьо́̃",
+      "translation": "появление",
+      "reversePrompt": "Появление; существительное женского рода, единственное число.",
+      "reverseAnswer": "apparition"
+    }
+  ],
+  "editorialExceptions": []
+}
