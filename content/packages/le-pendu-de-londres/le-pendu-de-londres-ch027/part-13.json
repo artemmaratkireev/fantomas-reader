@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 13,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 7962,
+    "end": 8450
+  },
+  "connectionNotes": [
+    "que je ne veux pas de cet argent-là ?",
+    "— De quel argent, Dame Betty ?",
+    "de vous…",
+    "— Besoin de moi ? des petits bénéfices ?",
+    "Бетти сообщает, что не хочет денег, заработанных звоном «колокола» в Пентонвиле. Джо топает ногой и обрывает её: плата за верёвку принадлежит ему, раз он несёт труд. Затем, смягчив тон, он намекает, что бывают случаи небольшой дополнительной прибыли за особые услуги, и что в таких случаях ему может понадобиться её помощь."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— De quel argent, Dame Betty ?",
+      "pronunciation": "дё́ кэ́ль аржа́̃, да́м бэти́ ?",
+      "translation": "— Какие деньги, Дама Бетти?",
+      "explanation": "De quel argent, Dame Betty — «какие деньги, Дама Бетти» (quel — «какой»; de — «о», вопрос-повтор слов собеседницы).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "— De l’argent que vous gagnez",
+      "pronunciation": "дё́ ларжа́̃ кё́ ву́ гаже́",
+      "translation": "— О деньгах, которые вы зарабатываете",
+      "explanation": "De l’argent que vous gagnez — «о деньгах, которые вы зарабатываете» (que — относительное «которые»; gagner — «зарабатывать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à faire sonner la cloche",
+      "pronunciation": "а́ фэ́р сонэ́ ла́ кло́ш",
+      "translation": "звоня в колокол",
+      "explanation": "À faire sonner la cloche — «на том, что заставляете звонить колокол» (faire sonner — «заставить звонить»; cloche — «колокол»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "à Pentonville.",
+      "pronunciation": "а́ пэ́нтонвиль.",
+      "translation": "в Пентонвиле.",
+      "explanation": "À Pentonville — «в Пентонвиле» (à + город/место — «в»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Joé Lamp tapa du pied :",
+      "pronunciation": "жоэ́ ла́мп тапа́ дю́ пье́ :",
+      "translation": "Джо Лэмп топнул ногой:",
+      "explanation": "Joé Lamp tapa du pied — «Джо Лэмп топнул ногой» (taper du pied — «топать ногой»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— Hé ! qui vous parle de cela,",
+      "pronunciation": "э́ ! ки́ ву́ па́рл дё́ сёла́,",
+      "translation": "— Эй! Кто вам говорит об этом,",
+      "explanation": "Hé ! qui vous parle de cela — «эй! кто вам говорит об этом» (hé — междометие; parler de — «говорить о»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "vieille folle ?",
+      "pronunciation": "вьэ́й фо́ль ?",
+      "translation": "старая дура?",
+      "explanation": "Vieille folle — «старая безумная, старая дура» (fou, folle — «сумасшедший, безумный»; грубое обращение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Ce que je gagne avec ma corde",
+      "pronunciation": "сё́ кё́ жё́ га́нь авэ́к ма́ ко́рд",
+      "translation": "То, что я зарабатываю своей верёвкой,",
+      "explanation": "Ce que je gagne avec ma corde — «то, что я зарабатываю своей верёвкой» (ce que — «то, что»; corde — «верёвка», здесь — палаческая петля).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "est pour moi",
+      "pronunciation": "э́ пу́р муа́",
+      "translation": "принадлежит мне",
+      "explanation": "Est pour moi — «предназначено мне» (pour moi — «для меня, мне»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "et non pour vous,",
+      "pronunciation": "э́ но̃ пу́р ву́,",
+      "translation": "а не вам,",
+      "explanation": "Et non pour vous — «а не вам» (non — «не»; pour vous — «для вас»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "j’en ai la peine,",
+      "pronunciation": "жа̃ нэ́ ла́ пэ́н,",
+      "translation": "мне и труд,",
+      "explanation": "J’en ai la peine — «мне достаётся труд» (en — «за это»; peine — «труд, мука»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "je dois en avoir le profit.",
+      "pronunciation": "жё́ дуа́ а̃навуа́р лё́ профи́.",
+      "translation": "мне и выгода.",
+      "explanation": "Je dois en avoir le profit — «я должен иметь за это выгоду» (devoir — «быть должным»; profit — «выгода, прибыль»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Mais, continua-t-il d’un ton plus doux,",
+      "pronunciation": "мэ́, ко̃тинюа́-ти́ль дэ̃ то́̃ плю́ ду́,",
+      "translation": "Но, продолжил он более мягким тоном,",
+      "explanation": "Mais, continua-t-il d’un ton plus doux — «но, продолжил он более мягким тоном» (continua-t-il — инверсия с -t- для благозвучия; ton — «тон»; doux — «мягкий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "il y a,",
+      "pronunciation": "и́ль и́ а́,",
+      "translation": "есть,",
+      "explanation": "Il y a — «есть, имеются» (il y a — устойчивый оборот существования).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "vous ne l’ignorez pas,",
+      "pronunciation": "ву́ нё́ линьоре́ па́,",
+      "translation": "вы это знаете,",
+      "explanation": "Vous ne l’ignorez pas — «вы этого не не знаете, то есть знаете» (ignorer — «не знать»; ne… pas — отрицание, вместе — «знаете»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "des cas où je puis avoir",
+      "pronunciation": "дэ́ ка́ у́ жё́ пюи́ авуа́р",
+      "translation": "случаи, когда я могу получить",
+      "explanation": "Des cas où je puis avoir — «случаи, когда я могу иметь» (où — относительное «где, когда»; puis — книжная форма «могу», от pouvoir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "un petit bénéfice,",
+      "pronunciation": "э̃ пёти́ бенефи́с,",
+      "translation": "небольшую прибыль,",
+      "explanation": "Un petit bénéfice — «небольшую прибыль» (bénéfice — «прибыль, выгода»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "pour des services exceptionnels,",
+      "pronunciation": "пу́р дэ́ сэрви́с эксэпсьонэ́ль,",
+      "translation": "за особые услуги,",
+      "explanation": "Pour des services exceptionnels — «за особые услуги» (exceptionnel — «исключительный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "par exemple.",
+      "pronunciation": "па́р эгза̃пль.",
+      "translation": "например.",
+      "explanation": "Par exemple — «например».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Et comme alors",
+      "pronunciation": "э́ ко́м але́р",
+      "translation": "И так как тогда",
+      "explanation": "Et comme alors — «и так как тогда» (comme — «так как»; alors — «тогда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "je pourrais avoir besoin",
+      "pronunciation": "жё́ пурэ́ авуа́р бёзуэ́̃",
+      "translation": "мне могла бы понадобиться",
+      "explanation": "Je pourrais avoir besoin — «мне могла бы понадобиться» (pourrais — условное наклонение от pouvoir; avoir besoin de — «нуждаться в»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de vous…",
+      "pronunciation": "дё́ ву́…",
+      "translation": "ваша помощь…",
+      "explanation": "De vous — «в вас» (avoir besoin de vous — «нуждаться в вас»; многоточие — оборванная фраза).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — есть"
+    ],
+    "ai": [
+      "э́",
+      "имею"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "argent": [
+      "аржа́̃",
+      "деньги"
+    ],
+    "avec": [
+      "авэ́к",
+      "с, при помощи"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; avoir besoin de — нуждаться в"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bénéfice": [
+      "бенефи́с",
+      "прибыль, выгода"
+    ],
+    "cas": [
+      "ка́",
+      "случай"
+    ],
+    "ce": [
+      "сё́",
+      "то; ce que — то, что"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cloche": [
+      "кло́ш",
+      "колокол"
+    ],
+    "comme": [
+      "ко́м",
+      "как, так как"
+    ],
+    "continua-t-il": [
+      "ко̃тинюа́-ти́ль",
+      "продолжил он"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; от одного, с одним"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч.; de + les"
+    ],
+    "dois": [
+      "дуа́",
+      "должен"
+    ],
+    "doux": [
+      "ду́",
+      "мягкий, ласковый"
+    ],
+    "du": [
+      "дю́",
+      "de + le; du pied — ногой"
+    ],
+    "en": [
+      "а́̃",
+      "за это, из этого"
+    ],
+    "est": [
+      "э́",
+      "есть, является"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exceptionnels": [
+      "эксэпсьонэ́ль",
+      "исключительные, особые"
+    ],
+    "exemple": [
+      "эгза́̃пль",
+      "пример"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать, заставлять"
+    ],
+    "folle": [
+      "фо́ль",
+      "безумная, дура"
+    ],
+    "gagne": [
+      "га́нь",
+      "зарабатываю"
+    ],
+    "gagnez": [
+      "гаже́",
+      "зарабатываете"
+    ],
+    "hé": [
+      "э́",
+      "эй, ну"
+    ],
+    "il": [
+      "и́ль",
+      "он; il y a — есть"
+    ],
+    "j'en": [
+      "жа́̃",
+      "je + en; я за это"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'argent": [
+      "ларжа́̃",
+      "l’ + argent; деньги"
+    ],
+    "l'ignorez": [
+      "линьоре́",
+      "le + ignorez; вы это не знаете"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "moi": [
+      "муа́",
+      "мне, меня"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "не, нет"
+    ],
+    "où": [
+      "у́",
+      "где, когда"
+    ],
+    "par": [
+      "па́р",
+      "по, через; par exemple — например"
+    ],
+    "parle": [
+      "па́рл",
+      "говорит"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peine": [
+      "пэ́н",
+      "труд, мука"
+    ],
+    "pentonville": [
+      "пэ́нтонвиль",
+      "Пентонвиль (лондонская тюрьма)"
+    ],
+    "petit": [
+      "пёти́",
+      "небольшой"
+    ],
+    "pied": [
+      "пье́",
+      "нога, ступня"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "pour": [
+      "пу́р",
+      "для, за"
+    ],
+    "pourrais": [
+      "пурэ́",
+      "мог бы"
+    ],
+    "profit": [
+      "профи́",
+      "выгода, прибыль"
+    ],
+    "puis": [
+      "пюи́",
+      "могу (книжная форма pouvoir)"
+    ],
+    "que": [
+      "кё́",
+      "который, что; ce que — то, что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "qui": [
+      "ки́",
+      "кто"
+    ],
+    "services": [
+      "сэрви́с",
+      "услуги"
+    ],
+    "sonner": [
+      "сонэ́",
+      "звонить"
+    ],
+    "tapa": [
+      "тапа́",
+      "топнул, ударил (taper)"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — есть"
+    ],
+    "à": [
+      "а́",
+      "к, в; à faire — на том, что делаете"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "sonner",
+      "pronunciation": "сонэ́",
+      "translation": "звонить",
+      "reversePrompt": "Звонить; инфинитив.",
+      "reverseAnswer": "sonner"
+    },
+    {
+      "original": "cloche",
+      "pronunciation": "кло́ш",
+      "translation": "колокол",
+      "reversePrompt": "Колокол; существительное женского рода, единственное число.",
+      "reverseAnswer": "cloche"
+    },
+    {
+      "original": "tapa",
+      "pronunciation": "тапа́",
+      "translation": "топнул",
+      "reversePrompt": "Топнул, ударил; глагол taper в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "tapa"
+    },
+    {
+      "original": "pied",
+      "pronunciation": "пье́",
+      "translation": "ступня",
+      "reversePrompt": "Нога, ступня; существительное мужского рода, единственное число.",
+      "reverseAnswer": "pied"
+    },
+    {
+      "original": "folle",
+      "pronunciation": "фо́ль",
+      "translation": "безумная",
+      "reversePrompt": "Безумная, сумасшедшая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "folle"
+    },
+    {
+      "original": "corde",
+      "pronunciation": "ко́рд",
+      "translation": "верёвка",
+      "reversePrompt": "Верёвка; существительное женского рода, единственное число.",
+      "reverseAnswer": "corde"
+    },
+    {
+      "original": "peine",
+      "pronunciation": "пэ́н",
+      "translation": "мука",
+      "reversePrompt": "Труд, мука; существительное женского рода, единственное число.",
+      "reverseAnswer": "peine"
+    },
+    {
+      "original": "profit",
+      "pronunciation": "профи́",
+      "translation": "выгода",
+      "reversePrompt": "Выгода, прибыль; существительное мужского рода, единственное число.",
+      "reverseAnswer": "profit"
+    },
+    {
+      "original": "doux",
+      "pronunciation": "ду́",
+      "translation": "мягкий",
+      "reversePrompt": "Мягкий, ласковый; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "doux"
+    },
+    {
+      "original": "bénéfice",
+      "pronunciation": "бенефи́с",
+      "translation": "прибыль",
+      "reversePrompt": "Прибыль; существительное мужского рода, единственное число.",
+      "reverseAnswer": "bénéfice"
+    }
+  ],
+  "editorialExceptions": []
+}
