@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 16,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 9651,
+    "end": 10169
+  },
+  "connectionNotes": [
+    "à cet affreux endroit.",
+    "Aussi Joé Lamp perdait-il",
+    "étaient trompeuses,",
+    "car à peine l’inconnu avait-il pénétré dans la boutique qu’il répondait à Dame Betty,",
+    "Джо Лэмп всё больше теряет голову, видя, как лицо Бетти заливается краской гнева, когда ему приходит нежданная помощь: в лавку входит маленький старичок убогого вида. Рассказчик описывает его: на вид шестидесятилетний бродяга, который, кажется, подбирает окурки или стрижёт собак, но внешность обманчива."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Aussi Joé Lamp perdait-il",
+      "pronunciation": "осси́ жоэ́ ла́мп пэрдэ́-ти́ль",
+      "translation": "Поэтому Джо Лэмп терял",
+      "explanation": "Aussi Joé Lamp perdait-il — «поэтому Джо Лэмп терял» (aussi в начале фразы с инверсией — «поэтому»; perdait-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "de plus en plus la tête,",
+      "pronunciation": "дё́ плю́з а̃ плю́ ла́ тэ́т,",
+      "translation": "всё больше голову,",
+      "explanation": "De plus en plus la tête — «всё больше голову» (perdre la tête — «терять голову»; de plus en plus — «всё больше»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "en voyant la colère",
+      "pronunciation": "а̃ вуайя́̃ ла́ колэ́р",
+      "translation": "видя, как гнев",
+      "explanation": "En voyant la colère — «видя гнев» (en + причастие — «видя»; colère — «гнев»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "empourprer, petit à petit,",
+      "pronunciation": "а̃пурпре́, пёти́ та́ пёти́,",
+      "translation": "заливает краской понемногу",
+      "explanation": "Empourprer, petit à petit — «заливать краской, мало-помалу» (empourprer — «окрашивать в пурпур»; petit à petit — «мало-помалу»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "le visage de Dame Betty,",
+      "pronunciation": "лё́ визя́ж дё́ да́м бэти́,",
+      "translation": "лицо Дамы Бетти,",
+      "explanation": "Le visage de Dame Betty — «лицо Дамы Бетти» (visage — «лицо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "lorsqu’un secours inespéré",
+      "pronunciation": "лорскэ́̃ сёку́р инэспере́",
+      "translation": "как вдруг неожиданная помощь",
+      "explanation": "Lorsqu’un secours inespéré — «когда нежданная помощь» (lorsque — «когда»; secours — «помощь»; inespéré — «неожиданный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "lui vint.",
+      "pronunciation": "люи́ ве́̃.",
+      "translation": "пришла к нему.",
+      "explanation": "Lui vint — «пришла ему» (venir à qqn — «прийти к кому-то»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Dans la boutique de bonbons",
+      "pronunciation": "да́̃ ла́ бути́к дё́ бо̃бо́̃",
+      "translation": "В лавку конфет",
+      "explanation": "Dans la boutique de bonbons — «в лавку конфет» (dans — «в»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "pénétrait un petit vieillard",
+      "pronunciation": "пенетрэ́ э́̃ пёти́ вьейя́р",
+      "translation": "входил маленький старичок",
+      "explanation": "Pénétrait un petit vieillard — «входил маленький старик» (pénétrer — «входить, проникать»; vieillard — «старик»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "d’aspect peu engageant,",
+      "pronunciation": "даспэ́ пё́ а̃гажа́̃,",
+      "translation": "непривлекательного вида,",
+      "explanation": "D’aspect peu engageant — «малопривлекательного вида» (aspect — «вид»; peu engageant — «малопривлекательный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de mine sordide,",
+      "pronunciation": "дё́ ми́н сорди́д,",
+      "translation": "с убогим выражением лица,",
+      "explanation": "De mine sordide — «с убогим видом» (mine — «выражение лица, вид»; sordide — «убогий, грязный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "le visage hirsute :",
+      "pronunciation": "лё́ визя́ж ирсю́т :",
+      "translation": "со всклокоченным лицом:",
+      "explanation": "Le visage hirsute — «со всклокоченным (заросшим) лицом» (hirsute — «всклокоченный, косматый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "C’était un homme,",
+      "pronunciation": "сетэ́ э́̃ о́м,",
+      "translation": "Это был человек",
+      "explanation": "C’était un homme — «это был человек» (c’était — «это был»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "à en juger d’après les apparences,",
+      "pronunciation": "а́ а̃ жюже́ дапрэ́ лэ́з апара́̃с,",
+      "translation": "судя по внешности,",
+      "explanation": "À en juger d’après les apparences — «судя по внешнему виду» (à en juger — «судя по этому»; apparence — «внешность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "d’une soixantaine d’années",
+      "pronunciation": "дю́н суаса̃тэ́н дане́",
+      "translation": "лет шестидесяти",
+      "explanation": "D’une soixantaine d’années — «около шестидесяти лет» (soixantaine — «около шестидесяти»; année — «год»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "et dont la profession,",
+      "pronunciation": "э́ до́̃ ла́ профэсьо́̃,",
+      "translation": "и чьей профессией,",
+      "explanation": "Et dont la profession — «и чьё ремесло» (dont — «чей, о котором»; profession — «профессия»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "eût-on cru à première vue,",
+      "pronunciation": "ю́-то́̃ крю́ а́ прёмье́р вю́,",
+      "translation": "можно было бы подумать с первого взгляда,",
+      "explanation": "Eût-on cru à première vue — «подумали бы с первого взгляда» (eût-on cru — литературная условная форма: «можно было бы счесть»; à première vue — «с первого взгляда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "était de ramasser",
+      "pronunciation": "этэ́ дё́ рамасе́",
+      "translation": "было подбирать",
+      "explanation": "Était de ramasser — «состояла в том, чтобы подбирать» (ramasser — «подбирать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "les bouts de cigares",
+      "pronunciation": "лэ́ бу́ дё́ сига́р",
+      "translation": "окурки сигар",
+      "explanation": "Les bouts de cigares — «окурки сигар» (bout — «конец, кончик»; cigare — «сигара»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "ou encore de tondre les chiens.",
+      "pronunciation": "у́ а̃ко́р дё́ то́̃др лэ́ шье́̃.",
+      "translation": "или стричь собак.",
+      "explanation": "Ou encore de tondre les chiens — «или же стричь собак» (tondre — «стричь»; chien — «собака»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "Mais les apparences",
+      "pronunciation": "мэ́ лэ́з апара́̃с",
+      "translation": "Но внешность",
+      "explanation": "Mais les apparences — «но внешность» (apparence — «видимость, внешность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "étaient trompeuses,",
+      "pronunciation": "этэ́ тро̃пё́з,",
+      "translation": "были обманчивы,",
+      "explanation": "Étaient trompeuses — «были обманчивы» (trompeur — «обманчивый»; согласуется с apparences).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "apparences": [
+      "апара́̃с",
+      "внешность, видимость"
+    ],
+    "aussi": [
+      "осси́",
+      "поэтому"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bonbons": [
+      "бо̃бо́̃",
+      "конфеты"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "bouts": [
+      "бу́",
+      "концы, окурки"
+    ],
+    "c'était": [
+      "сетэ́",
+      "это был"
+    ],
+    "chiens": [
+      "шье́̃",
+      "собаки"
+    ],
+    "cigares": [
+      "сига́р",
+      "сигары"
+    ],
+    "colère": [
+      "колэ́р",
+      "гнев"
+    ],
+    "cru": [
+      "крю́",
+      "подумал (croire)"
+    ],
+    "d'années": [
+      "дане́",
+      "de + années; лет"
+    ],
+    "d'après": [
+      "дапрэ́",
+      "согласно, по"
+    ],
+    "d'aspect": [
+      "даспэ́",
+      "de + aspect; видом"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une; около"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, о котором"
+    ],
+    "empourprer": [
+      "а̃пурпре́",
+      "заливать краской"
+    ],
+    "en": [
+      "а́̃",
+      "в; en + причастие — «делая»"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё, же"
+    ],
+    "engageant": [
+      "а̃гажа́̃",
+      "привлекательный"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eût-on": [
+      "ю́-то́̃",
+      "можно было бы"
+    ],
+    "hirsute": [
+      "ирсю́т",
+      "всклокоченный"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "inespéré": [
+      "инэспере́",
+      "неожиданный"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "juger": [
+      "жюже́",
+      "судить"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsqu'un": [
+      "лорскэ́̃",
+      "lorsque + un; когда"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mine": [
+      "ми́н",
+      "вид, выражение лица"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "perdait-il": [
+      "пэрдэ́-ти́ль",
+      "терял он"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький; petit à petit — мало-помалу"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus en plus — всё больше"
+    ],
+    "première": [
+      "прёмье́р",
+      "первая"
+    ],
+    "profession": [
+      "профэсьо́̃",
+      "профессия"
+    ],
+    "pénétrait": [
+      "пенетрэ́",
+      "входил"
+    ],
+    "ramasser": [
+      "рамасе́",
+      "подбирать"
+    ],
+    "secours": [
+      "сёку́р",
+      "помощь"
+    ],
+    "soixantaine": [
+      "суаса̃тэ́н",
+      "около шестидесяти"
+    ],
+    "sordide": [
+      "сорди́д",
+      "убогий, грязный"
+    ],
+    "tondre": [
+      "то́̃др",
+      "стричь"
+    ],
+    "trompeuses": [
+      "тро̃пё́з",
+      "обманчивые"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова; perdre la tête — терять голову"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vieillard": [
+      "вьейя́р",
+      "старик"
+    ],
+    "vint": [
+      "ве́̃",
+      "пришёл (venir)"
+    ],
+    "visage": [
+      "визя́ж",
+      "лицо"
+    ],
+    "voyant": [
+      "вуайя́̃",
+      "видя"
+    ],
+    "vue": [
+      "вю́",
+      "взгляд, вид"
+    ],
+    "à": [
+      "а́",
+      "к, в; à en juger — судя"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "empourprer",
+      "pronunciation": "а̃пурпре́",
+      "translation": "багрить",
+      "reversePrompt": "Заливать краской, багрить; инфинитив.",
+      "reverseAnswer": "empourprer"
+    },
+    {
+      "original": "inespéré",
+      "pronunciation": "инэспере́",
+      "translation": "нежданная",
+      "reversePrompt": "Неожиданный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "inespéré"
+    },
+    {
+      "original": "vieillard",
+      "pronunciation": "вьейя́р",
+      "translation": "старик",
+      "reversePrompt": "Старик; существительное мужского рода, единственное число.",
+      "reverseAnswer": "vieillard"
+    },
+    {
+      "original": "hirsute",
+      "pronunciation": "ирсю́т",
+      "translation": "всклокоченный",
+      "reversePrompt": "Всклокоченный, косматый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "hirsute"
+    },
+    {
+      "original": "sordide",
+      "pronunciation": "сорди́д",
+      "translation": "убогий",
+      "reversePrompt": "Убогий, грязный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sordide"
+    },
+    {
+      "original": "engageant",
+      "pronunciation": "а̃гажа́̃",
+      "translation": "привлекательный",
+      "reversePrompt": "Привлекательный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "engageant"
+    },
+    {
+      "original": "soixantaine",
+      "pronunciation": "суаса̃тэ́н",
+      "translation": "шестидесяток",
+      "reversePrompt": "Около шестидесяти; существительное женского рода, единственное число.",
+      "reverseAnswer": "soixantaine"
+    },
+    {
+      "original": "ramasser",
+      "pronunciation": "рамасе́",
+      "translation": "подбирать",
+      "reversePrompt": "Подбирать; инфинитив.",
+      "reverseAnswer": "ramasser"
+    },
+    {
+      "original": "tondre",
+      "pronunciation": "то́̃др",
+      "translation": "стричь",
+      "reversePrompt": "Стричь; инфинитив.",
+      "reverseAnswer": "tondre"
+    },
+    {
+      "original": "trompeuses",
+      "pronunciation": "тро̃пё́з",
+      "translation": "обманчивые",
+      "reversePrompt": "Обманчивые; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "trompeuses"
+    }
+  ],
+  "editorialExceptions": []
+}
