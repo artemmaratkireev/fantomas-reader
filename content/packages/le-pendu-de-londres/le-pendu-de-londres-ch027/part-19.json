@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 19,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 11289,
+    "end": 11852
+  },
+  "connectionNotes": [
+    "dans votre boutique,",
+    "c’est tout bonnement",
+    "— Mais j’ai déjà vendu le cadavre…",
+    "Un étranger eût, certes, été surpris de la discussion qui s’engageait ainsi entre l’exécuteur des hautes œuvres de la Justice anglaise, et le professeur de l’Académie Royale.",
+    "Профессор объясняет, что хочет купить труп казнённого и договориться о его срочной доставке после казни. Лицо Джо Лэмпа бледнеет от сильного волнения: он мнётся, начинает объяснять, и в конце концов признаётся, что труп уже продан."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "c’est tout bonnement",
+      "pronunciation": "сэ́ ту́ боннема́̃",
+      "translation": "это просто-напросто",
+      "explanation": "C’est tout bonnement — «это просто-напросто» (tout bonnement — «попросту, без затей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pour vous acheter",
+      "pronunciation": "пу́р ву́з аште́",
+      "translation": "чтобы купить у вас",
+      "explanation": "Pour vous acheter — «чтобы купить у вас» (pour + инфинитив — цель).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "le cadavre de ce misérable,",
+      "pronunciation": "лё́ када́вр дё́ сё́ мизера́бль,",
+      "translation": "труп этого несчастного,",
+      "explanation": "Le cadavre de ce misérable — «труп этого несчастного» (cadavre — «труп»; misérable — «несчастный, жалкий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "et m’entendre avec vous",
+      "pronunciation": "э́ ма̃та́̃др авэ́к ву́",
+      "translation": "и договориться с вами,",
+      "explanation": "Et m’entendre avec vous — «и договориться с вами» (s’entendre avec — «договариваться с»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "pour que vous me le livriez",
+      "pronunciation": "пу́р кё́ ву́ мё́ лё́ ливрье́",
+      "translation": "чтобы вы мне его доставили",
+      "explanation": "Pour que vous me le livriez — «чтобы вы мне его доставили» (pour que + сослагательное; livrer — «доставлять, передавать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "d’urgence,",
+      "pronunciation": "дюрже́̃с,",
+      "translation": "срочно,",
+      "explanation": "D’urgence — «срочно, в срочном порядке» (urgence — «срочность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "le plus rapidement possible,",
+      "pronunciation": "лё́ плю́ рапидма́̃ поси́бль,",
+      "translation": "как можно быстрее,",
+      "explanation": "Le plus rapidement possible — «как можно быстрее» (rapidement — «быстро»; possible — «возможно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "après l’exécution…",
+      "pronunciation": "апрэ́ лэгзекюсьо́̃…",
+      "translation": "после казни…",
+      "explanation": "Après l’exécution — «после казни» (exécution — «казнь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Mais tandis que le Professeur parlait,",
+      "pronunciation": "мэ́ та̃ди́ кё́ лё́ профэсё́р парлэ́,",
+      "translation": "Но пока Профессор говорил,",
+      "explanation": "Mais tandis que le Professeur parlait — «но пока профессор говорил» (tandis que — «пока, в то время как»; parlait — имперфект).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "la figure de Joé Lamp blêmit,",
+      "pronunciation": "ла́ фигю́р дё́ жоэ́ ла́мп бле́ми,",
+      "translation": "лицо Джо Лэмпа побледнело,",
+      "explanation": "La figure de Joé Lamp blêmit — «лицо Джо Лэмпа побледнело» (figure — «лицо»; blêmir — «бледнеть»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "exprima une agitation extrême :",
+      "pronunciation": "эксприма́ ю́н ажитасьо́̃ экстрэ́м :",
+      "translation": "выразило крайнее волнение:",
+      "explanation": "Exprima une agitation extrême — «выразило крайнее волнение» (exprimer — «выражать»; agitation — «волнение»; extrême — «крайний»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— C’est que… commençait-il,",
+      "pronunciation": "сэ́ кё́… кома̃сэ́-ти́ль,",
+      "translation": "— Дело в том… — начинал он,",
+      "explanation": "C’est que… commençait-il — «дело в том… — начинал он» (c’est que — «дело в том, что»; commençait-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "monsieur le professeur,",
+      "pronunciation": "мёсьё́ лё́ профэсё́р,",
+      "translation": "господин профессор,",
+      "explanation": "Monsieur le professeur — «господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "je ne sais, en vérité…",
+      "pronunciation": "жё́ нё́ сэ́, а̃ верите́…",
+      "translation": "я не знаю, по правде…",
+      "explanation": "Je ne sais, en vérité — «я не знаю, по правде говоря» (savoir — «знать»; vérité — «правда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Pour tout dire… Figurez-vous que…",
+      "pronunciation": "пу́р ту́ ди́р… фигюре́-ву́ кё́…",
+      "translation": "Если уж говорить всё… Представьте себе, что…",
+      "explanation": "Pour tout dire… Figurez-vous que — «если сказать всё… представьте себе, что» (figurez-vous — «представьте себе»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Qu’est-ce qu’il y a donc ?",
+      "pronunciation": "кэ́с ки́л и́ а́ до́̃к ?",
+      "translation": "— Так что же такое?",
+      "explanation": "Qu’est-ce qu’il y a donc — «так что же такое» (il y a — «есть, имеется»; donc — «же, итак»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "interrompait le médecin…",
+      "pronunciation": "э̃тэрома̃пэ́ лё́ медсэ́̃…",
+      "translation": "— прерывал врач…",
+      "explanation": "Interrompait le médecin — «прерывал врач» (interrompre — «прерывать»; médecin — «врач»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Ma demande n’a rien d’extraordinaire,",
+      "pronunciation": "ма́ дёма́̃д на́ рьэ́̃ дэкстраординэ́р,",
+      "translation": "Моя просьба не содержит ничего необычного,",
+      "explanation": "Ma demande n’a rien d’extraordinaire — «в моей просьбе нет ничего необычного» (ne… rien de — «ничего»; extraordinaire — «необычный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "je pense ?",
+      "pronunciation": "жё́ па́̃с ?",
+      "translation": "полагаю?",
+      "explanation": "Je pense — «я полагаю, я думаю» (penser — «думать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Non, bien sûr… mais…",
+      "pronunciation": "но́̃, бье́̃ сю́р… мэ́…",
+      "translation": "— Нет, конечно… но…",
+      "explanation": "Non, bien sûr… mais — «нет, конечно… но» (bien sûr — «конечно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mais quoi ?…",
+      "pronunciation": "мэ́ куа́ ?…",
+      "translation": "— Но что?…",
+      "explanation": "Mais quoi — «но что» (quoi — «что»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Mais j’ai déjà vendu le cadavre…",
+      "pronunciation": "мэ́ жэ́ дежа́ ва̃дю́ лё́ када́вр…",
+      "translation": "— Но я уже продал труп…",
+      "explanation": "Mais j’ai déjà vendu le cadavre — «но я уже продал труп» (j’ai vendu — passé composé от vendre; déjà — «уже»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — есть"
+    ],
+    "acheter": [
+      "аште́",
+      "покупать"
+    ],
+    "agitation": [
+      "ажитасьо́̃",
+      "волнение"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; bien sûr — конечно"
+    ],
+    "blêmit": [
+      "бле́ми",
+      "побледнел"
+    ],
+    "bonnement": [
+      "боннема́̃",
+      "попросту, без затей"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "commençait-il": [
+      "кома̃сэ́-ти́ль",
+      "начинал он"
+    ],
+    "d'extraordinaire": [
+      "дэкстраординэ́р",
+      "de + extraordinaire; необычного"
+    ],
+    "d'urgence": [
+      "дюрже́̃с",
+      "de + urgence; срочно"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demande": [
+      "дёма́̃д",
+      "просьба"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, итак"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "в; en vérité — по правде"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exprima": [
+      "эксприма́",
+      "выразил"
+    ],
+    "extrême": [
+      "экстрэ́м",
+      "крайний"
+    ],
+    "figure": [
+      "фигю́р",
+      "лицо"
+    ],
+    "figurez-vous": [
+      "фигюре́-ву́",
+      "представьте себе"
+    ],
+    "interrompait": [
+      "э̃тэрома̃пэ́",
+      "прерывал"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'exécution": [
+      "лэгзекюсьо́̃",
+      "казнь"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; его"
+    ],
+    "livriez": [
+      "ливрье́",
+      "доставили бы"
+    ],
+    "m'entendre": [
+      "ма̃та́̃др",
+      "договориться (s’entendre)"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "misérable": [
+      "мизера́бль",
+      "несчастный, жалкий"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "médecin": [
+      "медсэ́̃",
+      "врач"
+    ],
+    "n'a": [
+      "на́",
+      "ne + a; не имеет"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "pense": [
+      "па́̃с",
+      "думаю"
+    ],
+    "plus": [
+      "плю́",
+      "более; le plus… possible — как можно…"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможный"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "qu'est-ce": [
+      "кэ́с",
+      "что (вопросительный оборот)"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего"
+    ],
+    "sais": [
+      "сэ́",
+      "знаю"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный; bien sûr — конечно"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "пока; tandis que — пока, в то время как"
+    ],
+    "tout": [
+      "ту́",
+      "весь, всё; tout bonnement — попросту; pour tout dire — если уж сказать всё"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vendu": [
+      "ва̃дю́",
+      "продал"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "vérité": [
+      "верите́",
+      "правда"
+    ],
+    "y": [
+      "и́",
+      "там; il y a — есть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "bonnement",
+      "pronunciation": "боннема́̃",
+      "translation": "попросту",
+      "reversePrompt": "Попросту, без затей; наречие.",
+      "reverseAnswer": "bonnement"
+    },
+    {
+      "original": "cadavre",
+      "pronunciation": "када́вр",
+      "translation": "труп",
+      "reversePrompt": "Труп; существительное мужского рода, единственное число.",
+      "reverseAnswer": "cadavre"
+    },
+    {
+      "original": "misérable",
+      "pronunciation": "мизера́бль",
+      "translation": "несчастный",
+      "reversePrompt": "Несчастный, жалкий; существительное или прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "misérable"
+    },
+    {
+      "original": "livriez",
+      "pronunciation": "ливрье́",
+      "translation": "доставили",
+      "reversePrompt": "Доставили бы; глагол livrer в сослагательном наклонении, вторая форма множественного числа.",
+      "reverseAnswer": "livriez"
+    },
+    {
+      "original": "d’urgence",
+      "pronunciation": "дюрже́̃с",
+      "translation": "срочно",
+      "reversePrompt": "Срочно; наречное выражение.",
+      "reverseAnswer": "d’urgence"
+    },
+    {
+      "original": "blêmit",
+      "pronunciation": "бле́ми",
+      "translation": "побледнел",
+      "reversePrompt": "Побледнел; глагол blêmir в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "blêmit"
+    },
+    {
+      "original": "agitation",
+      "pronunciation": "ажитасьо́̃",
+      "translation": "волнение",
+      "reversePrompt": "Волнение; существительное женского рода, единственное число.",
+      "reverseAnswer": "agitation"
+    },
+    {
+      "original": "extrême",
+      "pronunciation": "экстрэ́м",
+      "translation": "крайний",
+      "reversePrompt": "Крайний; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "extrême"
+    },
+    {
+      "original": "interrompait",
+      "pronunciation": "э̃тэрома̃пэ́",
+      "translation": "прерывал",
+      "reversePrompt": "Прерывал; глагол interrompre в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "interrompait"
+    },
+    {
+      "original": "vendu",
+      "pronunciation": "ва̃дю́",
+      "translation": "проданный",
+      "reversePrompt": "Продал, проданный; причастие прошедшего времени глагола vendre.",
+      "reverseAnswer": "vendu"
+    }
+  ],
+  "editorialExceptions": []
+}
