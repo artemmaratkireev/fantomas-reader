@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 20,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 11853,
+    "end": 12439
+  },
+  "connectionNotes": [
+    "— Mais j’ai déjà vendu le cadavre…",
+    "Un étranger eût, certes,",
+    "ayant été conservés par les condamnés dans leur cellule,",
+    "ainsi encore qu’il peut disposer de leur corps, qu’il revend souvent aux familles, et parfois encore à certains médecins désireux de se livrer à des expériences scientifiques sur le cadavre des suppliciés.",
+    "Рассказчик поясняет, что иностранец удивился бы такому спору палача и профессора, но ничего необычного в нём нет: в Англии палачу оставляют небольшие побочные доходы, чтобы увеличить его скромное жалованье. После казни он становится владельцем вещей, сохранённых осуждёнными в камере."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Un étranger eût, certes,",
+      "pronunciation": "э́̃ нетра̃же́ ю́, сэ́рт,",
+      "translation": "Иностранец, конечно, был бы",
+      "explanation": "Un étranger eût, certes — «иностранец, конечно, был бы» (eût — условное прошедшее литературной формы от avoir; certes — «конечно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "été surpris de la discussion",
+      "pronunciation": "этэ́ сюрпри́ дё́ ла́ дискюсьо́̃",
+      "translation": "удивлён спором,",
+      "explanation": "Été surpris de la discussion — «удивлён спором» (surpris — «удивлён»; discussion — «спор, обсуждение»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "qui s’engageait ainsi",
+      "pronunciation": "ки́ са̃гажэ́ эси́",
+      "translation": "который завязывался так",
+      "explanation": "Qui s’engageait ainsi — «который так завязывался» (s’engager — «завязываться, начинаться»; ainsi — «так»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "entre l’exécuteur des hautes œuvres",
+      "pronunciation": "а̃тр лэгзекютё́р дэ́з о́т э́вр",
+      "translation": "между исполнителем высоких дел",
+      "explanation": "Entre l’exécuteur des hautes œuvres — «между палачом» (exécuteur des hautes œuvres — «палач», официальное название; œuvre — «дело»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "de la Justice anglaise,",
+      "pronunciation": "дё́ ла́ жюсти́с а̃глэ́з,",
+      "translation": "английского правосудия",
+      "explanation": "De la Justice anglaise — «английского правосудия» (justice — «правосудие»; anglais — «английский»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et le professeur de l’Académie Royale.",
+      "pronunciation": "э́ лё́ профэсё́р дё́ лакадеми́ руая́ль.",
+      "translation": "и профессором Королевской академии.",
+      "explanation": "Et le professeur de l’Académie Royale — «и профессором Королевской академии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Cette discussion n’avait pourtant",
+      "pronunciation": "сэ́т дискюсьо́̃ навэ́ пурта́̃",
+      "translation": "Этот спор, однако, не имел",
+      "explanation": "Cette discussion n’avait pourtant — «этот спор, однако, не имел» (cette — «эта»; pourtant — «однако»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "rien de surprenant.",
+      "pronunciation": "рьэ́̃ дё́ сюрпрёна́̃.",
+      "translation": "ничего удивительного.",
+      "explanation": "Rien de surprenant — «ничего удивительного» (surprenant — «удивительный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Ainsi que l’avait annoncé",
+      "pronunciation": "эси́ кё́ лавэ́ ано̃се́",
+      "translation": "Как и объявил",
+      "explanation": "Ainsi que l’avait annoncé — «как и объявил» (ainsi que — «так же как»; annoncer — «объявлять»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "quelques instants auparavant",
+      "pronunciation": "кэ́лк э̃ста́̃ опарава́̃",
+      "translation": "несколько мгновений назад",
+      "explanation": "Quelques instants auparavant — «несколько мгновений ранее» (instant — «мгновение»; auparavant — «ранее»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "à Dame Betty",
+      "pronunciation": "а́ да́м бэти́",
+      "translation": "Даме Бетти",
+      "explanation": "À Dame Betty — «Даме Бетти».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "le shérif Joé Lamp,",
+      "pronunciation": "лё́ шери́ф жоэ́ ла́мп,",
+      "translation": "шериф Джо Лэмп,",
+      "explanation": "Le shérif Joé Lamp — «шериф Джо Лэмп» (shérif — «шериф»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "il est d’usage,",
+      "pronunciation": "и́ль э́ дюза́ж,",
+      "translation": "принято,",
+      "explanation": "Il est d’usage — «принято, существует обычай» (usage — «обычай»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "en Angleterre,",
+      "pronunciation": "а̃ а̃глётэ́р,",
+      "translation": "в Англии,",
+      "explanation": "En Angleterre — «в Англии».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "de laisser au bourreau",
+      "pronunciation": "дё́ лэсе́ о́ буро́",
+      "translation": "оставлять палачу",
+      "explanation": "De laisser au bourreau — «оставлять палачу» (laisser — «оставлять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "quelques bénéfices",
+      "pronunciation": "кэ́лк бенефи́с",
+      "translation": "некоторую прибыль,",
+      "explanation": "Quelques bénéfices — «некоторую прибыль» (bénéfice — «прибыль»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qui lui permettent",
+      "pronunciation": "ки́ люи́ пэрмэ́т",
+      "translation": "которая позволяет ему",
+      "explanation": "Qui lui permettent — «которая позволяет ему» (permettre — «позволять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "d’augmenter son salaire",
+      "pronunciation": "догма̃те́ со̃ салэ́р",
+      "translation": "увеличить своё жалованье,",
+      "explanation": "D’augmenter son salaire — «увеличить своё жалованье» (augmenter — «увеличивать»; salaire — «жалованье»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "assez modique.",
+      "pronunciation": "асе́ моди́к.",
+      "translation": "довольно скромное.",
+      "explanation": "Assez modique — «довольно скромное» (assez — «довольно»; modique — «скромный, небольшой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "C’est ainsi qu’il devient, après l’exécution,",
+      "pronunciation": "сэ́т эси́ ки́л дёвьэ́̃, апрэ́ лэгзекюсьо́̃,",
+      "translation": "Так он становится после казни",
+      "explanation": "C’est ainsi qu’il devient, après l’exécution — «так он становится после казни» (devenir — «становиться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "directement propriétaire des objets",
+      "pronunciation": "дирэктёма́̃ пропрьетэ́р дэ́з обже́",
+      "translation": "непосредственным владельцем вещей,",
+      "explanation": "Directement propriétaire des objets — «непосредственным владельцем вещей» (directement — «непосредственно»; propriétaire — «владелец»; objet — «предмет»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ayant été conservés par les condamnés dans leur cellule,",
+      "pronunciation": "эйя́̃ этэ́ ко̃сэрве́ па́р лэ́ ко̃дамне́ да́̃ лё́р сэлю́ль,",
+      "translation": "сохранённых осуждёнными в своей камере,",
+      "explanation": "Ayant été conservés par les condamnés dans leur cellule — «хранившихся у осуждённых в их камере» (conserver — «хранить»; condamné — «осуждённый»; cellule — «камера»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "эси́",
+      "так; ainsi que — как и"
+    ],
+    "anglaise": [
+      "а̃глэ́з",
+      "английская"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "annoncé": [
+      "ано̃се́",
+      "объявил"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "assez": [
+      "асе́",
+      "довольно"
+    ],
+    "au": [
+      "о́",
+      "à + le; к, для"
+    ],
+    "auparavant": [
+      "опарава́̃",
+      "ранее"
+    ],
+    "ayant": [
+      "эйя́̃",
+      "имея"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "bénéfices": [
+      "бенефи́с",
+      "прибыли"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "condamnés": [
+      "ко̃дамне́",
+      "осуждённые"
+    ],
+    "conservés": [
+      "ко̃сэрве́",
+      "сохранённые"
+    ],
+    "d'augmenter": [
+      "догма̃те́",
+      "de + augmenter; увеличить"
+    ],
+    "d'usage": [
+      "дюза́ж",
+      "обычай; il est d’usage — принято"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "devient": [
+      "дёвьэ́̃",
+      "становится"
+    ],
+    "directement": [
+      "дирэктёма́̃",
+      "непосредственно"
+    ],
+    "discussion": [
+      "дискюсьо́̃",
+      "спор, обсуждение"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "entre": [
+      "а́̃тр",
+      "между"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (условное прошедшее)"
+    ],
+    "hautes": [
+      "о́т",
+      "высокие"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "instants": [
+      "э̃ста́̃",
+      "мгновения"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "justice": [
+      "жюсти́с",
+      "правосудие"
+    ],
+    "l'académie": [
+      "лакадеми́",
+      "академия"
+    ],
+    "l'avait": [
+      "лавэ́",
+      "le + avait"
+    ],
+    "l'exécuteur": [
+      "лэгзекютё́р",
+      "le + exécuteur; палач, исполнитель"
+    ],
+    "l'exécution": [
+      "лэгзекюсьо́̃",
+      "казнь"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсе́",
+      "оставлять"
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "modique": [
+      "моди́к",
+      "скромный, небольшой"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имела"
+    ],
+    "objets": [
+      "обже́",
+      "предметы"
+    ],
+    "par": [
+      "па́р",
+      "от, через"
+    ],
+    "permettent": [
+      "пэрмэ́т",
+      "позволяют"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "propriétaire": [
+      "пропрьетэ́р",
+      "владелец"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "как, что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего"
+    ],
+    "royale": [
+      "руая́ль",
+      "королевская"
+    ],
+    "s'engageait": [
+      "са̃гажэ́",
+      "завязывался"
+    ],
+    "salaire": [
+      "салэ́р",
+      "жалованье"
+    ],
+    "shérif": [
+      "шери́ф",
+      "шериф"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "surprenant": [
+      "сюрпрёна́̃",
+      "удивительный"
+    ],
+    "surpris": [
+      "сюрпри́",
+      "удивлён"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étranger": [
+      "этра̃же́",
+      "иностранец"
+    ],
+    "été": [
+      "этэ́",
+      "был (причастие être)"
+    ],
+    "œuvres": [
+      "э́вр",
+      "дела"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "étranger",
+      "pronunciation": "этра̃же́",
+      "translation": "иностранец",
+      "reversePrompt": "Иностранец; существительное мужского рода, единственное число.",
+      "reverseAnswer": "étranger"
+    },
+    {
+      "original": "s’engageait",
+      "pronunciation": "са̃гажэ́",
+      "translation": "завязывался",
+      "reversePrompt": "Завязывался; глагол s’engager в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "s’engageait"
+    },
+    {
+      "original": "l’exécuteur",
+      "pronunciation": "лэгзекютё́р",
+      "translation": "исполнитель",
+      "reversePrompt": "Палач, исполнитель; существительное мужского рода, единственное число с определённым артиклем.",
+      "reverseAnswer": "l’exécuteur"
+    },
+    {
+      "original": "annoncé",
+      "pronunciation": "ано̃се́",
+      "translation": "объявил",
+      "reversePrompt": "Объявил; причастие прошедшего времени глагола annoncer.",
+      "reverseAnswer": "annoncé"
+    },
+    {
+      "original": "shérif",
+      "pronunciation": "шери́ф",
+      "translation": "шериф",
+      "reversePrompt": "Шериф; существительное мужского рода, единственное число.",
+      "reverseAnswer": "shérif"
+    },
+    {
+      "original": "d’usage",
+      "pronunciation": "дюза́ж",
+      "translation": "в обычае",
+      "reversePrompt": "Принято, в обычае; выражение с существительным usage.",
+      "reverseAnswer": "d’usage"
+    },
+    {
+      "original": "d’augmenter",
+      "pronunciation": "догма̃те́",
+      "translation": "увеличить",
+      "reversePrompt": "Увеличить; инфинитив с предлогом de.",
+      "reverseAnswer": "d’augmenter"
+    },
+    {
+      "original": "salaire",
+      "pronunciation": "салэ́р",
+      "translation": "жалованье",
+      "reversePrompt": "Жалованье; существительное мужского рода, единственное число.",
+      "reverseAnswer": "salaire"
+    },
+    {
+      "original": "propriétaire",
+      "pronunciation": "пропрьетэ́р",
+      "translation": "владелец",
+      "reversePrompt": "Владелец; существительное мужского и женского рода, единственное число.",
+      "reverseAnswer": "propriétaire"
+    },
+    {
+      "original": "condamnés",
+      "pronunciation": "ко̃дамне́",
+      "translation": "осуждённые",
+      "reversePrompt": "Осуждённые; существительное мужского рода, множественное число.",
+      "reverseAnswer": "condamnés"
+    }
+  ],
+  "editorialExceptions": []
+}
