@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 8,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 4959,
+    "end": 5576
+  },
+  "connectionNotes": [
+    "mais d’allure officielle.",
+    "Ces matins-là,",
+    "et de la considération publique.",
+    "Il passe, en général, pour un fonctionnaire des plus ordinaires,",
+    "По утрам, когда Джо Лэмп уходил в тюрьму Пентонвиль исполнять должность палача, Дама Бетти то и дело крестилась и призывала авторитет пасторов против привидений, в которых верила искреннее, чем в Бога. Она не могла выбросить из головы образ хозяина, и рассказчик отмечает: во Франции «господин Парижский» внушает ужас, а в Англии палач пользуется уважением и общественным почётом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Ces matins-là,",
+      "pronunciation": "сэ́ матэ́̃-ла́,",
+      "translation": "В те утра,",
+      "explanation": "Ces matins-là — «в те утра» (ces — указательное «эти, те»; суффикс -là усиливает указание на дальность).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Dame Betty se signait",
+      "pronunciation": "да́м бэти́ сё́ синье́",
+      "translation": "Дама Бетти крестилась",
+      "explanation": "Dame Betty se signait — «дама Бетти крестилась» (se signer — «креститься», возвратный глагол; Dame — обращение к женщине, здесь — к экономке).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "à tout bout de champ.",
+      "pronunciation": "а́ ту́ бу́ дё́ ша́̃.",
+      "translation": "то и дело.",
+      "explanation": "À tout bout de champ — «то и дело, на каждом шагу» (устойчивое выражение; буквально «на каждом конце поля»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Elle invoquait l’autorité des pasteurs",
+      "pronunciation": "э́ль э̃вокэ́ лоторите́ дэ́ пастё́р",
+      "translation": "Она ссылалась на авторитет пасторов",
+      "explanation": "Elle invoquait l’autorité des pasteurs — «она ссылалась на авторитет пасторов» (invoquer — «призывать, ссылаться»; des = de + les).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "pour se garantir des revenants,",
+      "pronunciation": "пу́р сё́ гара̃ти́р дэ́ рёвёна́̃,",
+      "translation": "чтобы оградить себя от привидений,",
+      "explanation": "Pour se garantir des revenants — «чтобы оградить себя от привидений» (pour + инфинитив — цель; se garantir de — «оградиться от»; revenant — буквально «возвращающийся», то есть призрак).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "auxquels elle croyait",
+      "pronunciation": "окэ́ль э́ль круайэ́",
+      "translation": "в которых она верила",
+      "explanation": "Auxquels elle croyait — «в которых она верила» (croire à — «верить в»; auxquels = à + lesquels, относится к revenants).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "avec plus de sincérité",
+      "pronunciation": "авэ́к плю́ дё́ сэ̃серите́",
+      "translation": "с большей искренностью",
+      "explanation": "Avec plus de sincérité — «с большей искренностью» (plus de + существительное — «больше чего-либо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qu’elle ne croyait à Dieu :",
+      "pronunciation": "кэ́ль нё́ круайэ́ а́ дьё́ :",
+      "translation": "чем она верила в Бога:",
+      "explanation": "Qu’elle ne croyait à Dieu — «чем она верила в Бога» (ne после сравнения plus… que — книжный «пустой» ne, не отрицающее; на русский не переводится).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "elle était bouleversée,",
+      "pronunciation": "э́ль этэ́ булвэрсэ́,",
+      "translation": "она была потрясена,",
+      "explanation": "Elle était bouleversée — «она была потрясена» (bouleverser — «потрясать, переворачивать»; причастие согласуется с elle, поэтому -ée).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "elle ne pouvait tirer",
+      "pronunciation": "э́ль нё́ пувэ́ тире́",
+      "translation": "она не могла вытеснить",
+      "explanation": "Elle ne pouvait tirer — «она не могла (вы)тащить» (ne… pouvoir — «не мочь»; tirer — «тянуть, извлекать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "de sa pensée l’image de son maître,",
+      "pronunciation": "дё́ са́ па̃се́ лима́ж дё́ со̃ мэ́тр,",
+      "translation": "из своих мыслей образ хозяина,",
+      "explanation": "De sa pensée l’image de son maître — «из своих мыслей образ своего хозяина» (tirer de — «извлечь из»; maître — «хозяин»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "filant le long des rues",
+      "pronunciation": "фила́̃ лё́ ло́̃ дэ́ рю́",
+      "translation": "спешащего вдоль улиц",
+      "explanation": "Filant le long des rues — «спешащего вдоль улиц» (filant — причастие настоящего времени от filer, «быстро идти»; le long de — «вдоль»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "vers le lointain quartier",
+      "pronunciation": "вэ́р лё́ луэтэ́̃ картье́",
+      "translation": "к далёкому кварталу",
+      "explanation": "Vers le lointain quartier — «к далёкому кварталу» (vers — «в направлении»; lointain — «далёкий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de la prison de Pentonville,",
+      "pronunciation": "дё́ ла́ призо̃ дё́ пэ́нтонвиль,",
+      "translation": "где находится тюрьма Пентонвиль,",
+      "explanation": "De la prison de Pentonville — «(квартал) тюрьмы Пентонвиль» (de — уточнение: квартал, где расположена тюрьма).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "de cette prison où il se rendait alors",
+      "pronunciation": "дё́ сэ́т призо́̃ у́ и́ль сё́ ра̃дэ́ але́р",
+      "translation": "той самой тюрьмы, куда он тогда направлялся",
+      "explanation": "De cette prison où il se rendait alors — «той тюрьмы, куда он тогда направлялся» (se rendre — «направляться»; où — относительное «куда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pour exercer son terrible office de bourreau.",
+      "pronunciation": "пу́р эгзэрсэ́ со̃ тэри́бль офи́с дё́ буро́.",
+      "translation": "чтобы исполнять свою страшную должность палача.",
+      "explanation": "Pour exercer son terrible office de bourreau — «чтобы исполнять свою страшную должность палача» (exercer — «исполнять, осуществлять»; office — «служба, обязанность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Alors qu’en France M. de Paris",
+      "pronunciation": "але́р ка̃ фра́̃с мёсьё́ дё́ пари́",
+      "translation": "Тогда как во Франции господин Парижский",
+      "explanation": "Alors qu’en France M. de Paris — «тогда как во Франции господин Парижский» (alors que — «тогда как», противопоставление; M. = Monsieur; «M. de Paris» — так называли парижского палача по месту службы).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "est un objet d’effroi,",
+      "pronunciation": "э́ т э̃ обжэ́ дэфруа́,",
+      "translation": "является предметом ужаса,",
+      "explanation": "Est un objet d’effroi — «является предметом ужаса» (effroi — «ужас, страх»; est + liaison с un).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "un personnage mystérieux, horrifiant,",
+      "pronunciation": "э̃ пэрсона́ж мистерьё́, орифья́̃,",
+      "translation": "таинственной, наводящей жуть фигурой,",
+      "explanation": "Un personnage mystérieux, horrifiant — «таинственная, наводящая ужас фигура» (horrifiant — причастие/прилагательное от horrifier, «наводящий ужас»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "le bourreau jouit en Angleterre",
+      "pronunciation": "лё́ буро́ жуи́ а̃ а̃глётэ́р",
+      "translation": "палач в Англии пользуется",
+      "explanation": "Le bourreau jouit en Angleterre — «палач в Англии пользуется» (jouir de — «пользоваться, наслаждаться»; en Angleterre — «в Англии»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "de l’estime",
+      "pronunciation": "дё́ лэсти́м",
+      "translation": "уважением",
+      "explanation": "De l’estime — «уважением» (estime — «уважение, почтение»; jouir de + существительное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et de la considération publique.",
+      "pronunciation": "э́ дё́ ла́ ко̃сидерасьо́̃ пюбли́к.",
+      "translation": "и общественным почётом.",
+      "explanation": "Et de la considération publique — «и общественным почётом» (considération — «уважение, почёт»; publique — «общественная»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "alors": [
+      "але́р",
+      "тогда; alors que — тогда как"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "auxquels": [
+      "окэ́ль",
+      "à + lesquels; в которых"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bouleversée": [
+      "булвэрсэ́",
+      "потрясённая"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "bout": [
+      "бу́",
+      "конец, кончик"
+    ],
+    "ces": [
+      "сэ́",
+      "эти, те"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "champ": [
+      "ша́̃",
+      "поле"
+    ],
+    "considération": [
+      "ко̃сидерасьо́̃",
+      "уважение, почёт"
+    ],
+    "croyait": [
+      "круайэ́",
+      "верила"
+    ],
+    "d'effroi": [
+      "дэфруа́",
+      "de + effroi; ужаса"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de Paris — Парижский"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; от, из, о"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в"
+    ],
+    "est": [
+      "э́",
+      "есть, является"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exercer": [
+      "эгзэрсэ́",
+      "исполнять, осуществлять"
+    ],
+    "filant": [
+      "фила́̃",
+      "спешащий, идущий быстро"
+    ],
+    "france": [
+      "фра́̃с",
+      "Франция"
+    ],
+    "garantir": [
+      "гара̃ти́р",
+      "оградить, защитить"
+    ],
+    "horrifiant": [
+      "орифья́̃",
+      "наводящий ужас"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "invoquait": [
+      "э̃вокэ́",
+      "ссылалась, призывала"
+    ],
+    "jouit": [
+      "жуи́",
+      "пользуется"
+    ],
+    "l'autorité": [
+      "лоторите́",
+      "l’ + autorité; авторитет"
+    ],
+    "l'estime": [
+      "лэсти́м",
+      "l’ + estime; уважение"
+    ],
+    "l'image": [
+      "лима́ж",
+      "l’ + image; образ"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "lointain": [
+      "луэтэ́̃",
+      "далёкий"
+    ],
+    "long": [
+      "ло́̃",
+      "длина; le long de — вдоль"
+    ],
+    "m": [
+      "мёсьё́",
+      "monsieur; господин (M. de Paris — господин Парижский)"
+    ],
+    "matins-là": [
+      "матэ́̃-ла́",
+      "утра; ces matins-là — в те утра"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "mystérieux": [
+      "мистерьё́",
+      "таинственный"
+    ],
+    "ne": [
+      "нё́",
+      "книжное несмысловое «не» после сравнения; не"
+    ],
+    "objet": [
+      "обжэ́",
+      "предмет"
+    ],
+    "office": [
+      "офи́с",
+      "должность, обязанность"
+    ],
+    "où": [
+      "у́",
+      "куда, где"
+    ],
+    "paris": [
+      "пари́",
+      "Париж"
+    ],
+    "pasteurs": [
+      "пастё́р",
+      "пасторы"
+    ],
+    "pensée": [
+      "па̃се́",
+      "мысль"
+    ],
+    "pentonville": [
+      "пэ́нтонвиль",
+      "Пентонвиль (лондонская тюрьма)"
+    ],
+    "personnage": [
+      "пэрсона́ж",
+      "персонаж, фигура"
+    ],
+    "plus": [
+      "плю́",
+      "больше; plus de — больше"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "могла"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "publique": [
+      "пюбли́к",
+      "общественная"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; чем она"
+    ],
+    "qu'en": [
+      "ка́̃",
+      "que + en; тогда как во"
+    ],
+    "quartier": [
+      "картье́",
+      "квартал, район"
+    ],
+    "rendait": [
+      "ра̃дэ́",
+      "направлялся (se rendre — направляться)"
+    ],
+    "revenants": [
+      "рёвёна́̃",
+      "привидения, духи"
+    ],
+    "rues": [
+      "рю́",
+      "улицы"
+    ],
+    "sa": [
+      "са́",
+      "её, свой"
+    ],
+    "se": [
+      "сё́",
+      "себя (возвратное местоимение)"
+    ],
+    "signait": [
+      "синье́",
+      "крестилась"
+    ],
+    "sincérité": [
+      "сэ̃серите́",
+      "искренность"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "terrible": [
+      "тэри́бль",
+      "страшный"
+    ],
+    "tirer": [
+      "тире́",
+      "извлечь, вытащить"
+    ],
+    "tout": [
+      "ту́",
+      "каждый; à tout bout de champ — на каждом шагу"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "vers": [
+      "вэ́р",
+      "к, в направлении"
+    ],
+    "à": [
+      "а́",
+      "к, в; à tout bout de champ — то и дело"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "signait",
+      "pronunciation": "синье́",
+      "translation": "крестилась",
+      "reversePrompt": "Крестилась; глагол se signer в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "signait"
+    },
+    {
+      "original": "pasteurs",
+      "pronunciation": "пастё́р",
+      "translation": "пасторы",
+      "reversePrompt": "Пасторы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "pasteurs"
+    },
+    {
+      "original": "revenants",
+      "pronunciation": "рёвёна́̃",
+      "translation": "привидения",
+      "reversePrompt": "Привидения, духи; существительное мужского рода, множественное число.",
+      "reverseAnswer": "revenants"
+    },
+    {
+      "original": "sincérité",
+      "pronunciation": "сэ̃серите́",
+      "translation": "искренность",
+      "reversePrompt": "Искренность; существительное женского рода, единственное число.",
+      "reverseAnswer": "sincérité"
+    },
+    {
+      "original": "bouleversée",
+      "pronunciation": "булвэрсэ́",
+      "translation": "потрясена",
+      "reversePrompt": "Потрясённая; причастие женского рода, единственное число.",
+      "reverseAnswer": "bouleversée"
+    },
+    {
+      "original": "lointain",
+      "pronunciation": "луэтэ́̃",
+      "translation": "далёкий",
+      "reversePrompt": "Далёкий; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "lointain"
+    },
+    {
+      "original": "exercer",
+      "pronunciation": "эгзэрсэ́",
+      "translation": "исполнять",
+      "reversePrompt": "Исполнять, осуществлять; инфинитив.",
+      "reverseAnswer": "exercer"
+    },
+    {
+      "original": "bourreau",
+      "pronunciation": "буро́",
+      "translation": "палач",
+      "reversePrompt": "Палач; существительное мужского рода, единственное число.",
+      "reverseAnswer": "bourreau"
+    },
+    {
+      "original": "horrifiant",
+      "pronunciation": "орифья́̃",
+      "translation": "ужасающий",
+      "reversePrompt": "Наводящий ужас; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "horrifiant"
+    },
+    {
+      "original": "jouit",
+      "pronunciation": "жуи́",
+      "translation": "пользуется",
+      "reversePrompt": "Пользуется; глагол jouir в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "jouit"
+    }
+  ],
+  "editorialExceptions": []
+}
