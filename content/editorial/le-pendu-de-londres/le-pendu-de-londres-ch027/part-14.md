@@ -14,7 +14,7 @@ Template version: 1
 ### End of the Previous Part
 de vous…
 ### Start of This Part
-— Besoin de moi ? des petits bénéfices ?
+— Besoin de moi ?
 ### End of This Part
 sans lui donner au moins quelques explications.
 ### Start of the Next Part
