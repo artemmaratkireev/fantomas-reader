@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 9,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 5577,
+    "end": 6142
+  },
+  "connectionNotes": [
+    "et de la considération publique.",
+    "Il passe, en général,",
+    "ces fonctions.",
+    "Or, depuis quelques jours, Dame Betty, plus que jamais, se montrait irritable.",
+    "Рассказчик поясняет, что в Англии палач слывёт самым обычным чиновником, который хорошо или плохо делает своё дело и заслуживает за это уважение или осуждение. Но судьба так распорядилась, что именно Дама Бетти не разделяет обычных чувств: все уважают и поздравляют Джо Лэмпа с должностью палача, а она одна при каждом случае выражает ужас перед его обязанностями."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Il passe, en général,",
+      "pronunciation": "и́ль па́с, а́̃ жэнэра́ль,",
+      "translation": "Он слывёт, как правило,",
+      "explanation": "Il passe, en général — «он слывёт, как правило» (passer pour — «слыть, считаться кем-либо»; en général — «как правило, обычно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "pour un fonctionnaire",
+      "pronunciation": "пу́р э́̃ фо̃ксьонэ́р",
+      "translation": "за чиновника",
+      "explanation": "Pour un fonctionnaire — «за чиновника» (passer pour + существительное — «считаться кем-то»; fonctionnaire — «государственный служащий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "des plus ordinaires,",
+      "pronunciation": "дэ́ плю́ ордине́р,",
+      "translation": "самого обычного,",
+      "explanation": "Des plus ordinaires — «из самых обычных» (des plus + прилагательное — превосходная степень: «один из самых…»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "faisant un métier",
+      "pronunciation": "фёза́̃ э́̃ метье́",
+      "translation": "занимающегося ремеслом",
+      "explanation": "Faisant un métier — «занимающегося ремеслом, делающего дело» (faisant — причастие настоящего времени от faire).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "d’importance quelconque,",
+      "pronunciation": "дэ̃порта́̃с кэлько́̃к,",
+      "translation": "какой угодно важности,",
+      "explanation": "D’importance quelconque — «какой-нибудь важности, ничем не примечательной» (quelconque — «какой-либо, обычный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "le faisant bien ou mal,",
+      "pronunciation": "лё́ фёза́̃ бье́̃ у́ ма́ль,",
+      "translation": "исполняющего хорошо или плохо,",
+      "explanation": "Le faisant bien ou mal — «исполняющего его хорошо или плохо» (le — «это дело»; bien ou mal — «хорошо или плохо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et méritant seulement pour cela",
+      "pronunciation": "э́ мерита́̃ сёльма́̃ пу́р сёла́",
+      "translation": "и заслуживающего только за это",
+      "explanation": "Et méritant seulement pour cela — «и заслуживающего лишь за это» (méritant — причастие от mériter, «заслуживать»; pour cela — «за это»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "la considération",
+      "pronunciation": "ла́ ко̃сидерасьо́̃",
+      "translation": "уважения",
+      "explanation": "La considération — «уважения, почёта» (considération — «уважение»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "ou la réprobation publique.",
+      "pronunciation": "у́ ла́ репробасьо́̃ пюбли́к.",
+      "translation": "или общественного осуждения.",
+      "explanation": "Ou la réprobation publique — «или общественного осуждения» (réprobation — «порицание, осуждение»; publique — «общественное»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Or la malchance, le destin avait voulu",
+      "pronunciation": "о́р ла́ мальша́̃с, лё́ дэсте́̃ авэ́ вюлю́",
+      "translation": "Но неудача, судьба распорядились так,",
+      "explanation": "Or la malchance, le destin avait voulu — «но злой рок, судьба пожелали» (or — «но, однако»; malchance — «невезение»; avait voulu — давнопрошедшее: «пожелали»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "que précisément à l’égard",
+      "pronunciation": "кё́ пресизема́̃ а́ лега́р",
+      "translation": "чтобы именно по отношению",
+      "explanation": "Que précisément à l’égard — «чтобы именно по отношению» (vouloir que — «желать, чтобы»; à l’égard de — «по отношению к»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "de la profession du bourreau,",
+      "pronunciation": "дё́ ла́ профэсьо́̃ дю́ буро́,",
+      "translation": "к профессии палача",
+      "explanation": "De la profession du bourreau — «к профессии палача» (du = de + le).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Dame Betty n’eut en rien",
+      "pronunciation": "да́м бэти́ ню́ а́̃ рье́̃",
+      "translation": "Дама Бетти ни в чём не имела",
+      "explanation": "Dame Betty n’eut en rien — «Дама Бетти ни в чём не имела» (n’eut — форма от avoir; после voulu que по смыслу ожидается сослагательное imparfait n’eût; ne… en rien — «ни в чём»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "les sentiments ordinaires.",
+      "pronunciation": "лэ́ са̃тима́̃ ордине́р.",
+      "translation": "обычных чувств.",
+      "explanation": "Les sentiments ordinaires — «обычных чувств» (sentiment — «чувство»; ordinaires — «обычные»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Tout le monde considérait Joé Lamp,",
+      "pronunciation": "ту́ лё́ мо́̃д ко̃сидерэ́ жоэ́ ла́мп,",
+      "translation": "Все уважали Джо Лэмпа,",
+      "explanation": "Tout le monde considérait Joé Lamp — «все уважали Джо Лэмпа» (tout le monde — «все, весь мир»; considérer — «уважать, ценить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "tout le monde le félicitait",
+      "pronunciation": "ту́ лё́ мо́̃д лё́ фелиситэ́",
+      "translation": "все его поздравляли",
+      "explanation": "Tout le monde le félicitait — «все его поздравляли» (féliciter — «поздравлять»; le — прямое дополнение «его»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "d’avoir su devenir",
+      "pronunciation": "давуа́р сю́ дёвёни́р",
+      "translation": "с тем, что он сумел стать",
+      "explanation": "D’avoir su devenir — «с тем, что он сумел стать» (féliciter de + прошедший инфинитив; avoir su — «сумел», от savoir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "l’exécuteur des hautes œuvres,",
+      "pronunciation": "легзекютё́р дэ́ о́т ё́вр,",
+      "translation": "палачом (исполнителем высших дел),",
+      "explanation": "L’exécuteur des hautes œuvres — «палач» (устойчивое старинное название; буквально «исполнитель высших дел»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "seule Dame Betty marquait",
+      "pronunciation": "сё́ль да́м бэти́ маркэ́",
+      "translation": "одна лишь Дама Бетти выражала",
+      "explanation": "Seule Dame Betty marquait — «одна лишь Дама Бетти выражала» (seule — «одна, только»; marquer — «отмечать, выражать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "à chaque occasion possible",
+      "pronunciation": "а́ ша́к оказьо́̃ поси́бль",
+      "translation": "при каждом возможном случае",
+      "explanation": "À chaque occasion possible — «при каждом возможном случае» (chaque — «каждый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "l’horreur que lui inspirait",
+      "pronunciation": "лорё́р кё́ люи́ э̃спирэ́",
+      "translation": "ужас, который ей внушали",
+      "explanation": "L’horreur que lui inspirait — «ужас, который ей внушали» (inspirer à qqn — «внушать кому-либо»; lui — «ей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "ces fonctions.",
+      "pronunciation": "сэ́ фо̃ксьо́̃.",
+      "translation": "эти обязанности.",
+      "explanation": "Ces fonctions — «эти обязанности» (fonction — «должность, обязанность»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "avait": [
+      "авэ́",
+      "имел; avait voulu — пожелал"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "chaque": [
+      "ша́к",
+      "каждый"
+    ],
+    "considérait": [
+      "ко̃сидерэ́",
+      "уважал, ценил"
+    ],
+    "considération": [
+      "ко̃сидерасьо́̃",
+      "уважение, почёт"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; того, что имел (d’avoir su — того, что сумел)"
+    ],
+    "d'importance": [
+      "дэ̃порта́̃с",
+      "de + importance; важности"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; des plus — из самых; des hautes œuvres — высших дел"
+    ],
+    "destin": [
+      "дэсте́̃",
+      "судьба"
+    ],
+    "devenir": [
+      "дёвёни́р",
+      "стать"
+    ],
+    "du": [
+      "дю́",
+      "de + le; от, из"
+    ],
+    "en": [
+      "а́̃",
+      "в; en général — как правило; en rien — ни в чём"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faisant": [
+      "фёза́̃",
+      "делающий, исполняющий"
+    ],
+    "fonctionnaire": [
+      "фо̃ксьонэ́р",
+      "чиновник, государственный служащий"
+    ],
+    "fonctions": [
+      "фо̃ксьо́̃",
+      "должность, обязанности"
+    ],
+    "félicitait": [
+      "фелиситэ́",
+      "поздравлял"
+    ],
+    "général": [
+      "жэнэра́ль",
+      "общий; en général — как правило"
+    ],
+    "hautes": [
+      "о́т",
+      "высокие"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inspirait": [
+      "э̃спирэ́",
+      "внушала"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'exécuteur": [
+      "легзекютё́р",
+      "l’ + exécuteur; исполнитель, палач"
+    ],
+    "l'horreur": [
+      "лорё́р",
+      "l’ + horreur; ужас"
+    ],
+    "l'égard": [
+      "лега́р",
+      "l’ + égard; отношение; à l’égard de — по отношению к"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "его (о деле); артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ей, ему"
+    ],
+    "mal": [
+      "ма́ль",
+      "плохо"
+    ],
+    "malchance": [
+      "мальша́̃с",
+      "невезение, злой рок"
+    ],
+    "marquait": [
+      "маркэ́",
+      "выражала, отмечала"
+    ],
+    "monde": [
+      "мо́̃д",
+      "мир; tout le monde — все"
+    ],
+    "méritant": [
+      "мерита́̃",
+      "заслуживающий"
+    ],
+    "métier": [
+      "метье́",
+      "ремесло, занятие"
+    ],
+    "n'eut": [
+      "ню́",
+      "ne + eut; не имела (форма от avoir)"
+    ],
+    "occasion": [
+      "оказьо́̃",
+      "случай, возможность"
+    ],
+    "or": [
+      "о́р",
+      "но, однако"
+    ],
+    "ordinaires": [
+      "ордине́р",
+      "обычные"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "passe": [
+      "па́с",
+      "слывёт (passer pour — слыть кем-либо)"
+    ],
+    "plus": [
+      "плю́",
+      "более; des plus ordinaires — из самых обычных"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможный"
+    ],
+    "pour": [
+      "пу́р",
+      "за; passer pour — слыть за; pour cela — за это"
+    ],
+    "profession": [
+      "профэсьо́̃",
+      "профессия"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно"
+    ],
+    "publique": [
+      "пюбли́к",
+      "общественная"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "quelconque": [
+      "кэлько́̃к",
+      "какой-нибудь, ничем не примечательный"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего; en rien — ни в чём"
+    ],
+    "réprobation": [
+      "репробасьо́̃",
+      "осуждение, порицание"
+    ],
+    "sentiments": [
+      "са̃тима́̃",
+      "чувства"
+    ],
+    "seule": [
+      "сё́ль",
+      "одна, единственная"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "su": [
+      "сю́",
+      "сумел (savoir)"
+    ],
+    "tout": [
+      "ту́",
+      "весь; tout le monde — все"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "voulu": [
+      "вюлю́",
+      "захотел, пожелал"
+    ],
+    "à": [
+      "а́",
+      "к, в; à l’égard de — по отношению к; à chaque — при каждом"
+    ],
+    "œuvres": [
+      "ё́вр",
+      "дела; hautes œuvres — высшие дела (палаческая служба)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "fonctionnaire",
+      "pronunciation": "фо̃ксьонэ́р",
+      "translation": "чиновник",
+      "reversePrompt": "Чиновник; существительное мужского рода, единственное число.",
+      "reverseAnswer": "fonctionnaire"
+    },
+    {
+      "original": "quelconque",
+      "pronunciation": "кэлько́̃к",
+      "translation": "какой-нибудь",
+      "reversePrompt": "Какой-нибудь, ничем не примечательный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "quelconque"
+    },
+    {
+      "original": "méritant",
+      "pronunciation": "мерита́̃",
+      "translation": "заслуживающий",
+      "reversePrompt": "Заслуживающий; причастие настоящего времени.",
+      "reverseAnswer": "méritant"
+    },
+    {
+      "original": "réprobation",
+      "pronunciation": "репробасьо́̃",
+      "translation": "осуждение",
+      "reversePrompt": "Осуждение, порицание; существительное женского рода, единственное число.",
+      "reverseAnswer": "réprobation"
+    },
+    {
+      "original": "malchance",
+      "pronunciation": "мальша́̃с",
+      "translation": "невезение",
+      "reversePrompt": "Невезение, злой рок; существительное женского рода, единственное число.",
+      "reverseAnswer": "malchance"
+    },
+    {
+      "original": "destin",
+      "pronunciation": "дэсте́̃",
+      "translation": "судьба",
+      "reversePrompt": "Судьба; существительное мужского рода, единственное число.",
+      "reverseAnswer": "destin"
+    },
+    {
+      "original": "précisément",
+      "pronunciation": "пресизема́̃",
+      "translation": "именно",
+      "reversePrompt": "Именно, как раз; наречие.",
+      "reverseAnswer": "précisément"
+    },
+    {
+      "original": "sentiments",
+      "pronunciation": "са̃тима́̃",
+      "translation": "чувства",
+      "reversePrompt": "Чувства; существительное мужского рода, множественное число.",
+      "reverseAnswer": "sentiments"
+    },
+    {
+      "original": "félicitait",
+      "pronunciation": "фелиситэ́",
+      "translation": "поздравлял",
+      "reversePrompt": "Поздравлял; глагол féliciter в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "félicitait"
+    },
+    {
+      "original": "inspirait",
+      "pronunciation": "э̃спирэ́",
+      "translation": "внушала",
+      "reversePrompt": "Внушала, вдохновляла; глагол inspirer в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "inspirait"
+    }
+  ],
+  "editorialExceptions": []
+}
