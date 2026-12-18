@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 11,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 6703,
+    "end": 7301
+  },
+  "connectionNotes": [
+    "de votre commerce.",
+    "La vieille servante",
+    "et si sottement stupide ?",
+    "Pourquoi me reprochez-vous toujours d’avoir accepté d’être bourreau ?",
+    "Старая служанка возвращается в лавку, а за ней идёт Джо Лэмп. Пока Бетти, наконец послушная, раскладывает на витрине карамель, приманку для школьников соседнего колледжа, озабоченный Джо расхаживает по лавке с опущенной головой, что-то невнятно ворчит и вдруг окликает её и спрашивает, почему она так глупо пугается."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "La vieille servante",
+      "pronunciation": "ла́ вьэ́й сэрва́̃т",
+      "translation": "Старая служанка",
+      "explanation": "La vieille servante — «старая служанка» (vieille — «старая», женский род от vieux; servante — «служанка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qui se permettait ainsi",
+      "pronunciation": "ки́ сё́ пэрмэтэ́ э̃си́",
+      "translation": "которая позволяла себе так",
+      "explanation": "Qui se permettait ainsi — «которая позволяла себе таким образом» (se permettre — «позволять себе»; ainsi — «так, таким образом»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de discuter les opinions de son maître",
+      "pronunciation": "дё́ дискюте́ лэ́ опиньо́̃ дё́ со̃ мэ́тр",
+      "translation": "спорить с мнениями своего хозяина",
+      "explanation": "De discuter les opinions de son maître — «обсуждать, оспаривать мнения своего хозяина» (se permettre de + инфинитив; discuter — «обсуждать, оспаривать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "regagna la boutique,",
+      "pronunciation": "рёганье́ ла́ бути́к,",
+      "translation": "вернулась в лавку,",
+      "explanation": "Regagna la boutique — «вернулась в лавку» (regagner — «возвращаться, снова добираться»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "suivie de Joé Lamp.",
+      "pronunciation": "сюиви́ дё́ жоэ́ ла́мп.",
+      "translation": "а за ней шёл Джо Лэмп.",
+      "explanation": "Suivie de Joé Lamp — «сопровождаемая Джо Лэмпом» (suivie — причастие женского рода от suivre; согласуется со servante).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Visiblement, d’ailleurs,",
+      "pronunciation": "визибльма́̃, даиё́р,",
+      "translation": "Впрочем, было видно,",
+      "explanation": "Visiblement, d’ailleurs — «впрочем, было заметно» (visiblement — «заметно, явно»; d’ailleurs — «впрочем, к тому же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "ce dernier était préoccupé.",
+      "pronunciation": "сё́ дэрнье́ этэ́ преокюпе́.",
+      "translation": "что последний был озабочен.",
+      "explanation": "Ce dernier était préoccupé — «этот последний был озабочен» (dernier — «последний (из упомянутых)»; préoccupé — «озабоченный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "Tandis que la vieille bonne,",
+      "pronunciation": "та̃ди́ кё́ ла́ вьэ́й бо́н,",
+      "translation": "Пока старая служанка,",
+      "explanation": "Tandis que la vieille bonne — «пока старая служанка» (tandis que — «в то время как»; bonne — «прислуга»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "enfin obéissante,",
+      "pronunciation": "а̃фэ́̃ обеиса́̃т,",
+      "translation": "наконец послушная,",
+      "explanation": "Enfin obéissante — «наконец послушная» (obéissant — «послушный»; enfin — «наконец»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "disposait à l’étalage",
+      "pronunciation": "диспозэ́ а́ летала́ж",
+      "translation": "раскладывала на витрине",
+      "explanation": "Disposait à l’étalage — «раскладывала на витрине» (disposer — «располагать, раскладывать»; étalage — «витрина, прилавок»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "le caramel qui devait servir,",
+      "pronunciation": "лё́ карамэ́ль ки́ дёвэ́ сэрви́р,",
+      "translation": "карамель, которой предстояло послужить",
+      "explanation": "Le caramel qui devait servir — «карамель, которая должна была послужить» (devoir — «быть должным»; servir — «служить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "plus que tout autre friandise",
+      "pronunciation": "плю́ кё́ ту́ то́тр фриа̃ди́з",
+      "translation": "больше, чем любое другое лакомство,",
+      "explanation": "Plus que tout autre friandise — «больше, чем любое другое лакомство» (tout autre — «любой другой»; friandise — «лакомство, сладость»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "à attirer les disciples",
+      "pronunciation": "а́ атире́ лэ́ диси́пль",
+      "translation": "приманкой для учеников",
+      "explanation": "À attirer les disciples — «чтобы привлекать учеников» (attirer — «привлекать»; disciple — «ученик, последователь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "de Jackson Collège,",
+      "pronunciation": "дё́ дже́ксон колэ́ж,",
+      "translation": "Джексон-колледжа,",
+      "explanation": "De Jackson Collège — «Джексон-колледжа» (Jackson Collège — название соседнего учебного заведения).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Joé Lamp, tête basse,",
+      "pronunciation": "жоэ́ ла́мп, тэ́т ба́с,",
+      "translation": "Джо Лэмп, понурив голову,",
+      "explanation": "Joé Lamp, tête basse — «Джо Лэмп, опустив голову» (tête basse — «с опущенной головой, понурый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "se promenait de long en large dans la boutique.",
+      "pronunciation": "сё́ промнэ́ дё́ ло́̃ а́̃ ла́рж да́̃ ла́ бути́к.",
+      "translation": "расхаживал из угла в угол по лавке.",
+      "explanation": "Se promenait de long en large dans la boutique — «расхаживал взад и вперёд по лавке» (de long en large — «вдоль и поперёк, взад-вперёд»; se promener — «прогуливаться, ходить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Il grommela bientôt quelque chose",
+      "pronunciation": "и́ль громла́ бье̃то́ кэ́лк шо́з",
+      "translation": "Вскоре он что-то проворчал",
+      "explanation": "Il grommela bientôt quelque chose — «вскоре он что-то проворчал» (grommeler — «ворчать»; quelque chose — «что-то»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "d’à peu près inintelligible,",
+      "pronunciation": "да́ пё́ пре́ инэ̃телижи́бль,",
+      "translation": "почти неразборчивое,",
+      "explanation": "D’à peu près inintelligible — «почти неразборчивое» (à peu près — «почти»; inintelligible — «неразборчивый, непонятный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "puis il appela encore :",
+      "pronunciation": "пюи́ и́ль апёла́ а̃ко́р :",
+      "translation": "затем снова позвал:",
+      "explanation": "Puis il appela encore — «затем он снова позвал» (appeler — «звать»; encore — «опять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Betty ?",
+      "pronunciation": "бэти́ ?",
+      "translation": "— Бетти?",
+      "explanation": "Betty ? — «Бетти?» (обращение по имени; вопросительная интонация).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Monsieur.",
+      "pronunciation": "мёсьё́.",
+      "translation": "— Слушаю, сударь.",
+      "explanation": "Monsieur — «сударь, господин» (вежливое обращение слуги к хозяину; здесь — отклик на зов).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "— Pourquoi êtes-vous si sottement peureuse, et si sottement stupide ?",
+      "pronunciation": "пуркуа́ э́т-ву́ си́ со́тма́̃ пёрё́з, э́ си́ со́тма́̃ стюпи́д ?",
+      "translation": "— Почему вы так глупо пугливы и так глупо тупы?",
+      "explanation": "Pourquoi êtes-vous si sottement peureuse, et si sottement stupide — «почему вы так глупо боязливы и так глупо тупы» (êtes-vous — вопросительная инверсия; sottement — «глупо»; peureuse — «боязливая»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "э̃си́",
+      "так, таким образом"
+    ],
+    "appela": [
+      "апёла́",
+      "позвал"
+    ],
+    "attirer": [
+      "атире́",
+      "привлекать"
+    ],
+    "autre": [
+      "о́тр",
+      "другой"
+    ],
+    "basse": [
+      "ба́с",
+      "низкая, опущенная"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bientôt": [
+      "бье̃то́",
+      "вскоре"
+    ],
+    "bonne": [
+      "бо́н",
+      "прислуга, служанка"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "caramel": [
+      "карамэ́ль",
+      "карамель"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь; quelque chose — что-то"
+    ],
+    "collège": [
+      "колэ́ж",
+      "колледж"
+    ],
+    "d'ailleurs": [
+      "даиё́р",
+      "de + ailleurs; впрочем, к тому же"
+    ],
+    "d'à": [
+      "да́",
+      "de + à; d’à peu près — почти"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; de long en large — взад-вперёд"
+    ],
+    "dernier": [
+      "дэрнье́",
+      "последний"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "disciples": [
+      "диси́пль",
+      "ученики, последователи"
+    ],
+    "discuter": [
+      "дискюте́",
+      "обсуждать, оспаривать"
+    ],
+    "disposait": [
+      "диспозэ́",
+      "располагала, раскладывала"
+    ],
+    "en": [
+      "а́̃",
+      "в; de long en large — взад-вперёд"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "опять, снова"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "friandise": [
+      "фриа̃ди́з",
+      "лакомство, сладость"
+    ],
+    "grommela": [
+      "громла́",
+      "проворчал"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inintelligible": [
+      "инэ̃телижи́бль",
+      "неразборчивый, непонятный"
+    ],
+    "jackson": [
+      "дже́ксон",
+      "Джексон"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'étalage": [
+      "летала́ж",
+      "l’ + étalage; витрина, прилавок"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "large": [
+      "ла́рж",
+      "ширина; de long en large — взад-вперёд"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "long": [
+      "ло́̃",
+      "длина; de long en large — взад-вперёд"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "сударь, господин"
+    ],
+    "obéissante": [
+      "обеиса́̃т",
+      "послушная"
+    ],
+    "opinions": [
+      "опиньо́̃",
+      "мнения"
+    ],
+    "permettait": [
+      "пэрмэтэ́",
+      "позволяла (se permettre — позволять себе)"
+    ],
+    "peu": [
+      "пё́",
+      "мало; à peu près — почти"
+    ],
+    "peureuse": [
+      "пёрё́з",
+      "пугливая, боязливая"
+    ],
+    "plus": [
+      "плю́",
+      "больше"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "promenait": [
+      "промнэ́",
+      "расхаживал"
+    ],
+    "près": [
+      "пре́",
+      "близко; à peu près — почти"
+    ],
+    "préoccupé": [
+      "преокюпе́",
+      "озабоченный"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "que": [
+      "кё́",
+      "что; чем; tandis que — пока; plus que — больше чем"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "какой-нибудь; quelque chose — что-то"
+    ],
+    "qui": [
+      "ки́",
+      "которая, который"
+    ],
+    "regagna": [
+      "рёганье́",
+      "вернулась"
+    ],
+    "se": [
+      "сё́",
+      "себя (возвратное местоимение)"
+    ],
+    "servante": [
+      "сэрва́̃т",
+      "служанка"
+    ],
+    "servir": [
+      "сэрви́р",
+      "служить"
+    ],
+    "si": [
+      "си́",
+      "так"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "sottement": [
+      "со́тма́̃",
+      "глупо"
+    ],
+    "stupide": [
+      "стюпи́д",
+      "глупая, тупая"
+    ],
+    "suivie": [
+      "сюиви́",
+      "сопровождаемая, за которой следовал"
+    ],
+    "tandis": [
+      "та̃ди́",
+      "пока; tandis que — в то время как"
+    ],
+    "tout": [
+      "ту́",
+      "весь, любой; tout autre — любой другой"
+    ],
+    "tête": [
+      "тэ́т",
+      "голова"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "visiblement": [
+      "визибльма́̃",
+      "заметно, явно"
+    ],
+    "à": [
+      "а́",
+      "к, в, на; à attirer — чтобы привлекать"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "êtes-vous": [
+      "э́т-ву́",
+      "êtes + vous; вы есть (вопросительная инверсия)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "discuter",
+      "pronunciation": "дискюте́",
+      "translation": "обсуждать",
+      "reversePrompt": "Обсуждать, оспаривать; инфинитив.",
+      "reverseAnswer": "discuter"
+    },
+    {
+      "original": "opinions",
+      "pronunciation": "опиньо́̃",
+      "translation": "мнения",
+      "reversePrompt": "Мнения; существительное женского рода, множественное число.",
+      "reverseAnswer": "opinions"
+    },
+    {
+      "original": "regagna",
+      "pronunciation": "рёганье́",
+      "translation": "вернулась",
+      "reversePrompt": "Вернулась; глагол regagner в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "regagna"
+    },
+    {
+      "original": "préoccupé",
+      "pronunciation": "преокюпе́",
+      "translation": "озабоченный",
+      "reversePrompt": "Озабоченный; причастие мужского рода, единственное число.",
+      "reverseAnswer": "préoccupé"
+    },
+    {
+      "original": "obéissante",
+      "pronunciation": "обеиса́̃т",
+      "translation": "послушная",
+      "reversePrompt": "Послушная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "obéissante"
+    },
+    {
+      "original": "friandise",
+      "pronunciation": "фриа̃ди́з",
+      "translation": "лакомство",
+      "reversePrompt": "Лакомство, сладость; существительное женского рода, единственное число.",
+      "reverseAnswer": "friandise"
+    },
+    {
+      "original": "disciples",
+      "pronunciation": "диси́пль",
+      "translation": "ученики",
+      "reversePrompt": "Ученики, последователи; существительное мужского рода, множественное число.",
+      "reverseAnswer": "disciples"
+    },
+    {
+      "original": "grommela",
+      "pronunciation": "громла́",
+      "translation": "проворчал",
+      "reversePrompt": "Проворчал; глагол grommeler в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "grommela"
+    },
+    {
+      "original": "inintelligible",
+      "pronunciation": "инэ̃телижи́бль",
+      "translation": "неразборчивый",
+      "reversePrompt": "Неразборчивый, непонятный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "inintelligible"
+    },
+    {
+      "original": "peureuse",
+      "pronunciation": "пёрё́з",
+      "translation": "пугливая",
+      "reversePrompt": "Пугливая, боязливая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "peureuse"
+    }
+  ],
+  "editorialExceptions": []
+}
