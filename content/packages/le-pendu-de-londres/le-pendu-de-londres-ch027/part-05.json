@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 5,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 2897,
+    "end": 3573
+  },
+  "connectionNotes": [
+    "à servir la pratique…",
+    "Dieux Gracieux !",
+    "des vieux serviteurs, répondit :",
+    "— Vous avez tort, Joé Lamp,",
+    "Лэмп продолжает выговаривать Бетти: он не удивляется упадку торговли, ведь с такой лавочницей клиенты разбежатся, а учителя вряд ли отпустят школьников за сладостями. Он требует, чтобы она была готова принять учеников, когда они идут в школу, и Бетти, пожав плечами, по праву старой служи отвечает хозяину."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Dieux Gracieux !",
+      "pronunciation": "дьё́ грасьё́ !",
+      "translation": "Боже милостивый!",
+      "explanation": "Dieux Gracieux ! — «Боже милостивый!» (восклицание; Dieux — «боги»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Cela ne m’étonne point, maintenant,",
+      "pronunciation": "сёла́ нё́ мето́н пуэ́̃, мэ̃тёна́̃,",
+      "translation": "Теперь меня нисколько не удивляет,",
+      "explanation": "Cela ne m’étonne point, maintenant — «теперь меня нисколько не удивляет» (ne… point — «вовсе не»; m’ — me).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "que les affaires soient de moins en moins bonnes.",
+      "pronunciation": "кё́ лэ́ афэ́р суа́ дё́ муэ́̃ а́̃ муэ́̃ бо́н.",
+      "translation": "что дела идут всё хуже и хуже.",
+      "explanation": "Que les affaires soient de moins en moins bonnes — «что дела идут всё хуже и хуже» (soient — сослагательное после выражения удивления; de moins en moins — «всё меньше и меньше»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Parbleu, comme de mon temps, j’imagine,",
+      "pronunciation": "парблё́, ко́м дё́ мо́̃ та́̃, жимажи́н,",
+      "translation": "Ещё бы, как и в моё время, полагаю,",
+      "explanation": "Parbleu, comme de mon temps, j’imagine — «ещё бы, как и в моё время, полагаю» (parbleu — «ещё бы, конечно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "les bonbons et les jouets",
+      "pronunciation": "лэ́ бо̃бо́̃ э́ лэ́ жуэ́",
+      "translation": "конфеты и игрушки",
+      "explanation": "Les bonbons et les jouets — «конфеты и игрушки» (со следующим фрагментом образует подлежащее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "doivent séduire les enfants,",
+      "pronunciation": "дуа́в сеюи́р лэ́ а̃фа́̃,",
+      "translation": "должны привлекать детей,",
+      "explanation": "Doivent séduire les enfants — «должны привлекать детей» (devoir + инфинитив; séduire — «привлекать, соблазнять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "et s’il s’en vend moins,",
+      "pronunciation": "э́ си́ль са́̃ ва́̃ муэ́̃,",
+      "translation": "а если их продаётся меньше,",
+      "explanation": "Et s’il s’en vend moins — «а если их продаётся меньше» (s’en — se + en; se vendre — «продаваться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "c’est que les marchands de votre sorte",
+      "pronunciation": "сэ́ кё́ лэ́ марша́̃ дё́ во́тр со́рт",
+      "translation": "то оттого, что торговцы вашего пошиба",
+      "explanation": "C’est que les marchands de votre sorte — «то оттого, что торговцы вашего пошиба» (c’est que — «это потому, что»; de votre sorte — «вашего сорта»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "suffiraient à mettre en fuite la clientèle.",
+      "pronunciation": "сюфирэ́ а́ мэ́тр а́̃ фюи́т ла́ кльиа̃тэ́ль.",
+      "translation": "способны обратить клиентуру в бегство.",
+      "explanation": "Suffiraient à mettre en fuite la clientèle — «способны обратить клиентуру в бегство» (suffiraient — условное наклонение от suffire; mettre en fuite — «обращать в бегство»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Vous imaginez-vous donc, Betty,",
+      "pronunciation": "ву́ имажине́ву до́̃к, бэти́,",
+      "translation": "Неужели вы воображаете, Бетти,",
+      "explanation": "Vous imaginez-vous donc, Betty — «неужели вы воображаете, Бетти» (инверсия в вопросе; donc — «же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qu’à Jackson Collège,",
+      "pronunciation": "ка́ джэ́ксон колэ́ж,",
+      "translation": "что в Джексон-колледже",
+      "explanation": "Qu’à Jackson Collège — «что в Джексон-колледже» (que + à).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "les professeurs vont autoriser les élèves",
+      "pronunciation": "лэ́ профэсё́р во́̃ оторизе́ лэ́ елэ́в",
+      "translation": "преподаватели станут разрешать ученикам",
+      "explanation": "Les professeurs vont autoriser les élèves — «преподаватели станут разрешать ученикам» (aller + инфинитив — ближайшее будущее).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "à sortir pendant les cours,",
+      "pronunciation": "а́ сорти́р па̃да́̃ лэ́ ку́р,",
+      "translation": "выходить во время уроков,",
+      "explanation": "À sortir pendant les cours — «выходить во время уроков» (autoriser à — «разрешать»; pendant — «во время»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "pour vous acheter des sucreries ?",
+      "pronunciation": "пу́р ву́ ашете́ дэ́ сюкрёри́ ?",
+      "translation": "чтобы купить у вас сладости?",
+      "explanation": "Pour vous acheter des sucreries — «чтобы купить у вас сладости» (pour + инфинитив; vous — «у вас»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Ne pouvez-vous faire l’effort nécessaire",
+      "pronunciation": "нё́ пуве́ву фэ́р лэфо́р несэсэ́р",
+      "translation": "Разве вы не можете сделать необходимое усилие,",
+      "explanation": "Ne pouvez-vous faire l’effort nécessaire — «разве вы не можете сделать необходимое усилие» (инверсия в отрицательном вопросе).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "pour être prête",
+      "pronunciation": "пу́р э́тр прэ́т",
+      "translation": "чтобы быть готовой",
+      "explanation": "Pour être prête — «чтобы быть готовой» (prête — женский род, о Бетти).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "à les recevoir",
+      "pronunciation": "а́ лэ́ рёсёвуа́р",
+      "translation": "принять их,",
+      "explanation": "À les recevoir — «принять их» (les — «их», то есть учеников).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "lorsqu’ils se rendent à l’école ?",
+      "pronunciation": "лорски́ль сё́ ра́̃д а́ леко́ль ?",
+      "translation": "когда они идут в школу?",
+      "explanation": "Lorsqu’ils se rendent à l’école — «когда они идут в школу» (se rendre à — «направляться в»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Dame Betty haussa les épaules",
+      "pronunciation": "да́м бэти́ оса́ лэ́ епо́ль",
+      "translation": "Дама Бетти пожала плечами",
+      "explanation": "Dame Betty haussa les épaules — «Дама Бетти пожала плечами» (hausser les épaules — «пожимать плечами»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et avec cette familiarité",
+      "pronunciation": "э́ авэ́к сэ́т фамильярите́",
+      "translation": "и с той фамильярностью,",
+      "explanation": "Et avec cette familiarité — «и с той фамильярностью» (cette — «эта, та»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qui est l’apanage",
+      "pronunciation": "ки́ э́ лапана́ж",
+      "translation": "которая есть привилегия",
+      "explanation": "Qui est l’apanage — «которая есть привилегия» (l’apanage — «удел, привилегия»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "des vieux serviteurs, répondit :",
+      "pronunciation": "дэ́ вьё́ сэрвитё́р, репо̃ди́ :",
+      "translation": "старых слуг, ответила:",
+      "explanation": "Des vieux serviteurs, répondit — «старых слуг, ответила» (répondit — passé simple от répondre).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acheter": [
+      "ашете́",
+      "покупать"
+    ],
+    "affaires": [
+      "афэ́р",
+      "дела; les affaires — торговля, дела"
+    ],
+    "autoriser": [
+      "оторизе́",
+      "разрешать"
+    ],
+    "avec": [
+      "авэ́к",
+      "с"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bonbons": [
+      "бо̃бо́̃",
+      "конфеты"
+    ],
+    "bonnes": [
+      "бо́н",
+      "хорошие"
+    ],
+    "c'est": [
+      "сэ́",
+      "c’ + est; это; c’est que — это потому, что"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "clientèle": [
+      "кльиа̃тэ́ль",
+      "клиентура"
+    ],
+    "collège": [
+      "колэ́ж",
+      "колледж, школа"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "cours": [
+      "ку́р",
+      "уроки, занятия"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dieux": [
+      "дьё́",
+      "боги; Dieux Gracieux! — Боже милостивый!"
+    ],
+    "doivent": [
+      "дуа́в",
+      "должны"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, стало быть"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "enfants": [
+      "а̃фа́̃",
+      "дети"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать; faire l’effort — сделать усилие"
+    ],
+    "familiarité": [
+      "фамильярите́",
+      "фамильярность"
+    ],
+    "fuite": [
+      "фюи́т",
+      "бегство"
+    ],
+    "gracieux": [
+      "грасьё́",
+      "милостивые"
+    ],
+    "haussa": [
+      "оса́",
+      "поднял(а); haussa les épaules — пожала плечами"
+    ],
+    "imaginez-vous": [
+      "имажине́ву",
+      "вы воображаете"
+    ],
+    "j'imagine": [
+      "жимажи́н",
+      "я полагаю"
+    ],
+    "jackson": [
+      "джэ́ксон",
+      "Джексон"
+    ],
+    "jouets": [
+      "жуэ́",
+      "игрушки"
+    ],
+    "l'apanage": [
+      "лапана́ж",
+      "l’ + apanage; привилегия, удел"
+    ],
+    "l'effort": [
+      "лэфо́р",
+      "l’ + effort; усилие"
+    ],
+    "l'école": [
+      "леко́ль",
+      "l’ + école; школа"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lorsqu'ils": [
+      "лорски́ль",
+      "когда они"
+    ],
+    "m'étonne": [
+      "мето́н",
+      "удивляет меня"
+    ],
+    "maintenant": [
+      "мэ̃тёна́̃",
+      "теперь"
+    ],
+    "marchands": [
+      "марша́̃",
+      "торговцы"
+    ],
+    "mettre": [
+      "мэ́тр",
+      "поставить; mettre en fuite — обратить в бегство"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; de moins en moins — всё меньше"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой; de mon temps — в моё время"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nécessaire": [
+      "несэсэ́р",
+      "необходимый"
+    ],
+    "parbleu": [
+      "парблё́",
+      "ну конечно"
+    ],
+    "pendant": [
+      "па̃да́̃",
+      "во время"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе не"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pouvez-vous": [
+      "пуве́ву",
+      "можете ли вы"
+    ],
+    "professeurs": [
+      "профэсё́р",
+      "преподаватели"
+    ],
+    "prête": [
+      "прэ́т",
+      "готовая"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; ne… qu’à — только в"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "recevoir": [
+      "рёсёвуа́р",
+      "принять"
+    ],
+    "rendent": [
+      "ра́̃д",
+      "направляются; se rendre à — отправляться в"
+    ],
+    "répondit": [
+      "репо̃ди́",
+      "ответила"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "serviteurs": [
+      "сэрвитё́р",
+      "слуги"
+    ],
+    "soient": [
+      "суа́",
+      "были бы (сослагательное)"
+    ],
+    "sorte": [
+      "со́рт",
+      "вид, сорт; de votre sorte — вашего пошиба"
+    ],
+    "sortir": [
+      "сорти́р",
+      "выходить"
+    ],
+    "sucreries": [
+      "сюкрёри́",
+      "сладости"
+    ],
+    "suffiraient": [
+      "сюфирэ́",
+      "оказались бы достаточны"
+    ],
+    "séduire": [
+      "сеюи́р",
+      "привлекать, соблазнять"
+    ],
+    "temps": [
+      "та́̃",
+      "время; de mon temps — в моё время"
+    ],
+    "vend": [
+      "ва́̃",
+      "продаётся (il s’en vend — их продаётся)"
+    ],
+    "vieux": [
+      "вьё́",
+      "старый"
+    ],
+    "vont": [
+      "во́̃",
+      "идут; vont autoriser — станут разрешать"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "élèves": [
+      "елэ́в",
+      "ученики"
+    ],
+    "épaules": [
+      "епо́ль",
+      "плечи"
+    ],
+    "être": [
+      "э́тр",
+      "быть; pour être prête — чтобы быть готовой"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "séduire",
+      "pronunciation": "сеюи́р",
+      "translation": "привлекать",
+      "reversePrompt": "Привлекать, соблазнять; инфинитив.",
+      "reverseAnswer": "séduire"
+    },
+    {
+      "original": "marchands",
+      "pronunciation": "марша́̃",
+      "translation": "торговцы",
+      "reversePrompt": "Торговцы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "marchands"
+    },
+    {
+      "original": "suffiraient",
+      "pronunciation": "сюфирэ́",
+      "translation": "оказались бы достаточны",
+      "reversePrompt": "Оказались бы достаточны, хватило бы; глагол в условном наклонении, третье лицо множественного числа.",
+      "reverseAnswer": "suffiraient"
+    },
+    {
+      "original": "fuite",
+      "pronunciation": "фюи́т",
+      "translation": "бегство",
+      "reversePrompt": "Бегство; существительное женского рода, единственное число.",
+      "reverseAnswer": "fuite"
+    },
+    {
+      "original": "clientèle",
+      "pronunciation": "кльиа̃тэ́ль",
+      "translation": "клиентура",
+      "reversePrompt": "Клиентура, покупатели; существительное женского рода, единственное число.",
+      "reverseAnswer": "clientèle"
+    },
+    {
+      "original": "autoriser",
+      "pronunciation": "оторизе́",
+      "translation": "разрешать",
+      "reversePrompt": "Разрешать, позволять; инфинитив.",
+      "reverseAnswer": "autoriser"
+    },
+    {
+      "original": "sucreries",
+      "pronunciation": "сюкрёри́",
+      "translation": "сладости",
+      "reversePrompt": "Сладости; существительное женского рода, множественное число.",
+      "reverseAnswer": "sucreries"
+    },
+    {
+      "original": "haussa",
+      "pronunciation": "оса́",
+      "translation": "поднял",
+      "reversePrompt": "Поднял, вскинул; глагол в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "haussa"
+    },
+    {
+      "original": "familiarité",
+      "pronunciation": "фамильярите́",
+      "translation": "фамильярность",
+      "reversePrompt": "Фамильярность, непринуждённость; существительное женского рода, единственное число.",
+      "reverseAnswer": "familiarité"
+    },
+    {
+      "original": "serviteurs",
+      "pronunciation": "сэрвитё́р",
+      "translation": "слуги",
+      "reversePrompt": "Слуги; существительное мужского рода, множественное число.",
+      "reverseAnswer": "serviteurs"
+    }
+  ],
+  "editorialExceptions": []
+}
