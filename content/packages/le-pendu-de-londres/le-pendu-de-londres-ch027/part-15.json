@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 15,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 9085,
+    "end": 9650
+  },
+  "connectionNotes": [
+    "sans lui donner au moins quelques explications.",
+    "Mais ces explications",
+    "à cet affreux endroit.",
+    "Aussi Joé Lamp perdait-il de plus en plus la tête, en voyant la colère empourprer, petit à petit, le visage de Dame Betty, lorsqu’un secours inespéré lui vint.",
+    "Джо Лэмп, не решаясь сказать правду, наконец признаётся, что простыня нужна ему в Пентонвиле. Бетти, услышав название тюрьмы, бледнеет и переходит на агрессивный тон: она и так неохотно отдавала простыни из своего хозяйства, а отдать одну из них в такое ужасное место кажется ей недопустимым."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Mais ces explications",
+      "pronunciation": "мэ́ сэ́з экспликасьо́̃",
+      "translation": "Но эти объяснения",
+      "explanation": "Mais ces explications — «но эти объяснения» (ces — «эти»; explication — «объяснение»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "étaient périlleuses,",
+      "pronunciation": "этэ́ перийё́з,",
+      "translation": "были опасными,",
+      "explanation": "Étaient périlleuses — «были опасными» (périlleux — «опасный, рискованный»; женский мн. ч.).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et Joé Lamp resta",
+      "pronunciation": "э́ жоэ́ ла́мп рэста́",
+      "translation": "и Джо Лэмп остался",
+      "explanation": "Et Joé Lamp resta — «и Джо Лэмп остался» (rester — «оставаться»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "quelques secondes",
+      "pronunciation": "кэ́лк сёго́̃д",
+      "translation": "на несколько секунд",
+      "explanation": "Quelques secondes — «несколько секунд» (seconde — «секунда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "n’osant s’expliquer.",
+      "pronunciation": "нозэ́̃ сэксплике́.",
+      "translation": "не решаясь объясниться.",
+      "explanation": "N’osant s’expliquer — «не решаясь объясниться» (oser — «осмеливаться»; причастие настоящего времени; s’expliquer — «объясниться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "— C’est… déclara-t-il enfin,",
+      "pronunciation": "сэ́… деклара́-ти́ль а̃фэ́̃,",
+      "translation": "— Это… — наконец заявил он,",
+      "explanation": "C’est… déclara-t-il enfin — «это… — наконец заявил он» (déclarer — «заявлять»; déclara-t-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "c’est, Betty,",
+      "pronunciation": "сэ́, бэти́,",
+      "translation": "это, Бетти,",
+      "explanation": "C’est, Betty — «это, Бетти» (повтор с обращением — запинка).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "un drap que je désire",
+      "pronunciation": "э́̃ дра́ кё́ жё́ дези́р",
+      "translation": "простыня, которую я хочу",
+      "explanation": "Un drap que je désire — «простыня, которую я хочу» (désirer — «желать»; que — относительное «которую»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "emporter à Pentonville…",
+      "pronunciation": "а̃порте́ а́ пэ́нтонвиль…",
+      "translation": "унести в Пентонвиль…",
+      "explanation": "Emporter à Pentonville — «унести в Пентонвиль».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "— À Pentonville !",
+      "pronunciation": "а́ пэ́нтонвиль !",
+      "translation": "— В Пентонвиль!",
+      "explanation": "À Pentonville — «в Пентонвиль» (удивлённый возглас).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Et pourquoi faire ?",
+      "pronunciation": "э́ пуркуа́ фэ́р ?",
+      "translation": "А зачем?",
+      "explanation": "Et pourquoi faire — «а зачем?».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Joé Lamp ne pouvait plus reculer.",
+      "pronunciation": "жоэ́ ла́мп нё́ пувэ́ плю́ рёкюле́.",
+      "translation": "Джо Лэмп уже не мог отступить.",
+      "explanation": "Joé Lamp ne pouvait plus reculer — «Джо Лэмп уже не мог отступить» (ne… plus — «больше не»; reculer — «отступать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Dès qu’il avait nommé la prison,",
+      "pronunciation": "дэ́ ки́л авэ́ номе́ ла́ призо́̃,",
+      "translation": "Едва он назвал тюрьму,",
+      "explanation": "Dès qu’il avait nommé la prison — «как только он назвал тюрьму» (dès que — «как только»; nommer — «называть»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Dame Betty était devenue blême",
+      "pronunciation": "да́м бэти́ этэ́ дёвню́ бле́м",
+      "translation": "Дама Бетти побледнела",
+      "explanation": "Dame Betty était devenue blême — «Дама Бетти стала бледной» (devenir — «становиться»; blême — «бледный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et s’était mise à parler",
+      "pronunciation": "э́ сетэ́ ми́з а́ парле́",
+      "translation": "и принялась говорить",
+      "explanation": "Et s’était mise à parler — «и принялась говорить» (se mettre à — «приниматься за»; mise — согласуется с elle).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "d’un ton agressif.",
+      "pronunciation": "дэ̃ то́̃ агреси́ф.",
+      "translation": "агрессивным тоном.",
+      "explanation": "D’un ton agressif — «агрессивным тоном» (ton — «тон»; agressif — «агрессивный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Certes, elle n’eût jamais donné,",
+      "pronunciation": "сэ́рт, э́ль ню́ жамэ́ доне́,",
+      "translation": "Конечно, она никогда бы не отдала,",
+      "explanation": "Certes, elle n’eût jamais donné — «конечно, она никогда бы не отдала» (n’eût donné — условное прошедшее литературной формы; certes — «конечно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "sans difficultés,",
+      "pronunciation": "са́̃ дификюльте́,",
+      "translation": "без трудностей,",
+      "explanation": "Sans difficultés — «без трудностей» (difficulté — «трудность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "un des draps dont elle avait la garde.",
+      "pronunciation": "э́̃ дэ́ дра́ до́̃ э́ль авэ́ ла́ га́рд.",
+      "translation": "ни одной из простыней, за которые отвечала.",
+      "explanation": "Un des draps dont elle avait la garde — «одну из простыней, которыми она заведовала» (dont — «которыми»; avoir la garde de — «отвечать за сохранность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Mais il lui semblait de plus en plus inadmissible",
+      "pronunciation": "мэ́ и́ль люи́ са̃блэ́ дё́ плю́з а̃ плю́ инадмиси́бль",
+      "translation": "Но ей казалось всё более недопустимым,",
+      "explanation": "Mais il lui semblait de plus en plus inadmissible — «но ей казалось всё более недопустимым» (il semble à qqn — «кому-то кажется»; de plus en plus — «всё более»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’elle le donnât pour l’emporter",
+      "pronunciation": "кэ́ль лё́ дона́ пу́р ла̃порте́",
+      "translation": "чтобы она отдала её ради того, чтобы унести",
+      "explanation": "Qu’elle le donnât pour l’emporter — «чтобы она отдала её, чтобы унести» (donnât — сослагательное imparfait; l’emporter — «унести её»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à cet affreux endroit.",
+      "pronunciation": "а́ сэ́т афрё́ а̃друа́.",
+      "translation": "в это ужасное место.",
+      "explanation": "À cet affreux endroit — «в это ужасное место» (affreux — «ужасный»; endroit — «место»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affreux": [
+      "афрё́",
+      "ужасный"
+    ],
+    "agressif": [
+      "агреси́ф",
+      "агрессивный"
+    ],
+    "avait": [
+      "авэ́",
+      "имел, был (вспомогательный)"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "blême": [
+      "бле́м",
+      "бледная"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "certes": [
+      "сэ́рт",
+      "конечно"
+    ],
+    "ces": [
+      "сэ́",
+      "эти"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; одним"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от; de plus en plus — всё более"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; из"
+    ],
+    "devenue": [
+      "дёвню́",
+      "стала"
+    ],
+    "difficultés": [
+      "дификюльте́",
+      "трудности"
+    ],
+    "donnât": [
+      "дона́",
+      "отдала бы (сослагательное)"
+    ],
+    "donné": [
+      "доне́",
+      "отдала, дала"
+    ],
+    "dont": [
+      "до́̃",
+      "которыми, о которых"
+    ],
+    "drap": [
+      "дра́",
+      "простыня"
+    ],
+    "draps": [
+      "дра́",
+      "простыни"
+    ],
+    "dès": [
+      "дэ́",
+      "с, как только; dès que — как только"
+    ],
+    "déclara-t-il": [
+      "деклара́-ти́ль",
+      "заявил он"
+    ],
+    "désire": [
+      "дези́р",
+      "хочу, желаю"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "emporter": [
+      "а̃порте́",
+      "унести"
+    ],
+    "en": [
+      "а́̃",
+      "в; de plus en plus — всё более"
+    ],
+    "endroit": [
+      "а̃друа́",
+      "место"
+    ],
+    "enfin": [
+      "а̃фэ́̃",
+      "наконец"
+    ],
+    "et": [
+      "э́",
+      "и, а"
+    ],
+    "explications": [
+      "экспликасьо́̃",
+      "объяснения"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "garde": [
+      "га́рд",
+      "охрана, хранение"
+    ],
+    "il": [
+      "и́ль",
+      "он, оно"
+    ],
+    "inadmissible": [
+      "инадмиси́бль",
+      "недопустимый"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'emporter": [
+      "ла̃порте́",
+      "le + emporter; унести её"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "её, его (о простыне)"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mise": [
+      "ми́з",
+      "поставленная; se mettre à — приняться"
+    ],
+    "n'eût": [
+      "ню́",
+      "ne + eût; не имела бы (условное прошедшее)"
+    ],
+    "n'osant": [
+      "нозэ́̃",
+      "не осмеливаясь"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "nommé": [
+      "номе́",
+      "назвал"
+    ],
+    "parler": [
+      "парле́",
+      "говорить"
+    ],
+    "pentonville": [
+      "пэ́нтонвиль",
+      "Пентонвиль (лондонская тюрьма)"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus en plus — всё более"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "pouvait": [
+      "пувэ́",
+      "мог"
+    ],
+    "prison": [
+      "призо́̃",
+      "тюрьма"
+    ],
+    "périlleuses": [
+      "перийё́з",
+      "опасные"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; чтобы она"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "которую; что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "reculer": [
+      "рёкюле́",
+      "отступать"
+    ],
+    "resta": [
+      "рэста́",
+      "остался"
+    ],
+    "s'expliquer": [
+      "сэксплике́",
+      "объясниться"
+    ],
+    "s'était": [
+      "сетэ́",
+      "se + était; (вспомогательный глагол)"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "secondes": [
+      "сёго́̃д",
+      "секунды"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалось"
+    ],
+    "ton": [
+      "то́̃",
+      "тон"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "étaient": [
+      "этэ́",
+      "были"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "périlleuses",
+      "pronunciation": "перийё́з",
+      "translation": "опасные",
+      "reversePrompt": "Опасные; прилагательное женского рода, множественное число.",
+      "reverseAnswer": "périlleuses"
+    },
+    {
+      "original": "n’osant",
+      "pronunciation": "нозэ́̃",
+      "translation": "не решаясь",
+      "reversePrompt": "Не осмеливаясь; причастие настоящего времени с отрицанием.",
+      "reverseAnswer": "n’osant"
+    },
+    {
+      "original": "reculer",
+      "pronunciation": "рёкюле́",
+      "translation": "отступать",
+      "reversePrompt": "Отступать; инфинитив.",
+      "reverseAnswer": "reculer"
+    },
+    {
+      "original": "blême",
+      "pronunciation": "бле́м",
+      "translation": "бледная",
+      "reversePrompt": "Бледная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "blême"
+    },
+    {
+      "original": "agressif",
+      "pronunciation": "агреси́ф",
+      "translation": "агрессивный",
+      "reversePrompt": "Агрессивный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "agressif"
+    },
+    {
+      "original": "Certes",
+      "pronunciation": "сэ́рт",
+      "translation": "конечно",
+      "reversePrompt": "Конечно; наречие.",
+      "reverseAnswer": "Certes"
+    },
+    {
+      "original": "difficultés",
+      "pronunciation": "дификюльте́",
+      "translation": "трудности",
+      "reversePrompt": "Трудности; существительное женского рода, множественное число.",
+      "reverseAnswer": "difficultés"
+    },
+    {
+      "original": "inadmissible",
+      "pronunciation": "инадмиси́бль",
+      "translation": "недопустимое",
+      "reversePrompt": "Недопустимый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "inadmissible"
+    },
+    {
+      "original": "affreux",
+      "pronunciation": "афрё́",
+      "translation": "ужасный",
+      "reversePrompt": "Ужасный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "affreux"
+    },
+    {
+      "original": "endroit",
+      "pronunciation": "а̃друа́",
+      "translation": "место",
+      "reversePrompt": "Место; существительное мужского рода, единственное число.",
+      "reverseAnswer": "endroit"
+    }
+  ],
+  "editorialExceptions": []
+}
