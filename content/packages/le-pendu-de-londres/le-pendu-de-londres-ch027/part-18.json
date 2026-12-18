@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 18,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 10716,
+    "end": 11288
+  },
+  "connectionNotes": [
+    "C’est lui, le voilà.",
+    "Et, très peu protocolaire,",
+    "dans votre boutique,",
+    "c’est tout bonnement pour vous acheter le cadavre de ce misérable, et m’entendre avec vous pour que vous me le livriez d’urgence, le plus rapidement possible, après l’exécution…",
+    "Бетти, весьма нарушив этикет, указывает посетителю на Джо Лэмпа и, считая свою роль исполненной, поспешно исчезает. Джо вынужден выступить вперёд; профессор уточняет, что он палач, который завтра должен повесить Гаррика, и начинает объяснять, зачем пришёл в лавку."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Et, très peu protocolaire,",
+      "pronunciation": "э́, трэ́ пё́ протоколэ́р,",
+      "translation": "И, весьма непротокольно,",
+      "explanation": "Et, très peu protocolaire — «и, весьма не по протоколу» (très — «очень»; peu protocolaire — «мало соблюдающая этикет»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Dame Betty désigna",
+      "pronunciation": "да́м бэти́ дезиньа́",
+      "translation": "Дама Бетти указала",
+      "explanation": "Dame Betty désigna — «Дама Бетти указала» (désigner — «указывать»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Joé Lamp au visiteur.",
+      "pronunciation": "жоэ́ ла́мп о́ визите́р.",
+      "translation": "на Джо Лэмпа посетителю.",
+      "explanation": "Joé Lamp au visiteur — «на Джо Лэмпа посетителю» (visiteur — «посетитель»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "La vieille bonne estimait, pourtant,",
+      "pronunciation": "ла́ вьэ́й бо́н эстимэ́, пурта́̃,",
+      "translation": "Старая служанка, однако, считала,",
+      "explanation": "La vieille bonne estimait, pourtant — «старая служанка, однако, считала» (estimer — «считать»; bonne — «служанка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "qu’elle avait ainsi fait",
+      "pronunciation": "кэ́ль авэ́ эсси́ фэ́",
+      "translation": "что тем самым сделала",
+      "explanation": "Qu’elle avait ainsi fait — «что она так сделала» (ainsi — «так, таким образом»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "tout le nécessaire,",
+      "pronunciation": "ту́ лё́ несесэ́р",
+      "translation": "всё необходимое,",
+      "explanation": "Tout le nécessaire — «всё необходимое» (nécessaire — «необходимый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "car elle pirouetta alors",
+      "pronunciation": "ка́р э́ль пируэта́ але́р",
+      "translation": "ибо тогда она повернулась",
+      "explanation": "Car elle pirouetta alors — «ибо тогда она развернулась» (pirouetter — «вертеться, разворачиваться»; alors — «тогда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "sur ses talons",
+      "pronunciation": "сю́р сэ́ тало́̃",
+      "translation": "на каблуках",
+      "explanation": "Sur ses talons — «на своих каблуках» (talon — «каблук, пятка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et s’empressa de disparaître.",
+      "pronunciation": "э́ са̃прэса́ дё́ диспаре́тр.",
+      "translation": "и поспешила скрыться.",
+      "explanation": "Et s’empressa de disparaître — «и поспешила исчезнуть» (s’empresser de — «спешить сделать»; disparaître — «исчезать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Il fallait bien que ce fût",
+      "pronunciation": "и́ль фалэ́ бье́̃ кё́ сё́ фю́",
+      "translation": "Приходилось, чтобы именно он был",
+      "explanation": "Il fallait bien que ce fût — «приходилось, чтобы это был именно» (falloir que + сослагательное; fût — сослагательное imparfait от être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Joé Lamp qui s’avançât :",
+      "pronunciation": "жоэ́ ла́мп ки́ сава̃са́ :",
+      "translation": "Джо Лэмп, кто и выступил вперёд:",
+      "explanation": "Joé Lamp qui s’avançât — «Джо Лэмп, кто и выступил вперёд» (c’est… qui — выделительный оборот; s’avançât — сослагательное imparfait от s’avancer).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Monsieur le professeur,",
+      "pronunciation": "мёсьё́ лё́ профэсё́р,",
+      "translation": "— Господин профессор,",
+      "explanation": "Monsieur le professeur — «господин профессор» (professeur — «профессор»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "commença-t-il,",
+      "pronunciation": "кома̃са́-ти́ль,",
+      "translation": "начал он,",
+      "explanation": "Commença-t-il — «начал он» (commencer — «начинать»; инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "en quoi puis-je avoir l’honneur ?…",
+      "pronunciation": "а̃ куа́ пюи́-жё́ авуа́р лоне́р ?…",
+      "translation": "чем могу иметь честь?…",
+      "explanation": "En quoi puis-je avoir l’honneur — «чем я имею честь (вам служить)» (puis-je — «могу ли я»; honneur — «честь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Vous êtes bien le bourreau ?",
+      "pronunciation": "ву́з э́т бье́̃ лё́ буро́ ?",
+      "translation": "— Вы ведь палач?",
+      "explanation": "Vous êtes bien le bourreau — «вы ведь палач» (bien — подчёркивает уточнение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Oui, monsieur le professeur…",
+      "pronunciation": "уи́, мёсьё́ лё́ профэсё́р…",
+      "translation": "— Да, господин профессор…",
+      "explanation": "Oui, monsieur le professeur — «да, господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— C’est bien vous qui devez,",
+      "pronunciation": "сэ́ бье́̃ ву́ ки́ дёвэ́,",
+      "translation": "— Это ведь вы должны,",
+      "explanation": "C’est bien vous qui devez — «это ведь вы должны» (devoir — «быть должным»; c’est… qui — выделительный оборот).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "demain, pendre Garrick ?",
+      "pronunciation": "дёмэ́̃, па̃др гари́к ?",
+      "translation": "завтра повесить Гаррика?",
+      "explanation": "Demain, pendre Garrick — «завтра повесить Гаррика» (pendre — «вешать»; demain — «завтра»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Oui, monsieur le professeur…",
+      "pronunciation": "уи́, мёсьё́ лё́ профэсё́р…",
+      "translation": "— Да, господин профессор…",
+      "explanation": "Oui, monsieur le professeur — «да, господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Eh bien, monsieur le bourreau,",
+      "pronunciation": "э́ бье́̃, мёсьё́ лё́ буро́,",
+      "translation": "— Ну что ж, господин палач,",
+      "explanation": "Eh bien, monsieur le bourreau — «ну что ж, господин палач» (eh bien — «ну что ж»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "si je suis en ce moment",
+      "pronunciation": "си́ жё́ сюи́з а̃ сё́ момэ́̃",
+      "translation": "если я сейчас",
+      "explanation": "Si je suis en ce moment — «если я в данный момент» (en ce moment — «сейчас, в этот момент»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "dans votre boutique,",
+      "pronunciation": "да́̃ во́тр бути́к,",
+      "translation": "в вашей лавке,",
+      "explanation": "Dans votre boutique — «в вашей лавке» (votre — «ваш»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "эси́",
+      "так, таким образом"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "au": [
+      "о́",
+      "à + le; к, на"
+    ],
+    "avait": [
+      "авэ́",
+      "имела (вспомогательный)"
+    ],
+    "avoir": [
+      "авуа́р",
+      "иметь"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; же"
+    ],
+    "bonne": [
+      "бо́н",
+      "служанка"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "commença-t-il": [
+      "кома̃са́-ти́ль",
+      "начал он"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от; s’empresser de — спешить"
+    ],
+    "demain": [
+      "дёмэ́̃",
+      "завтра"
+    ],
+    "devez": [
+      "дёвэ́",
+      "должны"
+    ],
+    "disparaître": [
+      "диспаре́тр",
+      "исчезнуть"
+    ],
+    "désigna": [
+      "дезиньа́",
+      "указала"
+    ],
+    "eh": [
+      "э́",
+      "эй, ну"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в, на"
+    ],
+    "estimait": [
+      "эстимэ́",
+      "считала"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "fait": [
+      "фэ́",
+      "сделала"
+    ],
+    "fallait": [
+      "фалэ́",
+      "было нужно"
+    ],
+    "fût": [
+      "фю́",
+      "был бы (сослагательное être)"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'honneur": [
+      "лоне́р",
+      "честь"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "moment": [
+      "момэ́̃",
+      "момент"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "nécessaire": [
+      "несесэ́р",
+      "необходимое"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "pendre": [
+      "па́̃др",
+      "вешать"
+    ],
+    "peu": [
+      "пё́",
+      "мало"
+    ],
+    "pirouetta": [
+      "пируэта́",
+      "развернулась"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "protocolaire": [
+      "протоколэ́р",
+      "соответствующий протоколу"
+    ],
+    "puis-je": [
+      "пюи́-жё́",
+      "могу ли я"
+    ],
+    "qu'elle": [
+      "кэ́ль",
+      "que + elle; что она"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "s'avançât": [
+      "сава̃са́",
+      "выступил бы (сослагательное)"
+    ],
+    "s'empressa": [
+      "са̃прэса́",
+      "поспешила"
+    ],
+    "ses": [
+      "сэ́",
+      "её (мн. ч.)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "suis": [
+      "сюи́",
+      "есть, являюсь"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "talons": [
+      "тало́̃",
+      "каблуки"
+    ],
+    "tout": [
+      "ту́",
+      "весь, всё"
+    ],
+    "très": [
+      "трэ́",
+      "очень"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "visiteur": [
+      "визите́р",
+      "посетитель"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "protocolaire",
+      "pronunciation": "протоколэ́р",
+      "translation": "протокольная",
+      "reversePrompt": "Соответствующий протоколу; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "protocolaire"
+    },
+    {
+      "original": "désigna",
+      "pronunciation": "дезиньа́",
+      "translation": "указала",
+      "reversePrompt": "Указала; глагол désigner в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "désigna"
+    },
+    {
+      "original": "estimait",
+      "pronunciation": "эстимэ́",
+      "translation": "считала",
+      "reversePrompt": "Считала; глагол estimer в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "estimait"
+    },
+    {
+      "original": "pirouetta",
+      "pronunciation": "пируэта́",
+      "translation": "закружилась",
+      "reversePrompt": "Развернулась, закружилась; глагол pirouetter в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "pirouetta"
+    },
+    {
+      "original": "talons",
+      "pronunciation": "тало́̃",
+      "translation": "каблуки",
+      "reversePrompt": "Каблуки, пятки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "talons"
+    },
+    {
+      "original": "s’empressa",
+      "pronunciation": "са̃прэса́",
+      "translation": "поспешила",
+      "reversePrompt": "Поспешила; глагол s’empresser в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "s’empressa"
+    },
+    {
+      "original": "disparaître",
+      "pronunciation": "диспаре́тр",
+      "translation": "исчезнуть",
+      "reversePrompt": "Исчезнуть; инфинитив.",
+      "reverseAnswer": "disparaître"
+    },
+    {
+      "original": "s’avançât",
+      "pronunciation": "сава̃са́",
+      "translation": "вышел вперёд",
+      "reversePrompt": "Выступил бы вперёд; глагол s’avancer в сослагательном наклонении имперфекта, третье лицо единственного числа.",
+      "reverseAnswer": "s’avançât"
+    },
+    {
+      "original": "pendre",
+      "pronunciation": "па́̃др",
+      "translation": "вешать",
+      "reversePrompt": "Вешать; инфинитив.",
+      "reverseAnswer": "pendre"
+    },
+    {
+      "original": "l’honneur",
+      "pronunciation": "лоне́р",
+      "translation": "честь",
+      "reversePrompt": "Честь; существительное мужского рода, единственное число с определённым артиклем.",
+      "reverseAnswer": "l’honneur"
+    }
+  ],
+  "editorialExceptions": []
+}
