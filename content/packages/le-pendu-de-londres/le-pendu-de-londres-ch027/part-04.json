@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 4,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 2222,
+    "end": 2896
+  },
+  "connectionNotes": [
+    "à faire son apparition.",
+    "C’était un petit homme,",
+    "à servir la pratique…",
+    "Dieux Gracieux ! Cela ne m’étonne point,",
+    "На зов появляется сам хозяин: маленький, бледный, сутулый и кривоногий Джо Лэмп, который смотрит на всех свысока. Грубо и вспыльчиво он отчитывает свою верную домоправительницу за то, что в шесть минут девятого она, ленивая, только и думает об обслуживании покупателей."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "C’était un petit homme,",
+      "pronunciation": "сетэ́ э́̃ пёти́ о́м,",
+      "translation": "Это был маленький человек,",
+      "explanation": "C’était un petit homme — «это был маленький человек» (petit — «маленький»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "blond, pâle, mince, le teint jaune",
+      "pronunciation": "бло́̃, па́ль, мэ́̃с, лё́ тэ́̃ жо́н",
+      "translation": "светловолосый, бледный, худощавый, с жёлтым цветом лица",
+      "explanation": "Blond, pâle, mince, le teint jaune — «светловолосый, бледный, худощавый, с жёлтым цветом лица» (le teint — «цвет лица»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "et les épaules voûtées",
+      "pronunciation": "э́ лэ́ епо́ль вуте́",
+      "translation": "и сутулыми плечами,",
+      "explanation": "Et les épaules voûtées — «и сутулыми плечами» (voûtées — причастие в роли прилагательного, женский род множественного числа).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qui, bien que de petite taille",
+      "pronunciation": "ки́, бье́̃ кё́ дё́ пёти́т та́й",
+      "translation": "который, хотя и был невысок ростом",
+      "explanation": "Qui, bien que de petite taille — «который, хотя и был невысок ростом» (bien que — «хотя»; de petite taille — «невысокого роста»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et possédant des jambes arquées,",
+      "pronunciation": "э́ поседа́̃ дэ́ жа́̃б арке́,",
+      "translation": "и имел кривые ноги,",
+      "explanation": "Et possédant des jambes arquées — «и имел кривые ноги» (possédant — причастие настоящего времени, «обладая»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "semblait toujours regarder ceux qui parlaient",
+      "pronunciation": "са̃блэ́ тужу́р рёгарде́ сё́ ки́ парлэ́",
+      "translation": "всегда, казалось, смотрел на тех, кто говорил,",
+      "explanation": "Semblait toujours regarder ceux qui parlaient — «всегда, казалось, смотрел на тех, кто говорил» (ceux qui — «те, кто»; semblait — imparfait от sembler).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "de haut en bas,",
+      "pronunciation": "дё́ о́ а́̃ ба́,",
+      "translation": "сверху вниз,",
+      "explanation": "De haut en bas — «сверху вниз».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "comme les soupesant du regard",
+      "pronunciation": "ко́м лэ́ супёза́̃ дю́ рёга́р",
+      "translation": "словно оценивая их взглядом",
+      "explanation": "Comme les soupesant du regard — «словно оценивая их взглядом» (soupeser — «взвешивать на руке», здесь «оценивать»; les — «их»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et invariablement les estimant bien inférieurs,",
+      "pronunciation": "э́ э̃вариабльма́̃ лэ́ эстима́̃ бье́̃ э̃ферьё́р,",
+      "translation": "и неизменно считая их гораздо ниже",
+      "explanation": "Et invariablement les estimant bien inférieurs — «и неизменно считая их гораздо ниже» (estimant — причастие от estimer; bien перед сравнением — «гораздо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "tant de valeur morale que de beauté physique, à lui-même.",
+      "pronunciation": "та́̃ дё́ валё́р мора́ль кё́ дё́ боте́ физи́к, а́ люимэ́м.",
+      "translation": "и по нравственным достоинствам, и по физической красоте, чем он сам.",
+      "explanation": "Tant de valeur morale que de beauté physique, à lui-même — «и по нравственным достоинствам, и по физической красоте, чем он сам» (tant… que — «как… так и»; lui-même — «он сам»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Il s’appelait Joé Lamp,",
+      "pronunciation": "и́ль сапльэ́ жоэ́ ла́мп,",
+      "translation": "Его звали Джо Лэмп,",
+      "explanation": "Il s’appelait Joé Lamp — «его звали Джо Лэмп» (s’appeler — «называться, зваться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "et c’était le patron de Dame Betty.",
+      "pronunciation": "э́ сетэ́ лё́ патро́̃ дё́ да́м бэти́.",
+      "translation": "и он был хозяином Дамы Бетти.",
+      "explanation": "Et c’était le patron de Dame Betty — «и он был хозяином Дамы Бетти» (patron — «хозяин, начальник»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "Au surplus, il n’y avait pas à se tromper",
+      "pronunciation": "о́ сюрплю́, и́ль ни́ авэ́ па́ а́ сё́ тро̃пе́",
+      "translation": "К тому же нельзя было ошибиться",
+      "explanation": "Au surplus, il n’y avait pas à se tromper — «к тому же нельзя было ошибиться» (au surplus — «к тому же»; il n’y avait pas à — «не приходилось»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "sur sa réelle qualité,",
+      "pronunciation": "сю́р са́ реэ́ль калите́,",
+      "translation": "в его настоящем положении",
+      "explanation": "Sur sa réelle qualité — «в его настоящем положении» (qualité — «положение, статус»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "à la façon dont il réprimandait,",
+      "pronunciation": "а́ ла́ фасо́̃ до́̃ и́ль реприма̃дэ́,",
+      "translation": "по тому, как он отчитывал,",
+      "explanation": "À la façon dont il réprimandait — «по тому, как он отчитывал» (dont — «каким образом»; réprimander — «отчитывать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "brutal et coléreux,",
+      "pronunciation": "брюта́ль э́ колерё́,",
+      "translation": "грубый и вспыльчивый,",
+      "explanation": "Brutal et coléreux — «грубый и вспыльчивый» (coléreux — «вспыльчивый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "sa fidèle femme de charge.",
+      "pronunciation": "са́ фидэ́ль фа́м дё́ ша́рж.",
+      "translation": "свою верную домоправительницу.",
+      "explanation": "Sa fidèle femme de charge — «свою верную домоправительницу» (femme de charge — «экономка, домоправительница»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Quoi ! criait-il,",
+      "pronunciation": "— куа́ ! криэти́ль,",
+      "translation": "— Что! — кричал он, —",
+      "explanation": "Quoi ! criait-il — «что! — кричал он» (criait-il — «кричал он», инверсия после прямой речи).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "il est huit heures six",
+      "pronunciation": "и́ль э́ юи́т ё́р си́с",
+      "translation": "сейчас шесть минут девятого,",
+      "explanation": "Il est huit heures six — «сейчас шесть минут девятого» (huit heures six — «8:06»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "et vous songez seulement,",
+      "pronunciation": "э́ ву́ со̃же́ сёльма́̃,",
+      "translation": "а вы только помышляете,",
+      "explanation": "Et vous songez seulement — «а вы только помышляете» (songer à — «помышлять о»; seulement — «только»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "femme paresseuse que Dieu damnera,",
+      "pronunciation": "фа́м парэсё́з кё́ дьё́ данра́,",
+      "translation": "ленивая женщина, которую Бог осудит,",
+      "explanation": "Femme paresseuse que Dieu damnera — «ленивая женщина, которую Бог осудит» (damner — «обрекать на вечные муки»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "à servir la pratique…",
+      "pronunciation": "а́ сэрви́р ла́ прати́к…",
+      "translation": "обслуживать покупателей…",
+      "explanation": "À servir la pratique — «обслуживать покупателей» (servir — «обслуживать»; la pratique — «клиентура»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "arquées": [
+      "арке́",
+      "кривые"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "avait": [
+      "авэ́",
+      "было, имелось; il n’y avait pas à — не приходилось"
+    ],
+    "bas": [
+      "ба́",
+      "низ; de haut en bas — сверху вниз"
+    ],
+    "beauté": [
+      "боте́",
+      "красота"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне, хорошо; bien que — хотя; bien inférieurs — гораздо ниже"
+    ],
+    "blond": [
+      "бло́̃",
+      "светловолосый"
+    ],
+    "brutal": [
+      "брюта́ль",
+      "грубый"
+    ],
+    "c'était": [
+      "сетэ́",
+      "c’ + était; это было"
+    ],
+    "ceux": [
+      "сё́",
+      "те, кто"
+    ],
+    "charge": [
+      "ша́рж",
+      "обязанность, забота; femme de charge — домоправительница"
+    ],
+    "coléreux": [
+      "колерё́",
+      "вспыльчивый"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "criait-il": [
+      "криэти́ль",
+      "кричал он"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "damnera": [
+      "данра́",
+      "осудит на вечные муки"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "dont": [
+      "до́̃",
+      "которого, о котором; à la façon dont — так, как"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "estimant": [
+      "эстима́̃",
+      "считая, оценивая"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ, манера"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fidèle": [
+      "фидэ́ль",
+      "верная"
+    ],
+    "haut": [
+      "о́",
+      "верх; du haut de — с высоты; de haut en bas — сверху вниз"
+    ],
+    "heures": [
+      "ё́р",
+      "часы; trois heures — три часа"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "inférieurs": [
+      "э̃ферьё́р",
+      "низшими, ниже"
+    ],
+    "invariablement": [
+      "э̃вариабльма́̃",
+      "неизменно"
+    ],
+    "jambes": [
+      "жа́̃б",
+      "ноги"
+    ],
+    "jaune": [
+      "жо́н",
+      "жёлтый"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui-même": [
+      "люимэ́м",
+      "он сам"
+    ],
+    "mince": [
+      "мэ́̃с",
+      "худощавый"
+    ],
+    "morale": [
+      "мора́ль",
+      "нравственная"
+    ],
+    "n'y": [
+      "ни́",
+      "ne + y; il n’y avait pas — не было"
+    ],
+    "paresseuse": [
+      "парэсё́з",
+      "ленивая"
+    ],
+    "parlaient": [
+      "парлэ́",
+      "говорили"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "patron": [
+      "патро́̃",
+      "хозяин"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "petite": [
+      "пёти́т",
+      "маленькая"
+    ],
+    "physique": [
+      "физи́к",
+      "физическая"
+    ],
+    "possédant": [
+      "поседа́̃",
+      "обладая, имея"
+    ],
+    "pratique": [
+      "прати́к",
+      "клиентура; практика"
+    ],
+    "pâle": [
+      "па́ль",
+      "бледный"
+    ],
+    "qualité": [
+      "калите́",
+      "положение, статус; réelle qualité — настоящее положение"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "quoi": [
+      "куа́",
+      "что"
+    ],
+    "regard": [
+      "рёга́р",
+      "взгляд"
+    ],
+    "regarder": [
+      "рёгарде́",
+      "смотреть"
+    ],
+    "réelle": [
+      "реэ́ль",
+      "настоящая"
+    ],
+    "réprimandait": [
+      "реприма̃дэ́",
+      "отчитывал"
+    ],
+    "s'appelait": [
+      "сапльэ́",
+      "звался"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "semblait": [
+      "са̃блэ́",
+      "казалось"
+    ],
+    "servir": [
+      "сэрви́р",
+      "обслуживать"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "six": [
+      "си́с",
+      "шесть"
+    ],
+    "songez": [
+      "со̃же́",
+      "вы думаете, помышляете"
+    ],
+    "soupesant": [
+      "супёза́̃",
+      "прикидывая на вес, оценивая"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "surplus": [
+      "сюрплю́",
+      "сверх того; au surplus — впрочем, к тому же"
+    ],
+    "taille": [
+      "та́й",
+      "рост"
+    ],
+    "tant": [
+      "та́̃",
+      "столько; так сильно"
+    ],
+    "teint": [
+      "тэ́̃",
+      "цвет лица"
+    ],
+    "toujours": [
+      "тужу́р",
+      "всегда"
+    ],
+    "tromper": [
+      "тро̃пе́",
+      "обмануть; se tromper — ошибиться"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "valeur": [
+      "валё́р",
+      "ценность, достоинство"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voûtées": [
+      "вуте́",
+      "сутулые"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "épaules": [
+      "епо́ль",
+      "плечи"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "voûtées",
+      "pronunciation": "вуте́",
+      "translation": "сутулые",
+      "reversePrompt": "Сутулые, сгорбленные; причастие-прилагательное женского рода, множественное число.",
+      "reverseAnswer": "voûtées"
+    },
+    {
+      "original": "arquées",
+      "pronunciation": "арке́",
+      "translation": "кривые",
+      "reversePrompt": "Кривые, изогнутые дугой; причастие-прилагательное женского рода, множественное число.",
+      "reverseAnswer": "arquées"
+    },
+    {
+      "original": "soupesant",
+      "pronunciation": "супёза́̃",
+      "translation": "оценивая",
+      "reversePrompt": "Оценивая, прикидывая на вес; причастие настоящего времени.",
+      "reverseAnswer": "soupesant"
+    },
+    {
+      "original": "invariablement",
+      "pronunciation": "э̃вариабльма́̃",
+      "translation": "неизменно",
+      "reversePrompt": "Неизменно, всегда; наречие.",
+      "reverseAnswer": "invariablement"
+    },
+    {
+      "original": "inférieurs",
+      "pronunciation": "э̃ферьё́р",
+      "translation": "низшие",
+      "reversePrompt": "Низшие, стоящие ниже; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "inférieurs"
+    },
+    {
+      "original": "réprimandait",
+      "pronunciation": "реприма̃дэ́",
+      "translation": "отчитывал",
+      "reversePrompt": "Отчитывал, бранил; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "réprimandait"
+    },
+    {
+      "original": "coléreux",
+      "pronunciation": "колерё́",
+      "translation": "вспыльчивый",
+      "reversePrompt": "Вспыльчивый, гневный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "coléreux"
+    },
+    {
+      "original": "fidèle",
+      "pronunciation": "фидэ́ль",
+      "translation": "верная",
+      "reversePrompt": "Верная, преданная; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "fidèle"
+    },
+    {
+      "original": "paresseuse",
+      "pronunciation": "парэсё́з",
+      "translation": "ленивая",
+      "reversePrompt": "Ленивая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "paresseuse"
+    },
+    {
+      "original": "damnera",
+      "pronunciation": "данра́",
+      "translation": "осудит",
+      "reversePrompt": "Осудит на вечные муки, проклянёт; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "damnera"
+    }
+  ],
+  "editorialExceptions": []
+}
