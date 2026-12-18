@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 14,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 8451,
+    "end": 9084
+  },
+  "connectionNotes": [
+    "de vous…",
+    "— Besoin de moi ?",
+    "sans lui donner au moins quelques explications.",
+    "Mais ces explications étaient périlleuses, et Joé Lamp resta quelques secondes n’osant s’expliquer.",
+    "Бетти удивлена словами о «мелких прибылях», но Джо отмахивается и вдруг просит большую простыню без вышивки, чтобы что-то унести, не объясняя зачем. Рассказчик поясняет, что Джо слишком хорошо знает свою вспыльчивую служанку: он не может и думать, чтобы рыться в её дубовом сундуке с бельём без объяснений."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Besoin de moi ?",
+      "pronunciation": "бёзуэ́̃ дё́ муа́ ?",
+      "translation": "— Нужда во мне?",
+      "explanation": "Besoin de moi — «нужда во мне, я нужна?» (avoir besoin de — «нуждаться в»; повтор слов собеседника как вопрос).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "des petits bénéfices ?",
+      "pronunciation": "дэ́ пёти́ бенефи́с ?",
+      "translation": "какая-то мелкая прибыль?",
+      "explanation": "Des petits bénéfices — «мелкие прибыли» (petit — «маленький»; bénéfice — «прибыль»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Monsieur Joé Lamp,",
+      "pronunciation": "мёсьё́ жоэ́ ла́мп,",
+      "translation": "Господин Джо Лэмп,",
+      "explanation": "Monsieur Joé Lamp — «господин Джо Лэмп» (монсье — вежливое обращение перед именем).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que voulez-vous dire ?",
+      "pronunciation": "кё́ вуле́-ву́ ди́р ?",
+      "translation": "что вы хотите сказать?",
+      "explanation": "Que voulez-vous dire — «что вы хотите сказать» (vouloir dire — «хотеть сказать, иметь в виду»; voulez-vous — вопросительная инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "Le bourreau haussa les épaules,",
+      "pronunciation": "лё́ буро́ осса́ лэ́ эпо́ль,",
+      "translation": "Палач пожал плечами,",
+      "explanation": "Le bourreau haussa les épaules — «палач пожал плечами» (hausser les épaules — «пожимать плечами»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "marmotta encore quelques paroles",
+      "pronunciation": "мармота́ а̃ко́р кэ́лк паро́ль",
+      "translation": "пробормотал ещё несколько слов,",
+      "explanation": "Marmotta encore quelques paroles — «пробормотал ещё несколько слов» (marmotter — «бормотать»; parole — «слово, речь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "incompréhensibles,",
+      "pronunciation": "э̃ко̃преа̃си́бль,",
+      "translation": "непонятных,",
+      "explanation": "Incompréhensibles — «непонятных» (прилагательное мн. ч.; согласуется с paroles).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "puis, soudain :",
+      "pronunciation": "пюи́, суде́̃ :",
+      "translation": "потом вдруг:",
+      "explanation": "Puis, soudain — «потом, вдруг» (soudain — «вдруг, внезапно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "— Betty, vous me donnerez",
+      "pronunciation": "бэти́, ву́ мё́ донре́",
+      "translation": "— Бетти, вы дадите мне",
+      "explanation": "Betty, vous me donnerez — «Бетти, вы дадите мне» (donnerez — будущее время от donner; me — «мне»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "un grand drap,",
+      "pronunciation": "э́̃ гра́̃ дра́,",
+      "translation": "большую простыню,",
+      "explanation": "Un grand drap — «большую простыню» (drap — «простыня»; grand — «большой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "un drap sans broderie…",
+      "pronunciation": "э́̃ дра́ са́̃ бродри́…",
+      "translation": "простыню без вышивки…",
+      "explanation": "Un drap sans broderie — «простыню без вышивки» (sans — «без»; broderie — «вышивка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Et pourquoi faire, monsieur Joé Lamp ?",
+      "pronunciation": "э́ пуркуа́ фэ́р, мёсьё́ жоэ́ ла́мп ?",
+      "translation": "— А зачем, господин Джо Лэмп?",
+      "explanation": "Et pourquoi faire — «а зачем (делать)» (pourquoi faire — разговорное «для чего?»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Femme curieuse, ceci ne vous regarde pas…",
+      "pronunciation": "фа́м кюрьё́з, сёси́ нё́ ву́ рёга́рд па́…",
+      "translation": "— Любопытная женщина, это вас не касается…",
+      "explanation": "Femme curieuse, ceci ne vous regarde pas — «любопытная женщина, это вас не касается» (regarder — здесь «касаться»; ne… pas — отрицание).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Pour emporter…",
+      "pronunciation": "пу́р а̃порте́…",
+      "translation": "Чтобы унести…",
+      "explanation": "Pour emporter — «чтобы унести, вынести» (pour + инфинитив — цель; emporter — «уносить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Emporter où, monsieur Joé ?",
+      "pronunciation": "а̃порте́ у́, мёсьё́ жоэ́ ?",
+      "translation": "— Унести куда, господин Джо?",
+      "explanation": "Emporter où — «унести куда» (où — «куда, где»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Le malheureux Joé Lamp connaissait trop",
+      "pronunciation": "лё́ малёрё́ жоэ́ ла́мп конэсэ́ тро́",
+      "translation": "Несчастный Джо Лэмп слишком хорошо знал",
+      "explanation": "Le malheureux Joé Lamp connaissait trop — «несчастный Джо Лэмп слишком хорошо знал» (malheureux — «несчастный»; trop — «слишком»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "son irascible servante",
+      "pronunciation": "со̃ ирасси́бль сэрва́̃т",
+      "translation": "свою вспыльчивую служанку,",
+      "explanation": "Son irascible servante — «свою вспыльчивую служанку» (irascible — «вспыльчивый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "pour douter qu’il pût jamais",
+      "pronunciation": "пу́р дуте́ ки́ль пю́ жамэ́",
+      "translation": "чтобы сомневаться, что он когда-либо сможет",
+      "explanation": "Pour douter qu’il pût jamais — «чтобы сомневаться, что он когда-либо сможет» (douter que + сослагательное; pût — сослагательное imparfait от pouvoir).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "fouiller dans le lourd bahut de chêne",
+      "pronunciation": "фуйе́ да́̃ лё́ лу́р баю́ дё́ шэ́н",
+      "translation": "рыться в тяжёлом дубовом сундуке,",
+      "explanation": "Fouiller dans le lourd bahut de chêne — «рыться в тяжёлом дубовом сундуке» (fouiller — «рыться»; bahut — «сундук, комод»; chêne — «дуб»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "où celle-ci enfermait son trésor de linge,",
+      "pronunciation": "у́ сэль-си́ а̃фэрмэ́ со̃ трезо́р дё́ ле́̃ж,",
+      "translation": "где та хранила свою сокровищницу белья,",
+      "explanation": "Où celle-ci enfermait son trésor de linge — «где та хранила свои сокровища — бельё» (celle-ci — «эта (последняя из названных)»; trésor — «сокровище»; linge — «бельё»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "auquel elle tenait par-dessus tout,",
+      "pronunciation": "окэ́ль э́ль тёнэ́ па́р-дёсю́ ту́,",
+      "translation": "которым она дорожила больше всего,",
+      "explanation": "Auquel elle tenait par-dessus tout — «которым она дорожила больше всего» (tenir à — «дорожить»; par-dessus tout — «превыше всего»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "sans lui donner au moins quelques explications.",
+      "pronunciation": "са́̃ люи́ доне́ о́ муэ́̃ кэ́лк экспликасьо́̃.",
+      "translation": "не дав ей хотя бы немного объяснений.",
+      "explanation": "Sans lui donner au moins quelques explications — «не дав ей хотя бы нескольких объяснений» (sans + инфинитив — «не делая»; au moins — «по крайней мере»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "au": [
+      "о́",
+      "à + le; в, на"
+    ],
+    "auquel": [
+      "окэ́ль",
+      "à + lequel; которым"
+    ],
+    "bahut": [
+      "баю́",
+      "сундук, комод"
+    ],
+    "besoin": [
+      "бёзуэ́̃",
+      "нужда; avoir besoin de — нуждаться в"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "broderie": [
+      "бродри́",
+      "вышивка"
+    ],
+    "bénéfices": [
+      "бенефи́с",
+      "прибыли"
+    ],
+    "ceci": [
+      "сёси́",
+      "это"
+    ],
+    "celle-ci": [
+      "сэль-си́",
+      "эта (последняя названная)"
+    ],
+    "chêne": [
+      "шэ́н",
+      "дуб"
+    ],
+    "connaissait": [
+      "конэсэ́",
+      "знал"
+    ],
+    "curieuse": [
+      "кюрьё́з",
+      "любопытная"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "donnerez": [
+      "донре́",
+      "дадите"
+    ],
+    "douter": [
+      "дуте́",
+      "сомневаться"
+    ],
+    "drap": [
+      "дра́",
+      "простыня"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "emporter": [
+      "а̃порте́",
+      "уносить"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё, опять"
+    ],
+    "enfermait": [
+      "а̃фэрмэ́",
+      "хранила, запирала"
+    ],
+    "et": [
+      "э́",
+      "и, а"
+    ],
+    "explications": [
+      "экспликасьо́̃",
+      "объяснения"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать"
+    ],
+    "femme": [
+      "фа́м",
+      "женщина"
+    ],
+    "fouiller": [
+      "фуйе́",
+      "рыться"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "haussa": [
+      "осса́",
+      "пожал (hausser — поднимать)"
+    ],
+    "incompréhensibles": [
+      "э̃ко̃преа̃си́бль",
+      "непонятные"
+    ],
+    "irascible": [
+      "ирасси́бль",
+      "вспыльчивый"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо, никогда"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "linge": [
+      "ле́̃ж",
+      "бельё"
+    ],
+    "lourd": [
+      "лу́р",
+      "тяжёлый"
+    ],
+    "lui": [
+      "люи́",
+      "ей"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "marmotta": [
+      "мармота́",
+      "пробормотал"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "moi": [
+      "муа́",
+      "мне, меня"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше; au moins — по крайней мере"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "où": [
+      "у́",
+      "куда, где"
+    ],
+    "par-dessus": [
+      "па́р-дёсю́",
+      "поверх"
+    ],
+    "paroles": [
+      "паро́ль",
+      "слова"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "petits": [
+      "пёти́",
+      "маленькие"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы; для"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "puis": [
+      "пюи́",
+      "потом"
+    ],
+    "pût": [
+      "пю́",
+      "мог бы (сослагательное pouvoir)"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он"
+    ],
+    "que": [
+      "кё́",
+      "что; который"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "regarde": [
+      "рёга́рд",
+      "касается, смотрит"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "servante": [
+      "сэрва́̃т",
+      "служанка"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "дорожила (tenir à)"
+    ],
+    "tout": [
+      "ту́",
+      "всё; par-dessus tout — превыше всего"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "trésor": [
+      "трезо́р",
+      "сокровище"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "voulez-vous": [
+      "вуле́-ву́",
+      "хотите ли вы"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "épaules": [
+      "эпо́ль",
+      "плечи"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "broderie",
+      "pronunciation": "бродри́",
+      "translation": "вышивка",
+      "reversePrompt": "Вышивка; существительное женского рода, единственное число.",
+      "reverseAnswer": "broderie"
+    },
+    {
+      "original": "irascible",
+      "pronunciation": "ирасси́бль",
+      "translation": "вспыльчивая",
+      "reversePrompt": "Вспыльчивый; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "irascible"
+    },
+    {
+      "original": "fouiller",
+      "pronunciation": "фуйе́",
+      "translation": "рыться",
+      "reversePrompt": "Рыться; инфинитив.",
+      "reverseAnswer": "fouiller"
+    },
+    {
+      "original": "bahut",
+      "pronunciation": "баю́",
+      "translation": "сундук",
+      "reversePrompt": "Сундук, комод; существительное мужского рода, единственное число.",
+      "reverseAnswer": "bahut"
+    },
+    {
+      "original": "trésor",
+      "pronunciation": "трезо́р",
+      "translation": "сокровище",
+      "reversePrompt": "Сокровище; существительное мужского рода, единственное число.",
+      "reverseAnswer": "trésor"
+    },
+    {
+      "original": "haussa",
+      "pronunciation": "осса́",
+      "translation": "поднял",
+      "reversePrompt": "Пожал, поднял; глагол hausser в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "haussa"
+    },
+    {
+      "original": "épaules",
+      "pronunciation": "эпо́ль",
+      "translation": "плечи",
+      "reversePrompt": "Плечи; существительное женского рода, множественное число.",
+      "reverseAnswer": "épaules"
+    },
+    {
+      "original": "marmotta",
+      "pronunciation": "мармота́",
+      "translation": "пробормотал",
+      "reversePrompt": "Пробормотал; глагол marmotter в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "marmotta"
+    },
+    {
+      "original": "incompréhensibles",
+      "pronunciation": "э̃ко̃преа̃си́бль",
+      "translation": "непонятные",
+      "reversePrompt": "Непонятные; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "incompréhensibles"
+    },
+    {
+      "original": "douter",
+      "pronunciation": "дуте́",
+      "translation": "сомневаться",
+      "reversePrompt": "Сомневаться; инфинитив.",
+      "reverseAnswer": "douter"
+    }
+  ],
+  "editorialExceptions": []
+}
