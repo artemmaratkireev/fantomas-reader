@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 2,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 811,
+    "end": 1560
+  },
+  "connectionNotes": [
+    "qui appartenait à son maître, le très honorable M. Joé Lamp.",
+    "Joé Lamp était exigeant.",
+    "n’arrivant au collège voisin qu’à huit heures et demie.",
+    "À vrai dire surtout,",
+    "Джо Лэмп требователен и не терпит опозданий, а скупая Дама Бетти, разделяющая его бережливость, трепещет перед его упрёками. Снимая ставни, она ворчит про себя, что хозяин услышит шум и станет упрекать её в упущенных покупателях, хотя школьники придут только в половине девятого."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Joé Lamp était exigeant.",
+      "pronunciation": "жоэ́ ла́мп этэ́ эгзижа́̃.",
+      "translation": "Джо Лэмп был требователен.",
+      "explanation": "Joé Lamp était exigeant — «Джо Лэмп был требователен» (exigeant — «требовательный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Il n’admettait point qu’on fût en retard,",
+      "pronunciation": "и́ль надмэтэ́ пуэ́̃ ко́̃ фю́ а́̃ рёта́р,",
+      "translation": "Он не допускал, чтобы опаздывали,",
+      "explanation": "Il n’admettait point qu’on fût en retard — «он не допускал, чтобы опаздывали» (после admettre que — сослагательное: fût); point — книжное «не».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "il ne tolérait pas",
+      "pronunciation": "и́ль нё́ толерэ́ па́",
+      "translation": "он не терпел,",
+      "explanation": "Il ne tolérait pas — «он не терпел» (ne… pas; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que sa vieille servante fît manquer,",
+      "pronunciation": "кё́ са́ вьэ́й сэрва́̃т фи́ ма̃ке́,",
+      "translation": "чтобы его старая служанка заставляла упускать",
+      "explanation": "Que sa vieille servante fît manquer — «чтобы его старая служанка заставляла упускать» (fît — сослагательное imparfait от faire).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "par son peu de diligence,",
+      "pronunciation": "па́р со́̃ пё́ дё́ дилижа́̃с,",
+      "translation": "из-за своей нерасторопности",
+      "explanation": "Par son peu de diligence — «из-за своей нерасторопности» (peu de — «мало»; diligence — «усердие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "quelques heures de vente,",
+      "pronunciation": "кэ́лк ё́р дё́ ва́̃т,",
+      "translation": "несколько часов торговли,",
+      "explanation": "Quelques heures de vente — «несколько часов торговли» (vente — «продажа»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "quelques minutes même,",
+      "pronunciation": "кэ́лк мину́т мэ́м,",
+      "translation": "даже несколько минут,",
+      "explanation": "Quelques minutes même — «даже несколько минут» (même — «даже»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "et Dame Betty, qui partageait l’avarice de son maître,",
+      "pronunciation": "э́ да́м бэти́, ки́ партажэ́ лаварэ́с дё́ со́̃ мэ́тр,",
+      "translation": "а Дама Бетти, разделявшая скупость своего хозяина,",
+      "explanation": "Et Dame Betty, qui partageait l’avarice de son maître — «а Дама Бетти, разделявшая скупость своего хозяина» (partager — «разделять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "tenait à sa fortune",
+      "pronunciation": "тёнэ́ а́ са́ фортю́н",
+      "translation": "дорожила его состоянием",
+      "explanation": "Tenait à sa fortune — «дорожила его состоянием» (tenir à — «дорожить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "comme elle eût tenu à la sienne propre,",
+      "pronunciation": "ко́м э́ль ю́ тёню́ а́ ла́ сьэ́н про́пр,",
+      "translation": "как дорожила бы собственным,",
+      "explanation": "Comme elle eût tenu à la sienne propre — «как дорожила бы собственным» (eût tenu — сослагательное plus-que-parfait; la sienne — «своё»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "se gourmandait et tremblait",
+      "pronunciation": "сё́ гурма̃дэ́ э́ тра̃блэ́",
+      "translation": "бранила себя и дрожала",
+      "explanation": "Se gourmandait et tremblait — «бранила себя и дрожала» (se gourmander — «бранить себя»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "dans l’attente des reproches de Joé Lamp…",
+      "pronunciation": "да́̃ лата́̃т дэ́ рёпро́ш дё́ жоэ́ ла́мп…",
+      "translation": "в ожидании упрёков Джо Лэмпа…",
+      "explanation": "Dans l’attente des reproches de Joé Lamp — «в ожидании упрёков Джо Лэмпа».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— Monsieur a l’oreille si fine, pensait Betty,",
+      "pronunciation": "— мёсьё́ а́ лорэ́й си́ фи́н, па̃сэ́ бэти́,",
+      "translation": "— У хозяина такой тонкий слух, — думала Бетти, —",
+      "explanation": "Monsieur a l’oreille si fine, pensait Betty — «у хозяина такой тонкий слух, — думала Бетти» (avoir l’oreille fine — «иметь тонкий слух»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "qu’à coup sûr, il va m’entendre enlever les volets.",
+      "pronunciation": "ка́ ку́ сю́р, и́ль ва́ ма̃та́̃др а̃лёве́ лэ́ волэ́.",
+      "translation": "что он наверняка услышит, как я снимаю ставни.",
+      "explanation": "Qu’à coup sûr, il va m’entendre enlever les volets — «что он наверняка услышит, как я снимаю ставни» (à coup sûr — «наверняка»; aller + инфинитив).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Il est huit heures cinq,",
+      "pronunciation": "и́ль э́ юи́т ё́р сэ́̃к,",
+      "translation": "Сейчас пять минут девятого,",
+      "explanation": "Il est huit heures cinq — «сейчас пять минут девятого» (huit heures cinq — «8:05»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "il me grondera,",
+      "pronunciation": "и́ль мё́ гро̃дра́,",
+      "translation": "он меня отругает,",
+      "explanation": "Il me grondera — «он меня отругает» (будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "il prétendra encore",
+      "pronunciation": "и́ль прета̃дра́ а̃ко́р",
+      "translation": "он ещё станет утверждать,",
+      "explanation": "Il prétendra encore — «он ещё станет утверждать» (prétendre — «утверждать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "que j’ai manqué la pratique",
+      "pronunciation": "кё́ же́ ма̃ке́ ла́ прати́к",
+      "translation": "будто я упустила клиентуру",
+      "explanation": "Que j’ai manqué la pratique — «будто я упустила клиентуру» (manquer — «упустить»; la pratique — «клиентура»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "des garnements de Jackson Collège.",
+      "pronunciation": "дэ́ гарнёма́̃ дё́ джэ́ксон колэ́ж.",
+      "translation": "сорванцов из Джексон-колледжа.",
+      "explanation": "Des garnements de Jackson Collège — «сорванцов из Джексон-колледжа» (garnement — «сорванец»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "… À vrai dire, Dame Betty n’avait rien manqué du tout,",
+      "pronunciation": "… а́ врэ́ ди́р, да́м бэти́ навэ́ рье́̃ ма̃ке́ дю́ ту́,",
+      "translation": "… По правде говоря, Дама Бетти ничего не упустила,",
+      "explanation": "À vrai dire, Dame Betty n’avait rien manqué du tout — «по правде говоря, Дама Бетти ничего не упустила» (ne… rien — «ничего»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "les garnements dont elle parlait",
+      "pronunciation": "лэ́ гарнёма́̃ до́̃ э́ль парлэ́",
+      "translation": "так как сорванцы, о которых она говорила,",
+      "explanation": "Les garnements dont elle parlait — «сорванцы, о которых она говорила» (dont — «о которых»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "n’arrivant au collège voisin qu’à huit heures et demie.",
+      "pronunciation": "нарива́̃ о́ колэ́ж вуазэ̃́ ка́ юи́т ё́р э́ дёми́.",
+      "translation": "приходили в соседний колледж только в половине девятого.",
+      "explanation": "N’arrivant au collège voisin qu’à huit heures et demie — «приходившие в соседний колледж только в половине девятого» (ne… que — «только»; et demie — «с половиной»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "a": [
+      "а́",
+      "имеет; il y a — есть; a fait — сделал(а) (вспомогательный глагол)"
+    ],
+    "au": [
+      "о́",
+      "à + le"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "cinq": [
+      "сэ́̃к",
+      "пять"
+    ],
+    "collège": [
+      "колэ́ж",
+      "колледж, школа"
+    ],
+    "comme": [
+      "ко́м",
+      "как"
+    ],
+    "coup": [
+      "ку́",
+      "удар; à coup sûr — наверняка"
+    ],
+    "dame": [
+      "да́м",
+      "дама"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demie": [
+      "дёми́",
+      "половина"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "diligence": [
+      "дилижа́̃с",
+      "усердие"
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dont": [
+      "до́̃",
+      "чей, о котором"
+    ],
+    "du": [
+      "дю́",
+      "de + le"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "enlever": [
+      "а̃лёве́",
+      "забрать; снять"
+    ],
+    "est": [
+      "э́",
+      "есть; à l’heure qu’il est — в этот самый час"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exigeant": [
+      "эгзижа́̃",
+      "требовательный"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (сослагательное); elle eût tenu — она дорожила бы"
+    ],
+    "fine": [
+      "фи́н",
+      "тонкий (о слухе — острый)"
+    ],
+    "fortune": [
+      "фортю́н",
+      "состояние"
+    ],
+    "fît": [
+      "фи́",
+      "заставила бы (сослагательное от faire)"
+    ],
+    "fût": [
+      "фю́",
+      "был бы (сослагательное)"
+    ],
+    "garnements": [
+      "гарнёма́̃",
+      "сорванцы"
+    ],
+    "gourmandait": [
+      "гурма̃дэ́",
+      "бранила"
+    ],
+    "grondera": [
+      "гро̃дра́",
+      "отругает"
+    ],
+    "heures": [
+      "ё́р",
+      "часы; trois heures — три часа"
+    ],
+    "huit": [
+      "юи́т",
+      "восемь"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "j'ai": [
+      "же́",
+      "je + ai; у меня есть"
+    ],
+    "jackson": [
+      "джэ́ксон",
+      "Джексон"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'attente": [
+      "лата́̃т",
+      "l’ + attente; ожидание"
+    ],
+    "l'avarice": [
+      "лаварэ́с",
+      "l’ + avarice; скупость"
+    ],
+    "l'oreille": [
+      "лорэ́й",
+      "l’ + oreille; ухо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "m'entendre": [
+      "ма̃та́̃др",
+      "me + entendre; услышать меня"
+    ],
+    "manquer": [
+      "ма̃ке́",
+      "упустить, пропустить"
+    ],
+    "manqué": [
+      "ма̃ке́",
+      "упустил(а), пропустила"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "me": [
+      "мё́",
+      "меня; себя (me tuer — убить себя)"
+    ],
+    "minutes": [
+      "мину́т",
+      "минуты"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "même": [
+      "мэ́м",
+      "же, самый; c’est cela même — именно так"
+    ],
+    "n'admettait": [
+      "надмэтэ́",
+      "ne + admettait; не допускал"
+    ],
+    "n'arrivant": [
+      "нарива́̃",
+      "не приходящие"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait; не имел"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "par": [
+      "па́р",
+      "через; кем; par exemple — например"
+    ],
+    "parlait": [
+      "парлэ́",
+      "говорил"
+    ],
+    "partageait": [
+      "партажэ́",
+      "разделяла"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "pensait": [
+      "па̃сэ́",
+      "думала"
+    ],
+    "peu": [
+      "пё́",
+      "мало; peu à peu — понемногу"
+    ],
+    "point": [
+      "пуэ́̃",
+      "вовсе не; ne… point — не (книжное)"
+    ],
+    "pratique": [
+      "прати́к",
+      "клиентура"
+    ],
+    "propre": [
+      "про́пр",
+      "собственная"
+    ],
+    "prétendra": [
+      "прета̃дра́",
+      "станет утверждать"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; что"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; ne… qu’à — только в"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "reproches": [
+      "рёпро́ш",
+      "упрёки"
+    ],
+    "retard": [
+      "рёта́р",
+      "опоздание; en retard — с опозданием"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "se": [
+      "сё́",
+      "себя; возвратная частица"
+    ],
+    "servante": [
+      "сэрва́̃т",
+      "служанка"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "sienne": [
+      "сьэ́н",
+      "свою"
+    ],
+    "son": [
+      "со́̃",
+      "его"
+    ],
+    "sûr": [
+      "сю́р",
+      "уверенный; à coup sûr — наверняка"
+    ],
+    "tenait": [
+      "тёнэ́",
+      "держал; tenir à — дорожить"
+    ],
+    "tenu": [
+      "тёню́",
+      "держал(а); причастие от tenir"
+    ],
+    "tolérait": [
+      "толерэ́",
+      "терпел"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожала"
+    ],
+    "va": [
+      "ва́",
+      "идёт; il va — он собирается"
+    ],
+    "vente": [
+      "ва́̃т",
+      "продажа"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "voisin": [
+      "вуазэ̃́",
+      "соседний"
+    ],
+    "volets": [
+      "волэ́",
+      "ставни"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "était": [
+      "этэ́",
+      "была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "exigeant",
+      "pronunciation": "эгзижа́̃",
+      "translation": "требовательный",
+      "reversePrompt": "Требовательный, взыскательный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "exigeant"
+    },
+    {
+      "original": "tolérait",
+      "pronunciation": "толерэ́",
+      "translation": "терпел",
+      "reversePrompt": "Терпел, допускал; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "tolérait"
+    },
+    {
+      "original": "servante",
+      "pronunciation": "сэрва́̃т",
+      "translation": "служанка",
+      "reversePrompt": "Служанка; существительное женского рода, единственное число.",
+      "reverseAnswer": "servante"
+    },
+    {
+      "original": "diligence",
+      "pronunciation": "дилижа́̃с",
+      "translation": "усердие",
+      "reversePrompt": "Усердие, проворство; существительное женского рода, единственное число.",
+      "reverseAnswer": "diligence"
+    },
+    {
+      "original": "partageait",
+      "pronunciation": "партажэ́",
+      "translation": "разделяла",
+      "reversePrompt": "Разделяла; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "partageait"
+    },
+    {
+      "original": "gourmandait",
+      "pronunciation": "гурма̃дэ́",
+      "translation": "бранила",
+      "reversePrompt": "Бранила, корила; возвратный глагол в имперфекте, третье лицо единственного числа (se gourmander).",
+      "reverseAnswer": "gourmandait"
+    },
+    {
+      "original": "reproches",
+      "pronunciation": "рёпро́ш",
+      "translation": "упрёки",
+      "reversePrompt": "Упрёки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "reproches"
+    },
+    {
+      "original": "grondera",
+      "pronunciation": "гро̃дра́",
+      "translation": "отругает",
+      "reversePrompt": "Отругает; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "grondera"
+    },
+    {
+      "original": "prétendra",
+      "pronunciation": "прета̃дра́",
+      "translation": "станет утверждать",
+      "reversePrompt": "Станет утверждать, будет настаивать; глагол в будущем времени, третье лицо единственного числа.",
+      "reverseAnswer": "prétendra"
+    },
+    {
+      "original": "garnements",
+      "pronunciation": "гарнёма́̃",
+      "translation": "сорванцы",
+      "reversePrompt": "Сорванцы, озорники; существительное мужского рода, множественное число.",
+      "reverseAnswer": "garnements"
+    }
+  ],
+  "editorialExceptions": []
+}
