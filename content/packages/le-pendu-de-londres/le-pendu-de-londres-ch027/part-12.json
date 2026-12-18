@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 12,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 7302,
+    "end": 7961
+  },
+  "connectionNotes": [
+    "et si sottement stupide ?",
+    "Pourquoi me reprochez-vous toujours",
+    "que je ne veux pas de cet argent-là ?",
+    "— De quel argent, Dame Betty ?",
+    "Джо Лэмп спрашивает, почему Бетти так упрекает его за должность палача: эта служба приносит ему много, и он собирается прибавить ей жалованье на два шиллинга в месяц. Бетти, оторопев от такого предложения, подбоченивается и разглядывает хозяина, напоминает, что служит ему пятнадцать лет и ни о чём подобном не слышала, а затем, внезапно заподозрив неладное, заявляет, что не хочет денег, добытых палаческим ремеслом."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Pourquoi me reprochez-vous toujours",
+      "pronunciation": "пуркуа́ мё́ рёпроше́-ву́ ту́жу́р",
+      "translation": "Почему вы всё время упрекаете меня",
+      "explanation": "Pourquoi me reprochez-vous toujours — «почему вы всё время упрекаете меня» (reprocher — «упрекать»; reprochez-vous — вопросительная инверсия; toujours — «всегда, всё время»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "d’avoir accepté d’être bourreau ?",
+      "pronunciation": "давуа́р аксэпте́ дэ́тр буро́ ?",
+      "translation": "в том, что я согласился быть палачом?",
+      "explanation": "D’avoir accepté d’être bourreau — «в том, что я согласился быть палачом» (reprocher de + прошедший инфинитив; accepter — «соглашаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Savez-vous que cette charge",
+      "pronunciation": "савэ́-ву́ кё́ сэ́т ша́рж",
+      "translation": "Знаете ли вы, что эта должность",
+      "explanation": "Savez-vous que cette charge — «знаете ли вы, что эта должность» (savoir — «знать»; charge — «должность, обязанность»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "me rapporte gros,",
+      "pronunciation": "мё́ рапо́рт гро́,",
+      "translation": "приносит мне много,",
+      "explanation": "Me rapporte gros — «приносит мне много» (rapporter — «приносить доход»; gros — здесь «много, крупно», разговорное наречие).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et que j’ai précisément l’intention",
+      "pronunciation": "э́ кё́ жэ́ пресизема́̃ ла̃та̃сьо́̃",
+      "translation": "и что у меня как раз намерение",
+      "explanation": "Et que j’ai précisément l’intention — «и что у меня как раз есть намерение» (avoir l’intention de — «намереваться»; précisément — «именно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "d’augmenter vos gages, d’ici quelque temps,",
+      "pronunciation": "догма̃те́ во́ га́ж, диси́ кэ́лк та́̃,",
+      "translation": "прибавить вам жалованье через некоторое время",
+      "explanation": "D’augmenter vos gages, d’ici quelque temps — «увеличить ваше жалованье в ближайшее время» (augmenter — «увеличивать»; gages — «жалованье прислуги»; d’ici quelque temps — «через некоторое время»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "de deux shillings par mois ?",
+      "pronunciation": "дё́ дё́ шилэ́нг па́р муа́ ?",
+      "translation": "на два шиллинга в месяц?",
+      "explanation": "De deux shillings par mois — «на два шиллинга в месяц» (par mois — «в месяц»; shilling — английская монета).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "La proposition était si extraordinaire",
+      "pronunciation": "ла́ пропозисьо́̃ этэ́ си́ экстраординэ́р",
+      "translation": "Предложение было так необычно,",
+      "explanation": "La proposition était si extraordinaire — «предложение было столь необычным» (si… que — «так… что»; extraordinaire — «необыкновенный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "que Dame Betty, de saisissement,",
+      "pronunciation": "кё́ да́м бэти́, дё́ сэзисма́̃,",
+      "translation": "что Дама Бетти от потрясения",
+      "explanation": "Que Dame Betty, de saisissement — «что Дама Бетти от потрясения» (saisissement — «потрясение, оторопь»; de — «от»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "abandonnait sa tâche",
+      "pronunciation": "аба̃донэ́ са́ та́ш",
+      "translation": "бросила своё дело",
+      "explanation": "Abandonnait sa tâche — «бросала свою работу» (abandonner — «бросать»; tâche — «задача, работа»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "et, les poings sur les hanches,",
+      "pronunciation": "э́, лэ́ пуэ́̃ сю́р лэ́ а́нш,",
+      "translation": "и, подбоченившись,",
+      "explanation": "Et, les poings sur les hanches — «и, упёршись кулаками в бока» (poing — «кулак»; hanche — «бедро, бок»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "considérait son maître.",
+      "pronunciation": "ко̃сидерэ́ со́̃ мэ́тр.",
+      "translation": "разглядывала хозяина.",
+      "explanation": "Considérait son maître — «разглядывала своего хозяина» (considérer — «рассматривать, разглядывать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "— M’augmenter ? dit-elle.",
+      "pronunciation": "могма̃те́ ? дитэ́ль.",
+      "translation": "— Прибавить мне? — сказала она.",
+      "explanation": "M’augmenter ? dit-elle — «прибавить мне? — сказала она» (m’ = me: «мне»; dit-elle — «сказала она», инверсия при реплике).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Seigneur Dieu, ce serait il possible ?…",
+      "pronunciation": "сэньё́р дьё́, сё́ сёрэ́ и́ль поси́бль ?…",
+      "translation": "Господи, неужели это возможно?..",
+      "explanation": "Seigneur Dieu, ce serait il possible — «Господи, неужели это возможно» (Seigneur Dieu — восклицание; ce serait possible — «это было бы возможно»; il здесь — часть старинной формы вопроса).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Voici quinze ans",
+      "pronunciation": "вуаси́ ке́̃з а́̃",
+      "translation": "Вот уже пятнадцать лет,",
+      "explanation": "Voici quinze ans — «вот уже пятнадцать лет» (voici + срок — «вот уже»; quinze — «пятнадцать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "que je suis à votre service",
+      "pronunciation": "кё́ жё́ сюи́ а́ во́тр сэрви́с",
+      "translation": "как я у вас на службе,",
+      "explanation": "Que je suis à votre service — «как я у вас на службе» (être à votre service — «служить у вас»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "et jamais vous n’aviez parlé",
+      "pronunciation": "э́ жамэ́ ву́ навье́ парле́",
+      "translation": "и никогда вы не заговаривали",
+      "explanation": "Et jamais vous n’aviez parlé — «и никогда вы не говорили» (jamais… ne — «никогда не»; n’aviez parlé — давнопрошедшее: «не говорили»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "de pareille chose.",
+      "pronunciation": "дё́ парэ́й шо́з.",
+      "translation": "о подобном.",
+      "explanation": "De pareille chose — «о подобной вещи» (parler de — «говорить о»; pareil — «подобный, такой же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Puis, subitement soupçonneuse,",
+      "pronunciation": "пюи́, сюбитма́̃ супсонё́з,",
+      "translation": "Затем, вдруг заподозрив что-то,",
+      "explanation": "Puis, subitement soupçonneuse — «затем, внезапно подозрительная» (subitement — «внезапно»; soupçonneux — «подозрительный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Dame Betty reprit :",
+      "pronunciation": "да́м бэти́ рёпри́ :",
+      "translation": "Дама Бетти продолжила:",
+      "explanation": "Dame Betty reprit — «Дама Бетти продолжила» (reprendre — «продолжить, возобновить речь»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "— Mais vous savez bien, monsieur Joé,",
+      "pronunciation": "мэ́ ву́ савэ́ бье́̃, мёсьё́ жоэ́,",
+      "translation": "— Но вы же знаете, господин Джо,",
+      "explanation": "Mais vous savez bien, monsieur Joé — «но вы же прекрасно знаете, господин Джо» (bien — усиление: «прекрасно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que je ne veux pas de cet argent-là ?",
+      "pronunciation": "кё́ жё́ нё́ вё́ па́ дё́ сэ́т аржа́̃-ла́ ?",
+      "translation": "что я не хочу этих денег?",
+      "explanation": "Que je ne veux pas de cet argent-là — «что я не хочу этих денег» (ne… pas de — «не… никаких»; cet argent-là — «те деньги»; -là — указание на дальность).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "abandonnait": [
+      "аба̃донэ́",
+      "бросала"
+    ],
+    "accepté": [
+      "аксэпте́",
+      "согласился"
+    ],
+    "ans": [
+      "а́̃",
+      "годы, лет"
+    ],
+    "argent-là": [
+      "аржа́̃-ла́",
+      "те деньги; -là — указание на дальность"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо, прекрасно"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "cet": [
+      "сэ́т",
+      "этот"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "charge": [
+      "ша́рж",
+      "должность, обязанность"
+    ],
+    "chose": [
+      "шо́з",
+      "вещь"
+    ],
+    "considérait": [
+      "ко̃сидерэ́",
+      "разглядывала, рассматривала"
+    ],
+    "d'augmenter": [
+      "догма̃те́",
+      "de + augmenter; увеличить"
+    ],
+    "d'avoir": [
+      "давуа́р",
+      "de + avoir; в том, что имел (d’avoir accepté — что согласился)"
+    ],
+    "d'ici": [
+      "диси́",
+      "de + ici; через (о времени)"
+    ],
+    "d'être": [
+      "дэ́тр",
+      "de + être; быть"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о; на (de deux shillings — на два шиллинга)"
+    ],
+    "deux": [
+      "дё́",
+      "два"
+    ],
+    "dieu": [
+      "дьё́",
+      "Бог"
+    ],
+    "dit-elle": [
+      "дитэ́ль",
+      "сказала она"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "extraordinaire": [
+      "экстраординэ́р",
+      "необыкновенный"
+    ],
+    "gages": [
+      "га́ж",
+      "жалованье (прислуги)"
+    ],
+    "gros": [
+      "гро́",
+      "много, крупно"
+    ],
+    "hanches": [
+      "а́нш",
+      "бёдра, бока"
+    ],
+    "il": [
+      "и́ль",
+      "он, оно (в старинной форме вопроса)"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; у меня есть"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'intention": [
+      "ла̃та̃сьо́̃",
+      "l’ + intention; намерение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "m'augmenter": [
+      "могма̃те́",
+      "me + augmenter; прибавить мне"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "me": [
+      "мё́",
+      "мне, меня"
+    ],
+    "mois": [
+      "муа́",
+      "месяц"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "n'aviez": [
+      "навье́",
+      "ne + aviez; вы не имели (n’aviez parlé — не говорили)"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "par": [
+      "па́р",
+      "в, за; par mois — в месяц"
+    ],
+    "pareille": [
+      "парэ́й",
+      "подобная, такая же"
+    ],
+    "parlé": [
+      "парле́",
+      "говорил"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "poings": [
+      "пуэ́̃",
+      "кулаки"
+    ],
+    "possible": [
+      "поси́бль",
+      "возможно"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "proposition": [
+      "пропозисьо́̃",
+      "предложение"
+    ],
+    "précisément": [
+      "пресизема́̃",
+      "именно, как раз"
+    ],
+    "puis": [
+      "пюи́",
+      "затем"
+    ],
+    "que": [
+      "кё́",
+      "что; que je ne veux pas — что я не хочу"
+    ],
+    "quelque": [
+      "кэ́лк",
+      "некоторый"
+    ],
+    "quinze": [
+      "ке́̃з",
+      "пятнадцать"
+    ],
+    "rapporte": [
+      "рапо́рт",
+      "приносит доход"
+    ],
+    "reprit": [
+      "рёпри́",
+      "продолжила (reprendre)"
+    ],
+    "reprochez-vous": [
+      "рёпроше́-ву́",
+      "упрекаете ли вы (вопросительная инверсия)"
+    ],
+    "sa": [
+      "са́",
+      "её, свой"
+    ],
+    "saisissement": [
+      "сэзисма́̃",
+      "потрясение, оторопь"
+    ],
+    "savez": [
+      "савэ́",
+      "знаете"
+    ],
+    "savez-vous": [
+      "савэ́-ву́",
+      "знаете ли вы"
+    ],
+    "seigneur": [
+      "сэньё́р",
+      "господин, Господь"
+    ],
+    "serait": [
+      "сёрэ́",
+      "было бы"
+    ],
+    "service": [
+      "сэрви́с",
+      "служба"
+    ],
+    "shillings": [
+      "шилэ́нг",
+      "шиллинги"
+    ],
+    "si": [
+      "си́",
+      "так, столь"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "soupçonneuse": [
+      "супсонё́з",
+      "подозрительная"
+    ],
+    "subitement": [
+      "сюбитма́̃",
+      "внезапно"
+    ],
+    "suis": [
+      "сюи́",
+      "я есть, нахожусь"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "temps": [
+      "та́̃",
+      "время"
+    ],
+    "toujours": [
+      "ту́жу́р",
+      "всегда, всё время"
+    ],
+    "tâche": [
+      "та́ш",
+      "задача, работа"
+    ],
+    "veux": [
+      "вё́",
+      "хочу"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот; voici quinze ans — вот уже пятнадцать лет"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "à": [
+      "а́",
+      "к, в; à votre service — у вас на службе"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "gages",
+      "pronunciation": "га́ж",
+      "translation": "жалованье",
+      "reversePrompt": "Жалованье (прислуги); существительное мужского рода, множественное число.",
+      "reverseAnswer": "gages"
+    },
+    {
+      "original": "shillings",
+      "pronunciation": "шилэ́нг",
+      "translation": "шиллинги",
+      "reversePrompt": "Шиллинги; существительное мужского рода, множественное число.",
+      "reverseAnswer": "shillings"
+    },
+    {
+      "original": "extraordinaire",
+      "pronunciation": "экстраординэ́р",
+      "translation": "необыкновенный",
+      "reversePrompt": "Необыкновенный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "extraordinaire"
+    },
+    {
+      "original": "saisissement",
+      "pronunciation": "сэзисма́̃",
+      "translation": "потрясение",
+      "reversePrompt": "Потрясение, оторопь; существительное мужского рода, единственное число.",
+      "reverseAnswer": "saisissement"
+    },
+    {
+      "original": "abandonnait",
+      "pronunciation": "аба̃донэ́",
+      "translation": "бросала",
+      "reversePrompt": "Бросала; глагол abandonner в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "abandonnait"
+    },
+    {
+      "original": "poings",
+      "pronunciation": "пуэ́̃",
+      "translation": "кулаки",
+      "reversePrompt": "Кулаки; существительное мужского рода, множественное число.",
+      "reverseAnswer": "poings"
+    },
+    {
+      "original": "hanches",
+      "pronunciation": "а́нш",
+      "translation": "бёдра",
+      "reversePrompt": "Бёдра, бока; существительное женского рода, множественное число.",
+      "reverseAnswer": "hanches"
+    },
+    {
+      "original": "pareille",
+      "pronunciation": "парэ́й",
+      "translation": "подобная",
+      "reversePrompt": "Подобная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "pareille"
+    },
+    {
+      "original": "subitement",
+      "pronunciation": "сюбитма́̃",
+      "translation": "внезапно",
+      "reversePrompt": "Внезапно; наречие.",
+      "reverseAnswer": "subitement"
+    },
+    {
+      "original": "soupçonneuse",
+      "pronunciation": "супсонё́з",
+      "translation": "подозрительная",
+      "reversePrompt": "Подозрительная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "soupçonneuse"
+    }
+  ],
+  "editorialExceptions": []
+}
