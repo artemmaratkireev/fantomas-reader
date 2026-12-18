@@ -276,509 +276,502 @@ Ces
 эти, те
 ### Hint 2
 #### Source Form
-matins
+matins-là
 #### Pronunciation
-матэ́̃
+матэ́̃-ла́
 #### Contextual Meaning
-утра
+утра; ces matins-là — в те утра
 ### Hint 3
-#### Source Form
-là
-#### Pronunciation
-ла́
-#### Contextual Meaning
-там; усиливает указание: ces matins-là — в те утра
-### Hint 4
 #### Source Form
 Dame
 #### Pronunciation
 да́м
 #### Contextual Meaning
 дама, госпожа
-### Hint 5
+### Hint 4
 #### Source Form
 Betty
 #### Pronunciation
 бэти́
 #### Contextual Meaning
 Бетти
-### Hint 6
+### Hint 5
 #### Source Form
 se
 #### Pronunciation
 сё́
 #### Contextual Meaning
 себя (возвратное местоимение)
-### Hint 7
+### Hint 6
 #### Source Form
 signait
 #### Pronunciation
 синье́
 #### Contextual Meaning
 крестилась
-### Hint 8
+### Hint 7
 #### Source Form
 à
 #### Pronunciation
 а́
 #### Contextual Meaning
 к, в; à tout bout de champ — то и дело
-### Hint 9
+### Hint 8
 #### Source Form
 tout
 #### Pronunciation
 ту́
 #### Contextual Meaning
 каждый; à tout bout de champ — на каждом шагу
-### Hint 10
+### Hint 9
 #### Source Form
 bout
 #### Pronunciation
 бу́
 #### Contextual Meaning
 конец, кончик
-### Hint 11
+### Hint 10
 #### Source Form
 de
 #### Pronunciation
 дё́
 #### Contextual Meaning
 из, от, о; de Paris — Парижский
-### Hint 12
+### Hint 11
 #### Source Form
 champ
 #### Pronunciation
 ша́̃
 #### Contextual Meaning
 поле
-### Hint 13
+### Hint 12
 #### Source Form
 Elle
 #### Pronunciation
 э́ль
 #### Contextual Meaning
 она
-### Hint 14
+### Hint 13
 #### Source Form
 invoquait
 #### Pronunciation
 э̃вокэ́
 #### Contextual Meaning
 ссылалась, призывала
-### Hint 15
+### Hint 14
 #### Source Form
 l’autorité
 #### Pronunciation
 лоторите́
 #### Contextual Meaning
 l’ + autorité; авторитет
-### Hint 16
+### Hint 15
 #### Source Form
 des
 #### Pronunciation
 дэ́
 #### Contextual Meaning
 de + les; от, из, о
-### Hint 17
+### Hint 16
 #### Source Form
 pasteurs
 #### Pronunciation
 пастё́р
 #### Contextual Meaning
 пасторы
-### Hint 18
+### Hint 17
 #### Source Form
 pour
 #### Pronunciation
 пу́р
 #### Contextual Meaning
 чтобы; для
-### Hint 19
+### Hint 18
 #### Source Form
 garantir
 #### Pronunciation
 гара̃ти́р
 #### Contextual Meaning
 оградить, защитить
-### Hint 20
+### Hint 19
 #### Source Form
 revenants
 #### Pronunciation
 рёвёна́̃
 #### Contextual Meaning
 привидения, духи
-### Hint 21
+### Hint 20
 #### Source Form
 auxquels
 #### Pronunciation
 окэ́ль
 #### Contextual Meaning
 à + lesquels; в которых
-### Hint 22
+### Hint 21
 #### Source Form
 croyait
 #### Pronunciation
 круайэ́
 #### Contextual Meaning
 верила
-### Hint 23
+### Hint 22
 #### Source Form
 avec
 #### Pronunciation
 авэ́к
 #### Contextual Meaning
 с
-### Hint 24
+### Hint 23
 #### Source Form
 plus
 #### Pronunciation
 плю́
 #### Contextual Meaning
 больше; plus de — больше
-### Hint 25
+### Hint 24
 #### Source Form
 sincérité
 #### Pronunciation
 сэ̃серите́
 #### Contextual Meaning
 искренность
-### Hint 26
+### Hint 25
 #### Source Form
 qu’elle
 #### Pronunciation
 кэ́ль
 #### Contextual Meaning
 que + elle; чем она
-### Hint 27
+### Hint 26
 #### Source Form
 ne
 #### Pronunciation
 нё́
 #### Contextual Meaning
 книжное несмысловое «не» после сравнения; не
-### Hint 28
+### Hint 27
 #### Source Form
 Dieu
 #### Pronunciation
 дьё́
 #### Contextual Meaning
 Бог
-### Hint 29
+### Hint 28
 #### Source Form
 était
 #### Pronunciation
 этэ́
 #### Contextual Meaning
 была
-### Hint 30
+### Hint 29
 #### Source Form
 bouleversée
 #### Pronunciation
 булвэрсэ́
 #### Contextual Meaning
 потрясённая
-### Hint 31
+### Hint 30
 #### Source Form
 pouvait
 #### Pronunciation
 пувэ́
 #### Contextual Meaning
 могла
-### Hint 32
+### Hint 31
 #### Source Form
 tirer
 #### Pronunciation
 тире́
 #### Contextual Meaning
 извлечь, вытащить
-### Hint 33
+### Hint 32
 #### Source Form
 sa
 #### Pronunciation
 са́
 #### Contextual Meaning
 её, свой
-### Hint 34
+### Hint 33
 #### Source Form
 pensée
 #### Pronunciation
 па̃се́
 #### Contextual Meaning
 мысль
-### Hint 35
+### Hint 34
 #### Source Form
 l’image
 #### Pronunciation
 лима́ж
 #### Contextual Meaning
 l’ + image; образ
-### Hint 36
+### Hint 35
 #### Source Form
 son
 #### Pronunciation
 со́̃
 #### Contextual Meaning
 его, свой
-### Hint 37
+### Hint 36
 #### Source Form
 maître
 #### Pronunciation
 мэ́тр
 #### Contextual Meaning
 хозяин
-### Hint 38
+### Hint 37
 #### Source Form
 filant
 #### Pronunciation
 фила́̃
 #### Contextual Meaning
 спешащий, идущий быстро
-### Hint 39
+### Hint 38
 #### Source Form
 le
 #### Pronunciation
 лё́
 #### Contextual Meaning
 артикль муж. р.
-### Hint 40
+### Hint 39
 #### Source Form
 long
 #### Pronunciation
 ло́̃
 #### Contextual Meaning
 длина; le long de — вдоль
-### Hint 41
+### Hint 40
 #### Source Form
 rues
 #### Pronunciation
 рю́
 #### Contextual Meaning
 улицы
-### Hint 42
+### Hint 41
 #### Source Form
 vers
 #### Pronunciation
 вэ́р
 #### Contextual Meaning
 к, в направлении
-### Hint 43
+### Hint 42
 #### Source Form
 lointain
 #### Pronunciation
 луэтэ́̃
 #### Contextual Meaning
 далёкий
-### Hint 44
+### Hint 43
 #### Source Form
 quartier
 #### Pronunciation
 картье́
 #### Contextual Meaning
 квартал, район
-### Hint 45
+### Hint 44
 #### Source Form
 la
 #### Pronunciation
 ла́
 #### Contextual Meaning
 артикль жен. р.
-### Hint 46
+### Hint 45
 #### Source Form
 prison
 #### Pronunciation
 призо́̃
 #### Contextual Meaning
 тюрьма
-### Hint 47
+### Hint 46
 #### Source Form
 Pentonville
 #### Pronunciation
 пэ́нтонвиль
 #### Contextual Meaning
 Пентонвиль (лондонская тюрьма)
-### Hint 48
+### Hint 47
 #### Source Form
 cette
 #### Pronunciation
 сэ́т
 #### Contextual Meaning
 эта
-### Hint 49
+### Hint 48
 #### Source Form
 où
 #### Pronunciation
 у́
 #### Contextual Meaning
 куда, где
-### Hint 50
+### Hint 49
 #### Source Form
 il
 #### Pronunciation
 и́ль
 #### Contextual Meaning
 он
-### Hint 51
+### Hint 50
 #### Source Form
 rendait
 #### Pronunciation
 ра̃дэ́
 #### Contextual Meaning
 направлялся (se rendre — направляться)
-### Hint 52
+### Hint 51
 #### Source Form
 alors
 #### Pronunciation
 але́р
 #### Contextual Meaning
 тогда; alors que — тогда как
-### Hint 53
+### Hint 52
 #### Source Form
 exercer
 #### Pronunciation
 эгзэрсэ́
 #### Contextual Meaning
 исполнять, осуществлять
-### Hint 54
+### Hint 53
 #### Source Form
 terrible
 #### Pronunciation
 тэри́бль
 #### Contextual Meaning
 страшный
-### Hint 55
+### Hint 54
 #### Source Form
 office
 #### Pronunciation
 офи́с
 #### Contextual Meaning
 должность, обязанность
-### Hint 56
+### Hint 55
 #### Source Form
 bourreau
 #### Pronunciation
 буро́
 #### Contextual Meaning
 палач
-### Hint 57
+### Hint 56
 #### Source Form
 qu’en
 #### Pronunciation
 ка́̃
 #### Contextual Meaning
 que + en; тогда как во
-### Hint 58
+### Hint 57
 #### Source Form
 France
 #### Pronunciation
 фра́̃с
 #### Contextual Meaning
 Франция
-### Hint 59
+### Hint 58
 #### Source Form
-M.
+M
 #### Pronunciation
 мёсьё́
 #### Contextual Meaning
-monsieur; господин
-### Hint 60
+monsieur; господин (M. de Paris — господин Парижский)
+### Hint 59
 #### Source Form
 Paris
 #### Pronunciation
 пари́
 #### Contextual Meaning
 Париж
-### Hint 61
+### Hint 60
 #### Source Form
 est
 #### Pronunciation
 э́
 #### Contextual Meaning
 есть, является
-### Hint 62
+### Hint 61
 #### Source Form
 un
 #### Pronunciation
-э̃
+э́̃
 #### Contextual Meaning
 артикль муж. р.
-### Hint 63
+### Hint 62
 #### Source Form
 objet
 #### Pronunciation
 обжэ́
 #### Contextual Meaning
 предмет
-### Hint 64
+### Hint 63
 #### Source Form
 d’effroi
 #### Pronunciation
 дэфруа́
 #### Contextual Meaning
 de + effroi; ужаса
-### Hint 65
+### Hint 64
 #### Source Form
 personnage
 #### Pronunciation
 пэрсона́ж
 #### Contextual Meaning
 персонаж, фигура
-### Hint 66
+### Hint 65
 #### Source Form
 mystérieux
 #### Pronunciation
 мистерьё́
 #### Contextual Meaning
 таинственный
-### Hint 67
+### Hint 66
 #### Source Form
 horrifiant
 #### Pronunciation
 орифья́̃
 #### Contextual Meaning
 наводящий ужас
-### Hint 68
+### Hint 67
 #### Source Form
 jouit
 #### Pronunciation
 жуи́
 #### Contextual Meaning
 пользуется
-### Hint 69
+### Hint 68
 #### Source Form
 en
 #### Pronunciation
-а̃
+а́̃
 #### Contextual Meaning
 в
-### Hint 70
+### Hint 69
 #### Source Form
 Angleterre
 #### Pronunciation
 а̃глётэ́р
 #### Contextual Meaning
 Англия
-### Hint 71
+### Hint 70
 #### Source Form
 l’estime
 #### Pronunciation
 лэсти́м
 #### Contextual Meaning
 l’ + estime; уважение
-### Hint 72
+### Hint 71
 #### Source Form
 et
 #### Pronunciation
 э́
 #### Contextual Meaning
 и
-### Hint 73
+### Hint 72
 #### Source Form
 considération
 #### Pronunciation
 ко̃сидерасьо́̃
 #### Contextual Meaning
 уважение, почёт
-### Hint 74
+### Hint 73
 #### Source Form
 publique
 #### Pronunciation
