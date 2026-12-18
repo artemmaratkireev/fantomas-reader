@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 10,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 6143,
+    "end": 6702
+  },
+  "connectionNotes": [
+    "ces fonctions.",
+    "Or, depuis quelques jours,",
+    "de votre commerce.",
+    "La vieille servante qui se permettait ainsi de discuter les opinions de son maître regagna la boutique, suivie de Joé Lamp.",
+    "Последние дни Дама Бетти особенно раздражена: она боится, что хозяин вот-вот снова наденет зловещий чёрный пиджак и отправится в Пентонвиль накинуть петлю на шею осуждённому. Но Джо Лэмпа запугать нелегко: он обрывает её «глупые рассуждения» и приказывает ей заниматься своей торговлей."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Or, depuis quelques jours,",
+      "pronunciation": "о́р, дёпюи́ кэ́лк жу́р,",
+      "translation": "Но вот уже несколько дней",
+      "explanation": "Or, depuis quelques jours — «но вот уже несколько дней» (or — «но, между тем»; depuis — «с, вот уже»; quelques jours — «несколько дней»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Dame Betty, plus que jamais,",
+      "pronunciation": "да́м бэти́, плю́ кё́ жамэ́,",
+      "translation": "Дама Бетти, больше чем когда-либо,",
+      "explanation": "Dame Betty, plus que jamais — «Дама Бетти, больше чем когда-либо» (plus que jamais — «как никогда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "se montrait irritable.",
+      "pronunciation": "сё́ мо̃трэ́ ирита́бль.",
+      "translation": "казалась раздражительной.",
+      "explanation": "Se montrait irritable — «казалась раздражительной» (se montrer + прилагательное — «оказываться, выглядеть каким-то»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Dame Betty, déjà, tremblait,",
+      "pronunciation": "да́м бэти́, дежа́, тра̃блэ́,",
+      "translation": "Дама Бетти уже дрожала,",
+      "explanation": "Dame Betty, déjà, tremblait — «Дама Бетти уже дрожала» (trembler — «дрожать»; déjà — «уже»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "en songeant qu’à coup sûr,",
+      "pronunciation": "а́̃ со̃жа́̃ ка́ ку́ сю́р,",
+      "translation": "думая, что непременно,",
+      "explanation": "En songeant qu’à coup sûr — «думая, что наверняка» (en + причастие — одновременное действие; à coup sûr — «наверняка, непременно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "d’un matin à l’autre,",
+      "pronunciation": "дэ́̃ матэ́̃ а́ ло́тр,",
+      "translation": "со дня на день,",
+      "explanation": "D’un matin à l’autre — «со дня на день, в любое утро» (d’un… à l’autre — «от одного до другого»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "elle allait encore voir son maître",
+      "pronunciation": "э́ль алэ́ а̃ко́р вуа́р со́̃ мэ́тр",
+      "translation": "она снова увидит своего хозяина",
+      "explanation": "Elle allait encore voir son maître — «она снова увидит своего хозяина» (aller + инфинитив — ближайшее будущее в прошлом; encore — «опять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "revêtir le sinistre veston noir",
+      "pronunciation": "рёвэти́р лё́ сини́стр вэсто́̃ нуа́р",
+      "translation": "надевающим зловещий чёрный пиджак",
+      "explanation": "Revêtir le sinistre veston noir — «надевающего зловещий чёрный пиджак» (voir + инфинитив — «видеть, как он…»; sinistre — «зловещий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "et s’en aller à Pentonville",
+      "pronunciation": "э́ са́̃ але́ а́ пэ́нтонвиль",
+      "translation": "и отправляющимся в Пентонвиль",
+      "explanation": "Et s’en aller à Pentonville — «и уходящего в Пентонвиль» (s’en aller — «уходить, отправляться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "nouer autour du cou du condamné",
+      "pronunciation": "нуэ́ оту́р дю́ ку́ дю́ ко̃дамне́",
+      "translation": "затянуть на шее осуждённого",
+      "explanation": "Nouer autour du cou du condamné — «завязать вокруг шеи осуждённого» (nouer — «завязывать»; cou — «шея»; condamné — «осуждённый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "la corde fatale",
+      "pronunciation": "ла́ ко́рд фата́ль",
+      "translation": "роковую верёвку",
+      "explanation": "La corde fatale — «роковую верёвку» (corde — «верёвка»; fatale — «роковая»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "qui devait le faire passer",
+      "pronunciation": "ки́ дёвэ́ лё́ фэ́р пасэ́",
+      "translation": "которая должна была заставить его перейти",
+      "explanation": "Qui devait le faire passer — «которая должна была заставить его перейти» (devoir — «быть должным»; faire passer — «заставить пройти»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de vie à trépas…",
+      "pronunciation": "дё́ ви́ а́ трепа́…",
+      "translation": "из жизни в смерть…",
+      "explanation": "De vie à trépas — «из жизни в смерть» (устойчивое выражение: passer de vie à trépas — «отойти в мир иной»; trépas — «кончина»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Joé Lamp pourtant",
+      "pronunciation": "жоэ́ ла́мп пурта́̃",
+      "translation": "Джо Лэмп, однако,",
+      "explanation": "Joé Lamp pourtant — «Джо Лэмп, однако» (pourtant — «однако, тем не менее»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "n’était pas homme",
+      "pronunciation": "нетэ́ па́ о́м",
+      "translation": "не из тех людей,",
+      "explanation": "N’était pas homme — «не был человеком» (ne… pas — отрицание; homme без артикля: «не из тех людей»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "à se laisser intimider.",
+      "pronunciation": "а́ сё́ лэсэ́ э̃тимиде́.",
+      "translation": "который даёт себя запугать.",
+      "explanation": "À se laisser intimider — «чтобы дать себя запугать» (se laisser + инфинитив — «позволять себе что-то»; intimider — «запугивать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Allons, allons, dit-il,",
+      "pronunciation": "ало́̃, ало́̃, дити́ль,",
+      "translation": "— Ну, ну, — сказал он,",
+      "explanation": "Allons, allons, dit-il — «ну, ну, — сказал он» (allons — «ну же, полно»; dit-il — инверсия при вводе реплики).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "je n’ai que faire",
+      "pronunciation": "жё́ нэ́ кё́ фэ́р",
+      "translation": "мне нет дела",
+      "explanation": "Je n’ai que faire — «мне нечего делать с…, мне не нужны» (n’avoir que faire de — «не нуждаться в чём-то»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "de vos stupides réflexions.",
+      "pronunciation": "дё́ во́ стюпи́д рефлэксьо́̃.",
+      "translation": "до ваших глупых рассуждений.",
+      "explanation": "De vos stupides réflexions — «до ваших глупых рассуждений» (stupide — «глупый»; réflexion — «размышление, замечание»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Occupez-vous donc, ma chère,",
+      "pronunciation": "окюпэ́-ву́ до́̃к, ма́ шэ́р,",
+      "translation": "Займитесь-ка лучше, милая моя,",
+      "explanation": "Occupez-vous donc, ma chère — «займитесь же, милая моя» (s’occuper de — «заниматься чем-то», повелительное наклонение; donc — усилительное «же»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "encore une fois, je vous l’ordonne,",
+      "pronunciation": "а̃ко́р ю́н фуа́, жё́ ву́ лордо́н,",
+      "translation": "ещё раз, я вам приказываю,",
+      "explanation": "Encore une fois, je vous l’ordonne — «ещё раз, я вам это приказываю» (encore une fois — «ещё раз»; ordonner — «приказывать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de votre commerce.",
+      "pronunciation": "дё́ во́тр комэ́рс.",
+      "translation": "своей торговлей.",
+      "explanation": "De votre commerce — «вашей торговлей» (commerce — «торговля, лавка»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "allait": [
+      "алэ́",
+      "собиралась, должна была (aller + инфинитив)"
+    ],
+    "aller": [
+      "але́",
+      "идти, уходить"
+    ],
+    "allons": [
+      "ало́̃",
+      "ну же, полно"
+    ],
+    "autour": [
+      "оту́р",
+      "вокруг"
+    ],
+    "betty": [
+      "бэти́",
+      "Бетти"
+    ],
+    "chère": [
+      "шэ́р",
+      "дорогая, милая"
+    ],
+    "commerce": [
+      "комэ́рс",
+      "торговля, лавка"
+    ],
+    "condamné": [
+      "ко̃дамне́",
+      "осуждённый"
+    ],
+    "corde": [
+      "ко́рд",
+      "верёвка"
+    ],
+    "cou": [
+      "ку́",
+      "шея"
+    ],
+    "coup": [
+      "ку́",
+      "удар; à coup sûr — наверняка"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un; от одного"
+    ],
+    "dame": [
+      "да́м",
+      "дама, госпожа"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с, вот уже"
+    ],
+    "devait": [
+      "дёвэ́",
+      "должна была"
+    ],
+    "dit-il": [
+      "дити́ль",
+      "сказал он"
+    ],
+    "donc": [
+      "до́̃к",
+      "же, ведь (усиление)"
+    ],
+    "du": [
+      "дю́",
+      "de + le; от, из"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "elle": [
+      "э́ль",
+      "она"
+    ],
+    "en": [
+      "а́̃",
+      "в; en + причастие — «делая что-то»"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "опять, ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "faire": [
+      "фэ́р",
+      "делать, заставлять; que faire — делать"
+    ],
+    "fatale": [
+      "фата́ль",
+      "роковая"
+    ],
+    "fois": [
+      "фуа́",
+      "раз"
+    ],
+    "homme": [
+      "о́м",
+      "человек"
+    ],
+    "intimider": [
+      "э̃тимиде́",
+      "запугивать"
+    ],
+    "irritable": [
+      "ирита́бль",
+      "раздражительная"
+    ],
+    "jamais": [
+      "жамэ́",
+      "когда-либо; plus que jamais — как никогда"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "jours": [
+      "жу́р",
+      "дни"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'autre": [
+      "ло́тр",
+      "l’ + autre; другой"
+    ],
+    "l'ordonne": [
+      "лордо́н",
+      "le + ordonne; приказываю это"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "laisser": [
+      "лэсэ́",
+      "позволять; se laisser — давать себе"
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; его"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "matin": [
+      "матэ́̃",
+      "утро"
+    ],
+    "maître": [
+      "мэ́тр",
+      "хозяин"
+    ],
+    "montrait": [
+      "мо̃трэ́",
+      "казалась, оказывалась"
+    ],
+    "n'ai": [
+      "нэ́",
+      "ne + ai; не имею"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "nouer": [
+      "нуэ́",
+      "завязывать, затянуть"
+    ],
+    "occupez-vous": [
+      "окюпэ́-ву́",
+      "займитесь (s’occuper — заниматься)"
+    ],
+    "or": [
+      "о́р",
+      "но, между тем"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "passer": [
+      "пасэ́",
+      "переходить, проходить"
+    ],
+    "pentonville": [
+      "пэ́нтонвиль",
+      "Пентонвиль (лондонская тюрьма)"
+    ],
+    "plus": [
+      "плю́",
+      "больше; plus que jamais — больше чем когда-либо"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако, тем не менее"
+    ],
+    "qu'à": [
+      "ка́",
+      "que + à; что при; qu’à coup sûr — что наверняка"
+    ],
+    "que": [
+      "кё́",
+      "чем; что; n’avoir que faire — не нуждаться"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "которая, который"
+    ],
+    "revêtir": [
+      "рёвэти́р",
+      "надевать"
+    ],
+    "réflexions": [
+      "рефлэксьо́̃",
+      "рассуждения, замечания"
+    ],
+    "s'en": [
+      "са́̃",
+      "se + en; s’en aller — уходить"
+    ],
+    "se": [
+      "сё́",
+      "себя (возвратное местоимение)"
+    ],
+    "sinistre": [
+      "сини́стр",
+      "зловещий"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "songeant": [
+      "со̃жа́̃",
+      "думая"
+    ],
+    "stupides": [
+      "стюпи́д",
+      "глупые"
+    ],
+    "sûr": [
+      "сю́р",
+      "верный, надёжный; à coup sûr — наверняка"
+    ],
+    "tremblait": [
+      "тра̃блэ́",
+      "дрожала"
+    ],
+    "trépas": [
+      "трепа́",
+      "кончина, смерть"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veston": [
+      "вэсто́̃",
+      "пиджак"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "voir": [
+      "вуа́р",
+      "увидеть"
+    ],
+    "vos": [
+      "во́",
+      "ваши"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вам, вас"
+    ],
+    "à": [
+      "а́",
+      "к, в; à l’autre — до другого; à trépas — в смерть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "irritable",
+      "pronunciation": "ирита́бль",
+      "translation": "раздражительная",
+      "reversePrompt": "Раздражительный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "irritable"
+    },
+    {
+      "original": "tremblait",
+      "pronunciation": "тра̃блэ́",
+      "translation": "дрожала",
+      "reversePrompt": "Дрожала; глагол trembler в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "tremblait"
+    },
+    {
+      "original": "songeant",
+      "pronunciation": "со̃жа́̃",
+      "translation": "думая",
+      "reversePrompt": "Думая; причастие настоящего времени от songer.",
+      "reverseAnswer": "songeant"
+    },
+    {
+      "original": "revêtir",
+      "pronunciation": "рёвэти́р",
+      "translation": "надевать",
+      "reversePrompt": "Надевать; инфинитив.",
+      "reverseAnswer": "revêtir"
+    },
+    {
+      "original": "sinistre",
+      "pronunciation": "сини́стр",
+      "translation": "зловещий",
+      "reversePrompt": "Зловещий; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sinistre"
+    },
+    {
+      "original": "nouer",
+      "pronunciation": "нуэ́",
+      "translation": "завязывать",
+      "reversePrompt": "Завязывать, затягивать; инфинитив.",
+      "reverseAnswer": "nouer"
+    },
+    {
+      "original": "fatale",
+      "pronunciation": "фата́ль",
+      "translation": "роковая",
+      "reversePrompt": "Роковая; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "fatale"
+    },
+    {
+      "original": "trépas",
+      "pronunciation": "трепа́",
+      "translation": "кончина",
+      "reversePrompt": "Кончина, смерть; существительное мужского рода, единственное число.",
+      "reverseAnswer": "trépas"
+    },
+    {
+      "original": "intimider",
+      "pronunciation": "э̃тимиде́",
+      "translation": "запугивать",
+      "reversePrompt": "Запугивать; инфинитив.",
+      "reverseAnswer": "intimider"
+    },
+    {
+      "original": "stupides",
+      "pronunciation": "стюпи́д",
+      "translation": "глупые",
+      "reversePrompt": "Глупые; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "stupides"
+    }
+  ],
+  "editorialExceptions": []
+}
