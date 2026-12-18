@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 7,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 4255,
+    "end": 4958
+  },
+  "connectionNotes": [
+    "entre la ménagère et son maître.",
+    "Joé Lamp n’était pas seulement",
+    "mais d’allure officielle.",
+    "Ces matins-là, Dame Betty se signait à tout bout de champ.",
+    "Объясняется, что Джо Лэмп не только торгует конфетами и игрушками: лавка приносит скудный доход, но по всему Бродвею его считают богатым владельцем мешков золота и облигаций. Слабый и хилый, он вот уже три года занимается иным ремеслом и по некоторым утрам, торгуя детям сладостями, надевает чёрный пиджак официального вида."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Joé Lamp n’était pas seulement",
+      "pronunciation": "жоэ́ ла́мп нетэ́ па́ сёльма́̃",
+      "translation": "Джо Лэмп был не только",
+      "explanation": "Joé Lamp n’était pas seulement — «Джо Лэмп был не только» (ne… pas seulement — «не только»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "marchand de bonbons et de jouets.",
+      "pronunciation": "марша́̃ дё́ бо̃бо́̃ э́ дё́ жуэ́.",
+      "translation": "торговцем конфетами и игрушками.",
+      "explanation": "Marchand de bonbons et de jouets — «торговцем конфетами и игрушками» (marchand de — «торговец чем-либо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "De sa boutique",
+      "pronunciation": "дё́ са́ бути́к",
+      "translation": "От своей лавки",
+      "explanation": "De sa boutique — «от своей лавки» (de — «от, из»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "il ne tirait que de maigres revenus,",
+      "pronunciation": "и́ль нё́ тирэ́ кё́ дё́ мэ́гр рёвёню́,",
+      "translation": "он получал лишь скудный доход,",
+      "explanation": "Il ne tirait que de maigres revenus — «он получал лишь скудный доход» (ne… que — «только»; tirer — «извлекать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et pourtant, communément,",
+      "pronunciation": "э́ пурта́̃, комюнема́̃,",
+      "translation": "и всё же, как правило,",
+      "explanation": "Et pourtant, communément — «и всё же, как правило» (pourtant — «однако»; communément — «обычно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "dans tout Broadway",
+      "pronunciation": "да́̃ ту́ бро́двэй",
+      "translation": "по всему Бродвею",
+      "explanation": "Dans tout Broadway — «по всему Бродвею» (tout без артикля — «весь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "on eût affirmé qu’il était riche,",
+      "pronunciation": "о́̃ ю́ афирме́ ки́ль этэ́ ри́ш,",
+      "translation": "уверяли бы, что он богат,",
+      "explanation": "On eût affirmé qu’il était riche — «уверяли бы, что он богат» (on eût affirmé — условное прошедшее литературной формы).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "qu’il possédait de nombreux sacs de souverains,",
+      "pronunciation": "ки́ль посэдэ́ дё́ но̃брё́ са́к дё́ суврэ́̃,",
+      "translation": "что он владеет множеством мешков с соверенами,",
+      "explanation": "Qu’il possédait de nombreux sacs de souverains — «что он владеет множеством мешков с соверенами» (de nombreux — «множество»; souverain — золотая монета).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "de nombreuses liasses de bons banknotes,",
+      "pronunciation": "дё́ но̃брё́з лья́с дё́ бо́̃ ба̃кно́т,",
+      "translation": "множеством пачек надёжных банковских билетов,",
+      "explanation": "De nombreuses liasses de bons banknotes — «множеством пачек надёжных банковских билетов» (liasse — «пачка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "encore quelques « Consolidés »",
+      "pronunciation": "а̃ко́р кэ́лк « ко̃солиде́ »",
+      "translation": "а также несколькими «консолями»,",
+      "explanation": "Encore quelques « Consolidés » — «а также несколькими «консолями»» (Consolidés — английские государственные облигации).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qui ne devaient rien à personne…",
+      "pronunciation": "ки́ нё́ дёвэ́ рье́̃ а́ пэрсо́н…",
+      "translation": "которые никому ничего не должны…",
+      "explanation": "Qui ne devaient rien à personne — «которые никому ничего не должны» (ne… rien — «ничего»; devoir à — «быть должным»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "Joé Lamp en effet, bien que petit,",
+      "pronunciation": "жоэ́ ла́мп а́̃ эфэ́, бье́̃ кё́ пёти́,",
+      "translation": "Джо Лэмп в самом деле, хотя и маленький,",
+      "explanation": "Joé Lamp en effet, bien que petit — «Джо Лэмп в самом деле, хотя и маленький» (en effet — «в самом деле»; bien que — «хотя»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "faible, coléreux et chétif,",
+      "pronunciation": "фэ́бль, колерё́ э́ шети́ф,",
+      "translation": "слабый, вспыльчивый и хилый,",
+      "explanation": "Faible, coléreux et chétif — «слабый, вспыльчивый и хилый» (chétif — «хилый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "moralement et physiquement,",
+      "pronunciation": "моральма́̃ э́ физикма́̃,",
+      "translation": "и нравственно, и физически,",
+      "explanation": "Moralement et physiquement — «и нравственно, и физически» (наречия на -ment).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "exerçait depuis trois ans, une profession…",
+      "pronunciation": "эгзэрсэ́ дёпюи́ труа́ а́̃, ю́н профэсьо́̃…",
+      "translation": "вот уже три года занимался одним ремеслом…",
+      "explanation": "Exerçait depuis trois ans, une profession — «вот уже три года занимался ремеслом» (depuis + imparfait — действие, начатое раньше).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "Lui qu’on voyait paisiblement",
+      "pronunciation": "люи́ ко́̃ вуайэ́ пэзибльма́̃",
+      "translation": "Он, которого видели мирно",
+      "explanation": "Lui qu’on voyait paisiblement — «он, которого видели мирно» (on voyait — «видели»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "débiter aux enfants de l’école",
+      "pronunciation": "дебите́ о́ а̃фа́̃ дё́ леко́ль",
+      "translation": "продающим детям из школы",
+      "explanation": "Débiter aux enfants de l’école — «продающим детям из школы» (débiter — «продавать в розницу»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "des polichinelles de six pence,",
+      "pronunciation": "дэ́ полишинэ́ль дё́ си́с пэ́нс,",
+      "translation": "полишинелей по шесть пенсов,",
+      "explanation": "Des polichinelles de six pence — «полишинелей по шесть пенсов» (pence — множественное число penny).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "des caramels ou des bonbons à la menthe,",
+      "pronunciation": "дэ́ карамэ́ль у́ дэ́ бо̃бо́̃ а́ ла́ ма́̃т,",
+      "translation": "карамели или мятные конфеты,",
+      "explanation": "Des caramels ou des bonbons à la menthe — «карамели или мятные конфеты» (à la menthe — «с мятой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "revêtait à certains matins",
+      "pronunciation": "рёвэтэ́ а́ сэртэ́̃ матэ́̃",
+      "translation": "по некоторым утрам надевал",
+      "explanation": "Revêtait à certains matins — «по некоторым утрам надевал» (revêtir — «надевать»; certains — «некоторые»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "un veston noir de mauvaise coupe,",
+      "pronunciation": "э́̃ вэсто́̃ нуа́р дё́ мовэ́з ку́п,",
+      "translation": "чёрный пиджак дурного покроя,",
+      "explanation": "Un veston noir de mauvaise coupe — «чёрный пиджак дурного покроя» (coupe — «покрой»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "mais d’allure officielle.",
+      "pronunciation": "мэ́ далю́р офисьэ́ль.",
+      "translation": "но с официальным видом.",
+      "explanation": "Mais d’allure officielle — «но с официальным видом» (d’allure — «по виду»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affirmé": [
+      "афирме́",
+      "утверждал (on eût affirmé — стали бы утверждать)"
+    ],
+    "ans": [
+      "а́̃",
+      "годы"
+    ],
+    "aux": [
+      "о́",
+      "à + les"
+    ],
+    "banknotes": [
+      "ба̃кно́т",
+      "банкноты, банковские билеты"
+    ],
+    "bien": [
+      "бье́̃",
+      "вполне, хорошо; bien que — хотя; bien inférieurs — гораздо ниже"
+    ],
+    "bonbons": [
+      "бо̃бо́̃",
+      "конфеты"
+    ],
+    "bons": [
+      "бо́̃",
+      "надёжные, хорошие"
+    ],
+    "boutique": [
+      "бути́к",
+      "лавка"
+    ],
+    "broadway": [
+      "бро́двэй",
+      "Бродвей"
+    ],
+    "caramels": [
+      "карамэ́ль",
+      "карамели, ириски"
+    ],
+    "certains": [
+      "сэртэ́̃",
+      "некоторые"
+    ],
+    "chétif": [
+      "шети́ф",
+      "хилый"
+    ],
+    "coléreux": [
+      "колерё́",
+      "вспыльчивый"
+    ],
+    "communément": [
+      "комюнема́̃",
+      "обычно, повсеместно"
+    ],
+    "consolidés": [
+      "ко̃солиде́",
+      "консоли (государственные облигации)"
+    ],
+    "coupe": [
+      "ку́п",
+      "покрой"
+    ],
+    "d'allure": [
+      "далю́р",
+      "de + allure; по виду"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "depuis": [
+      "дёпюи́",
+      "с; depuis trois ans — вот уже три года"
+    ],
+    "des": [
+      "дэ́",
+      "de + les"
+    ],
+    "devaient": [
+      "дёвэ́",
+      "должны были; ne devaient rien à personne — не были никому должны"
+    ],
+    "débiter": [
+      "дебите́",
+      "продавать в розницу"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; как; en homme qui — как человек, который; en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё; а также"
+    ],
+    "enfants": [
+      "а̃фа́̃",
+      "дети"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exerçait": [
+      "эгзэрсэ́",
+      "осуществлял, занимался"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (сослагательное); on eût affirmé — уверяли бы"
+    ],
+    "faible": [
+      "фэ́бль",
+      "слабый"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "jouets": [
+      "жуэ́",
+      "игрушки"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'école": [
+      "леко́ль",
+      "l’ + école; школа"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "liasses": [
+      "лья́с",
+      "пачки"
+    ],
+    "lui": [
+      "люи́",
+      "он сам; lui qu’on voyait — он, которого видели"
+    ],
+    "maigres": [
+      "мэ́гр",
+      "скудные"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "marchand": [
+      "марша́̃",
+      "торговец"
+    ],
+    "matins": [
+      "матэ́̃",
+      "утра"
+    ],
+    "mauvaise": [
+      "мовэ́з",
+      "дурная, плохая"
+    ],
+    "menthe": [
+      "ма́̃т",
+      "мята"
+    ],
+    "moralement": [
+      "моральма́̃",
+      "нравственно"
+    ],
+    "n'était": [
+      "нетэ́",
+      "ne + était; не был"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "noir": [
+      "нуа́р",
+      "чёрный"
+    ],
+    "nombreuses": [
+      "но̃брё́з",
+      "многочисленные"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "officielle": [
+      "офисьэ́ль",
+      "официальная"
+    ],
+    "on": [
+      "о́̃",
+      "неопределённо-личное местоимение: люди, кто-то"
+    ],
+    "ou": [
+      "у́",
+      "или"
+    ],
+    "paisiblement": [
+      "пэзибльма́̃",
+      "мирно, спокойно"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание); pas de — никаких"
+    ],
+    "pence": [
+      "пэ́нс",
+      "пенсы"
+    ],
+    "personne": [
+      "пэрсо́н",
+      "человек; ne… personne — никто; à personne — никому"
+    ],
+    "petit": [
+      "пёти́",
+      "маленький"
+    ],
+    "physiquement": [
+      "физикма́̃",
+      "физически"
+    ],
+    "polichinelles": [
+      "полишинэ́ль",
+      "полишинели, куклы-петрушки"
+    ],
+    "possédait": [
+      "посэдэ́",
+      "владел"
+    ],
+    "pourtant": [
+      "пурта́̃",
+      "однако"
+    ],
+    "profession": [
+      "профэсьо́̃",
+      "профессия, ремесло"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; что он; которого он"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; которого (видели)"
+    ],
+    "que": [
+      "кё́",
+      "что"
+    ],
+    "quelques": [
+      "кэ́лк",
+      "несколько"
+    ],
+    "qui": [
+      "ки́",
+      "который, которая; кто"
+    ],
+    "revenus": [
+      "рёвёню́",
+      "доходы"
+    ],
+    "revêtait": [
+      "рёвэтэ́",
+      "надевал"
+    ],
+    "riche": [
+      "ри́ш",
+      "богатый"
+    ],
+    "rien": [
+      "рье́̃",
+      "ничего"
+    ],
+    "sa": [
+      "са́",
+      "его; её"
+    ],
+    "sacs": [
+      "са́к",
+      "мешки"
+    ],
+    "seulement": [
+      "сёльма́̃",
+      "только"
+    ],
+    "six": [
+      "си́с",
+      "шесть"
+    ],
+    "souverains": [
+      "суврэ́̃",
+      "соверены (золотые монеты)"
+    ],
+    "tirait": [
+      "тирэ́",
+      "извлекал, получал"
+    ],
+    "tout": [
+      "ту́",
+      "всё; весь; dans tout Broadway — по всему Бродвею"
+    ],
+    "trois": [
+      "труа́",
+      "три"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "veston": [
+      "вэсто́̃",
+      "пиджак"
+    ],
+    "voyait": [
+      "вуайэ́",
+      "видел"
+    ],
+    "à": [
+      "а́",
+      "к, в; à ce prix — такой ценой"
+    ],
+    "était": [
+      "этэ́",
+      "был, была"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "maigres",
+      "pronunciation": "мэ́гр",
+      "translation": "скудные",
+      "reversePrompt": "Скудные, тощие; прилагательное мужского и женского рода, множественное число.",
+      "reverseAnswer": "maigres"
+    },
+    {
+      "original": "revenus",
+      "pronunciation": "рёвёню́",
+      "translation": "доходы",
+      "reversePrompt": "Доходы; существительное мужского рода, множественное число.",
+      "reverseAnswer": "revenus"
+    },
+    {
+      "original": "communément",
+      "pronunciation": "комюнема́̃",
+      "translation": "обычно",
+      "reversePrompt": "Обычно, повсеместно; наречие.",
+      "reverseAnswer": "communément"
+    },
+    {
+      "original": "souverains",
+      "pronunciation": "суврэ́̃",
+      "translation": "соверены",
+      "reversePrompt": "Соверены (золотые монеты); существительное мужского рода, множественное число.",
+      "reverseAnswer": "souverains"
+    },
+    {
+      "original": "liasses",
+      "pronunciation": "лья́с",
+      "translation": "пачки",
+      "reversePrompt": "Пачки; существительное женского рода, множественное число.",
+      "reverseAnswer": "liasses"
+    },
+    {
+      "original": "chétif",
+      "pronunciation": "шети́ф",
+      "translation": "хилый",
+      "reversePrompt": "Хилый, тщедушный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "chétif"
+    },
+    {
+      "original": "exerçait",
+      "pronunciation": "эгзэрсэ́",
+      "translation": "занимался",
+      "reversePrompt": "Занимался, осуществлял; глагол в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "exerçait"
+    },
+    {
+      "original": "paisiblement",
+      "pronunciation": "пэзибльма́̃",
+      "translation": "мирно",
+      "reversePrompt": "Мирно, спокойно; наречие.",
+      "reverseAnswer": "paisiblement"
+    },
+    {
+      "original": "débiter",
+      "pronunciation": "дебите́",
+      "translation": "продавать",
+      "reversePrompt": "Продавать в розницу; инфинитив.",
+      "reverseAnswer": "débiter"
+    },
+    {
+      "original": "veston",
+      "pronunciation": "вэсто́̃",
+      "translation": "пиджак",
+      "reversePrompt": "Пиджак; существительное мужского рода, единственное число.",
+      "reverseAnswer": "veston"
+    }
+  ],
+  "editorialExceptions": []
+}
