@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 24,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 14167,
+    "end": 14780
+  },
+  "connectionNotes": [
+    "ont été données.",
+    "De quel prix",
+    "le condamné.",
+    "Toutefois, comme il s’agit d’expériences excessivement importantes, j’entends être certain que vous ne me tromperez pas, et que vous exécuterez votre promesse, monsieur Lamp.",
+    "Профессор предлагает удвоить цену. Джо Лэмп колеблется: он не солгал, но принципиальное согласие ещё не договор, и он вправе передумать. Робко он просит десять фунтов; Сильвер Смит, даже не поморщившись, хотя сумма завышена, обещает десять фунтов сразу и ещё десять, когда ему доставят осуждённого."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "De quel prix étiez-vous convenu ?",
+      "pronunciation": "дё́ кэ́ль при́ этье́-ву́ ко̃вню́ ?",
+      "translation": "О какой цене вы договорились?",
+      "explanation": "De quel prix étiez-vous convenu — «о какой цене вы договорились» (convenir de — «договариваться о»; quel — «какой»; prix — «цена»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "Je le double.",
+      "pronunciation": "жё́ лё́ ду́бль.",
+      "translation": "Я удвою её.",
+      "explanation": "Je le double — «я удвою её» (doubler — «удваивать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "Joé Lamp hésita visiblement.",
+      "pronunciation": "жоэ́ ла́мп эзита́ визибльма́̃.",
+      "translation": "Джо Лэмп заметно заколебался.",
+      "explanation": "Joé Lamp hésita visiblement — «Джо Лэмп заметно заколебался» (hésiter — «колебаться»; visiblement — «заметно, очевидно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "Il ne mentait pas",
+      "pronunciation": "и́ль нё́ ма̃тэ́ па́",
+      "translation": "Он не лгал,",
+      "explanation": "Il ne mentait pas — «он не лгал» (mentir — «лгать»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "en affirmant qu’il avait déjà vendu",
+      "pronunciation": "а́̃н афирма́̃ ки́л авэ́ дежа́ ва̃дю́",
+      "translation": "утверждая, что уже продал",
+      "explanation": "En affirmant qu’il avait déjà vendu — «утверждая, что он уже продал» (affirmer — «утверждать»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "le cadavre de Garrick…",
+      "pronunciation": "лё́ када́вр дё́ гари́к…",
+      "translation": "труп Гаррика…",
+      "explanation": "Le cadavre de Garrick — «труп Гаррика».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "Mais, après tout,",
+      "pronunciation": "мэ́, апрэ́ ту́,",
+      "translation": "Но, в конце концов,",
+      "explanation": "Mais, après tout — «но, в конце концов» (après tout — «в конечном счёте»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "le professeur avait raison :",
+      "pronunciation": "лё́ профэсё́р авэ́ рэзо́̃ :",
+      "translation": "профессор был прав:",
+      "explanation": "Le professeur avait raison — «профессор был прав» (avoir raison — «быть правым»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "il n’avait fait que donner",
+      "pronunciation": "и́ль навэ́ фэ́ кё́ доне́",
+      "translation": "он лишь дал",
+      "explanation": "Il n’avait fait que donner — «он только дал» (ne… que — «только»; faire — «делать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "une acceptation de principe,",
+      "pronunciation": "ю́н аксэптасьо́̃ дё́ прэ̃си́п,",
+      "translation": "принципиальное согласие,",
+      "explanation": "Une acceptation de principe — «принципиальное согласие» (acceptation — «согласие, принятие»; principe — «принцип»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "il était encore libre,",
+      "pronunciation": "и́ль этэ́ а̃ко́р ли́бр,",
+      "translation": "он ещё был свободен,",
+      "explanation": "Il était encore libre — «он был ещё свободен» (libre — «свободный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "peut-être,",
+      "pronunciation": "пёт-э́тр,",
+      "translation": "возможно,",
+      "explanation": "Peut-être — «возможно».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "de changer d’avis.",
+      "pronunciation": "дё́ ша̃же́ дави́.",
+      "translation": "передумать.",
+      "explanation": "De changer d’avis — «изменить мнение, передумать» (changer d’avis — «передумать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "Timidement, Joé Lamp proposa :",
+      "pronunciation": "тимидма́̃, жоэ́ ла́мп пропоза́ :",
+      "translation": "Робко Джо Лэмп предложил:",
+      "explanation": "Timidement, Joé Lamp proposa — «робко Джо Лэмп предложил» (timidement — «робко»; proposer — «предлагать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "— Dix livres sterling,",
+      "pronunciation": "ди́с ли́вр стэрли́нг,",
+      "translation": "— Десять фунтов стерлингов,",
+      "explanation": "Dix livres sterling — «десять фунтов стерлингов» (livre sterling — «фунт стерлингов»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "monsieur le professeur,",
+      "pronunciation": "мёсьё́ лё́ профэсё́р,",
+      "translation": "господин профессор,",
+      "explanation": "Monsieur le professeur — «господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "ce serait trop ?",
+      "pronunciation": "сё́ сёрэ́ тро́ ?",
+      "translation": "это было бы слишком?",
+      "explanation": "Ce serait trop — «это было бы слишком» (serait — условное наклонение от être).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Silver Smith ne sourcilla même pas,",
+      "pronunciation": "си́львэр сми́т нё́ сурсия́ мэ́м па́,",
+      "translation": "Сильвер Смит даже бровью не повёл,",
+      "explanation": "Silver Smith ne sourcilla même pas — «Сильвер Смит даже бровью не повёл» (sourciller — «хмурить брови»; ne… même pas — «даже не»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "bien que la somme fût exagérée en effet.",
+      "pronunciation": "бье́̃ кё́ ла́ со́м фю́ эгзажере́ а̃н эфэ́.",
+      "translation": "хотя сумма и в самом деле была завышена.",
+      "explanation": "Bien que la somme fût exagérée en effet — «хотя сумма и вправду была завышена» (bien que + сослагательное; exagéré — «завышенный»; en effet — «и правда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Je vous donnerai, dit-il,",
+      "pronunciation": "жё́ ву́ донрэ́, ди́-ти́ль,",
+      "translation": "— Я дам вам, — сказал он,",
+      "explanation": "Je vous donnerai, dit-il — «я дам вам, — сказал он» (donnerai — будущее время; dit-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "dix livres maintenant si vous acceptez,",
+      "pronunciation": "ди́с ли́вр ме̃тёна́̃ си́ ву́з аксэпте́,",
+      "translation": "десять фунтов сейчас, если вы согласны,",
+      "explanation": "Dix livres maintenant si vous acceptez — «десять фунтов сейчас, если вы согласитесь» (maintenant — «сейчас»; accepter — «соглашаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "et dix livres de plus lorsque vous m’aurez apporté le condamné.",
+      "pronunciation": "э́ ди́с ли́вр дё́ плю́ лорскё́ ву́ морэ́ апорте́ лё́ ко̃дамне́.",
+      "translation": "и ещё десять, когда вы доставите мне осуждённого.",
+      "explanation": "Et dix livres de plus lorsque vous m’aurez apporté le condamné — «и ещё десять фунтов, когда вы доставите мне осуждённого» (de plus — «сверх того»; aurez apporté — предбудущее время; condamné — «осуждённый»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acceptation": [
+      "аксэптасьо́̃",
+      "согласие, принятие"
+    ],
+    "acceptez": [
+      "аксэпте́",
+      "соглашаетесь"
+    ],
+    "affirmant": [
+      "афирма́̃",
+      "утверждая"
+    ],
+    "apporté": [
+      "апорте́",
+      "принесли, доставили"
+    ],
+    "après": [
+      "апрэ́",
+      "после; après tout — в конце концов"
+    ],
+    "avait": [
+      "авэ́",
+      "имел (вспомогательный)"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; bien que — хотя"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "ce": [
+      "сё́",
+      "это"
+    ],
+    "changer": [
+      "ша̃же́",
+      "менять"
+    ],
+    "condamné": [
+      "ко̃дамне́",
+      "осуждённый"
+    ],
+    "convenu": [
+      "ко̃вню́",
+      "договорился"
+    ],
+    "d'avis": [
+      "дави́",
+      "de + avis; мнения"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "dit-il": [
+      "ди́-ти́ль",
+      "сказал он"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "donner": [
+      "доне́",
+      "давать"
+    ],
+    "donnerai": [
+      "донрэ́",
+      "дам"
+    ],
+    "double": [
+      "ду́бль",
+      "удваиваю"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; en affirmant — утверждая; en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exagérée": [
+      "эгзажере́",
+      "завышенная"
+    ],
+    "fait": [
+      "фэ́",
+      "сделал"
+    ],
+    "fût": [
+      "фю́",
+      "был бы (сослагательное être)"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hésita": [
+      "эзита́",
+      "заколебался"
+    ],
+    "il": [
+      "и́ль",
+      "он"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; её, его"
+    ],
+    "libre": [
+      "ли́бр",
+      "свободный"
+    ],
+    "livres": [
+      "ли́вр",
+      "фунты"
+    ],
+    "lorsque": [
+      "лорскё́",
+      "когда"
+    ],
+    "m'aurez": [
+      "морэ́",
+      "вы мне (будете иметь)"
+    ],
+    "maintenant": [
+      "ме̃тёна́̃",
+      "сейчас"
+    ],
+    "mais": [
+      "мэ́",
+      "но"
+    ],
+    "mentait": [
+      "ма̃тэ́",
+      "лгал"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "même": [
+      "мэ́м",
+      "даже, самый"
+    ],
+    "n'avait": [
+      "навэ́",
+      "ne + avait"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "plus": [
+      "плю́",
+      "больше; de plus — сверх того"
+    ],
+    "principe": [
+      "прэ̃си́п",
+      "принцип"
+    ],
+    "prix": [
+      "при́",
+      "цена"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "proposa": [
+      "пропоза́",
+      "предложил"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "только (ne… que); что"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "raison": [
+      "рэзо́̃",
+      "разум; avoir raison — быть правым"
+    ],
+    "serait": [
+      "сёрэ́",
+      "было бы"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "silver": [
+      "си́львэр",
+      "Сильвер"
+    ],
+    "smith": [
+      "сми́т",
+      "Смит"
+    ],
+    "somme": [
+      "со́м",
+      "сумма"
+    ],
+    "sourcilla": [
+      "сурсия́",
+      "нахмурил бровь"
+    ],
+    "sterling": [
+      "стэрли́нг",
+      "стерлингов"
+    ],
+    "timidement": [
+      "тимидма́̃",
+      "робко"
+    ],
+    "tout": [
+      "ту́",
+      "всё"
+    ],
+    "trop": [
+      "тро́",
+      "слишком"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "vendu": [
+      "ва̃дю́",
+      "продал"
+    ],
+    "visiblement": [
+      "визибльма́̃",
+      "заметно"
+    ],
+    "vous": [
+      "ву́",
+      "вы, вам"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "étiez-vous": [
+      "этье́-ву́",
+      "были ли вы"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "convenu",
+      "pronunciation": "ко̃вню́",
+      "translation": "договорились",
+      "reversePrompt": "Договорился; причастие прошедшего времени глагола convenir.",
+      "reverseAnswer": "convenu"
+    },
+    {
+      "original": "hésita",
+      "pronunciation": "эзита́",
+      "translation": "заколебался",
+      "reversePrompt": "Заколебался; глагол hésiter в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "hésita"
+    },
+    {
+      "original": "visiblement",
+      "pronunciation": "визибльма́̃",
+      "translation": "заметно",
+      "reversePrompt": "Заметно, очевидно; наречие.",
+      "reverseAnswer": "visiblement"
+    },
+    {
+      "original": "mentait",
+      "pronunciation": "ма̃тэ́",
+      "translation": "лгал",
+      "reversePrompt": "Лгал; глагол mentir в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "mentait"
+    },
+    {
+      "original": "acceptation",
+      "pronunciation": "аксэптасьо́̃",
+      "translation": "согласие",
+      "reversePrompt": "Согласие, принятие; существительное женского рода, единственное число.",
+      "reverseAnswer": "acceptation"
+    },
+    {
+      "original": "Timidement",
+      "pronunciation": "тимидма́̃",
+      "translation": "робко",
+      "reversePrompt": "Робко; наречие.",
+      "reverseAnswer": "Timidement"
+    },
+    {
+      "original": "sourcilla",
+      "pronunciation": "сурсия́",
+      "translation": "нахмурился",
+      "reversePrompt": "Нахмурил бровь; глагол sourciller в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "sourcilla"
+    },
+    {
+      "original": "exagérée",
+      "pronunciation": "эгзажере́",
+      "translation": "завышенная",
+      "reversePrompt": "Завышенная, преувеличенная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "exagérée"
+    },
+    {
+      "original": "apporté",
+      "pronunciation": "апорте́",
+      "translation": "доставил",
+      "reversePrompt": "Принёс, доставил; причастие прошедшего времени глагола apporter.",
+      "reverseAnswer": "apporté"
+    },
+    {
+      "original": "condamné",
+      "pronunciation": "ко̃дамне́",
+      "translation": "осуждённый",
+      "reversePrompt": "Осуждённый; существительное мужского рода, единственное число.",
+      "reverseAnswer": "condamné"
+    }
+  ],
+  "editorialExceptions": []
+}
