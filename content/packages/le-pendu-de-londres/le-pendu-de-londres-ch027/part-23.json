@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 23,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 13582,
+    "end": 14166
+  },
+  "connectionNotes": [
+    "au sujet du corps de Garrick.",
+    "— J’ai vendu ce cadavre",
+    "ont été données.",
+    "De quel prix étiez-vous convenu ? Je le double.",
+    "Джо Лэмп повторяет, что труп уже продан и обещан, и объясняет, что как раз просил у Бетти простыню, чтобы завернуть тело. Профессор спрашивает, заплатили ли ему; Джо отвечает, что нет, и Сильвер Смит делает вывод: ничего не потеряно, ведь договор вступает в силу только с внесением задатка."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— J’ai vendu ce cadavre, répéta-t-il,",
+      "pronunciation": "жэ́ ва̃дю́ сё́ када́вр, репета́-ти́ль,",
+      "translation": "— Я продал этот труп, — повторил он,",
+      "explanation": "J’ai vendu ce cadavre, répéta-t-il — «я продал этот труп, — повторил он» (j’ai vendu — passé composé от vendre; répéter — «повторять»; répéta-t-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "monsieur le professeur,",
+      "pronunciation": "мёсьё́ лё́ профэсё́р,",
+      "translation": "господин профессор,",
+      "explanation": "Monsieur le professeur — «господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "j’ai déjà promis",
+      "pronunciation": "жэ́ дежа́ проми́",
+      "translation": "я уже пообещал",
+      "explanation": "J’ai déjà promis — «я уже пообещал» (promettre — «обещать»; passé composé).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "de le livrer.",
+      "pronunciation": "дё́ лё́ ливре́.",
+      "translation": "его доставить.",
+      "explanation": "De le livrer — «доставить его» (livrer — «доставлять, передавать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "— C’est vrai ? demanda-t-il,",
+      "pronunciation": "сэ́ врэ́ ? дёма̃да́-ти́ль,",
+      "translation": "— Это правда? — спросил тот,",
+      "explanation": "C’est vrai ? demanda-t-il — «это правда? — спросил он» (vrai — «правдивый, верный»; demander — «спрашивать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "à qui l’avez-vous vendu ?",
+      "pronunciation": "а́ ки́ лавэ́-ву́ ва̃дю́ ?",
+      "translation": "кому вы его продали?",
+      "explanation": "À qui l’avez-vous vendu — «кому вы его продали» (à qui — «кому»; l’ — «его»; avez-vous vendu — вопросительная инверсия).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "— Si vrai, monsieur le professeur,",
+      "pronunciation": "си́ врэ́, мёсьё́ лё́ профэсё́р,",
+      "translation": "— Настолько правда, господин профессор,",
+      "explanation": "Si vrai, monsieur le professeur — «настолько правда, господин профессор» (si — «так, настолько»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "affirmait Joé Lamp,",
+      "pronunciation": "афирмэ́ жоэ́ ла́мп,",
+      "translation": "утверждал Джо Лэмп,",
+      "explanation": "Affirmait Joé Lamp — «утверждал Джо Лэмп» (affirmer — «утверждать»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "qu’au moment même",
+      "pronunciation": "ко́ мома́̃ мэ́м",
+      "translation": "что в тот самый момент,",
+      "explanation": "Qu’au moment même — «что в тот самый момент» (au moment — «в момент»; même — «самый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "où vous êtes arrivé,",
+      "pronunciation": "у́ ву́з э́т ариве́,",
+      "translation": "когда вы пришли,",
+      "explanation": "Où vous êtes arrivé — «когда вы пришли» (où — «когда»; arriver — «прибывать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "j’étais en train de demander",
+      "pronunciation": "жетэ́ а̃ тре́̃ дё́ дёма̃де́",
+      "translation": "я как раз просил",
+      "explanation": "J’étais en train de demander — «я как раз просил» (être en train de — «заниматься чем-то в данный момент»; demander — «просить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "à ma vieille bonne",
+      "pronunciation": "а́ ма́ вьэ́й бо́н",
+      "translation": "у моей старой служанки",
+      "explanation": "À ma vieille bonne — «у моей старой служанки» (demander à qqn — «просить у кого-то»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "un grand drap",
+      "pronunciation": "э́̃ гра́̃ дра́",
+      "translation": "большую простыню",
+      "explanation": "Un grand drap — «большую простыню».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "pour ensevelir le corps",
+      "pronunciation": "пу́р а̃свёли́р лё́ ко́р",
+      "translation": "чтобы завернуть тело",
+      "explanation": "Pour ensevelir le corps — «чтобы завернуть тело, похоронить» (ensevelir — «заворачивать в саван, хоронить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "et en effectuer la livraison…",
+      "pronunciation": "э́ а̃н эфэктюэ́ ла́ ливрэзо́̃…",
+      "translation": "и осуществить доставку…",
+      "explanation": "Et en effectuer la livraison — «и осуществить его доставку» (en — «его»; effectuer — «осуществлять»; livraison — «доставка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— Et vous avez déjà été payé ?",
+      "pronunciation": "э́ ву́з авэ́ дежа́ этэ́ пэйе́ ?",
+      "translation": "— А вам уже заплатили?",
+      "explanation": "Et vous avez déjà été payé — «а вам уже заплатили» (avez été payé — passé composé страдательного залога; payer — «платить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "— Non, monsieur le professeur, mais…",
+      "pronunciation": "но́̃, мёсьё́ лё́ профэсё́р, мэ́…",
+      "translation": "— Нет, господин профессор, но…",
+      "explanation": "Non, monsieur le professeur, mais — «нет, господин профессор, но».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Eh bien, alors, rien n’est perdu…",
+      "pronunciation": "э́ бье́̃, але́р, рьэ́̃ нэ́ пэрдю́…",
+      "translation": "— Ну что ж, тогда ничего не потеряно…",
+      "explanation": "Eh bien, alors, rien n’est perdu — «ну что ж, тогда ничего не потеряно» (ne… rien — «ничего»; perdu — «потерянный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "— Comment, rien n’est perdu ?…",
+      "pronunciation": "кома́̃, рьэ́̃ нэ́ пэрдю́ ?…",
+      "translation": "— Как это, ничего не потеряно?…",
+      "explanation": "Comment, rien n’est perdu — «как это, ничего не потеряно» (comment — «как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "— Mais oui. Un contrat n’est valable,",
+      "pronunciation": "мэ́ уи́. э́̃ ко̃тра́ нэ́ вала́бль,",
+      "translation": "— Ну да. Договор действителен,",
+      "explanation": "Mais oui. Un contrat n’est valable — «ну да. Договор действителен лишь» (contrat — «договор»; valable — «действительный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "mon ami, que du moment",
+      "pronunciation": "мо́̃н ами́, кё́ дю́ мома́̃",
+      "translation": "друг мой, только с момента,",
+      "explanation": "Mon ami, que du moment — «друг мой, только с того момента» (ne… que — «только»; du moment où — «с того момента, как»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "où des arrhes ont été données.",
+      "pronunciation": "у́ дэз а́р о́̃т этэ́ доне́.",
+      "translation": "когда задаток внесён.",
+      "explanation": "Où des arrhes ont été données — «когда задаток внесён» (arrhes — «задаток»; ont été données — страдательный залог).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "affirmait": [
+      "афирмэ́",
+      "утверждал"
+    ],
+    "alors": [
+      "але́р",
+      "тогда"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "arrhes": [
+      "а́р",
+      "задаток"
+    ],
+    "arrivé": [
+      "ариве́",
+      "пришёл"
+    ],
+    "avez": [
+      "авэ́",
+      "имеете, (вспомогательный)"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; eh bien — ну что ж"
+    ],
+    "bonne": [
+      "бо́н",
+      "служанка"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "comment": [
+      "кома́̃",
+      "как"
+    ],
+    "contrat": [
+      "ко̃тра́",
+      "договор"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "demanda-t-il": [
+      "дёма̃да́-ти́ль",
+      "спросил он"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч."
+    ],
+    "données": [
+      "доне́",
+      "данные, внесённые"
+    ],
+    "drap": [
+      "дра́",
+      "простыня"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из, от"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "effectuer": [
+      "эфэктюэ́",
+      "осуществить"
+    ],
+    "eh": [
+      "э́",
+      "эй, ну"
+    ],
+    "en": [
+      "а́̃",
+      "в; en train de — в процессе; en effectuer — осуществить его"
+    ],
+    "ensevelir": [
+      "а̃свёли́р",
+      "завернуть в саван, похоронить"
+    ],
+    "et": [
+      "э́",
+      "и, а"
+    ],
+    "grand": [
+      "гра́̃",
+      "большой"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'étais": [
+      "жетэ́",
+      "je + étais; я был"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'avez-vous": [
+      "лавэ́-ву́",
+      "le + avez-vous; его вы"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; его"
+    ],
+    "livraison": [
+      "ливрэзо́̃",
+      "доставка"
+    ],
+    "livrer": [
+      "ливре́",
+      "доставлять"
+    ],
+    "ma": [
+      "ма́",
+      "моя"
+    ],
+    "mais": [
+      "мэ́",
+      "но; mais oui — ну да"
+    ],
+    "moment": [
+      "мома́̃",
+      "момент"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "même": [
+      "мэ́м",
+      "самый, даже"
+    ],
+    "n'est": [
+      "нэ́",
+      "ne + est; не есть"
+    ],
+    "non": [
+      "но́̃",
+      "нет"
+    ],
+    "ont": [
+      "о́̃",
+      "имеют, (вспомогательный)"
+    ],
+    "oui": [
+      "уи́",
+      "да"
+    ],
+    "où": [
+      "у́",
+      "где, когда"
+    ],
+    "payé": [
+      "пэйе́",
+      "оплачен"
+    ],
+    "perdu": [
+      "пэрдю́",
+      "потерян"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "promis": [
+      "проми́",
+      "пообещал"
+    ],
+    "qu'au": [
+      "ко́",
+      "que + au; что в"
+    ],
+    "que": [
+      "кё́",
+      "только (ne… que); что"
+    ],
+    "qui": [
+      "ки́",
+      "кто, кому"
+    ],
+    "rien": [
+      "рьэ́̃",
+      "ничего"
+    ],
+    "répéta-t-il": [
+      "репета́-ти́ль",
+      "повторил он"
+    ],
+    "si": [
+      "си́",
+      "так, настолько"
+    ],
+    "train": [
+      "тре́̃",
+      "ход; en train de — занятый чем-то"
+    ],
+    "un": [
+      "э́̃",
+      "артикль муж. р."
+    ],
+    "valable": [
+      "вала́бль",
+      "действительный"
+    ],
+    "vendu": [
+      "ва̃дю́",
+      "продал"
+    ],
+    "vieille": [
+      "вьэ́й",
+      "старая"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "vrai": [
+      "врэ́",
+      "правда, правдивый"
+    ],
+    "à": [
+      "а́",
+      "к, у, кому"
+    ],
+    "été": [
+      "этэ́",
+      "был (причастие être)"
+    ],
+    "êtes": [
+      "э́т",
+      "являетесь, (вспомогательный)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "promis",
+      "pronunciation": "проми́",
+      "translation": "пообещал",
+      "reversePrompt": "Пообещал; причастие прошедшего времени глагола promettre.",
+      "reverseAnswer": "promis"
+    },
+    {
+      "original": "affirmait",
+      "pronunciation": "афирмэ́",
+      "translation": "утверждал",
+      "reversePrompt": "Утверждал; глагол affirmer в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "affirmait"
+    },
+    {
+      "original": "ensevelir",
+      "pronunciation": "а̃свёли́р",
+      "translation": "похоронить",
+      "reversePrompt": "Завернуть в саван, похоронить; инфинитив.",
+      "reverseAnswer": "ensevelir"
+    },
+    {
+      "original": "effectuer",
+      "pronunciation": "эфэктюэ́",
+      "translation": "осуществить",
+      "reversePrompt": "Осуществить; инфинитив.",
+      "reverseAnswer": "effectuer"
+    },
+    {
+      "original": "livraison",
+      "pronunciation": "ливрэзо́̃",
+      "translation": "доставка",
+      "reversePrompt": "Доставка; существительное женского рода, единственное число.",
+      "reverseAnswer": "livraison"
+    },
+    {
+      "original": "payé",
+      "pronunciation": "пэйе́",
+      "translation": "оплаченный",
+      "reversePrompt": "Оплаченный; причастие прошедшего времени глагола payer.",
+      "reverseAnswer": "payé"
+    },
+    {
+      "original": "perdu",
+      "pronunciation": "пэрдю́",
+      "translation": "потерянный",
+      "reversePrompt": "Потерянный; причастие прошедшего времени глагола perdre.",
+      "reverseAnswer": "perdu"
+    },
+    {
+      "original": "contrat",
+      "pronunciation": "ко̃тра́",
+      "translation": "договор",
+      "reversePrompt": "Договор; существительное мужского рода, единственное число.",
+      "reverseAnswer": "contrat"
+    },
+    {
+      "original": "valable",
+      "pronunciation": "вала́бль",
+      "translation": "действителен",
+      "reversePrompt": "Действительный; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "valable"
+    },
+    {
+      "original": "arrhes",
+      "pronunciation": "а́р",
+      "translation": "задаток",
+      "reversePrompt": "Задаток; существительное женского рода, множественное число.",
+      "reverseAnswer": "arrhes"
+    }
+  ],
+  "editorialExceptions": []
+}
