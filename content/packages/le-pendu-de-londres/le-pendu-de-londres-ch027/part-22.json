@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 22,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 13030,
+    "end": 13581
+  },
+  "connectionNotes": [
+    "pratique.",
+    "Une seule exception",
+    "au sujet du corps de Garrick.",
+    "— J’ai vendu ce cadavre, répéta-t-il, monsieur le professeur, j’ai déjà promis de le livrer.",
+    "Рассказчик продолжает: единственное исключение из запрета на вскрытия — закон прямо разрешает изучать трупы казнённых, и врачи и учёные из Англии охотно пользуются этим, покупая тела иногда очень дорого. К несчастью, Джо Лэмп уже взял на себя обязательства относительно тела Гаррика."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Une seule exception",
+      "pronunciation": "ю́н сё́ль эксэпсьо́̃",
+      "translation": "Одно-единственное исключение",
+      "explanation": "Une seule exception — «одно-единственное исключение» (seul — «единственный»; exception — «исключение»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "existe à l’interdiction",
+      "pronunciation": "эгзи́ст а́ лэ̃тэрдиксьо́̃",
+      "translation": "существует применительно к запрету",
+      "explanation": "Existe à l’interdiction — «существует в отношении запрета» (exister — «существовать»; interdiction — «запрет»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "des dissections,",
+      "pronunciation": "дэ́ дисэксьо́̃,",
+      "translation": "на вскрытия:",
+      "explanation": "Des dissections — «на вскрытия» (dissection — «вскрытие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "la loi autorise expressément",
+      "pronunciation": "ла́ луа́ отори́з эксприсема́̃",
+      "translation": "закон прямо разрешает",
+      "explanation": "La loi autorise expressément — «закон прямо разрешает» (autoriser — «разрешать»; expressément — «прямо, определённо»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "l’étude des cadavres de suppliciés.",
+      "pronunciation": "летю́д дэ́ када́вр дё́ сюплисье́.",
+      "translation": "изучение трупов казнённых.",
+      "explanation": "L’étude des cadavres de suppliciés — «изучение трупов казнённых» (étude — «изучение»; cadavre — «труп»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "Et cette tolérance est,",
+      "pronunciation": "э́ сэ́т толера́̃с э́,",
+      "translation": "И эта терпимость,",
+      "explanation": "Et cette tolérance est — «и это послабление» (tolérance — «терпимость, послабление»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "on le conçoit,",
+      "pronunciation": "о́̃ лё́ со̃суа́,",
+      "translation": "как легко понять,",
+      "explanation": "On le conçoit — «это понятно» (concevoir — «понимать, постигать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "largement exploitée",
+      "pronunciation": "ларжёма́̃ эксплуате́",
+      "translation": "широко используется",
+      "explanation": "Largement exploitée — «широко используется» (largement — «широко»; exploiter — «использовать, эксплуатировать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "par les médecins et les savants",
+      "pronunciation": "па́р лэ́ медсэ́̃ э́ лэ́ сава́̃",
+      "translation": "врачами и учёными",
+      "explanation": "Par les médecins et les savants — «врачами и учёными» (savant — «учёный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "d’outre-Manche,",
+      "pronunciation": "ду́тр-ма́̃ш,",
+      "translation": "из-за Ла-Манша,",
+      "explanation": "D’outre-Manche — «с той стороны Ла-Манша» (outre-Manche — «по ту сторону Ла-Манша», то есть английскими).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "qui, continuellement gênés",
+      "pronunciation": "ки́, ко̃тинюэльма́̃ жене́",
+      "translation": "которые, постоянно стеснённые",
+      "explanation": "Qui, continuellement gênés — «которые, постоянно стеснённые» (continuellement — «постоянно»; gêner — «стеснять, мешать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "dans leurs recherches",
+      "pronunciation": "да́̃ лё́р рёшэ́рш",
+      "translation": "в своих исследованиях",
+      "explanation": "Dans leurs recherches — «в своих исследованиях» (recherche — «исследование, поиск»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "par le rigorisme des lois,",
+      "pronunciation": "па́р лё́ ригори́см дэ́ луа́,",
+      "translation": "строгостью законов,",
+      "explanation": "Par le rigorisme des lois — «строгостью законов» (rigorisme — «чрезмерная строгость»; loi — «закон»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "ne manquent pas d’acheter,",
+      "pronunciation": "нё́ ма́̃к па́ даште́,",
+      "translation": "не упускают случая купить,",
+      "explanation": "Ne manquent pas d’acheter — «не упускают случая купить» (ne pas manquer de — «непременно делать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "souvent fort cher,",
+      "pronunciation": "сува́̃ фо́р шэ́р,",
+      "translation": "часто очень дорого,",
+      "explanation": "Souvent fort cher — «часто очень дорого» (fort — «очень»; cher — «дорого»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "le corps des misérables",
+      "pronunciation": "лё́ ко́р дэ́ мизера́бль",
+      "translation": "тела несчастных,",
+      "explanation": "Le corps des misérables — «тела несчастных» (misérable — «несчастный, жалкий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qu’on leur livre.",
+      "pronunciation": "ко́̃ лё́р ли́вр.",
+      "translation": "которых им выдают.",
+      "explanation": "Qu’on leur livre — «которых им выдают» (livrer — «выдавать, передавать»; leur — «им»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Malheureusement, Joé Lamp,",
+      "pronunciation": "малёрёзма́̃, жоэ́ ла́мп,",
+      "translation": "К несчастью, Джо Лэмп,",
+      "explanation": "Malheureusement, Joé Lamp — «к несчастью, Джо Лэмп» (malheureusement — «к сожалению»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "ainsi qu’il était en train de le dire",
+      "pronunciation": "эси́ ки́ль этэ́ а̃ тре́̃ дё́ лё́ ди́р",
+      "translation": "как раз когда собирался сказать",
+      "explanation": "Ainsi qu’il était en train de le dire — «как он как раз говорил» (être en train de — «заниматься чем-то в данный момент»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "au professeur Silver Smith,",
+      "pronunciation": "о́ профэсё́р си́львэр сми́т,",
+      "translation": "профессору Сильверу Смиту,",
+      "explanation": "Au professeur Silver Smith — «профессору Сильверу Смиту».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "avait déjà pris des engagements",
+      "pronunciation": "авэ́ дежа́ при́ дэз а̃гажма́̃",
+      "translation": "уже взял на себя обязательства",
+      "explanation": "Avait déjà pris des engagements — «уже взял на себя обязательства» (prendre un engagement — «брать обязательство»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "au sujet du corps de Garrick.",
+      "pronunciation": "о́ сюжэ́ дю́ ко́р дё́ гари́к.",
+      "translation": "относительно тела Гаррика.",
+      "explanation": "Au sujet du corps de Garrick — «относительно тела Гаррика» (au sujet de — «по поводу»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "ainsi": [
+      "эси́",
+      "так; ainsi que — как раз когда"
+    ],
+    "au": [
+      "о́",
+      "à + le; к"
+    ],
+    "autorise": [
+      "отори́з",
+      "разрешает"
+    ],
+    "avait": [
+      "авэ́",
+      "имел (вспомогательный)"
+    ],
+    "cadavres": [
+      "када́вр",
+      "трупы"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "cher": [
+      "шэ́р",
+      "дорого"
+    ],
+    "continuellement": [
+      "ко̃тинюэльма́̃",
+      "постоянно"
+    ],
+    "conçoit": [
+      "со̃суа́",
+      "понимает"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "d'acheter": [
+      "даште́",
+      "de + acheter; купить"
+    ],
+    "d'outre-manche": [
+      "ду́тр-ма́̃ш",
+      "de + outre-Manche; из-за Ла-Манша"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "dire": [
+      "ди́р",
+      "сказать"
+    ],
+    "dissections": [
+      "дисэксьо́̃",
+      "вскрытия"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из, от"
+    ],
+    "déjà": [
+      "дежа́",
+      "уже"
+    ],
+    "en": [
+      "а́̃",
+      "в; en train de — в процессе"
+    ],
+    "engagements": [
+      "а̃гажма́̃",
+      "обязательства"
+    ],
+    "est": [
+      "э́",
+      "есть"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exception": [
+      "эксэпсьо́̃",
+      "исключение"
+    ],
+    "existe": [
+      "эгзи́ст",
+      "существует"
+    ],
+    "exploitée": [
+      "эксплуате́",
+      "используется"
+    ],
+    "expressément": [
+      "эксприсема́̃",
+      "прямо, определённо"
+    ],
+    "fort": [
+      "фо́р",
+      "очень"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "gênés": [
+      "жене́",
+      "стеснённые"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'interdiction": [
+      "лэ̃тэрдиксьо́̃",
+      "la + interdiction; запрет"
+    ],
+    "l'étude": [
+      "летю́д",
+      "le + étude; изучение"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "largement": [
+      "ларжёма́̃",
+      "широко"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р.; это"
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "им"
+    ],
+    "leurs": [
+      "лё́р",
+      "их"
+    ],
+    "livre": [
+      "ли́вр",
+      "выдают, передаёт"
+    ],
+    "loi": [
+      "луа́",
+      "закон"
+    ],
+    "lois": [
+      "луа́",
+      "законы"
+    ],
+    "malheureusement": [
+      "малёрёзма́̃",
+      "к несчастью"
+    ],
+    "manquent": [
+      "ма́̃к",
+      "упускают"
+    ],
+    "misérables": [
+      "мизера́бль",
+      "несчастные"
+    ],
+    "médecins": [
+      "медсэ́̃",
+      "врачи"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "on": [
+      "о́̃",
+      "мы, кто-то (неопределённое)"
+    ],
+    "par": [
+      "па́р",
+      "от, через"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "pris": [
+      "при́",
+      "взял (причастие prendre)"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; которых"
+    ],
+    "qui": [
+      "ки́",
+      "кто, который"
+    ],
+    "recherches": [
+      "рёшэ́рш",
+      "исследования"
+    ],
+    "rigorisme": [
+      "ригори́см",
+      "чрезмерная строгость"
+    ],
+    "savants": [
+      "сава́̃",
+      "учёные"
+    ],
+    "seule": [
+      "сё́ль",
+      "единственная"
+    ],
+    "silver": [
+      "си́львэр",
+      "Сильвер"
+    ],
+    "smith": [
+      "сми́т",
+      "Смит"
+    ],
+    "souvent": [
+      "сува́̃",
+      "часто"
+    ],
+    "sujet": [
+      "сюжэ́",
+      "предмет; au sujet de — по поводу"
+    ],
+    "suppliciés": [
+      "сюплисье́",
+      "казнённые"
+    ],
+    "tolérance": [
+      "толера́̃с",
+      "терпимость, послабление"
+    ],
+    "train": [
+      "тре́̃",
+      "ход; en train de — занятый чем-то"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р.; один"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "expressément",
+      "pronunciation": "эксприсема́̃",
+      "translation": "прямо",
+      "reversePrompt": "Прямо, определённо; наречие.",
+      "reverseAnswer": "expressément"
+    },
+    {
+      "original": "tolérance",
+      "pronunciation": "толера́̃с",
+      "translation": "терпимость",
+      "reversePrompt": "Терпимость, послабление; существительное женского рода, единственное число.",
+      "reverseAnswer": "tolérance"
+    },
+    {
+      "original": "exploitée",
+      "pronunciation": "эксплуате́",
+      "translation": "используется",
+      "reversePrompt": "Используется; причастие женского рода глагола exploiter.",
+      "reverseAnswer": "exploitée"
+    },
+    {
+      "original": "savants",
+      "pronunciation": "сава́̃",
+      "translation": "учёные",
+      "reversePrompt": "Учёные; существительное мужского рода, множественное число.",
+      "reverseAnswer": "savants"
+    },
+    {
+      "original": "continuellement",
+      "pronunciation": "ко̃тинюэльма́̃",
+      "translation": "постоянно",
+      "reversePrompt": "Постоянно; наречие.",
+      "reverseAnswer": "continuellement"
+    },
+    {
+      "original": "gênés",
+      "pronunciation": "жене́",
+      "translation": "стеснённые",
+      "reversePrompt": "Стеснённые; причастие мужского рода, множественное число, глагола gêner.",
+      "reverseAnswer": "gênés"
+    },
+    {
+      "original": "recherches",
+      "pronunciation": "рёшэ́рш",
+      "translation": "исследования",
+      "reversePrompt": "Исследования, поиски; существительное женского рода, множественное число.",
+      "reverseAnswer": "recherches"
+    },
+    {
+      "original": "rigorisme",
+      "pronunciation": "ригори́см",
+      "translation": "строгость",
+      "reversePrompt": "Чрезмерная строгость; существительное мужского рода, единственное число.",
+      "reverseAnswer": "rigorisme"
+    },
+    {
+      "original": "manquent",
+      "pronunciation": "ма́̃к",
+      "translation": "упускают",
+      "reversePrompt": "Упускают; глагол manquer в настоящем времени, третье лицо множественного числа.",
+      "reverseAnswer": "manquent"
+    },
+    {
+      "original": "engagements",
+      "pronunciation": "а̃гажма́̃",
+      "translation": "обязательства",
+      "reversePrompt": "Обязательства; существительное мужского рода, множественное число.",
+      "reverseAnswer": "engagements"
+    }
+  ],
+  "editorialExceptions": []
+}
