@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 26,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 15321,
+    "end": 15920
+  },
+  "connectionNotes": [
+    "que voici,",
+    "et qui vous donnera",
+    "exactement ainsi que vous me le demandez…",
+    "— Bien, bien mon ami, dit-il, j’ai confiance en vous puisque, vous le voyez, je paye d’avance, et maintenant je me hâte de rentrer chez moi, car il faut que j’installe mon laboratoire…",
+    "Профессор протягивает записку с указаниями о том, когда и как доставить труп. Джо одним взглядом знакомится с ней и, довольный сделкой, торжественно обещает, что тело Гаррика будет в распоряжении профессора менее чем через час после казни, точно как тот просит."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "et qui vous donnera",
+      "pronunciation": "э́ ки́ ву́ донра́",
+      "translation": "и которая даст вам",
+      "explanation": "Et qui vous donnera — «и которая даст вам» (qui — относительное «которая»; donnera — будущее время от donner).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "tous les renseignements nécessaires,",
+      "pronunciation": "ту́ лэ́ ра̃сэньма́̃ несесэ́р,",
+      "translation": "все необходимые сведения,",
+      "explanation": "Tous les renseignements nécessaires — «все необходимые сведения» (renseignement — «сведение»; nécessaire — «необходимый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "pour que vous m’apportiez",
+      "pronunciation": "пу́р кё́ ву́ мапортье́",
+      "translation": "чтобы вы мне доставили",
+      "explanation": "Pour que vous m’apportiez — «чтобы вы мне доставили» (pour que + сослагательное; apporter — «приносить, доставлять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "rapidement d’abord,",
+      "pronunciation": "рапидма́̃ дабо́р,",
+      "translation": "сначала быстро,",
+      "explanation": "Rapidement d’abord — «сначала быстро» (rapidement — «быстро»; d’abord — «сначала»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et ensuite de la façon",
+      "pronunciation": "э́ а̃сюи́т дё́ ла́ фасо́̃",
+      "translation": "а затем так,",
+      "explanation": "Et ensuite de la façon — «а затем так» (ensuite — «затем»; façon — «способ»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "dont je l’entends,",
+      "pronunciation": "до́̃ жё́ ла̃та́̃,",
+      "translation": "как я это понимаю,",
+      "explanation": "Dont je l’entends — «как я это понимаю» (de la façon dont — «тем способом, которым»; entendre — «понимать, желать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "le cadavre que je viens",
+      "pronunciation": "лё́ када́вр кё́ жё́ вьэ́̃",
+      "translation": "труп, который я только что",
+      "explanation": "Le cadavre que je viens — «труп, который я только что» (venir de + инфинитив — «только что сделать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "de vous acheter.",
+      "pronunciation": "дё́ ву́з аште́.",
+      "translation": "купил у вас.",
+      "explanation": "De vous acheter — «купил у вас» (acheter — «покупать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "Vous comprenez, monsieur le bourreau ?",
+      "pronunciation": "ву́ ко̃прёне́, мёсьё́ лё́ буро́ ?",
+      "translation": "Вы понимаете, господин палач?",
+      "explanation": "Vous comprenez, monsieur le bourreau — «вы понимаете, господин палач» (comprendre — «понимать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "Joé Lamp, d’un coup d’œil,",
+      "pronunciation": "жоэ́ ла́мп, дэ́̃ ку́ дэ́й,",
+      "translation": "Джо Лэмп одним взглядом",
+      "explanation": "Joé Lamp, d’un coup d’œil — «Джо Лэмп одним взглядом» (coup d’œil — «взгляд»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "avait pris connaissance",
+      "pronunciation": "авэ́ при́ конэса́̃с",
+      "translation": "ознакомился",
+      "explanation": "Avait pris connaissance — «ознакомился» (prendre connaissance de — «ознакомиться с»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "des instructions",
+      "pronunciation": "дэ́з э̃стрюксьо́̃",
+      "translation": "с указаниями,",
+      "explanation": "Des instructions — «с указаниями» (instruction — «указание, инструкция»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qu’on lui tendait.",
+      "pronunciation": "ко́̃ люи́ та̃дэ́.",
+      "translation": "которые ему протягивали.",
+      "explanation": "Qu’on lui tendait — «которые ему протягивали» (tendre — «протягивать»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "— Je comprends…",
+      "pronunciation": "жё́ ко̃пра́̃…",
+      "translation": "— Понимаю…",
+      "explanation": "Je comprends — «я понимаю».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Et, soudain, ravi du marché",
+      "pronunciation": "э́, суде́̃, рави́ дю́ марше́",
+      "translation": "И вдруг, довольный сделкой,",
+      "explanation": "Et, soudain, ravi du marché — «и вдруг, обрадованный сделкой» (ravi — «в восторге»; marché — «сделка, рынок»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "qu’il venait de conclure,",
+      "pronunciation": "ки́ль вёнэ́ дё́ ко̃клю́р,",
+      "translation": "которую только что заключил,",
+      "explanation": "Qu’il venait de conclure — «которую он только что заключил» (venir de + инфинитив — «только что»; conclure — «заключать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "Joé Lamp promit :",
+      "pronunciation": "жоэ́ ла́мп проми́ :",
+      "translation": "Джо Лэмп пообещал:",
+      "explanation": "Joé Lamp promit — «Джо Лэмп пообещал» (promettre — «обещать»; passé simple).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "— Monsieur le professeur, vous pouvez être assuré",
+      "pronunciation": "мёсьё́ лё́ профэсё́р, ву́ пуве́ э́тр асюре́",
+      "translation": "— Господин профессор, можете быть уверены,",
+      "explanation": "Monsieur le professeur, vous pouvez être assuré — «господин профессор, можете быть уверены» (assuré — «уверенный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "que, quoi qu’il arrive,",
+      "pronunciation": "кё́, куа́ ки́л ари́в,",
+      "translation": "что, что бы ни случилось,",
+      "explanation": "Que, quoi qu’il arrive — «что, что бы ни случилось» (quoi que + сослагательное — «что бы ни»; arriver — «случаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "vous disséquerez le corps de Garrick,",
+      "pronunciation": "ву́ дисекре́ лё́ ко́р дё́ гари́к,",
+      "translation": "вы будете вскрывать тело Гаррика",
+      "explanation": "Vous disséquerez le corps de Garrick — «вы будете вскрывать тело Гаррика» (disséquer — «вскрывать, препарировать»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "moins d’une heure après qu’on l’aura dépendu,",
+      "pronunciation": "муэ́̃ дю́н ё́р апрэ́ ко́̃ лора́ депа̃дю́,",
+      "translation": "меньше чем через час после того, как его снимут с виселицы,",
+      "explanation": "Moins d’une heure après qu’on l’aura dépendu — «меньше чем через час после того, как его снимут с виселицы» (dépendre — «снимать повешенного»; aura dépendu — предбудущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "exactement ainsi que vous me le demandez…",
+      "pronunciation": "эгзактёма́̃ эси́ кё́ ву́ мё́ лё́ дёма̃де́…",
+      "translation": "точно так, как вы меня просите…",
+      "explanation": "Exactement ainsi que vous me le demandez — «точно так, как вы меня просите» (exactement — «точно»; ainsi que — «так же как»; demander — «просить»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "acheter": [
+      "аште́",
+      "покупать"
+    ],
+    "ainsi": [
+      "эси́",
+      "так; ainsi que — так же как"
+    ],
+    "après": [
+      "апрэ́",
+      "после"
+    ],
+    "arrive": [
+      "ари́в",
+      "случается"
+    ],
+    "assuré": [
+      "асюре́",
+      "уверенный"
+    ],
+    "avait": [
+      "авэ́",
+      "имел (вспомогательный)"
+    ],
+    "bourreau": [
+      "буро́",
+      "палач"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "comprends": [
+      "ко̃пра́̃",
+      "понимаю"
+    ],
+    "comprenez": [
+      "ко̃прёне́",
+      "понимаете"
+    ],
+    "conclure": [
+      "ко̃клю́р",
+      "заключить"
+    ],
+    "connaissance": [
+      "конэса́̃с",
+      "знание; prendre connaissance — ознакомиться"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "coup": [
+      "ку́",
+      "удар; coup d’œil — взгляд"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'un": [
+      "дэ́̃",
+      "de + un"
+    ],
+    "d'une": [
+      "дю́н",
+      "de + une"
+    ],
+    "d'œil": [
+      "дэ́й",
+      "de + œil; взгляда"
+    ],
+    "de": [
+      "дё́",
+      "из, от; de la façon dont — тем способом, которым"
+    ],
+    "demandez": [
+      "дёма̃де́",
+      "просите"
+    ],
+    "des": [
+      "дэ́",
+      "de + les; артикль мн. ч."
+    ],
+    "disséquerez": [
+      "дисекре́",
+      "будете вскрывать"
+    ],
+    "donnera": [
+      "донра́",
+      "даст"
+    ],
+    "dont": [
+      "до́̃",
+      "которым, о котором"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из, от"
+    ],
+    "dépendu": [
+      "депа̃дю́",
+      "снятый с виселицы"
+    ],
+    "ensuite": [
+      "а̃сюи́т",
+      "затем"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "exactement": [
+      "эгзактёма́̃",
+      "точно"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "heure": [
+      "ё́р",
+      "час"
+    ],
+    "instructions": [
+      "э̃стрюксьо́̃",
+      "указания"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "joé": [
+      "жоэ́",
+      "Джо"
+    ],
+    "l'aura": [
+      "лора́",
+      "le + aura"
+    ],
+    "l'entends": [
+      "ла̃та́̃",
+      "le + entends; понимаю это"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lui": [
+      "люи́",
+      "ему"
+    ],
+    "m'apportiez": [
+      "мапортье́",
+      "мне доставили бы"
+    ],
+    "marché": [
+      "марше́",
+      "сделка, рынок"
+    ],
+    "me": [
+      "мё́",
+      "мне"
+    ],
+    "moins": [
+      "муэ́̃",
+      "меньше"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "nécessaires": [
+      "несесэ́р",
+      "необходимые"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы"
+    ],
+    "pouvez": [
+      "пуве́",
+      "можете"
+    ],
+    "pris": [
+      "при́",
+      "взял"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "promit": [
+      "проми́",
+      "пообещал"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "qu'on": [
+      "ко́̃",
+      "que + on; которые"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "quoi": [
+      "куа́",
+      "что; quoi que — что бы ни"
+    ],
+    "rapidement": [
+      "рапидма́̃",
+      "быстро"
+    ],
+    "ravi": [
+      "рави́",
+      "в восторге"
+    ],
+    "renseignements": [
+      "ра̃сэньма́̃",
+      "сведения"
+    ],
+    "soudain": [
+      "суде́̃",
+      "вдруг"
+    ],
+    "tendait": [
+      "та̃дэ́",
+      "протягивал"
+    ],
+    "tous": [
+      "ту́",
+      "все"
+    ],
+    "venait": [
+      "вёнэ́",
+      "приходил; venait de — только что"
+    ],
+    "viens": [
+      "вьэ́̃",
+      "прихожу; je viens de — я только что"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "renseignements",
+      "pronunciation": "ра̃сэньма́̃",
+      "translation": "сведения",
+      "reversePrompt": "Сведения; существительное мужского рода, множественное число.",
+      "reverseAnswer": "renseignements"
+    },
+    {
+      "original": "m’apportiez",
+      "pronunciation": "мапортье́",
+      "translation": "доставили",
+      "reversePrompt": "Доставили бы мне; глагол apporter в сослагательном наклонении, вторая форма множественного числа.",
+      "reverseAnswer": "m’apportiez"
+    },
+    {
+      "original": "ravi",
+      "pronunciation": "рави́",
+      "translation": "довольный",
+      "reversePrompt": "Довольный, в восторге; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "ravi"
+    },
+    {
+      "original": "marché",
+      "pronunciation": "марше́",
+      "translation": "сделка",
+      "reversePrompt": "Сделка, рынок; существительное мужского рода, единственное число.",
+      "reverseAnswer": "marché"
+    },
+    {
+      "original": "conclure",
+      "pronunciation": "ко̃клю́р",
+      "translation": "заключить",
+      "reversePrompt": "Заключить; инфинитив.",
+      "reverseAnswer": "conclure"
+    },
+    {
+      "original": "promit",
+      "pronunciation": "проми́",
+      "translation": "пообещал",
+      "reversePrompt": "Пообещал; глагол promettre в простом прошедшем времени, третье лицо единственного числа.",
+      "reverseAnswer": "promit"
+    },
+    {
+      "original": "assuré",
+      "pronunciation": "асюре́",
+      "translation": "уверенный",
+      "reversePrompt": "Уверенный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "assuré"
+    },
+    {
+      "original": "disséquerez",
+      "pronunciation": "дисекре́",
+      "translation": "будете вскрывать",
+      "reversePrompt": "Будете вскрывать; глагол disséquer в будущем времени, вторая форма множественного числа.",
+      "reverseAnswer": "disséquerez"
+    },
+    {
+      "original": "dépendu",
+      "pronunciation": "депа̃дю́",
+      "translation": "снятый",
+      "reversePrompt": "Снятый с виселицы; причастие прошедшего времени глагола dépendre.",
+      "reverseAnswer": "dépendu"
+    },
+    {
+      "original": "exactement",
+      "pronunciation": "эгзактёма́̃",
+      "translation": "точно",
+      "reversePrompt": "Точно; наречие.",
+      "reverseAnswer": "exactement"
+    }
+  ],
+  "editorialExceptions": []
+}
