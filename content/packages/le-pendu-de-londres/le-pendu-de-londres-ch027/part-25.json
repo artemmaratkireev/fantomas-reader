@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 25,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 14781,
+    "end": 15320
+  },
+  "connectionNotes": [
+    "le condamné.",
+    "Toutefois, comme il s’agit",
+    "que voici,",
+    "et qui vous donnera tous les renseignements nécessaires, pour que vous m’apportiez rapidement d’abord, et ensuite de la façon dont je l’entends, le cadavre que je viens de vous acheter.",
+    "Профессор подчёркивает, что опыты исключительно важны, и потому требует письменного обещания, что Джо не обманет его. Джо соглашается, спрашивая лишь, куда доставить труп. Смит велит поставить подпись, выдаёт обещанные десять фунтов и протягивает вторую записку."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "Toutefois, comme il s’agit",
+      "pronunciation": "ту́туфуа́, ко́м и́ль са́жи",
+      "translation": "Однако, поскольку речь идёт",
+      "explanation": "Toutefois, comme il s’agit — «однако, поскольку речь идёт» (toutefois — «однако»; comme — «так как»; il s’agit de — «речь идёт о»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "d’expériences excessivement importantes,",
+      "pronunciation": "дэксперья́̃с эксэсивма́̃ э̃порта́̃т,",
+      "translation": "о чрезвычайно важных опытах,",
+      "explanation": "D’expériences excessivement importantes — «о чрезвычайно важных опытах» (excessivement — «чрезвычайно»; important — «важный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "j’entends être certain",
+      "pronunciation": "жа̃та́̃ э́тр сэрте́̃",
+      "translation": "я хочу быть уверен,",
+      "explanation": "J’entends être certain — «я намерен быть уверенным» (entendre + инфинитив — «намереваться»; certain — «уверенный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "que vous ne me tromperez pas,",
+      "pronunciation": "кё́ ву́ нё́ мё́ тро̃пре́ па́,",
+      "translation": "что вы меня не обманете,",
+      "explanation": "Que vous ne me tromperez pas — «что вы меня не обманете» (tromper — «обманывать»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "et que vous exécuterez",
+      "pronunciation": "э́ кё́ ву́з эгзекютре́",
+      "translation": "и что вы исполните",
+      "explanation": "Et que vous exécuterez — «и что вы исполните» (exécuter — «исполнять»; будущее время).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "votre promesse, monsieur Lamp.",
+      "pronunciation": "во́тр промэ́с, мёсьё́ ла́мп.",
+      "translation": "своё обещание, господин Лэмп.",
+      "explanation": "Votre promesse, monsieur Lamp — «своё обещание, господин Лэмп» (promesse — «обещание»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "C’est pourquoi,",
+      "pronunciation": "сэ́ пуркуа́,",
+      "translation": "Вот почему,",
+      "explanation": "C’est pourquoi — «вот почему» (pourquoi — «почему»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "si nous tombons d’accord,",
+      "pronunciation": "си́ ну́ то̃бо́̃ дако́р,",
+      "translation": "если мы сойдёмся,",
+      "explanation": "Si nous tombons d’accord — «если мы придём к согласию» (tomber d’accord — «прийти к согласию»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "je vais vous demander",
+      "pronunciation": "жё́ вэ́ ву́ дёма̃де́",
+      "translation": "я попрошу вас",
+      "explanation": "Je vais vous demander — «я попрошу вас» (aller + инфинитив — ближайшее будущее; demander — «просить»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "une promesse écrite.",
+      "pronunciation": "ю́н промэ́с экри́т.",
+      "translation": "дать письменное обещание.",
+      "explanation": "Une promesse écrite — «письменное обещание» (écrit — «письменный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Cela vous va-t-il ?",
+      "pronunciation": "сёла́ ву́ ва́-ти́ль ?",
+      "translation": "Вас это устраивает?",
+      "explanation": "Cela vous va-t-il — «вас это устраивает?» (aller à qqn — «подходить кому-то»; va-t-il — инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "— Monsieur le professeur,",
+      "pronunciation": "мёсьё́ лё́ профэсё́р,",
+      "translation": "— Господин профессор,",
+      "explanation": "Monsieur le professeur — «господин профессор».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "je ne peux pas refuser",
+      "pronunciation": "жё́ нё́ пё́ па́ рёфюзе́",
+      "translation": "я не могу отказаться",
+      "explanation": "Je ne peux pas refuser — «я не могу отказаться» (pouvoir — «мочь»; refuser — «отказывать, отказываться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "une offre aussi intéressante…",
+      "pronunciation": "ю́н о́фр осси́ э̃терэса́̃т…",
+      "translation": "от столь выгодного предложения…",
+      "explanation": "Une offre aussi intéressante — «столь выгодное предложение» (offre — «предложение»; aussi — «так же, столь»; intéressant — «интересный, выгодный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "Où devrai-je livrer le cadavre ?…",
+      "pronunciation": "у́ дёвре́-жё́ ливре́ лё́ када́вр ?…",
+      "translation": "Куда мне доставить труп?…",
+      "explanation": "Où devrai-je livrer le cadavre — «куда мне придётся доставить труп» (devoir — «быть должным»; будущее время; livrer — «доставлять»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "— D’abord, dit le professeur,",
+      "pronunciation": "дабо́р, ди́ лё́ профэсё́р,",
+      "translation": "— Сначала, — сказал профессор,",
+      "explanation": "D’abord, dit le professeur — «сначала, — сказал профессор» (d’abord — «сначала»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "mettez votre signature là.",
+      "pronunciation": "мэте́ во́тр синьяту́р ла́.",
+      "translation": "поставьте здесь свою подпись.",
+      "explanation": "Mettez votre signature là — «поставьте здесь свою подпись» (mettre — «ставить»; signature — «подпись»; повелительное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "Bien, merci…",
+      "pronunciation": "бье́̃, мэрси́…",
+      "translation": "Хорошо, спасибо…",
+      "explanation": "Bien, merci — «хорошо, спасибо».",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "Voici les dix livres promises…",
+      "pronunciation": "вуаси́ лэ́ ди́с ли́вр проми́з…",
+      "translation": "Вот обещанные десять фунтов…",
+      "explanation": "Voici les dix livres promises — «вот десять обещанных фунтов» (voici — «вот»; promis — «обещанный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "Maintenant, lisez",
+      "pronunciation": "ме̃тёна́̃, лизе́",
+      "translation": "Теперь прочтите",
+      "explanation": "Maintenant, lisez — «теперь прочтите» (lire — «читать»; повелительное наклонение).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "cette autre note",
+      "pronunciation": "сэ́т о́тр но́т",
+      "translation": "эту другую записку,",
+      "explanation": "Cette autre note — «эту другую записку» (note — «записка, заметка»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "que voici,",
+      "pronunciation": "кё́ вуаси́,",
+      "translation": "вот эту,",
+      "explanation": "Que voici — «вот эту, что здесь» (que voici — «которую вот»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aussi": [
+      "осси́",
+      "так же, столь"
+    ],
+    "autre": [
+      "о́тр",
+      "другая"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "cela": [
+      "сёла́",
+      "это"
+    ],
+    "certain": [
+      "сэрте́̃",
+      "уверенный"
+    ],
+    "cette": [
+      "сэ́т",
+      "эта"
+    ],
+    "comme": [
+      "ко́м",
+      "как, так как"
+    ],
+    "d'abord": [
+      "дабо́р",
+      "сначала"
+    ],
+    "d'accord": [
+      "дако́р",
+      "de + accord; согласие"
+    ],
+    "d'expériences": [
+      "дэксперья́̃с",
+      "de + expériences; об опытах"
+    ],
+    "demander": [
+      "дёма̃де́",
+      "просить"
+    ],
+    "devrai-je": [
+      "дёвре́-жё́",
+      "должен ли буду я"
+    ],
+    "dit": [
+      "ди́",
+      "сказал"
+    ],
+    "dix": [
+      "ди́с",
+      "десять"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "excessivement": [
+      "эксэсивма́̃",
+      "чрезвычайно"
+    ],
+    "exécuterez": [
+      "эгзекютре́",
+      "исполните"
+    ],
+    "il": [
+      "и́ль",
+      "он; безличное"
+    ],
+    "importantes": [
+      "э̃порта́̃т",
+      "важные"
+    ],
+    "intéressante": [
+      "э̃терэса́̃т",
+      "интересная, выгодная"
+    ],
+    "j'entends": [
+      "жа̃та́̃",
+      "je + entends; я намерен"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "lamp": [
+      "ла́мп",
+      "Лэмп"
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "lisez": [
+      "лизе́",
+      "читайте"
+    ],
+    "livrer": [
+      "ливре́",
+      "доставить"
+    ],
+    "livres": [
+      "ли́вр",
+      "фунты"
+    ],
+    "là": [
+      "ла́",
+      "там, здесь"
+    ],
+    "maintenant": [
+      "ме̃тёна́̃",
+      "теперь"
+    ],
+    "me": [
+      "мё́",
+      "мне, меня"
+    ],
+    "merci": [
+      "мэрси́",
+      "спасибо"
+    ],
+    "mettez": [
+      "мэте́",
+      "поставьте"
+    ],
+    "monsieur": [
+      "мёсьё́",
+      "господин"
+    ],
+    "ne": [
+      "нё́",
+      "не"
+    ],
+    "note": [
+      "но́т",
+      "записка"
+    ],
+    "nous": [
+      "ну́",
+      "мы"
+    ],
+    "offre": [
+      "о́фр",
+      "предложение"
+    ],
+    "où": [
+      "у́",
+      "куда, где"
+    ],
+    "pas": [
+      "па́",
+      "не (отрицание)"
+    ],
+    "peux": [
+      "пё́",
+      "могу"
+    ],
+    "pourquoi": [
+      "пуркуа́",
+      "почему"
+    ],
+    "professeur": [
+      "профэсё́р",
+      "профессор"
+    ],
+    "promesse": [
+      "промэ́с",
+      "обещание"
+    ],
+    "promises": [
+      "проми́з",
+      "обещанные"
+    ],
+    "que": [
+      "кё́",
+      "что; который"
+    ],
+    "refuser": [
+      "рёфюзе́",
+      "отказать, отказаться"
+    ],
+    "s'agit": [
+      "сажи́",
+      "речь идёт (s’agir)"
+    ],
+    "si": [
+      "си́",
+      "если"
+    ],
+    "signature": [
+      "синьяту́р",
+      "подпись"
+    ],
+    "tombons": [
+      "то̃бо́̃",
+      "падаем; tomber d’accord — прийти к согласию"
+    ],
+    "toutefois": [
+      "ту́туфуа́",
+      "однако"
+    ],
+    "tromperez": [
+      "тро̃пре́",
+      "обманете"
+    ],
+    "une": [
+      "ю́н",
+      "артикль жен. р."
+    ],
+    "va-t-il": [
+      "ва́-ти́ль",
+      "подходит ли"
+    ],
+    "vais": [
+      "вэ́",
+      "иду; aller + инфинитив — ближайшее будущее"
+    ],
+    "voici": [
+      "вуаси́",
+      "вот"
+    ],
+    "votre": [
+      "во́тр",
+      "ваш"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "écrite": [
+      "экри́т",
+      "письменная"
+    ],
+    "être": [
+      "э́тр",
+      "быть"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "excessivement",
+      "pronunciation": "эксэсивма́̃",
+      "translation": "чрезвычайно",
+      "reversePrompt": "Чрезвычайно; наречие.",
+      "reverseAnswer": "excessivement"
+    },
+    {
+      "original": "tromperez",
+      "pronunciation": "тро̃пре́",
+      "translation": "обманете",
+      "reversePrompt": "Обманете; глагол tromper в будущем времени, вторая форма множественного числа.",
+      "reverseAnswer": "tromperez"
+    },
+    {
+      "original": "exécuterez",
+      "pronunciation": "эгзекютре́",
+      "translation": "исполните",
+      "reversePrompt": "Исполните; глагол exécuter в будущем времени, вторая форма множественного числа.",
+      "reverseAnswer": "exécuterez"
+    },
+    {
+      "original": "promesse",
+      "pronunciation": "промэ́с",
+      "translation": "обещание",
+      "reversePrompt": "Обещание; существительное женского рода, единственное число.",
+      "reverseAnswer": "promesse"
+    },
+    {
+      "original": "tombons",
+      "pronunciation": "то̃бо́̃",
+      "translation": "падаем",
+      "reversePrompt": "Падаем; глагол tomber в настоящем времени, первое лицо множественного числа.",
+      "reverseAnswer": "tombons"
+    },
+    {
+      "original": "écrite",
+      "pronunciation": "экри́т",
+      "translation": "письменная",
+      "reversePrompt": "Письменная; прилагательное женского рода, единственное число.",
+      "reverseAnswer": "écrite"
+    },
+    {
+      "original": "refuser",
+      "pronunciation": "рёфюзе́",
+      "translation": "отказаться",
+      "reversePrompt": "Отказываться; инфинитив.",
+      "reverseAnswer": "refuser"
+    },
+    {
+      "original": "offre",
+      "pronunciation": "о́фр",
+      "translation": "предложение",
+      "reversePrompt": "Предложение; существительное женского рода, единственное число.",
+      "reverseAnswer": "offre"
+    },
+    {
+      "original": "signature",
+      "pronunciation": "синьяту́р",
+      "translation": "подпись",
+      "reversePrompt": "Подпись; существительное женского рода, единственное число.",
+      "reverseAnswer": "signature"
+    },
+    {
+      "original": "promises",
+      "pronunciation": "проми́з",
+      "translation": "обещанные",
+      "reversePrompt": "Обещанные; причастие женского рода, множественное число, глагола promettre.",
+      "reverseAnswer": "promises"
+    }
+  ],
+  "editorialExceptions": []
+}
