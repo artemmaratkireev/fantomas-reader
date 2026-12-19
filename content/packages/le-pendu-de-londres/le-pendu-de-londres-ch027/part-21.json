@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 21,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 12440,
+    "end": 13029
+  },
+  "connectionNotes": [
+    "dans leur cellule,",
+    "ainsi encore",
+    "pratique.",
+    "Une seule exception existe à l’interdiction des dissections, la loi autorise expressément l’étude des cadavres de suppliciés.",
+    "Рассказчик продолжает объяснять английский обычай: палач может распоряжаться телом казнённого, часто перепродаёт его семье, а иногда врачам для научных опытов. Английский закон строже французского и вообще запрещает вскрытие человеческого тела, так что врачи в Англии могут получить диплом, не практикуя анатомию."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "ainsi encore",
+      "pronunciation": "эси́ а̃ко́р",
+      "translation": "а также",
+      "explanation": "Ainsi encore — «а также, равно как» (ainsi — «так»; encore — «ещё»; продолжает перечисление прав палача).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "qu’il peut disposer",
+      "pronunciation": "ки́ль пё́ диспозе́",
+      "translation": "что он может распоряжаться",
+      "explanation": "Qu’il peut disposer — «что он может распоряжаться» (pouvoir + инфинитив; disposer de — «располагать, распоряжаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "de leur corps,",
+      "pronunciation": "дё́ лё́р ко́р,",
+      "translation": "их телом,",
+      "explanation": "De leur corps — «их телом» (corps — «тело»; leur — «их»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "qu’il revend souvent",
+      "pronunciation": "ки́ль рёва́̃ сува́̃",
+      "translation": "которое он часто перепродаёт",
+      "explanation": "Qu’il revend souvent — «которое он часто перепродаёт» (revendre — «перепродавать»; souvent — «часто»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "aux familles,",
+      "pronunciation": "о́ фами́й,",
+      "translation": "семьям,",
+      "explanation": "Aux familles — «семьям» (aux = à + les; famille — «семья»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et parfois encore",
+      "pronunciation": "э́ парфуа́ а̃ко́р",
+      "translation": "а иногда и",
+      "explanation": "Et parfois encore — «а иногда ещё и» (parfois — «иногда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "à certains médecins",
+      "pronunciation": "а́ сэрте́̃ медсэ́̃",
+      "translation": "некоторым врачам,",
+      "explanation": "À certains médecins — «некоторым врачам» (certain — «некоторый»; médecin — «врач»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "désireux de se livrer",
+      "pronunciation": "дезирё́ дё́ сё́ ливре́",
+      "translation": "жаждущим предаться",
+      "explanation": "Désireux de se livrer — «желающим предаться» (désireux de — «желающий»; se livrer à — «предаваться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "à des expériences scientifiques",
+      "pronunciation": "а́ дэ́з эксперья́̃с сья̃тифи́к",
+      "translation": "научным опытам",
+      "explanation": "À des expériences scientifiques — «научным опытам» (expérience — «опыт»; scientifique — «научный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "sur le cadavre des suppliciés.",
+      "pronunciation": "сю́р лё́ када́вр дэ́ сюплисье́.",
+      "translation": "на трупах казнённых.",
+      "explanation": "Sur le cadavre des suppliciés — «на трупе казнённых» (supplicié — «казнённый, подвергнутый казни»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Plus sévère que la loi française,",
+      "pronunciation": "плю́ севэ́р кё́ ла́ луа́ фра̃сэ́з,",
+      "translation": "Более строгий, чем французский закон,",
+      "explanation": "Plus sévère que la loi française — «строже французского закона» (plus… que — сравнительная степень; sévère — «строгий»; loi — «закон»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "peut-être moins inspirée",
+      "pronunciation": "пёт-э́тр муэ́̃ э̃спире́",
+      "translation": "возможно, менее проникнутый",
+      "explanation": "Peut-être moins inspirée — «возможно, менее проникнутый» (peut-être — «возможно»; moins — «менее»; inspiré — «вдохновлённый»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "des intérêts sacrés de la Science,",
+      "pronunciation": "дэ́з э̃терэ́ сакрэ́ дё́ ла́ сья́̃с,",
+      "translation": "священными интересами Науки,",
+      "explanation": "Des intérêts sacrés de la Science — «священными интересами Науки» (intérêt — «интерес»; sacré — «священный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "la loi anglaise interdit,",
+      "pronunciation": "ла́ луа́ а̃глэ́з э̃тэрди́,",
+      "translation": "английский закон запрещает,",
+      "explanation": "La loi anglaise interdit — «английский закон запрещает» (interdire — «запрещать»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "en effet, de façon générale,",
+      "pronunciation": "а́̃ нэфэ́, дё́ фасо́̃ женера́ль,",
+      "translation": "в самом деле, как правило,",
+      "explanation": "En effet, de façon générale — «в самом деле, в целом» (en effet — «действительно»; de façon générale — «вообще, в общем»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "la dissection du corps humain.",
+      "pronunciation": "ла́ дисэксьо́̃ дю́ ко́р юме́̃.",
+      "translation": "вскрытие человеческого тела.",
+      "explanation": "La dissection du corps humain — «вскрытие человеческого тела» (dissection — «вскрытие, препарирование»; humain — «человеческий»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "C’est ainsi que le titre",
+      "pronunciation": "сэ́т эси́ кё́ лё́ ти́тр",
+      "translation": "Так, звание",
+      "explanation": "C’est ainsi que le titre — «именно так звание» (c’est ainsi que — «вот почему, так»; titre — «звание, титул»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "et le diplôme du docteur en médecine",
+      "pronunciation": "э́ лё́ дипло́м дю́ докте́р а̃ медси́н",
+      "translation": "и диплом доктора медицины",
+      "explanation": "Et le diplôme du docteur en médecine — «и диплом доктора медицины» (diplôme — «диплом»; docteur en médecine — «доктор медицины»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "peuvent fort bien, en Angleterre,",
+      "pronunciation": "пё́в фо́р бье́̃, а̃ а̃глётэ́р,",
+      "translation": "вполне могут в Англии",
+      "explanation": "Peuvent fort bien, en Angleterre — «вполне могут в Англии» (fort bien — «вполне»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "s’obtenir sans que jamais",
+      "pronunciation": "собтёни́р са́̃ кё́ жамэ́",
+      "translation": "быть получены, причём никогда",
+      "explanation": "S’obtenir sans que jamais — «получаться, без того чтобы когда-либо» (s’obtenir — «получаться»; sans que + сослагательное — «без того чтобы»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "les candidats aient eu l’occasion",
+      "pronunciation": "лэ́ ка̃дида́ э́ ю́ локазьо́̃",
+      "translation": "соискатели имели случай",
+      "explanation": "Les candidats aient eu l’occasion — «соискатели имели случай» (candidat — «соискатель»; aient eu — сослагательное perfect от avoir; occasion — «случай»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "de se livrer à des travaux d’anatomie pratique.",
+      "pronunciation": "дё́ сё́ ливре́ а́ дэ́ трава́ данатоми́ прати́к.",
+      "translation": "предаться работам по практической анатомии.",
+      "explanation": "De se livrer à des travaux d’anatomie pratique — «предаться работам по практической анатомии» (travail, travaux — «работа, работы»; anatomie — «анатомия»; pratique — «практический»).",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "aient": [
+      "э́",
+      "имели бы (сослагательное avoir)"
+    ],
+    "ainsi": [
+      "эси́",
+      "так; c’est ainsi que — вот почему"
+    ],
+    "anglaise": [
+      "а̃глэ́з",
+      "английская"
+    ],
+    "angleterre": [
+      "а̃глётэ́р",
+      "Англия"
+    ],
+    "aux": [
+      "о́",
+      "à + les; к, для"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо; fort bien — вполне"
+    ],
+    "c'est": [
+      "сэ́",
+      "это есть"
+    ],
+    "cadavre": [
+      "када́вр",
+      "труп"
+    ],
+    "candidats": [
+      "ка̃дида́",
+      "соискатели"
+    ],
+    "certains": [
+      "сэрте́̃",
+      "некоторые"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "d'anatomie": [
+      "данатоми́",
+      "de + anatomie; анатомии"
+    ],
+    "de": [
+      "дё́",
+      "из, от, о"
+    ],
+    "des": [
+      "дэ́",
+      "артикль мн. ч.; de + les"
+    ],
+    "diplôme": [
+      "дипло́м",
+      "диплом"
+    ],
+    "disposer": [
+      "диспозе́",
+      "располагать, распоряжаться"
+    ],
+    "dissection": [
+      "дисэксьо́̃",
+      "вскрытие, препарирование"
+    ],
+    "docteur": [
+      "докте́р",
+      "доктор"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из, от"
+    ],
+    "désireux": [
+      "дезирё́",
+      "желающие"
+    ],
+    "effet": [
+      "эфэ́",
+      "действие; en effet — в самом деле"
+    ],
+    "en": [
+      "а́̃",
+      "в; en effet — в самом деле"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё, также"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "eu": [
+      "ю́",
+      "имел (причастие avoir)"
+    ],
+    "expériences": [
+      "эксперья́̃с",
+      "опыты"
+    ],
+    "familles": [
+      "фами́й",
+      "семьи"
+    ],
+    "façon": [
+      "фасо́̃",
+      "способ; de façon générale — вообще"
+    ],
+    "fort": [
+      "фо́р",
+      "очень, вполне"
+    ],
+    "française": [
+      "фра̃сэ́з",
+      "французская"
+    ],
+    "générale": [
+      "женера́ль",
+      "общая"
+    ],
+    "humain": [
+      "юме́̃",
+      "человеческий"
+    ],
+    "inspirée": [
+      "э̃спире́",
+      "вдохновлённая"
+    ],
+    "interdit": [
+      "э̃тэрди́",
+      "запрещает"
+    ],
+    "intérêts": [
+      "э̃терэ́",
+      "интересы"
+    ],
+    "jamais": [
+      "жамэ́",
+      "никогда, когда-либо"
+    ],
+    "l'occasion": [
+      "локазьо́̃",
+      "le + occasion; случай"
+    ],
+    "la": [
+      "ла́",
+      "артикль жен. р."
+    ],
+    "le": [
+      "лё́",
+      "артикль муж. р."
+    ],
+    "les": [
+      "лэ́",
+      "артикль мн. ч."
+    ],
+    "leur": [
+      "лё́р",
+      "их"
+    ],
+    "livrer": [
+      "ливре́",
+      "предаваться; передавать"
+    ],
+    "loi": [
+      "луа́",
+      "закон"
+    ],
+    "moins": [
+      "муэ́̃",
+      "менее"
+    ],
+    "médecine": [
+      "медси́н",
+      "медицина"
+    ],
+    "médecins": [
+      "медсэ́̃",
+      "врачи"
+    ],
+    "parfois": [
+      "парфуа́",
+      "иногда"
+    ],
+    "peut": [
+      "пё́",
+      "может"
+    ],
+    "peut-être": [
+      "пёт-э́тр",
+      "возможно"
+    ],
+    "peuvent": [
+      "пё́в",
+      "могут"
+    ],
+    "plus": [
+      "плю́",
+      "более"
+    ],
+    "pratique": [
+      "прати́к",
+      "практический"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il; который он"
+    ],
+    "que": [
+      "кё́",
+      "чем; что"
+    ],
+    "revend": [
+      "рёва́̃",
+      "перепродаёт"
+    ],
+    "s'obtenir": [
+      "собтёни́р",
+      "получаться, быть полученным"
+    ],
+    "sacrés": [
+      "сакрэ́",
+      "священные"
+    ],
+    "sans": [
+      "са́̃",
+      "без"
+    ],
+    "science": [
+      "сья́̃с",
+      "наука"
+    ],
+    "scientifiques": [
+      "сья̃тифи́к",
+      "научные"
+    ],
+    "se": [
+      "сё́",
+      "себя; se livrer à — предаваться"
+    ],
+    "souvent": [
+      "сува́̃",
+      "часто"
+    ],
+    "suppliciés": [
+      "сюплисье́",
+      "казнённые"
+    ],
+    "sur": [
+      "сю́р",
+      "на"
+    ],
+    "sévère": [
+      "севэ́р",
+      "строгий"
+    ],
+    "titre": [
+      "ти́тр",
+      "звание, титул"
+    ],
+    "travaux": [
+      "трава́",
+      "работы"
+    ],
+    "à": [
+      "а́",
+      "к, в"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "disposer",
+      "pronunciation": "диспозе́",
+      "translation": "распоряжаться",
+      "reversePrompt": "Располагать, распоряжаться; инфинитив.",
+      "reverseAnswer": "disposer"
+    },
+    {
+      "original": "revend",
+      "pronunciation": "рёва́̃",
+      "translation": "перепродаёт",
+      "reversePrompt": "Перепродаёт; глагол revendre в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "revend"
+    },
+    {
+      "original": "désireux",
+      "pronunciation": "дезирё́",
+      "translation": "жаждущие",
+      "reversePrompt": "Желающий; прилагательное мужского рода, множественное число.",
+      "reverseAnswer": "désireux"
+    },
+    {
+      "original": "suppliciés",
+      "pronunciation": "сюплисье́",
+      "translation": "казнённые",
+      "reversePrompt": "Казнённые; существительное мужского рода, множественное число.",
+      "reverseAnswer": "suppliciés"
+    },
+    {
+      "original": "sévère",
+      "pronunciation": "севэ́р",
+      "translation": "строгий",
+      "reversePrompt": "Строгий; прилагательное мужского и женского рода, единственное число.",
+      "reverseAnswer": "sévère"
+    },
+    {
+      "original": "interdit",
+      "pronunciation": "э̃тэрди́",
+      "translation": "запрещает",
+      "reversePrompt": "Запрещает; глагол interdire в настоящем времени, третье лицо единственного числа.",
+      "reverseAnswer": "interdit"
+    },
+    {
+      "original": "dissection",
+      "pronunciation": "дисэксьо́̃",
+      "translation": "вскрытие",
+      "reversePrompt": "Вскрытие, препарирование; существительное женского рода, единственное число.",
+      "reverseAnswer": "dissection"
+    },
+    {
+      "original": "diplôme",
+      "pronunciation": "дипло́м",
+      "translation": "диплом",
+      "reversePrompt": "Диплом; существительное мужского рода, единственное число.",
+      "reverseAnswer": "diplôme"
+    },
+    {
+      "original": "candidats",
+      "pronunciation": "ка̃дида́",
+      "translation": "соискатели",
+      "reversePrompt": "Соискатели; существительное мужского рода, множественное число.",
+      "reverseAnswer": "candidats"
+    },
+    {
+      "original": "d’anatomie",
+      "pronunciation": "данатоми́",
+      "translation": "анатомии",
+      "reversePrompt": "Анатомии; существительное женского рода с предлогом de.",
+      "reverseAnswer": "d’anatomie"
+    }
+  ],
+  "editorialExceptions": []
+}
