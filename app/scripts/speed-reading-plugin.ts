@@ -13,6 +13,7 @@ const chapters = [
   { number: 25, file: '25-le-triomphe-de-juve.fr.md' },
   { number: 26, file: '26-justiciere-et-complice.fr.md' },
   { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
+  { number: 28, file: '28-lexecution.fr.md' },
 ]
 
 // Russian translations for the translation speed-reading mode: content/translations/<book>/ru/<file>.
