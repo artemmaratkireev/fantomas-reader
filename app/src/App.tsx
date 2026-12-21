@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import books from 'virtual:library-toc'
 import { publishedChapterIds } from './lib/releasedContent'
-import { speedAssetFor } from './lib/speedAssets'
+import { speedAssetFor, speedTranslationAssetFor } from './lib/speedAssets'
 import Navigator from './components/Navigator'
 import SpeedReader from './components/SpeedReader'
 
@@ -9,7 +9,7 @@ type Route =
   | { kind: 'welcome' }
   | { kind: 'catalog' }
   | { kind: 'book'; bookId: string }
-  | { kind: 'speed'; bookId: string; chapterId: string }
+  | { kind: 'speed'; bookId: string; chapterId: string; translation: boolean }
   | { kind: 'navigator'; bookId: string; chapterId: string; partNumber: number }
 
 function parseHash(rawHash: string): Route {
@@ -21,7 +21,8 @@ function parseHash(rawHash: string): Route {
   if (parts.length === 1) return { kind: 'book', bookId }
   if (parts.length >= 3 && parts[1] === 'chapters') {
     const chapterId = decodeURIComponent(parts[2] ?? '')
-    if (parts.length === 4 && parts[3] === 'speed') return { kind: 'speed', bookId, chapterId }
+    if (parts.length === 4 && parts[3] === 'speed') return { kind: 'speed', bookId, chapterId, translation: false }
+    if (parts.length === 4 && parts[3] === 'speed-ru') return { kind: 'speed', bookId, chapterId, translation: true }
     if (parts.length === 3) return { kind: 'navigator', bookId, chapterId, partNumber: 1 }
     if (parts.length === 5 && parts[3] === 'parts') {
       const partNumber = /^\d+$/.test(parts[4]) ? Number(parts[4]) : NaN
@@ -67,16 +68,20 @@ export default function App() {
 
   if (route.kind === 'speed') {
     const chapter = book?.chapters.find((item) => item.id === route.chapterId)
-    const speedAsset = chapter ? speedAssetFor(book?.id, chapter.id) : undefined
+    const speedAsset = chapter
+      ? route.translation ? speedTranslationAssetFor(book?.id, chapter.id) : speedAssetFor(book?.id, chapter.id)
+      : undefined
     // Speed reading is available when it has its own asset; Navigator publication is not required.
-    const available = chapter && (speedAsset !== undefined || publishedChapterIds.has(chapter.id))
+    // The translation mode requires its own translation asset.
+    const available = chapter && (speedAsset !== undefined || (!route.translation && publishedChapterIds.has(chapter.id)))
+    const modeLabel = route.translation ? 'Скорочтение: перевод' : 'Скорочтение'
     return (
       <main className="catalog" style={{ minHeight: '100dvh', boxSizing: 'border-box', background: '#111', color: '#fff' }}>
         <a className="back" href={book ? `#books/${encodeURIComponent(book.id)}` : '#books'}>К оглавлению</a>
-        <h1 ref={heading} tabIndex={-1} style={{ overflowWrap: 'anywhere' }}>{available ? 'Скорочтение' : 'Глава не найдена'}</h1>
+        <h1 ref={heading} tabIndex={-1} style={{ overflowWrap: 'anywhere' }}>{available ? modeLabel : 'Глава не найдена'}</h1>
         {available ? speedAsset
-          ? <SpeedReader key={chapter.id} title={chapter.title} asset={speedAsset} />
-          : <div role="region" aria-label={`Скорочтение — ${chapter.title}`} data-testid="speed-reading-frame" style={{ border: '1px solid #fff', background: '#111', width: '100%', minHeight: '60dvh', boxSizing: 'border-box' }} />
+          ? <SpeedReader key={`${chapter.id}${route.translation ? '-ru' : ''}`} title={chapter.title} asset={speedAsset} lang={route.translation ? 'ru' : 'fr'} label={modeLabel} />
+          : <div role="region" aria-label={`${modeLabel} — ${chapter.title}`} data-testid="speed-reading-frame" style={{ border: '1px solid #fff', background: '#111', width: '100%', minHeight: '60dvh', boxSizing: 'border-box' }} />
           : <p>Эта глава пока недоступна.</p>}
       </main>
     )
@@ -105,6 +110,7 @@ export default function App() {
             const base = `#books/${encodeURIComponent(book.id)}/chapters/${encodeURIComponent(chapter.id)}`
             const hasNavigator = publishedChapterIds.has(chapter.id)
             const hasSpeed = speedAssetFor(book.id, chapter.id) !== undefined
+            const hasTranslation = speedTranslationAssetFor(book.id, chapter.id) !== undefined
             return <li key={chapter.id} style={{ overflowWrap: 'anywhere' }}>
               {hasNavigator || hasSpeed ? <>
                 <a href={hasNavigator ? `${base}/parts/1` : `${base}/speed`} aria-expanded={open} aria-controls={`modes-${chapter.id}`}
@@ -125,6 +131,7 @@ export default function App() {
                   }} style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', padding: '12px 0' }}>
                   {hasNavigator && <a href={`${base}/parts/1`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Навигатор</a>}
                   <a href={`${base}/speed`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Скорочтение</a>
+                  {hasTranslation && <a href={`${base}/speed-ru`} style={{ border: '1px solid currentColor', padding: '10px 16px', borderRadius: '6px' }}>Скорочтение: перевод</a>}
                 </div>}
               </> : chapter.title}
             </li>

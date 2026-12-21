@@ -15,12 +15,24 @@ const chapters = [
   { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
 ]
 
+// Russian translations for the translation speed-reading mode: content/translations/<book>/ru/<file>.
+const translations = [
+  { number: 27, file: '27-les-petits-benefices-du-bourreau.ru.md' },
+]
+
 export function speedReading(root: string): Plugin {
-  const entries = chapters.map(({ number, file }) => ({
-    number,
-    source: resolve(root, 'content/books/le-pendu-de-londres/chapters', file),
-    asset: `speed/chapter${number}.json`,
-  }))
+  const entries = [
+    ...chapters.map(({ number, file }) => ({
+      number,
+      source: resolve(root, 'content/books/le-pendu-de-londres/chapters', file),
+      asset: `speed/chapter${number}.json`,
+    })),
+    ...translations.map(({ number, file }) => ({
+      number,
+      source: resolve(root, 'content/translations/le-pendu-de-londres/ru', file),
+      asset: `speed/chapter${number}-ru.json`,
+    })),
+  ]
   const payload = (entry: (typeof entries)[number]) => {
     const markdown = readFileSync(entry.source, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n')
     const body = markdown.replace(/^##[^\n]*\n+/, '')

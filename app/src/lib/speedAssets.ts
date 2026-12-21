@@ -11,6 +11,11 @@ const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch027': 'chapter27',
 }
 
+// Russian translation assets (speed/<asset>.json) for the translation speed-reading mode.
+const translationAssets: Readonly<Record<string, string>> = {
+  'le-pendu-de-londres-ch027': 'chapter27-ru',
+}
+
 export const speedBookId = 'le-pendu-de-londres'
 
 // Speed reading depends only on this map and the chapter's French source file,
@@ -19,4 +24,9 @@ export function speedAssetFor(bookId: string | undefined, chapterId: string): st
   return bookId === speedBookId ? speedAssets[chapterId] : undefined
 }
 
+export function speedTranslationAssetFor(bookId: string | undefined, chapterId: string): string | undefined {
+  return bookId === speedBookId ? translationAssets[chapterId] : undefined
+}
+
 export const speedChapterIds: readonly string[] = Object.keys(speedAssets)
+export const speedTranslationChapterIds: readonly string[] = Object.keys(translationAssets)

@@ -13,7 +13,7 @@ function slices(paragraphs: Paragraph[], range: PageRange) {
   })
 }
 
-export default function SpeedReader({ title, asset }: { title: string; asset: string }) {
+export default function SpeedReader({ title, asset, lang = 'fr', label = 'Скорочтение' }: { title: string; asset: string; lang?: string; label?: string }) {
   const [text, setText] = useState<string[] | null>(null)
   const [error, setError] = useState('')
   const [retry, setRetry] = useState(0)
@@ -243,8 +243,8 @@ export default function SpeedReader({ title, asset }: { title: string; asset: st
     </div>
     {error && <p role="alert">{error} <button onClick={() => setRetry((value) => value + 1)}>Повторить загрузку</button></p>}
     {layoutError && <p role="alert">{layoutError}</p>}
-    <div ref={frame} className="speed-frame" role="region" aria-label={`Скорочтение — ${title}`} data-testid="speed-reading-frame" style={{ fontSize }}>
-      <div className="speed-inside" lang="fr">
+    <div ref={frame} className="speed-frame" role="region" aria-label={`${label} — ${title}`} data-testid="speed-reading-frame" style={{ fontSize }}>
+      <div className="speed-inside" lang={lang}>
         <div ref={visiblePage} className="speed-page" data-testid="speed-page" data-start={current?.start} data-end={current?.end} data-line-count={lines.length}>
           {renderContent()}
         </div>
