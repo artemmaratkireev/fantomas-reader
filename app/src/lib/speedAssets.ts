@@ -8,6 +8,7 @@ const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch024': 'chapter24',
   'le-pendu-de-londres-ch025': 'chapter25',
   'le-pendu-de-londres-ch026': 'chapter26',
+  'le-pendu-de-londres-ch027': 'chapter27',
 }
 
 export const speedBookId = 'le-pendu-de-londres'

@@ -12,6 +12,7 @@ const chapters = [
   { number: 24, file: '24-la-capture-de-beaumome.fr.md' },
   { number: 25, file: '25-le-triomphe-de-juve.fr.md' },
   { number: 26, file: '26-justiciere-et-complice.fr.md' },
+  { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
 ]
 
 export function speedReading(root: string): Plugin {
