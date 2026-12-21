@@ -39,9 +39,11 @@ const books: SpeedBook[] = [
     assetPrefix: 'fille-chapter',
     chapters: [
       { number: 1, file: '01-la-tete-de-mort.fr.md' },
+      { number: 2, file: '02-un-vol-mysterieux.fr.md' },
     ],
     translations: [
       { number: 1, file: '01-la-tete-de-mort.ru.md' },
+      { number: 2, file: '02-un-vol-mysterieux.ru.md' },
     ],
   },
 ]
