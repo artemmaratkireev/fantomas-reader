@@ -21,6 +21,7 @@ const chapters = [
 const translations = [
   { number: 27, file: '27-les-petits-benefices-du-bourreau.ru.md' },
   { number: 28, file: '28-lexecution.ru.md' },
+  { number: 29, file: '29-est-il-mort.ru.md' },
 ]
 
 export function speedReading(root: string): Plugin {
