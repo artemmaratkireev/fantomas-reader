@@ -15,6 +15,7 @@ const speedAssets: Readonly<Record<string, string>> = {
 // Russian translation assets (speed/<asset>.json) for the translation speed-reading mode.
 const translationAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch027': 'chapter27-ru',
+  'le-pendu-de-londres-ch028': 'chapter28-ru',
 }
 
 export const speedBookId = 'le-pendu-de-londres'

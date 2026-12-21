@@ -19,6 +19,7 @@ const chapters = [
 // Russian translations for the translation speed-reading mode: content/translations/<book>/ru/<file>.
 const translations = [
   { number: 27, file: '27-les-petits-benefices-du-bourreau.ru.md' },
+  { number: 28, file: '28-lexecution.ru.md' },
 ]
 
 export function speedReading(root: string): Plugin {
