@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/split-la-fille.yml'
-      - 'content/books/la-fille-de-fantomas/source/la-fille-de-fantomas.fr.md'
+      - 'content/books/la-fille-de-fantomas/source/*.docx'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,24 +14,41 @@ concurrency:
 jobs:
   split:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Split and verify source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx
+      - name: Convert docx to markdown, split and verify
         shell: python
         run: |
           import hashlib, pathlib, re, sys, unicodedata
+          import docx
           root = pathlib.Path('content/books/la-fille-de-fantomas')
-          source = root / 'source/la-fille-de-fantomas.fr.md'
-          if not source.exists():
-              print('Source file is not uploaded yet; nothing to split.')
+          docs = sorted((root / 'source').glob('*.docx'))
+          if not docs:
+              print('Source docx is not uploaded yet; nothing to do.')
               sys.exit(0)
-          data = source.read_bytes()
-          blob = b'blob ' + str(len(data)).encode() + b'\0' + data
-          assert hashlib.sha1(blob).hexdigest() == 'e541c49f0e1cedb552faf098fb5460c849a535e1', 'Source changed; review required'
-          text = data.decode('utf-8')
+          assert len(docs) == 1, 'Expected exactly one source docx'
+          raw = docs[0].read_bytes()
+          blob = b'blob ' + str(len(raw)).encode() + b'\0' + raw
+          assert hashlib.sha1(blob).hexdigest() == 'e92b7137624b2c05776e803439e05623c032677d', 'Source docx changed; review required'
+          items = [(p.style.name, p.text) for p in docx.Document(str(docs[0])).paragraphs]
+          start = next(i for i, (s, t) in enumerate(items) if s == 'Heading 1' and re.match(r'1\s+–', t))
+          body = []
+          for s, t in items[start:]:
+              t = t.strip()
+              if not t:
+                  continue
+              body.append('## ' + t if s == 'Heading 1' else t)
+          text = '# LA FILLE DE FÂNTOMAS\n\nPierre Souvestre et Marcel Allain\n\nArthème Fayard 1911\n\n'.replace('FÂNTOMAS', 'FANTÔMAS') + '\n\n'.join(body) + '\n'
+          data = text.encode('utf-8')
+          md_blob = b'blob ' + str(len(data)).encode() + b'\0' + data
+          assert hashlib.sha1(md_blob).hexdigest() == 'e541c49f0e1cedb552faf098fb5460c849a535e1', 'Converted markdown differs from the reviewed version'
           matches = list(re.finditer(r'^##[ \t]+(\d+)[ \t]+[–—-][ \t]+([^\r\n]+)', text, re.M))
           assert [int(m[1]) for m in matches] == list(range(1, 31)), 'Expected exactly 30 ordered chapter headings'
           parts = [text[m.start():matches[i+1].start() if i+1 < len(matches) else len(text)] for i, m in enumerate(matches)]
@@ -44,37 +61,41 @@ jobs:
               name = f'{int(m[1]):02d}-{slug}.fr.md'
               assert name not in files
               files[name] = part.encode('utf-8')
+          md = root / 'source/la-fille-de-fantomas.fr.md'
+          if md.exists():
+              assert md.read_bytes() == data, 'Existing source markdown differs; refusing overwrite'
+          else:
+              md.write_bytes(data)
           target = root / 'chapters'
           if target.exists():
               assert {p.name for p in target.iterdir()} == set(files), 'Unexpected existing chapter files'
-              assert all((target / n).read_bytes() == body for n, body in files.items()), 'Existing chapters differ; refusing overwrite'
+              assert all((target / n).read_bytes() == b for n, b in files.items()), 'Existing chapters differ; refusing overwrite'
           else:
               target.mkdir()
-              for name, body in files.items():
-                  (target / name).write_bytes(body)
-          assert source.read_bytes() == data
+              for name, b in files.items():
+                  (target / name).write_bytes(b)
           assert b''.join((target / n).read_bytes() for n in sorted(files)) == text[matches[0].start():].encode('utf-8')
-          print(f'Verified {len(files)} chapters; source unchanged')
-      - name: Commit chapter files only
+          print(f'Verified source markdown and {len(files)} chapters')
+      - name: Commit source markdown and chapter files only
         shell: bash
         run: |
           set -euo pipefail
-          if ! ls content/books/la-fille-de-fantomas/chapters/*.fr.md >/dev/null 2>&1; then
-            echo 'No chapter files generated; nothing to commit.'
+          if [ ! -f content/books/la-fille-de-fantomas/source/la-fille-de-fantomas.fr.md ]; then
+            echo 'Nothing generated; nothing to commit.'
             exit 0
           fi
-          git add -- content/books/la-fille-de-fantomas/chapters/*.fr.md
+          git add -- content/books/la-fille-de-fantomas/source/la-fille-de-fantomas.fr.md content/books/la-fille-de-fantomas/chapters/*.fr.md
           if git diff --cached --quiet; then
-            echo 'Chapter files already match; no commit needed.'
+            echo 'Files already match; no commit needed.'
             exit 0
           fi
           git diff --cached --name-only | while IFS= read -r path; do
             case "$path" in
-              content/books/la-fille-de-fantomas/chapters/*.fr.md) ;;
+              content/books/la-fille-de-fantomas/source/la-fille-de-fantomas.fr.md|content/books/la-fille-de-fantomas/chapters/*.fr.md) ;;
               *) echo "Unexpected staged file: $path"; exit 1 ;;
             esac
           done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'content: split La Fille de Fantomas into 30 French chapters'
+          git commit -m 'content: add La Fille de Fantomas markdown source and 30 French chapters'
           git push origin HEAD:main
