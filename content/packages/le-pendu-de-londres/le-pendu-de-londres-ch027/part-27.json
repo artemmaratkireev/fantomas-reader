@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "bookId": "le-pendu-de-londres",
+  "chapterId": "le-pendu-de-londres-ch027",
+  "partNumber": 27,
+  "source": {
+    "path": "books/le-pendu-de-londres/chapters/27-les-petits-benefices-du-bourreau.fr.md",
+    "sha256": "4c0df65141c0c7822755ceaca6164312fe4e7eea5fa3d64f69cc1b7d518708eb",
+    "start": 15921,
+    "end": 16329
+  },
+  "connectionNotes": [
+    "exactement ainsi que vous me le demandez…",
+    "— Bien, bien mon ami",
+    "en vie…",
+    "End of chapter",
+    "Профессор, довольный сделкой, говорит, что доверяет Джо, раз платит вперёд, и спешит домой устраивать лабораторию. Рассказчик завершает главу: каким был бы ужас несчастного Гаррика, размышлявшего в то утро в камере, если бы он знал, сколько желающих спорят за его тело, пока он ещё жив."
+  ],
+  "fragments": [
+    {
+      "index": 1,
+      "original": "— Bien, bien mon ami,",
+      "pronunciation": "бье́̃, бье́̃ мо́̃н ами́,",
+      "translation": "— Хорошо, хорошо, друг мой,",
+      "explanation": "Bien, bien mon ami — «хорошо, хорошо, друг мой» (bien — «хорошо»; ami — «друг»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 2,
+      "original": "dit-il,",
+      "pronunciation": "ди́-ти́ль,",
+      "translation": "— сказал он, —",
+      "explanation": "Dit-il — «сказал он» (инверсия с -t-).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 3,
+      "original": "j’ai confiance en vous",
+      "pronunciation": "жэ́ ко̃фья́̃с а́̃ ву́",
+      "translation": "я вам доверяю,",
+      "explanation": "J’ai confiance en vous — «я вам доверяю» (avoir confiance en — «доверять»; confiance — «доверие»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 4,
+      "original": "puisque, vous le voyez,",
+      "pronunciation": "пюи́ск, ву́ лё́ вуайе́,",
+      "translation": "раз уж, как вы видите,",
+      "explanation": "Puisque, vous le voyez — «раз уж, как вы видите» (puisque — «поскольку»; voir — «видеть»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 5,
+      "original": "je paye d’avance,",
+      "pronunciation": "жё́ пэ́ дава́̃с,",
+      "translation": "я плачу вперёд,",
+      "explanation": "Je paye d’avance — «я плачу вперёд» (payer — «платить»; d’avance — «заранее»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 6,
+      "original": "et maintenant",
+      "pronunciation": "э́ ме̃тёна́̃",
+      "translation": "а теперь",
+      "explanation": "Et maintenant — «а теперь» (maintenant — «теперь»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 7,
+      "original": "je me hâte de rentrer",
+      "pronunciation": "жё́ мё́ а́т дё́ ра̃тре́",
+      "translation": "я спешу вернуться",
+      "explanation": "Je me hâte de rentrer — «я спешу вернуться» (se hâter de — «спешить»; rentrer — «возвращаться»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 8,
+      "original": "chez moi,",
+      "pronunciation": "ше́ муа́,",
+      "translation": "к себе домой,",
+      "explanation": "Chez moi — «ко мне домой, к себе» (chez — «у, к»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 9,
+      "original": "car il faut",
+      "pronunciation": "ка́р и́ль фо́",
+      "translation": "ибо нужно,",
+      "explanation": "Car il faut — «ибо нужно» (il faut que — «нужно, чтобы»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 10,
+      "original": "que j’installe mon laboratoire…",
+      "pronunciation": "кё́ же̃ста́ль мо́̃ лаборатуа́р…",
+      "translation": "чтобы я устроил свою лабораторию…",
+      "explanation": "Que j’installe mon laboratoire — «чтобы я устроил свою лабораторию» (installer — «устанавливать, оборудовать»; laboratoire — «лаборатория»; il faut que + сослагательное).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 11,
+      "original": "Quel eût été l’effroi",
+      "pronunciation": "кэ́ль ю́ этэ́ лэфруа́",
+      "translation": "Каков был бы ужас",
+      "explanation": "Quel eût été l’effroi — «каков был бы ужас» (eût été — условное прошедшее литературной формы; effroi — «ужас»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 12,
+      "original": "du malheureux Garrick",
+      "pronunciation": "дю́ малёрё́ гари́к",
+      "translation": "несчастного Гаррика,",
+      "explanation": "Du malheureux Garrick — «несчастного Гаррика» (malheureux — «несчастный»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 13,
+      "original": "qui, ce matin-là,",
+      "pronunciation": "ки́, сё́ мате́̃-ла́,",
+      "translation": "который в то утро",
+      "explanation": "Qui, ce matin-là — «который в то утро» (ce matin-là — «в то утро»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 14,
+      "original": "réfléchissait mornement",
+      "pronunciation": "рефлешисэ́ морнёма́̃",
+      "translation": "мрачно размышлял",
+      "explanation": "Réfléchissait mornement — «мрачно размышлял» (réfléchir — «размышлять»; mornement — «уныло, мрачно»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 15,
+      "original": "dans sa cellule,",
+      "pronunciation": "да́̃ са́ сэлю́ль,",
+      "translation": "в своей камере,",
+      "explanation": "Dans sa cellule — «в своей камере» (cellule — «камера»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 16,
+      "original": "s’il avait su",
+      "pronunciation": "си́ль авэ́ сю́",
+      "translation": "если бы знал,",
+      "explanation": "S’il avait su — «если бы он знал» (savoir — «знать»; plus-que-parfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 17,
+      "original": "qu’il existait",
+      "pronunciation": "ки́л эгзистэ́",
+      "translation": "что существует",
+      "explanation": "Qu’il existait — «что существовало» (exister — «существовать»; imparfait).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 18,
+      "original": "d’aussi nombreux amateurs",
+      "pronunciation": "доси́ но̃брё́ аматё́р",
+      "translation": "столько желающих",
+      "explanation": "D’aussi nombreux amateurs — «столь многочисленные любители, желающие» (nombreux — «многочисленный»; amateur — «любитель»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 19,
+      "original": "pour se disputer son corps,",
+      "pronunciation": "пу́р сё́ диспюте́ со́̃ ко́р,",
+      "translation": "оспаривать его тело,",
+      "explanation": "Pour se disputer son corps — «чтобы оспаривать друг у друга его тело» (se disputer — «оспаривать друг у друга»; corps — «тело»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 20,
+      "original": "alors même",
+      "pronunciation": "але́р мэ́м",
+      "translation": "даже тогда,",
+      "explanation": "Alors même — «даже тогда, когда» (alors même que — «даже когда»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 21,
+      "original": "qu’il était encore",
+      "pronunciation": "ки́л этэ́ а̃ко́р",
+      "translation": "когда он ещё был",
+      "explanation": "Qu’il était encore — «когда он ещё был» (encore — «ещё»).",
+      "sceneBreakBefore": false
+    },
+    {
+      "index": 22,
+      "original": "en vie…",
+      "pronunciation": "а́̃ ви́…",
+      "translation": "жив…",
+      "explanation": "En vie — «в живых, жив».",
+      "sceneBreakBefore": false
+    }
+  ],
+  "glossary": {
+    "alors": [
+      "але́р",
+      "тогда; alors même que — даже когда"
+    ],
+    "amateurs": [
+      "аматё́р",
+      "любители, желающие"
+    ],
+    "ami": [
+      "ами́",
+      "друг"
+    ],
+    "avait": [
+      "авэ́",
+      "имел (вспомогательный)"
+    ],
+    "bien": [
+      "бье́̃",
+      "хорошо"
+    ],
+    "car": [
+      "ка́р",
+      "ибо"
+    ],
+    "ce": [
+      "сё́",
+      "этот"
+    ],
+    "cellule": [
+      "сэлю́ль",
+      "камера"
+    ],
+    "chez": [
+      "ше́",
+      "у, к"
+    ],
+    "confiance": [
+      "ко̃фья́̃с",
+      "доверие"
+    ],
+    "corps": [
+      "ко́р",
+      "тело"
+    ],
+    "d'aussi": [
+      "доси́",
+      "de + aussi; столь"
+    ],
+    "d'avance": [
+      "дава́̃с",
+      "de + avance; заранее"
+    ],
+    "dans": [
+      "да́̃",
+      "в"
+    ],
+    "de": [
+      "дё́",
+      "из, от; se hâter de — спешить"
+    ],
+    "disputer": [
+      "диспюте́",
+      "оспаривать"
+    ],
+    "dit-il": [
+      "ди́-ти́ль",
+      "сказал он"
+    ],
+    "du": [
+      "дю́",
+      "de + le; из, от"
+    ],
+    "en": [
+      "а́̃",
+      "в; en vie — жив"
+    ],
+    "encore": [
+      "а̃ко́р",
+      "ещё"
+    ],
+    "et": [
+      "э́",
+      "и"
+    ],
+    "existait": [
+      "эгзистэ́",
+      "существовал"
+    ],
+    "eût": [
+      "ю́",
+      "имел бы (условное прошедшее)"
+    ],
+    "faut": [
+      "фо́",
+      "нужно (falloir)"
+    ],
+    "garrick": [
+      "гари́к",
+      "Гаррик"
+    ],
+    "hâte": [
+      "а́т",
+      "спешу (se hâter)"
+    ],
+    "il": [
+      "и́ль",
+      "он; il faut — нужно"
+    ],
+    "j'ai": [
+      "жэ́",
+      "je + ai; я имею"
+    ],
+    "j'installe": [
+      "же̃ста́ль",
+      "je + installe; я устраиваю"
+    ],
+    "je": [
+      "жё́",
+      "я"
+    ],
+    "l'effroi": [
+      "лэфруа́",
+      "le + effroi; ужас"
+    ],
+    "laboratoire": [
+      "лаборатуа́р",
+      "лаборатория"
+    ],
+    "le": [
+      "лё́",
+      "его, это"
+    ],
+    "maintenant": [
+      "ме̃тёна́̃",
+      "теперь"
+    ],
+    "malheureux": [
+      "малёрё́",
+      "несчастный"
+    ],
+    "matin-là": [
+      "мате́̃-ла́",
+      "в то утро"
+    ],
+    "me": [
+      "мё́",
+      "себя, мне"
+    ],
+    "moi": [
+      "муа́",
+      "мне, я"
+    ],
+    "mon": [
+      "мо́̃",
+      "мой"
+    ],
+    "mornement": [
+      "морнёма́̃",
+      "уныло, мрачно"
+    ],
+    "même": [
+      "мэ́м",
+      "даже, самый"
+    ],
+    "nombreux": [
+      "но̃брё́",
+      "многочисленные"
+    ],
+    "paye": [
+      "пэ́",
+      "плачу"
+    ],
+    "pour": [
+      "пу́р",
+      "чтобы, для"
+    ],
+    "puisque": [
+      "пюи́ск",
+      "поскольку, раз уж"
+    ],
+    "qu'il": [
+      "ки́ль",
+      "que + il"
+    ],
+    "que": [
+      "кё́",
+      "что, чтобы"
+    ],
+    "quel": [
+      "кэ́ль",
+      "какой"
+    ],
+    "qui": [
+      "ки́",
+      "который"
+    ],
+    "rentrer": [
+      "ра̃тре́",
+      "возвращаться"
+    ],
+    "réfléchissait": [
+      "рефлешисэ́",
+      "размышлял"
+    ],
+    "s'il": [
+      "си́ль",
+      "si + il; если бы он"
+    ],
+    "sa": [
+      "са́",
+      "его, её"
+    ],
+    "se": [
+      "сё́",
+      "себя; se disputer — оспаривать друг у друга"
+    ],
+    "son": [
+      "со́̃",
+      "его, свой"
+    ],
+    "su": [
+      "сю́",
+      "знал (причастие savoir)"
+    ],
+    "vie": [
+      "ви́",
+      "жизнь"
+    ],
+    "vous": [
+      "ву́",
+      "вы"
+    ],
+    "voyez": [
+      "вуайе́",
+      "видите"
+    ],
+    "était": [
+      "этэ́",
+      "был"
+    ],
+    "été": [
+      "этэ́",
+      "был (причастие être)"
+    ]
+  },
+  "vocabulary": [
+    {
+      "original": "confiance",
+      "pronunciation": "ко̃фья́̃с",
+      "translation": "доверие",
+      "reversePrompt": "Доверие; существительное женского рода, единственное число.",
+      "reverseAnswer": "confiance"
+    },
+    {
+      "original": "d’avance",
+      "pronunciation": "дава́̃с",
+      "translation": "заранее",
+      "reversePrompt": "Заранее, вперёд; наречное выражение.",
+      "reverseAnswer": "d’avance"
+    },
+    {
+      "original": "hâte",
+      "pronunciation": "а́т",
+      "translation": "спешу",
+      "reversePrompt": "Спешу; глагол se hâter в настоящем времени, первое лицо единственного числа.",
+      "reverseAnswer": "hâte"
+    },
+    {
+      "original": "laboratoire",
+      "pronunciation": "лаборатуа́р",
+      "translation": "лаборатория",
+      "reversePrompt": "Лаборатория; существительное мужского рода, единственное число.",
+      "reverseAnswer": "laboratoire"
+    },
+    {
+      "original": "l’effroi",
+      "pronunciation": "лэфруа́",
+      "translation": "ужас",
+      "reversePrompt": "Ужас; существительное мужского рода, единственное число с определённым артиклем.",
+      "reverseAnswer": "l’effroi"
+    },
+    {
+      "original": "malheureux",
+      "pronunciation": "малёрё́",
+      "translation": "несчастный",
+      "reversePrompt": "Несчастный; прилагательное мужского рода, единственное число.",
+      "reverseAnswer": "malheureux"
+    },
+    {
+      "original": "réfléchissait",
+      "pronunciation": "рефлешисэ́",
+      "translation": "размышлял",
+      "reversePrompt": "Размышлял; глагол réfléchir в имперфекте, третье лицо единственного числа.",
+      "reverseAnswer": "réfléchissait"
+    },
+    {
+      "original": "mornement",
+      "pronunciation": "морнёма́̃",
+      "translation": "мрачно",
+      "reversePrompt": "Уныло, мрачно; наречие.",
+      "reverseAnswer": "mornement"
+    },
+    {
+      "original": "amateurs",
+      "pronunciation": "аматё́р",
+      "translation": "любители",
+      "reversePrompt": "Любители, желающие; существительное мужского рода, множественное число.",
+      "reverseAnswer": "amateurs"
+    },
+    {
+      "original": "disputer",
+      "pronunciation": "диспюте́",
+      "translation": "оспаривать",
+      "reversePrompt": "Оспаривать; инфинитив.",
+      "reverseAnswer": "disputer"
+    }
+  ],
+  "editorialExceptions": []
+}
