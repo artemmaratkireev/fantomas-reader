@@ -14,6 +14,7 @@ const chapters = [
   { number: 26, file: '26-justiciere-et-complice.fr.md' },
   { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
   { number: 28, file: '28-lexecution.fr.md' },
+  { number: 29, file: '29-est-il-mort.fr.md' },
 ]
 
 // Russian translations for the translation speed-reading mode: content/translations/<book>/ru/<file>.

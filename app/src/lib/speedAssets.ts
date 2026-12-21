@@ -10,6 +10,7 @@ const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch026': 'chapter26',
   'le-pendu-de-londres-ch027': 'chapter27',
   'le-pendu-de-londres-ch028': 'chapter28',
+  'le-pendu-de-londres-ch029': 'chapter29',
 }
 
 // Russian translation assets (speed/<asset>.json) for the translation speed-reading mode.
