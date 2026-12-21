@@ -2,43 +2,63 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
 
-const chapters = [
-  { number: 18, file: '18-sur-un-air-de-whisky.fr.md' },
-  { number: 19, file: '19-le-policeman-416.fr.md' },
-  { number: 20, file: '20-tous-pour-un-un-pour-tous.fr.md' },
-  { number: 21, file: '21-louverture-au-roi.fr.md' },
-  { number: 22, file: '22-le-pacte-des-seigneurs.fr.md' },
-  { number: 23, file: '23-vengez-moi.fr.md' },
-  { number: 24, file: '24-la-capture-de-beaumome.fr.md' },
-  { number: 25, file: '25-le-triomphe-de-juve.fr.md' },
-  { number: 26, file: '26-justiciere-et-complice.fr.md' },
-  { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
-  { number: 28, file: '28-lexecution.fr.md' },
-  { number: 29, file: '29-est-il-mort.fr.md' },
-  { number: 30, file: '30-a-dans-trois-jours.fr.md' },
-]
+type ChapterFile = { number: number; file: string }
+type SpeedBook = { directory: string; assetPrefix: string; chapters: ChapterFile[]; translations: ChapterFile[] }
 
-// Russian translations for the translation speed-reading mode: content/translations/<book>/ru/<file>.
-const translations = [
-  { number: 27, file: '27-les-petits-benefices-du-bourreau.ru.md' },
-  { number: 28, file: '28-lexecution.ru.md' },
-  { number: 29, file: '29-est-il-mort.ru.md' },
-  { number: 30, file: '30-a-dans-trois-jours.ru.md' },
+// Speed-reading sources per book. Original chapters: content/books/<directory>/chapters/<file>;
+// Russian translations: content/translations/<directory>/ru/<file>.
+// Assets are emitted as speed/<assetPrefix><number>.json and speed/<assetPrefix><number>-ru.json.
+const books: SpeedBook[] = [
+  {
+    directory: 'le-pendu-de-londres',
+    assetPrefix: 'chapter',
+    chapters: [
+      { number: 18, file: '18-sur-un-air-de-whisky.fr.md' },
+      { number: 19, file: '19-le-policeman-416.fr.md' },
+      { number: 20, file: '20-tous-pour-un-un-pour-tous.fr.md' },
+      { number: 21, file: '21-louverture-au-roi.fr.md' },
+      { number: 22, file: '22-le-pacte-des-seigneurs.fr.md' },
+      { number: 23, file: '23-vengez-moi.fr.md' },
+      { number: 24, file: '24-la-capture-de-beaumome.fr.md' },
+      { number: 25, file: '25-le-triomphe-de-juve.fr.md' },
+      { number: 26, file: '26-justiciere-et-complice.fr.md' },
+      { number: 27, file: '27-les-petits-benefices-du-bourreau.fr.md' },
+      { number: 28, file: '28-lexecution.fr.md' },
+      { number: 29, file: '29-est-il-mort.fr.md' },
+      { number: 30, file: '30-a-dans-trois-jours.fr.md' },
+    ],
+    translations: [
+      { number: 27, file: '27-les-petits-benefices-du-bourreau.ru.md' },
+      { number: 28, file: '28-lexecution.ru.md' },
+      { number: 29, file: '29-est-il-mort.ru.md' },
+      { number: 30, file: '30-a-dans-trois-jours.ru.md' },
+    ],
+  },
+  {
+    directory: 'la-fille-de-fantomas',
+    assetPrefix: 'fille-chapter',
+    chapters: [
+      { number: 1, file: '01-la-tete-de-mort.fr.md' },
+    ],
+    translations: [
+      { number: 1, file: '01-la-tete-de-mort.ru.md' },
+    ],
+  },
 ]
 
 export function speedReading(root: string): Plugin {
-  const entries = [
+  const entries = books.flatMap(({ directory, assetPrefix, chapters, translations }) => [
     ...chapters.map(({ number, file }) => ({
       number,
-      source: resolve(root, 'content/books/le-pendu-de-londres/chapters', file),
-      asset: `speed/chapter${number}.json`,
+      source: resolve(root, 'content/books', directory, 'chapters', file),
+      asset: `speed/${assetPrefix}${number}.json`,
     })),
     ...translations.map(({ number, file }) => ({
       number,
-      source: resolve(root, 'content/translations/le-pendu-de-londres/ru', file),
-      asset: `speed/chapter${number}-ru.json`,
+      source: resolve(root, 'content/translations', directory, 'ru', file),
+      asset: `speed/${assetPrefix}${number}-ru.json`,
     })),
-  ]
+  ])
   const payload = (entry: (typeof entries)[number]) => {
     const markdown = readFileSync(entry.source, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n')
     const body = markdown.replace(/^##[^\n]*\n+/, '')

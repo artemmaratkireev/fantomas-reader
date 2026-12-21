@@ -12,6 +12,7 @@ const speedAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch028': 'chapter28',
   'le-pendu-de-londres-ch029': 'chapter29',
   'le-pendu-de-londres-ch030': 'chapter30',
+  'la-fille-de-fantomas-ch001': 'fille-chapter1',
 }
 
 // Russian translation assets (speed/<asset>.json) for the translation speed-reading mode.
@@ -20,19 +21,26 @@ const translationAssets: Readonly<Record<string, string>> = {
   'le-pendu-de-londres-ch028': 'chapter28-ru',
   'le-pendu-de-londres-ch029': 'chapter29-ru',
   'le-pendu-de-londres-ch030': 'chapter30-ru',
+  'la-fille-de-fantomas-ch001': 'fille-chapter1-ru',
 }
 
 export const speedBookId = 'le-pendu-de-londres'
+const speedBookIds: readonly string[] = [speedBookId, 'la-fille-de-fantomas']
 
-// Speed reading depends only on this map and the chapter's French source file,
+function belongsToSpeedBook(bookId: string | undefined, chapterId: string): bookId is string {
+  return bookId !== undefined && speedBookIds.includes(bookId) && chapterId.startsWith(`${bookId}-`)
+}
+
+// Speed reading depends only on these maps and the chapter's French source file,
 // not on whether Navigator parts are published.
 export function speedAssetFor(bookId: string | undefined, chapterId: string): string | undefined {
-  return bookId === speedBookId ? speedAssets[chapterId] : undefined
+  return belongsToSpeedBook(bookId, chapterId) ? speedAssets[chapterId] : undefined
 }
 
 export function speedTranslationAssetFor(bookId: string | undefined, chapterId: string): string | undefined {
-  return bookId === speedBookId ? translationAssets[chapterId] : undefined
+  return belongsToSpeedBook(bookId, chapterId) ? translationAssets[chapterId] : undefined
 }
 
-export const speedChapterIds: readonly string[] = Object.keys(speedAssets)
-export const speedTranslationChapterIds: readonly string[] = Object.keys(translationAssets)
+// Chapter lists of the primary speed-reading book (speedBookId).
+export const speedChapterIds: readonly string[] = Object.keys(speedAssets).filter((id) => id.startsWith(`${speedBookId}-`))
+export const speedTranslationChapterIds: readonly string[] = Object.keys(translationAssets).filter((id) => id.startsWith(`${speedBookId}-`))
