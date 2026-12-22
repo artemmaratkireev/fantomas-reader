@@ -88,21 +88,20 @@ jobs:
       - run: npx playwright install --with-deps chromium
         if: steps.guidelines.outputs.result != 'true'
         working-directory: app
-      - name: Select e2e specs changed in this push
+      - name: Select e2e specs for the changed content
         id: e2e
         if: steps.guidelines.outputs.result != 'true'
         env:
           EVENT_NAME: ${{ github.event_name }}
           BEFORE_SHA: ${{ github.event.before }}
         run: |
-          specs=''
-          if [ "$EVENT_NAME" = push ] && ! printf '%s' "$BEFORE_SHA" | grep -Eq '^0*$' && git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
-            specs=$(git diff --name-only --diff-filter=AMR "$BEFORE_SHA" "$GITHUB_SHA" -- 'app/tests/*.spec.ts' | sed 's#^app/##' | tr '\n' ' ')
-          fi
+          specs=$(bash tools/select_e2e_specs.sh "$EVENT_NAME" "$BEFORE_SHA" "$GITHUB_SHA")
           echo "specs=$specs" >> "$GITHUB_OUTPUT"
-          if [ -n "$specs" ]; then echo "Running only changed specs: $specs"; else echo 'No changed specs detected; running all e2e tests.'; fi
+          if [ "$specs" = '__none__' ]; then echo 'Only chapter content changed and no matching specs exist; skipping e2e.'
+          elif [ -n "$specs" ]; then echo "Running only selected specs: $specs"
+          else echo 'No narrower selection possible; running all e2e tests.'; fi
       - run: npx playwright test ${{ steps.e2e.outputs.specs }}
-        if: steps.guidelines.outputs.result != 'true'
+        if: steps.guidelines.outputs.result != 'true' && steps.e2e.outputs.specs != '__none__'
         working-directory: app
         env:
           DEBUG: pw:webserver
