@@ -51,6 +51,7 @@ const books: SpeedBook[] = [
       { number: 11, file: '11-une-bonne-farce.fr.md' },
       { number: 12, file: '12-amour-amour.fr.md' },
       { number: 13, file: '13-il-est-mort.fr.md' },
+      { number: 14, file: '14-on-ne-rit-pas-de-lui.fr.md' },
     ],
     translations: [
       { number: 1, file: '01-la-tete-de-mort.ru.md' },
@@ -66,6 +67,7 @@ const books: SpeedBook[] = [
       { number: 11, file: '11-une-bonne-farce.ru.md' },
       { number: 12, file: '12-amour-amour.ru.md' },
       { number: 13, file: '13-il-est-mort.ru.md' },
+      { number: 14, file: '14-on-ne-rit-pas-de-lui.ru.md' },
     ],
   },
 ]
