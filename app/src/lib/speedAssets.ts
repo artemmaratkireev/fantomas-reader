@@ -23,6 +23,7 @@ const speedAssets: Readonly<Record<string, string>> = {
   'la-fille-de-fantomas-ch009': 'fille-chapter9',
   'la-fille-de-fantomas-ch010': 'fille-chapter10',
   'la-fille-de-fantomas-ch011': 'fille-chapter11',
+  'la-fille-de-fantomas-ch012': 'fille-chapter12',
 }
 
 // Russian translation assets (speed/<asset>.json) for the translation speed-reading mode.
@@ -42,6 +43,7 @@ const translationAssets: Readonly<Record<string, string>> = {
   'la-fille-de-fantomas-ch009': 'fille-chapter9-ru',
   'la-fille-de-fantomas-ch010': 'fille-chapter10-ru',
   'la-fille-de-fantomas-ch011': 'fille-chapter11-ru',
+  'la-fille-de-fantomas-ch012': 'fille-chapter12-ru',
 }
 
 export const speedBookId = 'le-pendu-de-londres'
