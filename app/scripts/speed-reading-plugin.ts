@@ -42,12 +42,14 @@ const books: SpeedBook[] = [
       { number: 2, file: '02-un-vol-mysterieux.fr.md' },
       { number: 3, file: '03-chez-les-fous.fr.md' },
       { number: 4, file: '04-est-il-fou.fr.md' },
+      { number: 5, file: '05-la-vieille-laetitia.fr.md' },
     ],
     translations: [
       { number: 1, file: '01-la-tete-de-mort.ru.md' },
       { number: 2, file: '02-un-vol-mysterieux.ru.md' },
       { number: 3, file: '03-chez-les-fous.ru.md' },
       { number: 4, file: '04-est-il-fou.ru.md' },
+      { number: 5, file: '05-la-vieille-laetitia.ru.md' },
     ],
   },
 ]
