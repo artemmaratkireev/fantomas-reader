@@ -46,6 +46,7 @@ const books: SpeedBook[] = [
       { number: 6, file: '06-levasion.fr.md' },
       { number: 7, file: '07-sortie-du-tombeau.fr.md' },
       { number: 8, file: '08-les-premieres-cartouches.fr.md' },
+      { number: 9, file: '09-parole-dhonnete-homme-de-fantomas.fr.md' },
     ],
     translations: [
       { number: 1, file: '01-la-tete-de-mort.ru.md' },
@@ -56,6 +57,7 @@ const books: SpeedBook[] = [
       { number: 6, file: '06-levasion.ru.md' },
       { number: 7, file: '07-sortie-du-tombeau.ru.md' },
       { number: 8, file: '08-les-premieres-cartouches.ru.md' },
+      { number: 9, file: '09-parole-dhonnete-homme-de-fantomas.ru.md' },
     ],
   },
 ]
