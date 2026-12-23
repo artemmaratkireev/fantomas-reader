@@ -56,6 +56,7 @@ const books: SpeedBook[] = [
       { number: 16, file: '16-mort-de-jupiter.fr.md' },
       { number: 17, file: '17-un-medecin-courageux.fr.md' },
       { number: 18, file: '18-laveugle.fr.md' },
+      { number: 19, file: '19-au-chevet-de-la-morte.fr.md' },
     ],
     translations: [
       { number: 1, file: '01-la-tete-de-mort.ru.md' },
@@ -76,6 +77,7 @@ const books: SpeedBook[] = [
       { number: 16, file: '16-mort-de-jupiter.ru.md' },
       { number: 17, file: '17-un-medecin-courageux.ru.md' },
       { number: 18, file: '18-laveugle.ru.md' },
+      { number: 19, file: '19-au-chevet-de-la-morte.ru.md' },
     ],
   },
 ]
